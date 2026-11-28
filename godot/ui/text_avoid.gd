@@ -29,10 +29,10 @@ static func _vis(n) -> bool:
 	return n != null and is_instance_valid(n) and n is Control and n.is_visible_in_tree() and n.modulate.a > 0.05 and n.self_modulate.a > 0.05
 
 # 畫面上嘅 HUD／提示佔位（每格算一次）
-static func hud() -> Array:
+static var _btns: Array = []
+static func hud() -> Array:   # 每次即時計（唔好快取：教程說明框同一格入面會搬位）
 	var f = Engine.get_process_frames()
-	if f == _hf: return _hc
-	_hf = f; _hc = []
+	_hc = []
 	var m = _main()
 	if m == null: return _hc
 	var vs: Vector2 = m.get_viewport_rect().size
@@ -49,8 +49,12 @@ static func hud() -> Array:
 	if tu != null and tu.visible and bool(tu.get("shown")):
 		var tr: Rect2 = tu.get("tip_rect")
 		if tr.has_area(): _hc.append(tr)
-	for nm in ["CtlSortie", "CtlAct"]:
-		var b = m.find_child(nm, true, false)
+	if f - _hf > 30 or _hf < 0:   # 掣嘅節點每 30 格搵一次
+		_hf = f; _btns = []
+		for nm in ["CtlSortie", "CtlAct"]:
+			var b0 = m.find_child(nm, true, false)
+			if b0 != null: _btns.append(b0)
+	for b in _btns:
 		if _vis(b): _hc.append((b as Control).get_global_rect())
 	var MKUI = load("res://game/market/mk_fun_ui.gd")
 	for q in MKUI.hud_rects: _hc.append(q)
@@ -58,6 +62,16 @@ static func hud() -> Array:
 	if float(MKOU.hud_bot) > 0.0: _hc.append(Rect2(0, 0, vs.x, float(MKOU.hud_bot)))
 	for q in load("res://game/zone/zone_view.gd").cov: _hc.append(q)
 	return _hc
+
+# 村子名牌／木牌嘅畫面矩形（即時計，跟當前鏡頭）
+static func village_labels_screen() -> Array:
+	var m = _main()
+	var vil = m.get("village") if m != null else null
+	if vil == null or not vil.is_visible_in_tree() or vil.get("top_ui") == null: return []
+	var xf: Transform2D = (vil.top_ui as CanvasItem).get_global_transform_with_canvas()
+	var o = []
+	for e in village_labels(): o.append(xf * (e[0] as Rect2))
+	return o
 
 static func screen() -> Rect2:
 	var m = _main()

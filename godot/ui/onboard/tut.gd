@@ -269,7 +269,7 @@ func _place_tip() -> void:
 		return true
 	# [p60] 說明框唔遮村子名牌／木牌／區域字：先搵唔遮字嘅位（由頂向下每 24px 試），上一格個位仲得就唔郁（唔會跟鏡頭跳）
 	var TXA = load("res://ui/text_avoid.gd")
-	var words: Array = TXA.rects("label") + TXA.rects("zone")
+	var words: Array = TXA.village_labels_screen() + TXA.rects("zone")
 	var clw = func(r: Rect2) -> bool:
 		for a in words:
 			var ar: Rect2 = a
