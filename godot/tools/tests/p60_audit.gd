@@ -26,6 +26,8 @@ var scene := "village"
 var tag_fn := Callable()
 var _mk_prev := {}
 var _mkb_prev := {}
+var _hud_prev := {}
+var hud_blip := 0
 var mk_blip := 0   # 市集一格遲（頂部牌啱啱變）：記數，唔當錯
 
 func start(t: SceneTree, tg := "") -> void:
@@ -116,7 +118,9 @@ func sample() -> void:
 			for b in lab:
 				if ra.intersects(b[0]) and ra.intersection(b[0]).get_area() > 4.0: _add("C 字疊名牌／木牌", "%s「%s」×名牌「%s」" % [a[2], a[1], b[1]])
 			for h in hud:
-				if ra.intersects(h) and ra.intersection(h).get_area() > 4.0: _add("D 字疊 HUD／提示框", "%s「%s」%s × HUD%s" % [a[2], a[1], _r(ra), _r(h)])
+				if ra.intersects(h) and ra.intersection(h).get_area() > 4.0:
+					if _hud_prev.has(_r(h)): _add("D 字疊 HUD／提示框", "%s「%s」%s × HUD%s" % [a[2], a[1], _r(ra), _r(h)])
+					else: hud_blip += 1   # HUD（橫幅、說明框）啱啱先出／搬：字下一格先讓得到（再下次抽樣仲疊先算錯）
 		for i in lab.size():
 			for j in range(i + 1, lab.size()):
 				if (lab[i][0] as Rect2).intersection(lab[j][0]).get_area() > 4.0: _add("E 名牌互疊", "「%s」×「%s」" % [lab[i][1], lab[j][1]])
@@ -124,6 +128,8 @@ func sample() -> void:
 				_add("F 說明框遮名牌", "「%s」" % lab[i][1])
 	else:
 		_card(modal, scr)
+	_hud_prev = {}
+	for h in hud: _hud_prev[_r(h)] = true
 	var sc = scene + ("_card" if modal != null else "")
 	var n = dyn.size() + lab.size() + mk.size() + (20 if modal != null else 0)
 	if not crowd.has(sc) or n > int(crowd[sc][0]): crowd[sc] = [n, m.get_viewport().get_texture().get_image(), tag]
@@ -181,6 +187,7 @@ func report(chk: Callable, pfx := "") -> void:
 		var b = bad.get(rule, [0, [], {}])
 		chk.call("%s版面 %s（抽樣 %d 格）" % [pfx, rule, frames], int(b[0]) == 0, "%d 次 %s 步驟:%s" % [int(b[0]), str(b[1]), str(b[2]).left(300)])
 	chk.call("%s版面：有抽樣到" % pfx, frames > 0, frames)
+	if hud_blip > 0: print("[p60audit] %s HUD 啱啱出／搬嗰格未讓：%d 次（下一格已讓開）" % [pfx, hud_blip])
 	if mk_blip > 0: print("[p60audit] %s 市集頂部牌變位嗰格遲一格：%d 次（下一格已避開）" % [pfx, mk_blip])
 
 func save_crowd(dir: String, pfx: String) -> Array:
