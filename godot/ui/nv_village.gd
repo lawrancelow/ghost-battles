@@ -579,6 +579,7 @@ func _draw_top_fx(c: CanvasItem) -> void:
 # ---------------- 泡泡、任務箭頭、浮字 ----------------
 func _draw_top_ui(c: CanvasItem) -> void:
 	var fnt = UIKit.font("sans", 600); var fb = UIKit.font("sans", 900)
+	_bub_r = Rect2()
 	var b = V.get("bubble")
 	if b is Dictionary and _tut_on(): b = null   # [p56] 教程進行緊：閒談泡唔出（以前壓住教程高亮框）
 	if b is Dictionary:
@@ -587,14 +588,45 @@ func _draw_top_ui(c: CanvasItem) -> void:
 			if (J.t(b.get("hero")) and J.t(o.get("hero"))) or (not J.t(b.get("hero")) and not J.t(o.get("hero")) and o.g is Dictionary and o.g.get("id") == b.get("id")): v = o; break
 		if v != null: _bubble(c, fnt, J.str(b.text), J.num(b.t), J.num(v.x), J.num(v.y))
 	_pointer(c)
+	_draw_floats(c, fb)
+
+# [p60] 浮字統一避位：唔疊建築名牌／廢墟木牌／區域考核字／提示框／任務條／頂底欄／其他浮字，唔出畫面邊；
+#   冇位就延後（等位，最多 2.5 秒），唔縮字。位移記喺浮字度（唔會每格跳嚟跳去）
+const FLOAT_PX := 14
+const FLOAT_RISE := 16.0   # 成世升幾高（世界 px；以前 42，升太高會撞上面嘅名牌）
+func _draw_floats(c: CanvasItem, fb: Font) -> void:
+	var TA = load("res://ui/text_avoid.gd")
+	TA.reset("float"); TA.reset("label")
+	var xf: Transform2D = c.get_global_transform_with_canvas()
+	var k = maxf(0.05, xf.get_scale().x)
+	var obst: Array = TA.hud().duplicate()
+	for e in TA.village_labels():
+		var lr: Rect2 = xf * (e[0] as Rect2)
+		TA.rec("label", lr, str(e[1])); obst.append(lr)
+	for q in TA.rects("zone"): obst.append(q)
+	var b = V.get("bubble")
+	if b is Dictionary and _bub_r.has_area(): obst.append(xf * _bub_r)
+	var bounds: Rect2 = TA.screen().grow(-4.0)
 	for f in V.get("floats", []):
-		var ft = J.num(f.t); var a = maxf(0, 1 - ft / J.num(f.life)); var txt = J.str(f.text)
-		if not f.has("jfly"): f["jfly"] = true; _jfly(c, txt, Vector2(J.num(f.x), J.num(f.y)))   # [juice] 收成：圖示飛向頂欄
-		var sw = fb.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
-		var p = Vector2(J.num(f.x) - sw / 2, J.num(f.y) - ft * 26)
+		var ft = J.num(f.t); var life = maxf(0.1, J.num(f.life)); var a = maxf(0, 1 - ft / life); var txt = J.str(f.text)
+		var sw = fb.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, FLOAT_PX).x
+		var x0 = J.num(f.x) - sw / 2; var y0 = J.num(f.y)
+		var sweep = Rect2(x0 - 3, y0 - FLOAT_PX - 3 - FLOAT_RISE, sw + 6, FLOAT_PX + 8 + FLOAT_RISE)   # 由出到散嘅成段範圍
+		var ssr: Rect2 = xf * sweep
+		var off = Vector2(J.num(f.get("ox", 0.0)), J.num(f.get("oy", 0.0))) * k
+		if not f.has("ox") or not TA.free_at(Rect2(ssr.position + off, ssr.size), obst, bounds):
+			var mv = TA.fit(ssr, obst, bounds, TA.moves_float(ssr.size.x, (FLOAT_PX + 8) * k))
+			if mv == null:
+				f["wait"] = true; TA.hold("float"); continue
+			f["ox"] = mv.x / k; f["oy"] = mv.y / k; off = mv
+		f["wait"] = false
+		obst.append(Rect2(ssr.position + off, ssr.size))
+		var p = Vector2(x0 + J.num(f.ox), y0 + J.num(f.oy) - FLOAT_RISE * ft / life)
+		if not f.has("jfly"): f["jfly"] = true; _jfly(c, txt, p + Vector2(sw / 2, 0))   # [juice] 收成：圖示飛向頂欄
+		TA.rec("float", xf * Rect2(p.x - 2, p.y - FLOAT_PX, sw + 4, FLOAT_PX + 5), txt)
 		if _ABL.active: _ABL.avoid_ci(c, Transform2D.IDENTITY, Rect2(p.x - 3, p.y - 15, sw + 6, 20), true)   # [abui] 村子浮字（收成等）唔畀戰鬥字蓋住
-		c.draw_string_outline(fb, p, txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, 4, Color(10 / 255.0, 6 / 255.0, 20 / 255.0, 0.9 * a))
-		c.draw_string(fb, p, txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(J.str(f.col), a) if Color.html_is_valid(J.str(f.col)) else Color(1, 1, 1, a))
+		c.draw_string_outline(fb, p, txt, HORIZONTAL_ALIGNMENT_LEFT, -1, FLOAT_PX, 4, Color(10 / 255.0, 6 / 255.0, 20 / 255.0, 0.9 * a))
+		c.draw_string(fb, p, txt, HORIZONTAL_ALIGNMENT_LEFT, -1, FLOAT_PX, Color(J.str(f.col), a) if Color.html_is_valid(J.str(f.col)) else Color(1, 1, 1, a))
 
 func _tut_on() -> bool:   # [p56]
 	var tu = get_tree().root.get_node_or_null("Main/OnboardTut") if is_inside_tree() else null
@@ -608,7 +640,7 @@ func _jfly(c: CanvasItem, txt: String, wp: Vector2) -> void:
 	var m = get_tree().root.get_node_or_null("Main") if is_inside_tree() else null
 	if m == null or not ("res_lbl" in m): return
 	for nm in _JFLY:
-		if txt.begins_with(nm + " +"):
+		if txt.begins_with(nm + " +") or (txt.begins_with("+") and txt.ends_with(" " + nm)):
 			var k: String = _JFLY[nm]
 			var lb = m.res_lbl.get(k)
 			if lb == null: return
@@ -616,6 +648,7 @@ func _jfly(c: CanvasItem, txt: String, wp: Vector2) -> void:
 			JU.gain_fly(m, sp, "", load("res://ui/res_icon.gd").tex(k), lb)
 			return
 
+var _bub_r := Rect2()
 func _bubble(c: CanvasItem, fnt: Font, text: String, bt: float, vx: float, vy: float) -> void:
 	var a = clampf(minf(minf(1, bt * 5), (4.6 - bt) * 3), 0, 1)
 	var fs = 12.5; var maxw = 168.0; var lines = []; var cur = ""
@@ -628,6 +661,7 @@ func _bubble(c: CanvasItem, fnt: Font, text: String, bt: float, vx: float, vy: f
 	w += 16; var h = lines.size() * 17 + 10
 	var vr = view_rect()   # [zone] 夾喺畫面內（舊豎條：0..W）
 	var bx = clampf(vx - w / 2, vr.position.x + 6, vr.end.x - w - 6); var by = vy - 62 - h
+	_bub_r = Rect2(bx, by, w, h + 8)
 	var paper = Color("#ecd9a4", a); var line = Color("#5a4030", a)
 	var sb = StyleBoxFlat.new(); sb.bg_color = paper; sb.border_color = line; sb.set_border_width_all(1); sb.set_corner_radius_all(4); sb.anti_aliasing = true
 	c.draw_style_box(sb, Rect2(bx, by, w, h))

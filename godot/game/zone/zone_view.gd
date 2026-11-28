@@ -524,6 +524,7 @@ static var hits: Array = []      # [[Rect2, kind, zid]]（世界座標，畫嗰�
 static var wild_hit: Dictionary = {}   # [p55] 野外區淨係呢啲位撳得開王卡：{zid: [Rect2…]}（名牌、王、挑戰牌、已解放牌）
 static func draw_over(c: CanvasItem, nv) -> void:
 	hits.clear(); plates.clear(); wild_hit.clear()
+	load("res://ui/text_avoid.gd").reset("zone")   # [p60]
 	if not ZD.on(): return
 	var ctx = Ctx.new(c)
 	var t: float = nv.t
@@ -713,22 +714,76 @@ static func _fog(c: CanvasItem, ctx: Ctx, nv, z: Dictionary, r: Rect2, t: float,
 	ctx.globalAlpha = ra
 	var cx = r.get_center().x; var cy = r.get_center().y
 	var npx = _name_px(nv)
-	_plate(ctx, _name(nv, z), cx, r.position.y + npx * 1.4, npx, _rgba(str(z.get("col", "#3a3036")), 0.92))
+	# [p60] 名牌、鎖、考核／戰力字：搬入畫面睇到嘅部分，避開頂欄／任務條／提示框／底欄；放唔落就今格唔畫（唔切半截、唔縮字）
+	var TXA = load("res://ui/text_avoid.gd")
+	var xf: Transform2D = c.get_global_transform_with_canvas() * ctx.T
+	var k = maxf(0.05, xf.get_scale().x)
+	var zs: Rect2 = (xf * r).intersection(TXA.screen().grow(-4.0))
+	if not zs.has_area(): ctx.globalAlpha = 1.0; return
+	var zw: Rect2 = xf.affine_inverse() * zs
+	var obst: Array = TXA.hud().duplicate()
+	for q in TXA.rects("zone"): obst.append(q)
+	var nm = _name(nv, z)
+	var pw = _tw(ctx, nm, npx) + npx * 1.1; var ph = npx * 1.55
+	var ny = maxf(r.position.y + npx * 1.4, zw.position.y + ph / 2 + 2)
+	var nx = clampf(cx, zw.position.x + pw / 2 + 2, zw.end.x - pw / 2 - 2)
+	var mv = TXA.fit(xf * Rect2(nx - pw / 2, ny - ph / 2, pw, ph), obst, zs, TXA.moves_block(ph * k, 14.0 * k, 14))
+	if mv != null:
+		ny += mv.y / k; nx += mv.x / k
+		var npr = _plate(ctx, nm, nx, ny, npx, _rgba(str(z.get("col", "#3a3036")), 0.92))
+		var nsr: Rect2 = xf * npr; obst.append(nsr); TXA.rec("zone", nsr, nm)
+	else: TXA.hold("zone")
 	var px = 16; var da = _det(nv)
 	var lk = maxf(26.0, npx * 1.4)
+	# 字塊（相對 cx, cy）：上、下、闊
+	var lines: Array = []   # [文字, dy, px]
+	var kpi = load("res://game/kpi/kpi_data.gd").gated(zid) and da > 0.0
+	var top = -lk * 0.4 - lk * 0.55; var bot = -lk * 0.4 + lk * 0.75
+	if da > 0.0:
+		bot = px * 3.8 + px * 0.8
+		if kpi:
+			var KGq = load("res://game/kpi/kpi_data.gd"); var gid = KGq.gate_for_zone(zid); var gd = KGq.gate(gid)
+			top = minf(-lk * 1.4 - lk * 0.55, -px * 2.4 - px * 1.9 * 1.3)
+			lines.append([ZD.L("考核官：%s", "考核官：%s") % str(gd.get("boss_n", "")), px * 0.4, px + 2])
+			if KGq.active(gid):
+				var mc = KGq.met_count(gid)
+				lines.append([ZD.L("KPI 達標 %d/%d", "KPI 達標 %d/%d") % [mc[0], mc[1]], px * 2.0, px]); lines.append([ZD.L("撳我考核", "點我考核"), px * 3.8, -px])
+			else:
+				lines.append([ZD.L("等上一個考核達標", "等上一個考核達標"), px * 2.0, px]); bot = px * 2.0 + px * 0.8
+		else:
+			top = -lk * 1.4 - lk * 0.55
+			lines.append([ZD.L("建議戰力 %d", "建議戰力 %d") % ZD.need(zid), px * 0.4, px + 2])
+			lines.append(["", px * 2.0, px]); lines.append([ZD.L("撳我攻佔", "點我攻佔"), px * 3.8, -px])
+	var bw = lk
+	for e in lines: bw = maxf(bw, _tw(ctx, str(e[0]) if str(e[0]) != "" else "你嘅出擊兵力 99999", absi(int(e[2]))) + absi(int(e[2])) * 1.2)
+	var bx = clampf(cx, zw.position.x + bw / 2 + 2, zw.end.x - bw / 2 - 2)
+	var by = clampf(cy, zw.position.y - top + 2, zw.end.y - bot - 2)
+	var mb = TXA.fit(xf * Rect2(bx - bw / 2, by + top, bw, bot - top), obst, zs, TXA.moves_block((bot - top) * k, 16.0 * k, 16))
+	if mb == null: TXA.hold("zone"); ctx.globalAlpha = 1.0; return
+	cx = bx + mb.x / k; cy = by + mb.y / k
+	TXA.rec("zone_blk", xf * Rect2(cx - bw / 2, cy + top, bw, bot - top), zid)
 	_lock(ctx, cx, cy - (lk * 1.4 if da > 0.0 else lk * 0.4), lk)
 	fog_log.append(["lock", zid])
 	if da <= 0.0: ctx.globalAlpha = 1.0; return
+	for e in lines:   # 記低每行（測試：行同行、同 HUD 唔疊）
+		var lp = absi(int(e[2])); var s0 = str(e[0])
+		if s0 == "": continue
+		var lw = _tw(ctx, s0, lp) + (lp * 1.1 if int(e[2]) < 0 else 4.0); var lh = lp * (1.55 if int(e[2]) < 0 else 1.2)
+		TXA.rec("zone", xf * Rect2(cx - lw / 2, cy + float(e[1]) - lh / 2, lw, lh), s0)
 	ctx.globalAlpha = da * ra
 	if _kpi_fog(ctx, zid, cx, cy, t, da * ra): ctx.globalAlpha = 1.0; return   # [kpi]
-	var need = ZD.need(zid); var pw = ZD.power()
+	var need = ZD.need(zid); var pw2 = ZD.power()
 	_txt(ctx, ZD.L("建議戰力 %d", "建議戰力 %d") % need, cx, cy + px * 0.4, px + 2, "#ffd27a")
-	_txt(ctx, (ZD.L("你嘅出擊兵力 %d", "你的出擊兵力 %d") if load("res://game/militia/ml_data.gd").power() > 0 else ZD.L("你嘅陰兵戰力 %d", "你的陰兵戰力 %d")) % pw, cx, cy + px * 2.0, px, "#9fe39a" if pw >= need else "#ff9a7a")   # [militia] 有遊魂兵：叫「出擊兵力」
+	var ptx = (ZD.L("你嘅出擊兵力 %d", "你的出擊兵力 %d") if load("res://game/militia/ml_data.gd").power() > 0 else ZD.L("你嘅陰兵戰力 %d", "你的陰兵戰力 %d")) % pw2   # [militia] 有遊魂兵：叫「出擊兵力」
+	_txt(ctx, ptx, cx, cy + px * 2.0, px, "#9fe39a" if pw2 >= need else "#ff9a7a")
 	fog_log.append(["power", zid])
 	ctx.globalAlpha = da * ra * (0.75 + 0.25 * sin(t * 3.0))
 	_plate(ctx, ZD.L("撳我攻佔", "點我攻佔"), cx, cy + px * 3.8, px, "rgba(150,40,30,.95)")
 	fog_log.append(["btn", zid])
 	ctx.globalAlpha = 1.0
+static func _tw(ctx: Ctx, s: String, px: int) -> float:
+	ctx.font = "900 %dpx %s" % [px, Art.SERIF]
+	return ctx.measureText(s).width
 # [kpi] 考核開區：霧上面寫考核官＋進度＋「點我考核」（取代建議戰力）
 static func _kpi_fog(ctx: Ctx, zid: String, cx: float, cy: float, t: float, a: float) -> bool:
 	var KGq = load("res://game/kpi/kpi_data.gd")

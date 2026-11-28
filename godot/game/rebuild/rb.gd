@@ -211,7 +211,7 @@ static func tap(village, x: float, y: float) -> bool:
 			_tap_ruin(village, b); return true
 		if fixing(b): _speed(b); return true   # 後段：搭緊棚撳加快
 		if not cleared(b):
-			_float(bp.x, bp.y - 70, T("周圍啲雜物仲未清（剩 %d 堆）", "周圍的雜物還沒清（剩 %d 堆）") % left_of(b), "#e8d8b0"); return true
+			_hint(bp.x, bp.y - 70, T("周圍啲雜物仲未清（剩 %d 堆）", "周圍的雜物還沒清（剩 %d 堆）") % left_of(b), "#e8d8b0"); return true
 		return false   # 清咗：行舊流程（彈建築卡、撳「建造」）
 	return false
 
@@ -224,19 +224,30 @@ static func build_hook(b: String) -> bool:
 	if not active() or not (b in ALL) or is_open(b): return false
 	var bp = _pos(b)
 	if b in ORDER:
-		_float(bp.x, bp.y - 70, T("清走周圍雜物，再撳廢墟修復", "清掉周圍雜物，再點廢墟修復"), "#e8d8b0"); return true
+		_hint(bp.x, bp.y - 70, T("清走周圍雜物，再撳廢墟修復", "清掉周圍雜物，再點廢墟修復"), "#e8d8b0"); return true
 	if fixing(b): return true
 	if not cleared(b):
-		_float(bp.x, bp.y - 70, T("周圍啲雜物仲未清（剩 %d 堆）", "周圍的雜物還沒清（剩 %d 堆）") % left_of(b), "#e8d8b0"); return true
+		_hint(bp.x, bp.y - 70, T("周圍啲雜物仲未清（剩 %d 堆）", "周圍的雜物還沒清（剩 %d 堆）") % left_of(b), "#e8d8b0"); return true
 	var B = J.G.get("BUILDINGS"); var c = B[b].get("build") if B is Dictionary and B.get(b) is Dictionary else {}
 	if c is Dictionary and not c.is_empty():
 		if not J.t(J.cl(J.G.get("canPay"), null, [c])): return true
 		J.cl(J.G.get("pay"), null, [c])
 	st().fix[b] = J.now() / 1000.0 + FIX_SEC_LATER
-	_snd("build"); _float(bp.x, bp.y - 70, T("搭棚修復中…", "搭棚修復中…"), "#ffe9a8")
+	_snd("build"); _hint(bp.x, bp.y - 70, T("搭棚修復中…", "搭棚修復中…"), "#ffe9a8", false)
 	return true
 
 static func _float(x: float, y: float, txt: String, col := "#ffe9a8") -> void: J.mc(J.G.get("Fx"), "float", [x, y, txt, col])
+# [p60] 撳錯位嘅提示：教程提示框出緊就唔再喺世界飄字（同一時間只有一個主要指示），改為提示框閃一閃
+static func _tut():
+	var ml = Engine.get_main_loop()
+	var tu = ml.root.get_node_or_null("Main/OnboardTut") if ml is SceneTree else null
+	return tu if tu != null and tu.visible and bool(tu.get("shown")) else null
+static func _hint(x: float, y: float, txt: String, col := "#e8d8b0", nudge := true) -> void:
+	var tu = _tut()
+	if tu != null:
+		if nudge and tu.has_method("nudge"): tu.nudge()
+		return
+	_float(x, y, txt, col)
 static func _snd(n: String) -> void: J.mc(J.G.get("Sound"), "play", [n])
 static func _banner(t: String) -> void: J.mc(J.G.get("Fx"), "banner", [t])
 
@@ -257,12 +268,11 @@ static func _hit_pile(village, e: Dictionary) -> void:
 	if left <= 0:
 		_snd("coin")
 		var b = str(e.b)
-		var n = PILES[b].size(); var done = n - left_of(b)
-		_float((e.p as Vector2).x, (e.p as Vector2).y - 46, T("清走咗%s！%d/%d", "清掉了%s！%d/%d") % [PILE_NAME[e.kind][0 if yue() else 1], done, n], "#ffd54a")
+		# [p60] 唔再飄「清掉了X！n/5」：進度已經喺提示框／任務條顯示（以前同名牌字疊字）
 		_gone[str(e.id)] = {"t": Time.get_ticks_msec(), "p": e.p, "kind": e.kind}   # 清完：塵煙散開動畫
 		if str(e.id) == SLEEPER.pile: _sleeper()
 		elif randf() < 0.1: _relic(e.p)
-		if cleared(b): _float(_pos(b).x, _pos(b).y - 100, T("%s 可以修喇", "%s 可以修了") % bname(b), "#9fe3a0")
+		# [p60] 唔再飄「X 可以修了」：下一步由提示框講（同一時間只有一個指示）
 	J.mc(J.G.get("Quest"), "check", [])
 	J.mc(J.G.get("UI"), "refresh", [])
 
@@ -290,7 +300,7 @@ static func _relic(p: Vector2) -> void:   # 10% 挖到舊物件（未有嘅先�
 	var e = left[randi() % left.size()]
 	have.append(e[0]); r["found"] = float(have.size())
 	_snd("gong")
-	_float(p.x, p.y - 66, T("挖到舊物件：%s（村史館 %d/%d）", "挖到舊物件：%s（村史館 %d/%d）") % [relic_name(e), have.size(), RELICS.size()], "#c9a6ff")
+	_float(p.x, p.y - 66, T("挖到：%s", "挖到：%s") % relic_name(e), "#c9a6ff")
 	_note("toast", "<b>%s</b><br>%s" % [relic_name(e), relic_desc(e)])
 	if have.size() == RELICS.size():
 		var txt = J.str(J.cl(J.G.get("give"), null, [RELIC_REWARD]))
@@ -353,19 +363,19 @@ static func _tap_ruin(village, b: String) -> void:
 	var bp = _pos(b)
 	if fixing(b): _speed(b); return   # 搭緊棚：撳一下快 1 秒
 	if not _turn(b):
-		_float(bp.x, bp.y - 70, T("先修好%s", "先修好%s") % bname(_next_b()), "#e8d8b0"); return
+		_hint(bp.x, bp.y - 70, T("先修好%s", "先修好%s") % bname(_next_b()), "#e8d8b0"); return
 	if not cleared(b):
-		_float(bp.x, bp.y - 70, T("先撳周圍發光嘅雜物堆（剩 %d 堆）", "先點周圍發光的雜物堆（剩 %d 堆）") % left_of(b), "#e8d8b0"); return
+		_hint(bp.x, bp.y - 70, T("先撳周圍發光嘅雜物堆（剩 %d 堆）", "先點周圍發光的雜物堆（剩 %d 堆）") % left_of(b), "#e8d8b0"); return
 	var c: Dictionary = COST[b]
 	for k in c:
 		if J.num(S().res.get(k, 0)) < J.num(c[k]):
 			var RN = J.G.get("RES_NAMES")
-			_float(bp.x, bp.y - 70, T("修復要 %s %d（而家 %d）", "修復需要 %s %d（現有 %d）") % [str(RN.get(k, k)) if RN is Dictionary else k, int(c[k]), int(J.num(S().res.get(k, 0)))], "#ff9a9a")
+			_hint(bp.x, bp.y - 70, T("修復要 %s %d（而家 %d）", "修復需要 %s %d（現有 %d）") % [str(RN.get(k, k)) if RN is Dictionary else k, int(c[k]), int(J.num(S().res.get(k, 0)))], "#ff9a9a")
 			return
 	for k in c: S().res[k] = J.num(S().res[k]) - J.num(c[k])
 	st().fix[b] = J.now() / 1000.0 + FIX_SEC
 	_snd("build")
-	_float(bp.x, bp.y - 70, T("搭棚修復中…", "搭棚修復中…"), "#ffe9a8")
+	_hint(bp.x, bp.y - 70, T("搭棚修復中…", "搭棚修復中…"), "#ffe9a8", false)
 	if village != null: J.mc(village, "walkTo", [bp.x + 30, bp.y + 6, null])
 
 static func _turn(b: String) -> bool: return _next_b() == b

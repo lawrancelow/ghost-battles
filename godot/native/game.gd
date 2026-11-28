@@ -513,6 +513,8 @@ static func v_update(this_, dt: float) -> void:
 	if HD != null: J.mc(HD, "update", [this_, dt])   # 阿福平日動作排程
 	var fl = []
 	for f in J.iter(this_.floats):
+		if f is Dictionary and J.t(f.get("wait")) and J.num(f.get("wt", 0.0)) < 2.5:   # [p60] 冇位顯示：等位（唔計時），最多等 2.5 秒
+			f["wt"] = J.num(f.get("wt", 0.0)) + dt; fl.append(f); continue
 		J.sp(f, "t", J.num(J.gp(f, "t")) + dt)
 		if J.num(J.gp(f, "t")) < J.num(J.gp(f, "life")): fl.append(f)
 	this_["floats"] = fl
@@ -803,7 +805,15 @@ static func stable_sort(arr: Array, cmp: Callable) -> Array:
 
 # ---------------- Fx ----------------
 static func fx_float(x, y, text, col) -> void:
-	(_V().floats as Array).append({"x": x, "y": y, "text": text, "col": col if J.t(col) else "#fff", "t": 0.0, "life": 1.6})
+	var fl: Array = _V().floats
+	var rx = RegEx.create_from_string("^\\+(\\d+) (.+)$"); var mt = rx.search(str(text))
+	if mt != null:   # [p60] 合併：附近啱啱出咗同一種「+n 資源」就加埋（唔好疊兩句）
+		for f in fl:
+			var m2 = rx.search(str(f.get("text", "")))
+			if m2 != null and m2.get_string(2) == mt.get_string(2) and J.num(f.t) < 0.8 and absf(J.num(f.x) - J.num(x)) < 60 and absf(J.num(f.y) - J.num(y)) < 40:
+				f["text"] = "+%d %s" % [int(m2.get_string(1)) + int(mt.get_string(1)), mt.get_string(2)]; f["t"] = 0.0
+				return
+	fl.append({"x": x, "y": y, "text": text, "col": col if J.t(col) else "#fff", "t": 0.0, "life": 1.6})
 static func fx_toast(html) -> void:
 	var box = _q("#toasts")
 	while J.num(J.gp(J.gp(box, "children"), "length")) >= 3: m(J.gp(box, "firstChild"), "remove")

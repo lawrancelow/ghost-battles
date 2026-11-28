@@ -146,6 +146,7 @@ func _wr(vil, wp: Vector2, wsz: Vector2) -> Rect2:
 
 func _process(dt: float) -> void:
 	t += dt
+	if _nudge_t > 0.0: _nudge_t = maxf(0.0, _nudge_t - dt)
 	var on = OB.tut_on() and not _busy()
 	if not OB.tut_on(): why = "off"
 	if not on:
@@ -275,8 +276,18 @@ func _place_tip() -> void:
 	pick.position.x = clampf(hole.get_center().x - w / 2, 12, size.x - w - 12)
 	if pick.intersects(hole.grow(6)):
 		pick.position.x = 12 if hole.get_center().x > size.x / 2 else size.x - w - 12
+	if _nudge_t > 0.0:
+		var nx = sin(_nudge_t * 50.0) * 6.0 * (_nudge_t / 0.5)
+		pick.position.x = clampf(pick.position.x + nx, 4, size.x - w - 4)
 	tip.position = pick.position; tip.size = Vector2(w, h)
 	tip_rect = Rect2(tip.position, tip.size.max(tip.get_combined_minimum_size()))
+
+# [p60] 撳錯位：唔喺世界另外飄字，提示框左右震兩下＋金邊閃（同一時間只有一個主要指示）
+var _nudge_t := 0.0
+static var nudges := 0   # 測試
+func nudge() -> void:
+	_nudge_t = 0.5; nudges += 1
+	J.mc(J.G.get("Sound"), "play", ["click"])
 
 func _flash_rects() -> Array:
 	var out = []
@@ -301,6 +312,7 @@ func _draw() -> void:
 	var c = r.get_center() + Vector2(10, 10)
 	var off = Vector2(1, 1).normalized() * (14.0 + 8.0 * sin(t * 6.0))
 	_finger(c + off)
+	if _nudge_t > 0.0: draw_rect(tip_rect.grow(3), Color(GOLD, 0.5 + 0.5 * sin(_nudge_t * 30.0)), false, 3.0)
 
 func _finger(p: Vector2) -> void:
 	var sk = Color("#fbe3c4"); var ln = Color("#5a3418")

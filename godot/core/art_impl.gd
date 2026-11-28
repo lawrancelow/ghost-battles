@@ -209,6 +209,21 @@ func sign_board(ctx: Ctx, x: float, y: float, text: String, lv) -> void:
 	ctx.fillStyle = "#f6e2b0"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(text, x, y - 12.5); ctx.restore()
 	if lv: lv_badge(ctx, x + w / 2 - 1, y - 23, lv)
 
+# [p60] 建築名牌（連等級章）嘅世界矩形：同 plaque_text／sign_board 畫嘅位一樣（飄字避位、版面測試用）
+func label_rect(id: String, x: float, y: float, text: String) -> Rect2:
+	if id == "barracks" or not BW.has(id): return Rect2()
+	if PLAQUE.has(id):
+		var im = Spr.get_tex(id)
+		if im == null: return Rect2()
+		var w: float = BW[id]; var h: float = w * im.get_height() / im.get_width()
+		var r = Rect2(x - w / 2, y + 6 - h, w, h); var p: Array = PLAQUE[id]
+		var cx: float = r.position.x + r.size.x * p[0]; var cy: float = r.position.y + r.size.y * p[1]; var pw: float = r.size.x * p[2]
+		var fs = clampf(pw / (text.length() * 1.08), 7, 15)
+		return Rect2(cx - pw / 2, cy - fs * 0.75, pw, fs * 1.5).merge(Rect2(cx + pw / 2 - 3, cy - 18, 24, 18))
+	var sx = x + (0.0 if id == "furnace" else BW[id] * 0.30); var sy = y + 12
+	var sw = _txt_w(text, 11.5) + 14
+	return Rect2(sx - sw / 2, sy - 21, sw, 16).merge(Rect2(sx + sw / 2 - 2, sy - 31, 24, 18))
+
 func draw_building(ctx: Ctx, id: String, x: float, y: float, lv, t: float, extra = null) -> void:
 	if id == "barracks": load("res://game/barracks/bk_art.gd").draw_building(ctx, x, y, lv, t); return   # [barracks] 兵營圖（bk_art.gd）
 	var sd = hash(id) % 997
