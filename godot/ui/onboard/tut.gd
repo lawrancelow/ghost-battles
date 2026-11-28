@@ -256,13 +256,30 @@ func _place_tip() -> void:
 	var cand = [Rect2(12, top_y, w, h), below, above, Rect2(12, bot_y, w, h)]
 	cand.append(Rect2(12, float(main.TOP_H) + 4, w, h))   # 最後：疊喺主線條（唔係講緊嘅嘢）
 	var pick = cand[cand.size() - 1]
+	var avoid = _flash_rects()   # [p59] 橫幅（「X 重新開張！」）／好評泡出緊：說明框唔好疊住佢哋
+	var cl = func(r: Rect2) -> bool:
+		for a in avoid: if r.intersects(a): return false
+		return true
+	var found = false
 	for r in cand:
-		if not r.intersects(hole.grow(6)) and r.position.y >= 0 and r.end.y <= size.y: pick = r; break
+		if not r.intersects(hole.grow(6)) and r.position.y >= 0 and r.end.y <= size.y and cl.call(r): pick = r; found = true; break
+	if not found:
+		for r in cand:
+			if not r.intersects(hole.grow(6)) and r.position.y >= 0 and r.end.y <= size.y: pick = r; break
 	pick.position.x = clampf(hole.get_center().x - w / 2, 12, size.x - w - 12)
 	if pick.intersects(hole.grow(6)):
 		pick.position.x = 12 if hole.get_center().x > size.x / 2 else size.x - w - 12
 	tip.position = pick.position; tip.size = Vector2(w, h)
 	tip_rect = Rect2(tip.position, tip.size.max(tip.get_combined_minimum_size()))
+
+func _flash_rects() -> Array:
+	var out = []
+	if main == null: return out
+	for nm in ["banner", "praise_box"]:
+		var n = main.get(nm)
+		if n != null and is_instance_valid(n) and n is Control and n.is_visible_in_tree() and n.modulate.a > 0.05:
+			out.append(n.get_global_rect().grow(4))
+	return out
 
 func _draw() -> void:
 	if not visible: return

@@ -89,6 +89,8 @@ func _verify(t, m, q, tag: String, want_tut := true) -> bool:
 	_chk("%s：說明框唔疊任務條" % tag, not qb.intersects(tu.tip_rect), "bar=%s tip=%s" % [str(qb), str(tu.tip_rect)])
 	_chk("%s：任務條字唔切（內容高 %.0f ≤ %.0f）" % [tag, m.quest_lbl.get_content_height(), m.quest_lbl.size.y], m.quest_lbl.get_content_height() <= m.quest_lbl.size.y + 1.0, _bar_text(m))
 	_chk("%s：金框唔疊任務條" % tag, not qb.intersects(tu.hole) or tu.tip_lbl.text.find("前往") >= 0, "bar=%s hole=%s" % [str(qb), str(tu.hole)])
+	for fr in tu._flash_rects():
+		_chk("%s：說明框唔疊橫幅／好評泡" % tag, not fr.intersects(tu.tip_rect), "flash=%s tip=%s" % [str(fr), str(tu.tip_rect)])
 	var sb = tu.skip_btn
 	_chk("%s：「跳過此步」喺說明框入面" % tag, tu.tip.get_global_rect().grow(1).encloses(sb.get_global_rect()), str(sb.get_global_rect()))
 	return true
