@@ -33,7 +33,7 @@ const COST := {"house": {}, "wood": {"coins": 6.0}, "rice": {"wood": 6.0}, "furn
 # 舊建造流程（BUILDINGS.build）在荒村存檔的修復費（設計 v1 第十一節）；冇列嘅照舊
 const LATER_COST := {"home": {"planks": 30.0}, "store": {"planks": 40.0}, "altar": {"planks": 30.0, "coins": 40.0}}
 const DROP := {"weed": ["rice", 1.0, 2.0], "rubble": ["coins", 1.0, 2.0], "coffin": ["wood", 1.0, 3.0], "paper": ["coins", 1.0, 2.0], "lantern": ["coins", 2.0, 3.0]}
-const PILE_NAME := {"weed": ["雜草", "雜草"], "rubble": ["瓦礫", "瓦礫"], "coffin": ["爛棺材", "破棺材"], "paper": ["紙紮殘骸", "紙紮殘骸"], "lantern": ["跌落嚟嘅燈籠", "掉下來的燈籠"]}
+const PILE_NAME := {"weed": ["雜草堆", "雜草堆"], "rubble": ["碎石堆", "碎石堆"], "coffin": ["爛木堆", "破木堆"], "paper": ["泥堆", "土堆"], "lantern": ["亂石堆", "亂石堆"]}   # [p59] 名同畫面一致（用過審前景素材 fg_*）
 const OPENING := ["rb_op_hall", "rb_op_soup", "rb_op_exile", "rb_op_arrive"]
 # 睡著的名鬼：倉庫瓦礫底下挖出椰子砸死鬼（理由見設計 v1 3.3）
 const SLEEPER := {"pile": "store_0", "k": "n30_yezi", "scene": "rb_sleeper"}
@@ -117,12 +117,46 @@ const PILE_UP := 30.0   # 雜物圖由落腳點向上幾高
 static func pile_off(b: String, i: int) -> Vector2:
 	var e = PILES[b][i]; var o = Vector2(float(e[0]), float(e[1]))
 	if not Spr.ok(b + "_ruin"): return o
-	var sr = sign_rect(b)
-	if o.y + 4.0 < sr.position.y or o.y - PILE_UP > sr.end.y: return o      # 成堆喺牌上面／下面
-	if absf(o.x) - PILE_HW >= sr.size.x / 2: return o                          # 喺牌左右兩邊
-	if absf(o.x) >= 25.0: o.x = signf(o.x) * (sr.size.x / 2 + PILE_HW + 2.0)   # 推去牌邊
-	else: o.y = maxf(o.y, sr.end.y + PILE_UP + 2.0)                            # 正中：推落牌底
-	return o
+	_solve()
+	return _lay.get("%s_%d" % [b, i], o)
+# [p59] 全村一齊排：每堆雜物（闊 PILE_W 嘅圖）唔疊其他堆、唔壓任何木牌；撞到就喺原位附近搵最近嘅空位
+static var _lay := {}
+static var _lay_sig := ""
+const PILE_BOX_H := 44.0
+static func _box(c: Vector2, sz: Vector2) -> Rect2: return Rect2(c.x - sz.x / 2 - 4, c.y - sz.y - 2, sz.x + 8, sz.y + 10)
+static func _solve() -> void:
+	var signs := []
+	var sig := ""
+	for b in ALL:
+		var r = sign_rect(b); r.position += _pos(b); signs.append(r.grow(4)); sig += str(r)
+		if Spr.ok(b + "_ruin"):   # 廢墟屋身都唔准壓：撳屋身＝撳廢墟，唔會誤清雜物
+			var ro: Rect2 = Art.ruin_opaque(b); ro.position += _pos(b); signs.append(ro.grow(2))
+	if sig == _lay_sig and not _lay.is_empty(): return
+	_lay_sig = sig; _lay = {}
+	var placed := []
+	for b in ALL:
+		var bp = _pos(b)
+		for i in PILES[b].size():
+			var o = Vector2(float(PILES[b][i][0]), float(PILES[b][i][1]))
+			var psz = _pile_size({"id": "%s_%d" % [b, i], "b": b, "kind": PILES[b][i][2]})
+			var best = o
+			var found = false
+			for ring in 24:
+				var cands = [o] if ring == 0 else []
+				if ring > 0:
+					for k in 12:
+						var a = PI / 2 + k * TAU / 12.0   # 由正下方開始轉
+						cands.append(o + Vector2(cos(a) * 1.4, sin(a)) * (10.0 * ring))
+				for c in cands:
+					var bx = _box(bp + c, psz)
+					var hit = false
+					for r in signs: if bx.intersects(r): hit = true; break
+					if not hit:
+						for r in placed: if bx.intersects(r): hit = true; break
+					if not hit: best = c; found = true; break
+				if found: break
+			placed.append(_box(bp + best, psz))
+			_lay["%s_%d" % [b, i]] = best
 
 static func piles() -> Array:   # [{id, b, kind, p: Vector2, left}]
 	var out := []
@@ -158,9 +192,10 @@ static func fix_left(b: String) -> float: return maxf(0.0, J.num(st().get("fix",
 static func tap(village, x: float, y: float) -> bool:
 	if not active(): return false
 	var p = Vector2(x, y)
-	var best = null; var bd := 30.0
+	var best = null; var bd := 1e9   # [p59] 只計撳中雜物堆個圖（唔再 30px 圓圈：撳鬼宅本身唔會清到雜物）
 	for e in piles():
-		var d = (e.p as Vector2).distance_to(p + Vector2(0, 6))
+		if not pile_rect(e).has_point(p): continue
+		var d = (e.p as Vector2).distance_to(p + Vector2(0, 10))
 		if d < bd: bd = d; best = e
 	if best != null: _hit_pile(village, best); return true
 	for b in ALL:
@@ -207,6 +242,7 @@ static func _banner(t: String) -> void: J.mc(J.G.get("Fx"), "banner", [t])
 
 static func _hit_pile(village, e: Dictionary) -> void:
 	var s = S(); var pl = st().piles
+	_hit_t[str(e.id)] = Time.get_ticks_msec()
 	var left = J.num(pl.get(e.id, 0)) - 1.0
 	pl[e.id] = left
 	if village != null: J.mc(village, "walkTo", [(e.p as Vector2).x + 18, (e.p as Vector2).y + 4, null])
@@ -223,6 +259,7 @@ static func _hit_pile(village, e: Dictionary) -> void:
 		var b = str(e.b)
 		var n = PILES[b].size(); var done = n - left_of(b)
 		_float((e.p as Vector2).x, (e.p as Vector2).y - 46, T("清走咗%s！%d/%d", "清掉了%s！%d/%d") % [PILE_NAME[e.kind][0 if yue() else 1], done, n], "#ffd54a")
+		_gone[str(e.id)] = {"t": Time.get_ticks_msec(), "p": e.p, "kind": e.kind}   # 清完：塵煙散開動畫
 		if str(e.id) == SLEEPER.pile: _sleeper()
 		elif randf() < 0.1: _relic(e.p)
 		if cleared(b): _float(_pos(b).x, _pos(b).y - 100, T("%s 可以修喇", "%s 可以修了") % bname(b), "#9fe3a0")
@@ -318,7 +355,7 @@ static func _tap_ruin(village, b: String) -> void:
 	if not _turn(b):
 		_float(bp.x, bp.y - 70, T("先修好%s", "先修好%s") % bname(_next_b()), "#e8d8b0"); return
 	if not cleared(b):
-		_float(bp.x, bp.y - 70, T("周圍啲雜物仲未清（剩 %d 堆）", "周圍的雜物還沒清（剩 %d 堆）") % left_of(b), "#e8d8b0"); return
+		_float(bp.x, bp.y - 70, T("先撳周圍發光嘅雜物堆（剩 %d 堆）", "先點周圍發光的雜物堆（剩 %d 堆）") % left_of(b), "#e8d8b0"); return
 	var c: Dictionary = COST[b]
 	for k in c:
 		if J.num(S().res.get(k, 0)) < J.num(c[k]):
@@ -397,8 +434,86 @@ static func cur_q():
 	if b == "": return null
 	if not cleared(b):
 		var n = PILES[b].size()
-		return {"t": "rb_clear", "b": b, "n": float(n), "rb": true, "go": b, "text": T("清理%s周圍嘅雜物", "清理%s周圍的雜物") % bname(b), "r": {"exp": 8.0}}
-	return {"t": "rb_fix", "b": b, "n": 1.0, "rb": true, "go": b, "text": T("修復%s", "修復%s") % bname(b), "r": {"exp": 15.0}}
+		return {"t": "rb_clear", "b": b, "n": float(n), "rb": true, "go": b, "text": T("清理%s周圍：撳發光嘅雜物堆", "清理%s周圍：點發光的雜物堆") % bname(b), "r": {"exp": 8.0}}
+	return {"t": "rb_fix", "b": b, "n": 1.0, "rb": true, "go": b, "text": T("修復%s（撳廢墟）", "修復%s（點廢墟）") % bname(b), "r": {"exp": 15.0}}
+
+# ================= [p59] 新手指示：荒村步驟嘅「要撳邊樣」同「點講」（任務條、手指、金框、箭頭同一個目標） =================
+# 修復缺料：{k, have, need}；唔缺＝{}
+static func lack(b: String) -> Dictionary:
+	var c: Dictionary = COST.get(b, {})
+	for k in c:
+		var h = J.num(S().res.get(k, 0))
+		if h < J.num(c[k]): return {"k": k, "have": h, "need": J.num(c[k])}
+	return {}
+static func _later_build(q) -> String:   # 舊主線「起 X」（X 係荒村後段建築、未開張）→ X；否則 ""
+	if not (q is Dictionary) or str(q.get("t", "")) != "build" or not active(): return ""
+	var b = str(q.get("b", ""))
+	return b if b in LATER and not is_open(b) else ""
+static func _pile_of(b: String):   # 呢棟仲未清嘅第一堆
+	for e in piles(): if str(e.b) == b: return e
+	return null
+static func _pile_drop(res: String):   # 掉某種資源嘅雜物堆（任何一棟）
+	for e in piles(): if str(DROP.get(e.kind, ["", 0, 0])[0]) == res: return e
+	return null
+static func _tree():   # 仲有木嘅槐樹（冇就 null）
+	var TP = J.G.get("TREE_POS"); var s = S()
+	if not (TP is Array) or not (s.get("trees") is Array): return null
+	for j in mini(TP.size(), s.trees.size()):
+		if J.num(s.trees[j]) > 0: return Vector2(J.num(TP[j][0]), J.num(TP[j][1]))
+	return null
+# 目標：{p: Vector2（世界座標落腳點）, kind: pile／bld／tree}；唔關荒村事＝{}
+static func target(q) -> Dictionary:
+	if not (q is Dictionary): return {}
+	var t = str(q.get("t", "")); var b = str(q.get("b", ""))
+	if t == "rb_clear":
+		var e = _pile_of(b)
+		return {"p": e.p, "kind": "pile"} if e != null else {"p": _pos(b), "kind": "bld"}
+	if t == "rb_fix":
+		if fixing(b) or is_open(b): return {"p": _pos(b), "kind": "bld"}
+		var l = lack(b)
+		if not l.is_empty():
+			if str(l.k) == "wood":
+				var tp = _tree()
+				if tp != null: return {"p": tp, "kind": "tree"}
+			var e2 = _pile_drop(str(l.k))
+			if e2 != null: return {"p": e2.p, "kind": "pile"}
+		return {"p": _pos(b), "kind": "bld"}
+	var lb = _later_build(q)
+	if lb != "" and not cleared(lb) and not fixing(lb):
+		var e3 = _pile_of(lb)
+		if e3 != null: return {"p": e3.p, "kind": "pile"}
+	return {}
+static func _res_name(k: String) -> String:
+	var RN = J.G.get("RES_NAMES")
+	return str(RN.get(k, k)) if RN is Dictionary else k
+static func _cost_txt(b: String) -> String:
+	var c: Dictionary = COST.get(b, {})
+	if c.is_empty(): return T("唔使材料", "不需材料")
+	var a = []
+	for k in c: a.append("%s %d" % [_res_name(k), int(c[k])])
+	return "、".join(a)
+# 說明（最多 2 行，每行 ≤ 18 字）；唔關荒村事＝""
+static func tip(q) -> String:
+	if not (q is Dictionary): return ""
+	var t = str(q.get("t", "")); var b = str(q.get("b", ""))
+	if t == "rb_clear":
+		var n = PILES[b].size()
+		return T("撳金框入面發光嘅雜物堆，每堆撳 3 下\n已清 %d／%d 堆，清晒就修得%s", "點金框裡發光的雜物堆，每堆點 3 下\n已清 %d／%d 堆，清完就能修復%s") % [n - left_of(b), n, bname(b)]
+	if t == "rb_fix":
+		if fixing(b): return T("搭緊棚修%s：撳棚架快啲\n仲有 %d 秒", "正在搭棚修%s：點棚架加快\n還要 %d 秒") % [bname(b), ceili(fix_left(b))]
+		var l = lack(b)
+		if not l.is_empty():
+			var tg = target(q); var kd = str(tg.get("kind", ""))
+			var where = T("先去斬槐樹（金框嗰棵）", "先去砍槐樹（金框那棵）") if kd == "tree" else (T("撳金框嗰堆雜物搵返", "點金框那堆雜物來湊") if kd == "pile" else T("繼續清雜物、做貨搵返", "繼續清雜物、做貨來湊"))
+			return T("修%s要%s %d（而家 %d）\n%s", "修%s需要%s %d（現有 %d）\n%s") % [bname(b), _res_name(str(l.k)), int(l.need), int(l.have), where]
+		return T("撳金框入面嘅%s廢墟，開始修復\n要：%s", "點金框裡的%s廢墟，開始修復\n需要：%s") % [bname(b), _cost_txt(b)]
+	var lb = _later_build(q)
+	if lb != "":
+		if fixing(lb): return T("搭緊棚起%s：撳棚架快啲\n仲有 %d 秒", "正在搭棚蓋%s：點棚架加快\n還要 %d 秒") % [bname(lb), ceili(fix_left(lb))]
+		if not cleared(lb):
+			var n2 = PILES[lb].size()
+			return T("先清%s周圍發光嘅雜物堆（每堆 3 下）\n已清 %d／%d 堆", "先清%s周圍發光的雜物堆（每堆 3 下）\n已清 %d／%d 堆") % [bname(lb), n2 - left_of(lb), n2]
+	return ""
 
 static func progress(q) -> Array:
 	var t = str(J.gp(q, "t"))
@@ -421,21 +536,94 @@ const PCOL := {"weed": Color("#3d4a2a"), "rubble": Color("#5a5048"), "coffin": C
 static func statics(nv) -> void:
 	if not active(): return
 	guard()
+	var cb = cur_b()
 	for e in piles():
-		var ee = e
-		nv._static("rb_" + str(e.id), (e.p as Vector2).y, [e.left], false, func(ctx): draw_pile(ctx, ee.kind, ee.p, int(ee.left)))
+		var ee = e; var hot = str(e.b) == cb
+		nv._static("rb_" + str(e.id), (e.p as Vector2).y, [e.left, hot], true, func(ctx): draw_pile(ctx, ee, nv.t, hot))
+	var now = Time.get_ticks_msec()
+	for id in _gone.keys():
+		var g = _gone[id]
+		if now - int(g.t) > 600: _gone.erase(id); nv._static("rbg_" + id, (g.p as Vector2).y, 0, false, func(_c): pass); continue
+		nv._static("rbg_" + id, (g.p as Vector2).y, now, true, func(ctx): _draw_puff(ctx, g.p, float(now - int(g.t)) / 600.0))
 	for b in ALL:
 		if fixing(b):
 			var bp = _pos(b); var tot = FIX_SEC if b in ORDER else FIX_SEC_LATER
 			nv._static("rbf_" + b, bp.y + 2, [int(fix_left(b) * 4)], true, func(ctx): draw_scaffold(ctx, bp, fix_left(b) / tot))
 
-static func draw_pile(ctx: Ctx, kind: String, p: Vector2, left: int) -> void:
-	var key = "rb_pile_" + kind   # 美術組交圖之後用圖（同名 key）
-	var tex = Spr.get_tex(key)
-	var k = 0.55 + 0.15 * left
+# [p59] 每堆雜物：用過審前景素材（雜草／碎石／泥堆／爛木），獨立一個、睇得見；
+#   而家要清嗰棟（hot）嘅：腳底金色呼吸光圈＋頭頂閃光掌印＋剩幾下（3 粒點）；撳中會震；清完塵煙散開
+const PILE_SPR := {"weed": ["fg_g1", "fg_g2", "fg_g3", "fg_g4"], "rubble": ["fg_r1", "fg_r2", "fg_r3", "fg_r4"], "coffin": ["zp_woodpile"], "paper": ["fg_d1", "fg_d2", "fg_d3", "fg_d4"], "lantern": ["fg_r2", "fg_r4"]}
+const PILE_W := 70.0
+static var _hit_t := {}
+static var _gone := {}
+static var _ptex := {}
+static func cur_b() -> String:   # 而家任務要清嗰棟（荒村四棟；後段「起 X」）
+	var q = J.mc(J.G.get("Quest"), "cur", [])
+	if q is Dictionary:
+		if str(q.get("t", "")) == "rb_clear": return str(q.b)
+		var lb = _later_build(q)
+		if lb != "": return lb
+	return ""
+static func _pile_tex(e: Dictionary):
+	var a: Array = PILE_SPR.get(str(e.kind), [])
+	if a.is_empty(): return null
+	var i = int(str(e.id).get_slice("_", 1)) if str(e.id).contains("_") else 0
+	var key = str(a[(i + str(e.b).length()) % a.size()])
+	if Spr.ok(key): return Spr.get_tex(key)
+	if not _ptex.has(key):   # fg_* 唔喺 spr 清單（Art.fg 都係咁直接載）
+		var pth = "res://assets/spr/%s.webp" % key
+		_ptex[key] = load(pth) if ResourceLoader.exists(pth) else null
+	return _ptex[key]
+static func _pile_size(e: Dictionary) -> Vector2:
+	var tex = _pile_tex(e)
+	var w = PILE_W
+	return Vector2(w, w * float(tex.get_height()) / float(tex.get_width())) if tex != null else Vector2(w, 28.0)
+# 撳得中嘅範圍（世界座標）：圖嘅範圍再大少少
+static func pile_rect(e: Dictionary) -> Rect2:
+	var sz = _pile_size(e); var p: Vector2 = e.p
+	return Rect2(p.x - sz.x / 2, p.y - sz.y + 4, sz.x, sz.y).grow(6)
+static func draw_pile(ctx: Ctx, e: Dictionary, tt: float, hot: bool) -> void:
+	var p: Vector2 = e.p; var left = int(e.left)
+	var dt = float(Time.get_ticks_msec() - int(_hit_t.get(str(e.id), -99999))) / 1000.0
+	var shake = sin(dt * 60.0) * 3.0 * (1.0 - dt / 0.3) if dt < 0.3 else 0.0
+	var pulse = 0.5 + 0.5 * sin(tt * 4.0 + float(str(e.id).hash() % 7))
+	var tex = _pile_tex(e)
+	var sz = _pile_size(e)
+	if hot:   # 腳底呼吸光圈（淡金，唔遮住堆嘢）
+		ctx.fillStyle = "rgba(255,216,74,%.2f)" % (0.10 + 0.12 * pulse); ctx.beginPath(); ctx.ellipse(p.x, p.y + 1, sz.x * 0.55 + 4 * pulse, 12 + 2 * pulse, 0, 0, TAU); ctx.fill()
+		ctx.strokeStyle = "rgba(255,226,110,%.2f)" % (0.6 + 0.4 * pulse); ctx.lineWidth = 2.4; ctx.beginPath(); ctx.ellipse(p.x, p.y + 1, sz.x * 0.55 + 4 * pulse, 12 + 2 * pulse, 0, 0, TAU); ctx.stroke()
 	if tex != null:
-		var w = 46.0 * k; var h = w * tex.get_height() / tex.get_width()
-		ctx.drawImage(tex, p.x - w / 2, p.y - h + 4, w, h); return
+		var r = Rect2(p.x - sz.x / 2 + shake, p.y - sz.y + 4, sz.x, sz.y)
+		ctx.ci.draw_set_transform_matrix(ctx.T)
+		if hot:   # 金色描邊發光（夜晚都睇得清輪廓）
+			var gc = Color(1.0, 0.86, 0.35, 0.35 + 0.35 * pulse)
+			for d in [Vector2(-2, 0), Vector2(2, 0), Vector2(0, -2), Vector2(0, 2), Vector2(-1.5, -1.5), Vector2(1.5, -1.5)]:
+				ctx.ci.draw_texture_rect(tex, Rect2(r.position + d, r.size), false, Color(gc.r * 4.0, gc.g * 4.0, gc.b * 4.0, gc.a))
+		var br = 1.35 if hot else 1.1   # 提亮：唔好同夜色地面撈埋
+		ctx.ci.draw_texture_rect(tex, r, false, ctx._mod() * Color(br, br, br * 0.95, 1.0))
+		ctx.ci.draw_set_transform_matrix(Transform2D.IDENTITY)
+	else:
+		_pile_fallback(ctx, str(e.kind), p + Vector2(shake, 0), left)
+	if hot:   # 頭頂閃光＋剩幾下
+		var top = p.y - sz.y - 4
+		var gy = top - 10.0 - 4.0 * pulse
+		ctx.fillStyle = "rgba(255,236,150,%.2f)" % (0.6 + 0.4 * pulse)
+		var sr = 9.0 + 3.0 * pulse   # 四角閃光
+		ctx.beginPath(); ctx.moveTo(p.x, gy - 7 - sr); ctx.lineTo(p.x + 3, gy - 7); ctx.lineTo(p.x, gy - 7 + sr); ctx.lineTo(p.x - 3, gy - 7); ctx.closePath(); ctx.fill()
+		ctx.beginPath(); ctx.moveTo(p.x - sr, gy - 7); ctx.lineTo(p.x, gy - 10); ctx.lineTo(p.x + sr, gy - 7); ctx.lineTo(p.x, gy - 4); ctx.closePath(); ctx.fill()
+		for k in HITS:   # 3 粒點：實心＝仲要撳
+			var dx = (k - (HITS - 1) / 2.0) * 9.0
+			ctx.fillStyle = "#ffd54a" if k < left else "rgba(40,30,20,.55)"
+			ctx.beginPath(); ctx.arc(p.x + dx, top + 8, 3.2, 0, TAU); ctx.fill()
+			ctx.strokeStyle = "#3a2400"; ctx.lineWidth = 1.0; ctx.beginPath(); ctx.arc(p.x + dx, top + 8, 3.2, 0, TAU); ctx.stroke()
+static func _draw_puff(ctx: Ctx, p: Vector2, f: float) -> void:   # 清完：塵煙散開
+	for k in 7:
+		var a = k * TAU / 7.0
+		var r = 6.0 + 26.0 * f
+		ctx.fillStyle = "rgba(200,180,140,%.2f)" % (0.55 * (1.0 - f))
+		ctx.beginPath(); ctx.arc(p.x + cos(a) * r, p.y - 10 + sin(a) * r * 0.45, 7.0 * (1.0 - f * 0.5), 0, TAU); ctx.fill()
+static func _pile_fallback(ctx: Ctx, kind: String, p: Vector2, left: int) -> void:
+	var k = 0.55 + 0.15 * left
 	var c: Color = PCOL.get(kind, Color("#555"))
 	ctx.fillStyle = "rgba(0,0,0,.28)"; ctx.beginPath(); ctx.ellipse(p.x, p.y + 2, 20 * k, 6 * k, 0, 0, TAU); ctx.fill()
 	ctx.fillStyle = "#" + c.to_html(false); ctx.beginPath(); ctx.ellipse(p.x, p.y - 6 * k, 18 * k, 11 * k, 0, 0, TAU); ctx.fill()

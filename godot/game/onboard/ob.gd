@@ -287,8 +287,17 @@ const TIPS := {   # 每行 ≤ 18 個字（手機闊度＋「跳過此步」掣�
 	"guard": ["撳圍欄外嘅孤魂，打走佢哋", "點圍欄外的孤魂，把牠們打走"],
 	"stage:1-1": ["撳「出擊」，出村迎戰 1-1", "點「出擊」，出村迎戰 1-1"],
 }
+static func RB(): return load("res://game/rebuild/rb.gd")
+# [p59] 教程跟「任務條而家顯示緊嘅任務」（Quest.cur：荒村虛擬任務排頭），唔再自己睇 QUESTS[qi]——兩套唔再打交
+static func cur_q():
+	var q = J.mc(J.G.get("Quest"), "cur", [])
+	if q is Dictionary and not q.is_empty(): return q
+	var Q = J.G.get("QUESTS"); var i = qi()
+	return Q[i] if Q is Array and i < Q.size() else null
 static func tip_of(q) -> String:
 	if not (q is Dictionary): return ""
+	var rt = RB().tip(q)   # 荒村步驟（清雜物／修復／缺料／後段起鋪要先清）
+	if rt != "": return rt
 	var t = str(q.get("t", "")); var k = _key(q)
 	for kk in [k, t + ":" + str(q.get("b", "")), t]:
 		if TIPS.has(kk): return T(TIPS[kk][0], TIPS[kk][1])
@@ -296,12 +305,12 @@ static func tip_of(q) -> String:
 static func tut_on() -> bool:
 	if not active(): return false
 	if old_save() or stage() < 1 or stage() > 7: return false
-	var Q = J.G.get("QUESTS"); var i = qi()
-	if not (Q is Array) or i >= Q.size(): return false
-	return not J.t(J.gp(_ob().get("skip", {}), _key(Q[i])))
+	var q = cur_q()
+	if not (q is Dictionary) or J.t(q.get("kpi")): return false   # KPI 考核有自己嘅考核卡
+	return not J.t(J.gp(_ob().get("skip", {}), _key(q)))
 static func tut_skip() -> void:
-	var Q = J.G.get("QUESTS"); var i = qi()
-	if not (Q is Array) or i >= Q.size(): return
+	var q = cur_q()
+	if not (q is Dictionary): return
 	var ob = _ob()
 	if not (ob.get("skip") is Dictionary): ob["skip"] = {}
-	ob.skip[_key(Q[i])] = 1
+	ob.skip[_key(q)] = 1

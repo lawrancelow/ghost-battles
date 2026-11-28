@@ -678,6 +678,8 @@ static func v_quest_target():
 	var S = _S(); var q = J.mc(_g("Quest"), "cur", [])
 	if not J.t(q): return null
 	var go = J.str(q.get("go")); var POS = _g("POS")
+	var rt = load("res://game/rebuild/rb.gd").target(q)   # [p59] 荒村：指住要撳嗰堆雜物／廢墟／槐樹（同教程手指同一個）
+	if not rt.is_empty(): return [(rt.p as Vector2).x, (rt.p as Vector2).y]
 	var nl = load("res://game/onboard/need.gd").quest_lack(q)   # [p56] 缺料：箭頭／前往指去上游建築（例：民宅缺板 → 棺材鋪）
 	if not nl.is_empty() and POS.get(str(nl.up)) != null: return POS[str(nl.up)]
 	if go == "tree":

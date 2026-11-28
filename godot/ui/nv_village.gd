@@ -639,12 +639,14 @@ func _bubble(c: CanvasItem, fnt: Font, text: String, bt: float, vx: float, vy: f
 func _pointer(c: CanvasItem) -> void:
 	var UI = J.G.get("UI")
 	if UI == null or J.str(UI.get("tab")) != "village": return
+	if _tut_on(): return   # [p59] 教程手指／金框出緊：唔再多畫一個箭頭（同一時間只得一個指示）
 	var p = J.mc(V, "questTarget", [])
 	if not p is Array: return
 	var POS = J.G.get("POS")
 	var x = J.num(p[0]); var y = J.num(p[1])
 	var is_house = J.num(POS.house[0]) == x and J.num(POS.house[1]) == y
-	var ty = y - (128.0 if is_house else 78.0) + sin(t * 5) * 5
+	var rk = str(load("res://game/rebuild/rb.gd").target(J.mc(J.G.get("Quest"), "cur", [])).get("kind", ""))
+	var ty = y - (128.0 if is_house else (44.0 if rk == "pile" else 78.0)) + sin(t * 5) * 5   # [p59] 雜物堆矮：箭頭貼住堆頂
 	var vh = size.y / sc; var top = cam_y + 8; var bot = cam_y + vh - 12; var rot = 0.0
 	if ty < top: ty = top + 14; rot = PI
 	elif ty > bot: ty = bot - 14

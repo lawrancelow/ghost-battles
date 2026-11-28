@@ -42,14 +42,16 @@ func _build() -> void:
 	tip.add_theme_stylebox_override("panel", s)
 	tip.mouse_filter = Control.MOUSE_FILTER_STOP
 	add_child(tip)
-	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8); tip.add_child(hb)
-	tip_lbl = Label.new(); tip_lbl.add_theme_font_size_override("font_size", 14); tip_lbl.add_theme_color_override("font_color", Color("#2b1d12"))
+	# [p59] 字大啲（16）；「跳過此步」放落第二行右邊，說明可以用晒成個闊度（唔會逼到出界）
+	var vb = VBoxContainer.new(); vb.add_theme_constant_override("separation", 4); tip.add_child(vb)
+	var hb = vb
+	tip_lbl = Label.new(); tip_lbl.add_theme_font_size_override("font_size", 16); tip_lbl.add_theme_color_override("font_color", Color("#2b1d12"))
 	tip_lbl.autowrap_mode = TextServer.AUTOWRAP_OFF; tip_lbl.max_lines_visible = 2; tip_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	tip_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	tip_lbl.add_theme_font_override("font", UIKit.font("sans", 700))
 	hb.add_child(tip_lbl)
 	skip_btn = Button.new(); skip_btn.text = OB.T("跳過此步", "跳過此步"); skip_btn.focus_mode = Control.FOCUS_NONE
-	skip_btn.add_theme_font_size_override("font_size", 12); skip_btn.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	skip_btn.add_theme_font_size_override("font_size", 14); skip_btn.size_flags_horizontal = Control.SIZE_SHRINK_END
 	skip_btn.pressed.connect(_skip)
 	hb.add_child(skip_btn)
 	visible = false
@@ -91,9 +93,7 @@ func _busy_why() -> String:
 		if sc.get("picker") != null and is_instance_valid(sc.picker) and sc.picker.visible: return "mvpicker"
 	return ""
 
-func _cur_q():
-	var Q = J.G.get("QUESTS"); var i = OB.qi()
-	return Q[i] if Q is Array and i < Q.size() else null
+func _cur_q(): return OB.cur_q()   # [p59] 同任務條同一個任務（荒村虛擬任務排頭）
 
 # 目標（螢幕座標）
 func target_rect() -> Rect2:
@@ -120,6 +120,13 @@ func target_rect() -> Rect2:
 		return _wr(vil, ZD.zrect("market").get_center(), Vector2(260, 220))
 	var V = J.G.get("Village")
 	if V == null or vil == null or not vil.has_method("zone_w2s"): return Rect2()
+	var rt = load("res://game/rebuild/rb.gd").target(q)   # [p59] 荒村：雜物堆細框、廢墟大框、槐樹中框（同箭頭／前往同一點）
+	if not rt.is_empty():
+		var rp: Vector2 = rt.p
+		match str(rt.kind):
+			"pile": return _wr(vil, rp + Vector2(0, -14), Vector2(80, 70))
+			"tree": return _wr(vil, rp + Vector2(0, -30), Vector2(110, 120))
+			_: return _wr(vil, rp + Vector2(0, -40), Vector2(150, 140))
 	var p = J.mc(V, "questTarget", [])
 	if not (p is Array): return Rect2()
 	var big = go in ["plank", "bun", "wood", "rice", "house", "store", "home", "altar"]
@@ -154,6 +161,7 @@ func _process(dt: float) -> void:
 		return
 	hole = target_rect()
 	_guard_pan(q)
+	_target_pan()
 	var go_tip = false
 	if hole.size == Vector2.ZERO or not Rect2(Vector2.ZERO, size).intersects(hole):
 		# 目標唔喺畫面（例如大排檔喺另一邊）：改為指住主線條「前往」，唔好黑晒都冇提示
@@ -169,6 +177,21 @@ func _process(dt: float) -> void:
 	_toast_avoid()
 	queue_redraw()
 
+# [p59] 目標換咗（例如下一堆雜物、缺料改去斬樹）而又唔喺畫面：鏡頭帶過去（每 1.5 秒最多一次）
+var _tpan_t := 0.0
+var _tpan_sig := ""
+func _target_pan() -> void:
+	_tpan_t -= get_process_delta_time()
+	if hole.size == Vector2.ZERO or _tpan_t > 0.0: return
+	var q = _cur_q()
+	if q == null or str(q.get("go", "")) in ["market", "roster", "gate"] or str(q.get("t", "")) in ["stage", "guard", "sell"]: return   # 呢啲有自己嘅鏡頭／前往
+	var scr = Rect2(Vector2.ZERO, size).grow(-24)
+	scr.position.y += float(main.TOP_H) + 40.0; scr.size.y -= float(main.TOP_H) + 40.0 + float(main.NAV_H)
+	if scr.encloses(hole): _tpan_sig = ""; return
+	var sig = key + "|" + str(Vector2i(hole.get_center() / 40.0))
+	if sig == _tpan_sig: return
+	_tpan_sig = sig; _tpan_t = 1.5
+	if main.has_method("_quest_go"): main._quest_go(); hole = target_rect()
 # [qa54] 守夜：孤魂喺畫面外 → 鏡頭自動移過去（每 1.2 秒最多一次），手指先出到
 var _pan_t := 0.0
 func _guard_pan(q) -> void:
