@@ -131,7 +131,7 @@ static func draw_over(c: CanvasItem, ctx: Ctx, nv, vr: Rect2, t: float) -> void:
 			ctx.font = "900 %dpx %s" % [px, Art.SERIF]
 			var w = ctx.measureText(s).width + px * 1.1; var h = px * 1.55
 			p.x = clampf(p.x, vin.position.x + w / 2 + 6, maxf(vin.position.x + w / 2 + 6, vin.end.x - w / 2 - 6))   # 名牌唔好畀畫面邊裁走
-			if not ZV._gate(ctx, Rect2(p.x - w / 2, p.y - h / 2, w, h), s): continue   # [p60] 疊字／出邊：今格唔畫
+			if not ZV.txt_gate(ctx, Rect2(p.x - w / 2, p.y - h / 2, w, h), s): continue   # [p60] 疊字／出邊：今格唔畫
 			Art.rr(ctx, p.x - w / 2, p.y - h / 2, w, h, px * 0.35, "rgba(30,20,24,.78)" if op else "rgba(10,6,12,.6)", "rgba(255,230,190,.45)", maxf(1.2, px * 0.08))
 			var g0 = ZV.gate_on; ZV.gate_on = false
 			ZV._txt(ctx, s, p.x, p.y + 1, px, "#f6e2b0" if op else "#a89a90")

@@ -25,7 +25,7 @@ static func _name(nv, z: Dictionary) -> String:
 # [p60] 地圖字統一避位：每句字／每塊牌畫之前驗——出畫面邊（切半截）、疊頂底欄／任務條／說明框、疊今格已經畫咗嘅地圖字 → 今格唔畫（延後）
 static var gate_on := true
 static var held: Array = []   # 測試：今格延後咗嘅字
-static func _gate(ctx: Ctx, r: Rect2, s: String) -> bool:
+static func txt_gate(ctx: Ctx, r: Rect2, s: String) -> bool:
 	if not gate_on or not (ctx.ci is CanvasItem): return true
 	var TXA = load("res://ui/text_avoid.gd")
 	var sr: Rect2 = (ctx.ci as CanvasItem).get_global_transform_with_canvas() * ctx.T * r
@@ -42,14 +42,14 @@ static func _txt(ctx: Ctx, s: String, x: float, y: float, px: int, col := "#f6e2
 	ctx.font = "900 %dpx %s" % [px, Art.SERIF]; ctx.textAlign = "center"; ctx.textBaseline = "middle"
 	if gate_on:
 		var tw = ctx.measureText(s).width
-		if not _gate(ctx, Rect2(x - tw / 2 - 2, y - px * 0.62, tw + 4, px * 1.24), s): return
+		if not txt_gate(ctx, Rect2(x - tw / 2 - 2, y - px * 0.62, tw + 4, px * 1.24), s): return
 	ctx.lineWidth = maxf(3.0, px * 0.22); ctx.strokeStyle = outline; ctx.lineJoin = "round"; ctx.strokeText(s, x, y)
 	ctx.fillStyle = col; ctx.fillText(s, x, y)
 static var plates: Array = []   # 今格畫咗嘅牌（測試：每區名牌只畫一個）
 static func _plate(ctx: Ctx, s: String, x: float, y: float, px: int, bg: String, fg := "#fff4e2") -> Rect2:
 	ctx.font = "900 %dpx %s" % [px, Art.SERIF]
 	var w = ctx.measureText(s).width + px * 1.1; var h = px * 1.55
-	if not _gate(ctx, Rect2(x - w / 2, y - h / 2, w, h), s): return Rect2()
+	if not txt_gate(ctx, Rect2(x - w / 2, y - h / 2, w, h), s): return Rect2()
 	plates.append(s)
 	Art.rr(ctx, x - w / 2, y - h / 2, w, h, px * 0.35, bg, "rgba(255,230,190,.55)", maxf(1.2, px * 0.08))
 	var g0 = gate_on; gate_on = false
@@ -896,7 +896,7 @@ static func _hint_box(ctx: Ctx, s: String, cx: float, y: float, px: int) -> void
 	for l in ls: w = maxf(w, ctx.measureText(l).width)
 	var lh = px * 1.3
 	var h = lh * ls.size() + px * 0.6
-	if not _gate(ctx, Rect2(cx - w / 2 - px * 0.6, y, w + px * 1.2, h), s): return   # [p60] 成個提示框一齊驗
+	if not txt_gate(ctx, Rect2(cx - w / 2 - px * 0.6, y, w + px * 1.2, h), s): return   # [p60] 成個提示框一齊驗
 	Art.rr(ctx, cx - w / 2 - px * 0.6, y, w + px * 1.2, h, px * 0.3, "rgba(14,8,12,.88)", "rgba(255,210,140,.45)", 1.2)
 	var g0 = gate_on; gate_on = false
 	for k in ls.size(): _txt(ctx, ls[k], cx, y + px * 0.3 + lh * (k + 0.5), px, "#ffe2a8")
