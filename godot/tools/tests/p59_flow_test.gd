@@ -52,7 +52,7 @@ func _shot(t, name: String) -> void:
 # 驗呢一刻嘅指示（回 true ＝ 教程有顯示）
 func _verify(t, m, q, tag: String, want_tut := true) -> bool:
 	var tu = _tut(m)
-	for i in 60:
+	for i in 150:   # [p60] 長劇情（例如包子鋪開張後）要多啲時間睇完
 		if tu != null and tu.visible: break
 		if tu != null and (tu.why == "story" or tu.why == "modal" or tu.why.begins_with("layer") or tu.why == "popupq" or tu.why == "sheet"): await _unblock(t, m)   # 劇情／彈窗讓位：好似玩家咁睇完／閂咗先
 		await _w(t, 0.1)

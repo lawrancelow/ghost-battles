@@ -25,8 +25,8 @@ static func _main():
 	var ml = Engine.get_main_loop()
 	return ml.root.get_node_or_null("Main") if ml is SceneTree else null
 
-static func _vis(n) -> bool:
-	return n != null and is_instance_valid(n) and n is Control and n.is_visible_in_tree() and n.modulate.a > 0.05 and n.self_modulate.a > 0.05
+static func _vis(n) -> bool:   # 淡入緊（透明度 0 起）都當佔位：唔好等佢出咗先發現疊住
+	return n != null and is_instance_valid(n) and n is Control and n.is_visible_in_tree()
 
 # 畫面上嘅 HUD／提示佔位（每格算一次）
 static var _btns: Array = []
