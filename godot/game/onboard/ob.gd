@@ -298,6 +298,14 @@ static func tip_of(q) -> String:
 	if not (q is Dictionary): return ""
 	var rt = RB().tip(q)   # 荒村步驟（清雜物／修復／缺料／後段起鋪要先清）
 	if rt != "": return rt
+	var ND = load("res://game/onboard/need.gd")
+	var nl = ND.quest_lack(q)   # [p59] 缺料：說明同任務條紅字、手指（指上游建築）講同一樣嘢
+	if not nl.is_empty():
+		var BLD = J.G.get("BUILDINGS"); var up = str(nl.up)
+		var where = str(BLD[up].get("name", up)) if BLD is Dictionary and BLD.has(up) else up
+		var sh = 0
+		for x in ND.lack(ND.quest_cost(q)): if str(x.k) == str(nl.k): sh = int(x.short)
+		return T("仲差%s %d\n先去金框嘅%s攞", "還差%s %d\n先去金框的%s取得") % [ND.rname(str(nl.k)), sh, where]
 	var t = str(q.get("t", "")); var k = _key(q)
 	for kk in [k, t + ":" + str(q.get("b", "")), t]:
 		if TIPS.has(kk): return T(TIPS[kk][0], TIPS[kk][1])

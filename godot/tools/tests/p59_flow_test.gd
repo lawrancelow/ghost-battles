@@ -52,8 +52,9 @@ func _shot(t, name: String) -> void:
 # 驗呢一刻嘅指示（回 true ＝ 教程有顯示）
 func _verify(t, m, q, tag: String, want_tut := true) -> bool:
 	var tu = _tut(m)
-	for i in 40:
+	for i in 60:
 		if tu != null and tu.visible: break
+		if tu != null and (tu.why == "story" or tu.why == "modal" or tu.why.begins_with("layer") or tu.why == "popupq" or tu.why == "sheet"): await _unblock(t, m)   # 劇情／彈窗讓位：好似玩家咁睇完／閂咗先
 		await _w(t, 0.1)
 	await _w(t, 0.25)
 	var vis = tu != null and tu.visible
@@ -72,6 +73,9 @@ func _verify(t, m, q, tag: String, want_tut := true) -> bool:
 	_chk("%s：教程出緊 → 村子箭頭收埋（得一個指示）" % tag, vil._tut_on(), "")
 	var txt: String = tu.tip_lbl.text
 	_chk("%s：說明唔係空" % tag, txt.strip_edges() != "", txt)
+	var bt = _bar_text(m)
+	if bt.contains("缺") and tu.tip_lbl.text.find("前往") < 0:
+		_chk("%s：任務條講缺料 → 說明都講缺料（唔會一個講清雜物一個講缺料）" % tag, txt.contains("差"), "%s／%s" % [bt, txt])
 	if str(q.get("t", "")).begins_with("rb_"):
 		_chk("%s：說明講明係邊棟（%s）" % [tag, RB.bname(str(q.b))], txt.contains(RB.bname(str(q.b))), txt)
 	# 字唔出框：每行字闊 ≤ 說明字框闊

@@ -98,6 +98,7 @@ static func quest_cost(q) -> Dictionary:
 	return c2 if c2 is Dictionary else {}
 
 static func quest_lack(q) -> Dictionary:
+	if not load("res://game/rebuild/rb.gd").target(q).is_empty(): return {}   # [p59] 荒村：要先清雜物（唔使料）；清完先講缺料，免得任務條同手指講兩樣嘢
 	var c = quest_cost(q)
 	if c.is_empty(): return {}
 	var ls = lack(c)
