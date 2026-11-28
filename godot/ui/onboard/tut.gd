@@ -218,7 +218,13 @@ func _toast_avoid() -> void:
 		return
 	var w = size.x - 24.0
 	var hgt = maxf(10.0, ts.get_combined_minimum_size().y)
-	var yb = size.y - 86.0 - hgt
+	var bot = size.y - 86.0
+	for nm in ["CtlSortie", "CtlAct"]:   # [p59] 同 main.toast_avoid 一樣：唔壓出擊／行動掣
+		var bn = main.find_child(nm, true, false)
+		if bn is Control and bn.is_visible_in_tree():
+			var br = bn.get_global_rect()
+			if br.size.y > 0 and br.end.y > size.y * 0.5: bot = minf(bot, br.position.y - 8.0)
+	var yb = bot - hgt
 	var yt = maxf(float(main.TOP_H) + 52.0, tip_rect.end.y + 8.0) if tip_rect.position.y < size.y * 0.5 else float(main.TOP_H) + 52.0
 	var rb = Rect2(12, yb, w, hgt); var rt = Rect2(12, yt, w, hgt)
 	var hz = hole.grow(4)

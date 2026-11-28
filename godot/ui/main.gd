@@ -715,6 +715,8 @@ func _quest_lack_line(q) -> String:
 # [p56b] 提示框自動避開主要掣（出擊／行動掣）：見到就升上佢哋上面
 func toast_avoid() -> void:
 	if toasts == null: return
+	var tu = get_node_or_null("OnboardTut")   # [p59] 教程避讓接管咗提示位置（錨點改咗頂部）：唔好再用底部偏移蓋返，否則提示會跳去畫面頂、疊住教程目標
+	if tu != null and bool(tu.get("_toast_moved")): return
 	var vh = get_viewport_rect().size.y
 	var bottom = vh - 86.0
 	for nm in ["CtlSortie", "CtlAct"]:
