@@ -266,6 +266,7 @@ func toast_avoid(t) -> void:
 	if m == null or m.get("toasts") == null: _chk("有提示層", false); return
 	var sb = m.find_child("CtlSortie", true, false)
 	if sb == null: _chk("有出擊掣", false); return
+	if m.get("title_ov") != null and m.has_method("_hide_title"): m._hide_title(); await t.get_tree().create_timer(0.6).timeout   # [p59] 前提：標題畫面收埋（標題畫面期間出擊掣本來就唔出）
 	var ov = sb.visible
 	for vis in [true, false]:
 		sb.visible = vis

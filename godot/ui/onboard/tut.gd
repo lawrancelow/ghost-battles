@@ -247,6 +247,8 @@ func _place_tip() -> void:
 	var ts = tip.get_combined_minimum_size()
 	var w = minf(size.x - 24, maxf(ts.x, 260.0)); var h = ts.y
 	var top_y = float(main.TOP_H) + 52.0
+	var qbar = main.get("quest_bar")   # [p59] 任務條有缺料紅字會變高：說明框放喺佢實際底邊下面
+	if qbar != null and is_instance_valid(qbar) and qbar.is_visible_in_tree(): top_y = maxf(top_y, qbar.get_global_rect().end.y + 6.0)
 	var bot_y = size.y - float(main.NAV_H) - h - 10.0
 	var above = Rect2(12, maxf(top_y, hole.position.y - h - 70), w, h)   # 洞上面（手指喺洞頂，要讓多啲位）
 	var below = Rect2(12, minf(bot_y, hole.end.y + 16), w, h)
