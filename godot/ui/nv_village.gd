@@ -638,6 +638,7 @@ const _JFLY := {"槐木": "wood", "糯米": "rice", "棺材板": "planks", "壽�
 func _jfly(c: CanvasItem, txt: String, wp: Vector2) -> void:
 	var JU = load("res://ui/juice.gd")
 	if not JU.on(): return
+	if _tut_on(): return   # [p60] 教程說明框出緊：圖示唔好飛過說明框（遮住說明字）；「+N 資源」浮字已經講咗
 	var m = get_tree().root.get_node_or_null("Main") if is_inside_tree() else null
 	if m == null or not ("res_lbl" in m): return
 	for nm in _JFLY:
