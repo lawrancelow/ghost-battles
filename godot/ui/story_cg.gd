@@ -203,8 +203,10 @@ func show_spec(spec) -> void:
 		sh.add_theme_stylebox_override("panel", ss)
 		sh.size = Vector2(ww * 0.62, ww * 0.12); sh.position = Vector2(tr.position.x + ww * 0.19, tr.position.y + hh - ww * 0.07)
 		layer.add_child(sh); layer.add_child(tr)
+	var _has_plaque = plaque_data().get(k) is Array and not (d.get("plaque") is bool and not d.get("plaque"))
 	for t in d.get("txt", []):
 		if not (t is Dictionary): continue
+		if _has_plaque: continue   # [p59] 有牌匾／便條疊字嘅插圖：舊式 txt 疊字一律唔畫，免得疊出兩層字
 		var lb = Label.new(); lb.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		var tx = str(DB.L(str(t.get("t", ""))))
 		lb.text = tx
