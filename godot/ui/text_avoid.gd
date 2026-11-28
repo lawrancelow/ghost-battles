@@ -48,7 +48,7 @@ static func hud() -> Array:   # 每次即時計（唔好快取：教程說明框
 	var tu = m.get_node_or_null("OnboardTut")
 	if tu != null and tu.visible and bool(tu.get("shown")):
 		var tr: Rect2 = tu.get("tip_rect")
-		if tr.has_area(): _hc.append(tr)
+		if tr.has_area(): _hc.append(Rect2(tr.position, tr.size + Vector2(0, 26)))   # 說明框換步可能變兩行（高一行）：預留
 	if f - _hf > 30 or _hf < 0:   # 掣嘅節點每 30 格搵一次
 		_hf = f; _btns = []
 		for nm in ["CtlSortie", "CtlAct"]:
