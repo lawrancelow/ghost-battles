@@ -267,7 +267,29 @@ func _place_tip() -> void:
 	var cl = func(r: Rect2) -> bool:
 		for a in avoid: if r.intersects(a): return false
 		return true
+	# [p60] 說明框唔遮村子名牌／木牌／區域字：先搵唔遮字嘅位（由頂向下每 24px 試），上一格個位仲得就唔郁（唔會跟鏡頭跳）
+	var TXA = load("res://ui/text_avoid.gd")
+	var words: Array = TXA.rects("label") + TXA.rects("zone")
+	var clw = func(r: Rect2) -> bool:
+		for a in words:
+			var ar: Rect2 = a
+			if Rect2(Vector2.ZERO, size).encloses(ar) and r.intersects(ar.grow(2)): return false
+		return true
+	var ok_r = func(r: Rect2) -> bool: return not r.intersects(hole.grow(6)) and r.position.y >= top_y - 0.5 and r.end.y <= bot_y + h + 0.5 and cl.call(r) and clw.call(r)
 	var found = false
+	if _last_tip.has_area() and absf(_last_tip.size.x - w) < 1.0 and absf(_last_tip.size.y - h) < 1.0 and ok_r.call(_last_tip): pick = _last_tip; found = true
+	if not found:
+		var yy = top_y
+		while yy <= bot_y + 0.5 and not found:
+			for xx in [clampf(hole.get_center().x - w / 2, 12, size.x - w - 12), 12.0, size.x - w - 12]:
+				var r = Rect2(xx, yy, w, h)
+				if ok_r.call(r): pick = r; found = true; break
+			yy += 24.0
+	if found:
+		tip.position = pick.position; tip.size = Vector2(w, h); _last_tip = pick
+		tip_rect = Rect2(tip.position, tip.size.max(tip.get_combined_minimum_size()))
+		if _nudge_t > 0.0: tip.position.x = clampf(pick.position.x + sin(_nudge_t * 50.0) * 6.0 * (_nudge_t / 0.5), 4, size.x - w - 4)
+		return
 	for r in cand:
 		if not r.intersects(hole.grow(6)) and r.position.y >= 0 and r.end.y <= size.y and cl.call(r): pick = r; found = true; break
 	if not found:
@@ -279,11 +301,12 @@ func _place_tip() -> void:
 	if _nudge_t > 0.0:
 		var nx = sin(_nudge_t * 50.0) * 6.0 * (_nudge_t / 0.5)
 		pick.position.x = clampf(pick.position.x + nx, 4, size.x - w - 4)
-	tip.position = pick.position; tip.size = Vector2(w, h)
+	tip.position = pick.position; tip.size = Vector2(w, h); _last_tip = Rect2()
 	tip_rect = Rect2(tip.position, tip.size.max(tip.get_combined_minimum_size()))
 
 # [p60] 撳錯位：唔喺世界另外飄字，提示框左右震兩下＋金邊閃（同一時間只有一個主要指示）
 var _nudge_t := 0.0
+var _last_tip := Rect2()
 static var nudges := 0   # 測試
 func nudge() -> void:
 	_nudge_t = 0.5; nudges += 1
