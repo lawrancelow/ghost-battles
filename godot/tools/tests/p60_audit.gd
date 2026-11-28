@@ -25,6 +25,7 @@ var on := false
 var scene := "village"
 var tag_fn := Callable()
 var _mk_prev := {}
+var _mkb_prev := {}
 var mk_blip := 0   # 市集一格遲（頂部牌啱啱變）：記數，唔當錯
 
 func start(t: SceneTree, tg := "") -> void:
@@ -97,9 +98,14 @@ func sample() -> void:
 			if _mk_prev.has(kx): _add("M 市集版面（mk_layout_chk）", str(x))
 			else: mk_blip += 1
 		_mk_prev = cur
-		for a in mk:
+		var cur2 = {}
+		for a in mk:   # 市集世界字同地圖字互相用上一格位避讓：同 M 一樣，連續兩次抽樣都疊先算
 			for b in dyn + lab:
-				if (a[0] as Rect2).intersection(b[0]).get_area() > 4.0: _add("B 浮字／區域字互疊", "市集「%s」×%s「%s」" % [a[1], b[2], b[1]])
+				if (a[0] as Rect2).intersection(b[0]).get_area() > 4.0:
+					var kk = "%s|%s" % [a[1], b[1]]; cur2[kk] = true
+					if _mkb_prev.has(kk): _add("B 浮字／區域字互疊", "市集「%s」×%s「%s」" % [a[1], b[2], b[1]])
+					else: mk_blip += 1
+		_mkb_prev = cur2
 	if modal == null:   # 彈出卡蓋住世界：世界字唔計
 		for i in dyn.size():
 			var a = dyn[i]; var ra: Rect2 = a[0]
