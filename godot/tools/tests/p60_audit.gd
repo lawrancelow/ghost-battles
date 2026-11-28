@@ -24,6 +24,8 @@ var crowd := {}    # 場景 -> [最多字數, 圖]
 var on := false
 var scene := "village"
 var tag_fn := Callable()
+var _mk_prev := {}
+var mk_blip := 0   # 市集一格遲（頂部牌啱啱變）：記數，唔當錯
 
 func start(t: SceneTree, tg := "") -> void:
 	tree = t; tag = tg; on = true
@@ -84,7 +86,12 @@ func sample() -> void:
 		sc0.mk_log = true
 		for it in sc0.mk_txt_log:
 			if str(it[0]).strip_edges() != "" and scr.intersects(it[1]): mk.append([it[1], str(it[0]), "mk"])
-		for x in MKLC.bad(sc0): _add("M 市集版面（mk_layout_chk）", str(x))
+		var cur = {}
+		for x in MKLC.bad(sc0):   # 市集世界字係「上一格頂部牌位」避讓：頂部牌啱啱出／搬嗰 1 格會遲一格。連續兩次抽樣都仲疊先算（≥4 格＝睇得到）
+			var kx = str(x).get_slice("[", 0); cur[kx] = true
+			if _mk_prev.has(kx): _add("M 市集版面（mk_layout_chk）", str(x))
+			else: mk_blip += 1
+		_mk_prev = cur
 		for a in mk:
 			for b in dyn + lab:
 				if (a[0] as Rect2).intersection(b[0]).get_area() > 4.0: _add("B 浮字／區域字互疊", "市集「%s」×%s「%s」" % [a[1], b[2], b[1]])
@@ -163,6 +170,7 @@ func report(chk: Callable, pfx := "") -> void:
 		var b = bad.get(rule, [0, [], {}])
 		chk.call("%s版面 %s（抽樣 %d 格）" % [pfx, rule, frames], int(b[0]) == 0, "%d 次 %s 步驟:%s" % [int(b[0]), str(b[1]), str(b[2]).left(300)])
 	chk.call("%s版面：有抽樣到" % pfx, frames > 0, frames)
+	if mk_blip > 0: print("[p60audit] %s 市集頂部牌變位嗰格遲一格：%d 次（下一格已避開）" % [pfx, mk_blip])
 
 func save_crowd(dir: String, pfx: String) -> Array:
 	DirAccess.make_dir_recursive_absolute(dir)
