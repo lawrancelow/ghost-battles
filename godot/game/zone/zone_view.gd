@@ -57,7 +57,9 @@ static func _plate_fit(ctx: Ctx, s: String, x: float, y: float, px: int, bg: Str
 			var g0 = gate_on; gate_on = false
 			var r = _plate(ctx, s, x, y + dy, px, bg, fg)
 			gate_on = g0
-			if ctx.ci is CanvasItem: load("res://ui/text_avoid.gd").rec("zone", (ctx.ci as CanvasItem).get_global_transform_with_canvas() * ctx.T * r, s)
+			if ctx.ci is CanvasItem:
+				var TXA = load("res://ui/text_avoid.gd"); var sr: Rect2 = (ctx.ci as CanvasItem).get_global_transform_with_canvas() * ctx.T * r
+				if TXA.screen().intersects(sr): TXA.rec("zone", sr, s)   # 成塊喺畫面外：唔記
 			if held.size() > 0 and held[held.size() - 1] == s: held.pop_back()
 			return r
 	last_drawn = false; _held(s, false)

@@ -62,10 +62,13 @@ func world_texts() -> Array:
 	var vil = m.get("village")
 	var vil_on = vil != null and vil.is_visible_in_tree()
 	if not vil_on: return o
-	for k in ["float", "zone", "camp", "label"]:
-		for e in TA.log.get(k, []):
-			if k == "label" and (e[0] as Rect2).size.y < 8.0: continue   # 縮到好細嘅名牌：睇唔清，唔當字
-			o.append([e[0], str(e[1]), k])
+	for k in ["float", "zone", "camp"]:
+		for e in TA.log.get(k, []): o.append([e[0], str(e[1]), k])
+	var lb = TA.village_labels()   # 名牌：用當前鏡頭即時計（同遊戲避位用嘅一樣）
+	var ls = TA.village_labels_screen()
+	for i in mini(lb.size(), ls.size()):
+		if (ls[i] as Rect2).size.y < 8.0: continue   # 縮到好細嘅名牌：睇唔清，唔當字
+		o.append([ls[i], str(lb[i][1]), "label"])
 	return o
 
 func sample() -> void:
