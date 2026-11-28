@@ -606,6 +606,7 @@ func _draw_floats(c: CanvasItem, fb: Font) -> void:
 	for q in TA.rects("zone"): obst.append(q)
 	var b = V.get("bubble")
 	if b is Dictionary and _bub_r.has_area(): obst.append(xf * _bub_r)
+	if _ptr_r.has_area(): obst.append(xf * _ptr_r)
 	var bounds: Rect2 = TA.screen().grow(-4.0)
 	for f in V.get("floats", []):
 		var ft = J.num(f.t); var life = maxf(0.1, J.num(f.life)); var a = maxf(0, 1 - ft / life); var txt = J.str(f.text)
@@ -622,7 +623,7 @@ func _draw_floats(c: CanvasItem, fb: Font) -> void:
 		f["wait"] = false
 		obst.append(Rect2(ssr.position + off, ssr.size))
 		var p = Vector2(x0 + J.num(f.ox), y0 + J.num(f.oy) - FLOAT_RISE * ft / life)
-		if not f.has("jfly"): f["jfly"] = true; _jfly(c, txt, p + Vector2(sw / 2, 0))   # [juice] 收成：圖示飛向頂欄
+		if not f.has("jfly"): f["jfly"] = true; _jfly(c, txt, Vector2(J.num(f.x), y0 + 26.0))   # [juice] 收成：圖示由雜物／田嗰度飛向頂欄（唔好由字中間出，遮住字）
 		TA.rec("float", xf * Rect2(p.x - 2, p.y - FLOAT_PX, sw + 4, FLOAT_PX + 5), txt)
 		if _ABL.active: _ABL.avoid_ci(c, Transform2D.IDENTITY, Rect2(p.x - 3, p.y - 15, sw + 6, 20), true)   # [abui] 村子浮字（收成等）唔畀戰鬥字蓋住
 		c.draw_string_outline(fb, p, txt, HORIZONTAL_ALIGNMENT_LEFT, -1, FLOAT_PX, 4, Color(10 / 255.0, 6 / 255.0, 20 / 255.0, 0.9 * a))
@@ -670,7 +671,9 @@ func _bubble(c: CanvasItem, fnt: Font, text: String, bt: float, vx: float, vy: f
 	c.draw_polyline(PackedVector2Array([Vector2(vx - 5, by + h), Vector2(vx, by + h + 7), Vector2(vx + 5, by + h)]), line, 1.2, true)
 	for i in lines.size(): c.draw_string(fnt, Vector2(bx + 8, by + 6 + i * 17 + fs), lines[i], HORIZONTAL_ALIGNMENT_LEFT, -1, int(fs), Color("#2b1d12", a))
 
+var _ptr_r := Rect2()
 func _pointer(c: CanvasItem) -> void:
+	_ptr_r = Rect2()
 	var UI = J.G.get("UI")
 	if UI == null or J.str(UI.get("tab")) != "village": return
 	if _tut_on(): return   # [p59] 教程手指／金框出緊：唔再多畫一個箭頭（同一時間只得一個指示）
@@ -688,6 +691,7 @@ func _pointer(c: CanvasItem) -> void:
 		var vr = view_rect()
 		if x < vr.position.x + 16: x = vr.position.x + 18; rot = PI / 2
 		elif x > vr.end.x - 16: x = vr.end.x - 18; rot = -PI / 2
+	_ptr_r = Rect2(x - 16, ty - 15 - 5, 32, 32 + 10)   # [p60] 浮字避開箭頭（連上下郁動範圍）
 	c.draw_set_transform(Vector2(x, ty), rot, Vector2.ONE)
 	var pts = PackedVector2Array([Vector2(-9, -14), Vector2(9, -14), Vector2(9, -2), Vector2(15, -2), Vector2(0, 12), Vector2(-15, -2), Vector2(-9, -2)])
 	c.draw_colored_polygon(pts, Color("#ffd84a"))
