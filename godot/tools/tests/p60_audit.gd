@@ -13,6 +13,7 @@
 extends RefCounted
 
 const TA = preload("res://ui/text_avoid.gd")
+const MKLC = preload("res://tools/tests/mk_layout_chk.gd")
 var tree: SceneTree
 var tag := ""
 var every := 3
@@ -77,6 +78,16 @@ func sample() -> void:
 	for e in ws:
 		if e[2] == "label": lab.append(e)
 		else: dyn.append(e)
+	var sc0 = m.get("mv_view")   # 市集（合一地圖頂段）：用市集自己嘅版面總檢＋同村子世界字互相唔疊
+	var mk = []
+	if modal == null and sc0 != null and is_instance_valid(sc0) and sc0.is_visible_in_tree() and "mk_log" in sc0:
+		sc0.mk_log = true
+		for it in sc0.mk_txt_log:
+			if str(it[0]).strip_edges() != "" and scr.intersects(it[1]): mk.append([it[1], str(it[0]), "mk"])
+		for x in MKLC.bad(sc0): _add("M 市集版面（mk_layout_chk）", str(x))
+		for a in mk:
+			for b in dyn + lab:
+				if (a[0] as Rect2).intersection(b[0]).get_area() > 4.0: _add("B 浮字／區域字互疊", "市集「%s」×%s「%s」" % [a[1], b[2], b[1]])
 	if modal == null:   # 彈出卡蓋住世界：世界字唔計
 		for i in dyn.size():
 			var a = dyn[i]; var ra: Rect2 = a[0]
@@ -96,7 +107,7 @@ func sample() -> void:
 	else:
 		_card(modal, scr)
 	var sc = scene + ("_card" if modal != null else "")
-	var n = dyn.size() + lab.size() + (20 if modal != null else 0)
+	var n = dyn.size() + lab.size() + mk.size() + (20 if modal != null else 0)
 	if not crowd.has(sc) or n > int(crowd[sc][0]): crowd[sc] = [n, m.get_viewport().get_texture().get_image(), tag]
 
 func _modal(m):
@@ -148,7 +159,7 @@ func _txt(c) -> String:
 
 func report(chk: Callable, pfx := "") -> void:
 	print("[p60audit] %s 抽樣 %d 格" % [pfx, frames])
-	for rule in ["A 字出畫面／切邊", "B 浮字／區域字互疊", "C 字疊名牌／木牌", "D 字疊 HUD／提示框", "E 名牌互疊", "F 說明框遮名牌", "G 彈出卡出畫面", "G 卡內字出框", "G 卡內字出卡", "G 卡內字互疊"]:
+	for rule in ["A 字出畫面／切邊", "B 浮字／區域字互疊", "C 字疊名牌／木牌", "D 字疊 HUD／提示框", "E 名牌互疊", "F 說明框遮名牌", "G 彈出卡出畫面", "G 卡內字出框", "G 卡內字出卡", "G 卡內字互疊", "M 市集版面（mk_layout_chk）"]:
 		var b = bad.get(rule, [0, [], {}])
 		chk.call("%s版面 %s（抽樣 %d 格）" % [pfx, rule, frames], int(b[0]) == 0, "%d 次 %s 步驟:%s" % [int(b[0]), str(b[1]), str(b[2]).left(300)])
 	chk.call("%s版面：有抽樣到" % pfx, frames > 0, frames)
