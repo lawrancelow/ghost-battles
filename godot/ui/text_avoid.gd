@@ -56,11 +56,12 @@ static func hud() -> Array:   # 每次即時計（唔好快取：教程說明框
 			if b0 != null: _btns.append(b0)
 	for b in _btns:
 		if _vis(b): _hc.append((b as Control).get_global_rect())
-	var MKUI = load("res://game/market/mk_fun_ui.gd")
-	for q in MKUI.hud_rects: _hc.append(q)
-	var MKOU = load("res://game/market/mk_ops_ui.gd")
-	if float(MKOU.hud_bot) > 0.0: _hc.append(Rect2(0, 0, vs.x, float(MKOU.hud_bot)))
-	for q in load("res://game/zone/zone_view.gd").cov: _hc.append(q)
+	if mk_hud_on():   # 市集頂部牌：真係有畫先計（淡出咗嘅舊位唔計）
+		var MKUI = load("res://game/market/mk_fun_ui.gd")
+		for q in MKUI.hud_rects: _hc.append(q)
+		var MKOU = load("res://game/market/mk_ops_ui.gd")
+		if float(MKOU.hud_bot) > 0.0: _hc.append(Rect2(0, 0, vs.x, float(MKOU.hud_bot)))
+		for q in load("res://game/zone/zone_view.gd").cov: _hc.append(q)
 	return _hc
 
 # 村子名牌／木牌嘅畫面矩形（即時計，跟當前鏡頭）
@@ -71,6 +72,29 @@ static func village_labels_screen() -> Array:
 	var xf: Transform2D = (vil.top_ui as CanvasItem).get_global_transform_with_canvas()
 	var o = []
 	for e in village_labels(): o.append(xf * (e[0] as Rect2))
+	return o
+
+static func mk_hud_on() -> bool:
+	var m = _main()
+	var sc = m.get("mv_view") if m != null else null
+	if sc == null or not is_instance_valid(sc) or not sc.is_visible_in_tree(): return false
+	if not load("res://game/market/mk_data.gd").active(): return false
+	return not bool(sc.get("embed")) or float(sc.get("hud_k")) > 0.01
+
+# 市集世界字（上一格）畫面位：地圖字讓佢
+static func mk_words() -> Array:
+	var m = _main()
+	var sc = m.get("mv_view") if m != null else null
+	if sc == null or not is_instance_valid(sc) or not sc.is_visible_in_tree(): return []
+	var o = []
+	for q in sc.get("_mk_tw") if sc.get("_mk_tw") is Array else []: o.append((q as Rect2).grow(6.0))
+	return o
+
+# 睇得清嘅村子名牌（畫面高 ≥ 8px；縮到好細嘅名牌唔算字）
+static func village_labels_readable() -> Array:
+	var o = []
+	for r in village_labels_screen():
+		if (r as Rect2).size.y >= 8.0: o.append(r)
 	return o
 
 static func screen() -> Rect2:

@@ -425,7 +425,7 @@ static func draw_over(c: CanvasItem, nv, ctx: Ctx, vr: Rect2, t: float) -> void:
 		var npx = ZV._name_px(nv)
 		var py = ar.position.y - npx * 0.6
 		if lm == "zhiqian": py = ar.end.y + npx * 0.2   # 紙錢陣：名牌放陣前（上面有鬼魂飄出嚟，唔好遮住名牌）
-		var pr = ZV._plate(ctx, ZV._name(nv, z), ar.get_center().x, py, npx, ZV._rgba(str(z.get("col", "#4a4458")), 0.92))
+		var pr = ZV._plate_fit(ctx, ZV._name(nv, z), ar.get_center().x, py, npx, ZV._rgba(str(z.get("col", "#4a4458")), 0.92))
 		if not op:
 			var lk = maxf(22.0, npx * 1.1)
 			ZV._lock(ctx, ar.get_center().x, zr.get_center().y - lk * 0.2, lk)
@@ -434,7 +434,7 @@ static func draw_over(c: CanvasItem, nv, ctx: Ctx, vr: Rect2, t: float) -> void:
 				ctx.globalAlpha = da
 				ZV._hint_box(ctx, hint(lm), ar.get_center().x, zr.get_center().y + lk * 0.75, maxi(14, int(npx * 0.8)))
 				ctx.globalAlpha = 1.0
-		elif dot(lm) and not mbf and pr.has_area():   # [p60] 名牌延後唔畫：紅點都唔畫
+		elif dot(lm) and not mbf and ZV.last_drawn:   # [p60] 名牌延後唔畫：紅點都唔畫
 			var r = 7.0 + sin(t * 5.0) * 1.2
 			ctx.fillStyle = "#e8303a"; ctx.strokeStyle = "#fff3e0"; ctx.lineWidth = 2
 			ctx.beginPath(); ctx.arc(pr.end.x - 2, pr.position.y + 2, r, 0, TAU); ctx.fill(); ctx.stroke()

@@ -24,20 +24,44 @@ static func _name(nv, z: Dictionary) -> String:
 	return n
 # [p60] 地圖字統一避位：每句字／每塊牌畫之前驗——出畫面邊（切半截）、疊頂底欄／任務條／說明框、疊今格已經畫咗嘅地圖字 → 今格唔畫（延後）
 static var gate_on := true
+static var last_drawn := true   # 啱啱嗰塊牌有冇畫
 static var held: Array = []   # 測試：今格延後咗嘅字
-static func txt_gate(ctx: Ctx, r: Rect2, s: String) -> bool:
+static func txt_gate(ctx: Ctx, r: Rect2, s: String, dry := false) -> bool:
 	if not gate_on or not (ctx.ci is CanvasItem): return true
 	var TXA = load("res://ui/text_avoid.gd")
 	var sr: Rect2 = (ctx.ci as CanvasItem).get_global_transform_with_canvas() * ctx.T * r
 	var scr: Rect2 = TXA.screen()
 	if not scr.intersects(sr): return true   # 成句喺畫面外：照畫（睇唔到），唔記
-	if not scr.grow(-2.0).encloses(sr): held.append(s); TXA.hold("zone"); return false
+	if not scr.grow(-2.0).encloses(sr): _held(s, dry); return false
 	for q in TXA.hud():
-		if sr.intersects(q): held.append(s); TXA.hold("zone"); return false
+		if sr.intersects(q): _held(s, dry); return false
 	for q in TXA.rects("zone"):
-		if sr.intersects((q as Rect2).grow(1.0)): held.append(s); TXA.hold("zone"); return false
-	TXA.rec("zone", sr, s)
+		if sr.intersects((q as Rect2).grow(1.0)): _held(s, dry); return false
+	if _gate_words.is_empty() or _gate_wf != Engine.get_process_frames():
+		_gate_wf = Engine.get_process_frames(); _gate_words = TXA.mk_words() + TXA.village_labels_readable()
+	for q in _gate_words:
+		if sr.intersects(q): _held(s, dry); return false
+	if not dry: TXA.rec("zone", sr, s)
 	return true
+static var _gate_words: Array = []
+static func _held(s: String, dry: bool) -> void:
+	if dry: return
+	held.append(s); load("res://ui/text_avoid.gd").hold("zone")
+static var _gate_wf := -1
+# 名牌：試上下移位（唔得先延後）
+static func _plate_fit(ctx: Ctx, s: String, x: float, y: float, px: int, bg: String, fg := "#fff4e2") -> Rect2:
+	ctx.font = "900 %dpx %s" % [px, Art.SERIF]
+	var w = ctx.measureText(s).width + px * 1.1; var h = px * 1.55
+	for dy in [0.0, h * 1.2, -h * 1.2, h * 2.4, -h * 2.4, h * 3.6]:
+		if txt_gate(ctx, Rect2(x - w / 2, y + dy - h / 2, w, h), s, true):
+			var g0 = gate_on; gate_on = false
+			var r = _plate(ctx, s, x, y + dy, px, bg, fg)
+			gate_on = g0
+			if ctx.ci is CanvasItem: load("res://ui/text_avoid.gd").rec("zone", (ctx.ci as CanvasItem).get_global_transform_with_canvas() * ctx.T * r, s)
+			if held.size() > 0 and held[held.size() - 1] == s: held.pop_back()
+			return r
+	last_drawn = false; _held(s, false)
+	return Rect2(x - w / 2, y - h / 2, w, h)
 static func _txt(ctx: Ctx, s: String, x: float, y: float, px: int, col := "#f6e2b0", outline := "rgba(20,8,8,.95)") -> void:
 	ctx.font = "900 %dpx %s" % [px, Art.SERIF]; ctx.textAlign = "center"; ctx.textBaseline = "middle"
 	if gate_on:
@@ -49,7 +73,9 @@ static var plates: Array = []   # 今格畫咗嘅牌（測試：每區名牌只�
 static func _plate(ctx: Ctx, s: String, x: float, y: float, px: int, bg: String, fg := "#fff4e2") -> Rect2:
 	ctx.font = "900 %dpx %s" % [px, Art.SERIF]
 	var w = ctx.measureText(s).width + px * 1.1; var h = px * 1.55
-	if not txt_gate(ctx, Rect2(x - w / 2, y - h / 2, w, h), s): return Rect2()
+	last_drawn = false
+	if not txt_gate(ctx, Rect2(x - w / 2, y - h / 2, w, h), s): return Rect2(x - w / 2, y - h / 2, w, h)   # 延後唔畫：照回位（撳得）
+	last_drawn = true
 	plates.append(s)
 	Art.rr(ctx, x - w / 2, y - h / 2, w, h, px * 0.35, bg, "rgba(255,230,190,.55)", maxf(1.2, px * 0.08))
 	var g0 = gate_on; gate_on = false
@@ -593,7 +619,7 @@ static func draw_over(c: CanvasItem, nv) -> void:
 			var px = _name_px(nv)
 			var lb = _name(nv, z) + (ZD.L("（起點）", "（起點）") if tp == "village" and _rel(nv) >= 0.6 else "")
 			if tp == "market" and _mk_plate_cut(c, ctx, lb, r.get_center().x, r.position.y + px * 1.3, px): continue   # [market 57]
-			_plate(ctx, lb, r.get_center().x, r.position.y + px * 1.3, px, _rgba(str(z.get("col", "#a8602a")), 0.92))
+			_plate_fit(ctx, lb, r.get_center().x, r.position.y + px * 1.3, px, _rgba(str(z.get("col", "#a8602a")), 0.92))
 	if not mbf: _stage_over(ctx, nv, vr, t)   # [outgate] 主線關卡：敵人企喺大排檔前面等
 	LM.draw_over(c, nv, ctx, vr, t)   # [landmark] 地標：黑霧／名牌／紅點
 	_bryan_banner(ctx, nv, t)   # [kpi]
@@ -745,6 +771,7 @@ static func _fog(c: CanvasItem, ctx: Ctx, nv, z: Dictionary, r: Rect2, t: float,
 	var zw: Rect2 = xf.affine_inverse() * zs
 	var obst: Array = TXA.hud().duplicate()
 	for q in TXA.rects("zone"): obst.append(q)
+	obst.append_array(TXA.mk_words()); obst.append_array(TXA.village_labels_readable())
 	var nm = _name(nv, z)
 	var pw = _tw(ctx, nm, npx) + npx * 1.1; var ph = npx * 1.55
 	var ny = maxf(r.position.y + npx * 1.4, zw.position.y + ph / 2 + 2)
@@ -920,7 +947,7 @@ static func _wild_over(ctx: Ctx, nv, z: Dictionary, r: Rect2, t: float) -> void:
 	var zid = str(z.id)
 	var npx = _name_px(nv); var px = 16; var da = _det(nv)
 	var wh: Array = []; wild_hit[zid] = wh
-	wh.append(_plate(ctx, _name(nv, z), r.get_center().x, r.position.y + npx * 1.3, npx, _rgba(str(z.get("col", "#8a1c24")), 0.92)))
+	wh.append(_plate_fit(ctx, _name(nv, z), r.get_center().x, r.position.y + npx * 1.3, npx, _rgba(str(z.get("col", "#8a1c24")), 0.92)))
 	var bs = ZD.bosses(zid); var parts = []
 	for i in bs.size():
 		parts.append(("①②③④⑤")[i] + ZD.T(bs[i].n) + ("✓" if ZD.boss_done(zid, i) else ""))

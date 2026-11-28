@@ -63,7 +63,9 @@ func world_texts() -> Array:
 	var vil_on = vil != null and vil.is_visible_in_tree()
 	if not vil_on: return o
 	for k in ["float", "zone", "camp", "label"]:
-		for e in TA.log.get(k, []): o.append([e[0], str(e[1]), k])
+		for e in TA.log.get(k, []):
+			if k == "label" and (e[0] as Rect2).size.y < 8.0: continue   # 縮到好細嘅名牌：睇唔清，唔當字
+			o.append([e[0], str(e[1]), k])
 	return o
 
 func sample() -> void:
@@ -82,7 +84,7 @@ func sample() -> void:
 		else: dyn.append(e)
 	var sc0 = m.get("mv_view")   # 市集（合一地圖頂段）：用市集自己嘅版面總檢＋同村子世界字互相唔疊
 	var mk = []
-	if modal == null and sc0 != null and is_instance_valid(sc0) and sc0.is_visible_in_tree() and "mk_log" in sc0:
+	if modal == null and sc0 != null and is_instance_valid(sc0) and sc0.is_visible_in_tree() and "mk_log" in sc0 and TA.mk_hud_on():
 		sc0.mk_log = true
 		for it in sc0.mk_txt_log:
 			if str(it[0]).strip_edges() != "" and scr.intersects(it[1]): mk.append([it[1], str(it[0]), "mk"])
