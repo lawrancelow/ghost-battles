@@ -33,5 +33,10 @@ static func bad(sc) -> Array:
 	for p in MKOU.lay:
 		var sr = _scr(sc, p)
 		for q in cov: if sr.intersects(q): b.append("牌／小卡鑽入頂部牌或生產鏈掣 %s" % str(sr)); break
+	for d in sc._drects:   # 對白框（最後先畫）唔准蓋住佢之前畫嘅世界字
+		var a0: Vector2 = sc.w2s(d.position); var a1: Vector2 = sc.w2s(d.end)
+		var dr = Rect2(a0, a1 - a0).abs()
+		for it in sc.mk_txt_log:
+			if it.size() > 2 and it[2] and str(it[0]).strip_edges() != "" and dr.intersects(it[1]): b.append("字畀對白框蓋住「%s」" % str(it[0]))
 	b.append_array(MKOU.layout_bad(sc))
 	return b

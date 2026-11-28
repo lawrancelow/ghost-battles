@@ -258,6 +258,13 @@ var _mkw := false   # [market 57] 而家喺畫世界（唔係 HUD）
 var _mk_cov: Array = []   # [market 57] 上一格市集頂部牌（潮流榜、通告牌、人手列⋯）嘅畫面範圍：世界字撞到就成句唔畫（唔好畀不透明底板切開半截）
 var mk_log := false   # [market 57] 測試用：記低每句世界字嘅畫面範圍
 var mk_txt_log: Array = []   # [market 57] [字, 畫面 Rect2, 係咪喺名牌之前畫]
+var mk_rings_prev: Array = []   # [market 57]
+func mk_rings() -> Array:   # 今格「做／收」圓掣（世界座標）
+	var o: Array = []
+	for k in _wbtns: if str(k).begins_with("ring:"): o.append(_wbtns[k])
+	return o
+var mk_plw: Array = []   # [market 57] 今格名牌（世界座標；過勞小卡避開）
+var _mk_tw: Array = []   # [market 57] 今格世界字畫面位（對白框避開，唔好蓋住字）
 var _mk_pl: Array = []   # [market 57] 今格名牌畫面範圍
 var _mk_it := false   # [market 57] 而家畫緊名牌下面嗰層（角色／台）
 var _wrects: Array = []   # [polish4] 今格客人要貨氣泡（連脾氣牌）位，對白框避開
@@ -576,7 +583,7 @@ func _draw_stage() -> void:
 	if sim == null or sim.st() == null or sim.L.is_empty(): return
 	var ctx = Ctx.new(stage)
 	var L = sim.L
-	_btns.clear(); _wbtns.clear(); _plates.clear()
+	mk_rings_prev = mk_rings(); _btns.clear(); _wbtns.clear(); _plates.clear()   # [market 57] 留低上一格「做／收」圓掣位（市集牌避開）
 	if embed: sim.plus._btn.clear()   # [polish4] 合一地圖：HUD 收埋嗰陣唔留舊小卡掣
 	var vy0 = cam - top_pad - 10.0; var vy1 = cam - top_pad + H + 10.0     # 鏡頭內（世界 y）
 	mk_txt_log.clear()
@@ -627,7 +634,7 @@ func _draw_stage() -> void:
 			var cc = c
 			items.append([c.pos.y + c.slot * 0.01, func(): _draw_cust(ctx, cc)])
 	_plate_q.clear()
-	_mk_pl.clear()
+	_mk_pl.clear(); mk_plw.clear(); _mk_tw.clear()
 	if fk > 0.04 and not mk_hid:
 		var vis_sids: Array = []
 		for sid in MD.stations(sim.ci()):
@@ -643,7 +650,7 @@ func _draw_stage() -> void:
 				var pr: Rect2 = _plate_rect(ctx, sd, sim.st_pos(sd))
 				pr.position += _plate_off.get(sd, Vector2.ZERO)
 				var a0 = w2s(pr.position); var a1 = w2s(pr.end)
-				_mk_pl.append(Rect2(a0, a1 - a0).abs())
+				_mk_pl.append(Rect2(a0, a1 - a0).abs()); mk_plw.append(pr)
 	if not walking and not mk_hid:
 		for w in sim.workers:
 			if not MK.shown(sim.ci(), str(w.sid)): continue   # [market]
@@ -696,6 +703,10 @@ func _draw_stage() -> void:
 		for kk in _wbtns: if kk.begins_with("st:"): _brects.append(_wbtns[kk])
 	_brects.append_array(sim.plus.avoid_rects(self))
 	if MK.active(): for kk2 in MKUI._wbtn: _brects.append(MKUI._wbtn[kk2])   # [market] 對白框避開加班牌／打卡鐘／餵包子掣
+	if MK.active():
+		for q in _mk_tw:   # [market 57] 對白框唔好蓋住世界字（例如「派鬼守夜」）
+			var w0 = s2w(q.position); var w1 = s2w(q.end)
+			_brects.append(Rect2(w0, w1 - w0).abs().grow(2.0))
 	if MK.active(): for q in MKOU.lay: _brects.append((q as Rect2).grow(4.0))   # [market 57] 對白框避開事件牌、過勞小卡、狀態牌（唔好貼住）
 	_brects.append_array(sim.war.avoid_rects(sim))   # [p55] 對白框避開霸檔牌
 	if zone: _brects.append_array(load("res://game/zone/zone_taunt.gd").world_rects)   # [mapbattle] 閒談對白框避開王嘅叫囂泡泡   # [play] 對白框避開事件名同右上「生產鏈」掣
@@ -722,6 +733,7 @@ func _draw_stage() -> void:
 			for q in MKUI.hud_rects: _mk_cov.append(q)
 			if _cb_pos != null and _cb_sz != Vector2.ZERO: _mk_cov.append(Rect2(_cb_pos, _cb_sz).grow(2.0))   # 「生產鏈」掣（HUD 層）
 			if MKOU.on(self) and float(MKOU.hud_bot) > 0.0: _mk_cov.append(Rect2(-100000.0, -100000.0, 200000.0, 100000.0 + float(MKOU.hud_bot)))
+		if zone: load("res://game/zone/zone_view.gd").cov = ([Rect2(_cb_pos, _cb_sz)] if MK.active() and _cb_pos != null else [])
 		if _ABL.active and embed and hud_k > 0.3: _ABL.avoid_ci(ctx.ci, ctx.T, Rect2(0, top_pad, FW, EHUD_H + 14.0), true)   # [abui] 頂部 HUD（任務、收益、影響力條）唔畀戰鬥字蓋住（HUD 係烘圖，喺度登記）
 	MB.gc(self)   # [perf]
 
@@ -1771,6 +1783,7 @@ func _txt(ctx: Ctx, s: String, x: float, y: float, sz: int, col: Color, align :=
 		var sr0: Rect2 = ctx.T * tr0
 		for q in _mk_cov: if sr0.intersects(q): return
 		if _mk_it: for q in _mk_pl: if sr0.intersects(q): return   # 名牌之後會蓋住呢句字：唔畫
+		if MK.active(): _mk_tw.append(sr0)
 		if mk_log: mk_txt_log.append([s, sr0, _mk_it])
 	if _ABL.active:   # [abui] 村子字（例如「派鬼守夜」）唔畀戰鬥字蓋住；撞到血條／戰鬥字（郁唔到）就嗰格讓路唔畫
 		var tr = Rect2(x - (tw / 2.0 if align == "center" else (tw if align == "right" else 0.0)) - 3.0, y - sz * 0.65, tw + 6.0, sz * 1.3)

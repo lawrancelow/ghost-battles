@@ -35,6 +35,23 @@ static func _plate(ctx: Ctx, s: String, x: float, y: float, px: int, bg: String,
 	_txt(ctx, s, x, y + 1, px, fg)
 	return Rect2(x - w / 2, y - h / 2, w, h)
 
+# [market 57] 市集區名牌：畫面邊或者市集頂部牌（潮流榜、通告、生產鏈掣⋯）會切開半截就成塊唔畫（唔影響村／野外）
+static func _mk_plate_cut(c: CanvasItem, ctx: Ctx, s: String, x: float, y: float, px: int) -> bool:
+	var MKD = load("res://game/market/mk_data.gd")
+	if not MKD.active(): return false
+	ctx.font = "900 %dpx %s" % [px, Art.SERIF]
+	var w = ctx.measureText(s).width + px * 1.1; var h = px * 1.55
+	var xf: Transform2D = c.get_global_transform_with_canvas() * ctx.T
+	var sr: Rect2 = xf * Rect2(x - w / 2, y - h / 2, w, h)
+	var vw = c.get_viewport_rect().size
+	if sr.position.x < 2.0 or sr.end.x > vw.x - 2.0 or sr.position.y < 2.0 or sr.end.y > vw.y - 2.0: return true
+	var MKOU = load("res://game/market/mk_ops_ui.gd"); var MKUI = load("res://game/market/mk_fun_ui.gd")
+	if float(MKOU.hud_bot) > 0.0 and sr.position.y < float(MKOU.hud_bot) + 2.0: return true
+	for q in MKUI.hud_rects: if sr.intersects((q as Rect2).grow(2.0)): return true
+	for q in cov: if sr.intersects((q as Rect2).grow(2.0)): return true
+	return false
+static var cov: Array = []   # [market 57] mv_scene 每格塞入「生產鏈」掣等 HUD 掣嘅畫面位
+
 # ---------------- 開口（門洞、野外門、路） ----------------
 static func openings() -> Array:
 	var o = []
@@ -552,6 +569,7 @@ static func draw_over(c: CanvasItem, nv) -> void:
 		if r.intersects(vr):
 			var px = _name_px(nv)
 			var lb = _name(nv, z) + (ZD.L("（起點）", "（起點）") if tp == "village" and _rel(nv) >= 0.6 else "")
+			if tp == "market" and _mk_plate_cut(c, ctx, lb, r.get_center().x, r.position.y + px * 1.3, px): continue   # [market 57]
 			_plate(ctx, lb, r.get_center().x, r.position.y + px * 1.3, px, _rgba(str(z.get("col", "#a8602a")), 0.92))
 	if not mbf: _stage_over(ctx, nv, vr, t)   # [outgate] 主線關卡：敵人企喺大排檔前面等
 	LM.draw_over(c, nv, ctx, vr, t)   # [landmark] 地標：黑霧／名牌／紅點

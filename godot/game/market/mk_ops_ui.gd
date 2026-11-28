@@ -186,23 +186,38 @@ static func culprit_key(sim, e: Dictionary) -> String:
 	_culprit[id] = k
 	return k
 const GAP := 6.0   # [57] 牌與牌、牌與畫面邊最少隔幾多（唔貼住）
+static func _fits(sc, r: Rect2) -> bool:   # 畫面內、唔鑽入頂部牌、唔壓底部「出擊」掣／底欄
+	if sc.mk_hid_w(r): return false
+	var a: Vector2 = sc.w2s(r.position); var b: Vector2 = sc.w2s(r.end)
+	if a.x < GAP or b.x > float(sc.FW) - GAP: return false
+	if b.y > float(sc.H) - float(sc.bot_pad) - BOT_SAFE: return false
+	return true
+const BOT_SAFE := 112.0   # 底部「出擊」掣＋底欄嘅高度（畫面座標）
 static func _avoid(sc, r: Rect2) -> Rect2:   # [57] 撞到已畫嘅牌／卡／加班牌：向上推（逐次推到啱啱避開），推唔開就記低
 	var obs: Array = lay.duplicate()
+	if "mk_rings_prev" in sc: obs.append_array(sc.mk_rings_prev)   # 「做／收」圓掣
+	if "mk_plw" in sc: obs.append_array(sc.mk_plw)   # 台名牌（最後先畫，會蓋住小卡）
 	if ResourceLoader.exists("res://game/market/mk_fun_ui.gd"):
 		var fu = load("res://game/market/mk_fun_ui.gd")
 		for k in fu._wbtn: obs.append(fu._wbtn[k])
 		for q in fu.grp: obs.append(q)
 	var r0 = r
-	for dn in [false, true]:   # 先向上推；推上去鑽入頂部牌／生產鏈掣就改向下推
-		r = r0
-		var ok = false
-		for _i in 10:
-			var hit = false
-			for q in obs:
-				var g = (q as Rect2).grow(GAP - 0.5)
-				if g.intersects(r): r.position.y = (g.end.y + 0.5 if dn else g.position.y - 0.5 - r.size.y); hit = true
-			if not hit: ok = true; break
-		if ok and (dn or not sc.mk_hid_w(r)): return r
+	var best = null; var best_c = INF
+	for dx in [0.0, -36.0, 36.0, -72.0, 72.0, -110.0, 110.0, -150.0, 150.0]:   # 先打橫移少少再向上／向下推：揀郁得最少、又唔鑽入頂部牌／唔出畫面／唔壓底部掣嘅位
+		for dn in [false, true]:
+			r = Rect2(r0.position + Vector2(dx, 0.0), r0.size)
+			var ok = false
+			for _i in 12:
+				var hit = false
+				for q in obs:
+					var g = (q as Rect2).grow(GAP - 0.5)
+					if g.intersects(r): r.position.y = (g.end.y + 0.5 if dn else g.position.y - 0.5 - r.size.y); hit = true
+				if not hit: ok = true; break
+			if not ok or not _fits(sc, r): continue
+			var c = absf(dx) * 1.6 + absf(r.position.y - r0.position.y) * (1.0 if not dn else 1.3)
+			if c < best_c: best_c = c; best = r
+	if best != null: return best
+	r = r0
 	lay_bad.append(r)
 	return r
 static func _tag(sc, ctx, p: Vector2, txt: String, fill: String, col := Color("#fff6e0"), size := 15, avoid := true) -> Vector2:
@@ -565,4 +580,8 @@ static func layout_bad(sc) -> Array:
 		if ResourceLoader.exists("res://game/market/mk_fun_ui.gd"):
 			var fu = load("res://game/market/mk_fun_ui.gd")
 			for g in fu.grp: if a.intersects(g): bad.append("牌疊加班牌 %s %s" % [str(a), str(g)])
+		if "mk_plw" in sc:
+			for g in sc.mk_plw: if a.intersects(g): bad.append("牌疊台名牌 %s %s" % [str(a), str(g)])
+		if sc.has_method("mk_rings"):
+			for g in sc.mk_rings(): if a.intersects(g): bad.append("牌疊做／收圓掣 %s %s" % [str(a), str(g)])
 	return bad
