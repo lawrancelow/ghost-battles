@@ -75,6 +75,11 @@ func _busy() -> bool:
 	return why != ""
 func _busy_why() -> String:
 	if main == null: return "main"
+	# [hotfix60] 標題畫面／手機劇情／載入中／自檢：教程提示、金框、手指一律唔出（之前喺標題畫面都出咗）
+	for nm in ["title_ov", "phone", "loading", "selftest"]:
+		var ov = main.get(nm)
+		if ov != null and is_instance_valid(ov): return nm
+	if not main.is_visible_in_tree(): return "hidden"
 	var St = J.G.get("Story")
 	if St != null and J.t(J.mc(St, "busy", [])): return "story"
 	if J.t(J.mc(J.G.get("UI"), "modalOpen", [])): return "modal"
@@ -144,8 +149,15 @@ func _wr(vil, wp: Vector2, wsz: Vector2) -> Rect2:
 	var sz = (wsz * z).clamp(Vector2(88, 88), size * 0.7)
 	return Rect2(c - sz / 2, sz)
 
+# [hotfix60] 老闆 11-29：金框＋手指＋說明框嘅新教程停用，換返舊式：只用主線任務條（具體句）＋發光雜物堆＋黃色箭頭
+const OVERLAY := false
 func _process(dt: float) -> void:
 	t += dt
+	if not OVERLAY:
+		why = "overlay_off"
+		if visible: visible = false
+		shown = false
+		return
 	var on = OB.tut_on() and not _busy()
 	if not OB.tut_on(): why = "off"
 	if not on:
