@@ -47,10 +47,23 @@ static func want() -> Array:
 # rts_view._draw_txt 掛鈎：據點木牌（等級、圈、狀態）
 static func draw(v, n: CanvasItem, f: Font, vr: Rect2) -> void:
 	if not ZD.on(): return
+	var TXA = load("res://ui/text_avoid.gd")
+	TXA.reset("camp")
+	var gx: Transform2D = n.get_global_transform_with_canvas()
+	var sk = gx.get_scale().x / maxf(0.0001, float(v._z()))
 	for e in SO.camps():
 		var at: Vector2 = e.pos
 		if not vr.has_point(at): continue
 		var s = SO.state(e)
+		# [p60] 據點木牌：出畫面邊、疊 HUD／地圖字／其他木牌 → 今格唔畫（縮到好細時唔會疊成一堆）
+		var anc: Vector2 = gx * (at + Vector2(0, 40))
+		var sr = Rect2(anc + Vector2(-95, -18) * sk, Vector2(190, 50) * sk)
+		var ok = TXA.screen().grow(-2.0).encloses(sr) or not TXA.screen().intersects(sr)
+		if ok:
+			for q in TXA.hud() + TXA.rects("zone") + TXA.rects("camp"):
+				if sr.intersects(q): ok = false; break
+		if not ok: TXA.hold("camp"); continue
+		if TXA.screen().intersects(sr): TXA.rec("camp", sr, SO.short(e))
 		v._at(n, at + Vector2(0, 40))
 		if PV.draw_sign(v, n, f, e, s, at): continue   # [post] 駐點／停業整頓／名鬼請假
 		var l1 = SO.short(e)

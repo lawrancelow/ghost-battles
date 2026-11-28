@@ -22,17 +22,39 @@ static func _name(nv, z: Dictionary) -> String:
 	var n = ZD.T(z.get("n", ["", ""]))
 	if _rel(nv) < 0.6 and n.contains("　"): n = n.split("　")[-1]
 	return n
+# [p60] 地圖字統一避位：每句字／每塊牌畫之前驗——出畫面邊（切半截）、疊頂底欄／任務條／說明框、疊今格已經畫咗嘅地圖字 → 今格唔畫（延後）
+static var gate_on := true
+static var held: Array = []   # 測試：今格延後咗嘅字
+static func _gate(ctx: Ctx, r: Rect2, s: String) -> bool:
+	if not gate_on or not (ctx.ci is CanvasItem): return true
+	var TXA = load("res://ui/text_avoid.gd")
+	var sr: Rect2 = (ctx.ci as CanvasItem).get_global_transform_with_canvas() * ctx.T * r
+	var scr: Rect2 = TXA.screen()
+	if not scr.intersects(sr): return true   # 成句喺畫面外：照畫（睇唔到），唔記
+	if not scr.grow(-2.0).encloses(sr): held.append(s); TXA.hold("zone"); return false
+	for q in TXA.hud():
+		if sr.intersects(q): held.append(s); TXA.hold("zone"); return false
+	for q in TXA.rects("zone"):
+		if sr.intersects((q as Rect2).grow(1.0)): held.append(s); TXA.hold("zone"); return false
+	TXA.rec("zone", sr, s)
+	return true
 static func _txt(ctx: Ctx, s: String, x: float, y: float, px: int, col := "#f6e2b0", outline := "rgba(20,8,8,.95)") -> void:
 	ctx.font = "900 %dpx %s" % [px, Art.SERIF]; ctx.textAlign = "center"; ctx.textBaseline = "middle"
+	if gate_on:
+		var tw = ctx.measureText(s).width
+		if not _gate(ctx, Rect2(x - tw / 2 - 2, y - px * 0.62, tw + 4, px * 1.24), s): return
 	ctx.lineWidth = maxf(3.0, px * 0.22); ctx.strokeStyle = outline; ctx.lineJoin = "round"; ctx.strokeText(s, x, y)
 	ctx.fillStyle = col; ctx.fillText(s, x, y)
 static var plates: Array = []   # 今格畫咗嘅牌（測試：每區名牌只畫一個）
 static func _plate(ctx: Ctx, s: String, x: float, y: float, px: int, bg: String, fg := "#fff4e2") -> Rect2:
-	plates.append(s)
 	ctx.font = "900 %dpx %s" % [px, Art.SERIF]
 	var w = ctx.measureText(s).width + px * 1.1; var h = px * 1.55
+	if not _gate(ctx, Rect2(x - w / 2, y - h / 2, w, h), s): return Rect2()
+	plates.append(s)
 	Art.rr(ctx, x - w / 2, y - h / 2, w, h, px * 0.35, bg, "rgba(255,230,190,.55)", maxf(1.2, px * 0.08))
+	var g0 = gate_on; gate_on = false
 	_txt(ctx, s, x, y + 1, px, fg)
+	gate_on = g0
 	return Rect2(x - w / 2, y - h / 2, w, h)
 
 # [market 57] 市集區名牌：畫面邊或者市集頂部牌（潮流榜、通告、生產鏈掣⋯）會切開半截就成塊唔畫（唔影響村／野外）
@@ -524,7 +546,7 @@ static var hits: Array = []      # [[Rect2, kind, zid]]（世界座標，畫嗰�
 static var wild_hit: Dictionary = {}   # [p55] 野外區淨係呢啲位撳得開王卡：{zid: [Rect2…]}（名牌、王、挑戰牌、已解放牌）
 static func draw_over(c: CanvasItem, nv) -> void:
 	hits.clear(); plates.clear(); wild_hit.clear()
-	load("res://ui/text_avoid.gd").reset("zone")   # [p60]
+	load("res://ui/text_avoid.gd").reset("zone"); held.clear(); gate_on = true   # [p60]
 	if not ZD.on(): return
 	var ctx = Ctx.new(c)
 	var t: float = nv.t
@@ -727,12 +749,16 @@ static func _fog(c: CanvasItem, ctx: Ctx, nv, z: Dictionary, r: Rect2, t: float,
 	var pw = _tw(ctx, nm, npx) + npx * 1.1; var ph = npx * 1.55
 	var ny = maxf(r.position.y + npx * 1.4, zw.position.y + ph / 2 + 2)
 	var nx = clampf(cx, zw.position.x + pw / 2 + 2, zw.end.x - pw / 2 - 2)
-	var mv = TXA.fit(xf * Rect2(nx - pw / 2, ny - ph / 2, pw, ph), obst, zs, TXA.moves_block(ph * k, 14.0 * k, 14))
+	if pw > zw.size.x - 4: nx = cx   # 區喺畫面得一條窄邊（或者縮到好細）：名牌對住區中間，可以伸出區外
+	var mv = TXA.fit(xf * Rect2(nx - pw / 2, ny - ph / 2, pw, ph), obst, TXA.screen().grow(-4.0), TXA.moves_block(ph * k, 14.0 * k, 14))
 	if mv != null:
 		ny += mv.y / k; nx += mv.x / k
+		var g0 = gate_on; gate_on = false
 		var npr = _plate(ctx, nm, nx, ny, npx, _rgba(str(z.get("col", "#3a3036")), 0.92))
+		gate_on = g0
 		var nsr: Rect2 = xf * npr; obst.append(nsr); TXA.rec("zone", nsr, nm)
-	else: TXA.hold("zone")
+	elif not TXA.screen().intersects(xf * Rect2(nx - pw / 2, ny - ph / 2, pw, ph)): plates.append(nm)   # 喺畫面外：當畫咗（睇唔到）
+	else: TXA.hold("zone"); held.append(nm)
 	var px = 16; var da = _det(nv)
 	var lk = maxf(26.0, npx * 1.4)
 	# 字塊（相對 cx, cy）：上、下、闊
@@ -761,17 +787,18 @@ static func _fog(c: CanvasItem, ctx: Ctx, nv, z: Dictionary, r: Rect2, t: float,
 	var mb = TXA.fit(xf * Rect2(bx - bw / 2, by + top, bw, bot - top), obst, zs, TXA.moves_block((bot - top) * k, 16.0 * k, 16))
 	if mb == null: TXA.hold("zone"); ctx.globalAlpha = 1.0; return
 	cx = bx + mb.x / k; cy = by + mb.y / k
+	gate_on = false   # 字塊已經搵好位：入面每句唔再逐句驗（記低就得）
 	TXA.rec("zone_blk", xf * Rect2(cx - bw / 2, cy + top, bw, bot - top), zid)
 	_lock(ctx, cx, cy - (lk * 1.4 if da > 0.0 else lk * 0.4), lk)
 	fog_log.append(["lock", zid])
-	if da <= 0.0: ctx.globalAlpha = 1.0; return
+	if da <= 0.0: ctx.globalAlpha = 1.0; gate_on = true; return
 	for e in lines:   # 記低每行（測試：行同行、同 HUD 唔疊）
 		var lp = absi(int(e[2])); var s0 = str(e[0])
 		if s0 == "": continue
 		var lw = _tw(ctx, s0, lp) + (lp * 1.1 if int(e[2]) < 0 else 4.0); var lh = lp * (1.55 if int(e[2]) < 0 else 1.2)
 		TXA.rec("zone", xf * Rect2(cx - lw / 2, cy + float(e[1]) - lh / 2, lw, lh), s0)
 	ctx.globalAlpha = da * ra
-	if _kpi_fog(ctx, zid, cx, cy, t, da * ra): ctx.globalAlpha = 1.0; return   # [kpi]
+	if _kpi_fog(ctx, zid, cx, cy, t, da * ra): ctx.globalAlpha = 1.0; gate_on = true; return   # [kpi]
 	var need = ZD.need(zid); var pw2 = ZD.power()
 	_txt(ctx, ZD.L("建議戰力 %d", "建議戰力 %d") % need, cx, cy + px * 0.4, px + 2, "#ffd27a")
 	var ptx = (ZD.L("你嘅出擊兵力 %d", "你的出擊兵力 %d") if load("res://game/militia/ml_data.gd").power() > 0 else ZD.L("你嘅陰兵戰力 %d", "你的陰兵戰力 %d")) % pw2   # [militia] 有遊魂兵：叫「出擊兵力」
@@ -780,7 +807,7 @@ static func _fog(c: CanvasItem, ctx: Ctx, nv, z: Dictionary, r: Rect2, t: float,
 	ctx.globalAlpha = da * ra * (0.75 + 0.25 * sin(t * 3.0))
 	_plate(ctx, ZD.L("撳我攻佔", "點我攻佔"), cx, cy + px * 3.8, px, "rgba(150,40,30,.95)")
 	fog_log.append(["btn", zid])
-	ctx.globalAlpha = 1.0
+	ctx.globalAlpha = 1.0; gate_on = true
 static func _tw(ctx: Ctx, s: String, px: int) -> float:
 	ctx.font = "900 %dpx %s" % [px, Art.SERIF]
 	return ctx.measureText(s).width
@@ -869,8 +896,11 @@ static func _hint_box(ctx: Ctx, s: String, cx: float, y: float, px: int) -> void
 	for l in ls: w = maxf(w, ctx.measureText(l).width)
 	var lh = px * 1.3
 	var h = lh * ls.size() + px * 0.6
+	if not _gate(ctx, Rect2(cx - w / 2 - px * 0.6, y, w + px * 1.2, h), s): return   # [p60] 成個提示框一齊驗
 	Art.rr(ctx, cx - w / 2 - px * 0.6, y, w + px * 1.2, h, px * 0.3, "rgba(14,8,12,.88)", "rgba(255,210,140,.45)", 1.2)
+	var g0 = gate_on; gate_on = false
 	for k in ls.size(): _txt(ctx, ls[k], cx, y + px * 0.3 + lh * (k + 0.5), px, "#ffe2a8")
+	gate_on = g0
 static func gate_pos() -> Vector2: return ZD.v2(ZD.cur().get("village", {}).get("POS", {}).get("gate", [0, 0]))
 static func gate_locked_hit(p: Vector2) -> bool:   # 撳中鎖住嘅出村門（大排檔未開）
 	if ZD.revealed("market"): return false

@@ -463,8 +463,10 @@ func names_check(t, m) -> void:
 			var full = ZD.T(z.n); var short = full.split("　")[-1]
 			var n = 0
 			for s in ZV.plates: if s.begins_with(full) or s == short or s.begins_with(short + "（"): n += 1
-			if z.type != "market" and ZD.rect(z.rect).intersects(nv.view_rect()) and n != 1: dup.append("%s×%d" % [full, n])
-		_chk("縮放 %.2f：每區名牌只畫一個" % zz, dup.is_empty(), dup)
+			var nh = 0   # [p60] 冇位（會疊其他字／出畫面邊）：今格延後唔畫，係合法
+			for s in ZV.held: if s.begins_with(full) or s == short or s.begins_with(short + "（"): nh += 1
+			if z.type != "market" and ZD.rect(z.rect).intersects(nv.view_rect()) and not (n == 1 or (n == 0 and nh > 0)): dup.append("%s×%d" % [full, n])
+		_chk("縮放 %.2f：每區名牌最多畫一個（冇畫＝冇位延後）" % zz, dup.is_empty(), dup)
 func _shots(t, m) -> void:
 	var nv = m.village; var c = nv.zone_cam(); var S = J.G.S
 	c.vel = Vector2.ZERO
@@ -810,8 +812,10 @@ func names_check2(t, m) -> void:
 			var full = ZD.T(z.n); var short = full.split("　")[-1]
 			var n = 0
 			for s in ZV.plates: if s.begins_with(full) or s == short or s.begins_with(short + "（"): n += 1
-			if z.type != "market" and ZD.rect(z.rect).intersects(nv.view_rect()) and n != 1: dup.append("%s×%d" % [full, n])
-		_chk("縮放 %.2f：每區名牌只畫一個" % zz, dup.is_empty(), dup)
+			var nh = 0   # [p60] 冇位（會疊其他字／出畫面邊）：今格延後唔畫，係合法
+			for s in ZV.held: if s.begins_with(full) or s == short or s.begins_with(short + "（"): nh += 1
+			if z.type != "market" and ZD.rect(z.rect).intersects(nv.view_rect()) and not (n == 1 or (n == 0 and nh > 0)): dup.append("%s×%d" % [full, n])
+		_chk("縮放 %.2f：每區名牌最多畫一個（冇畫＝冇位延後）" % zz, dup.is_empty(), dup)
 # 舊存檔遷移：老闆存檔＝第 2 關中期（S.mv.ci = 1；有建築／資源田／派鬼；已過 1-3）
 func migrate_check(t, m) -> void:
 	var S = J.G.S; var sc = m.mv_view

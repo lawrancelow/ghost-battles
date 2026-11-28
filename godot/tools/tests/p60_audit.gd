@@ -62,7 +62,7 @@ func world_texts() -> Array:
 	var vil = m.get("village")
 	var vil_on = vil != null and vil.is_visible_in_tree()
 	if not vil_on: return o
-	for k in ["float", "zone", "label"]:
+	for k in ["float", "zone", "camp", "label"]:
 		for e in TA.log.get(k, []): o.append([e[0], str(e[1]), k])
 	return o
 

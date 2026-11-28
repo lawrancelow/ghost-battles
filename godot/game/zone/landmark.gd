@@ -434,7 +434,7 @@ static func draw_over(c: CanvasItem, nv, ctx: Ctx, vr: Rect2, t: float) -> void:
 				ctx.globalAlpha = da
 				ZV._hint_box(ctx, hint(lm), ar.get_center().x, zr.get_center().y + lk * 0.75, maxi(14, int(npx * 0.8)))
 				ctx.globalAlpha = 1.0
-		elif dot(lm) and not mbf:
+		elif dot(lm) and not mbf and pr.has_area():   # [p60] 名牌延後唔畫：紅點都唔畫
 			var r = 7.0 + sin(t * 5.0) * 1.2
 			ctx.fillStyle = "#e8303a"; ctx.strokeStyle = "#fff3e0"; ctx.lineWidth = 2
 			ctx.beginPath(); ctx.arc(pr.end.x - 2, pr.position.y + 2, r, 0, TAU); ctx.fill(); ctx.stroke()
