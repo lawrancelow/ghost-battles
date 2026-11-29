@@ -376,6 +376,10 @@ static func _old_step(CB, key: String, mn: String) -> Dictionary:
 			if POS is Dictionary and POS.get(od) is Array: p = Vector2(J.num(POS[od][0]), J.num(POS[od][1]))
 		if p.x < -900: return {}
 		if CB.lv(b) < 1: return {"b": od, "p": p, "why": T("先修好「%s」，佢先出到%s", "先修好「%s」，它才能生產%s") % [nm, mn], "wait": false}
+		if od in ["bun", "plank"]:   # [p72] 舊鋪有親手做：有料就叫玩家親手做先
+			var src = "rice" if od == "bun" else "wood"
+			if S().get("res") is Dictionary and J.num(S().res.get(src, 0)) >= 4.0:
+				return {"b": od, "p": p, "why": T("撳「%s」→「做1份」親手做%s（想自動就派鬼）", "點「%s」→「做1份」親手做%s（想自動就派鬼）") % [nm, mn], "wait": false, "hand": true}
 		var n = 0
 		for g in J.iter(S().get("ghosts")): if g is Dictionary and str(g.get("post", "")) == od: n += 1
 		if n == 0: return {"b": od, "p": p, "why": T("派鬼去「%s」做%s", "派鬼去「%s」生產%s") % [nm, mn], "wait": false}
@@ -399,6 +403,8 @@ static func _step_for(CB, b: String, mn: String, depth: int) -> Dictionary:
 					if CB.outs(pb).has(str(ik)):
 						var up = _step_for(CB, pb, mname(str(ik)), depth + 1)
 						if not up.is_empty(): return up
+		if CB.has_method("can_hand") and CB.can_hand(b) and CB.hand_n(b) >= 1:   # [p72] 有料：第一步叫玩家親手做（派鬼係自動化）
+			return {"b": b, "p": bp, "why": T("撳「%s」→「親手做」，即刻做到%s（想自動就派鬼）", "點「%s」→「親手做」，立即做出%s（想自動就派鬼）") % [nm, mn], "wait": false, "hand": true}
 		return {"b": b, "p": bp, "why": why, "wait": CB.workers(b).size() > 0}
 	if ZD().on():
 		var zid = ZD().bid_zone(b)

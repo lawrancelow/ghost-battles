@@ -163,6 +163,19 @@ static func _draw_bld(id: String, d) -> void:
 		var disc = int(J.num(d.get("disc", 0)))
 		_row("升級：" + bb(d.upCost) + ("\n[font_size=12]工頭省了 %d%% 棺材板[/font_size]" % disc if disc else ""), [_btn_need("升級", "gold", J.t(d.canUp), func(): _act_bld(id, "up"))])
 	else: _p("已達最高等級。" if id == "house" else "已達上限，先升級鬼宅。")
+	var hd = d.get("hand")   # [p72] 新加工廠：親手做（一撳一份；派鬼＝自動化）
+	if hd != null:
+		var hcan = int(J.num(hd.can)); var hbs = []
+		for n in [1, 5]:
+			var nn: int = n
+			hbs.append(_btn_need(T("親手做1份", "親手做1份") if n == 1 else T("親手做%d份", "親手做%d份") % n, "", hcan >= n, func(): _act_bld(id, "hand", nn), true))
+		var hv = VBoxContainer.new(); hv.add_theme_constant_override("separation", 4)
+		var htx = T("[b]親手做[/b]　%s　好評 +1\n[font_size=12]而家夠做 %d 份；派鬼就自動做[/font_size]", "[b]親手做[/b]　%s　好評 +1\n[font_size=12]現在夠做 %d 份；派鬼就自動做[/font_size]") % [J.str(hd.recipe), hcan]
+		if J.str(hd.lack) != "": htx += "\n[color=#c2362b][font_size=13]%s[/font_size][/color]" % J.str(hd.lack)
+		hv.add_child(UIKit.rich(htx, 14, UIKit.INKTXT))
+		var hh = HBoxContainer.new(); hh.add_theme_constant_override("separation", 6)
+		for b in hbs: hh.add_child(b)
+		hv.add_child(hh); _body().add_child(hv); _body().add_child(UIKit.hsep())
 	var cr = d.get("craft")
 	if cr != null:
 		var can = int(J.num(cr.can)); var bs = []

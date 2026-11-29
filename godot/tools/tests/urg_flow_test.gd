@@ -330,6 +330,21 @@ func _get_mat(t, m, key: String, need: float, depth := 0) -> bool:
 		if not CB.build(bid): _issue("錯誤", "起唔到 %s（%s）" % [CB.bname(bid), str(c)]); return false
 		_ev("玩家", "起 %s" % CB.bname(bid))
 		await _watch(t, m)
+	if CB.has_method("can_hand") and CB.can_hand(bid) and CM.amt(key) < need:   # [p72] 玩家親手做（跟「前往」：有料就親手做）
+		var per = J.num(CB.outs(bid).get(key, 1.0))
+		var times = int(ceil((need - CM.amt(key)) / maxf(0.01, per)))
+		for ik in CB.ins(bid):
+			if not await _get_mat(t, m, str(ik), J.num(CB.ins(bid)[ik]) * times, depth + 1): break
+		J.mc(J.G.get("UI"), "openBuilding", [bid]); await _w(t, 0.5)
+		var fh = await _shot(t, "hand_" + bid)
+		var a1 = CM.amt(key)
+		for k in times: CB.act(bid, "hand", 1)
+		await _w(t, 0.3)
+		var fh2 = await _shot(t, "hand_done_" + bid)
+		m.close_sheet()
+		_ev("玩家", "親手做 %s ×%d：%s %.0f → %.0f" % [CB.bname(bid), times, CM.name(key), a1, CM.amt(key)], fh2)
+		if CM.amt(key) <= a1: _issue("錯誤", "親手做 %s 冇出貨" % CB.bname(bid), fh)
+		if CM.amt(key) >= need: return true
 	if CB.workers(bid).size() == 0:
 		var g = _free_ghost()
 		if g == null: g = await _get_ghost(t, m)

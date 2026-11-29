@@ -225,7 +225,7 @@ static func card_desc(bid: String) -> String:
 		for m in r.get("out", {}): parts.append("%s +%s" % [M.name(m), _q(J.num(r.out[m]))])
 		var uses = []
 		for m in r.get("in", {}): uses.append("%s %s" % [M.name(m), _q(J.num(r["in"][m]))])
-		if parts.is_empty(): o.append(L("每分鐘：冇鬼開工（派鬼先有產出）", "每分鐘：沒有鬼開工（派鬼才有產出）"))
+		if parts.is_empty(): o.append((L("每分鐘：冇鬼開工（親手做或者派鬼自動做）", "每分鐘：沒有鬼開工（可親手做，或派鬼自動做）")) if can_hand(bid) else L("每分鐘：冇鬼開工（派鬼先有產出）", "每分鐘：沒有鬼開工（派鬼才有產出）"))
 		else: o.append(L("每分鐘：%s", "每分鐘：%s") % "　".join(parts) + (L("（食 %s）", "（消耗 %s）") % "　".join(uses) if uses.size() else ""))
 		var sv = starved(bid)
 		if sv.size():
@@ -234,7 +234,8 @@ static func card_desc(bid: String) -> String:
 			o.append("[color=#c2362b]" + L("斷料！等緊：%s", "缺料！等待：%s") % "、".join(nm) + "[/color]")
 		var mo = main_out(bid)
 		o.append(L("存貨：%s %s　每崗產量 ×%.1f　崗位 %d", "庫存：%s %s　每崗產量 ×%.1f　崗位 %d") % [M.name(mo), _q(floor(M.amt(mo))), mult(bid), slots(bid)])
-		o.append(L("一定要派鬼先有產出；每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "必須派鬼才有產出；每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [["力", "智", "武"][CE.stat_i(bid)]])   # 老闆定案
+		if can_hand(bid): o.append(L("可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [["力", "智", "武"][CE.stat_i(bid)]])   # [p72] 老闆：所有物品玩家都能自己做，派鬼係自動化
+		else: o.append(L("一定要派鬼先有產出；每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "必須派鬼才有產出；每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [["力", "智", "武"][CE.stat_i(bid)]])   # 老闆定案
 	else:
 		var u = need_ci(bid)
 		var zl = zone_lock(bid)   # [zone]
@@ -311,6 +312,7 @@ static func card(bid: String) -> Dictionary:
 		var g = ws[i] if i < ws.size() else null
 		sl.append({"id": g.id, "k": g.k, "name": g.name, "lv": _glv(g), "stat": L("等級 %d", "等級 %d") % int(_glv(g))} if g != null else null)
 	o["posts"] = [{"post": bid, "name": bname(bid), "desc": L("看鬼怪等級", "看鬼怪等級"), "lock": false, "slots": sl}]
+	if can_hand(bid): o["hand"] = hand_info(bid)   # [p72] 親手做
 	return o
 static func act(bid: String, a: String, arg) -> Variant:
 	match a:
@@ -323,10 +325,49 @@ static func act(bid: String, a: String, arg) -> Variant:
 				Snd.play("build"); _fx("banner", [L("%s 升到 Lv %d", "%s 升到 Lv %d") % [bname(bid), lv(bid)]])
 			elif lv(bid) > 0 and lv(bid) < max_lv(bid): _why(NEED().chain_hint(up_cost(bid, lv(bid))))   # [p56]
 		"unassign": unassign(arg)
+		"hand":   # [p72] 親手做
+			var want = int(J.num(arg)) if arg != null else 1
+			var dn = hand(bid, want)
+			if dn > 0:
+				Snd.play("craft")
+				var ol = []
+				for m in outs(bid): ol.append("%s +%s" % [M.name(str(m)), _q(J.num(outs(bid)[m]) * dn)])
+				_fx("toast", ["　".join(ol)])
+				var Q = J.G.get("Quest")
+				if Q != null: J.mc(Q, "check", [])
+			else: _why(str(hand_info(bid).lack) if str(hand_info(bid).lack) != "" else L("做唔到", "做不了"))
 	var sv = J.G.get("save")
 	if sv != null: J.cl(sv, null, [])
 	J.mc(J.G.get("UI"), "refresh", [])
 	return null
+# ---------------- [p72] 親手做（老闆 11-29 21:24：所有物品玩家都能自己做，派鬼過去係為咗自動化）----------------
+# 一撳一份＝一份配方（例如後山竹 ×1 → 竹篾 ×2），即刻到手；唔會快過派鬼（要玩家一下一下撳）
+static func can_hand(bid: String) -> bool: return kind(bid) != "gather" and not CF.is_field(bid) and not ins(bid).is_empty() and not outs(bid).is_empty()
+static func hand_n(bid: String) -> int:   # 而家啲料夠做幾份
+	var n := 999999
+	for k in ins(bid):
+		var need = J.num(ins(bid)[k])
+		if need > 0.0: n = mini(n, int(floor((_amt(str(k)) + 1e-6) / need)))
+	return 0 if n == 999999 else n
+static func hand_info(bid: String) -> Dictionary:
+	var lack = []
+	for k in ins(bid):
+		if _amt(str(k)) < J.num(ins(bid)[k]) - 1e-6: lack.append("%s ×%s" % [_nm(str(k)), _q(J.num(ins(bid)[k]) - _amt(str(k)))])
+	return {"recipe": L("每份：%s → %s", "每份：%s → %s") % [_list(ins(bid)), _list(outs(bid))], "can": hand_n(bid),
+		"lack": (L("缺料：%s（先去採／做）", "缺料：%s（先去採集／製作）") % "、".join(lack)) if lack.size() else ""}
+static func hand(bid: String, n := 1) -> int:   # 回實際做咗幾份
+	if lv(bid) < 1 or not can_hand(bid): return 0
+	var done := 0
+	for i in maxi(1, n):
+		if not can_pay(ins(bid)): break
+		pay(ins(bid))
+		for m in outs(bid): M.add(str(m), J.num(outs(bid)[m]))
+		done += 1
+	if done > 0:
+		var cnt = S().get("cnt")
+		if cnt is Dictionary: cnt["hand_" + bid] = J.num(cnt.get("hand_" + bid, 0)) + done
+		_gain(float(done))
+	return done
 static func NEED(): return load("res://game/onboard/need.gd")
 static func _why(t: String) -> void:   # [p56]
 	NEED().say(t)
