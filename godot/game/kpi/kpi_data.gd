@@ -259,14 +259,28 @@ static func map_target() -> Dictionary:
 		return RB().target(q) if q != null else {}
 	var b = target_b()
 	if b != "": return RB().target_bld(b)
+	var mt = _mat_target(gid)   # [p64] 未達標材料：指出產嗰塊資源田／加工廠（已解霧先指）
+	if not mt.is_empty(): return mt
 	var op = str(gate(gid).get("opens", ""))
 	if op.begins_with("zone:") and ZD().on():
-		var z = ZD().zone(op.substr(5))
-		if z.get("door") is Dictionary:
-			var r = ZD().rect(z.door.get("vis", z.door.get("rect")))
-			return {"p": Vector2(r.get_center().x, r.end.y), "kind": "zone"}
-		var zr = ZD().zrect(op.substr(5))
-		if zr.size != Vector2.ZERO: return {"p": zr.get_center(), "kind": "zone"}
+		var zr = ZD().zrect(op.substr(5))   # 考核牌畫喺區中間（zone_view._kpi_fog：考核官頭像喺中心上 38、「點我考核」喺中心下 61）→ 箭頭指住考核官頭頂
+		if zr.size != Vector2.ZERO: return {"p": zr.get_center() + Vector2(0, -70), "kind": "zone"}
+	return {}
+static func _mat_target(gid: String) -> Dictionary:
+	var CB = load("res://game/outpost/chain_bld.gd")
+	for p in progress(gid):
+		if p.met: continue
+		var kind = ""
+		for nd in gate(gid).get("need", []): if str(nd.key) == str(p.key): kind = str(nd.kind)
+		if kind != "mat": continue
+		for b in CB.shown():
+			if not CB.outs(b).has(str(p.key)): continue
+			var bp: Vector2 = CB.pos(b)
+			if bp.x < -900: continue
+			if ZD().on():
+				var zid = ZD().zone_at(bp)
+				if zid != "" and str(ZD().zone(zid).get("type", "")) == "res" and not ZD().revealed(zid): continue
+			return {"p": bp, "kind": "bld"}
 	return {}
 static func _rb_core_done() -> bool:   # 荒村核心四棟（虛擬任務嗰四棟）全部開張
 	for b in RB().ORDER: if not RB().is_open(str(b)): return false

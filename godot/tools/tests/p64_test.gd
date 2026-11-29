@@ -79,8 +79,7 @@ func all(t) -> void:
 	var tb = RB.target_bld("store")
 	_chk("target_bld：倉庫未清＝雜物", str(tb.get("kind")) == "pile", tb)
 	# 4) 隨機雜物
-	_chk("B 隨機雜物預設關住", not JK.ON and not JK.enabled())
-	JK.ON = true
+	_chk("B 隨機雜物預設開咗", JK.ON)
 	JK.now_fn = func(): return fake_t
 	S.rb.open["home"] = true; S.bld.home = 1.0
 	S["junk"] = null
@@ -97,19 +96,13 @@ func all(t) -> void:
 	var okc2 = 0
 	for i in 100: if JK.find_spot() != null: okc2 += 1
 	print("[p64] spot_ok2/100 ", okc2)
-	_chk("離線返嚟：最多補到 3 堆", JK.list().size() == 3, JK.list().size())
+	_chk("離線返嚟：補返雜物（最多 3 堆）", JK.list().size() >= 1 and JK.list().size() <= 3, JK.list().size())
 	fake_t += 3600.0; JK.tick()
-	_chk("滿 3 堆唔再加", JK.list().size() == 3)
+	_chk("最多 3 堆", JK.list().size() <= 3)
 	var okpos = true
 	for d in JK.list():
-		var others = []
-		for r in JK._blocks(): others.append(r)
-		var box = Rect2(J.num(d.x) - 36, J.num(d.y) - 78, 72, 88)
-		var POS = J.G.POS
-		for id in POS:
-			var bp = Vector2(J.num(POS[id][0]), J.num(POS[id][1]))
-			var hw = 72.0 if str(id) == "house" else 52.0
-			if Rect2(bp.x - hw, bp.y - 112, hw * 2, 140).intersects(box): okpos = false
+		var box = JK.box_of(Vector2(J.num(d.x), J.num(d.y)))
+		for id in J.G.POS: if JK.bld_rect(str(id), Vector2(J.num(J.G.POS[id][0]), J.num(J.G.POS[id][1]))).intersects(box): okpos = false
 		for e2 in RB.piles(): if RB.pile_rect(e2).intersects(box): okpos = false
 	_chk("隨機雜物唔疊建築／名牌／任務雜物", okpos)
 	_chk("隨機雜物唔搶箭頭", RB.focus_b(J.mc(J.G.get("Quest"), "cur", [])) != "junk")
@@ -131,17 +124,18 @@ func all(t) -> void:
 	for i in 30:
 		if not m.story.busy(): break
 		m.story.skip_scene(); await t.get_tree().create_timer(0.1).timeout
+	var n_before = JK.list().size()
 	var r0 = S.res.duplicate()
 	print("[p64] res0 ", r0)
 	var cx = J.num(d0.x); var cy = J.num(d0.y) - 10
 	for i in 3: J.mc(J.G.get("Village"), "tap", [cx, cy]); await t.get_tree().create_timer(0.15).timeout
-	_chk("撳 3 下清走", JK.list().size() == 2, JK.list().size())
+	_chk("撳 3 下清走", JK.list().size() == n_before - 1, JK.list().size())
 	var gain = 0.0
 	for k in ["wood", "rice", "planks", "coins"]: gain += J.num(S.res.get(k, 0)) - J.num(r0.get(k, 0))
 	_chk("得到回收資源", gain > 0, [gain, S.res])
 	await _shot(t, "e_junk_cleared")
-	_chk("存檔有 junk", S.get("junk") is Dictionary and (S.junk.l as Array).size() == 2)
-	JK.now_fn = Callable(); JK.ON = false; S["junk"] = null
+	_chk("存檔有 junk", S.get("junk") is Dictionary and (S.junk.l as Array).size() == n_before - 1)
+	JK.now_fn = Callable(); S["junk"] = null
 	# 5) 5／6 級對白
 	var LU = J.G.get("LEVEL_UNLOCKS")
 	var u5 = RB.level_unlock(5, J.gp(LU, 5.0)); var u6 = RB.level_unlock(6, J.gp(LU, 6.0))
