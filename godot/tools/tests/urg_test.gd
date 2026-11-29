@@ -41,11 +41,14 @@ func all(t) -> void:
 	_chk("B：竹林未發展 → 等緊（dev_waiting）", KG.dev_waiting("B"))
 	_chk("B：未到（turn=false）", not KG.turn("B"))
 	var tx = KG.rest_txt("B")
-	_chk("任務條講「發展新區：後山竹林」", tx.find("發展新區") >= 0 and tx.find("後山竹林") >= 0, tx)
+	_chk("[p69] 任務條講「自由經營：後山竹林」，唔列清單唔數", tx.find("自由經營") >= 0 and tx.find("後山竹林") >= 0 and tx.find("/") < 0, tx)
+	_chk("[p69] 自由經營期唔提下一位考核官", tx.find(str(KG.gate("B").get("boss_n", "@@"))) < 0, tx)
+	_chk("[p69] 前往提示講點樣令新區旺", KG.dev_hint("B").find("竹林") >= 0, KG.dev_hint("B"))
 	var mt = KG.map_target()
 	_chk("箭頭指去竹林木牌", mt.get("kind", "") == "zone" and str(mt.get("bid", "")) == "b_bamboo", mt)
 	var qp = KG.q_progress({"gid": "B"})
-	_chk("任務條進度 0/2", qp == [0.0, 2.0], qp)
+	_chk("[p69] 自由經營期任務條唔數（進度 0/1 但收起）", qp == [0.0, 1.0], qp)
+
 	# 派一隻鬼去竹林＋10 竹
 	var NG = load("res://native/game.gd")
 	NG.join_ghost("xiaozhi"); NG.join_ghost("tianhua")

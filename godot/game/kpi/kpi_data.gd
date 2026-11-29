@@ -261,6 +261,11 @@ static func dev_make_step(gid: String) -> Dictionary:
 static func dev_met(gid: String, c := -1) -> bool:
 	for p in dev_prog(gid): if not p.met: return false
 	return true
+static func dev_hint(gid: String) -> String:   # [p69] 撳「前往」先講：點樣令新區旺起嚟（唔數、唔提考核官）
+	var parts = []
+	for p in dev_prog(gid): if not p.met: parts.append(str(p.l))
+	if parts.is_empty(): return T("新區已經好旺，等下就有消息", "新區已經很興旺，稍後就有消息")
+	return T("想新區旺啲：%s", "想讓新區興旺：%s") % "、".join(parts)
 static func dev_waiting(gid: String) -> bool:   # 休息期而且新區發展未做齊
 	if not DEV.has(gid) or not _rest_on(): return false
 	var g = gs(gid)
@@ -281,12 +286,9 @@ static func dev_target_field() -> String:   # 未做齊嘅第一項資源點（�
 static func rest_txt(gid: String) -> String:
 	var who = str(gate(gid).get("boss_n", ""))
 	var mins = int(round(J.num(gate(gid).get("time", 1200)) / 60.0))
-	if dev_waiting(gid):   # [urg] 發展新區：做齊先嚟
-		var d = DEV[gid]; var pr = dev_prog(gid); var mc = 0; var parts = []
-		for p in pr:
-			if p.met: mc += 1
-			parts.append("%s %d/%d" % [p.l, int(minf(p.cur, p.n)), int(p.n)])
-		return T("發展新區：%s %d/%d\n%s（做齊「%s」先嚟巡查）", "發展新區：%s %d/%d\n%s（做完「%s」才來巡查）") % [T(d.zone[0], d.zone[1]), mc, pr.size(), "、".join(parts), who]
+	if dev_waiting(gid):   # [p69] 老闆 11-29 18:15：考核完係自由經營期，唔係下一個任務——唔列清單、唔數、唔提下一位考核官
+		var d = DEV[gid]
+		return T("自由經營：%s\n隨你經營，新區旺起嚟自然會有下文", "自由經營：%s\n隨你經營，新區興旺起來自然會有下文") % T(d.zone[0], d.zone[1])
 	var m = int(ceil(rest_left(gid) / 60.0))
 	var nd = []   # 下季度要乜：預告，畀玩家有目標慢慢準備
 	for n in gate(gid).get("need", []): if n is Dictionary: nd.append("%s %d" % [str(n.get("label", "")), int(J.num(n.get("n", 0)))])
@@ -428,10 +430,7 @@ static func cur_q(main_q):
 static func T(y: String, z: String) -> String: return y if DB.lang == "yue" else z
 static func q_progress(q) -> Array:
 	var gid = str(J.gp(q, "gid"))
-	if dev_waiting(gid):   # [urg] 發展新區進度
-		var pr = dev_prog(gid); var mc = 0
-		for p in pr: if p.met: mc += 1
-		return [float(mc), float(pr.size())]
+	if dev_waiting(gid): return [0.0, 1.0]   # [p69] 自由經營期：唔顯示進度（任務條收起數字）
 	if not turn(gid): return [0.0, 1.0]
 	var mc = met_count(gid)
 	return [float(mc[0]), float(mc[1]) + 1.0]   # +1＝「交考核」：指標全達標仍要撳考核牌交（唔會自動完成任務）

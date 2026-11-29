@@ -398,7 +398,7 @@ func _kpi_go(gid: String) -> void:
 			_nav_on("village")
 			var rp = J.mc(J.G.get("Village"), "questTarget", [])
 			if rp: J.mc(J.G.get("Village"), "focus", [rp[0], rp[1]])
-		show_toast(KGq.rest_txt(gid).replace("\n", "，")); return
+		show_toast(KGq.dev_hint(gid) if KGq.dev_waiting(gid) else KGq.rest_txt(gid).replace("\n", "，")); return
 	if not KGq.turn(gid):
 		show_toast(OBm().T("繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會嚟巡查", "繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會來巡查"))
 		return
@@ -728,6 +728,7 @@ func refresh() -> void:
 		if mv_on(): p = MVB.quest_disp(q, p); a = minf(float(p[0]), float(p[1]))
 		quest_lbl.text = str(DB.N((_unify_qtext(MVB.quest_text(q)) if UNIFY else MVB.quest_text(q)) if mv_on() else q.text)) + _quest_lack_line(q); quest_prog.text = "%d/%d" % [int(a), int(p[1])]
 		quest_prog.add_theme_color_override("font_color", Color("#2e6d3a") if float(p[0]) >= float(p[1]) else UIKit.CINNABAR2)
+		if J.t(q.get("kpi")) and load("res://game/kpi/kpi_data.gd").dev_waiting(str(q.get("gid", ""))): quest_prog.text = ""   # [p69] 自由經營期唔數
 	else: quest_lbl.text = "第一季完。村子由你慢慢經營。" if S.ended else "—"; quest_prog.text = ""
 	_ob_nav_gray()
 	_mv_tick()

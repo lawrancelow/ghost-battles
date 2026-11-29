@@ -641,6 +641,11 @@ func _pointer(c: CanvasItem) -> void:
 	var UI = J.G.get("UI")
 	if UI == null or J.str(UI.get("tab")) != "village": return
 	if _tut_on(): return   # [p59] 教程手指／金框出緊：唔再多畫一個箭頭（同一時間只得一個指示）
+	var KGv = load("res://game/kpi/kpi_data.gd")   # [p69] 自由經營期冇任務：唔畫箭頭（撳「前往」先帶路）
+	var ag = KGv.active_gate()
+	if ag != "" and KGv.dev_waiting(ag):
+		var qc = J.mc(J.G.get("Quest"), "cur", [])
+		if qc is Dictionary and J.t(qc.get("kpi")): return
 	var p = J.mc(V, "questTarget", [])
 	if not p is Array: return
 	var POS = J.G.get("POS")
