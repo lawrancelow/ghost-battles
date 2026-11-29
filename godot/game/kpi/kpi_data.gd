@@ -190,7 +190,7 @@ static func dev_prog(gid: String) -> Array:   # [{l, cur, n, met, k, key}]
 				for g in J.iter(S().get("ghosts")): if g is Dictionary and str(g.get("post", "")) == str(nd.key): cur += 1.0
 			"mat": cur = M().amt(str(nd.key))
 			"fn": cur = _metric(str(nd.key), "fn")
-		o.append({"l": T(nd.l[0], nd.l[1]), "cur": cur, "n": float(nd.n), "met": cur >= float(nd.n), "k": str(nd.k), "key": str(nd.key)})
+		o.append({"l": T(nd.l[0], nd.l[1]), "cur": cur, "n": float(nd.n), "met": cur >= float(nd.n) - 0.001, "k": str(nd.k), "key": str(nd.key)})
 	# [p66] 下一位考核要嘅加工料（例如竹篾、竹紙）：出產建築要喺考核官嚟之前起好——
 	#   之前考核官到咗先發現要升鬼宅→資源田 Lv3→起加工廠，20 分鐘根本做唔切（女主一條龍逾期）
 	var CB = load("res://game/outpost/chain_bld.gd")
@@ -476,7 +476,7 @@ static func progress(gid: String, c := -1) -> Array:
 		need = maxi(1, need)
 		var sk = J.t(st0.skip.get(key))
 		var cur = _metric(key, str(nd.kind))
-		o.append({"key": key, "label": str(nd.label), "cur": cur, "need": need, "base": base, "skip": sk, "met": sk or cur >= need})
+		o.append({"key": key, "label": str(nd.label), "cur": cur, "need": need, "base": base, "skip": sk, "met": sk or cur >= need - 0.001})   # [p66] 浮點：30/30 唔好當未達標
 	return o
 static func all_met(gid: String, c := -1) -> bool:
 	for p in progress(gid, c): if not p.met: return false
