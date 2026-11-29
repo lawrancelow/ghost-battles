@@ -453,6 +453,7 @@ func all(t) -> void:
 	var fem = OS.get_environment("OB_FEM") == "1"
 	PFX = "F" if fem else "M"
 	var m = await _boot(t)
+	KG.memo_on = true   # [p68] 一條龍用遊戲實際嘅每幀快取
 	t0 = Time.get_ticks_msec()
 	var S = _S()
 	if fem: S["hero"] = DB.hero_make("阿珍", "f")

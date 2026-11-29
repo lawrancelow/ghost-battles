@@ -141,6 +141,7 @@ func all(t) -> void:
 	PFX = "F" if fem else "M"
 	SH = "/home/claude/docs/qa/p64b/%s/" % PFX
 	var m = await _boot(t)
+	KG.memo_on = true   # [p68] 一條龍用遊戲實際嘅每幀快取
 	CTL.attach(m)
 	var S = _S()
 	if fem: S["hero"] = DB.hero_make("阿珍", "f")

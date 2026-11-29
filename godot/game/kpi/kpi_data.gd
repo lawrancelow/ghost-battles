@@ -145,7 +145,12 @@ static var rest_force := false   # 測試：GB_TEST 下預設冇休息期（舊�
 static func _rest_on() -> bool: return rest_force or not OS.has_environment("GB_TEST")
 static var t_add := 0.0   # 測試：快進時間（秒）
 static func _now_s() -> float: return Time.get_unix_time_from_system() + t_add
-static func rest_left(gid: String, c := -1) -> float:
+static func rest_left(gid: String, c := -1) -> float:   # [p68 perf] 同一幀只計一次
+	if c >= 0 or not _memo_ok(): return _rest_left(gid, c)
+	var k = "rl:" + gid
+	if not _dp_memo.has(k): _dp_memo[k] = _rest_left(gid, c)
+	return _dp_memo[k]
+static func _rest_left(gid: String, c := -1) -> float:
 	if not _rest_on() or gid == "": return 0.0
 	var g = gs(gid, c)
 	if J.t(g.get("started")) or J.t(g.get("ok")): return 0.0
@@ -179,7 +184,24 @@ const DEV := {
 	"final": {"zone": ["荒田禾稈場", "荒田禾稈場"], "need": [{"k": "post", "key": "b_straw", "n": 1, "l": ["禾稈場派鬼開工", "禾稈場派鬼開工"]}, {"k": "mat", "key": "m_straw", "n": 10, "l": ["禾稈", "禾稈"]}]},
 	"market": {"zone": ["全村", "全村"], "need": [{"k": "fn", "key": "self_sufficient", "n": 3, "l": ["存夠 50 份嘅原料", "存夠 50 份的原料"]}]},
 }
-static func dev_prog(gid: String) -> Array:   # [{l, cur, n, met, k, key}]
+# [p68 perf] dev_prog 好重（掃鬼、掃加工廠、查區），而 active_gate／rest_left／bldUnlocked 每幀會叫幾百次
+#   → 同一幀同一個 gid 只計一次（老闆 11-29 17:05 報 66 起明顯卡頓：發展期每幀叫 263 次 dev_prog）
+#   測試如果同一幀內改咗狀態又即刻再問，要 memo_on = false 或者 memo_clear()
+static var memo_on := not OS.has_environment("GB_TEST")   # 單元測試（同一幀改狀態即問）預設關；遊戲／一條龍／效能測試開
+static var _dp_memo := {}
+static var _dp_frame := -1
+static func memo_clear() -> void: _dp_memo.clear()
+static func _memo_ok() -> bool:
+	if not memo_on: return false
+	var f = Engine.get_process_frames()
+	if f != _dp_frame: _dp_frame = f; _dp_memo.clear()
+	return true
+static func dev_prog(gid: String) -> Array:
+	if not _memo_ok(): return _dev_prog(gid)
+	var k = "dp:" + gid
+	if not _dp_memo.has(k): _dp_memo[k] = _dev_prog(gid)
+	return _dp_memo[k]
+static func _dev_prog(gid: String) -> Array:   # [{l, cur, n, met, k, key}]
 	var d = DEV.get(gid)
 	if not (d is Dictionary): return []
 	var o = []
@@ -465,7 +487,12 @@ static func give(key: String, n: float) -> void:
 		if n > 0: M().add(key, n)
 		else: M().take({key: -n})
 # 每項指標：[{key,label,cur,need,base,skip,met}]（need 已計賄賂、抓包、拍照）
-static func progress(gid: String, c := -1) -> Array:
+static func progress(gid: String, c := -1) -> Array:   # [p68 perf] 同一幀只計一次
+	if c >= 0 or not _memo_ok(): return _progress(gid, c)
+	var k = "pg:" + gid
+	if not _dp_memo.has(k): _dp_memo[k] = _progress(gid, c)
+	return _dp_memo[k]
+static func _progress(gid: String, c := -1) -> Array:
 	var g = gate(gid, c); var st0 = gs(gid, c); var o = []
 	var plus = J.num(st0.get("plus", 0.0))
 	for i in g.get("need", []).size():
@@ -684,5 +711,6 @@ static func _migrate() -> void:
 	for i in last + 1: gs(str(gl[i].id))["ok"] = true
 
 static func _save() -> void:
+	memo_clear()   # [p68] 狀態改咗：清每幀快取
 	var f = J.G.get("save")
 	if f != null: J.cl(f, null, [])
