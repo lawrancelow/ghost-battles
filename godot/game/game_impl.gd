@@ -276,6 +276,8 @@ func gainExp(n: float, _silent := false) -> void:
 	if up: refreshed.emit()
 func onLevelUp(lv: int) -> void:
 	var u = D("LEVEL_UNLOCKS").get(str(lv))
+	var ru = load("res://game/rebuild/rb.gd").level_unlock(lv, u)   # [p64]
+	if ru != null: u = ru
 	sound.emit("levelUp")
 	banner.emit("升級！Lv %d" % lv + ("　解鎖【%s】" % u.name if u else ""))
 	if u:

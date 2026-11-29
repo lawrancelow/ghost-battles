@@ -242,6 +242,8 @@ static func gain_exp(n: float, _silent = false) -> void:
 	if up: _ui_refresh()
 static func on_level_up(lv: float) -> void:
 	var S = _S(); var u = J.gp(_g("LEVEL_UNLOCKS"), lv)
+	var ru = load("res://game/rebuild/rb.gd").level_unlock(int(lv), u)   # [p64] 荒村存檔：5／6 級講法配合重建
+	if ru != null: u = ru
 	_snd("levelUp"); _fx("banner", ["升級！Lv %s" % J.str(lv) + (("　解鎖【%s】" % J.str(u.name)) if J.t(u) else "")])
 	load("res://ui/juice.gd").celebrate_banner(true)   # [juice] 主公升級
 	if J.t(u): load("res://game/pace/pace.gd").push({"style": "sys", "lines": u.lines + [["旁白", "解鎖：" + J.str(u.desc)]]})   # [pace] 升級獎勵對白：等玩家得閒先講（排隊，唔丟）
@@ -327,6 +329,7 @@ static func q_check(this_) -> void:
 	var S = _S()
 	var RBm = load("res://game/rebuild/rb.gd")
 	RBm.tick()   # [rebuild] 搭棚計時
+	load("res://game/rebuild/junk.gd").tick()   # [p64] 隨機雜物刷新
 	if RBm.opening_due() and not J.t(J.mc(_g("Story"), "busy", [])): RBm.queue_opening()   # [rebuild] 地府→孟婆湯→流放→荒村
 	var q = J.mc(this_, "cur", [])
 	if not J.t(q): return
@@ -441,6 +444,7 @@ static func v_tap(this_, x: float, y: float) -> void:
 	var HD = _g("HeroDaily")
 	if HD != null and J.t(J.mc(HD, "tap", [this_, x, y])): return   # 阿福打瞌睡時點他：驚醒（daily_hero）
 	if load("res://game/rebuild/rb.gd").tap(this_, x, y): return   # [rebuild] 撳雜物堆／撳要修嘅廢墟
+	if load("res://game/rebuild/junk.gd").tap(this_, x, y): return   # [p64] 撳隨機雜物：回收資源
 	var h = J.mc(this_, "hitTest", [x, y])
 	if not J.t(h): J.mc(this_, "walkTo", [x, y, null]); return
 	var k = J.str(h.kind)
@@ -678,8 +682,16 @@ static func v_quest_target():
 	var S = _S(); var q = J.mc(_g("Quest"), "cur", [])
 	if not J.t(q): return null
 	var go = J.str(q.get("go")); var POS = _g("POS")
-	var rt = load("res://game/rebuild/rb.gd").target(q)   # [p59] 荒村：指住要撳嗰堆雜物／廢墟／槐樹（同教程手指同一個）
-	if not rt.is_empty(): return [(rt.p as Vector2).x, (rt.p as Vector2).y]
+	var RBm = load("res://game/rebuild/rb.gd"); RBm.last_kind = ""
+	if J.str(q.get("t")) == "kpi":   # [p64] 考核任務：指住未達標要起嘅建築／下一堆雜物；全部達標指考核牌
+		var kt = load("res://game/kpi/kpi_data.gd").map_target()
+		if kt.is_empty(): return null
+		RBm.last_kind = str(kt.get("kind", "")); return [(kt.p as Vector2).x, (kt.p as Vector2).y]
+	var rt = RBm.target(q)   # [p59] 荒村：指住要撳嗰堆雜物／廢墟／槐樹（同教程手指同一個）
+	if not rt.is_empty(): RBm.last_kind = str(rt.get("kind", "")); return [(rt.p as Vector2).x, (rt.p as Vector2).y]
+	if RBm.active() and go in RBm.ALL and not RBm.is_open(go):   # [p64] 任務要用嘅建築仲係廢墟：先指佢周圍雜物／廢墟
+		var tb = RBm.target_bld(go)
+		if not tb.is_empty(): RBm.last_kind = str(tb.kind); return [(tb.p as Vector2).x, (tb.p as Vector2).y]
 	var nl = load("res://game/onboard/need.gd").quest_lack(q)   # [p56] 缺料：箭頭／前往指去上游建築（例：民宅缺板 → 棺材鋪）
 	if not nl.is_empty() and POS.get(str(nl.up)) != null: return POS[str(nl.up)]
 	if go == "tree":

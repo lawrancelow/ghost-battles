@@ -174,6 +174,36 @@ static func wants_bld(id: String) -> bool:
 	for n in gate(gid).get("need", []):
 		if n is Dictionary and str(n.get("kind", "")) == "bld" and str(n.get("key", "")) == id: return true
 	return false
+# [p64] 考核任務箭頭：未達標嘅「要起／要修」指標 → 嗰棟（或下一堆雜物）；其他 → 考核牌（門洞）
+static func target_b() -> String:
+	var gid = active_gate()
+	if gid == "" or not turn(gid): return ""
+	for p in progress(gid):
+		if p.met: continue
+		for nd in gate(gid).get("need", []):
+			if str(nd.key) != str(p.key): continue
+			if str(nd.kind) == "bld": return str(nd.key)
+			if str(nd.key) == "rebuilt" and _rb_on():
+				var b = RB().next_later()
+				if b != "": return b
+	return ""
+static func map_target() -> Dictionary:
+	var gid = active_gate()
+	if gid == "": return {}
+	if not turn(gid):   # 未輪到：指返荒村下一步
+		var q = RB().cur_q()
+		return RB().target(q) if q != null else {}
+	var b = target_b()
+	if b != "": return RB().target_bld(b)
+	var op = str(gate(gid).get("opens", ""))
+	if op.begins_with("zone:") and ZD().on():
+		var z = ZD().zone(op.substr(5))
+		if z.get("door") is Dictionary:
+			var r = ZD().rect(z.door.get("vis", z.door.get("rect")))
+			return {"p": Vector2(r.get_center().x, r.end.y), "kind": "zone"}
+		var zr = ZD().zrect(op.substr(5))
+		if zr.size != Vector2.ZERO: return {"p": zr.get_center(), "kind": "zone"}
+	return {}
 static func _rb_core_done() -> bool:   # 荒村核心四棟（虛擬任務嗰四棟）全部開張
 	for b in RB().ORDER: if not RB().is_open(str(b)): return false
 	return true

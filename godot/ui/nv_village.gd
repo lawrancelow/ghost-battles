@@ -335,6 +335,7 @@ func _sync_statics() -> void:
 		i += 1
 	load("res://game/zone/landmark.gd").statics(self)   # [landmark] 地標圖（跟建築一齊 y 排序）
 	load("res://game/rebuild/rb.gd").statics(self)   # [rebuild] 雜物堆、搭棚
+	load("res://game/rebuild/junk.gd").statics(self)   # [p64] 隨機雜物（回收資源）
 	for k in statics:
 		var s = statics[k]
 		if not s.used and s.node.visible: s.node.visible = false
@@ -645,8 +646,8 @@ func _pointer(c: CanvasItem) -> void:
 	var POS = J.G.get("POS")
 	var x = J.num(p[0]); var y = J.num(p[1])
 	var is_house = J.num(POS.house[0]) == x and J.num(POS.house[1]) == y
-	var rk = str(load("res://game/rebuild/rb.gd").target(J.mc(J.G.get("Quest"), "cur", [])).get("kind", ""))
-	var ty = y - (128.0 if is_house else (44.0 if rk == "pile" else 78.0)) + sin(t * 5) * 5   # [p59] 雜物堆矮：箭頭貼住堆頂
+	var rk = str(load("res://game/rebuild/rb.gd").last_kind)   # [p64] questTarget 自己記低指住咩
+	var ty = y - (44.0 if rk == "pile" else (34.0 if rk == "zone" else (128.0 if is_house else 78.0))) + sin(t * 5) * 5   # [p59] 雜物堆矮：箭頭貼住堆頂
 	var vh = size.y / sc; var top = cam_y + 8; var bot = cam_y + vh - 12; var rot = 0.0
 	if ty < top: ty = top + 14; rot = PI
 	elif ty > bot: ty = bot - 14

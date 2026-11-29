@@ -393,6 +393,15 @@ func _kpi_go(gid: String) -> void:
 	if not KGq.turn(gid):
 		show_toast(OBm().T("繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會嚟巡查", "繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會來巡查"))
 		return
+	var tb = KGq.target_b()   # [p64] 未達標要起／修建築：鏡頭去嗰棟（或下一堆雜物），講要做咩；考核卡撳考核牌再睇
+	if tb != "":
+		var RBk = load("res://game/rebuild/rb.gd")
+		_nav_on("village")
+		var p = J.mc(J.G.get("Village"), "questTarget", [])
+		if p: J.mc(J.G.get("Village"), "focus", [p[0], p[1]])
+		var what = OBm().T("清%s周圍發光嘅雜物", "清掉%s周圍發光的雜物") % RBk.bname(tb) if RBk.active() and not RBk.is_open(tb) and not RBk.cleared(tb) and not RBk.fixing(tb) else OBm().T("撳%s，修好佢", "點%s，把它修好") % RBk.bname(tb)
+		show_toast(OBm().T("%s考核要%s：先%s", "%s考核要%s：先%s") % [str(KGq.gate(gid).get("boss_n", "")), RBk.bname(tb), what])
+		return
 	var op = str(KGq.gate(gid).get("opens", ""))
 	ZDm.reveal_poll(true)
 	if op.begins_with("zone:") and ZDm.on():
