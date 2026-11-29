@@ -131,7 +131,8 @@ func _bar_check(t, m) -> void:
 	_ev("任務", b + ("　箭頭%s" % str(Vector2i(int(J.num(qt[0])), int(J.num(qt[1])))) if qt is Array else "　（冇箭頭）"), fn)
 	if m.quest_bar.visible and m.quest_lbl.get_content_height() > m.quest_lbl.size.y + 1.0: _issue("觀感", "任務條字被切：%s" % b, fn)
 	var QXn = t.get_tree().root.get_node_or_null("QX")   # [p70] 側邊任務掣：村子分頁要見到
-	if QXn != null and m.get("tab") == "village" and m.story.get("cur") == null and not m.sheet.visible and QXn.btn != null and not QXn.btn.visible: _issue("錯誤", "村子冇側邊任務掣：%s" % b, fn)
+	if QXn != null and QXn.btn != null and not QXn.btn.visible: await _w(t, 0.3)   # 劇情／提示啱啱完：等一陣先判
+	if QXn != null and m.get("tab") == "village" and m.story.get("cur") == null and not J.t(J.mc(J.G.get("Story"), "busy", [])) and not m.sheet.visible and QXn.btn != null and not QXn.btn.visible: _issue("錯誤", "村子冇側邊任務掣：%s" % b, fn)
 	var q = J.mc(_Q(), "cur", [])
 	var needs_tap = q is Dictionary and (str(q.get("t", "")).begins_with("rb_") or (J.t(q.get("kpi")) and KG.target_b() != ""))
 	if needs_tap and not (qt is Array): _issue("錯誤", "要撳村子嘢嘅任務冇箭頭：%s" % b, fn)

@@ -347,6 +347,11 @@ func _process(dt: float) -> void:
 		var want = 0.55 + 0.35 * sin(_glow_t * 2.2) if act_n > 0 else 0.0
 		glow.modulate.a = lerpf(glow.modulate.a, want, minf(1.0, dt * 6.0))
 		glow.visible = glow.modulate.a > 0.02
+	_vt += dt
+	if _vt >= 0.1 and btn != null and is_instance_valid(btn):
+		_vt = 0.0
+		var mn = get_tree().root.get_node_or_null("Main")
+		if mn != null and mn.get("loading") == null: _upd_vis(mn)
 	if _t < 0.5: return
 	_t = 0
 	var s = S()
@@ -377,6 +382,9 @@ func _process(dt: float) -> void:
 	dot.visible = act_n > 0
 	if cnt_lbl != null: cnt_lbl.text = str(act_n) if act_n > 1 else ""
 	_quest_change_toast(main)
+	_upd_vis(main)
+
+func _upd_vis(main: Node) -> void:   # [p70] 任務掣見唔見：每 0.1 秒更新（之前 0.5 秒，劇情完咗會遲半秒先出返）
 	var vis = main.get("title_ov") == null and get_tree().root.get_node_or_null("Main/PtRun") == null and main.get("tab") == "village"
 	if vis and main.has_method("mv_on") and main.mv_on() and main.get("mv_view") != null and not J.t(main.get("quest_side")): vis = false   # 移動村有自己目標條，任務掣會遮住升級條（[p70] 側邊任務掣唔受影響）
 	if vis:
@@ -396,6 +404,7 @@ var glow: Control
 var cnt_lbl: Label
 var act_n := 0
 var _glow_t := 0.0
+var _vt := 0.0
 var _last_qkey := ""
 const BTN_SZ := 60.0
 func _mk_btn(main: Node) -> void:
