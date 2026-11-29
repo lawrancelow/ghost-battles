@@ -342,6 +342,11 @@ func _story(sc: Dictionary) -> void:
 # ---------------- 每 0.5 秒 ----------------
 func _process(dt: float) -> void:
 	_t += dt
+	_glow_t += dt
+	if glow != null and is_instance_valid(glow) and btn != null and btn.visible:   # [p70] 有嘢做：柔和金光慢呼吸（唔閃）
+		var want = 0.55 + 0.35 * sin(_glow_t * 2.2) if act_n > 0 else 0.0
+		glow.modulate.a = lerpf(glow.modulate.a, want, minf(1.0, dt * 6.0))
+		glow.visible = glow.modulate.a > 0.02
 	if _t < 0.5: return
 	_t = 0
 	var s = S()
@@ -366,9 +371,14 @@ func _process(dt: float) -> void:
 	if N != null and (not load("res://game/zone/zone_data.gd").on() or load("res://game/zone/landmark.gd").patrol_ok()):   # [outgate] [landmark] 紙錢陣開咗：巡陰區域目標重開
 		for gl in D.get("goals", []):
 			if not sq().has("goal_" + gl.id) and J.t(J.cl(N.regionOpen, null, [float(gl.ci)])) and metric(gl.m) >= float(gl.n): n += 1
-	dot.visible = n > 0; badge_n = n
+	badge_n = n
+	var ma = main_actionable()   # [p70] 主線而家做得嘢先算（自由經營期／等考核官到唔算）
+	act_n = n + (1 if ma else 0)
+	dot.visible = act_n > 0
+	if cnt_lbl != null: cnt_lbl.text = str(act_n) if act_n > 1 else ""
+	_quest_change_toast(main)
 	var vis = main.get("title_ov") == null and get_tree().root.get_node_or_null("Main/PtRun") == null and main.get("tab") == "village"
-	if vis and main.has_method("mv_on") and main.mv_on() and main.get("mv_view") != null: vis = false   # 移動村有自己目標條，任務掣會遮住升級條
+	if vis and main.has_method("mv_on") and main.mv_on() and main.get("mv_view") != null and not J.t(main.get("quest_side")): vis = false   # 移動村有自己目標條，任務掣會遮住升級條（[p70] 側邊任務掣唔受影響）
 	if vis:
 		var busy = J.t(J.mc(J.G.get("Story"), "busy", [])); var cov = J.G.get("covered")
 		if busy or (cov != null and J.t(J.cl(cov, null, []))): vis = false
@@ -381,22 +391,71 @@ func _process(dt: float) -> void:
 	btn.visible = vis
 
 # ---------------- 任務掣＋面板 ----------------
+# [p70] 老闆 11-29 19:02：頂部主線任務條縮成側邊「任務」掣（同一般手遊一樣）——有嘢做會發亮＋紅點，撳開先睇任務
+var glow: Control
+var cnt_lbl: Label
+var act_n := 0
+var _glow_t := 0.0
+var _last_qkey := ""
+const BTN_SZ := 60.0
 func _mk_btn(main: Node) -> void:
-	btn = Button.new(); btn.text = "任務"
-	var ic = PtGfx.tex("ico_main")
-	if ic: btn.icon = ic; btn.expand_icon = true; btn.add_theme_constant_override("icon_max_width", 20)
-	btn.add_theme_font_override("font", UIKit.font("serif", 900)); btn.add_theme_font_size_override("font_size", 14)
-	var sb = UIKit.sb(Color("#2a2024", 0.92), 18, Color("#c2362b"), 2, Vector4(10, 6, 10, 6))
-	for k in ["normal", "hover", "pressed"]: btn.add_theme_stylebox_override(k, sb)
-	btn.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
-	for k in ["font_color", "font_hover_color", "font_pressed_color"]: btn.add_theme_color_override(k, Color("#f3e3c0"))
-	btn.anchor_left = 1; btn.anchor_right = 1; btn.anchor_top = 1; btn.anchor_bottom = 1; btn.offset_left = -86; btn.offset_right = -8; btn.offset_top = -58 - 46; btn.offset_bottom = -58 - 12
-	dot = Panel.new(); dot.add_theme_stylebox_override("panel", UIKit.sb(Color("#e84a5f"), 6, Color("#fff3e0"), 1)); dot.size = Vector2(11, 11); dot.position = Vector2(70, -3); dot.mouse_filter = Control.MOUSE_FILTER_IGNORE; btn.add_child(dot)
-	btn.pressed.connect(func(): open("daily" if daily_ready() > 0 else "main"))
+	btn = Control.new(); btn.name = "QuestSideBtn"
+	btn.anchor_left = 0; btn.anchor_right = 0; btn.anchor_top = 0; btn.anchor_bottom = 0
+	var top = float(main.TOP_H) + 10.0
+	btn.offset_left = 6; btn.offset_right = 6 + BTN_SZ; btn.offset_top = top; btn.offset_bottom = top + BTN_SZ + 20
+	btn.mouse_filter = Control.MOUSE_FILTER_STOP
+	# 金光暈（喺掣後面，慢呼吸）
+	glow = Control.new(); glow.mouse_filter = Control.MOUSE_FILTER_IGNORE; glow.size = Vector2(BTN_SZ, BTN_SZ); glow.modulate.a = 0.0
+	glow.draw.connect(func():
+		var c = Vector2(BTN_SZ, BTN_SZ) * 0.5
+		for k in 10:
+			var r = BTN_SZ * 0.5 + 2.0 + k * 1.6
+			glow.draw_circle(c, r, Color(1.0, 0.82, 0.38, 0.075 * (1.0 - k / 10.0))))
+	btn.add_child(glow)
+	var frame = TextureRect.new(); frame.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	frame.texture = load("res://ui/kit_skin.gd").tex("fab"); frame.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; frame.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	frame.size = Vector2(BTN_SZ, BTN_SZ); btn.add_child(frame)
+	var ic = TextureRect.new(); ic.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	ic.texture = PtGfx.tex("ico_main"); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	ic.position = Vector2(11, 11); ic.size = Vector2(BTN_SZ - 22, BTN_SZ - 22); btn.add_child(ic)
+	var lb = UIKit.label("任務", 15, Color("#fbe6d6"), "serif", 900); lb.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	lb.add_theme_color_override("font_outline_color", Color(0.12, 0.04, 0.03)); lb.add_theme_constant_override("outline_size", 5)
+	lb.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; lb.position = Vector2(-6, BTN_SZ - 4); lb.size = Vector2(BTN_SZ + 12, 22); btn.add_child(lb)
+	dot = Panel.new(); dot.add_theme_stylebox_override("panel", UIKit.sb(Color("#d8392b"), 10, Color("#fff3e0"), 2)); dot.size = Vector2(20, 20); dot.position = Vector2(BTN_SZ - 18, -2); dot.mouse_filter = Control.MOUSE_FILTER_IGNORE; btn.add_child(dot)
+	cnt_lbl = UIKit.label("", 12, Color.WHITE, "sans", 900); cnt_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; cnt_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	cnt_lbl.size = Vector2(20, 20); cnt_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE; dot.add_child(cnt_lbl)
+	btn.gui_input.connect(func(e):
+		if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
+			btn.accept_event()
+			open("main" if main_actionable() or daily_ready() == 0 else "daily"))
 	btn.visible = false
 	main.add_child(btn)
 	var sh = main.get("sheet")
 	if sh: main.move_child(btn, sh.get_index())
+
+# 主線而家有冇嘢「做得」：未完成、唔係自由經營期、唔係等緊考核官到；考核達標可交都算
+func main_actionable() -> bool:
+	var cur = J.mc(J.G.get("Quest"), "cur", [])
+	if not (cur is Dictionary): return false
+	if J.t(cur.get("kpi")):
+		var KG = load("res://game/kpi/kpi_data.gd"); var gid = str(cur.get("gid", ""))
+		if KG.dev_waiting(gid): return false
+		if KG.rest_left(gid) > 0.0 and KG.target_b() == "": return false
+	return true
+
+# 新主線出現：掣旁邊冒個小提示（行 toast 排隊，唔自動開面板）
+func _quest_change_toast(main: Node) -> void:
+	var cur = J.mc(J.G.get("Quest"), "cur", [])
+	var key = ""
+	if cur is Dictionary: key = "%s|%s|%s" % [str(cur.get("t")), str(cur.get("gid", cur.get("b", cur.get("go", "")))), str(cur.get("text", "")).get_slice("\n", 0)]
+	if key == _last_qkey: return
+	var first = _last_qkey == ""
+	_last_qkey = key
+	if first or key == "" or main.get("title_ov") != null or not main.has_method("show_toast"): return
+	var tx = str(cur.get("text", "")).get_slice("\n", 0)
+	if J.t(cur.get("kpi")) and load("res://game/kpi/kpi_data.gd").dev_waiting(str(cur.get("gid", ""))):
+		main.show_toast(tx)   # 自由經營期：只講一句，唔叫做嘢
+	else: main.show_toast("新任務：" + tx + "（撳左邊「任務」睇）")
 
 var badge_n := 0
 func has_new() -> bool: return badge_n > 0
@@ -426,8 +485,22 @@ func _main_tab(body: VBoxContainer) -> void:
 	var cur = J.mc(Q, "cur", [])
 	if cur is Dictionary:
 		var p = J.mc(Q, "progress", [cur])
-		body.add_child(UIKit.rich("[b]目前主線[/b]（%d/%d）" % [qi + 1, qs.size()], 15, UIKit.INKTXT))
-		body.add_child(UIKit.rich("%s　[color=#9c2219]%d/%d[/color]" % [load("res://game/outpost/mv_bridge.gd").quest_text(cur) + load("res://game/onboard/need.gd").quest_short(cur), int(J.num(p[0])), int(J.num(p[1]))], 16, UIKit.INKTXT))
+		var KG = load("res://game/kpi/kpi_data.gd"); var gid = str(cur.get("gid", ""))
+		var is_k = J.t(cur.get("kpi"))
+		var free = is_k and KG.dev_waiting(gid)   # [p70] 自由經營期：唔數、唔催
+		var can_submit = is_k and KG.turn(gid) and J.t(KG.gs(gid).get("started")) and KG.all_met(gid)
+		body.add_child(UIKit.rich("[b]%s[/b]" % ("自由經營" if free else "目前主線"), 15, UIKit.INKTXT))
+		var qtx = str(DB.N(load("res://game/outpost/mv_bridge.gd").quest_text(cur))).replace("\n", "\n[font_size=14][color=#6e5838]", ) + ("[/color][/font_size]" if str(load("res://game/outpost/mv_bridge.gd").quest_text(cur)).contains("\n") else "")
+		var lack = load("res://game/onboard/need.gd").quest_short(cur)
+		if lack != "": qtx += "\n[font_size=13][color=#9c2219]%s[/color][/font_size]" % lack.trim_prefix("（").trim_suffix("）")
+		if not free: qtx += "　[color=#9c2219]%d/%d[/color]" % [int(minf(J.num(p[0]), J.num(p[1]))), int(J.num(p[1]))]
+		var qr = UIKit.rich(qtx, 17, UIKit.INKTXT); qr.autowrap_mode = TextServer.AUTOWRAP_ARBITRARY; body.add_child(qr)
+		if can_submit:   # 考核全部達標：直接交
+			var sub = UIKit.btn("交考核", "gold", true); sub.size_flags_horizontal = Control.SIZE_SHRINK_END
+			sub.pressed.connect(func():
+				var mm = get_tree().root.get_node_or_null("Main")
+				mm.close_sheet(); load("res://game/kpi/kpi_ui.gd").open(mm, gid))
+			body.add_child(sub)
 		var go = UIKit.btn("前往", "gold", true); go.size_flags_horizontal = Control.SIZE_SHRINK_END
 		go.pressed.connect(func():
 			var main = get_tree().root.get_node_or_null("Main")

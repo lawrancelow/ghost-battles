@@ -119,7 +119,7 @@ func _process(dt: float) -> void:
 	var cy = vcam()
 	sc.hud_on = cy < HUD_CAM or sc.sheet.visible or sc.anim != null
 	var qb = main.get("quest_bar") if main != null else null   # 精簡 HUD 已經包主線：任務條收埋
-	if qb is Control and qb.visible == sc.hud_on: qb.visible = not sc.hud_on
+	if qb is Control and qb.visible == sc.hud_on: qb.visible = not sc.hud_on and not J.t(main.get("quest_side"))
 	# 升級條／目標要求鏡頭移動（mv_scene.focus 設 cam_tgt，係 mv 鏡頭）→ 轉做村子鏡頭
 	if sc.cam_tgt != null:
 		_cam_anim = float(sc.cam_tgt) - eh() - sc.top_pad; sc.cam_tgt = null
@@ -146,7 +146,7 @@ func _zone_frame(dt: float) -> void:
 		sc.hud_on = false
 		if sc.sheet.visible: sc.close_sheet()
 		if qb is Control and qb.visible: qb.visible = false
-	elif qb is Control and qb.visible == sc.hud_on: qb.visible = not sc.hud_on
+	elif qb is Control and qb.visible == sc.hud_on: qb.visible = not sc.hud_on and not J.t(main.get("quest_side"))
 	if sc.zfocus != null:   # 升級條／目標要求鏡頭移動 → 村子 2D 鏡頭
 		var f = sc.zfocus; sc.zfocus = null
 		var wx = float(f[2]) if not is_nan(float(f[2])) else c.x + c.vw() / 2.0

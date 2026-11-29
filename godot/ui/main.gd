@@ -19,6 +19,7 @@ const ZVm := preload("res://game/zone/zone_view.gd")   # [zone]
 const UNIFY := true          # [unify] 合一地圖（移動村獨立全屏畫面、後院掣、營地取消）
 var dom: Control
 var quest_bar: PanelContainer
+var quest_side := true   # [p70] 老闆 11-29 19:02：主線任務條收埋，改側邊「任務」掣（game/quest/qx_impl.gd）；條仍保留做資料／舊入口
 var quest_go: Button   # [onboard]
 var quest_lbl: RichTextLabel
 var quest_prog: Label
@@ -371,7 +372,7 @@ func _build_village() -> void:
 	var s = UIKit.sb(UIKit.PAPER, 2, UIKit.PAPERLINE, 1, Vector4(7, 7, 12, 7)); s.shadow_color = Color(0, 0, 0, 0.35); s.shadow_size = 0; s.shadow_offset = Vector2(0, 3)
 	quest_bar.add_theme_stylebox_override("panel", s)
 	quest_bar.anchor_right = 1; quest_bar.offset_left = 8; quest_bar.offset_right = -8; quest_bar.offset_top = TOP_H + 8
-	add_child(quest_bar)
+	add_child(quest_bar); quest_bar.visible = not quest_side
 	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 9); quest_bar.add_child(hb)
 	var tagp = PanelContainer.new(); tagp.add_theme_stylebox_override("panel", UIKit.sb(UIKit.CINNABAR, 2, Color(0, 0, 0, 0), 0, Vector4(7, 3, 7, 3)))
 	tagp.add_child(UIKit.label("主線", 13, Color("#fbe6d6"), "serif", 900)); hb.add_child(tagp)
@@ -757,7 +758,7 @@ func _mv_apply() -> void:
 	mv_host.visible = on
 	village.visible = not on
 	village.process_mode = Node.PROCESS_MODE_INHERIT
-	quest_bar.visible = true
+	quest_bar.visible = not quest_side
 	if mv_view != null and on and tab == "village": mv_view.on_show()
 	_qx_btn_vis()
 
@@ -797,7 +798,7 @@ func _unify_apply() -> void:
 		print("[mv] unified embed")
 	mv_host.visible = false
 	village.visible = true; village.process_mode = Node.PROCESS_MODE_INHERIT
-	quest_bar.visible = true
+	quest_bar.visible = not quest_side
 	if tab == "village": mv_view.on_show()
 	else: mv_view.on_hide()
 	_qx_btn_vis()
