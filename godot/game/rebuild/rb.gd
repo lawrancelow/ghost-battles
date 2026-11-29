@@ -531,6 +531,20 @@ static func complete(q) -> void:
 	J.cl(J.G.get("save"), null, [])
 	J.mc(J.G.get("UI"), "refresh", [])
 
+# [p64] 升級解鎖對白：荒村存檔入面 5 級（嚇人訓練班係要修嘅廢墟）、6 級（化寶爐早已修好）要改講法；舊存檔照舊（回 null）
+static func level_unlock(lv: int, u):
+	if not ever() or not (u is Dictionary): return null
+	if lv == 5:
+		return {"name": u.get("name", ""), "desc": T("行得快啲；嚇人訓練班嘅廢墟修得喇", "移動速度提升；可以修復嚇人訓練班"), "lines": [
+			["系統", T("【練壞跑步機】：飄移速度提升！嚇人訓練班嗰堆廢墟都修得喇——清走周圍雜物就開得工～", "【練壞跑步機】：飄移速度提升！嚇人訓練班的廢墟也能修了——清掉周圍的雜物就能動工～")],
+			["阿福", T("我生前 gym 會籍供咗三年，一次都冇去過。", "我生前 gym 會籍繳了三年，一次都沒去過。")]]}
+	if lv == 6:
+		return {"name": u.get("name", ""), "desc": T("陽間包裹入面嘅冥幣，跟主公等級多少少", "陽間包裹裡的冥幣，隨主公等級多一點"), "lines": [
+			["系統", T("【一指點金】：化寶爐親早就修好咗喇～今次嘅升級獎勵係……陽間包裹入面嘅冥幣，跟主公等級加多少少！", "【一指點金】：化寶爐親早就修好了～這次的升級獎勵是……陽間包裹裡的冥幣，跟著主公等級加一點點！")],
+			["阿福", T("即係人工加咗兩蚊。", "就是加薪兩塊錢。")],
+			["系統", T("係「調整薪酬結構」呀親～", "是「優化薪酬結構」哦親～")]]}
+	return null
+
 # ================= 畫（nv_village._sync_statics 叫） =================
 const PCOL := {"weed": Color("#3d4a2a"), "rubble": Color("#5a5048"), "coffin": Color("#5a3a24"), "paper": Color("#8a7a5a"), "lantern": Color("#8a2a22")}
 static func statics(nv) -> void:
@@ -557,13 +571,37 @@ const PILE_W := 70.0
 static var _hit_t := {}
 static var _gone := {}
 static var _ptex := {}
-static func cur_b() -> String:   # 而家任務要清嗰棟（荒村四棟；後段「起 X」）
+static func cur_b() -> String:   # 而家任務要清嗰棟（荒村四棟；後段「起 X」；[p64] 考核要嘅建築、任務 go 指住未開張嘅建築）
 	var q = J.mc(J.G.get("Quest"), "cur", [])
-	if q is Dictionary:
-		if str(q.get("t", "")) == "rb_clear": return str(q.b)
-		var lb = _later_build(q)
-		if lb != "": return lb
+	return focus_b(q)
+static func focus_b(q) -> String:
+	if not (q is Dictionary) or not active(): return ""
+	var t = str(q.get("t", ""))
+	if t == "rb_clear" or t == "rb_fix": return str(q.b)
+	var lb = _later_build(q)
+	if lb != "": return lb
+	if t == "kpi": return str(load("res://game/kpi/kpi_data.gd").target_b())
+	var go = str(q.get("go", ""))
+	if go in ALL and not is_open(go): return go
 	return ""
+# [p64] 任何「要去某棟（未開張）」嘅目標：搭緊棚／清晒＝建築本身；未清＝下一堆雜物
+static var last_kind := ""   # questTarget 最後一次指住咩（pile／bld／tree／zone）：箭頭高度用
+static func target_bld(b: String) -> Dictionary:
+	var bp = _pos(b)
+	if bp == Vector2.ZERO: return {}
+	if not active() or not (b in ALL) or is_open(b) or fixing(b) or cleared(b): return {"p": bp, "kind": "bld"}
+	var e = _pile_of(b)
+	return {"p": e.p, "kind": "pile"} if e != null else {"p": bp, "kind": "bld"}
+# [p64] 下一棟可以修嘅後段建築（「修好建築 N 棟」考核用）：搭緊棚＞清咗一半＞排頭；要已解鎖
+static func next_later() -> String:
+	var ok := []
+	for b in LATER:
+		if is_open(b): continue
+		if not J.t(J.cl(J.G.get("bldUnlocked"), null, [b])): continue
+		ok.append(b)
+	for b in ok: if fixing(b): return b
+	for b in ok: if left_of(b) < PILES[b].size(): return b
+	return ok[0] if not ok.is_empty() else ""
 static func _pile_tex(e: Dictionary):
 	var a: Array = PILE_SPR.get(str(e.kind), [])
 	if a.is_empty(): return null
@@ -582,8 +620,9 @@ static func _pile_size(e: Dictionary) -> Vector2:
 static func pile_rect(e: Dictionary) -> Rect2:
 	var sz = _pile_size(e); var p: Vector2 = e.p
 	return Rect2(p.x - sz.x / 2, p.y - sz.y + 4, sz.x, sz.y).grow(6)
-static func draw_pile(ctx: Ctx, e: Dictionary, tt: float, hot: bool) -> void:
+static func draw_pile(ctx: Ctx, e: Dictionary, tt: float, hot: bool, glow := true) -> void:
 	var p: Vector2 = e.p; var left = int(e.left)
+	var slow = 0.5 + 0.5 * sin(tt * 1.6 + float(str(e.id).hash() % 5))
 	var dt = float(Time.get_ticks_msec() - int(_hit_t.get(str(e.id), -99999))) / 1000.0
 	var shake = sin(dt * 60.0) * 3.0 * (1.0 - dt / 0.3) if dt < 0.3 else 0.0
 	var pulse = 0.5 + 0.5 * sin(tt * 4.0 + float(str(e.id).hash() % 7))
@@ -595,11 +634,11 @@ static func draw_pile(ctx: Ctx, e: Dictionary, tt: float, hot: bool) -> void:
 	if tex != null:
 		var r = Rect2(p.x - sz.x / 2 + shake, p.y - sz.y + 4, sz.x, sz.y)
 		ctx.ci.draw_set_transform_matrix(ctx.T)
-		if hot:   # 金色描邊發光（夜晚都睇得清輪廓）
-			var gc = Color(1.0, 0.86, 0.35, 0.35 + 0.35 * pulse)
+		if hot or glow:   # 金色描邊發光（夜晚都睇得清輪廓）；[p64] 其他未清雜物：淡淡一層、慢慢呼吸（唔閃）
+			var gc = Color(1.0, 0.86, 0.35, 0.35 + 0.35 * pulse) if hot else Color(1.0, 0.86, 0.4, 0.16 + 0.08 * slow)
 			for d in [Vector2(-2, 0), Vector2(2, 0), Vector2(0, -2), Vector2(0, 2), Vector2(-1.5, -1.5), Vector2(1.5, -1.5)]:
 				ctx.ci.draw_texture_rect(tex, Rect2(r.position + d, r.size), false, Color(gc.r * 4.0, gc.g * 4.0, gc.b * 4.0, gc.a))
-		var br = 1.35 if hot else 1.1   # 提亮：唔好同夜色地面撈埋
+		var br = 1.35 if hot else (1.2 if glow else 1.1)   # 提亮：唔好同夜色地面撈埋
 		ctx.ci.draw_texture_rect(tex, r, false, ctx._mod() * Color(br, br, br * 0.95, 1.0))
 		ctx.ci.draw_set_transform_matrix(Transform2D.IDENTITY)
 	else:
