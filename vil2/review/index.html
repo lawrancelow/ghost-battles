@@ -52,100 +52,38 @@ textarea:focus,button:focus-visible{outline:2px solid var(--red);outline-offset:
 <body>
 <header>
 <h1>大排檔前大更新＋過勞鬼市集・試稿意見表</h1>
-<p class="lead">還沒審的「第三輪」排在最前面，審過的在後面。每張圖寫明用途。點圖可放大。每張選「選用／要改／不用」，有意見直接寫在框裡，打完字會自動保存，統籌會直接讀取並交給美術組。</p>
+<p class="lead">這裡只留下還沒審的；你審過的都已收起。每張圖寫明用途。點圖可放大。每張選「選用／要改／不用」，有意見直接寫在框裡，打完字會自動保存，統籌會直接讀取並交給美術組。</p>
 <div class="status" id="st">正在連接保存服務…</div>
 </header>
 <main>
-<section><h2>第三輪（11 月 28 日下午新畫的 27 張，待審）</h2><div class="grid" id="g7"></div></section>
-<section><h2>一、已審：過勞鬼市集試稿</h2><div class="grid" id="g5"></div></section>
-<section><h2>二、已審：爽感包</h2><div class="grid" id="g6"></div></section>
-<section><h2>三、已審：第二輪</h2><div class="grid" id="g3"></div></section>
-<section><h2>四、已審：女主專屬版劇情插圖（10 張）</h2><div class="grid" id="g4"></div></section>
-<section><h2>五、已審：劇情插圖（老電視框播放）</h2><div class="grid" id="g1"></div></section>
-<section><h2>六、已審：遊戲內美術</h2><div class="grid" id="g2"></div></section>
-<section><h2>七、已定：KPI 逾期懲罰（你選了「中」）</h2>
-<div class="kpi" id="kpi">
-<label><input type="radio" name="kpi" value="輕"><span><b>輕</b>：冥界老闆來罵一頓（劇情），倒數重來，不扣任何東西。</span></label>
-<label><input type="radio" name="kpi" value="中"><span><b>中（建議）</b>：Bryan 來搶功，拿走倉庫 10% 某資源，村裡掛「本月最佳員工：Bryan」橫幅；達標後撕掉橫幅、拿回一半資源。</span></label>
-<label><input type="radio" name="kpi" value="重"><span><b>重</b>：隨機一隻打工鬼被「調職」離村 10 分鐘，村長扣「年終」冥幣 15%。鬼不會消失。</span></label>
-<textarea data-k="kpi_note" placeholder="其他意見（可留空）"></textarea>
-<div class="saved" data-s="kpi"></div>
-</div></section>
+<section><h2>新：化寶爐包裹畫面＋「鬼怪」導航圖示（10 張，Gemini 畫）</h2><div class="grid" id="g8"></div></section>
+<section><h2>還沒審的 6 張（Gemini 畫的第 5、6 章商品與攤位）</h2><div class="grid" id="g7"></div></section>
 </main>
 <div id="zoom"><img alt=""></div>
 <script>
 {
 const items=[
-{id:"n_lobby_m",g:7,name:"地府集團大堂（男主）",use:"男主版劇情插圖（老電視框播放）",desc:"黑白無常帶男主排隊取號。"},
-{id:"n_office_m",g:7,name:"龐總辦公室（男主）",use:"男主版劇情插圖",desc:"男主站在龐總辦公桌前。"},
-{id:"n_exile_m",g:7,name:"流放蓋章（男主）",use:"男主版劇情插圖",desc:"龐總蓋章把男主流放到荒村。"},
-{id:"n_tavern_m",g:7,name:"陰間酒館開張（男主）",use:"男主版劇情插圖",desc:"男主在酒館吧台，老闆娘三更嬸。"},
-{id:"n_stall_m",g:7,name:"市集前奏／巡村（男主）",use:"男主版劇情插圖",desc:"美術組說這張沒有放大細看，請留意有沒有文字、鬼的腳、手上拿東西。"},
-{id:"n_pang_m",g:7,name:"龐總巡村考核（男主）",use:"男主版劇情插圖",desc:"同上，沒有放大細看。"},
-{id:"n_flood_m",g:7,name:"化寶爐包裹淹沒（男主）",use:"男主版劇情插圖",desc:"同上，沒有放大細看。"},
-{id:"n_note_m",g:7,name:"化寶爐收到的東西（男主）",use:"男主版劇情插圖",desc:"同上，沒有放大細看。"},
-{id:"n_stall_f",g:7,name:"市集前奏／巡村（女主，修正版）",use:"女主版劇情插圖：修掉背景工人露出的腿",desc:"您之前已選用原圖，這張是修正版。"},
-{id:"n_caught",g:7,name:"被抓包（共用）",use:"男女主共用劇情插圖",desc:"沒有放大細看。"},
-{id:"n_he",g:7,name:"何大睡被鬧鐘吵醒（共用）",use:"KPI 第 2 關考核官何大睡的劇情插圖",desc:"鬧鐘有鐘面刻度（沒有數字），介意的話會改。"},
-{id:"n_qian",g:7,name:"錢不漏咬冥幣（共用）",use:"KPI 第 3 關考核官錢不漏的劇情插圖",desc:""},
-{id:"n_cloth",g:7,name:"衣街 重畫",use:"市集第二條街背景，按您意見換佈局",desc:"兩側騎樓店面的直街。"},
-{id:"n_weapon",g:7,name:"兵器街 重畫",use:"市集第三條街背景，按您意見換佈局",desc:"圍著中央大鍛爐的環形廣場，俯視。"},
-{id:"n_acc",g:7,name:"飾品街 重畫",use:"市集第四條街背景，按您意見換佈局",desc:"沿河小橋與階梯的錯層小巷，有船攤。"},
-{id:"n_ow_cloth",g:7,name:"店員過勞四段：衣街店員",use:"過勞營業攤位動畫，照您選用的方向畫的第 2 款",desc:""},
-{id:"n_ow_weapon",g:7,name:"店員過勞四段：兵器街店員",use:"過勞營業攤位動畫第 3 款",desc:"目前只取回中解析度，選用後會取回原圖。"},
-{id:"n_ow_acc",g:7,name:"店員過勞四段：飾品街店員",use:"過勞營業攤位動畫第 4 款",desc:"目前只取回中解析度，選用後會取回原圖。"},
-{id:"n_named1",g:7,name:"有名字的普通名鬼（一）",use:"陰間酒館可遇到的有名字普通鬼，整格圖，程序切開使用",desc:""},
-{id:"n_named2",g:7,name:"有名字的普通名鬼（二）＋椰子砸死鬼",use:"同上；含荒村裡睡著的名鬼「椰子砸死鬼」",desc:""},
-{id:"n_people",g:7,name:"市集人物頭像：甄好賣、評論家甘先生、限時大客 6 位",use:"市集考核官、評論家系統、限時大客的頭像",desc:""},
-{id:"n_regulars",g:7,name:"熟客 8 位",use:"市集熟客系統的頭像",desc:"美術組自己指出：膚色偏活人，和其他鬼不一致；魏大狀穿黑袍白領巾（律師袍），算不算西方元素請您判斷。"},
-{id:"n_staff",g:7,name:"櫃檯員、巡邏隊與治安事件小圖",use:"櫃檯員 2 款、巡邏隊 2 款，小偷、抓賊、插隊、吵架",desc:""},
-{id:"n_goods1",g:7,name:"第 1 章商品 12 樣",use:"市集第 1 章各攤賣的商品圖示",desc:""},
-{id:"n_goods2",g:7,name:"第 2 章商品 9 樣＋Toyol、空白海報、裝修中門面",use:"市集第 2 章商品圖示",desc:"美術組自己指出：防盜紙褲畫成布料工裝褲，不像紙紮；竹蒸籠頭盔沒有小腳。"},
-{id:"n_stall1",g:7,name:"第 1 章新攤位 5 台 × 三段外觀",use:"攤位升級時的三段外觀",desc:""},
-{id:"n_props",g:7,name:"道具 16 樣",use:"考核官配件 5、巡邏臂章、哨子、錢箱、加班牌開關、星級牌、街名牌鎖開、櫃檯",desc:""},
-{id:"m_gate_a",g:5,name:"市集牌坊 A（石木牌坊）",use:"過勞鬼市集入口：進市集時的第一個畫面，也用作開張劇情插圖的底",desc:"瓦頂石木牌坊、紅燈籠、排隊的鬼客，一隻小鬼舉牌攬客。牌匾留空，文字由程序加。A、B 二選一。"},
-{id:"m_gate_b",g:5,name:"市集牌坊 B（竹棚夜市門）",use:"同上，二選一",desc:"竹棚搭的夜市門、彩燈串、掛金元寶，售票亭裡的店員在打瞌睡，紅繩排隊欄。"},
-{id:"m_food",g:5,name:"食街",use:"市集第一條街背景（一次只顯示一條街）：賣包子、湯麵等食物",desc:"蒸籠攤、紅色塑膠凳、彩色帆布棚。攤位招牌留空。"},
-{id:"m_cloth",g:5,name:"衣街",use:"市集第二條街背景：賣紙衣、服裝",desc:"掛衣架、布匹、縫紉機、立鏡、試衣簾。"},
-{id:"m_weapon",g:5,name:"兵器街",use:"市集第三條街背景：賣武器裝備",desc:"打鐵爐、鐵砧、盾牌、盔甲架、水桶。"},
-{id:"m_acc",g:5,name:"飾品街",use:"市集第四條街背景：賣飾品",desc:"玻璃櫃、蓮花燈、流蘇掛飾、鬼火，色調偏紫藍。"},
-{id:"m_luxury",g:5,name:"奢侈品店",use:"市集第五條街背景：第 3 章回陽間之後才開",desc:"金色大門面、紅幔、紅地毯和圍欄、門口保安。請特別看：金色捲草雕飾和穿西裝戴墨鏡的保安，算不算西方元素？算的話我會改成東亞樣式（例如描金木雕、穿長衫的門神保安）。"},
-{id:"m_overwork",g:5,name:"店員過勞四段動作",use:"過勞營業核心玩法：店員由拼命→累趴→靈魂出竅→被餵包子復活的攤位動畫",desc:"由上到下四個狀態。確認方向後再做 4 款店員。"},
-{id:"j_overview",g:6,name:"爽感包總覽",use:"全遊戲手感強化：數字滾動、暴擊大字、連殺、王登場、戰力總值、突破演出、慶祝粒子、收成數字飛向頂欄；設定裡可以關",desc:"八格實機截圖。請看字的大小、演出會不會太吵或擋住畫面。"},
-{id:"j_coins",ext:"gif",g:6,name:"冥幣數字滾動 前後對比",use:"收錢時頂欄數字由直接跳變改為滾動上升",desc:"動圖：關閉與開啟爽感特效的對比。"},
-{id:"a1",g:1,name:"荒村廢墟全景 第二版",use:"開場劇情插圖：主角剛被流放到村子時看到的荒村；也作為全體畫風基準",desc:"血紅月亮、歪牌坊、封住的井、塌掉的包子灶、紙紮殘骸。遊玩地圖仍用原本村子。"},
-{id:"a2",g:1,name:"荒村重建完成版",use:"劇情插圖：全村重建完成、點燈時播放，和廢墟版同一角度作前後對比",desc:"燈籠全亮、屋頂修好、包子鋪冒煙、稻田轉綠、無腳小鬼在幹活。"},
-{id:"b1",g:1,name:"孟婆遞湯（男主）第一版",use:"開場劇情插圖：孟婆遞入職湯、主角嫌噁心那一幕（女主會另畫她自己的版本）",desc:"孟婆笑著遞眼珠湯、額頭冒青筋；主角捂嘴反胃；黑白無常在後面偷笑。"},
-{id:"b2",g:1,name:"孟婆遞湯（男主）第二版",use:"同上，二選一",desc:"特寫：孟婆把湯匙硬塞到主角嘴邊，主角雙手交叉拒絕，橋上排隊的鬼在圍觀。"},
-{id:"c1",g:1,name:"牛頭馬面收賄 第一版",use:"KPI 考核賄賂成功時播放的劇情插圖（每區老闆不同，這張是畫風樣板）",desc:"主角遞包子，馬面別過臉但手已接住，牛頭寫收據，戴墨鏡的區域老闆在打瞌睡。"},
-{id:"c2",g:1,name:"牛頭馬面收賄 第二版",use:"同上，二選一",desc:"公堂版：老闆從墨鏡上方斜眼看，牛頭馬面背手掌心朝上，一個收冥幣、一個收包子。"},
-{id:"g1",g:2,name:"酒館普通鬼 拼裝測試",use:"陰間酒館可招募的普通鬼外觀：身體＋表情＋髮型帽子＋服飾＋配件隨機組合，數量不限",desc:"第一批部件拼出的 12 隻。確認方向後量產到 6 款身體、40 多個部件、稀有種光暈與特殊服飾。"},
-{id:"l1",g:3,name:"B2／C1／C2 分層對照",use:"動態劇情插圖用：每張拆成乾淨背景＋每個角色獨立透明圖，程序讓角色各自動起來",desc:"左為原圖、右為拆層後重組。B2 孟婆（拉遠全身）、C1 收賄打瞌睡版、C2 收賄公案版。老闆都已改宋朝官服；桌子另拆一層蓋住老闆下半身。驚嚇符號、陰影之後用特效補。"},
-{id:"c3",g:3,name:"C2 收賄公案版（宋朝官服）",use:"KPI 賄賂成功時的劇情插圖，按意見改宋朝官服",desc:"老闆戴展腳幞頭、穿圓領公服，從墨鏡上方斜眼看；牛頭馬面背手掌心朝上收冥幣和包子。"},
-{id:"g2",g:3,name:"酒館普通鬼 第二輪拼裝",use:"陰間酒館可招募的普通鬼外觀：按你要求加入 A2 鬼村民那樣的造型",desc:"新增 8 款整頭（紅頭巾、白布包頭老伯、雙髻、瓜皮帽掌櫃、斗笠、辮子、花頭巾、宋谷帽）＋8 款身體＋4 套稀有服飾（戲服、宋朝官袍、道袍、娘惹婚服，腳下紫／金光暈）。隨機拼 24 隻。"},
-{id:"o1",g:3,name:"廢墟前景遮擋素材",use:"解決廢墟建築「浮起來」：疊在建築前面遮住底邊，清理時逐步減少",desc:"廢墟用：雜草碎瓦 4 款、斷木、碎磚、破紙紮、枯枝；修復中用：木料堆、新磚堆、繩索麻袋、工具箱。"},
-{id:"f_lobby",g:4,name:"地府集團大堂",use:"女主版劇情插圖（老電視框播放）",desc:"黑白無常帶女主排隊攞籌（牛頭派籌）。手上籌號有幾條塗鴉線，不是文字。"},
-{id:"f_office",g:4,name:"龐總辦公室",use:"女主版劇情插圖（老電視框播放）",desc:"女主站在龐總辦公桌前，龐總翻文件。"},
-{id:"f_soup",g:4,name:"孟婆遞湯（女主專屬）",use:"女主版劇情插圖（老電視框播放）",desc:"女主推眼鏡、拿筆戳湯面，全身入鏡；孟婆氣得冒青筋。"},
-{id:"f_exile",g:4,name:"流放蓋章",use:"女主版劇情插圖（老電視框播放）",desc:"龐總蓋章流放女主，孟婆在旁把湯倒進盆栽。"},
-{id:"f_tavern",g:4,name:"陰間酒館開張",use:"女主版劇情插圖（老電視框播放）",desc:"老闆娘三更嬸遞「孟婆湯 Lite」，女主坐吧台。"},
-{id:"f_bribe",g:4,name:"收賄（女主版）",use:"女主版劇情插圖（老電視框播放）",desc:"女主遞包子，馬面接，牛頭寫收據，老闆宋朝官服打瞌睡。"},
-{id:"f_stall_hook",g:4,name:"大排檔前奏／巡村",use:"女主版劇情插圖（老電視框播放）",desc:"女主、龐總、小紙在村裡。右上背景有一個坐著的工人露出腿，要修；小紙是照文字畫的，可能和現有立繪不同。"},
-{id:"f_pang_visit",g:4,name:"龐總巡村考核",use:"女主版劇情插圖（老電視框播放）",desc:"龐總帶牛頭馬面來村裡考核，女主緊張陪同。"},
-{id:"f_joss_flood",g:4,name:"化寶爐包裹淹沒",use:"女主版劇情插圖（老電視框播放）",desc:"化寶爐修好，三個月積壓的包裹一次湧出，牛頭穿郵差制服。"},
-{id:"f_joss_note",g:4,name:"奶茶與道歉信",use:"女主版劇情插圖（老電視框播放）",desc:"女主收到組員燒來的珍珠奶茶和道歉信，邊喝邊哭笑。"},
-{id:"h1",g:2,name:"荒村建築三態（10 棟）",use:"遊戲內原村子地圖上的建築：荒村重建時每棟由廢墟→修復中→完成（完成版沿用現有圖），位置不變",desc:"每行左起廢墟、修復中、完成：鬼宅、伐木場、糯米田、棺材鋪、包子鋪、倉庫、民宅、訓練營、招魂台、化寶爐。照現有建築手繪質感畫，蠟筆味較淡；訓練營有矛頭盾牌擺設（非角色手持）。"},
-{id:"f1",g:2,name:"化寶爐 三種狀態",use:"遊戲內化寶爐建築：前期冥幣來源；荒村重建時由廢墟→修復中→完成",desc:"左起：原版對照、廢墟版、修復中（竹架＋帆布）、完成版（蠟筆風重繪）。"}
+{id:"r9_nav_a",g:8,name:"「鬼怪」導航圖示 A：女鬼爬出框（左邊＋下邊伸手）",use:"底部導航第二格「鬼怪」（上排左：平時；右：選中時紅底；下排：放進遊戲底欄的樣子）",desc:"最有爬出來的動感，但臉偏寫實恐怖，和其他四格的畫風差一點；縮到手機大小時，爬出框的手不太明顯。選中版是 Gemini 另畫的，姿勢有走樣，選了這款會再對齊。"},
+{id:"r9_nav_b",g:8,name:"「鬼怪」導航圖示 B：女鬼趴在框下沿",use:"底部導航第二格「鬼怪」（上：大圖；下：放進底欄）",desc:"臉最接近原本那隻鬼的畫風。缺點：垂下框外的長髮會蓋住下面的「鬼怪」兩個字，選這款要把頭髮剪短。選中（紅底）版選定後再畫。"},
+{id:"r9_nav_c",g:8,name:"「鬼怪」導航圖示 C：女鬼從左上角探出頭（美術組推薦）",use:"底部導航第二格「鬼怪」（上排左：平時；右：選中時紅底；下排：放進遊戲底欄）",desc:"縮到手機大小最清楚：頭、手、頭髮都伸出框外，不會蓋字。注意：平時版的底是黑色，不是其他四格的墨綠；選中版頭髮被畫成棕色。選這款會把底色調回墨綠、頭髮統一成黑色。"},
+{id:"r9_fire_a",g:8,name:"化寶爐火 A：磚砌爐口＋中火",use:"「陽間包裹到！」畫面下方的爐火（取代現在的平面卡通火＋磚條；右邊是放進畫面的樣子）",desc:"火比較小，大部分被信紙和名牌擋住。"},
+{id:"r9_fire_b",g:8,name:"化寶爐火 B：銅金爐（廟裡燒金紙的大鼎）",use:"「陽間包裹到！」畫面下方的爐火（右邊是放進畫面的樣子）",desc:"造型最像真實的金爐，但比較高，要放小一點才不會擋到包裹。"},
+{id:"r9_fire_c",g:8,name:"化寶爐火 C：磚砌爐口＋大火（美術組推薦）",use:"「陽間包裹到！」畫面下方的爐火（右邊是放進畫面的樣子）",desc:"火最旺，燒著的金紙和紙屑往上飄，接上包裹浮出來的動作最順。程序組接的時候會讓火苗輕輕跳動。"},
+{id:"r9_money_a",g:8,name:"「一疊冥幣」包裹 A：一疊冥鈔綁紅繩",use:"化寶爐開出「一疊冥幣」時浮出來的物品（現在是紅色方盒＋金絲帶）",desc:"細看最像冥鈔，但扁平，放在畫面上顯得小。"},
+{id:"r9_money_b",g:8,name:"「一疊冥幣」包裹 B：兩疊金紙磚＋飄落散紙（美術組推薦）",use:"化寶爐開出「一疊冥幣」時浮出來的物品",desc:"份量感足、遠看也認得出是紙錢。"},
+{id:"r9_parcel_a",g:8,name:"通用包裹 A：紅色紙紮禮盒＋紅金繩",use:"還沒有專屬圖的包裹（7 款：紙紮貓、紙紮屋 3 款、文件 2 款、一款盒子）和預設包裹",desc:"盒上的黃色地址條有像字的塗線。右邊預覽沿用了「一疊冥幣」的名牌，實際會顯示包裹自己的名字。"},
+{id:"r9_parcel_b",g:8,name:"通用包裹 B：米黃紙紮盒＋麻繩紅籤",use:"同上（沒有專屬圖的包裹）",desc:"顏色和紅色名牌、紅色爐火拉開距離，比較不會糊成一片。右邊預覽沿用了「一疊冥幣」的名牌。"},
+{id:"r8_goods5",g:7,name:"第 5 章商品 16 樣（Gemini 畫）",use:"市集第 5 章商品圖示",desc:"美術組建議重做兩格：停擺錶畫成一般金屬腕錶，不像紙紮；Neckflip 卡上的小鬼是白布幽靈造型，偏西式。"},
+{id:"r8_stall5a",g:7,name:"第 5 章新攤位（一）× 三段外觀（Gemini 畫）",use:"攤位升級時的三段外觀",desc:""},
+{id:"r8_stall5b",g:7,name:"第 5 章新攤位（二）× 三段外觀（Gemini 畫）",use:"攤位升級時的三段外觀",desc:""},
+{id:"r8_goods6",g:7,name:"第 6 章商品 16 樣（Gemini 畫）",use:"市集第 6 章商品圖示",desc:"美術組建議重做兩格：晉升胸章是綬帶花結款，偏西式；公文夾盾只是一塊黑板夾，不太像盾。便當的報紙盒上有像字的塗線。"},
+{id:"r8_stall6a",g:7,name:"第 6 章新攤位（一）× 三段外觀（Gemini 畫）",use:"攤位升級時的三段外觀",desc:""},
+{id:"r8_stall6b",g:7,name:"第 6 章新攤位（二）× 三段外觀（Gemini 畫）",use:"攤位升級時的三段外觀",desc:"美術組建議重做：員工餐券攤第三段的貨品畫得像一串香蕉。（若這個攤不在這張，就在上一張）"},
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const card=it=>`<article class="card" data-id="${it.id}"><img src="img/${it.id}.${it.ext||"jpg"}" alt="${esc(it.name)}" loading="lazy"><div class="body"><div class="top"><span class="id">${it.id.toUpperCase()}</span><span class="name">${esc(it.name)}</span></div><div class="use"><span>用途：</span>${esc(it.use)}</div><div class="desc">${esc(it.desc)}</div><div class="pick">${[["ok","選用"],["fix","要改"],["no","不用"]].map(([v,t])=>`<button type="button" data-v="${v}" aria-pressed="false">${t}</button>`).join("")}</div><textarea data-k="${it.id}" placeholder="意見（例如：顏色再暗一點、表情不夠誇張…）"></textarea><div class="saved" data-s="${it.id}"></div></div></article>`;
-document.getElementById("g1").innerHTML=items.filter(i=>i.g==1).map(card).join("");
-document.getElementById("g2").innerHTML=items.filter(i=>i.g==2).map(card).join("");
-document.getElementById("g3").innerHTML=items.filter(i=>i.g==3).map(card).join("");
-document.getElementById("g4").innerHTML=items.filter(i=>i.g==4).map(card).join("");
 document.getElementById("g7").innerHTML=items.filter(i=>i.g==7).map(card).join("");
-document.getElementById("g5").innerHTML=items.filter(i=>i.g==5).map(card).join("");
-document.getElementById("g6").innerHTML=items.filter(i=>i.g==6).map(card).join("");
+document.getElementById("g8").innerHTML=items.filter(i=>i.g==8).map(card).join("");
 const st=document.getElementById("st");
 const state={};
 let db=null;const timers={};
@@ -167,12 +105,12 @@ document.querySelectorAll(".card").forEach(c=>{
 });
 state.kpi={pick:"",note:""};
 document.querySelectorAll('#kpi input').forEach(r=>r.addEventListener("change",()=>{state.kpi.pick=r.value;queue("kpi")}));
-document.querySelector('#kpi textarea').addEventListener("input",e=>{state.kpi.note=e.target.value;queue("kpi")});
+document.querySelector('#kpi textarea')?.addEventListener("input",e=>{state.kpi.note=e.target.value;queue("kpi")});
 document.getElementById("zoom").addEventListener("click",e=>e.currentTarget.style.display="none");
 document.addEventListener("keydown",e=>{if(e.key=="Escape")document.getElementById("zoom").style.display="none"});
 function apply(k,d){
   if(!d)return;state[k]={pick:d.pick||"",note:d.note||""};
-  if(k=="kpi"){document.querySelectorAll('#kpi input').forEach(r=>r.checked=r.value==d.pick);document.querySelector('#kpi textarea').value=d.note||"";return}
+  if(k=="kpi"){document.querySelectorAll('#kpi input').forEach(r=>r.checked=r.value==d.pick);{const _t=document.querySelector('#kpi textarea');if(_t)_t.value=d.note||"";}return}
   const c=document.querySelector(`.card[data-id="${k}"]`);if(!c)return;
   c.querySelectorAll(".pick button").forEach(b=>b.setAttribute("aria-pressed",b.textContent==d.pick?"true":"false"));
   c.querySelector("textarea").value=d.note||"";
