@@ -345,6 +345,9 @@ static func _submit(main, gid: String) -> void:
 		chain.append(["kpi_banner_down", (L("追回：%s", "追回：%s") % "、".join(a)) if a.size() else ""])
 	_chain(main, chain, func():
 		if main.has_method("show_banner"): main.show_banner(L("考核達標！", "考核達標！"))
+		var nx = KG.active_gate()   # [pace] 下一位考核官有休息期：交代一句（提示，唔彈窗）
+		if nx != "" and KG.rest_left(nx) > 0.0 and main.has_method("show_toast"):
+			main.show_toast(L("牛頭：「收工！返地府開季度會，下季度先再嚟。」馬面：「開幾耐？」牛頭：「睇老細心情。」", "牛頭：「收工！回地府開季度會，下季度再來。」馬面：「開多久？」牛頭：「看老闆心情。」"))
 		if main.has_method("refresh"): main.refresh())
 static func _chain(main, keys: Array, done: Callable) -> void:
 	if keys.is_empty():
@@ -354,8 +357,15 @@ static func _chain(main, keys: Array, done: Callable) -> void:
 	play(main, str(k[0]) if k is Array else str(k), str(k[1]) if k is Array else "", func(): _chain(main, keys, done))
 
 # ---------------- 每格：逾期（Bryan） ----------------
+static var _resting := {}   # [pace] 休息期完：提示一次（唔彈窗）
 static func eat_news(main) -> void:
 	KG.tick()
+	var ag = KG.active_gate() if KG.on() else ""
+	if ag != "":
+		var r = KG.rest_left(ag) > 0.0
+		if _resting.get(ag, false) and not r and KG.turn(ag) and main != null and main.has_method("show_toast"):
+			main.show_toast(L("考核官「%s」到咗村口，撳任務條開始考核", "考核官「%s」到村口了，點任務條開始考核") % str(KG.gate(ag).get("boss_n", "")))
+		_resting[ag] = r
 	while KG.NEWS.size() > 0:
 		var n = KG.NEWS.pop_front()
 		if str(n.get("kind")) != "bryan": continue

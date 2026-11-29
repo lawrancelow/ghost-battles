@@ -280,7 +280,7 @@ func onLevelUp(lv: int) -> void:
 	banner.emit("升級！Lv %d" % lv + ("　解鎖【%s】" % u.name if u else ""))
 	if u:
 		var lines: Array = u.lines.duplicate(); lines.append(["旁白", "解鎖：" + u.desc])
-		story_req.emit({"style": "sys", "lines": lines}, Callable())
+		load("res://game/pace/pace.gd").push({"style": "sys", "lines": lines})   # [pace]
 	if lv == 4 and not S.seen.get("gift_xiaozhi", false):
 		story_req.emit("gift_xiaozhi", Callable())
 		story_req.emit("gift_xiaozhi2", func(): joinGhost("xiaozhi"))

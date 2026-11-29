@@ -240,7 +240,8 @@ static func _announce() -> void:
 	var s = st(); var Sk = _g("Skits")
 	if s == null or Sk == null or not J.t(J.mc(Sk, "quiet", [])): return
 	var zon = load("res://game/zone/zone_data.gd").on()
-	if zon and not load("res://game/zone/landmark.gd").street_ok(): return   # [outgate] [landmark] 冥街夜市要等無名義山開咗先出「今晚登台」提示
+	if zon and not load("res://game/zone/landmark.gd").street_ok(): return
+	if load("res://game/rebuild/rb.gd").ever() and not load("res://game/zone/landmark.gd").street_ok(): return   # [pace] 荒村開局：冥街夜市未開唔好叫人去睇棟篤笑   # [outgate] [landmark] 冥街夜市要等無名義山開咗先出「今晚登台」提示
 	for b in BITS:
 		if ok(b) and not J.t(J.gp(J.gp(s, "ann"), b.id)) and not J.t(J.gp(J.gp(s, "seen"), b.id)):
 			J.sp(J.gp(s, "ann"), b.id, 1.0)

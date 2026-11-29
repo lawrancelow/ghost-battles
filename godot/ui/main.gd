@@ -342,6 +342,7 @@ func _process(dt: float) -> void:
 			_boot_diag.offset_left = 8; _boot_diag.offset_right = -8; _boot_diag.offset_top = 40; loading.add_child(_boot_diag)
 			DisplayServer.clipboard_set(log_tail(200))
 		return
+	load("res://game/pace/pace.gd").pump(self)   # [pace] 升級獎勵對白排隊：得閒＋相隔 45 秒先出
 	_process_js_state()
 	if not G.S.is_empty():   # [ux] 庫存監察（倉庫總覽／頂欄 +n）
 		load("res://game/econ/stock_watch.gd").tick(dt); _res_float(dt)
@@ -387,6 +388,8 @@ static func OBm(): return load("res://game/onboard/ob.gd")
 func _kpi_go(gid: String) -> void:
 	var KGq = load("res://game/kpi/kpi_data.gd")
 	close_sheet()
+	if KGq.rest_left(gid) > 0.0:   # [pace] 考核官休息期
+		show_toast(KGq.rest_txt(gid)); return
 	if not KGq.turn(gid):
 		show_toast(OBm().T("繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會嚟巡查", "繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會來巡查"))
 		return

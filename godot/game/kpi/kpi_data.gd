@@ -133,11 +133,44 @@ static func turn(gid: String, c := -1) -> bool:
 	if not on_for(ci() if c < 0 else c) or passed(gid, c) or active_gate(c) != gid: return false
 	var gl = gates(c)
 	if not gl.is_empty() and str(gl[0].id) == gid and _rb_on() and not _rb_core_done(): return false
+	if rest_left(gid, c) > 0.0: return false   # [pace] 考核官「下季度先嚟」：上一段做完，自由經營一陣先到
 	return true
+
+# ---------------- [pace] 考核官休息期（老闆 11-29：考核唔好接連不斷） ----------------
+# 第一位（陳不辦）：新手連串任務做完、任務條第一次轉做考核之後 REST_FIRST 秒；之後每位：上一位達標後 REST 秒。
+# 已經開始咗嘅考核、舊存檔（冇記低時間）唔受影響；市集嘅甄好賣考核唔計（市集自己有節奏）。
+const REST_FIRST := 180.0
+const REST := 180.0
+static var rest_force := false   # 測試：GB_TEST 下預設冇休息期（舊測試照舊），pace 測試開
+static func _rest_on() -> bool: return rest_force or not OS.has_environment("GB_TEST")
+static func _now_s() -> float: return Time.get_unix_time_from_system()
+static func rest_left(gid: String, c := -1) -> float:
+	if not _rest_on() or gid == "": return 0.0
+	var g = gs(gid, c)
+	if J.t(g.get("started")) or J.t(g.get("ok")): return 0.0
+	var gd = gate(gid, c)
+	if str(gd.get("boss", "")) == "zhen": return 0.0
+	var gl = gates(c); var idx = -1
+	for i in gl.size(): if str(gl[i].id) == gid: idx = i; break
+	if idx < 0: return 0.0
+	var from := 0.0; var need := REST
+	if idx == 0:
+		if not _rb_on() or not _rb_core_done(): return 0.0
+		from = J.num(g.get("shown_at", 0.0)); need = REST_FIRST   # 由任務條第一次轉做呢個考核計（新手連串任務做完，先畀玩家自由玩一陣）
+	else:
+		from = J.num(gs(str(gl[idx - 1].id), c).get("at", 0.0))
+	if from <= 0.0: return 0.0
+	return maxf(0.0, need - (_now_s() - from))
+static func rest_txt(gid: String) -> String:
+	var m = int(ceil(rest_left(gid) / 60.0))
+	var nd = []   # 下季度要乜：預告，畀玩家有目標慢慢準備
+	for n in gate(gid).get("need", []): if n is Dictionary: nd.append("%s %d" % [str(n.get("label", "")), int(J.num(n.get("n", 0)))])
+	var who = str(gate(gid).get("boss_n", ""))
+	return T("「%s」開完會約 %d 分鐘後嚟\n要：%s", "「%s」開完會約 %d 分鐘後到\n要：%s") % [who, maxi(1, m), "、".join(nd)]
 # [p61] 考核要求起嘅建築（例如陳不辦要「民宅可住」）：輪到呢個考核就當解鎖，唔使等舊主線任務（避免卡死）
 static func wants_bld(id: String) -> bool:
 	var gid = active_gate()
-	if gid == "" or not turn(gid): return false
+	if gid == "" or not (turn(gid) or rest_left(gid) > 0.0): return false   # [pace] 休息期都先開（玩家可以預先準備）
 	for n in gate(gid).get("need", []):
 		if n is Dictionary and str(n.get("kind", "")) == "bld" and str(n.get("key", "")) == id: return true
 	return false
@@ -163,10 +196,13 @@ static func cur_q(main_q):
 	if main_q != null and not (t in STALL_Q): return null
 	var gid = active_gate()
 	if gid == "": return null
+	var gsd = gs(gid)
+	if J.num(gsd.get("shown_at", 0.0)) <= 0.0 and not J.t(gsd.get("started")): gsd["shown_at"] = _now_s(); _save()   # [pace]
 	var gd = gate(gid)
 	var who = str(gd.get("boss_n", ""))
 	var tx = ""
-	if not turn(gid): tx = T("繼續重建村子，等考核官嚟巡查", "繼續重建村子，等考核官來巡查")
+	if rest_left(gid) > 0.0: tx = rest_txt(gid)   # [pace]
+	elif not turn(gid): tx = T("繼續重建村子，等考核官嚟巡查", "繼續重建村子，等考核官來巡查")
 	elif str(gd.get("opens", "")) == "flag:market": tx = T("通過龐總總考核（開過勞鬼市集）", "通過龐總總考核（開過勞鬼市集）")
 	else: tx = T("通過「%s」嘅 KPI 考核", "通過「%s」的 KPI 考核") % who
 	return {"t": "kpi", "kpi": true, "gid": gid, "n": 1.0, "go": "kpi:" + gid, "text": tx, "r": {}}
@@ -315,6 +351,7 @@ static func submit(gid: String) -> Dictionary:
 	if not all_met(gid): return {"ok": false, "why": "unmet"}
 	var g = gs(gid)
 	g["ok"] = true
+	g["at"] = _now_s()   # [pace] 達標時間：下一位考核官休息期由呢度計
 	var back = {}
 	for m in g.stolen:   # 撕橫幅：追回一半
 		var h = floorf(J.num(g.stolen[m]) * 0.5)

@@ -244,7 +244,7 @@ static func on_level_up(lv: float) -> void:
 	var S = _S(); var u = J.gp(_g("LEVEL_UNLOCKS"), lv)
 	_snd("levelUp"); _fx("banner", ["升級！Lv %s" % J.str(lv) + (("　解鎖【%s】" % J.str(u.name)) if J.t(u) else "")])
 	load("res://ui/juice.gd").celebrate_banner(true)   # [juice] 主公升級
-	if J.t(u): J.mc(_g("Story"), "queue", [{"style": "sys", "lines": u.lines + [["旁白", "解鎖：" + J.str(u.desc)]]}])
+	if J.t(u): load("res://game/pace/pace.gd").push({"style": "sys", "lines": u.lines + [["旁白", "解鎖：" + J.str(u.desc)]]})   # [pace] 升級獎勵對白：等玩家得閒先講（排隊，唔丟）
 	if lv == 4 and not J.t(S.seen.get("gift_xiaozhi")) and load("res://game/onboard/ob.gd").xz_due(true): xz_gift()   # [onboard] 舊玩家後備（新流程喺包子鋪起好就到）
 static func xz_gift() -> void:
 	load("res://game/onboard/ob.gd").xz_queued = true
