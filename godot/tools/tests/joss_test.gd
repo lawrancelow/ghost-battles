@@ -87,7 +87,7 @@ func all(t) -> void:
 	# ---------- 1. 計時派件 ----------
 	var j = _fresh(1)
 	var iv = JS.interval_ms(1)
-	_chk("1 級每件 40 分鐘", absf(iv - 40 * MIN_PER / JS.tscale()) < 1.0, iv / MIN_PER)
+	_chk("[p72] 1 級每件 3 分鐘", absf(iv - 3 * MIN_PER / JS.tscale()) < 1.0, iv / MIN_PER)
 	JS.now_override = 1.0e12 + iv - 1000.0
 	_chk("未夠鐘：0 件", JS.count() == 0)
 	JS.now_override = 1.0e12 + iv + 1000.0
@@ -98,13 +98,13 @@ func all(t) -> void:
 	# ---------- 2. 離線儲 3 件上限 ----------
 	j = _fresh(1)
 	JS.now_override = 1.0e12 + 10 * 3600000.0
-	_chk("離線 10 個鐘：最多 3 件", JS.count() == 3, JS.count())
+	_chk("[p72] 離線 10 個鐘：最多 5 件", JS.count() == 5, JS.count())
 	_chk("儲滿：停表（下一件喺而家之後）", J.num(j.next) > JS.now(), (J.num(j.next) - JS.now()) / MIN_PER)
 	_chk("儲滿：面板顯示 -1（滿）", JS.next_left_s() < 0)
 	JS.collect()
-	_chk("收咗一件：剩 2 件，唔會即刻補返", JS.count() == 2, JS.count())
+	_chk("[p72] 收咗一件：剩 4 件，唔會即刻補返", JS.count() == 4, JS.count())
 	JS.now_override += iv + 1000.0
-	_chk("再過一個間隔：補返到 3 件", JS.count() == 3, JS.count())
+	_chk("[p72] 再過一個間隔：補返到 5 件", JS.count() == 5, JS.count())
 
 	# ---------- 3. 收件入材料 ----------
 	j = _fresh(3); JS.now_override += JS.interval_ms(3) + 1000.0
@@ -123,7 +123,7 @@ func all(t) -> void:
 	_chk("收件：S.cnt.joss +1", J.num(s.cnt.get("joss", 0)) >= 1)
 
 	# ---------- 4. 升級效果 ----------
-	_chk("升級：間隔 1 級 > 5 級 > 10 級（40→20 分鐘）", JS.interval_min(1) > JS.interval_min(5) and JS.interval_min(5) > JS.interval_min(10) and absf(JS.interval_min(10) - 20.0) < 0.01, "%.1f/%.1f/%.1f" % [JS.interval_min(1), JS.interval_min(5), JS.interval_min(10)])
+	_chk("升級：間隔 1 級 > 5 級 > 10 級（[p72] 3→1 分鐘）", JS.interval_min(1) > JS.interval_min(5) and JS.interval_min(5) > JS.interval_min(10) and absf(JS.interval_min(10) - 1.0) < 0.01, "%.1f/%.1f/%.1f" % [JS.interval_min(1), JS.interval_min(5), JS.interval_min(10)])
 	_chk("升級：數量倍數 1 級 < 10 級", JS.qmul(1) < JS.qmul(10), "%.1f→%.1f" % [JS.qmul(1), JS.qmul(10)])
 	_chk("升級：稀有權重 1 級 < 10 級", JS.rare_mul(1) < JS.rare_mul(10))
 	var tiers = {1: {}, 10: {}}
