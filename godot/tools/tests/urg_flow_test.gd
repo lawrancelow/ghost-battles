@@ -421,7 +421,11 @@ func _do_gate(t, m, gid: String) -> void:
 							var ng = await _get_ghost(t, m)
 							if ng == null: await adv(t, 120.0); continue
 							for bid in ["b_bamboo", "b_well", "b_straw", "b_paper", "b_strip", "b_rope"]:
-								if CB.lv(bid) >= 1 and CB.slots(bid) > 0 and CB.assign(bid, ng.id): _ev("玩家", "派新招名鬼去 %s" % CB.bname(bid)); break
+								if CB.lv(bid) < 1 or CB.slots(bid) <= 0: continue
+								if CB.workers(bid).size() >= CB.slots(bid):   # [p66] 滿咗：只頂替普通鬼，唔好踢走名鬼
+									var w1 = CB.workers(bid)[0]
+									if str(w1.get("k", "")) == "afu" or w1.get("gen") is Dictionary or (J.G.get("GHOSTS") as Dictionary).has(str(w1.get("k", ""))): continue
+								if CB.assign(bid, ng.id): _ev("玩家", "派新招名鬼去 %s" % CB.bname(bid)); break
 						ok2 = KG.metric("named_working") >= float(p.need)
 					"self_sufficient":
 						ok2 = true
