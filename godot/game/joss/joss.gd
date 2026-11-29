@@ -67,8 +67,8 @@ static func letter(id: String) -> Dictionary:
 # ---------------- 數值 ----------------
 static func interval_min(l: int) -> float:   # 每件相隔（分鐘）
 	var k = clampi(l, 1, MAXLV)
-	return 40.0 - (k - 1) * 20.0 / (MAXLV - 1)
-static func cap() -> int: return 5 if early() else CAP   # [urg] 前期 90 秒一件，離線最多儲 5 件（約 7 分半）
+	return 3.0 - (k - 1) * 2.0 / (MAXLV - 1)   # [p72 joss] 老闆 11-29 21:39：前期唔好卡冥幣 → 祭品模式 3 分鐘（Lv1）→ 1 分鐘（Lv10）（舊 40→20 分鐘）
+static func cap() -> int: return 5   # [p72 joss] 離線最多儲 5 件（前期／祭品模式一樣）   # [urg] 前期 90 秒一件，離線最多儲 5 件（約 7 分半）
 static func interval_txt(l: int) -> String:   # [urg] 介面顯示實際間隔（前期係秒）
 	var sec = interval_ms(l) * tscale() / 1000.0
 	if sec < 600.0 and fmod(sec, 60.0) != 0.0: return T("%d 秒", "%d 秒") % int(round(sec))
@@ -337,6 +337,12 @@ static func collect() -> Dictionary:
 	var mats = {}
 	if g.get("mat") is Dictionary:
 		for k in g.mat: mats[str(k)] = J.num(mats.get(str(k), 0)) + round(J.num(g.mat[k]) * qmul(l) * (1.5 if big else 1.0))
+	# [p72 joss] 祭品模式每件都附冥幣（冥幣前期冇其他來源）：同前期公式
+	var cc = early_coins(l, big)
+	var s0 = S()
+	if s0 != null and cc > 0:
+		s0.res["coins"] = J.num(s0.res.get("coins", 0)) + cc
+		rw.append({"k": "coins", "n": cc, "label": T("冥幣 +%d", "冥幣 +%d") % int(cc), "icon": load("res://ui/res_icon.gd").path("coins")})
 	var bb = base_bundle(l, big)
 	for k in bb: mats[k] = J.num(mats.get(k, 0)) + bb[k]
 	for k in mats:
