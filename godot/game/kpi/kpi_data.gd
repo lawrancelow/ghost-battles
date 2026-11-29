@@ -143,7 +143,8 @@ const REST_FIRST := 180.0
 const REST := 180.0
 static var rest_force := false   # 測試：GB_TEST 下預設冇休息期（舊測試照舊），pace 測試開
 static func _rest_on() -> bool: return rest_force or not OS.has_environment("GB_TEST")
-static func _now_s() -> float: return Time.get_unix_time_from_system()
+static var t_add := 0.0   # 測試：快進時間（秒）
+static func _now_s() -> float: return Time.get_unix_time_from_system() + t_add
 static func rest_left(gid: String, c := -1) -> float:
 	if not _rest_on() or gid == "": return 0.0
 	var g = gs(gid, c)
