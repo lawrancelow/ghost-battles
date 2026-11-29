@@ -198,6 +198,8 @@ static func tap(village, x: float, y: float) -> bool:
 		var d = (e.p as Vector2).distance_to(p + Vector2(0, 10))
 		if d < bd: bd = d; best = e
 	if best != null: _hit_pile(village, best); return true
+	var hk = J.mc(village, "hitTest", [x, y]) if village != null else null   # [p66] 撳中樹／稻田就斬樹割稻：廢墟範圍唔好食咗（之前包子鋪廢墟遮住旁邊槐樹，箭頭指住棵樹都斬唔到）
+	var on_crop = hk is Dictionary and str(hk.get("kind", "")) in ["tree", "paddy"]
 	for b in ALL:
 		if is_open(b): continue
 		var bp = _pos(b)
@@ -205,7 +207,7 @@ static func tap(village, x: float, y: float) -> bool:
 		var on_sign = false   # [rebuild4] 撳腳邊木牌＝撳廢墟
 		if Spr.ok(b + "_ruin") and not fixing(b):
 			var sr = sign_rect(b); on_sign = Rect2(sr.position + bp, sr.size).grow(3.0).has_point(p)
-		if not on_sign and not (absf(x - bp.x) < hw and y > bp.y - 90 and y < bp.y + 14): continue
+		if not on_sign and (on_crop or not (absf(x - bp.x) < hw and y > bp.y - 90 and y < bp.y + 14)): continue
 		if b in ORDER:
 			if not on(): continue
 			_tap_ruin(village, b); return true

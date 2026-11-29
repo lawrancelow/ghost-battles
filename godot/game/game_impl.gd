@@ -387,7 +387,7 @@ func quest_complete() -> void:
 	if quest_cur() is Dictionary and quest_cur().get("kpi"): return   # [kpi] 考核虛擬任務唔郁 S.qi
 	var q: Dictionary = quest_cur(); S.qi = int(S.qi) + 1
 	var txt = give(q.r); sound.emit("coin")
-	toast.emit("任務完成：%s\n[b]%s[/b]" % [q.text, txt] + ("\n" + q.note if q.get("note") else ""))
+	toast.emit("任務完成：%s\n[b]%s[/b]" % [q.text, txt] + ("\n" + load("res://game/onboard/ob.gd").note_txt(q) if load("res://game/onboard/ob.gd").note_txt(q) != "" else ""))
 	var nq = quest_cur()
 	if nq and nq.get("onStart"):
 		for id in nq.onStart:

@@ -85,6 +85,14 @@ static func _patch_list(Q) -> void:
 	for k in EARLY: Q.append(by[k])
 	for q in rest: Q.append(q)
 
+# [p66] 任務完成提示嘅備註：荒村／考核存檔市集未開，唔好話「市集開放了」
+static func note_txt(q) -> String:
+	var n = str(q.get("note", "")) if q is Dictionary and q.get("note") else ""
+	if n == "": return ""
+	var KG = load("res://game/kpi/kpi_data.gd")
+	if n.find("過勞鬼市集") >= 0 and KG.on() and not KG.is_open("market"):
+		n = n.replace("；出村門外的過勞鬼市集開放了", "").replace("；出村門外嘅過勞鬼市集開咗", "")
+	return n
 static var _done := false
 static func apply() -> void:
 	var a = J.G.get("QUESTS"); var b = DB.D.get("QUESTS")

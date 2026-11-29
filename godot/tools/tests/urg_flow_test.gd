@@ -189,14 +189,21 @@ func _do_craft(t, q) -> String:
 	return "親手做（唔夠料就斬樹／割稻）"
 
 # 玩家搵一樣資源：槐木斬樹、糯米割稻、棺材板／普通包子親手做、冥幣等
+var _hand_dbg := 0
 func _hand(t, kind: String) -> bool:
 	var V = J.G.get("Village"); var S = _S()
+	if J.t(J.mc(J.G.get("Story"), "busy", [])): await _watch(t, _main(t))   # [p66] 玩家會先睇完對白先再斬樹
 	var arr = S.trees if kind == "tree" else S.paddy
 	for j in arr.size():
 		if J.num(arr[j]) > 0:
 			var p = J.cl(J.G.get("_pos_of"), null, []) if false else null
 			var P = J.G.get("TREE_POS") if kind == "tree" else J.G.get("PADDY_POS")
-			J.mc(V, "tap", [J.num(P[j][0]), J.num(P[j][1]) - (20.0 if kind == "tree" else 0.0)])
+			var tx = J.num(P[j][0]); var ty = J.num(P[j][1]) - (20.0 if kind == "tree" else 0.0)
+			J.mc(V, "tap", [tx, ty])
+			if V.hero.get("target") == null and _hand_dbg < 6:
+				_hand_dbg += 1
+				var m0 = _main(t)
+				_p("DBG tap %s#%d 冇反應：story=%s modal=%s sheet=%s hit=%s rbtap?=%s junk=%s" % [kind, j, str(J.mc(J.G.get("Story"), "busy", [])), str(J.mc(J.G.get("UI"), "modalOpen", [])), str(m0.sheet.visible), str(J.mc(V, "hitTest", [tx, ty])), str(RB.active()), str(_S().get("junk"))])
 			for k in 14:
 				await _w(t, 0.5)
 				if V.hero.get("target") == null and V.hero.get("act") == null: break
@@ -204,7 +211,7 @@ func _hand(t, kind: String) -> bool:
 	return false
 func _earn(t, k: String, need: float) -> bool:
 	var R = _S().res
-	for i in 60:
+	for i in 160:
 		var have = J.num(R.get(k, 0)) if k != "bao" else CM.amt("m_bao")
 		if have >= need: return true
 		match k:
@@ -218,6 +225,7 @@ func _earn(t, k: String, need: float) -> bool:
 				for j in 20:
 					await _w(t, 0.5)
 					if V.hero.get("target") == null and V.hero.get("act") == null: break
+				if need - J.num(R.get(k, 0)) > 12.0: await adv(t, 120.0)   # [p66] 差好多：好似玩家放住等鬼做（崗位產出），唔係淨係親手做
 			"coins":
 				var JS = load("res://game/joss/joss.gd")
 				if J.num(_S().bld.get("furnace", 0)) >= 1 and JS.count() > 0: await _collect_joss(t)
@@ -265,7 +273,11 @@ func _later(t, m, b: String) -> String:
 	var B = J.G.get("BUILDINGS"); var c = B[b].get("build") if B.get(b) is Dictionary else {}
 	if c is Dictionary and not c.is_empty() and not await _afford(t, c):
 		_issue("卡關", "起 %s 唔夠料：要 %s" % [RB.bname(b), str(c)], last_shot); return "唔夠料"
-	var bp2 = RB._pos(b); J.mc(J.G.get("Village"), "tap", [bp2.x, bp2.y - 30]); await _w(t, 0.5)
+	var bp2 = RB._pos(b)
+	for tr in 3:   # [p66] 玩家撳嗰下啱啱彈劇情（升級對白排隊彈出）：睇完再撳過
+		await _watch(t, m)
+		J.mc(J.G.get("Village"), "tap", [bp2.x, bp2.y - 30]); await _w(t, 0.5)
+		if m.sheet.visible: break
 	var fn = await _shot(t, "card_" + b)
 	_ev("建築卡", "%s｜%s" % [RB.bname(b), (_texts(m.sheet) if m.sheet.visible else "（冇彈卡）").left(100)], fn)
 	if not m.sheet.visible: _issue("錯誤", "清晒雜物撳 %s 廢墟冇彈建築卡" % RB.bname(b), fn)
@@ -300,6 +312,9 @@ func _get_mat(t, m, key: String, need: float, depth := 0) -> bool:
 			_ev("玩家", "%s 未開：%s → 升 %s" % [CB.bname(bid), zl, CB.bname(str(rq[1]))])
 			for k in 6:
 				if CB.lv(str(rq[1])) >= int(rq[2]): break
+				if CB.lv(str(rq[1])) >= CB.max_lv(str(rq[1])):   # [p66] 資源田頂咗鬼宅等級：跟遊戲指示（任務條「前往」）去升鬼宅
+					if not await _up_house(t, m): return false
+					continue
 				var uc = CB.up_cost(str(rq[1]), CB.lv(str(rq[1])))
 				for ck in uc: if not await _get_mat(t, m, str(ck), J.num(uc[ck]), depth + 1): return false
 				if not CB.upgrade(str(rq[1])): _issue("錯誤", "升唔到 %s（%s）" % [CB.bname(str(rq[1])), str(uc)]); return false
@@ -328,6 +343,21 @@ func _get_mat(t, m, key: String, need: float, depth := 0) -> bool:
 		if k == 20 and CM.amt(key) <= a0:
 			_issue("待查", "%s 等咗 20 分鐘冇產出（%s，崗位 %d 人，入料 %s）" % [key, CB.bname(bid), CB.workers(bid).size(), str(CB.starved(bid))]); break
 	return CM.amt(key) >= need
+
+func _up_house(t, m) -> bool:
+	var gid = KG.active_gate()
+	var st = KG.mat_step(gid) if gid != "" else {}
+	m._quest_go(); await _w(t, 0.5)
+	var fn = await _shot(t, "go_house")
+	_ev("前往", "材料指示：%s" % str(st.get("why", "（冇）")), fn)
+	if str(st.get("b", "")) != "house": _issue("錯誤", "資源田頂咗上限但「前往」冇帶去鬼宅：%s" % str(st), fn); return false
+	var h0 = J.num(_S().bld.get("house", 1))
+	var c = J.mc(J.G.get("F"), "upCost", ["house", h0])
+	if c is Dictionary and not await _afford(t, c): _issue("卡關", "升鬼宅搵唔夠料 %s" % str(c), fn); return false
+	_bld("house", "up"); await _w(t, 0.5); await _watch(t, m)
+	if J.num(_S().bld.get("house", 1)) <= h0: _issue("錯誤", "升鬼宅失敗", fn); return false
+	_ev("玩家", "升 鬼宅 → Lv%d" % int(J.num(_S().bld.get("house", 1))))
+	return true
 
 func _get_ghost(t, m):
 	if not TV.on(): return null
@@ -373,8 +403,13 @@ func _do_gate(t, m, gid: String) -> void:
 							var named = g.get("gen") is Dictionary or (J.G.get("GHOSTS") as Dictionary).has(str(g.get("k", "")))
 							if not named or str(g.k) == "afu" or (g.get("post") != null and str(g.post) != ""): continue
 							for bid in ["b_bamboo", "b_well", "b_straw", "b_paper", "b_strip", "b_rope", "b_wood", "b_rice", "b_plank", "b_bun"]:
-								if CB.lv(bid) >= 1 and CB.workers(bid).size() < CB.slots(bid) and CB.assign(bid, g.id):
-									_ev("玩家", "派名鬼去 %s" % CB.bname(bid)); break
+								if CB.lv(bid) < 1 or CB.slots(bid) <= 0: continue
+								var full = CB.workers(bid).size() >= CB.slots(bid)
+								if full:   # [p66] 玩家會將普通鬼調走、換名鬼上（「派遣」會頂替第一個）
+									var w0 = CB.workers(bid)[0]
+									if w0.get("gen") is Dictionary or (J.G.get("GHOSTS") as Dictionary).has(str(w0.get("k", ""))): continue
+								if CB.assign(bid, g.id):
+									_ev("玩家", "派名鬼去 %s%s" % [CB.bname(bid), "（頂替普通鬼）" if full else ""]); break
 						ok2 = KG.metric("named_working") >= float(p.need)
 					"self_sufficient":
 						ok2 = true
@@ -487,6 +522,16 @@ func all(t) -> void:
 						did = true; break
 					elif p.k == "mat":
 						await adv(t, 30.0); did = true; break
+					elif p.k == "make":   # [p66] 跟「前往」指示：鬼宅→資源田→起加工廠
+						var dms = KG.dev_make_step(gid)
+						m._quest_go(); await _w(t, 0.5)
+						if not dev_seen.has(gid + "_mk"):
+							dev_seen[gid + "_mk"] = true
+							var fmk = await _shot(t, "dev_make_" + gid)
+							_ev("前往", "%s 發展期要起加工廠：%s" % [gid, str(dms.get("why", "（冇指示）"))], fmk)
+							if dms.is_empty(): _issue("錯誤", "%s 發展期要起加工廠但冇指示" % gid, fmk)
+						await _get_mat(t, m, p.key, 1.0)
+						did = true; break
 					elif p.k == "fn":
 						if p.key == "named_hired":
 							if await _get_ghost(t, m) == null: await adv(t, 120.0)

@@ -389,6 +389,11 @@ func _kpi_go(gid: String) -> void:
 	var KGq = load("res://game/kpi/kpi_data.gd")
 	close_sheet()
 	if KGq.rest_left(gid) > 0.0:   # [pace] 考核官休息期：有要修嘅建築就帶鏡頭去（預先準備），講幾耐先到
+		var dms = KGq.dev_make_step(gid)   # [p66] 發展期要起加工廠：鏡頭去要撳嗰度＋講清楚點做
+		if KGq.dev_target_field() == "" and not dms.is_empty():
+			_nav_on("village")
+			J.mc(J.G.get("Village"), "focus", [dms.p.x, dms.p.y])
+			show_toast(str(dms.why)); return
 		if KGq.target_b() != "" or KGq.dev_target_field() != "":   # [urg] 發展新區：鏡頭去資源點
 			_nav_on("village")
 			var rp = J.mc(J.G.get("Village"), "questTarget", [])
@@ -397,7 +402,8 @@ func _kpi_go(gid: String) -> void:
 	if not KGq.turn(gid):
 		show_toast(OBm().T("繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會嚟巡查", "繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會來巡查"))
 		return
-	var tb = KGq.target_b()   # [p64] 未達標要起／修建築：鏡頭去嗰棟（或下一堆雜物），講要做咩；考核卡撳考核牌再睇
+	var started = J.t(KGq.gs(gid).get("started"))   # [p66] 考核官到咗未開始：撳任務條＝開始考核（播巡查、開始計時），唔好轉去指路
+	var tb = KGq.target_b() if started else ""   # [p64] 未達標要起／修建築：鏡頭去嗰棟（或下一堆雜物），講要做咩；考核卡撳考核牌再睇
 	if tb != "":
 		var RBk = load("res://game/rebuild/rb.gd")
 		_nav_on("village")
@@ -405,6 +411,12 @@ func _kpi_go(gid: String) -> void:
 		if p: J.mc(J.G.get("Village"), "focus", [p[0], p[1]])
 		var what = OBm().T("清%s周圍發光嘅雜物", "清掉%s周圍發光的雜物") % RBk.bname(tb) if RBk.active() and not RBk.is_open(tb) and not RBk.cleared(tb) and not RBk.fixing(tb) else OBm().T("撳%s，修好佢", "點%s，把它修好") % RBk.bname(tb)
 		show_toast(OBm().T("%s考核要%s：先%s", "%s考核要%s：先%s") % [str(KGq.gate(gid).get("boss_n", "")), RBk.bname(tb), what])
+		return
+	var ms = KGq.mat_step(gid) if started else {}   # [p66] 材料未夠：帶去要撳嗰度（出產建築／資源田／鬼宅），講清楚點拎
+	if not ms.is_empty():
+		_nav_on("village")
+		J.mc(J.G.get("Village"), "focus", [ms.p.x, ms.p.y])
+		show_toast(str(ms.why))
 		return
 	var op = str(KGq.gate(gid).get("opens", ""))
 	ZDm.reveal_poll(true)

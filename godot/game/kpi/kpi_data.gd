@@ -191,7 +191,32 @@ static func dev_prog(gid: String) -> Array:   # [{l, cur, n, met, k, key}]
 			"mat": cur = M().amt(str(nd.key))
 			"fn": cur = _metric(str(nd.key), "fn")
 		o.append({"l": T(nd.l[0], nd.l[1]), "cur": cur, "n": float(nd.n), "met": cur >= float(nd.n), "k": str(nd.k), "key": str(nd.key)})
+	# [p66] 下一位考核要嘅加工料（例如竹篾、竹紙）：出產建築要喺考核官嚟之前起好——
+	#   之前考核官到咗先發現要升鬼宅→資源田 Lv3→起加工廠，20 分鐘根本做唔切（女主一條龍逾期）
+	var CB = load("res://game/outpost/chain_bld.gd")
+	for gn in gate(gid).get("need", []):
+		if not (gn is Dictionary) or str(gn.get("kind", "")) != "mat": continue
+		var mk = str(gn.get("key", ""))
+		for b in CB.new_blds():
+			if not CB.outs(b).has(mk) or CB.CF.is_field(b): continue
+			if ZD().on():   # 未攻佔／未開嘅區唔要求（避免卡死）
+				var zb = ZD().bid_zone(b)
+				if zb != "" and not ZD().owned(zb): break
+			var built = CB.lv(b) >= 1
+			o.append({"l": T("起好「%s」（出%s）", "建好「%s」（出%s）") % [CB.bname(b), mname(mk)], "cur": 1.0 if built else 0.0, "n": 1.0, "met": built, "k": "make", "key": mk})
+			break
 	return o
+# [p66] 發展期「起好加工廠」未做：帶路去要撳嗰度（鬼宅／資源田／加工廠）
+static func dev_make_step(gid: String) -> Dictionary:
+	if gid == "" or not dev_waiting(gid): return {}
+	var CB = load("res://game/outpost/chain_bld.gd")
+	for p in dev_prog(gid):
+		if p.met or p.k != "make": continue
+		for b in CB.new_blds():
+			if CB.outs(b).has(p.key) and not CB.CF.is_field(b):
+				var st = _step_for(CB, b, mname(p.key), 0)
+				if not st.is_empty(): return st
+	return {}
 static func dev_met(gid: String, c := -1) -> bool:
 	for p in dev_prog(gid): if not p.met: return false
 	return true
@@ -248,7 +273,9 @@ static func target_b() -> String:
 static func map_target() -> Dictionary:
 	var gid = active_gate()
 	if gid == "": return {}
+	var dms = dev_make_step(gid)   # [p66] 發展期要起加工廠：指去當下要撳嗰度
 	var fb = dev_target_field()   # [urg] 發展新區：指去資源點木牌（撳開派鬼）
+	if fb == "" and not dms.is_empty(): return {"p": dms.p, "kind": "bld"}
 	if fb != "":
 		var fd = ZD().field_def(fb)
 		if fd.has("sign"): return {"p": Vector2(float(fd.sign[0]), float(fd.sign[1])), "kind": "zone", "bid": fb}
@@ -267,21 +294,61 @@ static func map_target() -> Dictionary:
 		if zr.size != Vector2.ZERO: return {"p": zr.get_center() + Vector2(0, -70), "kind": "zone"}
 	return {}
 static func _mat_target(gid: String) -> Dictionary:
+	var st = mat_step(gid)
+	if st.is_empty(): return {}
+	return {"p": st.p, "kind": "bld"}
+# [p66] 未達標材料：一路追到玩家「而家要撳邊度」——出產建築未起 → 要升資源田 → 資源田等級頂咗鬼宅上限 → 去升鬼宅
+#   回傳 {"b": 要撳嘅建築, "p": 位置, "why": 講俾玩家聽要做咩}；全部達標或者冇得做 → {}
+static func mat_step(gid: String) -> Dictionary:
 	var CB = load("res://game/outpost/chain_bld.gd")
 	for p in progress(gid):
 		if p.met: continue
 		var kind = ""
 		for nd in gate(gid).get("need", []): if str(nd.key) == str(p.key): kind = str(nd.kind)
 		if kind != "mat": continue
-		for b in CB.shown():
-			if not CB.outs(b).has(str(p.key)): continue
-			var bp: Vector2 = CB.pos(b)
-			if bp.x < -900: continue
-			if ZD().on():
-				var zid = ZD().zone_at(bp)
-				if zid != "" and str(ZD().zone(zid).get("type", "")) == "res" and not ZD().revealed(zid): continue
-			return {"p": bp, "kind": "bld"}
+		var key = str(p.key); var mn = mname(key)
+		var prod = ""
+		for b in CB.new_blds():
+			if CB.outs(b).has(key): prod = b; break
+		if prod == "": continue
+		var st = _step_for(CB, prod, mn, 0)
+		if not st.is_empty(): return st
 	return {}
+static func _bpos(CB, b: String) -> Vector2:
+	if b == "house" or (_rb_on() and b in RB().ALL):
+		var t = RB().target_bld(b)
+		return t.p if t.has("p") else Vector2(-999, -999)
+	return CB.pos(b)
+static func _step_for(CB, b: String, mn: String, depth: int) -> Dictionary:
+	if depth > 4: return {}
+	var nm = CB.bname(b)
+	if CB.lv(b) >= 1:
+		var bp = _bpos(CB, b)
+		if bp.x < -900: return {}
+		var why = T("派鬼去「%s」做%s，等佢出貨", "派鬼去「%s」生產%s，等它出貨") % [nm, mn] if CB.workers(b).size() == 0 else T("「%s」做緊%s，等佢出貨就得", "「%s」正在生產%s，等它出貨就行") % [nm, mn]
+		for ik in CB.ins(b):   # 加工：入料唔夠就追上一層
+			if M().has_def(str(ik)) and M().amt(str(ik)) < 1.0:
+				for pb in CB.new_blds():
+					if CB.outs(pb).has(str(ik)):
+						var up = _step_for(CB, pb, mname(str(ik)), depth + 1)
+						if not up.is_empty(): return up
+		return {"b": b, "p": bp, "why": why}
+	if ZD().on():
+		var zid = ZD().bid_zone(b)
+		if zid != "" and not ZD().owned(zid): return {}
+		var rq = ZD().shop_req(b)
+		if not rq[0]:
+			var rb = str(rq[1]); var need = int(rq[2])
+			if CB.lv(rb) >= 1 and CB.lv(rb) >= CB.max_lv(rb):   # 資源田等級跟鬼宅：要先升鬼宅
+				var hp = _bpos(CB, "house")
+				if hp.x < -900: return {}
+				return {"b": "house", "p": hp, "why": T("要%s就要起「%s」，佢要「%s」升到 Lv%d；資源田最高只可以升到鬼宅等級——先去升鬼宅", "要%s就要建「%s」，它要「%s」升到 Lv%d；資源田最高只能升到鬼宅等級——先去升鬼宅") % [mn, nm, CB.bname(rb), need]}
+			var rp = _bpos(CB, rb)
+			if rp.x < -900: return {}
+			return {"b": rb, "p": rp, "why": T("要%s就要起「%s」：先將「%s」升到 Lv%d", "要%s就要建「%s」：先把「%s」升到 Lv%d") % [mn, nm, CB.bname(rb), need]}
+	var bp2 = _bpos(CB, b)
+	if bp2.x < -900: return {}
+	return {"b": b, "p": bp2, "why": T("要%s：先起「%s」", "要%s：先建「%s」") % [mn, nm]}
 static func _rb_core_done() -> bool:   # 荒村核心四棟（虛擬任務嗰四棟）全部開張
 	for b in RB().ORDER: if not RB().is_open(str(b)): return false
 	return true
