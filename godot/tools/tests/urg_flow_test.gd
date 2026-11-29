@@ -410,6 +410,18 @@ func _do_gate(t, m, gid: String) -> void:
 									if w0.get("gen") is Dictionary or (J.G.get("GHOSTS") as Dictionary).has(str(w0.get("k", ""))): continue
 								if CB.assign(bid, g.id):
 									_ev("玩家", "派名鬼去 %s%s" % [CB.bname(bid), "（頂替普通鬼）" if full else ""]); break
+						for k2 in 8:   # [p66] 冇閒住嘅名鬼：跟「前往」去酒館招多隻再派
+							if KG.metric("named_working") >= float(p.need): break
+							var fs = KG.fn_step(gid)
+							m._quest_go(); await _w(t, 0.4)
+							if k2 == 0:
+								var ffs = await _shot(t, "fn_go_" + gid)
+								_ev("前往", "名鬼指示：%s" % str(fs.get("why", "（冇）")), ffs)
+								if fs.is_empty(): _issue("錯誤", "名鬼開工唔夠但前往冇指示", ffs)
+							var ng = await _get_ghost(t, m)
+							if ng == null: await adv(t, 120.0); continue
+							for bid in ["b_bamboo", "b_well", "b_straw", "b_paper", "b_strip", "b_rope"]:
+								if CB.lv(bid) >= 1 and CB.slots(bid) > 0 and CB.assign(bid, ng.id): _ev("玩家", "派新招名鬼去 %s" % CB.bname(bid)); break
 						ok2 = KG.metric("named_working") >= float(p.need)
 					"self_sufficient":
 						ok2 = true

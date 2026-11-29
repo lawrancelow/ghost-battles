@@ -413,6 +413,7 @@ func _kpi_go(gid: String) -> void:
 		show_toast(OBm().T("%s考核要%s：先%s", "%s考核要%s：先%s") % [str(KGq.gate(gid).get("boss_n", "")), RBk.bname(tb), what])
 		return
 	var ms = KGq.mat_step(gid) if started else {}   # [p66] 材料未夠：帶去要撳嗰度（出產建築／資源田／鬼宅），講清楚點拎
+	if ms.is_empty() and started: ms = KGq.fn_step(gid)   # [p66] 名鬼唔夠／未開工：帶去酒館或者資源田
 	if not ms.is_empty():
 		_nav_on("village")
 		J.mc(J.G.get("Village"), "focus", [ms.p.x, ms.p.y])

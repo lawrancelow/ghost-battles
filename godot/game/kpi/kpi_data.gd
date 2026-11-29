@@ -206,6 +206,25 @@ static func dev_prog(gid: String) -> Array:   # [{l, cur, n, met, k, key}]
 			o.append({"l": T("起好「%s」（出%s）", "建好「%s」（出%s）") % [CB.bname(b), mname(mk)], "cur": 1.0 if built else 0.0, "n": 1.0, "met": built, "k": "make", "key": mk})
 			break
 	return o
+# [p66] 名鬼指標（Dato' 冥「名鬼開工」）：有閒住嘅名鬼 → 帶去資源田派遣；冇 → 帶去陰間酒館招
+static func fn_step(gid: String) -> Dictionary:
+	var CB = load("res://game/outpost/chain_bld.gd")
+	for p in progress(gid):
+		if p.met or not (str(p.key) in ["named_hired", "named_working"]): continue
+		var idle = false
+		var GH = J.G.get("GHOSTS")
+		for g in J.iter(S().get("ghosts")):
+			if not (g is Dictionary) or str(g.get("k", "")) == "afu": continue
+			var named = g.get("gen") is Dictionary or (GH is Dictionary and GH.has(str(g.get("k", ""))))
+			if named and (g.get("post") == null or str(g.post) == ""): idle = true; break
+		if str(p.key) == "named_working" and idle:
+			for b in CB.new_blds():
+				if CB.lv(b) >= 1 and CB.slots(b) > 0:
+					var bp = _bpos(CB, b)
+					if bp.x > -900: return {"p": bp, "why": T("有名鬼閒住：撳「%s」，揀佢撳「派遣」開工", "有名鬼閒著：點「%s」，選他按「派遣」開工") % CB.bname(b)}
+		var ap = _bpos(CB, "altar")
+		if ap.x > -900: return {"p": ap, "why": T("名鬼唔夠：去「陰間酒館」招多隻有名有姓嘅鬼", "名鬼不夠：去「陰間酒館」招一隻有名有姓的鬼")}
+	return {}
 # [p66] 發展期「起好加工廠」未做：帶路去要撳嗰度（鬼宅／資源田／加工廠）
 static func dev_make_step(gid: String) -> Dictionary:
 	if gid == "" or not dev_waiting(gid): return {}
