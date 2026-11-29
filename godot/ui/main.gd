@@ -388,8 +388,12 @@ static func OBm(): return load("res://game/onboard/ob.gd")
 func _kpi_go(gid: String) -> void:
 	var KGq = load("res://game/kpi/kpi_data.gd")
 	close_sheet()
-	if KGq.rest_left(gid) > 0.0:   # [pace] 考核官休息期
-		show_toast(KGq.rest_txt(gid)); return
+	if KGq.rest_left(gid) > 0.0:   # [pace] 考核官休息期：有要修嘅建築就帶鏡頭去（預先準備），講幾耐先到
+		if KGq.target_b() != "":
+			_nav_on("village")
+			var rp = J.mc(J.G.get("Village"), "questTarget", [])
+			if rp: J.mc(J.G.get("Village"), "focus", [rp[0], rp[1]])
+		show_toast(KGq.rest_txt(gid).replace("\n", "，")); return
 	if not KGq.turn(gid):
 		show_toast(OBm().T("繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會嚟巡查", "繼續重建村子（鬼宅、伐木場、糯米田、化寶爐），考核官就會來巡查"))
 		return

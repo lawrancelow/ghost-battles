@@ -177,7 +177,7 @@ static func wants_bld(id: String) -> bool:
 # [p64] 考核任務箭頭：未達標嘅「要起／要修」指標 → 嗰棟（或下一堆雜物）；其他 → 考核牌（門洞）
 static func target_b() -> String:
 	var gid = active_gate()
-	if gid == "" or not turn(gid): return ""
+	if gid == "" or not (turn(gid) or rest_left(gid) > 0.0): return ""   # [pace] 休息期都指（預先準備）
 	for p in progress(gid):
 		if p.met: continue
 		for nd in gate(gid).get("need", []):
@@ -190,7 +190,7 @@ static func target_b() -> String:
 static func map_target() -> Dictionary:
 	var gid = active_gate()
 	if gid == "": return {}
-	if not turn(gid):   # 未輪到：指返荒村下一步
+	if not turn(gid) and rest_left(gid) <= 0.0:   # 未輪到：指返荒村下一步（[pace] 休息期照指考核要嘅建築）
 		var q = RB().cur_q()
 		return RB().target(q) if q != null else {}
 	var b = target_b()
