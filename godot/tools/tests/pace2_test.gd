@@ -62,14 +62,20 @@ func all(t) -> void:
 	var arr = false
 	for c in m.toasts.get_children():
 		if c.get_child_count() and str(c.get_child(0).get("text")).contains("到村口"): arr = true
+	for x in m._toast_q: if str(x).contains("到村口"): arr = true   # [urg] 提示一次出一個，其餘排隊
 	_chk("休息期完：提示「考核官到村口」（提示，唔彈窗）", arr and m.story.get("cur") == null)
 	KG.start("A"); _fill("A")
 	var o = KG.submit("A")
 	_chk("陳不辦達標", J.t(o.get("ok")))
 	var nx = KG.active_gate()
-	_chk("下一位（%s）唔會即刻嚟：休息約 3 分鐘" % nx, not KG.turn(nx) and absf(KG.rest_left(nx) - KG.REST) < 3.0, KG.rest_left(nx))
-	KG.gs("A")["at"] = J.num(KG.gs("A").at) - KG.REST - 1.0
-	_chk("3 分鐘後：%s 輪到" % nx, KG.turn(nx))
+	_chk("下一位（%s）唔會即刻嚟：要先發展新區" % nx, not KG.turn(nx) and KG.dev_waiting(nx), KG.rest_txt(nx))
+	load("res://native/game.gd").join_ghost("xiaozhi")
+	for g in S.ghosts:   # [urg] 派一隻鬼去竹林＋收 10 竹
+		if str(g.k) != "afu": g["post"] = "b_bamboo"; break
+	load("res://game/outpost/mat.gd").add("m_bamboo", 10.0)
+	_chk("發展做齊：再隔約 1 分鐘先到", not KG.turn(nx) and KG.rest_left(nx) > 0.0 and KG.rest_left(nx) <= KG.DEV_GAP + 0.5, KG.rest_left(nx))
+	KG.gs(nx)["dev_at"] = J.num(KG.gs(nx).get("dev_at", 0.0)) - KG.DEV_GAP - 1.0
+	_chk("1 分鐘後：%s 輪到" % nx, KG.turn(nx))
 	# ② 升級對白排隊
 	while m.story.get("cur") != null: m.story.skip_scene(); await _w(t, 0.1)
 	PACE.q.clear(); PACE.last_s = -1e9

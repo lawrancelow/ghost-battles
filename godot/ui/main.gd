@@ -892,7 +892,14 @@ func show_toast(bb: String) -> void:
 	if _mq_blocked("toast"):
 		if _mq.size() < 12: _mq.append(["toast", bb])
 		return
-	while toasts.get_child_count() >= 3: toasts.get_child(0).free()
+	# [urg] 老闆 11-29：任務完成／系統提示／攻佔卡同時疊三四個 → 一次只出一個提示，其餘排隊（每個 ~2 秒），唔丟（最多排 6 個，太舊嘅先丟）
+	var live = 0
+	for c in toasts.get_children(): if not c.is_queued_for_deletion() and not c.has_meta("fading"): live += 1
+	if live >= 1:
+		if not _toast_q.has(bb): _toast_q.append(bb)
+		while _toast_q.size() > 6: _toast_q.pop_front()
+		return
+	while toasts.get_child_count() >= 2: toasts.get_child(0).free()
 	toast_avoid()
 	var p = PanelContainer.new()
 	var s = StyleBoxFlat.new(); s.bg_color = Color("#241b17"); s.border_color = UIKit.CINNABAR; s.border_width_left = 5; s.set_corner_radius_all(2)
@@ -900,7 +907,13 @@ func show_toast(bb: String) -> void:
 	p.add_theme_stylebox_override("panel", s); p.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	var r = UIKit.rich(bb, 14, Color("#f0e2c8")); r.mouse_filter = Control.MOUSE_FILTER_IGNORE; p.add_child(r)
 	toasts.add_child(p)
-	var tw = create_tween(); tw.tween_interval(2.6); tw.tween_property(p, "modulate:a", 0.0, 0.6); tw.tween_callback(p.queue_free)
+	var tw = create_tween(); tw.tween_interval(2.6 if _toast_q.is_empty() else 1.8)
+	tw.tween_callback(func(): p.set_meta("fading", true); _toast_next())
+	tw.tween_property(p, "modulate:a", 0.0, 0.5); tw.tween_callback(p.queue_free)
+var _toast_q: Array = []
+func _toast_next() -> void:
+	if _toast_q.is_empty(): return
+	show_toast(_toast_q.pop_front())
 
 func show_banner(text: String) -> void:
 	if _mq_blocked("banner"):

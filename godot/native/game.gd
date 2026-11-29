@@ -693,6 +693,9 @@ static func v_quest_target():
 		var tb = RBm.target_bld(go)
 		if not tb.is_empty(): RBm.last_kind = str(tb.kind); return [(tb.p as Vector2).x, (tb.p as Vector2).y]
 	var nl = load("res://game/onboard/need.gd").quest_lack(q)   # [p56] 缺料：箭頭／前往指去上游建築（例：民宅缺板 → 棺材鋪）
+	if not nl.is_empty() and load("res://game/onboard/need.gd")._hand_where(str(nl.k)) != "":   # [qa64] 槐木／糯米：指去有木嘅槐樹／熟咗嘅稻田（主公親手）
+		var arr = S.trees if str(nl.k) == "wood" else S.paddy
+		for j in arr.size(): if J.num(arr[j]) > 0: RBm.last_kind = "tree" if str(nl.k) == "wood" else ""; return _pos("TREE_POS" if str(nl.k) == "wood" else "PADDY_POS", j)
 	if not nl.is_empty() and POS.get(str(nl.up)) != null: return POS[str(nl.up)]
 	if go == "tree":
 		var i = -1
@@ -815,7 +818,15 @@ static func stable_sort(arr: Array, cmp: Callable) -> Array:
 
 # ---------------- Fx ----------------
 static func fx_float(x, y, text, col) -> void:
-	(_V().floats as Array).append({"x": x, "y": y, "text": text, "col": col if J.t(col) else "#fff", "t": 0.0, "life": 1.6})
+	var fl: Array = _V().floats
+	var yy = J.num(y); var xx = J.num(x)
+	for k in 6:   # [urg] 同一時間附近已經有飄字（例如「清掉了XX堆」＋「挖到舊物件」）：向上錯開一行，唔好疊字
+		var hit = false
+		for f in fl:
+			if f is Dictionary and J.num(f.get("t", 9.0)) < 0.9 and absf(J.num(f.x) - xx) < 110.0 and absf(J.num(f.y) - yy) < 22.0: hit = true; break
+		if not hit: break
+		yy -= 24.0
+	fl.append({"x": xx, "y": yy, "text": text, "col": col if J.t(col) else "#fff", "t": 0.0, "life": 1.6})
 static func fx_toast(html) -> void:
 	var box = _q("#toasts")
 	while J.num(J.gp(J.gp(box, "children"), "length")) >= 3: m(J.gp(box, "firstChild"), "remove")

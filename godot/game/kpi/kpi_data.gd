@@ -224,7 +224,7 @@ static func rest_txt(gid: String) -> String:
 	var m = int(ceil(rest_left(gid) / 60.0))
 	var nd = []   # 下季度要乜：預告，畀玩家有目標慢慢準備
 	for n in gate(gid).get("need", []): if n is Dictionary: nd.append("%s %d" % [str(n.get("label", "")), int(J.num(n.get("n", 0)))])
-	return T("「%s」約 %d 分鐘後嚟（到咗先開始計 %d 分鐘考核）\n要：%s", "「%s」約 %d 分鐘後到（到了才開始計 %d 分鐘考核）\n要：%s") % [who, maxi(1, m), mins, "、".join(nd)]
+	return T("「%s」開完會約 %d 分鐘後嚟（到咗先開始計 %d 分鐘考核）\n要：%s", "「%s」開完會約 %d 分鐘後到（到了才開始計 %d 分鐘考核）\n要：%s") % [who, maxi(1, m), mins, "、".join(nd)]
 # [p61] 考核要求起嘅建築（例如陳不辦要「民宅可住」）：輪到呢個考核就當解鎖，唔使等舊主線任務（避免卡死）
 static func wants_bld(id: String) -> bool:
 	var gid = active_gate()

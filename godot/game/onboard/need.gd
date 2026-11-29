@@ -34,6 +34,11 @@ static func lack(cost) -> Array:
 	return o
 
 static func up_of(k: String) -> String: return str(UP.get(k, ""))
+# [qa64] 槐木／糯米唔夠：未派鬼開工（冇產出）就叫主公親手斬樹／割稻；有鬼開工就照舊指上游建築
+static func _hand_where(k: String) -> String:
+	if not (k == "wood" or k == "rice"): return ""
+	if _workers(k) > 0: return ""
+	return T("斬槐樹", "砍槐樹") if k == "wood" else T("割糯米", "收割糯米")
 
 static func _workers(bid: String) -> int:
 	var f = J.G.get("workersAt")
@@ -82,7 +87,10 @@ static func hint(cost) -> String:
 static func quest_cost(q) -> Dictionary:
 	if not (q is Dictionary): return {}
 	var t = str(q.get("t", "")); var b = str(q.get("b", ""))
+	if t == "craftPlank" or t == "craftBun":   # [qa64] 親手做：每份要 4 槐木／4 糯米；唔夠就講清楚、箭頭指去斬樹／割稻（之前任務條同箭頭都冇講，新手卡住）
+		return {"wood": 4.0} if t == "craftPlank" else {"rice": 4.0}
 	if not (t in ["build", "bLevel"]) or b == "": return {}
+	if t == "build" and load("res://game/rebuild/rb.gd").fixing(b): return {}   # [qa64] 搭緊棚＝料已經交咗：唔好再講「缺料」
 	var BLD = J.G.get("BUILDINGS")
 	if not (BLD is Dictionary) or not BLD.has(b): return {}
 	var lv = _bld_lv(b)
@@ -156,6 +164,8 @@ static func quest_short(q) -> String:
 	var ls = lack(quest_cost(q)); var sh = 0
 	for x in ls: if str(x.k) == str(nl.k): sh = int(x.short)
 	var where = str(BLD[up].get("name", "")) if BLD is Dictionary and BLD.has(up) else ""
+	var hw = _hand_where(str(nl.k))   # [qa64] 槐木／糯米：主公親手斬樹／割稻最快（伐木場、糯米田未派鬼時冇產出）
+	if hw != "": where = hw
 	return T("（缺%s %d%s）", "（缺%s %d%s）") % [rname(str(nl.k)), sh, ("→" + where) if where != "" else ""]
 
 # 出提示（同一句 2.5 秒內唔重複，撳多幾下唔會洗版）
