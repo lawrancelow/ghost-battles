@@ -346,7 +346,7 @@ func _get_mat(t, m, key: String, need: float, depth := 0) -> bool:
 
 func _up_house(t, m) -> bool:
 	var gid = KG.active_gate()
-	var st = KG.mat_step(gid) if gid != "" else {}
+	var st = (KG.dev_make_step(gid) if KG.dev_waiting(gid) else KG.mat_step(gid)) if gid != "" else {}
 	m._quest_go(); await _w(t, 0.5)
 	var fn = await _shot(t, "go_house")
 	_ev("前往", "材料指示：%s" % str(st.get("why", "（冇）")), fn)

@@ -301,6 +301,7 @@ static func _mat_target(gid: String) -> Dictionary:
 #   回傳 {"b": 要撳嘅建築, "p": 位置, "why": 講俾玩家聽要做咩}；全部達標或者冇得做 → {}
 static func mat_step(gid: String) -> Dictionary:
 	var CB = load("res://game/outpost/chain_bld.gd")
+	var fallback := {}
 	for p in progress(gid):
 		if p.met: continue
 		var kind = ""
@@ -312,8 +313,10 @@ static func mat_step(gid: String) -> Dictionary:
 			if CB.outs(b).has(key): prod = b; break
 		if prod == "": continue
 		var st = _step_for(CB, prod, mn, 0)
-		if not st.is_empty(): return st
-	return {}
+		if st.is_empty(): continue
+		if not J.t(st.get("wait")): return st   # 要玩家做嘢嘅步（升鬼宅／起加工廠）優先過「等出貨」
+		if fallback.is_empty(): fallback = st
+	return fallback
 static func _bpos(CB, b: String) -> Vector2:
 	if b == "house" or (_rb_on() and b in RB().ALL):
 		var t = RB().target_bld(b)
@@ -332,7 +335,7 @@ static func _step_for(CB, b: String, mn: String, depth: int) -> Dictionary:
 					if CB.outs(pb).has(str(ik)):
 						var up = _step_for(CB, pb, mname(str(ik)), depth + 1)
 						if not up.is_empty(): return up
-		return {"b": b, "p": bp, "why": why}
+		return {"b": b, "p": bp, "why": why, "wait": CB.workers(b).size() > 0}
 	if ZD().on():
 		var zid = ZD().bid_zone(b)
 		if zid != "" and not ZD().owned(zid): return {}
