@@ -228,6 +228,9 @@ class Unbox extends Control:
 		for i in 34: puffs.append({"x": (randf() - 0.5) * 70, "ph": randf(), "sp": 0.35 + randf() * 0.4, "r": 14 + randf() * 22})
 		Snd.play("whoosh")
 		if old: t = T_CARD - 0.01
+	const FIRE_BOTTOM := 114.0   # [p63] 爐火底（信紙卡頂 = c.y + 112）
+	const ITEM_DY := -34.0       # [p63] 紙紮物中心（升高，露出爐口火）
+	const PLATE_DY := -132.0     # [p63] 名牌頂（喺物品上面）
 	func _center() -> Vector2: return Vector2(size.x * 0.5, minf(250.0, size.y * 0.3))
 	func _process(dt: float) -> void:
 		var pt = t
@@ -261,18 +264,26 @@ class Unbox extends Control:
 		for i in 7:
 			var k = 1.0 - i / 7.0
 			draw_circle(Vector2(c.x, fy), 120 * k, Color(1, 0.45 + 0.3 * (1 - k), 0.12, 0.05 * a0))
-		var lay = [[Color(0.95, 0.35, 0.08, 0.75), 1.0], [Color(1.0, 0.62, 0.15, 0.85), 0.72], [Color(1.0, 0.92, 0.6, 0.9), 0.42]]
-		for L in lay:
-			for i in 7:
-				var xx = c.x + (i - 3) * 17.0 * (0.6 + 0.4 * L[1]); var ww = 15.0 * L[1] + 4.0
-				var hh = (30 + 18 * (0.5 + 0.5 * sin(t * 9.0 + i * 2.1))) * L[1] * (1.15 - absf(i - 3) * 0.1)
-				var sw = sin(t * 6.0 + i * 1.3) * 5.0 * L[1]
-				var base = fy + 10
-				draw_colored_polygon(PackedVector2Array([Vector2(xx - ww, base), Vector2(xx - ww * 0.8, base - hh * 0.4), Vector2(xx - ww * 0.3 + sw * 0.5, base - hh * 0.8), Vector2(xx + sw, base - hh), Vector2(xx + ww * 0.35 + sw * 0.5, base - hh * 0.75), Vector2(xx + ww * 0.8, base - hh * 0.35), Vector2(xx + ww, base)]), Color(L[0], L[0].a * a0))
-		draw_rect(Rect2(c.x - 78, fy + 8, 156, 16), Color(0.24, 0.13, 0.1, a0))
-		for i in 6: draw_line(Vector2(c.x - 78 + i * 26 + 13, fy + 8), Vector2(c.x - 78 + i * 26 + 13, fy + 24), Color(0.12, 0.06, 0.05, a0), 1.5)
-		draw_line(Vector2(c.x - 78, fy + 16), Vector2(c.x + 78, fy + 16), Color(0.12, 0.06, 0.05, a0), 1.5)
-		draw_rect(Rect2(c.x - 78, fy + 8, 156, 16), Color(OUT, a0), false, 2.0)
+		if Spr.ok("joss_fire"):   # [p63] 手繪爐火（老闆揀 r9_fire_c）：底貼住信紙卡頂，輕微跳動＋光暗
+			var ft = Spr.get_tex("joss_fire")
+			var fw = minf(250.0, W * 0.64); var fh = fw * ft.get_height() / ft.get_width()
+			var sy = 1.0 + 0.035 * sin(t * 9.0) + 0.02 * sin(t * 13.7)
+			var br = 0.92 + 0.08 * sin(t * 11.0 + 1.3)
+			var fb = c.y + FIRE_BOTTOM
+			draw_texture_rect(ft, Rect2(c.x - fw * 0.5, fb - fh * sy, fw, fh * sy), false, Color(br, br, br, a0))
+		else:
+			var lay = [[Color(0.95, 0.35, 0.08, 0.75), 1.0], [Color(1.0, 0.62, 0.15, 0.85), 0.72], [Color(1.0, 0.92, 0.6, 0.9), 0.42]]
+			for L in lay:
+				for i in 7:
+					var xx = c.x + (i - 3) * 17.0 * (0.6 + 0.4 * L[1]); var ww = 15.0 * L[1] + 4.0
+					var hh = (30 + 18 * (0.5 + 0.5 * sin(t * 9.0 + i * 2.1))) * L[1] * (1.15 - absf(i - 3) * 0.1)
+					var sw = sin(t * 6.0 + i * 1.3) * 5.0 * L[1]
+					var base = fy + 10
+					draw_colored_polygon(PackedVector2Array([Vector2(xx - ww, base), Vector2(xx - ww * 0.8, base - hh * 0.4), Vector2(xx - ww * 0.3 + sw * 0.5, base - hh * 0.8), Vector2(xx + sw, base - hh), Vector2(xx + ww * 0.35 + sw * 0.5, base - hh * 0.75), Vector2(xx + ww * 0.8, base - hh * 0.35), Vector2(xx + ww, base)]), Color(L[0], L[0].a * a0))
+			draw_rect(Rect2(c.x - 78, fy + 8, 156, 16), Color(0.24, 0.13, 0.1, a0))
+			for i in 6: draw_line(Vector2(c.x - 78 + i * 26 + 13, fy + 8), Vector2(c.x - 78 + i * 26 + 13, fy + 24), Color(0.12, 0.06, 0.05, a0), 1.5)
+			draw_line(Vector2(c.x - 78, fy + 16), Vector2(c.x + 78, fy + 16), Color(0.12, 0.06, 0.05, a0), 1.5)
+			draw_rect(Rect2(c.x - 78, fy + 8, 156, 16), Color(OUT, a0), false, 2.0)
 		# 青煙：由爐口升上去，喺中間捲成一團
 		for p in puffs:
 			var q = fmod(t * p.sp + p.ph, 1.0)
@@ -296,12 +307,12 @@ class Unbox extends Control:
 		if form > 0:
 			var e2 = 1.0 - pow(1.0 - form, 3)
 			var sc = 0.65 + 0.35 * e2 + (sin(t * 2.0) * 0.015 if form >= 1 else 0.0)
-			JSU.draw_item(self, c + Vector2(0, -6 + sin(t * 1.6) * 3.0 * form), 118.0 * sc, e2, str(R.get("shape", "box")), str(R.get("art", "")))
+			JSU.draw_item(self, c + Vector2(0, ITEM_DY + sin(t * 1.6) * 3.0 * form), 118.0 * sc, e2, str(R.get("shape", "box")), str(R.get("art", "")))
 			# 名牌（紅紙條）
 			var nm = str(R.get("item", ""))
 			var nf = UIKit.font("serif", 900)
 			var tw = nf.get_string_size(nm, HORIZONTAL_ALIGNMENT_LEFT, -1, 16).x + 24
-			var lr = Rect2(c.x - tw * 0.5, c.y + 52, tw, 26)
+			var lr = Rect2(c.x - tw * 0.5, c.y + PLATE_DY, tw, 26)   # [p63] 名牌移到物品上面（之前擋住爐火）
 			draw_rect(lr, Color(0.76, 0.21, 0.17, e2)); draw_rect(lr, Color(OUT, e2), false, 1.5)
 			draw_string(nf, Vector2(lr.position.x, lr.position.y + 19), nm, HORIZONTAL_ALIGNMENT_CENTER, tw, 16, Color(1, 0.95, 0.85, e2))
 		# 一閃
@@ -389,8 +400,9 @@ static func chip(x: Dictionary, maxw := 300.0) -> Control:
 
 # ================= 紙紮物（有圖用圖；冇圖就程序畫：紙紮風，平塗＋深邊＋摺痕）=================
 static func draw_item(c: CanvasItem, o: Vector2, s: float, a: float, shape: String, art: String) -> void:
+	if (art == "" or not Spr.ok(art)) and Spr.ok("joss_box"): art = "joss_box"   # [p63] 冇專屬圖嘅包裹：統一用手繪紙紮盒（老闆揀 r9_parcel_b）
 	if art != "" and Spr.ok(art):
-		var tx = Spr.get_tex(art); var k = s / maxf(tx.get_width(), tx.get_height())
+		var tx = Spr.get_tex(art); var k = s / maxf(tx.get_width() * 0.75, tx.get_height())   # [p63] 闊圖（一疊冥幣）放大啲，唔好縮到細細
 		var sz = Vector2(tx.get_width(), tx.get_height()) * k
 		c.draw_texture_rect(tx, Rect2(o - sz * 0.5, sz), false, Color(1, 1, 1, a)); return
 	var red = Color("#c2362b"); var gold = Color("#e7b94a"); var cream = Color("#f2e4c0"); var teal = Color("#5f8f86"); var pink = Color("#d98a9a"); var blue = Color("#6c87b8"); var brown = Color("#8a5a3a"); var fold = Color(1, 1, 1, 0.45)

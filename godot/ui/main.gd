@@ -560,6 +560,7 @@ func _build_nav() -> void:
 		if KS.ok(): lb.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); lb.add_theme_constant_override("outline_size", 4); vb.add_theme_constant_override("separation", -4)   # [uikit] 字唔俾底條吃掉
 		vb.add_child(ic); vb.add_child(lb); b.add_child(vb); hb.add_child(b)
 		nav_btns[it[0]] = [b, ic, lb]
+		if it[0] == "roster" and KS.ok(): _nav_ghost_ov(ic)   # [p63] 鬼怪：出框女鬼（畫出框外、喺字底下）
 		var id: String = it[0]
 		b.pressed.connect(func(): _nav(id))
 		if id == "chest":
@@ -568,6 +569,23 @@ func _build_nav() -> void:
 			chest_badge.anchor_left = 0.5; chest_badge.anchor_right = 0.5; chest_badge.offset_left = 8; chest_badge.offset_top = 4; b.add_child(chest_badge)
 	_nav_on("village")
 
+# [p63] 「鬼怪」導航：女鬼爬出框。圖（nav_ghost／_on）比其他四格大，框以外係手同頭髮；
+# 用 ic 嘅子節點畫，框對齊其他四格（高 = ic 高、水平置中），出框部分唔影響排版，字（lb 喺後面）蓋喺上面唔會被遮
+const NAV_GHOST_FRAME := Rect2(10.0 / 899.0, 8.0 / 893.0, 883.0 / 899.0, 832.0 / 893.0)   # 框喺圖入面嘅位置（比例）
+func _nav_ghost_ov(ic: TextureRect) -> void:
+	var ov = TextureRect.new(); ov.name = "GhostOv"; ov.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	ov.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ov.stretch_mode = TextureRect.STRETCH_SCALE
+	ic.add_child(ov)
+	var fit = func():
+		var tx = ov.texture
+		if tx == null: return
+		var tw = float(tx.get_width()); var th = float(tx.get_height())
+		var fh = NAV_GHOST_FRAME.size.y * th; var fw = NAV_GHOST_FRAME.size.x * tw
+		var k = ic.size.y / fh
+		ov.size = Vector2(tw, th) * k
+		ov.position = Vector2((ic.size.x - fw * k) * 0.5 - NAV_GHOST_FRAME.position.x * tw * k, -NAV_GHOST_FRAME.position.y * th * k)
+	ov.set_meta("fit", fit)
+	ic.resized.connect(fit)
 func _nav_on(t: String) -> void:
 	tab = t
 	if mv_view != null and mv_on():
@@ -580,6 +598,9 @@ func _nav_on(t: String) -> void:
 		var kn = {"village": "village", "roster": "ghost", "battle": "map", "chest": "chest", "story": "book"}.get(k, "")
 		var kt = KS.tex("nav_%s%s" % [kn, "_on" if on else ""]) if KS.ok() and kn != "" else null   # [uikit] 導航圖示
 		nav_btns[k][1].texture = kt if kt != null else load("res://assets/ui/n-%s%s.svg" % [k, "_on" if on else ("_main" if k == "battle" else "")])
+		var gov = nav_btns[k][1].get_node_or_null("GhostOv")
+		if gov != null and kt != null:   # [p63] 鬼怪出框圖：畫喺子節點，ic 本身唔畫
+			gov.texture = kt; nav_btns[k][1].texture = null; gov.get_meta("fit").call()
 		nav_btns[k][2].add_theme_color_override("font_color", UIKit.GOLD2 if on else (Color("#f0c8a0") if k == "battle" else Color("#b8a08e")))
 	_ob_nav_gray()
 	var jui = J.G.get("UI")
