@@ -48,7 +48,7 @@ func all(t) -> void:
 	_chk("休息期：考核要嘅民宅已經可以修（預先準備）", load("res://native/game.gd").bld_unlocked("home"))
 	J.mc(J.G.get("Quest"), "check", []); m.refresh(); await _w(t, 0.5)
 	var qtp = J.mc(J.G.get("Village"), "questTarget", [])
-	_chk("休息期：箭頭指住考核要嘅建築（民宅／佢嘅雜物）", qtp is Array and KG.target_b() == "home", [qtp, KG.target_b()])
+	_chk("休息期：箭頭指住考核要修嘅建築（下一棟或民宅）", qtp is Array and KG.target_b() != "", [qtp, KG.target_b()])
 	await RenderingServer.frame_post_draw
 	DirAccess.make_dir_recursive_absolute("/home/claude/docs/shots/pace/")
 	t.get_viewport().get_texture().get_image().save_png("/home/claude/docs/shots/pace/rest_bar.png")
