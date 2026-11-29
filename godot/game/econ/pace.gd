@@ -1,14 +1,14 @@
 # [ux] 前期節奏（冇 class_name、冇 autoload；熱更新規矩）
 # 目標：第一章前期完全安全，之後逐步加壓。鬼潮／告急／村子襲擾都問呢度。
-#   階段 0「安頓期」：第 1 張圖、主公 Lv1–3 → 冇鬼潮、冇告急、冇襲擾。
-#   階段 1「練手期」：第 1 張圖、主公 Lv4–5 → 鬼潮每 8 分鐘、告急倒數 5 分鐘、襲擾間隔 ×1.8。
+#   階段 0「安頓期」：第 1 張圖、村長 Lv1–3 → 冇鬼潮、冇告急、冇襲擾。
+#   階段 1「練手期」：第 1 張圖、村長 Lv4–5 → 鬼潮每 8 分鐘、告急倒數 5 分鐘、襲擾間隔 ×1.8。
 #   階段 2「正常」：其他 → 原本數值。
 # 功能開關（策劃組之後按章節／任務解鎖用）：S.pace_lock = {"wave": true, "alarm": true, "raid": true, ...}
 #   設 true＝鎖住（唔出現）。冇設＝跟上面階段。
 extends RefCounted
 
-const P1_LV := 4          # 主公到幾級入練手期
-const P2_LV := 6          # 主公到幾級入正常
+const P1_LV := 4          # 村長到幾級入練手期
+const P2_LV := 6          # 村長到幾級入正常
 const NEWBIE_S := 1200.0  # 新手保護（第一張圖在線秒數，原本 600）
 const P1 := {"wave_gap": 480.0, "wave_first": 300.0, "alarm_t": 300.0, "raid_mul": 1.8, "raid_first": 360.0}
 const P2 := {"wave_gap": 240.0, "wave_first": 180.0, "alarm_t": 180.0, "raid_mul": 1.0, "raid_first": 180.0}
@@ -52,6 +52,6 @@ static func raid_first() -> float: return float(_tab().raid_first)
 static func newbie_s() -> float: return NEWBIE_S
 static func label() -> String:
 	match phase():
-		0: return "安頓期：主公 Lv%d 前沒有鬼潮、告急和襲擾，先把村子打理好" % P1_LV
-		1: return "練手期：鬼潮較少（每 %d 分鐘一波），主公 Lv%d 後恢復正常" % [int(P1.wave_gap / 60.0), P2_LV]
+		0: return "安頓期：村長 Lv%d 前沒有鬼潮、告急和襲擾，先把村子打理好" % P1_LV
+		1: return "練手期：鬼潮較少（每 %d 分鐘一波），村長 Lv%d 後恢復正常" % [int(P1.wave_gap / 60.0), P2_LV]
 	return ""

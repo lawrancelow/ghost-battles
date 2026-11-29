@@ -616,7 +616,7 @@ func update(dt: float) -> void:
 		var sid = sid_of(ci, si); var stg = CHAPTERS[ci].stages[si]; var gp = MAP.guard_pos(si); var d = Vector2(gp.x - L.x, gp.y - L.y).length()
 		if J.t(S.cleared.get(sid)) or d > 300: continue
 		if J.num(S.lv) < J.num(stg.req):
-			if t - req_msg > 6: req_msg = t; msg("<b>%s</b>：需主公 Lv%d（建議鬼力 %s）。先回村升級再來。" % [stg.name, int(J.num(stg.req)), J.str(jm("GP", "stageNeed", [stg, sid]))], 4)
+			if t - req_msg > 6: req_msg = t; msg("<b>%s</b>：需村長 Lv%d（建議鬼力 %s）。先回村升級再來。" % [stg.name, int(J.num(stg.req)), J.str(jm("GP", "stageNeed", [stg, sid]))], 4)
 			continue
 		if stg.get("before") != null and not J.t(S.seen.get(stg.before)) and not before_q:
 			before_q = true; jm("Story", "queue", [stg.before, func(_t, _a): before_q = false]); return
@@ -1096,7 +1096,7 @@ func sign_info(v: PtU) -> Dictionary:
 	if isN and J.t(jm("N30W", "owned", [v.k])): return {"ok": false, "why": "已經收服了"}
 	if isN:
 		var tier = N30_TIER.get(J.str(N30_G[v.k].t), {})
-		if J.num(S.lv) < J.num(tier.get("req", 0)): return {"ok": false, "why": "需主公 Lv%d" % int(J.num(tier.req))}
+		if J.num(S.lv) < J.num(tier.get("req", 0)): return {"ok": false, "why": "需村長 Lv%d" % int(J.num(tier.req))}
 	if not isN and not FODDER.has(v.k): return {"ok": false, "why": "不肯簽"}
 	if not isN and J.num(jc("fodderCount")) >= J.num(J.mc(F, "rosterCap", [])): return {"ok": false, "why": "編制滿了（升級民宅）"}
 	var ch = 30.0 if isN else 60.0
@@ -2027,7 +2027,7 @@ func draw_over(n: CanvasItem, u: PtU, o: Dictionary) -> void:
 		if u.guard >= 0 and not u.awake and u.boss:
 			var req = J.num(CHAPTERS[ci].stages[u.guard].req)
 			if J.num(S.lv) < req:
-				var rt = "需主公 Lv%d" % int(req); var rw = fnt.get_string_size(rt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+				var rt = "需村長 Lv%d" % int(req); var rw = fnt.get_string_size(rt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
 				n.draw_string_outline(fnt, Vector2(-rw / 2, top - 19), rt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, 3, Color(0, 0, 0, 0.85))
 				n.draw_string(fnt, Vector2(-rw / 2, top - 19), rt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color("#ff8a8a"))
 	if u.side == 1 and phase(J.num(st().min)) == "work" and not u.provoked and u.guard < 0 and not u.bryan:

@@ -290,7 +290,7 @@ func _f15(this_, a: Array, env):
 			v_T_68 = J.gp(J.G.get("N30_TIER"), J.gp(v_g_67, "t"))
 			v_own_69 = J.mc(_s18["__p"]["this"], "owned", [v_k_66])
 			v_lvOk_70 = J.cmp(J.gp(J.G.get("S"), "lv"), J.gp(v_T_68, "req"), ">=")
-			var _t87 = J.add(v_h_58, ("<div class=\"stg boss\"><span class=\"sn\">" + J.str(J.gp(["", "前", "中", "後"], J.gp(v_g_67, "t"))) + "</span><span class=\"st\"><b>" + J.str(J.gp(J.gp(J.G.get("GHOSTS"), v_k_66), "name")) + "</b><small>" + ("已收服　" if J.t(v_own_69) else "") + "需主公 Lv" + J.str(J.gp(v_T_68, "req")) + "　" + J.str(J.gp(J.gp(J.G.get("GHOSTS"), v_k_66), "title")) + "</small></span><button class=\"btn sm " + ("" if J.t(v_own_69) else "gold") + "\" data-n30=\"" + J.str(v_k_66) + "\" " + ("" if J.t(v_lvOk_70) else "disabled") + ">" + ("再戰" if J.t(v_own_69) else ("收服" if J.t(v_lvOk_70) else J.add("Lv", J.gp(v_T_68, "req")))) + "</button>" + ("<i class=\"ok\">✓</i>" if J.t(v_own_69) else "") + "</div>"))
+			var _t87 = J.add(v_h_58, ("<div class=\"stg boss\"><span class=\"sn\">" + J.str(J.gp(["", "前", "中", "後"], J.gp(v_g_67, "t"))) + "</span><span class=\"st\"><b>" + J.str(J.gp(J.gp(J.G.get("GHOSTS"), v_k_66), "name")) + "</b><small>" + ("已收服　" if J.t(v_own_69) else "") + "需村長 Lv" + J.str(J.gp(v_T_68, "req")) + "　" + J.str(J.gp(J.gp(J.G.get("GHOSTS"), v_k_66), "title")) + "</small></span><button class=\"btn sm " + ("" if J.t(v_own_69) else "gold") + "\" data-n30=\"" + J.str(v_k_66) + "\" " + ("" if J.t(v_lvOk_70) else "disabled") + ">" + ("再戰" if J.t(v_own_69) else ("收服" if J.t(v_lvOk_70) else J.add("Lv", J.gp(v_T_68, "req")))) + "</button>" + ("<i class=\"ok\">✓</i>" if J.t(v_own_69) else "") + "</div>"))
 			v_h_58 = _t87
 	return J.add(v_h_58, "</div>")
 

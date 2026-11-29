@@ -64,7 +64,7 @@ func all(tt) -> void:
 		sc.open_sheet("st_shoubao"); await _wait(1.0)
 		_audit("台面板", sc.sheet); _btns("台面板", sc.sheet)
 		sc.close_sheet(); await _wait(0.3)
-	for it in [["名冊", "open_roster"], ["箱子", "open_chests"], ["劇情", "open_story"]]:
+	for it in [["名冊", "open_roster"], ["衣箱", "open_chests"], ["劇情", "open_story"]]:
 		m.call(it[1]); await _wait(0.8)
 		_audit(it[0], m.sheet); _btns(it[0], m.sheet)
 		m.close_sheet(); await _wait(0.3)

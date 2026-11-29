@@ -1924,7 +1924,7 @@ func _f114(this_, a: Array, env):
 		var _t471 = J.mc(J.G.get("GP"), "T", ["建議鬼力", "建議鬼力"])
 		var _t469 = J.gp(J.gp(v_ch_667, "stages"), J.min_([2.0, v_n_671]))
 		var _t468 = _s194["__p"]["__p"]["sidOf"]
-		_t472 = ("地頭 " + J.str(v_kn_675) + "/9　地標 " + J.str(v_lmn_676) + "/" + J.str(_t470) + "　主線 " + J.str(v_n_671) + "/3　" + J.str(_t471) + " " + J.str(J.mc(J.G.get("GP"), "stageNeed", [_t469, J.cl(_t468, null, [_s194["ci"], J.min_([2.0, v_n_671])])])) + "　需主公 Lv" + J.str(J.gp(J.gp(J.gp(v_ch_667, "stages"), 0.0), "req")))
+		_t472 = ("地頭 " + J.str(v_kn_675) + "/9　地標 " + J.str(v_lmn_676) + "/" + J.str(_t470) + "　主線 " + J.str(v_n_671) + "/3　" + J.str(_t471) + " " + J.str(J.mc(J.G.get("GP"), "stageNeed", [_t469, J.cl(_t468, null, [_s194["ci"], J.min_([2.0, v_n_671])])])) + "　需村長 Lv" + J.str(J.gp(J.gp(J.gp(v_ch_667, "stages"), 0.0), "req")))
 	else:
 		_t472 = "打完上一區總監才開放"
 	var _t484 = null
@@ -3829,7 +3829,7 @@ func _f192(this_, a: Array, env):
 				var _t1028 = J.gp(_s323["__p"]["R"], "t")
 				J.sp(_t1027, "reqMsg", _t1028)
 				var _t1029 = _s323["__p"]["msg"]
-				J.cl(_t1029, null, [("<b>" + J.str(J.gp(v_stg_1004, "name")) + "</b>：需主公 Lv" + J.str(J.gp(v_stg_1004, "req")) + "（" + J.str(J.mc(J.G.get("GP"), "T", ["建議鬼力", "建議鬼力"])) + " " + J.str(J.mc(J.G.get("GP"), "stageNeed", [v_stg_1004, v_sid_1003])) + "）。先回村升級再來。"), 4.0])
+				J.cl(_t1029, null, [("<b>" + J.str(J.gp(v_stg_1004, "name")) + "</b>：需村長 Lv" + J.str(J.gp(v_stg_1004, "req")) + "（" + J.str(J.mc(J.G.get("GP"), "T", ["建議鬼力", "建議鬼力"])) + " " + J.str(J.mc(J.G.get("GP"), "stageNeed", [v_stg_1004, v_sid_1003])) + "）。先回村升級再來。"), 4.0])
 			v_si_1002 = J.num(v_si_1002) + 1.0
 			continue
 		var _t1030 = J.gp(v_stg_1004, "before")
@@ -5417,7 +5417,7 @@ func _f272(this_, a: Array, env):
 	if J.t((J.mc(J.G.get("N30W"), "owned", [J.gp(v_v_1288, "k")]) if J.t(v_isN_1291) else v_isN_1291)):
 		return {"ok": false, "why": "已經收服了"}
 	if J.t((J.cmp(J.gp(J.G.get("S"), "lv"), J.gp(J.gp(J.G.get("N30_TIER"), J.gp(J.gp(J.G.get("N30_G"), J.gp(v_v_1288, "k")), "t")), "req"), "<") if J.t(v_isN_1291) else v_isN_1291)):
-		return {"ok": false, "why": ("需主公 Lv" + J.str(J.gp(J.gp(J.G.get("N30_TIER"), J.gp(J.gp(J.G.get("N30_G"), J.gp(v_v_1288, "k")), "t")), "req")))}
+		return {"ok": false, "why": ("需村長 Lv" + J.str(J.gp(J.gp(J.G.get("N30_TIER"), J.gp(J.gp(J.G.get("N30_G"), J.gp(v_v_1288, "k")), "t")), "req")))}
 	var _t1668 = (not J.t(v_isN_1291))
 	if ((not J.t(J.gp(J.G.get("FODDER"), J.gp(v_v_1288, "k")))) if _t1668 else _t1668):
 		return {"ok": false, "why": "不肯簽"}
@@ -7672,8 +7672,8 @@ func _f340(this_, a: Array, env):
 			v_req_1734 = J.gp(J.gp(J.gp(J.gp(J.G.get("CHAPTERS"), J.gp(env["R"], "ci")), "stages"), J.gp(v_u_1701, "guard")), "req")
 			if J.cmp(J.gp(J.G.get("S"), "lv"), v_req_1734, "<"):
 				J.sp(v_c_1700, "fillStyle", "#ff8a8a")
-				J.mc(v_c_1700, "strokeText", [("需主公 Lv" + J.str(v_req_1734)), J.gp(v_u_1701, "x"), J.sub(v_top_1716, 19.0)])
-				J.mc(v_c_1700, "fillText", [("需主公 Lv" + J.str(v_req_1734)), J.gp(v_u_1701, "x"), J.sub(v_top_1716, 19.0)])
+				J.mc(v_c_1700, "strokeText", [("需村長 Lv" + J.str(v_req_1734)), J.gp(v_u_1701, "x"), J.sub(v_top_1716, 19.0)])
+				J.mc(v_c_1700, "fillText", [("需村長 Lv" + J.str(v_req_1734)), J.gp(v_u_1701, "x"), J.sub(v_top_1716, 19.0)])
 		J.mc(v_c_1700, "restore", [])
 	var _t2312 = J.seq(J.gp(v_u_1701, "side"), 1.0)
 	if J.t(_t2312):

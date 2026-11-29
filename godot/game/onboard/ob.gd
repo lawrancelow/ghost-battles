@@ -176,7 +176,7 @@ static func _sell_on() -> bool:   # 只計做緊「賣貨」任務期間（之�
 	var Q = J.G.get("QUESTS"); var i = qi()
 	return Q is Array and i < Q.size() and str(J.gp(Q[i], "t")) == "sell"
 
-# 小紙提前到：包子鋪起好就送（唔再等主公 4 級）；lv4＝舊玩家後備（any=true：唔理包子鋪）
+# 小紙提前到：包子鋪起好就送（唔再等村長 4 級）；lv4＝舊玩家後備（any=true：唔理包子鋪）
 static var xz_queued := false
 static func xz_due(any := false) -> bool:
 	var s = S()

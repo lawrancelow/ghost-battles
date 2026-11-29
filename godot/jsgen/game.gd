@@ -1123,7 +1123,7 @@ func _f303(this_, a: Array, env):
 	var _t216 = J.cl(_t215, null, ["#sheet .sh-close"])
 	var _t217 = Callable(self, "_f307").bind(_s664)
 	J.sp(_t216, "onclick", _t217)
-	_s664["RES_HELP"] = {"槐木": "槐木：主公親手砍樹，或派鬼怪去<b>伐木場</b>伐木。", "糯米": "糯米：主公親手收割，或派鬼怪去<b>糯米田</b>割稻。", "棺材板": "棺材板：在<b>棺材鋪</b>把 2 槐木做成 1 板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。", "壽包": "壽包：在<b>包子鋪</b>把 2 糯米包成 1 個（智力高的鬼包得快）。綠箱也會開出。用來升級鬼怪、練陰兵。", "冥幣": "冥幣：打關卡、開紫箱、燒<b>化寶爐</b>。Toyol 管倉庫時也會「撿到」冥幣。", "陰兵": "陰兵：村裡的遊魂見你有地盤，自願加入。<b>民宅</b>越高級來得越快、上限越高。夜班巡陰時每 25 個跟一隊（最多 4 隊），倒下的會扣掉。"}
+	_s664["RES_HELP"] = {"槐木": "槐木：村長親手砍樹，或派鬼怪去<b>伐木場</b>伐木。", "糯米": "糯米：村長親手收割，或派鬼怪去<b>糯米田</b>割稻。", "棺材板": "棺材板：在<b>棺材鋪</b>把 2 槐木做成 1 板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。", "壽包": "壽包：在<b>包子鋪</b>把 2 糯米包成 1 個（智力高的鬼包得快）。綠箱也會開出。用來升級鬼怪、練陰兵。", "冥幣": "冥幣：打關卡、開紫箱、燒<b>化寶爐</b>。Toyol 管倉庫時也會「撿到」冥幣。", "陰兵": "陰兵：村裡的遊魂見你有地盤，自願加入。<b>民宅</b>越高級來得越快、上限越高。夜班巡陰時每 25 個跟一隊（最多 4 隊），倒下的會扣掉。"}
 	var _t218 = J.S_document_("querySelectorAll", ["#resbox .rs"])
 	J.mc(_t218, "forEach", [Callable(self, "_f308").bind(_s664)])
 	var _t223 = J.G.get("$")
@@ -4353,8 +4353,8 @@ func _f205(this_, a: Array, env):
 			var _t1133 = J.G.get("postLabel")
 			_t1134 = J.cl(_t1133, null, [J.gp(_s449["g"], "post")])
 		else:
-			_t1134 = ("主公本人" if J.seq(J.gp(_s449["g"], "k"), "afu") else "閒著")
-		var _t1137 = ("<small>隨主公等級成長</small>" if J.seq(J.gp(_s449["g"], "k"), "afu") else (("<button class=\"btn sm gold\" data-up=\"" + J.str(J.gp(_s449["g"], "id")) + "\" " + ("" if J.cmp(J.gp(J.gp(J.G.get("S"), "res"), "buns"), v_cost_853, ">=") else "disabled") + ">升級<br><small>壽包 " + J.str(v_cost_853) + "</small></button>") if J.cmp(v_lv_852, J.mc(J.G.get("F"), "ghostCap", []), "<") else "<small>已達上限</small>"))
+			_t1134 = ("村長本人" if J.seq(J.gp(_s449["g"], "k"), "afu") else "閒著")
+		var _t1137 = ("<small>隨村長等級成長</small>" if J.seq(J.gp(_s449["g"], "k"), "afu") else (("<button class=\"btn sm gold\" data-up=\"" + J.str(J.gp(_s449["g"], "id")) + "\" " + ("" if J.cmp(J.gp(J.gp(J.G.get("S"), "res"), "buns"), v_cost_853, ">=") else "disabled") + ">升級<br><small>壽包 " + J.str(v_cost_853) + "</small></button>") if J.cmp(v_lv_852, J.mc(J.G.get("F"), "ghostCap", []), "<") else "<small>已達上限</small>"))
 		var _t1136 = (not J.seq(J.gp(_s449["g"], "q"), "名"))
 		var _t1138 = J.add(v_h_846, ("<div class=\"gcard\"><canvas data-por=\"" + J.str(_t1117) + "\"></canvas><div class=\"gc-main\"><div><b>" + J.str(_t1118) + "</b> <i class=\"q q" + J.str(_t1119) + "\">" + J.str(_t1120) + "</i> <span class=\"lvl\">Lv" + J.str(v_lv_852) + "</span> " + _t1121 + "</div>\n          <small>" + _t1122 + "力 " + J.str(_t1123) + "　智 " + J.str(_t1124) + "　武 " + J.str(_t1125) + "　" + _t1126 + "</small>\n          <small class=\"gp-row\">" + J.str(_t1127) + " <b>" + J.str(v_gpNow_857) + "</b>" + _t1128 + _t1129 + "</small>\n          <small class=\"sk\">【" + J.str(_t1130) + "】" + J.str(_t1131) + "</small>\n          " + _t1116 + _t1135 + "\n          <small>" + J.str(_t1134) + "</small></div>\n          <div class=\"gc-act\">" + _t1137 + "\n          " + (("<button class=\"btn sm ghost\" data-rel=\"" + J.str(J.gp(_s449["g"], "id")) + "\">送去投胎</button>") if ((not J.seq(J.gp(_s449["g"], "q"), "主")) if _t1136 else _t1136) else "") + "</div></div>"))
 		v_h_846 = _t1138
@@ -4604,7 +4604,7 @@ func _f227(this_, a: Array, env):
 		if J.t(_t1215):
 			var _t1216 = {"k": v_k_902, "o": v_o_903}
 			v_best_901 = _t1216
-	return (("<button class=\"btn wide gold\" id=\"restorebtn\" data-k=\"" + J.str(J.gp(v_best_901, "k")) + "\">恢復備份存檔（主公 " + J.str(J.gp(J.gp(v_best_901, "o"), "lv")) + " 級）</button>") if J.t(v_best_901) else "")
+	return (("<button class=\"btn wide gold\" id=\"restorebtn\" data-k=\"" + J.str(J.gp(v_best_901, "k")) + "\">恢復備份存檔（村長 " + J.str(J.gp(J.gp(v_best_901, "o"), "lv")) + " 級）</button>") if J.t(v_best_901) else "")
 
 func _f230(this_, a: Array, env):
 	var v_id_906 = null
@@ -4723,7 +4723,7 @@ func _f242(this_, a: Array, env):
 	var _t1271 = J.G.get("confirmInline")
 	var _t1273 = J.gp(v_e_917, "target")
 	var _t1272 = J.gp(v_o_918, "lv")
-	if (not J.t(J.cl(_t1271, null, [_t1273, ("再按一次：換成主公 " + J.str((_t1272 if J.t(_t1272) else 1.0)) + " 級嘅存檔")]))):
+	if (not J.t(J.cl(_t1271, null, [_t1273, ("再按一次：換成村長 " + J.str((_t1272 if J.t(_t1272) else 1.0)) + " 級嘅存檔")]))):
 		return null
 	var _t1275 = J.add(J.G.get("SAVE_KEY"), "_bak")
 	var _t1274 = J.S_localStorage_("getItem", [J.G.get("SAVE_KEY")])
@@ -5229,7 +5229,7 @@ func _f259(this_, a: Array, env):
 			var _t1427 = J.G.get("postLabel")
 			_t1428 = J.cl(_t1427, null, [J.gp(_s560["g"], "post")])
 		else:
-			_t1428 = ("主公本人" if J.seq(J.gp(_s560["g"], "k"), "afu") else "閒著")
+			_t1428 = ("村長本人" if J.seq(J.gp(_s560["g"], "k"), "afu") else "閒著")
 		var _t1431 = J.seq(J.gp(_s560["g"], "k"), "afu")
 		var _t1432 = J.cmp(v_lv_993, J.mc(J.G.get("F"), "ghostCap", []), ">=")
 		var _t1433 = J.cmp(J.gp(J.gp(J.G.get("S"), "res"), "buns"), v_cost_994, ">=")

@@ -1,4 +1,4 @@
-# 村子場景（移植 game.js Village）：世界座標 390×1130，可上下拖動；主公砍樹、收割、親手做
+# 村子場景（移植 game.js Village）：世界座標 390×1130，可上下拖動；村長砍樹、收割、親手做
 extends Control
 
 const W := 390.0

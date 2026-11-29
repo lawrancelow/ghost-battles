@@ -219,7 +219,7 @@ static func prep_html() -> String:
 		for f in FACI: if J.seq(f.t, "station") and (f.z == st0 or t_(J.gp(g(r, "sta"), f.z))): stas.append(f)
 		var kn = J.keys(g(r, "kings")).size() + nn; var lmn = J.keys(g(r, "lm") if t_(g(r, "lm")) else {}).size()
 		var si2 = mini(2, nn)
-		h += "<div class=\"pt-reg " + ("" if open else "locked") + " " + ("cur" if cur else "") + "\"><div><b>" + map_name(ci) + "・" + s_(g(ch, "name")) + "</b><small>" + (("地頭 " + s_(kn) + "/9　地標 " + s_(lmn) + "/" + s_(D.LMNAME[ci].size()) + "　主線 " + s_(nn) + "/3　" + s_(J.mc(GP, "T", ["建議鬼力", "建議鬼力"])) + " " + s_(J.mc(GP, "stageNeed", [J.gp(stages, float(si2)), sid_of(ci, si2)])) + "　需主公 Lv" + s_(g(J.gp(stages, 0.0), "req"))) if open else "打完上一區總監才開放") + "</small></div>"
+		h += "<div class=\"pt-reg " + ("" if open else "locked") + " " + ("cur" if cur else "") + "\"><div><b>" + map_name(ci) + "・" + s_(g(ch, "name")) + "</b><small>" + (("地頭 " + s_(kn) + "/9　地標 " + s_(lmn) + "/" + s_(D.LMNAME[ci].size()) + "　主線 " + s_(nn) + "/3　" + s_(J.mc(GP, "T", ["建議鬼力", "建議鬼力"])) + " " + s_(J.mc(GP, "stageNeed", [J.gp(stages, float(si2)), sid_of(ci, si2)])) + "　需村長 Lv" + s_(g(J.gp(stages, 0.0), "req"))) if open else "打完上一區總監才開放") + "</small></div>"
 		if open:
 			h += "<div class=\"pt-go\">"
 			for f in stas: h += "<button class=\"btn sm " + ("gold" if cur and f.z == st0 else "") + "\" data-go=\"" + s_(ci) + "," + s_(f.z) + "\">" + ("出發" if f.z == st0 else s_(D.TNAME[ci][int(ter_of(f.z))]) + "站") + "</button>"

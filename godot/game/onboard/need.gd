@@ -34,7 +34,7 @@ static func lack(cost) -> Array:
 	return o
 
 static func up_of(k: String) -> String: return str(UP.get(k, ""))
-# [qa64] 槐木／糯米唔夠：未派鬼開工（冇產出）就叫主公親手斬樹／割稻；有鬼開工就照舊指上游建築
+# [qa64] 槐木／糯米唔夠：未派鬼開工（冇產出）就叫村長親手斬樹／割稻；有鬼開工就照舊指上游建築
 static func _hand_where(k: String) -> String:
 	if not (k == "wood" or k == "rice"): return ""
 	if _workers(k) > 0: return ""
@@ -164,7 +164,7 @@ static func quest_short(q) -> String:
 	var ls = lack(quest_cost(q)); var sh = 0
 	for x in ls: if str(x.k) == str(nl.k): sh = int(x.short)
 	var where = str(BLD[up].get("name", "")) if BLD is Dictionary and BLD.has(up) else ""
-	var hw = _hand_where(str(nl.k))   # [qa64] 槐木／糯米：主公親手斬樹／割稻最快（伐木場、糯米田未派鬼時冇產出）
+	var hw = _hand_where(str(nl.k))   # [qa64] 槐木／糯米：村長親手斬樹／割稻最快（伐木場、糯米田未派鬼時冇產出）
 	if hw != "": where = hw
 	return T("（缺%s %d%s）", "（缺%s %d%s）") % [rname(str(nl.k)), sh, ("→" + where) if where != "" else ""]
 

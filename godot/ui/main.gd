@@ -456,17 +456,20 @@ func _build_top() -> void:
 		var dk = KS.dark(); dk.modulate_color = Color(0.55, 0.5, 0.5); top.add_theme_stylebox_override("panel", dk); top.set_meta("ks_done", true)
 	else: top.add_theme_stylebox_override("panel", st)
 	add_child(top)
-	# 主公印
+	# 村長印
 	var seal = Panel.new(); seal.position = Vector2(9, 22); seal.size = Vector2(58, 58); seal.rotation = deg_to_rad(-3); seal.pivot_offset = Vector2(29, 29)
 	var ss = UIKit.sb(UIKit.CINNABAR, 6, Color("#f0c8b4"), 2); ss.shadow_color = Color("#5a120c"); ss.shadow_size = 0; ss.shadow_offset = Vector2(0, 2)
 	seal.add_theme_stylebox_override("panel", ss); top.add_child(seal)
-	if KS.ok():   # [uikit] 主公等級牌
+	if KS.ok():   # [uikit] 村長等級牌
 		var pl = StyleBoxTexture.new(); pl.texture = KS.tex("lord_plaque"); seal.add_theme_stylebox_override("panel", pl); seal.rotation = 0.0
 		seal.position = Vector2(4, 18); seal.size = Vector2(68, 66)
-	var sm = UIKit.label("主公", 11, Color("#fbe6d6"), "serif", 700); sm.position = Vector2(0, 5); sm.size = Vector2(58, 14); sm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(sm)
+	var sm = UIKit.label("村長", 11, Color("#fbe6d6"), "serif", 700); sm.position = Vector2(0, 5); sm.size = Vector2(58, 14); sm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(sm)
 	lv_lbl = UIKit.label("1", 26, Color("#fbe6d6"), "serif", 900); lv_lbl.position = Vector2(0, 20); lv_lbl.size = Vector2(seal.size.x, 36); lv_lbl.add_theme_color_override("font_outline_color", Color(0.1, 0.02, 0.02)); lv_lbl.add_theme_constant_override("outline_size", 5); lv_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(lv_lbl)
 	# 好評條
-	exp_bar = ColorRect.new(); exp_bar.color = Color("#3a2e26"); exp_bar.position = Vector2(76, 16); exp_bar.size = Vector2(200, 6); top.add_child(exp_bar)
+	# [p73] 老闆 11-29：戰力同好評要分清——左邊「好評」字＋條＋數字；戰力搬去右邊（設置左邊）自成一格
+	var hp_tag = UIKit.label("好評", 12, Color("#e8d6b8"), "sans", 900); hp_tag.name = "HaopingTag"; hp_tag.position = Vector2(78, 9); hp_tag.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	hp_tag.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); hp_tag.add_theme_constant_override("outline_size", 3); top.add_child(hp_tag)
+	exp_bar = ColorRect.new(); exp_bar.color = Color("#3a2e26"); exp_bar.position = Vector2(112, 16); exp_bar.size = Vector2(200, 6); top.add_child(exp_bar)
 	exp_fill = ColorRect.new(); exp_fill.color = Color("#b06a34"); exp_fill.size = Vector2(0, 6); exp_bar.add_child(exp_fill)
 	if KS.ok():   # [uikit] 好評條：鐵槽＋金條（大小照舊）
 		var tk = KS.tex("bar_track"); var fl = KS.tex("bar_fill")
@@ -474,20 +477,24 @@ func _build_top() -> void:
 		exp_bar.color = Color(0, 0, 0, 0); exp_bar.add_child(tr0); exp_bar.move_child(tr0, 0)
 		var f2 = NinePatchRect.new(); f2.texture = fl; f2.patch_margin_left = 4; f2.patch_margin_right = 4; f2.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); f2.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		exp_fill.color = Color(0, 0, 0, 0); exp_fill.add_child(f2)
-	exp_txt = UIKit.label("", 12, UIKit.DIM); exp_txt.anchor_left = 1; exp_txt.anchor_right = 1; exp_txt.offset_left = -162; exp_txt.offset_right = -54; exp_txt.offset_top = 10
+	exp_txt = UIKit.label("", 12, Color("#e8d6b8")); exp_txt.anchor_left = 1; exp_txt.anchor_right = 1; exp_txt.offset_left = -200; exp_txt.offset_right = -136; exp_txt.offset_top = 10
 	exp_txt.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT; top.add_child(exp_txt)
-	power_lbl = UIKit.label("戰力 0", 12, Color("#ffd84a"), "sans", 900); power_lbl.name = "PowerLbl"; power_lbl.position = Vector2(78, 0); power_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE   # [juice] 戰力總值
+	power_lbl = UIKit.label("戰力 0", 13, Color("#ffd84a"), "sans", 900); power_lbl.name = "PowerLbl"; power_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE   # [juice] 戰力總值；[p73] 搬去右邊，唔再疊喺好評條上
+	power_lbl.anchor_left = 1; power_lbl.anchor_right = 1; power_lbl.offset_left = -132; power_lbl.offset_right = -52; power_lbl.offset_top = 8; power_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	power_lbl.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); power_lbl.add_theme_constant_override("outline_size", 4); top.add_child(power_lbl)
 	# 資源格
-	var grid = GridContainer.new(); grid.columns = 3; grid.add_theme_constant_override("h_separation", 4); grid.add_theme_constant_override("v_separation", 4)
-	grid.anchor_right = 1; grid.offset_left = 76; grid.offset_top = 36; grid.offset_right = -9; grid.add_theme_constant_override("v_separation", 5); top.add_child(grid)
+	# [p73] 老闆 11-29：頂欄只睇一級資源（槐木、糯米）、冥幣、陰兵；其他撳右邊「全部資源」睇
+	var grid = GridContainer.new(); grid.columns = 2; grid.add_theme_constant_override("h_separation", 6); grid.add_theme_constant_override("v_separation", 4)
+	grid.anchor_right = 1; grid.offset_left = 76; grid.offset_top = 36; grid.offset_right = -64; grid.add_theme_constant_override("v_separation", 5); top.add_child(grid)
+	var allb = UIKit.btn("全部\n資源", "", true); allb.name = "AllResBtn"; allb.anchor_left = 1; allb.anchor_right = 1; allb.offset_left = -58; allb.offset_right = -9; allb.offset_top = 36; allb.offset_bottom = 96
+	allb.add_theme_font_size_override("font_size", 12); allb.pressed.connect(func(): open_store("", "")); top.add_child(allb)
 	# [settings] 頂欄右上：設置（原本嘅「聲／靜」開關搬入設置面板）
 	var snd = UIKit.btn("設置", "", true); snd.name = "SetBtn"; snd.anchor_left = 1; snd.anchor_right = 1; snd.offset_left = -48; snd.offset_right = -9; snd.offset_top = 5; snd.offset_bottom = 31; snd.add_theme_font_size_override("font_size", 12)
 	var gt = load("res://ui/title/title_view.gd").tex("ico_gear")
 	if gt != null: snd.text = ""; snd.icon = gt; snd.expand_icon = true; snd.offset_left = -38; snd.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	snd.pressed.connect(func(): open_settings(false, true)); top.add_child(snd)
-	var help = {"wood": "槐木：主公親手砍樹，或派鬼怪去[b]伐木場[/b]伐木。", "rice": "糯米：主公親手收割，或派鬼怪去[b]糯米田[/b]割稻。", "planks": "棺材板：在[b]棺材鋪[/b]把 2 槐木做成 1 板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。", "buns": "壽包：在[b]包子鋪[/b]把 2 糯米包成 1 個（智力高的鬼包得快）。綠箱也會開出。用來升級 Lv10 以上鬼怪、出擊口糧。（Lv10 前升級改用普通包子＋冥幣）", "coins": "冥幣：打關卡、開紫箱、賣貨。Toyol 管倉庫時也會「撿到」冥幣。", "troops": "陰兵：村裡的遊魂見你有地盤，自願加入。[b]民宅[/b]越高級來得越快、上限越高。"}   # [joss] 化寶爐唔再燒冥幣
-	for k in ["wood", "rice", "planks", "buns", "coins", "troops"]:
+	var help = {"wood": "槐木：村長親手砍樹，或派鬼怪去[b]伐木場[/b]伐木。", "rice": "糯米：村長親手收割，或派鬼怪去[b]糯米田[/b]割稻。", "planks": "棺材板：在[b]棺材鋪[/b]把 2 槐木做成 1 板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。", "buns": "壽包：在[b]包子鋪[/b]把 2 糯米包成 1 個（智力高的鬼包得快）。綠箱也會開出。用來升級 Lv10 以上鬼怪、出擊口糧。（Lv10 前升級改用普通包子＋冥幣）", "coins": "冥幣：打關卡、開紫箱、賣貨。Toyol 管倉庫時也會「撿到」冥幣。", "troops": "陰兵：村裡的遊魂見你有地盤，自願加入。[b]民宅[/b]越高級來得越快、上限越高。"}   # [joss] 化寶爐唔再燒冥幣
+	for k in ["wood", "rice", "coins", "troops"]:
 		var cell = PanelContainer.new(); cell.custom_minimum_size = Vector2(0, 26); cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		var cs = StyleBoxFlat.new(); cs.bg_color = Color("#1f3c36"); cs.border_color = Color("#4f8076"); cs.set_border_width_all(1); cs.set_corner_radius_all(3)
 		cs.content_margin_left = 3; cs.content_margin_right = 6
@@ -509,7 +516,7 @@ func _build_top() -> void:
 			if e is InputEventMouseButton and e.pressed:
 				open_store(key, (MV_HELP[key] if mv_on() else help[key] + ("\n（建好民宅，遊魂才會來）" if key == "troops" and float(G.S.bld.home) == 0 else ""))))   # [ux] 撳資源格 → 倉庫總覽
 		grid.add_child(cell)
-	top.resized.connect(func(): exp_bar.size.x = top.size.x - 76 - 116)
+	top.resized.connect(func(): exp_bar.size.x = maxf(40.0, top.size.x - 112 - 206))   # [p73] 好評條：「好評」字之後到數字之前
 
 const MV_HELP := {"wood": "槐木（一級）：村子[b]伐木場[/b]派鬼砍伐。棺材鋪用來做棺材板。", "rice": "糯米（一級）：村子[b]糯米田[/b]派鬼收割。包子鋪用來包普通包子。", "planks": "棺材板（二級）：村子[b]棺材鋪[/b]生產（2 槐木 → 1 板）。藍箱也會開出。用來升級建築，移動村部分台也要用。", "buns": "壽包（三級）：只由隨村台[b]嘆氣蒸籠[/b]用普通包子蒸成。綠箱也會開出。用來升級 Lv10 以上鬼怪、派宵夜、出擊口糧、賣錢。（Lv10 前升級和練嚇功改用普通包子＋冥幣）", "coins": "冥幣：過勞鬼市集賣貨收錢、打關卡、開紫箱。", "troops": "陰兵：村裡遊魂自願加入，[b]民宅[/b]越高級來得越快。按「出擊」時每 25 個編成一隊。"}   # [chain] [qaudit] [ux] 改中文、寫明壽包新用途
 
@@ -586,7 +593,7 @@ func _build_nav() -> void:
 		var nb = KS.box("nav_bar", Vector4(0, 0, 0, 0)); nb.texture_margin_top = 0; nb.texture_margin_bottom = 0
 		nav.add_theme_stylebox_override("panel", nb); nav.set_meta("ks_done", true)
 	var hb = HBoxContainer.new(); hb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); hb.add_theme_constant_override("separation", 0); nav.add_child(hb)
-	for it in [["village", "村子"], ["roster", "鬼怪"], ["battle", "地盤"], ["chest", "箱子"], ["story", "劇情"]]:
+	for it in [["village", "村子"], ["roster", "鬼怪"], ["battle", "地盤"], ["chest", "衣箱"], ["story", "劇情"]]:
 		var b = Button.new(); b.flat = true; b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; b.focus_mode = Control.FOCUS_NONE
 		var vb = VBoxContainer.new(); vb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); vb.alignment = BoxContainer.ALIGNMENT_CENTER; vb.add_theme_constant_override("separation", 1); vb.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		var ic = TextureRect.new(); ic.custom_minimum_size = Vector2(40, 36) if KS.ok() else Vector2(26, 26); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; ic.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -714,10 +721,12 @@ func refresh() -> void:
 	var S = G.S
 	lv_lbl.text = str(int(S.lv))
 	var need = G.expNeed(S.lv)
+	var tw0 = exp_bar.get_parent().size.x if exp_bar.get_parent() is Control else 0.0
+	if tw0 > 0.0: exp_bar.size.x = maxf(40.0, tw0 - 112 - 206)   # [p73] 好評條唔可以伸到數字／戰力
 	exp_fill.size.x = exp_bar.size.x * (1.0 if S.lv >= 20 else minf(1, float(S.exp) / need))
-	exp_txt.text = "好評 MAX" if S.lv >= 20 else "好評 %s/%s" % [G.fmt(S.exp), G.fmt(need)]
+	exp_txt.text = "MAX" if S.lv >= 20 else "%s/%s" % [G.fmt(S.exp), G.fmt(need)]   # [p73] 「好評」字已喺條左邊
 	var cap = G.cap()
-	for k in ["wood", "rice", "planks", "buns"]:
+	for k in ["wood", "rice"]:   # [p73] 頂欄只得一級資源＋冥幣＋陰兵
 		_jset(k, float(S.res[k]))
 		res_lbl[k].add_theme_color_override("font_color", Color("#ffb46a") if float(S.res[k]) >= cap - 0.5 else Color("#f4ecd4"))
 	_jset("coins", float(S.res.coins)); _jset("troops", float(S.res.troops))
@@ -1144,10 +1153,10 @@ func _render_roster() -> void:
 		var gd: Dictionary = D.GHOSTS.get(g.k, {})
 		var txt = "[b]%s[/b] [color=#9c2219]%s[/color] [b]Lv%d[/b] %s\n[font_size=12]%s力 %d　智 %d　武 %d　%s[/font_size]\n[font_size=12][color=#2e5d55]【%s】%s[/color][/font_size]" % [DB.N(g.name), g.q, lv, ("[bgcolor=#c2362b][color=#fff] %s [/color][/bgcolor]" % tag) if tag else "", (DB.N(gd.title) + "　") if gd.has("title") else "", G.stat(g, 0), G.stat(g, 1), G.stat(g, 2), "遠程" if d.get("range") == "ranged" else "近戰", sk.name, sk.desc]
 		if gd.has("trait"): txt += "\n[font_size=12][color=#6e5838]%s[/color][/font_size]" % DB.L(gd.trait)
-		txt += "\n[font_size=12]%s[/font_size]" % (("打工：" + D.POSTS[g.post].name) if g.get("post") != null and D.POSTS.has(g.post) else ("主公本人" if g.k == "afu" else "閒著"))
+		txt += "\n[font_size=12]%s[/font_size]" % (("打工：" + D.POSTS[g.post].name) if g.get("post") != null and D.POSTS.has(g.post) else ("村長本人" if g.k == "afu" else "閒著"))
 		var info = UIKit.rich(DB.N(txt), 14, UIKit.INKTXT); info.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(info)   # [femfix] 女主：名、稱號（過勞死學霸）照改
 		var act = VBoxContainer.new(); hb.add_child(act)
-		if g.k == "afu": act.add_child(UIKit.label("隨主公\n等級成長", 11, UIKit.INKDIM))
+		if g.k == "afu": act.add_child(UIKit.label("隨村長\n等級成長", 11, UIKit.INKDIM))
 		elif lv < G.ghostCap():
 			var NG = load("res://native/game.gd"); var pp = NG.lv_pay(float(lv))   # [ux] 前期冥幣＋普通包子，Lv10 起壽包
 			act.add_child(_act(UIKit.btn("升級\n" + NG.pay_plain(pp).replace("＋", "\n"), "gold", true), func():
@@ -1340,7 +1349,7 @@ func open_import() -> void:
 	var info = UIKit.label("", 14, Color("#9a2a1e"), "sans", 700); info.autowrap_mode = TextServer.AUTOWRAP_ARBITRARY; vb.add_child(info)
 	var check = func():
 		var o = G.dec(te.text)
-		info.text = ("讀到：主公 %d 級存檔。按「換成這個進度」馬上轉過來。" % int(J.num(o.get("lv", 1)))) if o != null else ("存檔碼讀不到，檢查一下有沒有貼完整" if te.text.strip_edges() != "" else "")
+		info.text = ("讀到：村長 %d 級存檔。按「換成這個進度」馬上轉過來。" % int(J.num(o.get("lv", 1)))) if o != null else ("存檔碼讀不到，檢查一下有沒有貼完整" if te.text.strip_edges() != "" else "")
 		return o
 	te.text_changed.connect(func(): check.call())
 	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8); vb.add_child(hb)

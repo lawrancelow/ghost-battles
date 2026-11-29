@@ -205,7 +205,7 @@ static func boss_intro(nm: String, _k := "") -> void:
 	shake(m, 6.0, 0.35)
 
 # ---------------- 戰力 ----------------
-# 戰力總值＝全部名鬼鬼力加埋（含主公；裝備、品階、練嚇功都經 GP.pow 計入）
+# 戰力總值＝全部名鬼鬼力加埋（含村長；裝備、品階、練嚇功都經 GP.pow 計入）
 static func power_total() -> int:
 	var S = J.G.get("S")
 	var GP = J.G.get("GP")

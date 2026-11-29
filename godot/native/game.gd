@@ -245,7 +245,7 @@ static func on_level_up(lv: float) -> void:
 	var ru = load("res://game/rebuild/rb.gd").level_unlock(int(lv), u)   # [p64] 荒村存檔：5／6 級講法配合重建
 	if ru != null: u = ru
 	_snd("levelUp"); _fx("banner", ["升級！Lv %s" % J.str(lv) + (("　解鎖【%s】" % J.str(u.name)) if J.t(u) else "")])
-	load("res://ui/juice.gd").celebrate_banner(true)   # [juice] 主公升級
+	load("res://ui/juice.gd").celebrate_banner(true)   # [juice] 村長升級
 	if J.t(u): load("res://game/pace/pace.gd").push({"style": "sys", "lines": u.lines + [["旁白", "解鎖：" + J.str(u.desc)]]})   # [pace] 升級獎勵對白：等玩家得閒先講（排隊，唔丟）
 	if lv == 4 and not J.t(S.seen.get("gift_xiaozhi")) and load("res://game/onboard/ob.gd").xz_due(true): xz_gift()   # [onboard] 舊玩家後備（新流程喺包子鋪起好就到）
 static func xz_gift() -> void:
@@ -337,7 +337,7 @@ static func q_check(this_) -> void:
 	if J.t(J.mc(this_, "done", [q])) and not J.t(J.mc(St, "busy", [])): J.mc(this_, "complete", [])
 	var OB = load("res://game/onboard/ob.gd")
 	if OB.arrive_due() and not J.t(J.mc(St, "busy", [])): OB.arrive_q = true; J.mc(St, "queue", ["ob_arrive"])   # [onboard] 序章完：黑無常交村
-	if OB.xz_due() and not J.t(J.mc(St, "busy", [])): xz_gift()   # [onboard] 包子鋪起好：小紙即刻到（唔再等主公 4 級）
+	if OB.xz_due() and not J.t(J.mc(St, "busy", [])): xz_gift()   # [onboard] 包子鋪起好：小紙即刻到（唔再等村長 4 級）
 	# 支線：鬼宅天花板上的「哎喲」
 	if J.t(S.seen.get("ch2_end")) and J.num(S.bld.house) >= 4 and not J.t(S.seen.get("side_tianhua")) and not J.t(J.mc(St, "busy", [])) and not J.t(J.gp(_g("Battle"), "active")):
 		J.mc(St, "queue", ["side_tianhua", func(_t, _a): J.cl(_g("joinGhost"), null, ["tianhua"]); return null])
@@ -360,7 +360,7 @@ static func q_complete(this_) -> void:
 static func bld_req(id) -> String:
 	var S = _S(); var b = _g("BUILDINGS").get(J.str(id))
 	if b == null: return ""
-	if J.t(b.get("unlockLv")) and J.num(S.lv) < J.num(b.unlockLv): return "主公 %d 級開放" % int(J.num(b.unlockLv))
+	if J.t(b.get("unlockLv")) and J.num(S.lv) < J.num(b.unlockLv): return "村長 %d 級開放" % int(J.num(b.unlockLv))
 	if J.t(b.get("unlockStage")) and not J.t(S.cleared.get(J.str(b.unlockStage))): return "通關 %s 開放" % J.str(b.unlockStage)
 	if J.t(b.get("unlockQuest")) and not load("res://game/kpi/kpi_data.gd").wants_bld(J.str(id)): return "跟主線任務開放"
 	if J.t(b.get("unlockBld")) and not J.t(S.bld.get(J.str(b.unlockBld))): return "先起好%s" % J.str(_g("BUILDINGS")[J.str(b.unlockBld)].name)   # [barracks]
@@ -693,7 +693,7 @@ static func v_quest_target():
 		var tb = RBm.target_bld(go)
 		if not tb.is_empty(): RBm.last_kind = str(tb.kind); return [(tb.p as Vector2).x, (tb.p as Vector2).y]
 	var nl = load("res://game/onboard/need.gd").quest_lack(q)   # [p56] 缺料：箭頭／前往指去上游建築（例：民宅缺板 → 棺材鋪）
-	if not nl.is_empty() and load("res://game/onboard/need.gd")._hand_where(str(nl.k)) != "":   # [qa64] 槐木／糯米：指去有木嘅槐樹／熟咗嘅稻田（主公親手）
+	if not nl.is_empty() and load("res://game/onboard/need.gd")._hand_where(str(nl.k)) != "":   # [qa64] 槐木／糯米：指去有木嘅槐樹／熟咗嘅稻田（村長親手）
 		var arr = S.trees if str(nl.k) == "wood" else S.paddy
 		for j in arr.size(): if J.num(arr[j]) > 0: RBm.last_kind = "tree" if str(nl.k) == "wood" else ""; return _pos("TREE_POS" if str(nl.k) == "wood" else "PADDY_POS", j)
 	if not nl.is_empty() and POS.get(str(nl.up)) != null: return POS[str(nl.up)]
@@ -1503,7 +1503,7 @@ static func n_roster() -> Dictionary:
 		var tag = "出陣" if J.iter(S.team).has(g.id) else ("軍師" if S.get("adviser") != null and J.str(S.adviser) == J.str(g.id) else "")
 		var e = {"id": g.id, "k": g.k, "name": g.name, "q": g.q, "lv": lv, "tag": tag, "title": J.gp(gd, "title") if gd != null else "", "st": [J.mc(F, "stat", [g, 0.0]), J.mc(F, "stat", [g, 1.0]), J.mc(F, "stat", [g, 2.0])], "ranged": J.str(J.gp(d, "range")) == "ranged", "gp": gp_now, "gpNext": gp_next,
 			"drill": J.mc(_g("Rework"), "drillLv", [g.k]) if _has("Rework") else null, "sk": J.gp(sk, "name") if J.t(sk) else "", "skd": J.gp(sk, "desc") if J.t(sk) else "", "trait": _L(J.gp(gd, "trait")) if gd != null else "", "lore": J.gp(gd, "lore") if gd != null and J.t(J.gp(gd, "lore")) else "",
-			"where": post_label(g.post) if J.t(g.get("post")) else ("主公本人" if J.str(g.k) == "afu" else "閒著"), "afu": J.str(g.k) == "afu", "maxed": lv >= cap, "cost": cost, "pay": lv_pay(lv), "payTxt": pay_plain(lv_pay(lv)), "canUp": can_pay(lv_pay(lv)), "canRel": J.str(g.q) != "名" and J.str(g.q) != "主", "extra": [], "alpha": 1.0, "gold": false}
+			"where": post_label(g.post) if J.t(g.get("post")) else ("村長本人" if J.str(g.k) == "afu" else "閒著"), "afu": J.str(g.k) == "afu", "maxed": lv >= cap, "cost": cost, "pay": lv_pay(lv), "payTxt": pay_plain(lv_pay(lv)), "canUp": can_pay(lv_pay(lv)), "canRel": J.str(g.q) != "名" and J.str(g.q) != "主", "extra": [], "alpha": 1.0, "gold": false}
 		if _has("Chatter") and (J.str(g.q) == "藍" or J.str(g.q) == "紫"):
 			var CH = _g("Chatter"); var ar = J.mc(CH, "archOf", [g])
 			if J.t(ar): e.extra.append(["#7a4a9a", "性格：%s　「%s」" % [J.str(J.gp(ar, "label")), J.str(J.mc(CH, "sample", [g])) if J.t(J.gp(CH, "sample")) else ""]])
@@ -1651,8 +1651,8 @@ const FRAME_MS := 1000.0 / 30 - 2
 const RES_NAMES := {"wood": "槐木", "rice": "糯米", "planks": "棺材板", "buns": "壽包", "coins": "冥幣", "troops": "陰兵", "bao": "普通包子"}   # [chain] bao 只係顯示用（存喺 S.mat.m_bao）
 const SPEAKER_ART := {"阿福": "afu", "小紙": "xiaozhi", "白無常": "baiwu", "黑無常": "heiwu", "黑白無常": "baiwu", "黃總": "huang", "餓鬼王": "eguiking", "餓鬼": "egui", "Toyol": "toyol", "老殭": "laojiang", "Pontianak": "pontianak", "Pocong": "pocong", "Penanggal": "penanggal", "孟婆": "mengpo", "遊魂阿強": "youhun", "天花姐": "tianhua"}
 const RES_HELP := {
-	"槐木": "槐木：主公親手砍樹，或派鬼怪去<b>伐木場</b>伐木。",
-	"糯米": "糯米：主公親手收割，或派鬼怪去<b>糯米田</b>割稻。",
+	"槐木": "槐木：村長親手砍樹，或派鬼怪去<b>伐木場</b>伐木。",
+	"糯米": "糯米：村長親手收割，或派鬼怪去<b>糯米田</b>割稻。",
 	"棺材板": "棺材板：在<b>棺材鋪</b>把 2 槐木做成 1 板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。",
 	"壽包": "壽包：在<b>包子鋪</b>把 2 糯米包成 1 個（智力高的鬼包得快）。綠箱也會開出。用來升級鬼怪、練陰兵。",
 	"冥幣": "冥幣：打關卡、開紫箱、燒<b>化寶爐</b>。Toyol 管倉庫時也會「撿到」冥幣。",

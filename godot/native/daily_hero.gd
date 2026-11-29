@@ -1,4 +1,4 @@
-# 原生改寫自 daily_hero.js：阿福（主公）喺村入面嘅平日動作（行路張望、跳石頭、打呵欠、伸懶腰、抓頭、
+# 原生改寫自 daily_hero.js：阿福（村長）喺村入面嘅平日動作（行路張望、跳石頭、打呵欠、伸懶腰、抓頭、
 # 不耐煩、擦汗、拍灰、砍完樹得意、插斧睇手機、插斧打瞌睡、被叫醒、企定）同小排程（HeroDaily.update／tap／opts）。
 # 全部用原圖：身體 afu__body（MeshAnim 網格）、手 afu__arm、斧頭 afu__axe、手機 afu__phone／震動線 afu__ring；
 # 口水泡、Zzz、汗、灰塵、字 = 程式畫嘅蠟筆筆觸。骨架矩陣原本係 DOMMatrix，呢度直接用 Transform2D（同一套數）。

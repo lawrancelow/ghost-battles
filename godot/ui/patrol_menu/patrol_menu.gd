@@ -202,7 +202,7 @@ func _region_card(ci: int) -> Control:
 	var stg = stages[min(2, n)]; var need = J.str(m(g("GP"), "stageNeed", [stg, m(M, "sidOf", [ci, min(2, n)])]))
 	var req = J.str(J.gp(stages[0], "req"))
 	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8); vb.add_child(hb)
-	var info = UIKit.rich("[b]%s[/b]\n[font_size=14]地頭 %d/9　地標 %d/%d　主線 %d/3　%s %s　需主公 Lv%s[/font_size]" % [name, kn, lmn, lmt, n, T("建議鬼力", "建議鬼力"), need, req], 17, INK)
+	var info = UIKit.rich("[b]%s[/b]\n[font_size=14]地頭 %d/9　地標 %d/%d　主線 %d/3　%s %s　需村長 Lv%s[/font_size]" % [name, kn, lmn, lmt, n, T("建議鬼力", "建議鬼力"), need, req], 17, INK)
 	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(info)
 	var fl = VBoxContainer.new(); fl.add_theme_constant_override("separation", 4); fl.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(fl)
 	var faci: Array = m(M, "faci"); var tn = J.gp(J.gp(M, "TNAME"), ci)

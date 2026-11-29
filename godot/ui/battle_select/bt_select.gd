@@ -82,7 +82,7 @@ static func _render_select() -> void:
 			var need = int(J.num(J.mc(GP, "stageNeed", [st, sid])))
 			var txt = "[b]%s　%s[/b]" % [sid, L(st.name)]
 			if open:
-				txt += "\n[font_size=11]%s Lv%d　[color=%s]%s %d[/color]　%s[/font_size]" % [L("需主公"), int(J.num(st.req)), "#c2362b" if myGP < need else "#2e6d5a", L("建議鬼力"), need, bb(J.mc(RW, "turfTag", [sid]))]
+				txt += "\n[font_size=11]%s Lv%d　[color=%s]%s %d[/color]　%s[/font_size]" % [L("需村長"), int(J.num(st.req)), "#c2362b" if myGP < need else "#2e6d5a", L("建議鬼力"), need, bb(J.mc(RW, "turfTag", [sid]))]
 				var eh = bb(J.mc(RW, "enemyHint", [st.en]))
 				if eh != "": txt += "\n[font_size=11]%s[/font_size]" % eh
 			else: txt += "\n[font_size=11]%s[/font_size]" % L("先打通上一關")
@@ -145,7 +145,7 @@ static func _wild(b: VBoxContainer, W) -> void:
 		b.add_child(_rich("[b]%s[/b]　[font_size=11]%s%s[/font_size]" % [L(site.name), L(site.desc), ("　" + L("另有 %d 隻未出沒") % locked) if sid != "death" and locked > 0 else ""], 13, UIKit.INKTXT))
 		for k in open:
 			var g = G[k]; var T = TIER[int(J.num(g.t))]; var own = J.t(J.mc(W, "owned", [k])); var lvOk = J.num(Sx.lv) >= J.num(T.req)
-			var txt = "[b]%s　%s[/b]\n[font_size=11]%s%s Lv%d　%s[/font_size]" % [["", "前", "中", "後"][int(J.num(g.t))], L(GH[k].name), (L("已收服") + "　") if own else "", L("需主公"), int(J.num(T.req)), L(GH[k].title)]
+			var txt = "[b]%s　%s[/b]\n[font_size=11]%s%s Lv%d　%s[/font_size]" % [["", "前", "中", "後"][int(J.num(g.t))], L(GH[k].name), (L("已收服") + "　") if own else "", L("需村長"), int(J.num(T.req)), L(GH[k].title)]
 			if own: txt += "　✓"
 			var kk = k
 			b.add_child(_row(txt, [_btn(L("再戰") if own else (L("收服") if lvOk else "Lv%d" % int(J.num(T.req))), not own, lvOk, func(): J.mc(W, "fight", [kk]))], true))

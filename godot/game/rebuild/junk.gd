@@ -11,7 +11,7 @@ const GAP_MIN := 180.0
 const GAP_MAX := 360.0
 const HITS := 3
 const KINDS := ["rubble", "coffin", "coffin"]   # 雜草堆、泥堆太暗睇唔到，唔用；爛木堆最易認，出多啲
-# 回收資源：[資源, 最少, 最多]（再按主公等級放大：×(1 + 0.12×(等級−1))，最多 ×3）
+# 回收資源：[資源, 最少, 最多]（再按村長等級放大：×(1 + 0.12×(等級−1))，最多 ×3）
 const LOOT := {"weed": [["rice", 3, 6], ["coins", 4, 8]], "rubble": [["coins", 6, 12], ["wood", 3, 5]], "coffin": [["wood", 4, 7], ["planks", 1, 3]], "paper": [["coins", 5, 10], ["planks", 1, 2]]}
 
 static var _rng := RandomNumberGenerator.new()

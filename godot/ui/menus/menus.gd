@@ -344,7 +344,7 @@ static func _gcard(g) -> Control:
 	var rt = _rich("\n".join(L), 12.5, UIKit.INKDIM); rt.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(rt)
 	var act = VBoxContainer.new(); act.add_theme_constant_override("separation", 4); act.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(act)
 	var gid = J.str(g.id)
-	if J.t(g.afu): act.add_child(UIKit.label("隨主公等級成長", 11, UIKit.INKDIM))
+	if J.t(g.afu): act.add_child(UIKit.label("隨村長等級成長", 11, UIKit.INKDIM))
 	elif not J.t(g.maxed):
 		var pt = J.str(g.get("payTxt")) if g.get("payTxt") != null else "壽包 %d" % int(J.num(g.cost))   # [ux] 用料按等級（前期冥幣＋普通包子）
 		var ub = _btn("升級\n" + pt.replace("＋", "\n"), "gold", J.t(g.canUp), func(): jn("rosterAct", ["up", gid]); _render_roster(false), true)
@@ -361,7 +361,7 @@ static func _gcard(g) -> Control:
 
 # ---------------- 箱子 ----------------
 static func open_chest() -> void:
-	_begin("箱子", "chest", func(): _render_chest(false))
+	_begin("衣箱", "chest", func(): _render_chest(false))
 	_render_chest(true)
 
 static func _render_chest(force: bool) -> void:
@@ -369,7 +369,7 @@ static func _render_chest(force: bool) -> void:
 	var d = jn("chests")
 	if not _changed(d) and not force: return
 	_clear()
-	_p("小提示：箱子不會過期。先把對應的建築升高，再開，收穫更多。", 14)
+	_p("小提示：衣箱裡的箱子不會過期。先把對應的建築升高，再開，收穫更多。", 14)
 	for c in d:
 		var k = J.str(c.k); var n = int(J.num(c.n))
 		var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 10)
@@ -462,7 +462,7 @@ static func open_story() -> void:
 	var rs = d.get("restore")
 	if rs != null:
 		var k = J.str(rs.k)
-		var rb = _confirm_btn("恢復備份存檔（主公 %d 級）" % int(J.num(rs.lv)), "gold", "再按一次確定恢復", func():
+		var rb = _confirm_btn("恢復備份存檔（村長 %d 級）" % int(J.num(rs.lv)), "gold", "再按一次確定恢復", func():
 			var v = J.str(_sa("restore", k))
 			if JSRun.ls.has(SAVE_KEY): JSRun.ls[SAVE_KEY + "_bak"] = JSRun.ls[SAVE_KEY]
 			JSRun.ls[SAVE_KEY] = v; JSRun.flush_ls(); JSRun.skip_title = true; JSRun.reset_world(); m.get_tree().call_deferred("reload_current_scene"), false)

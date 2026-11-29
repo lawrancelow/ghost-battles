@@ -65,7 +65,7 @@ static func select_html() -> String:
 		h += "<div class=\"stg n30-site\"><span class=\"st\"><b>%s</b><small>%s%s</small></span></div>" % [site.name, site.desc, ("　另有 %d 隻未出沒" % locked_n) if sid != "death" and locked_n != 0 else ""]
 		for k in op:
 			var g = NG[k]; var T = TIER[s_(g.t)]; var own = owned(k); var lv_ok = J.num(Sv.lv) >= J.num(T.req)
-			h += "<div class=\"stg boss\"><span class=\"sn\">%s</span><span class=\"st\"><b>%s</b><small>%s需主公 Lv%s　%s</small></span><button class=\"btn sm %s\" data-n30=\"%s\" %s>%s</button>%s</div>" % [
+			h += "<div class=\"stg boss\"><span class=\"sn\">%s</span><span class=\"st\"><b>%s</b><small>%s需村長 Lv%s　%s</small></span><button class=\"btn sm %s\" data-n30=\"%s\" %s>%s</button>%s</div>" % [
 				["", "前", "中", "後"][int(g.t)], GH(k).name, "已收服　" if own else "", s_(T.req), GH(k).title, "" if own else "gold", k, "" if lv_ok else "disabled",
 				"再戰" if own else ("收服" if lv_ok else "Lv" + s_(T.req)), "<i class=\"ok\">✓</i>" if own else ""]
 	return h + "</div>"
