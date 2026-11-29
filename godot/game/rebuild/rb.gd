@@ -620,7 +620,7 @@ static func _pile_size(e: Dictionary) -> Vector2:
 static func pile_rect(e: Dictionary) -> Rect2:
 	var sz = _pile_size(e); var p: Vector2 = e.p
 	return Rect2(p.x - sz.x / 2, p.y - sz.y + 4, sz.x, sz.y).grow(6)
-static func draw_pile(ctx: Ctx, e: Dictionary, tt: float, hot: bool, glow := true) -> void:
+static func draw_pile(ctx: Ctx, e: Dictionary, tt: float, hot: bool, glow := true, gk := 1.0) -> void:
 	var p: Vector2 = e.p; var left = int(e.left)
 	var slow = 0.5 + 0.5 * sin(tt * 1.6 + float(str(e.id).hash() % 5))
 	var dt = float(Time.get_ticks_msec() - int(_hit_t.get(str(e.id), -99999))) / 1000.0
@@ -635,10 +635,10 @@ static func draw_pile(ctx: Ctx, e: Dictionary, tt: float, hot: bool, glow := tru
 		var r = Rect2(p.x - sz.x / 2 + shake, p.y - sz.y + 4, sz.x, sz.y)
 		ctx.ci.draw_set_transform_matrix(ctx.T)
 		if hot or glow:   # 金色描邊發光（夜晚都睇得清輪廓）；[p64] 其他未清雜物：淡淡一層、慢慢呼吸（唔閃）
-			var gc = Color(1.0, 0.86, 0.35, 0.35 + 0.35 * pulse) if hot else Color(1.0, 0.86, 0.4, 0.16 + 0.08 * slow)
+			var gc = Color(1.0, 0.86, 0.35, 0.35 + 0.35 * pulse) if hot else Color(1.0, 0.86, 0.4, minf(0.7, (0.16 + 0.08 * slow) * gk))
 			for d in [Vector2(-2, 0), Vector2(2, 0), Vector2(0, -2), Vector2(0, 2), Vector2(-1.5, -1.5), Vector2(1.5, -1.5)]:
 				ctx.ci.draw_texture_rect(tex, Rect2(r.position + d, r.size), false, Color(gc.r * 4.0, gc.g * 4.0, gc.b * 4.0, gc.a))
-		var br = 1.35 if hot else (1.2 if glow else 1.1)   # 提亮：唔好同夜色地面撈埋
+		var br = 1.35 if hot else ((1.2 + 0.1 * (gk - 1.0)) if glow else 1.1)   # 提亮：唔好同夜色地面撈埋
 		ctx.ci.draw_texture_rect(tex, r, false, ctx._mod() * Color(br, br, br * 0.95, 1.0))
 		ctx.ci.draw_set_transform_matrix(Transform2D.IDENTITY)
 	else:
