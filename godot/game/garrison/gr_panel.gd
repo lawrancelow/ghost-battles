@@ -290,6 +290,10 @@ func _open_picker(sid: String, i: int) -> void:
 		if J.t(p): where = (T("分村駐守中（會調過嚟）", "分村駐守中（會調過來）") if J.seq(p, "garrison") else J.str(J.cl(PL, null, [p])) + T("（會調走）", "（會調走）")) if PL != null else T("做緊嘢（會調走）", "工作中（會調走）")
 		var hm = Gr.home_mul(gh, ci)
 		var info = _lbl("%s %d%s・%s" % [SN[int(sd.stat)], int(Gr.stat(gh, int(sd.stat))), ("・老家×%s" % str(hm)) if hm > 1.0 else "", where], 14, GREEN if hm > 1.0 else DIM); info.clip_text = true; info.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS; vb.add_child(info)
+		var db = UIKit.btn(T("派遣", "派遣"), "gold", true); db.custom_minimum_size = Vector2(64, 38); db.size_flags_vertical = Control.SIZE_SHRINK_CENTER; db.focus_mode = Control.FOCUS_NONE; db.name = "DispatchBtn"; hb.add_child(db)   # [urg] 明顯「派遣」掣
+		db.pressed.connect(func():
+			if Gr.assign(ci, sid, i, J.gp(gh, "id")): Gr.save()
+			_close_picker(); rebuild(true))
 		row.pressed.connect(func():
 			if Gr.assign(ci, sid, i, J.gp(gh, "id")): Gr.save()
 			_close_picker(); rebuild(true))

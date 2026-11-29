@@ -845,7 +845,7 @@
   ]
  },
  "JOSS_EARLY": {
-  "int_s": 300,
+  "int_s": 90,
   "base": 40,
   "per_lv": 20,
   "per_hero": 6,

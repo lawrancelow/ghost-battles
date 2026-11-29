@@ -207,7 +207,7 @@ static func resolve(P, sim, e: Dictionary) -> void:
 				sim.ev.append({"k": "p_float", "pos": w.pos + Vector2(0, -90), "txt": P.S("woke", "醒晒！", "醒了！"), "col": "#9fe39a"})
 		"parcel":
 			var j = JS.st() if sim.SS() != null else null
-			if j != null and JS.lv() > 0 and JS.count() < JS.CAP:
+			if j != null and JS.lv() > 0 and JS.count() < JS.cap():
 				j.q.append({"k": "n", "t": JS.now()})
 				sim.ev.append({"k": "p_banner", "a": P.S("parcel_a", "陽間包裹", "陽間包裹"), "b": P.S("parcel_b", "放咗入化寶爐", "放進了化寶爐")})
 			else:

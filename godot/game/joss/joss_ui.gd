@@ -42,13 +42,13 @@ static func panel(body: Control, rerender: Callable) -> void:
 	var head = HBoxContainer.new(); head.add_theme_constant_override("separation", 10); vb.add_child(head)
 	var ic = Hint.new(); ic.custom_minimum_size = Vector2(46, 46); ic.n = n; ic.mouse_filter = Control.MOUSE_FILTER_IGNORE; head.add_child(ic)
 	var tx = []
-	tx.append(T("陽間包裹：[b][color=#9c2219]%d[/color][/b] / %d 件", "陽間包裹：[b][color=#9c2219]%d[/color][/b] / %d 件") % [n, JS.CAP])
+	tx.append(T("陽間包裹：[b][color=#9c2219]%d[/color][/b] / %d 件", "陽間包裹：[b][color=#9c2219]%d[/color][/b] / %d 件") % [n, JS.cap()])
 	if left < 0: tx.append(T("[color=#9c2219]儲滿咗！快啲收，唔係陽間燒落嚟都冇位擺。[/color]", "[color=#9c2219]存滿了！快點收，不然陽間燒下來也沒地方放。[/color]"))
 	else: tx.append(T("下一件：約 %d 分鐘後到", "下一件：約 %d 分鐘後到") % maxi(1, int(ceil(left / 60.0))))
 	var hr = _rich("\n".join(tx), 15); hr.size_flags_horizontal = Control.SIZE_EXPAND_FILL; head.add_child(hr)
 	if JS.early():   # [tavern] 前期：化寶爐係冥幣來源
 		vb.add_child(_rich(T("[b]前期：陽間屋企人燒冥幣落嚟[/b]　每件約冥幣 %d（大包裹 ×2.5）\n[color=#6e5838]過勞鬼市集開張之後，屋企人會改燒用得着嘅嘢（祭品模式）。[/color]", "[b]前期：陽間家人燒冥幣下來[/b]　每件約冥幣 %d（大包裹 ×2.5）\n[color=#6e5838]過勞鬼市集開張之後，家人會改燒用得上的東西（祭品模式）。[/color]") % int(JS.early_coins(maxi(1, l), false)), 14))
-	vb.add_child(_rich(T("Lv %d：每 %d 分鐘一件　品質：%s\n[color=#6e5838]升級化寶爐：包裹嚟得更密、質素更好。離線最多儲 %d 件。[/color]", "Lv %d：每 %d 分鐘一件　品質：%s\n[color=#6e5838]升級化寶爐：包裹來得更頻繁、品質更好。離線最多存 %d 件。[/color]") % [l, int(round(JS.interval_min(l))), JS.quality_text(l), JS.CAP], 14, Color("#3a2e1a")))
+	vb.add_child(_rich(T("Lv %d：每 %s一件　品質：%s\n[color=#6e5838]升級化寶爐：包裹嚟得更密、質素更好。離線最多儲 %d 件。[/color]", "Lv %d：每 %s一件　品質：%s\n[color=#6e5838]升級化寶爐：包裹來得更頻繁、品質更好。離線最多存 %d 件。[/color]") % [l, JS.interval_txt(l), JS.quality_text(l), JS.cap()], 14, Color("#3a2e1a")))
 	var get_b = _btn((T("收件（%d）", "收件（%d）") % n) if n > 0 else T("未有包裹", "還沒有包裹"), "gold", n > 0, func(): open_next())
 	get_b.custom_minimum_size = Vector2(0, 44); vb.add_child(get_b)
 	# 加速卡
@@ -175,7 +175,7 @@ class Watcher extends Node:
 
 static func toast_arrive(n: int, boot: bool) -> void:
 	if boot: _toast(T("化寶爐有 [b]%d 件陽間包裹[/b] 等你收。", "化寶爐有 [b]%d 件陽間包裹[/b] 等你收。") % n)
-	else: Snd.play("paper"); _toast(T("一陣青煙……陽間有人燒嘢落嚟！化寶爐有包裹（%d/%d）", "一陣青煙……陽間有人燒東西下來！化寶爐有包裹（%d/%d）") % [n, JS.CAP])
+	else: Snd.play("paper"); _toast(T("一陣青煙……陽間有人燒嘢落嚟！化寶爐有包裹（%d/%d）", "一陣青煙……陽間有人燒東西下來！化寶爐有包裹（%d/%d）") % [n, JS.cap()])
 
 # 細圖示：青煙＋紅數字（面板頭、後院掣角）
 class Hint extends Control:

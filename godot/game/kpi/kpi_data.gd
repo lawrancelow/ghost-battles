@@ -160,14 +160,71 @@ static func rest_left(gid: String, c := -1) -> float:
 		from = J.num(g.get("shown_at", 0.0)); need = REST_FIRST   # 由任務條第一次轉做呢個考核計（新手連串任務做完，先畀玩家自由玩一陣）
 	else:
 		from = J.num(gs(str(gl[idx - 1].id), c).get("at", 0.0))
+		if from <= 0.0: return 0.0
+		# [urg] 老闆 11-29 12:45：上一位考核完，要等新區發展到一定程度（DEV 條件）先開放下一位；做齊之後再隔 DEV_GAP 秒先到
+		if not dev_met(gid, c): return maxf(1.0, need - (_now_s() - from))
+		var mt = J.num(g.get("dev_at", 0.0))
+		if mt <= 0.0: g["dev_at"] = _now_s(); mt = _now_s(); _save()
+		return maxf(0.0, DEV_GAP - (_now_s() - mt))
 	if from <= 0.0: return 0.0
 	return maxf(0.0, need - (_now_s() - from))
+
+# ---------------- [urg] 新區發展條件（下一位考核官幾時嚟） ----------------
+# 鍵＝「下一位」考核嘅 id；條件同上一位開放嘅新區有關，亦係下一位考核要求嘅前置（唔要求未解鎖嘅嘢）
+const DEV_GAP := 60.0
+const DEV := {
+	"B": {"zone": ["後山竹林", "後山竹林"], "need": [{"k": "post", "key": "b_bamboo", "n": 1, "l": ["竹林派鬼開工", "竹林派鬼開工"]}, {"k": "mat", "key": "m_bamboo", "n": 10, "l": ["後山竹", "後山竹"]}]},
+	"tavern": {"zone": ["枯井巷", "枯井巷"], "need": [{"k": "post", "key": "b_well", "n": 1, "l": ["枯井派鬼打水", "枯井派鬼打水"]}, {"k": "mat", "key": "m_wellwater", "n": 8, "l": ["井水", "井水"]}]},
+	"C": {"zone": ["陰間酒館", "陰間酒館"], "need": [{"k": "fn", "key": "named_hired", "n": 2, "l": ["名鬼", "名鬼"]}]},
+	"final": {"zone": ["荒田禾稈場", "荒田禾稈場"], "need": [{"k": "post", "key": "b_straw", "n": 1, "l": ["禾稈場派鬼開工", "禾稈場派鬼開工"]}, {"k": "mat", "key": "m_straw", "n": 10, "l": ["禾稈", "禾稈"]}]},
+	"market": {"zone": ["全村", "全村"], "need": [{"k": "fn", "key": "self_sufficient", "n": 3, "l": ["存夠 50 份嘅原料", "存夠 50 份的原料"]}]},
+}
+static func dev_prog(gid: String) -> Array:   # [{l, cur, n, met, k, key}]
+	var d = DEV.get(gid)
+	if not (d is Dictionary): return []
+	var o = []
+	for nd in d.need:
+		var cur := 0.0
+		match str(nd.k):
+			"post":
+				for g in J.iter(S().get("ghosts")): if g is Dictionary and str(g.get("post", "")) == str(nd.key): cur += 1.0
+			"mat": cur = M().amt(str(nd.key))
+			"fn": cur = _metric(str(nd.key), "fn")
+		o.append({"l": T(nd.l[0], nd.l[1]), "cur": cur, "n": float(nd.n), "met": cur >= float(nd.n), "k": str(nd.k), "key": str(nd.key)})
+	return o
+static func dev_met(gid: String, c := -1) -> bool:
+	for p in dev_prog(gid): if not p.met: return false
+	return true
+static func dev_waiting(gid: String) -> bool:   # 休息期而且新區發展未做齊
+	if not DEV.has(gid) or not _rest_on(): return false
+	var g = gs(gid)
+	if J.t(g.get("started")) or J.t(g.get("ok")): return false
+	var gl = gates(); var idx = -1
+	for i in gl.size(): if str(gl[i].id) == gid: idx = i; break
+	if idx <= 0 or not passed(str(gl[idx - 1].id)): return false
+	return not dev_met(gid)
+static func dev_target_field() -> String:   # 未做齊嘅第一項資源點（派鬼／採料）→ bid
+	var gid = active_gate()
+	if gid == "" or not dev_waiting(gid): return ""
+	for p in dev_prog(gid):
+		if p.met: continue
+		if p.k == "post": return p.key
+		if p.k == "mat":
+			for nd in DEV[gid].need: if str(nd.k) == "post": return str(nd.key)
+	return ""
 static func rest_txt(gid: String) -> String:
+	var who = str(gate(gid).get("boss_n", ""))
+	var mins = int(round(J.num(gate(gid).get("time", 1200)) / 60.0))
+	if dev_waiting(gid):   # [urg] 發展新區：做齊先嚟
+		var d = DEV[gid]; var pr = dev_prog(gid); var mc = 0; var parts = []
+		for p in pr:
+			if p.met: mc += 1
+			parts.append("%s %d/%d" % [p.l, int(minf(p.cur, p.n)), int(p.n)])
+		return T("發展新區：%s %d/%d\n%s（做齊「%s」先嚟巡查）", "發展新區：%s %d/%d\n%s（做完「%s」才來巡查）") % [T(d.zone[0], d.zone[1]), mc, pr.size(), "、".join(parts), who]
 	var m = int(ceil(rest_left(gid) / 60.0))
 	var nd = []   # 下季度要乜：預告，畀玩家有目標慢慢準備
 	for n in gate(gid).get("need", []): if n is Dictionary: nd.append("%s %d" % [str(n.get("label", "")), int(J.num(n.get("n", 0)))])
-	var who = str(gate(gid).get("boss_n", ""))
-	return T("「%s」開完會約 %d 分鐘後嚟\n要：%s", "「%s」開完會約 %d 分鐘後到\n要：%s") % [who, maxi(1, m), "、".join(nd)]
+	return T("「%s」約 %d 分鐘後嚟（到咗先開始計 %d 分鐘考核）\n要：%s", "「%s」約 %d 分鐘後到（到了才開始計 %d 分鐘考核）\n要：%s") % [who, maxi(1, m), mins, "、".join(nd)]
 # [p61] 考核要求起嘅建築（例如陳不辦要「民宅可住」）：輪到呢個考核就當解鎖，唔使等舊主線任務（避免卡死）
 static func wants_bld(id: String) -> bool:
 	var gid = active_gate()
@@ -191,6 +248,12 @@ static func target_b() -> String:
 static func map_target() -> Dictionary:
 	var gid = active_gate()
 	if gid == "": return {}
+	var fb = dev_target_field()   # [urg] 發展新區：指去資源點木牌（撳開派鬼）
+	if fb != "":
+		var fd = ZD().field_def(fb)
+		if fd.has("sign"): return {"p": Vector2(float(fd.sign[0]), float(fd.sign[1])), "kind": "zone", "bid": fb}
+		var ns = load("res://game/outpost/chain_field.gd").nodes(fb)
+		if ns.size(): return {"p": Vector2(float(ns[0].x), float(ns[0].y)), "kind": "zone", "bid": fb}
 	if not turn(gid) and rest_left(gid) <= 0.0:   # 未輪到：指返荒村下一步（[pace] 休息期照指考核要嘅建築）
 		var q = RB().cur_q()
 		return RB().target(q) if q != null else {}
@@ -240,6 +303,10 @@ static func cur_q(main_q):
 static func T(y: String, z: String) -> String: return y if DB.lang == "yue" else z
 static func q_progress(q) -> Array:
 	var gid = str(J.gp(q, "gid"))
+	if dev_waiting(gid):   # [urg] 發展新區進度
+		var pr = dev_prog(gid); var mc = 0
+		for p in pr: if p.met: mc += 1
+		return [float(mc), float(pr.size())]
 	if not turn(gid): return [0.0, 1.0]
 	var mc = met_count(gid)
 	return [float(mc[0]), float(mc[1]) + 1.0]   # +1＝「交考核」：指標全達標仍要撳考核牌交（唔會自動完成任務）

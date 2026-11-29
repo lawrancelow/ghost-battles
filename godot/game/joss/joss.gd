@@ -68,8 +68,13 @@ static func letter(id: String) -> Dictionary:
 static func interval_min(l: int) -> float:   # 每件相隔（分鐘）
 	var k = clampi(l, 1, MAXLV)
 	return 40.0 - (k - 1) * 20.0 / (MAXLV - 1)
+static func cap() -> int: return 5 if early() else CAP   # [urg] 前期 90 秒一件，離線最多儲 5 件（約 7 分半）
+static func interval_txt(l: int) -> String:   # [urg] 介面顯示實際間隔（前期係秒）
+	var sec = interval_ms(l) * tscale() / 1000.0
+	if sec < 600.0 and fmod(sec, 60.0) != 0.0: return T("%d 秒", "%d 秒") % int(round(sec))
+	return T("%d 分鐘", "%d 分鐘") % int(round(sec / 60.0))
 static func interval_ms(l: int) -> float:
-	if early(): return float(TVD().JOSS_EARLY.int_s) * 1000.0 / tscale()   # [tavern] 前期：舊化寶爐 5 分鐘一件
+	if early(): return float(TVD().JOSS_EARLY.int_s) * 1000.0 / tscale()   # [tavern] 前期：[urg] 老闆 11-29 要縮短 → 90 秒一件（舊 5 分鐘）
 	return interval_min(l) * 60000.0 / tscale()
 
 # ---------------- [tavern] 前期冥幣模式 ----------------
@@ -166,7 +171,7 @@ static func tick() -> int:
 	var guard = 0
 	while t >= J.num(j.next) and guard < 50:
 		guard += 1
-		if j.q.size() >= CAP:
+		if j.q.size() >= cap():
 			j["next"] = t + interval_ms(l); break   # 儲滿：停表，收走先再計
 		var at = J.num(j.next)
 		j.q.append({"k": _fest_kind(at), "t": at})
@@ -179,7 +184,7 @@ static func next_left_s() -> float:   # 下一件仲有幾多秒（儲滿 = -1�
 	var j = st()
 	if j == null or lv() <= 0: return -1.0
 	tick()
-	if j.q.size() >= CAP: return -1.0
+	if j.q.size() >= cap(): return -1.0
 	return maxf(0.0, (J.num(j.next) - now()) / 1000.0 * tscale())
 static func tix(k: String) -> int:
 	var j = st()

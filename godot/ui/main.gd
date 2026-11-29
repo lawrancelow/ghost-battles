@@ -389,7 +389,7 @@ func _kpi_go(gid: String) -> void:
 	var KGq = load("res://game/kpi/kpi_data.gd")
 	close_sheet()
 	if KGq.rest_left(gid) > 0.0:   # [pace] 考核官休息期：有要修嘅建築就帶鏡頭去（預先準備），講幾耐先到
-		if KGq.target_b() != "":
+		if KGq.target_b() != "" or KGq.dev_target_field() != "":   # [urg] 發展新區：鏡頭去資源點
 			_nav_on("village")
 			var rp = J.mc(J.G.get("Village"), "questTarget", [])
 			if rp: J.mc(J.G.get("Village"), "focus", [rp[0], rp[1]])
@@ -484,6 +484,10 @@ func _build_top() -> void:
 		var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 4); cell.add_child(hb)
 		var ic = TextureRect.new(); ic.texture = load("res://ui/res_icon.gd").tex(k); ic.custom_minimum_size = Vector2(22, 22) if load("res://ui/res_icon.gd").is_art(k) else Vector2(18, 18); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		hb.add_child(ic)
+		if k == "coins":   # [urg] 老闆 11-29：主界面一定要睇到冥幣——人臉金幣認唔出，加明確小字
+			var cn = UIKit.label("冥幣", 11, Color("#ffd27a"), "sans", 900); cn.mouse_filter = Control.MOUSE_FILTER_IGNORE; cn.name = "CoinTag"
+			cn.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); cn.add_theme_constant_override("outline_size", 3)
+			cn.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(cn)
 		var v = UIKit.label("0", 15, Color("#f4ecd4"), "sans", 700); v.size_flags_horizontal = Control.SIZE_EXPAND_FILL; v.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 		hb.add_child(v); res_lbl[k] = v; res_cell[k] = cs
 		var key: String = k
@@ -1058,7 +1062,7 @@ func pick_worker(post: String, back: String) -> void:
 		var info = UIKit.rich("[b]%s[/b] [color=#9c2219]%s[/color]\n[font_size=12][b]%s %d[/b]　%s%s[/font_size]\n[font_size=12]%s%s[/font_size]" % [g.name, g.q, D.STAT_NAMES[s] if s >= 0 else "等級", val.call(g), ("Lv%d　" % G.glv(g)) if s >= 0 else "", " ".join(others), where, "　[color=#c2362b]怕糯米，不肯去[/color]" if fb else ""], 14, UIKit.INKTXT)
 		info.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(info)
 		if not fb:
-			var b = UIKit.btn("派", "gold", true); hb.add_child(b)
+			var b = UIKit.btn("派遣", "gold", true); hb.add_child(b)   # [urg]
 			b.pressed.connect(func():
 				if G.workersAt(post).size() >= G.slots(post): G.workersAt(post)[0].post = null
 				g.post = post; load("res://game/barracks/bk_data.gd").after_post(g)   # [xzfollow] 名鬼一職：同 n_pick_do 一樣，派工即刻由出陣隊移走（以前留喺隊，之後一調隊就無聲咁清走崗位）

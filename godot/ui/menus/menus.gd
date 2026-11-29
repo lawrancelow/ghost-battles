@@ -241,8 +241,12 @@ static func open_pick(post: String, back: String) -> void:
 		var keytxt = "%s %d" % [stn, int(J.num(g.key))]
 		var r = UIKit.rich(DB.N("[b]%s[/b] %s　[color=#9c2219][b]%s[/b][/color]%s　%s\n[font_size=12]%s%s[/font_size]" % [J.str(g.name), _qtag(J.str(g.q)), keytxt, ("　Lv%d" % int(J.num(g.lv))) if stn != "等級" else "", J.str(g.other), ("目前：" + J.str(g.where)) if J.str(g.where) != "閒著" else "閒著", "　[color=#c2362b]怕糯米，不肯去[/color]" if fb else ""]), 14, UIKit.INKTXT)
 		r.size_flags_horizontal = Control.SIZE_EXPAND_FILL; r.mouse_filter = Control.MOUSE_FILTER_IGNORE; r.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-		hb.add_child(r); row.add_child(hb)
+		hb.add_child(r)
 		var gid = J.str(g.id)
+		# [urg] 老闆 11-29：派遣介面每隻鬼旁邊要有明顯「派遣」掣（撳成行效果一樣）
+		var db = _btn("不肯去" if fb else "派遣", "" if fb else "gold", not fb, func(): jn("pickDo", [post, gid]); open_bld(back), true)
+		db.custom_minimum_size = Vector2(64, 36); db.size_flags_vertical = Control.SIZE_SHRINK_CENTER; db.mouse_filter = Control.MOUSE_FILTER_STOP; db.name = "DispatchBtn"; hb.add_child(db)
+		row.add_child(hb)
 		row.pressed.connect(func(): Snd.play("click"); jn("pickDo", [post, gid]); open_bld(back))
 		_body().add_child(row)
 	var bk = _btn("返回", "", true, func(): open_bld(back)); bk.custom_minimum_size = Vector2(0, 40); _body().add_child(bk)

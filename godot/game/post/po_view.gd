@@ -183,9 +183,11 @@ static func open_card(e: Dictionary, picking := false) -> void:
 		for g in cands:
 			var gid = g.get("id")
 			var t = "%s　Lv%d　%s　%s" % [PO.gname(g), int(PO._BK().glv(g)), L("名鬼", "名鬼") if PO.is_named_ghost(g) else L("普通鬼", "普通鬼"), PO._BK().job_label(g)]
-			var b = _btn(t, true, false, 0.0); b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; b.alignment = HORIZONTAL_ALIGNMENT_LEFT
+			var rw = HBoxContainer.new(); rw.add_theme_constant_override("separation", 6); lb.add_child(rw)
+			var b = _btn(t, true, false, 0.0); b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; b.alignment = HORIZONTAL_ALIGNMENT_LEFT; b.clip_text = true
 			b.pressed.connect(func(): press_assign(e, gid))
-			lb.add_child(b)
+			rw.add_child(b)
+			var db = _btn(L("派遣", "派遣"), true, true, 72.0); db.name = "DispatchBtn"; db.pressed.connect(func(): press_assign(e, gid)); rw.add_child(db)   # [urg] 明顯「派遣」掣
 		var bk = _btn(L("返回", "返回")); bk.pressed.connect(func(): open_card(e)); vb.add_child(bk)
 	else:
 		lab.call(d.chief, 16, Color("#f0f0e0"))
