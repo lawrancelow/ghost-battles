@@ -73,6 +73,13 @@ func all(t) -> void:
 	for g in S.ghosts:   # [urg] 派一隻鬼去竹林＋收 10 竹
 		if str(g.k) != "afu": g["post"] = "b_bamboo"; break
 	load("res://game/outpost/mat.gd").add("m_bamboo", 10.0)
+	var CBt = load("res://game/outpost/chain_bld.gd")   # [p72] 66 起發展期仲要起好下一位考核要嘅加工廠（例如破篾棚）——測試跟返
+	for p in KG.dev_prog(nx):
+		if str(p.k) == "make" and not p.met:
+			for b in CBt.new_blds():
+				if CBt.outs(b).has(str(p.key)) and not CBt.CF.is_field(b):
+					var od = str(CBt.def(b).get("old", "")); S.bld[od if od != "" else b] = 1.0; break
+	_chk("[p72] 發展期條件包括起好加工廠，起好後全部達成", KG.dev_prog(nx).all(func(p): return p.met), KG.dev_prog(nx))
 	_chk("發展做齊：再隔約 1 分鐘先到", not KG.turn(nx) and KG.rest_left(nx) > 0.0 and KG.rest_left(nx) <= KG.DEV_GAP + 0.5, KG.rest_left(nx))
 	KG.gs(nx)["dev_at"] = J.num(KG.gs(nx).get("dev_at", 0.0)) - KG.DEV_GAP - 1.0
 	_chk("1 分鐘後：%s 輪到" % nx, KG.turn(nx))
