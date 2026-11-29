@@ -902,8 +902,14 @@ func _mq_tick(dt: float) -> void:
 			"banner": show_banner(it[1])
 			"praise": show_praise(it[1])
 		return
-func show_toast(bb: String) -> void:
+# [p71] soft＝順帶通知（新任務、棟篤笑登台之類）：任務／建築面板開住時唔好疊喺面板上，收埋面板先出
+var _soft_q: Array = []
+func show_toast(bb: String, soft := false) -> void:
 	bb = str(DB.N(bb))   # [opening] 提示出口：主角名／{主角} 佔位一律換玩家名
+	if soft and sheet != null and sheet.visible:
+		if not _soft_q.has(bb): _soft_q.append(bb)
+		while _soft_q.size() > 4: _soft_q.pop_front()
+		return
 	if _mq_blocked("toast"):
 		if _mq.size() < 12: _mq.append(["toast", bb])
 		return
@@ -911,6 +917,7 @@ func show_toast(bb: String) -> void:
 	var live = 0
 	for c in toasts.get_children(): if not c.is_queued_for_deletion() and not c.has_meta("fading"): live += 1
 	if live >= 1:
+		if soft and not _toast_soft.has(bb): _toast_soft.append(bb)
 		if not _toast_q.has(bb): _toast_q.append(bb)
 		while _toast_q.size() > 6: _toast_q.pop_front()
 		return
@@ -921,14 +928,19 @@ func show_toast(bb: String) -> void:
 	s.content_margin_left = 12; s.content_margin_right = 12; s.content_margin_top = 9; s.content_margin_bottom = 9; s.shadow_color = Color(0, 0, 0, 0.5); s.shadow_size = 8
 	p.add_theme_stylebox_override("panel", s); p.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	var r = UIKit.rich(bb, 14, Color("#f0e2c8")); r.mouse_filter = Control.MOUSE_FILTER_IGNORE; p.add_child(r)
+	if soft or _toast_soft.has(bb): p.set_meta("soft", bb); _toast_soft.erase(bb)
 	toasts.add_child(p)
 	var tw = create_tween(); tw.tween_interval(2.6 if _toast_q.is_empty() else 1.8)
-	tw.tween_callback(func(): p.set_meta("fading", true); _toast_next())
+	tw.tween_callback(func():
+		if is_instance_valid(p): p.set_meta("fading", true)   # [p71] 提示框可能已被新提示擠走釋放
+		_toast_next())
 	tw.tween_property(p, "modulate:a", 0.0, 0.5); tw.tween_callback(p.queue_free)
 var _toast_q: Array = []
+var _toast_soft: Array = []
 func _toast_next() -> void:
 	if _toast_q.is_empty(): return
-	show_toast(_toast_q.pop_front())
+	var nx = _toast_q.pop_front()
+	show_toast(nx, _toast_soft.has(nx))
 
 func show_banner(text: String) -> void:
 	if _mq_blocked("banner"):
@@ -958,10 +970,19 @@ func show_praise(kind: String) -> void:
 # ---------------- 面板 ----------------
 func open_sheet(title: String, refresher := Callable()) -> void:
 	sheet.visible = true; sheet_title.text = title; sheet_refresh = refresher
+	for c in toasts.get_children():   # [p71] 已經出緊嘅順帶通知：收起，等面板關咗再出
+		if c.has_meta("soft") and not c.has_meta("fading") and not c.is_queued_for_deletion():
+			var tx = str(c.get_meta("soft"))
+			if not _soft_q.has(tx): _soft_q.append(tx)
+			c.set_meta("fading", true); c.queue_free()
+	for tx in _toast_q.duplicate():   # 排緊隊嘅順帶通知都移去面板後
+		if _toast_soft.has(tx): _toast_q.erase(tx); _toast_soft.erase(tx); if not _soft_q.has(tx): _soft_q.append(tx)
 	for c in sheet_body.get_children(): c.queue_free()
 
 func close_sheet() -> void:
 	sheet.visible = false; sheet_refresh = Callable()
+	var sq = _soft_q.duplicate(); _soft_q.clear()   # [p71] 面板收埋：補出啱啱讓位嘅通知
+	for tx in sq: show_toast(tx, true)
 
 func _clear_body() -> void:
 	for c in sheet_body.get_children(): sheet_body.remove_child(c); c.queue_free()

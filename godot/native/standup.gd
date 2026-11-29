@@ -241,11 +241,16 @@ static func _announce() -> void:
 	if s == null or Sk == null or not J.t(J.mc(Sk, "quiet", [])): return
 	var zon = load("res://game/zone/zone_data.gd").on()
 	if zon and not load("res://game/zone/landmark.gd").street_ok(): return
-	if load("res://game/rebuild/rb.gd").ever() and not load("res://game/zone/landmark.gd").street_ok(): return   # [pace] 荒村開局：冥街夜市未開唔好叫人去睇棟篤笑   # [outgate] [landmark] 冥街夜市要等無名義山開咗先出「今晚登台」提示
+	if load("res://game/rebuild/rb.gd").ever() and not load("res://game/zone/landmark.gd").street_ok(): return
+	var Sv = _g("S")   # [p71] 新檔開局（荒村未開始／主線未起步）唔好預先排隊叫人去睇棟篤笑：之前喺 rb 開始前已經入咗 toast 隊，開局先彈出嚟
+	if Sv is Dictionary and not zon and not load("res://game/rebuild/rb.gd").ever() and J.num(Sv.get("qi", 0)) <= 0.0 and J.num(Sv.get("lv", 1)) <= 1.0: return   # [pace] 荒村開局：冥街夜市未開唔好叫人去睇棟篤笑   # [outgate] [landmark] 冥街夜市要等無名義山開咗先出「今晚登台」提示
 	for b in BITS:
 		if ok(b) and not J.t(J.gp(J.gp(s, "ann"), b.id)) and not J.t(J.gp(J.gp(s, "seen"), b.id)):
 			J.sp(J.gp(s, "ann"), b.id, 1.0)
-			J.mc(_g("Fx"), "toast", ["冥街夜市・棟篤笑：<b>%s《%s》</b>今晚登台。<br><small>%s → 冥街夜市 → 棟篤笑</small>" % [J.str(b.who), J.str(_L(b.title)), "無名義山" if zon else "出村"]])   # [landmark]
+			var msg = "冥街夜市・棟篤笑：<b>%s《%s》</b>今晚登台。<br><small>%s → 冥街夜市 → 棟篤笑</small>" % [J.str(b.who), J.str(_L(b.title)), "無名義山" if zon else "出村"]
+			var mn = Engine.get_main_loop().root.get_node_or_null("Main") if Engine.get_main_loop() is SceneTree else null
+			if mn != null and mn.has_method("show_toast"): mn.show_toast(JSBridge.html2bb(msg), true)   # [p71] 順帶通知：面板開住唔疊
+			else: J.mc(_g("Fx"), "toast", [msg])   # [landmark]
 			_save()
 			return
 

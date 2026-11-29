@@ -463,8 +463,8 @@ func _quest_change_toast(main: Node) -> void:
 	if first or key == "" or main.get("title_ov") != null or not main.has_method("show_toast"): return
 	var tx = str(cur.get("text", "")).get_slice("\n", 0)
 	if J.t(cur.get("kpi")) and load("res://game/kpi/kpi_data.gd").dev_waiting(str(cur.get("gid", ""))):
-		main.show_toast(tx)   # 自由經營期：只講一句，唔叫做嘢
-	else: main.show_toast("新任務：" + tx + "（撳左邊「任務」睇）")
+		main.show_toast(tx, true)   # 自由經營期：只講一句，唔叫做嘢
+	else: main.show_toast(T(["新任務：%s（撳左邊「任務」睇）", "新任務：%s（點左邊「任務」查看）"]) % tx, true)   # [p71] 中文版唔用粵語；面板開住唔疊
 
 var badge_n := 0
 func has_new() -> bool: return badge_n > 0
@@ -527,7 +527,7 @@ func _main_tab(body: VBoxContainer) -> void:
 	var P = J.G.get("Patrol"); var N = J.gp(P, "_nat")
 	var shown = false
 	for gl in D.get("goals", []):
-		if load("res://game/zone/zone_data.gd").on() and not load("res://game/zone/landmark.gd").patrol_ok(): break   # [outgate] 舊巡陰區域目標：紙錢陣未開唔出 [landmark]
+		if (load("res://game/zone/zone_data.gd").on() or load("res://game/rebuild/rb.gd").ever()) and not load("res://game/zone/landmark.gd").patrol_ok(): break   # [outgate] 舊巡陰區域目標：紙錢陣未開唔出 [landmark]　[p71] 荒村開局巡陰未開都唔出
 		if not J.t(J.cl(N.regionOpen, null, [float(gl.ci)])): continue
 		var key = "goal_" + gl.id; var got = sq().has(key)
 		if got: continue
@@ -535,7 +535,10 @@ func _main_tab(body: VBoxContainer) -> void:
 		var v = mini(int(metric(gl.m)), int(gl.n))
 		var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8); body.add_child(hb)
 		var r = UIKit.rich("%s　[color=#9c2219]%d/%d[/color]\n[color=#6e5838]獎勵：%s[/color]" % [T(gl.text), v, int(gl.n), _rtext(gl.r)], 14, UIKit.INKTXT); r.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(r)
-		var b = UIKit.btn("領取", "gold" if v >= int(gl.n) else "", true); b.disabled = v < int(gl.n); b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		if v < int(gl.n):   # [p71] 未達標：唔畫「領取」掣（之前同可領一樣紅色，誤導），顯示灰字
+			var ng = UIKit.rich("[color=#8a7a62]未達成[/color]", 14, UIKit.INKDIM); ng.size_flags_vertical = Control.SIZE_SHRINK_CENTER; ng.custom_minimum_size = Vector2(64, 0); hb.add_child(ng)
+			continue
+		var b = UIKit.btn("領取", "gold", true); b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 		var gg = gl
 		b.pressed.connect(func():
 			sq()["goal_" + gg.id] = {"done": true, "beat": true}
@@ -590,9 +593,11 @@ func _daily_tab(body: VBoxContainer) -> void:
 		bar.add_theme_stylebox_override("background", UIKit.sb(Color(0, 0, 0, 0.12), 3)); bar.add_theme_stylebox_override("fill", UIKit.sb(Color("#c2362b"), 3))
 		vb.add_child(bar)
 		vb.add_child(UIKit.rich("[color=#6e5838]%d/%d　獎勵：%s[/color]" % [p[0], p[1], _rtext(x.r)], 12, UIKit.INKDIM))
-		var b = UIKit.btn("已領" if e.got else "領取", "gold" if not e.got and p[0] >= p[1] else "", true)
-		b.disabled = e.got or p[0] < p[1]; var ee = e
-		b.pressed.connect(func(): claim_daily(ee); open()); b.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(b)
+		if e.got or p[0] < p[1]:   # [p71] 已領／未達標：灰字，唔畫似可按嘅掣
+			var ng = UIKit.rich("[color=#8a7a62]%s[/color]" % ("已領" if e.got else "未達成"), 14, UIKit.INKDIM); ng.size_flags_vertical = Control.SIZE_SHRINK_CENTER; ng.custom_minimum_size = Vector2(64, 0); hb.add_child(ng)
+		else:
+			var b = UIKit.btn("領取", "gold", true); var ee = e
+			b.pressed.connect(func(): claim_daily(ee); open()); b.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(b)
 		body.add_child(UIKit.hsep())
 	var done = q.list.filter(func(e): return e.got).size()
 	var brow = HBoxContainer.new(); brow.add_theme_constant_override("separation", 8); body.add_child(brow)
