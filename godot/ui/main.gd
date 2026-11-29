@@ -587,7 +587,7 @@ func _build_nav() -> void:
 
 # [p63] 「鬼怪」導航：女鬼爬出框。圖（nav_ghost／_on）比其他四格大，框以外係手同頭髮；
 # 用 ic 嘅子節點畫，框對齊其他四格（高 = ic 高、水平置中），出框部分唔影響排版，字（lb 喺後面）蓋喺上面唔會被遮
-const NAV_GHOST_FRAME := Rect2(10.0 / 899.0, 8.0 / 893.0, 883.0 / 899.0, 832.0 / 893.0)   # 框喺圖入面嘅位置（比例）
+const NAV_GHOST_FRAME := Rect2(200.0 / 690.0, 166.0 / 615.0, 474.0 / 690.0, 446.0 / 615.0)   # 框喺圖入面嘅位置（比例）
 func _nav_ghost_ov(ic: TextureRect) -> void:
 	var ov = TextureRect.new(); ov.name = "GhostOv"; ov.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	ov.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ov.stretch_mode = TextureRect.STRETCH_SCALE
