@@ -319,7 +319,7 @@ func bldUnlocked(id: String) -> bool:
 	var b: Dictionary = D("BUILDINGS")[id]
 	if b.get("unlockLv") and S.lv < b.unlockLv: return false
 	if b.get("unlockStage") and not S.cleared.get(b.unlockStage, false): return false
-	if b.get("unlockQuest"):
+	if b.get("unlockQuest") and not load("res://game/kpi/kpi_data.gd").wants_bld(id):   # [p61] 考核要嘅建築唔使等主線
 		_drop_visit_quests()   # [landmark] [outgate]
 		var Q: Array = D("QUESTS")
 		for i in Q.size():

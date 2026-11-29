@@ -356,8 +356,10 @@ func _nav_gray() -> void:
 	var nb = main.get("nav_btns")
 	if not (nb is Dictionary) or not nb.has("battle"): return
 	var b: Button = nb.battle[0]
-	var want = Color(0.42, 0.40, 0.40, 0.85) if ZD.on() else Color.WHITE
-	if b.modulate != want: b.modulate = want
+	if not ZD.on(): return   # [p61] 冇新版出村：交返 main._ob_nav_gray 管（唔好兩邊搶）
+	var want = Color(0.42, 0.40, 0.40, 0.85)
+	if main.has_method("OBm") and str(main.OBm().tab_lock("battle")) != "": want.a = 0.42
+	if not b.modulate.is_equal_approx(want): b.modulate = want
 static func nav_battle(m) -> bool:
 	if not ZD.on(): return false
 	LOG.append(["nav", "battle"])

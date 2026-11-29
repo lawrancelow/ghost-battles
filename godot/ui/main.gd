@@ -598,6 +598,7 @@ func _nav(t: String) -> void:
 func _ob_nav_gray() -> void:
 	for k in nav_btns:
 		var b = nav_btns[k][0]
+		if k == "battle" and ZDm.on(): continue   # [p61] 「地盤」掣由 ctl_ui 一手管（之前兩邊每幀搶住改 modulate，個掣一閃一閃）
 		if is_instance_valid(b): b.modulate.a = 0.42 if OBm().tab_lock(k) != "" else 1.0
 
 # [outgate] 新版出村：舊世界地圖（夜班巡陰、冥街夜市、陰陽交界…）暫時唔開；「地盤」掣同主線關卡任務都帶鏡頭去出村門外

@@ -359,7 +359,7 @@ static func bld_req(id) -> String:
 	if b == null: return ""
 	if J.t(b.get("unlockLv")) and J.num(S.lv) < J.num(b.unlockLv): return "主公 %d 級開放" % int(J.num(b.unlockLv))
 	if J.t(b.get("unlockStage")) and not J.t(S.cleared.get(J.str(b.unlockStage))): return "通關 %s 開放" % J.str(b.unlockStage)
-	if J.t(b.get("unlockQuest")): return "跟主線任務開放"
+	if J.t(b.get("unlockQuest")) and not load("res://game/kpi/kpi_data.gd").wants_bld(J.str(id)): return "跟主線任務開放"
 	if J.t(b.get("unlockBld")) and not J.t(S.bld.get(J.str(b.unlockBld))): return "先起好%s" % J.str(_g("BUILDINGS")[J.str(b.unlockBld)].name)   # [barracks]
 	return ""
 static func bld_unlocked(id) -> bool:
@@ -367,7 +367,7 @@ static func bld_unlocked(id) -> bool:
 	if J.str(id) in ["house", "wood", "rice", "furnace"] and load("res://game/rebuild/rb.gd").active(): return true   # [rebuild] 化寶爐排第 4，荒村一開始就修得
 	if J.t(b.get("unlockLv")) and J.num(S.lv) < J.num(b.unlockLv): return false
 	if J.t(b.get("unlockStage")) and not J.t(S.cleared.get(J.str(b.unlockStage))): return false
-	if J.t(b.get("unlockQuest")):
+	if J.t(b.get("unlockQuest")) and not load("res://game/kpi/kpi_data.gd").wants_bld(J.str(id)):   # [p61] 考核要嘅建築唔使等主線
 		var Q = _g("QUESTS"); var qi = -1
 		for i in Q.size(): if J.str(Q[i].get("t")) == "build" and J.str(Q[i].get("b")) == J.str(id): qi = i; break
 		if qi > J.num(S.qi): return false

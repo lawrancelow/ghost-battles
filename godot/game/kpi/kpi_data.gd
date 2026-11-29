@@ -134,6 +134,13 @@ static func turn(gid: String, c := -1) -> bool:
 	var gl = gates(c)
 	if not gl.is_empty() and str(gl[0].id) == gid and _rb_on() and not _rb_core_done(): return false
 	return true
+# [p61] 考核要求起嘅建築（例如陳不辦要「民宅可住」）：輪到呢個考核就當解鎖，唔使等舊主線任務（避免卡死）
+static func wants_bld(id: String) -> bool:
+	var gid = active_gate()
+	if gid == "" or not turn(gid): return false
+	for n in gate(gid).get("need", []):
+		if n is Dictionary and str(n.get("kind", "")) == "bld" and str(n.get("key", "")) == id: return true
+	return false
 static func _rb_core_done() -> bool:   # 荒村核心四棟（虛擬任務嗰四棟）全部開張
 	for b in RB().ORDER: if not RB().is_open(str(b)): return false
 	return true
