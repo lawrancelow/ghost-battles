@@ -303,6 +303,7 @@ func _get_mat(t, m, key: String, need: float, depth := 0) -> bool:
 	if CM.has_def(key) and CM.amt(key) >= need: return true
 	var rk = CM.res_key(key) if CM.has_def(key) else ""
 	if key == "coins": rk = "coins"
+	if key == "m_bao": rk = "bao"   # [p70] 普通包子：舊包子鋪（親手包／派鬼）出，唔係新建築
 	if rk != "": return await _earn(t, rk if rk != "m_bao" else "bao", need)
 	var bid = _producer(key)
 	if bid == "": _issue("錯誤", "搵唔到出 %s 嘅建築" % key); return false

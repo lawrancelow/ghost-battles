@@ -354,12 +354,33 @@ static func mat_step(gid: String) -> Dictionary:
 		var prod = ""
 		for b in CB.new_blds():
 			if CB.outs(b).has(key): prod = b; break
-		if prod == "": continue
+		if prod == "":   # [p70] 舊村子建築出嘅料（例如普通包子＝包子鋪 bun）：new_blds 冇佢，之前冇指路（糯婆考核）
+			var ost = _old_step(CB, key, mn)
+			if not ost.is_empty():
+				if not J.t(ost.get("wait")): return ost
+				if fallback.is_empty(): fallback = ost
+			continue
 		var st = _step_for(CB, prod, mn, 0)
 		if st.is_empty(): continue
 		if not J.t(st.get("wait")): return st   # 要玩家做嘢嘅步（升鬼宅／起加工廠）優先過「等出貨」
 		if fallback.is_empty(): fallback = st
 	return fallback
+static func _old_step(CB, key: String, mn: String) -> Dictionary:
+	for b in CB.defs():
+		var d = CB.def(b); var od = str(d.get("old", ""))
+		if od == "" or not CB.outs(b).has(key): continue
+		var nm = CB.bname(b)
+		var p = _bpos(CB, od)
+		if p.x < -900:
+			var POS = J.G.get("POS")
+			if POS is Dictionary and POS.get(od) is Array: p = Vector2(J.num(POS[od][0]), J.num(POS[od][1]))
+		if p.x < -900: return {}
+		if CB.lv(b) < 1: return {"b": od, "p": p, "why": T("先修好「%s」，佢先出到%s", "先修好「%s」，它才能生產%s") % [nm, mn], "wait": false}
+		var n = 0
+		for g in J.iter(S().get("ghosts")): if g is Dictionary and str(g.get("post", "")) == od: n += 1
+		if n == 0: return {"b": od, "p": p, "why": T("派鬼去「%s」做%s", "派鬼去「%s」生產%s") % [nm, mn], "wait": false}
+		return {"b": od, "p": p, "why": T("「%s」做緊%s，等佢出貨", "「%s」正在生產%s，等它出貨") % [nm, mn], "wait": true}
+	return {}
 static func _bpos(CB, b: String) -> Vector2:
 	if b == "house" or (_rb_on() and b in RB().ALL):
 		var t = RB().target_bld(b)
