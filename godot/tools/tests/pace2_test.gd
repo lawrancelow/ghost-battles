@@ -52,7 +52,7 @@ func all(t) -> void:
 	await RenderingServer.frame_post_draw
 	DirAccess.make_dir_recursive_absolute("/home/claude/docs/shots/pace/")
 	t.get_viewport().get_texture().get_image().save_png("/home/claude/docs/shots/pace/rest_bar.png")
-	_chk("休息期任務條字唔切", m.quest_lbl.get_content_height() <= m.quest_lbl.size.y + 1.0, [m.quest_lbl.get_content_height(), m.quest_lbl.size.y])
+	_chk("休息期任務條字唔切（[p70] 任務條收埋就唔計）", not m.quest_bar.visible or m.quest_lbl.get_content_height() <= m.quest_lbl.size.y + 1.0, [m.quest_lbl.get_content_height(), m.quest_lbl.size.y])
 	m._kpi_go("A"); await _w(t, 0.3)
 	_chk("休息期撳任務條：唔開巡查劇情", m.story.get("cur") == null)
 	var NG = load("res://native/game.gd")
