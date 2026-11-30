@@ -463,7 +463,12 @@ func _build_top() -> void:
 	if KS.ok():   # [uikit] 村長等級牌
 		var pl = StyleBoxTexture.new(); pl.texture = KS.tex("lord_plaque"); seal.add_theme_stylebox_override("panel", pl); seal.rotation = 0.0
 		seal.position = Vector2(4, 18); seal.size = Vector2(68, 66)
-	var sm = UIKit.label("村長", 11, Color("#fbe6d6"), "serif", 700); sm.position = Vector2(0, 5); sm.size = Vector2(58, 14); sm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(sm)
+	var cz_tex = KS.tex("cunzhang_paper") if KS.ok() else null
+	if cz_tex != null:   # [p79] 老闆 11-30 14:54：村長＝隨手貼上嘅破紙毛筆字（固定美術字，唔跟語言）
+		var cz = TextureRect.new(); cz.name = "CunzhangPaper"; cz.texture = cz_tex; cz.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; cz.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT
+		cz.size = Vector2(72, 41); cz.position = Vector2(-2, -12); cz.mouse_filter = Control.MOUSE_FILTER_IGNORE; cz.z_index = 1; seal.add_child(cz)
+	else:
+		var sm = UIKit.label("村長", 11, Color("#fbe6d6"), "serif", 700); sm.position = Vector2(0, 5); sm.size = Vector2(58, 14); sm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(sm)
 	lv_lbl = UIKit.label("1", 26, Color("#fbe6d6"), "serif", 900); lv_lbl.position = Vector2(0, 20); lv_lbl.size = Vector2(seal.size.x, 36); lv_lbl.add_theme_color_override("font_outline_color", Color(0.1, 0.02, 0.02)); lv_lbl.add_theme_constant_override("outline_size", 5); lv_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(lv_lbl)
 	# 好評條
 	# [p73] 老闆 11-29：戰力同好評要分清——左邊「好評」字＋條＋數字；戰力搬去右邊（設置左邊）自成一格
