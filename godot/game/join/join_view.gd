@@ -208,7 +208,9 @@ func _draw_actor(cv: Control) -> void:
 		if st != null and t < float(st.t) + float(st.get("dur", 3.0)) and pn[0] == "idle":   # 暈：左搖右擺
 			ctx.translate(x, FOOT); ctx.rotate(sin(t * 5.0) * 0.07); ctx.translate(-x, -FOOT)
 		var lg = _galah_legs_k()   # [p79] 竹篙鬼加入片段：大個嗰陣先見老闆生成嗰對腳，縮細時淡出換返全身
-		if lg < 1.0: Art.draw_char(ctx, k, x, FOOT, s, _alpha_o(o, 1.0 - lg))
+		var GL = load("res://game/onboard/galah_legs.gd")
+		if lg < 1.0 and k == "n30_hantugalah" and GL.body_ok(): GL.body(ctx, x, FOOT, Art.char_h(k) * s, 1.0 - lg, t)   # [p80] 縮細後換 KS08 新全身
+		elif lg < 1.0: Art.draw_char(ctx, k, x, FOOT, s, _alpha_o(o, 1.0 - lg))
 		if lg > 0.0: load("res://game/onboard/galah_legs.gd").draw(ctx, x, FOOT, -60.0, 16.0, lg, t)
 	ctx.restore()
 	var u3 = Time.get_ticks_usec()

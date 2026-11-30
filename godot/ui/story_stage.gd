@@ -77,7 +77,9 @@ func _galah(ctx, ty: String, a: String, w: float, h: float, sc: Dictionary, on: 
 		var bs = lerpf(float(_gfrom.bs), float(to.bs), e); var fy = lerpf(float(_gfrom.foot), float(to.foot), e)
 		if _gfrom.get("legs", 0.0) > 0.5 and k == "tall": fy = float(to.foot) - (1.0 - e) * h   # 由腳搖上去：頭由畫面頂落嚟
 		ctx.save(); ctx.globalAlpha = 1.0 - legs
-		Art.draw_char(ctx, ty, gx, fy, bs, {"t": 0.3, "flip": true, "alpha": 1.0 if (on or k != "normal") else 0.6, "seed": a})
+		var GL = load("res://game/onboard/galah_legs.gd")   # [p80] 全身換 KS08 竹竿鬼新圖（高度同舊圖一樣：char_h×bs）
+		if GL.body_ok(): GL.body(ctx, gx, fy, ch1 * bs, 1.0 if (on or k != "normal") else 0.6, Time.get_ticks_msec() / 1000.0); _anim = true
+		else: Art.draw_char(ctx, ty, gx, fy, bs, {"t": 0.3, "flip": true, "alpha": 1.0 if (on or k != "normal") else 0.6, "seed": a})
 		ctx.restore()
 
 # [p79] 兩條好長嘅毛腳：老闆 ChatGPT 生成嘅圖（game/onboard/galah_legs.gd），上半截出畫面
