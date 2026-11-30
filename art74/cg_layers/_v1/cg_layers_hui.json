@@ -1,0 +1,204 @@
+{
+ "cg_hui_meet": {
+  "bg": "cg_layers/cg_hui_meet/bg.png",
+  "cam": {
+   "zoom": 1.06,
+   "pan": [
+    0.04,
+    0.0
+   ],
+   "dur": 6.0
+  },
+  "layers": [
+   {
+    "img": "cg_layers/cg_hui_meet/afu.png",
+    "x": 0.27348,
+    "y": 0.52578,
+    "h": 0.76243,
+    "z": 2,
+    "par": 0.25,
+    "fx": {
+     "float": {
+      "amp": 0.006,
+      "per": 3.2
+     },
+     "breathe": {
+      "amp": 0.012,
+      "per": 2.6
+     },
+     "blink": {
+      "alt": null,
+      "every": 3.5,
+      "dur": 0.12
+     }
+    }
+   },
+   {
+    "img": "cg_layers/cg_hui_meet/xiaozhi.png",
+    "x": 0.53522,
+    "y": 0.70948,
+    "h": 0.45212,
+    "z": 3,
+    "par": 0.3,
+    "fx": {
+     "float": {
+      "amp": 0.008,
+      "per": 2.4
+     },
+     "shake": {
+      "amp": 0.004,
+      "every": 2.8,
+      "dur": 0.35
+     }
+    }
+   },
+   {
+    "img": "cg_layers/cg_hui_meet/hui.png",
+    "x": 0.71409,
+    "y": 0.48112,
+    "h": 0.96225,
+    "z": 4,
+    "par": 0.35,
+    "fx": {
+     "breathe": {
+      "amp": 0.015,
+      "per": 2.4
+     },
+     "sway": {
+      "deg": 1.2,
+      "per": 2.4
+     },
+     "float": {
+      "amp": 0.005,
+      "per": 2.4
+     }
+    }
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "x": 0.86,
+    "y": 0.55,
+    "w": 0.25,
+    "n": 14
+   },
+   {
+    "type": "ember",
+    "x": 0.6,
+    "y": 0.35,
+    "w": 0.3,
+    "n": 10
+   },
+   {
+    "type": "wisp",
+    "x": 0.88,
+    "y": 0.8,
+    "w": 0.2,
+    "n": 6
+   }
+  ],
+  "note": "輝哥層已含煙霧（與人物同層）；fx smoke 疊在其上補動態。blink alt 無閉眼圖，引擎可略過。"
+ },
+ "cg_hui_meet_f": {
+  "bg": "cg_layers/cg_hui_meet_f/bg.png",
+  "cam": {
+   "zoom": 1.06,
+   "pan": [
+    0.04,
+    0.0
+   ],
+   "dur": 6.0
+  },
+  "layers": [
+   {
+    "img": "cg_layers/cg_hui_meet_f/afuf.png",
+    "x": 0.27348,
+    "y": 0.52578,
+    "h": 0.76243,
+    "z": 2,
+    "par": 0.25,
+    "fx": {
+     "float": {
+      "amp": 0.006,
+      "per": 3.2
+     },
+     "breathe": {
+      "amp": 0.012,
+      "per": 2.6
+     },
+     "blink": {
+      "alt": null,
+      "every": 3.5,
+      "dur": 0.12
+     }
+    }
+   },
+   {
+    "img": "cg_layers/cg_hui_meet_f/xiaozhi.png",
+    "x": 0.53522,
+    "y": 0.70948,
+    "h": 0.45212,
+    "z": 3,
+    "par": 0.3,
+    "fx": {
+     "float": {
+      "amp": 0.008,
+      "per": 2.4
+     },
+     "shake": {
+      "amp": 0.004,
+      "every": 2.8,
+      "dur": 0.35
+     }
+    }
+   },
+   {
+    "img": "cg_layers/cg_hui_meet_f/hui.png",
+    "x": 0.71409,
+    "y": 0.48112,
+    "h": 0.96225,
+    "z": 4,
+    "par": 0.35,
+    "fx": {
+     "breathe": {
+      "amp": 0.015,
+      "per": 2.4
+     },
+     "sway": {
+      "deg": 1.2,
+      "per": 2.4
+     },
+     "float": {
+      "amp": 0.005,
+      "per": 2.4
+     }
+    }
+   }
+  ],
+  "fx": [
+   {
+    "type": "smoke",
+    "x": 0.86,
+    "y": 0.55,
+    "w": 0.25,
+    "n": 14
+   },
+   {
+    "type": "ember",
+    "x": 0.6,
+    "y": 0.35,
+    "w": 0.3,
+    "n": 10
+   },
+   {
+    "type": "wisp",
+    "x": 0.88,
+    "y": 0.8,
+    "w": 0.2,
+    "n": 6
+   }
+  ],
+  "note": "輝哥層已含煙霧（與人物同層）；fx smoke 疊在其上補動態。blink alt 無閉眼圖，引擎可略過。"
+ }
+}
