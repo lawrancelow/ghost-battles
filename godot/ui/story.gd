@@ -115,6 +115,7 @@ func _build(sc: Dictionary) -> void:
 		nmp.position = Vector2(108, -15); talkbox.add_child(nmp)
 		nm = UIKit.label("", 16, Color("#fff3e0"), "serif", 900); nmp.add_child(nm)
 		tx = UIKit.label("", 18, UIKit.INKTXT); tx.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		tx.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED   # [i18n] 對白已經喺 DB.N 譯好；打字機逐字出唔好再查表
 		tx.position = Vector2(108, 24); tx.size = Vector2(250, 120); tx.anchor_right = 1; tx.offset_right = -14
 		talkbox.add_child(tx)
 	else:
@@ -184,9 +185,9 @@ func _show_line() -> void:
 	else:
 		var row = UIKit.rich("", 16, Color("#d8fff4") if sc.get("style") == "sys" else Color("#f0e2c8"))
 		var pre = ""
-		if sc.get("style") == "sys": pre = "[b][color=#6ff0d0]【系統】[/color][/b]" if who == "系統" else ("" if who == "旁白" else "[b]%s：[/b]" % DB.N(who))
+		if sc.get("style") == "sys": pre = "[b][color=#6ff0d0]【%s】[/color][/b]" % DB.N("系統") if who == "系統" else ("" if who == "旁白" else "[b]%s：[/b]" % DB.N(who))
 		else: pre = "" if who == "旁白" or who == "內文" else "[b]%s：[/b]" % DB.N(who)
-		row.set_meta("pre", pre); sysbody.add_child(row)
+		row.set_meta("pre", pre); sysbody.add_child(row); row.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 		cur_line_label = null; _sysrow = row
 		if who == "旁白": row.add_theme_color_override("default_color", Color("#c8c0b0"))
 

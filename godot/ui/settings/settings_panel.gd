@@ -267,14 +267,51 @@ func _pc_rows() -> void:
 # ---------------- 劇情 ----------------
 func _tab_story() -> void:
 	_h("劇情")
-	_row("對白語言", _seg(["中文", "粵語"], 0 if DB.lang == "zh" else 1, func(j): _set_lang("zh" if j == 0 else "yue")))
+	_lang_block()
 	_row("文字速度", _seg(PF.SPEED_NAME, PF.text_speed, func(j): PF.set_text_speed(j), 50))
 	_row("自動播放", _toggle(PF.auto_play, func(v): PF.set_auto(v)), "一句講完自動翻頁；點畫面照樣可以快進")
 
-func _set_lang(l: String) -> void:
+func _set_lang(l: String) -> void:   # 舊接口（中文／粵語）
 	DB.set_lang(l)
-	var LG = J.G.get("LANG") if J.G is Dictionary else null
-	if LG != null: J.mc(LG, "set", [DB.lang])
+
+# [i18n] 每個語言名用自己嘅字型（主包帶 fonts/lang_sc|jp|kr.otf，只得語言名幾個字），未下載語言字型都唔會缺字
+func _lang_font(code: String) -> Font:
+	var fn = {"zh_Hans": "lang_sc", "ja": "lang_jp", "ko": "lang_kr"}.get(code, "")
+	var base = UIKit.font("sans", 900)
+	if fn == "": return base
+	var f: FontFile = load("res://fonts/%s.otf" % fn)
+	if f.fallbacks.is_empty(): f.fallbacks = [base]
+	return f
+
+# [i18n] 語言：六個選項，每個用自己嘅語言寫（唔會被翻譯），兩行各三粒；按下即時切換
+func _lang_block() -> void:
+	var v = VBoxContainer.new(); v.add_theme_constant_override("separation", 6)
+	var t = UIKit.label("語言", 17, C_TXT, "sans", 700); v.add_child(t)
+	var d = UIKit.label("介面和對白一起切換；選粵語就是粵語對白版", 12, C_DIM); d.autowrap_mode = TextServer.AUTOWRAP_ARBITRARY; v.add_child(d)
+	var g = GridContainer.new(); g.columns = 3; g.add_theme_constant_override("h_separation", 4); g.add_theme_constant_override("v_separation", 4)
+	var btns := []
+	var paint = func():
+		for j in btns.size():
+			var b: Button = btns[j]; var on = DB.UI_LANGS[j] == DB.ui_lang
+			var st = UIKit.sb(C_RED if on else Color(1, 1, 1, 0.35), 6, Color("#7a2a1e") if on else C_LINE, 1, Vector4(6, 6, 6, 6))
+			for k in ["normal", "hover", "pressed", "disabled"]: b.add_theme_stylebox_override(k, st)
+			var fg = Color("#fff3e0") if on else C_TXT
+			for k in ["font_color", "font_hover_color", "font_pressed_color"]: b.add_theme_color_override(k, fg)
+	for j in DB.UI_LANGS.size():
+		var code: String = DB.UI_LANGS[j]
+		var b = Button.new(); b.text = DB.UI_LANG_NAME[code]; b.name = "Lang_" + code
+		b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
+		b.custom_minimum_size = Vector2(0, 42); b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; b.focus_mode = Control.FOCUS_NONE
+		b.add_theme_font_override("font", _lang_font(code)); b.add_theme_font_size_override("font_size", 15)
+		b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+		b.pressed.connect(func():
+			if DB.ui_lang == code: return
+			_snd("click"); DB.set_ui_lang(code); paint.call()
+			if host != null and host.has_method("refresh"): host.call("refresh")
+			show_tab(tab))
+		btns.append(b); g.add_child(b)
+	paint.call()
+	v.add_child(g); _body.add_child(v); _body.add_child(_line())
 
 # ---------------- 存檔 ----------------
 func _tab_save() -> void:
@@ -298,6 +335,7 @@ func _tab_support() -> void:
 	_h("遊戲資訊")
 	var ver = str(host.call("_ver_text")) if host != null and host.has_method("_ver_text") else str(ProjectSettings.get_setting("application/config/version", "dev"))
 	_row("版本", _val(ver))
+	_row("文字加長測試", _toggle(DB.pseudo, func(v): DB.set_pseudo(v); show_tab(tab)), "排版測試用：每句加長 60%，睇邊度會爆框（正常玩請關）")
 	_row("製作", _val("Lawrance"))
 	_h("出問題時")
 	_wide("錯誤記錄（複製給開發者）", "", func():

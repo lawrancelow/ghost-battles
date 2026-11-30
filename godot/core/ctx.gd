@@ -525,6 +525,10 @@ func drawTriangles(tex: Texture2D, pts: PackedVector2Array, uvs: PackedVector2Ar
 
 # ---------------- 文字 ----------------
 static var _fonts = {}
+static var _ffile = {}    # [i18n] key → 字檔名（換語言時重設 base_font）
+static var _tcf = {}      # 繁中字檔（原本嗰套）
+static var _l10n = {}     # 各語言字檔（fonts/l10n/<語言>/<檔>.otf.bin；冇就去 user:// 下載）
+# [i18n] 回傳 FontVariation（每個字型位固定一個物件）：換語言只換 base_font，已經砌好嘅節點即時跟住變
 static func font_res(family: String, weight: int) -> Font:
 	var serif = family.to_lower().contains("serif") and not family.to_lower().contains("sans-serif") or family.contains("Song") or family.contains("STSong")
 	if family.contains("PingFang") or family.contains("Noto Sans"): serif = false
@@ -533,11 +537,59 @@ static func font_res(family: String, weight: int) -> Font:
 	var file = ""
 	if serif: file = "serif_k" if weight >= 900 else "serif_b"
 	else: file = "sans_k" if weight >= 900 else ("sans_b" if weight >= 600 else "sans_r")
-	var fnt: Font = load("res://fonts/%s.otf" % file)
+	var fv = FontVariation.new(); fv.base_font = _base_for(file)
+	_fonts[key] = fv; _ffile[key] = file
+	return fv
+
+static func _tc(file: String) -> FontFile:
+	if _tcf.has(file): return _tcf[file]
+	var fnt: FontFile = load("res://fonts/%s.otf" % file)
 	if not _fonts.has("emoji"): _fonts["emoji"] = load("res://fonts/emoji.ttf")
-	if fnt is FontFile and fnt.fallbacks.is_empty(): fnt.fallbacks = [_fonts["emoji"]]
-	_fonts[key] = fnt
+	if fnt.fallbacks.is_empty(): fnt.fallbacks = [_fonts["emoji"]]
+	_tcf[file] = fnt
 	return fnt
+
+static func l10n_path(lang: String, file: String) -> String:
+	var p = "res://fonts/l10n/%s/%s.otf.bin" % [lang, file]
+	if FileAccess.file_exists(p): return p
+	p = "user://l10n/%s/%s.otf.bin" % [lang, file]
+	if FileAccess.file_exists(p): return p
+	return ""
+
+static func _lf(lang: String, file: String) -> FontFile:
+	var k = lang + "/" + file
+	if _l10n.has(k): return _l10n[k]
+	var p = l10n_path(lang, file)
+	if p == "": return null
+	var ff = FontFile.new(); ff.data = FileAccess.get_file_as_bytes(p)
+	_l10n[k] = ff
+	return ff
+
+static func _base_for(file: String) -> Font:
+	var tc = _tc(file)
+	var lang = str(DB.get("ui_lang")) if DB.get("ui_lang") != null else "zh_Hant"
+	if lang == "zh_Hant" or lang == "yue": return tc
+	var emoji = _fonts["emoji"]
+	if lang == "en":
+		var lat = _lf("en", "sans_k" if file.ends_with("_k") else ("sans_r" if file == "sans_r" else "sans_b"))
+		if lat == null: DB.call("l10n_fetch", "en"); return tc
+		if file.begins_with("sans"):
+			lat.fallbacks = [tc, emoji]; return lat
+		var k = "en/" + file + "+tc"   # 襯線：主體照用繁中襯線（有 ASCII），缺嘅彎引號等由英文字型補
+		if not _l10n.has(k):
+			var d: FontFile = tc.duplicate(); d.fallbacks = [lat, emoji]; _l10n[k] = d
+		return _l10n[k]
+	var lf = _lf(lang, file)
+	if lf == null: DB.call("l10n_fetch", lang); return tc
+	lf.fallbacks = [tc, emoji]
+	return lf
+
+static func fonts_relang() -> void:
+	for key in _ffile: (_fonts[key] as FontVariation).base_font = _base_for(_ffile[key])
+
+static func _tx(s: String) -> String:
+	if DB.tl_on and not DB.pseudo: return DB.tr_ui(s)   # 偽語言模式畫布字照原樣（畫布有「縮到放得落」嘅迴圈，加長會令佢收唔到尾）
+	return s
 
 static var _fcache = {}
 func _parse_font() -> Array:
@@ -556,6 +608,7 @@ func _parse_font() -> Array:
 	return r
 
 func measureText(s: String) -> Dictionary:
+	s = _tx(s)
 	var fr = _parse_font()
 	var f: Font = fr[0]; var sz: float = fr[1]
 	var w = f.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, int(round(sz))).x * sz / maxf(1.0, round(sz))
@@ -578,7 +631,7 @@ func _text_origin(s: String, x: float, y: float) -> Vector2:
 	return Vector2(x + ox, y + oy)
 
 func fillText(s: Variant, x: float, y: float, _maxw = null) -> void:
-	var str_s = str(s)
+	var str_s = _tx(str(s))
 	var c = _a(col(fillStyle) if not (fillStyle is Grad) else (fillStyle as Grad).avg())
 	if c.a <= 0.001: return
 	var fr = _parse_font(); var f: Font = fr[0]; var sz: float = fr[1]
@@ -588,7 +641,7 @@ func fillText(s: Variant, x: float, y: float, _maxw = null) -> void:
 	ci.draw_set_transform_matrix(Transform2D.IDENTITY)
 
 func strokeText(s: Variant, x: float, y: float, _maxw = null) -> void:
-	var str_s = str(s)
+	var str_s = _tx(str(s))
 	var c = _a(col(strokeStyle) if not (strokeStyle is Grad) else (strokeStyle as Grad).avg())
 	if c.a <= 0.001: return
 	var fr = _parse_font(); var f: Font = fr[0]; var sz: float = fr[1]
