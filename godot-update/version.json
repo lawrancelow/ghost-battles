@@ -58,16 +58,16 @@
   },
   "0.10.2": {
    "android": {
-    "ver": 78,
-    "file": "p_0102_android_78.pck",
-    "md5": "c3092d7d616cc08d0483fcfca4ee036a",
-    "size": 67079104
+    "ver": 79,
+    "file": "p_0102_android_79.pck",
+    "md5": "064c99aac39e28bf67baa4554bee7f3e",
+    "size": 67173952
    },
    "linux": {
-    "ver": 78,
-    "file": "p_0102_linux_78.pck",
-    "md5": "c3092d7d616cc08d0483fcfca4ee036a",
-    "size": 67079104
+    "ver": 79,
+    "file": "p_0102_linux_79.pck",
+    "md5": "064c99aac39e28bf67baa4554bee7f3e",
+    "size": 67173952
    }
   }
  }
