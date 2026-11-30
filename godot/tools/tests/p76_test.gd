@@ -51,6 +51,7 @@ func all(t) -> void:
 		await _w(t, 0.2)
 	_chk("資料表有椰子砸死鬼", not JC.entry("n30_yezi").is_empty())
 	_chk("劇本 %s（草稿冇女主版＝同一版）" % JC.scene_id("n30_yezi"), JC.scene_id("n30_yezi") == ("join_n30_yezi_f" if DB.D.SCENES.has("join_n30_yezi_f") and fem else "join_n30_yezi"))
+	JC.data().erase("n30_liulian")   # [p84] 119 隻全部有片段：測試用時臨時拎走榴槤鬼，驗「表冇嘅鬼」路徑
 	_chk("表冇榴槤鬼", JC.entry("n30_liulian").is_empty())
 	_chk("未加入：should = true", JC.should("n30_yezi"))
 	# 1. 祭壇招降（真實入口）

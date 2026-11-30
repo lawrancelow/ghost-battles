@@ -52,10 +52,16 @@ static func should(k: String) -> bool:
 	if S == null or entry(k).is_empty(): return false
 	var seen = S.get("seen")
 	if seen is Dictionary and seen.has("join_" + k): return false
-	if not Spr.ok(k) or Art.char_h(k) <= 0: return false
-	if k.begins_with("n30_"): BtN30.ensure_rig(k)
-	if not MeshAnim.has(k): return false
+	if k.begins_with("n30_") and Spr.ok(k): BtN30.ensure_rig(k)
+	if not (Spr.ok(k) and Art.char_h(k) > 0 and MeshAnim.has(k)) and not still_ok(k): return false   # [p84] 冇骨架：有立繪就用立繪整身演出
 	return lines(k).size() > 0 and _main() != null
+
+# [p84] 冇戰鬥骨架嘅鬼（新名鬼 nw_、巡邏鬼 pg_）：有立繪（Spr 或巡陰素材）就用立繪整身演出
+static func still(k: String) -> bool: return not (Spr.ok(k) and Art.char_h(k) > 0 and MeshAnim.has(k))
+static func still_ok(k: String) -> bool: return PtGfx.tex(k) != null
+static func still_h(k: String) -> float:
+	var h = Art.char_h(k)
+	return h if h > 0 else 58.0   # 巡邏鬼高度（patrol_ghosts H 表 54–60）
 
 # 加入嗰一刻叫：要播就播（回 true）；唔播回 false（照舊）
 static func play(k: String) -> bool:

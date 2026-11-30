@@ -35,8 +35,10 @@ var hint: Label
 var _sc := 1.0
 var _off := Vector2.ZERO
 
+var _still := false   # [p84] 冇骨架：立繪整身演出
 func setup(key: String, e: Dictionary, lines: Array) -> void:
 	k = key; E = e; L = lines
+	_still = load("res://game/join/join_clip.gd").still(k)
 	beats = (e.get("beats", []) as Array).duplicate(true)
 	if beats.is_empty(): _default_beats()
 	beats.sort_custom(func(a, b): return float(a.t) < float(b.t))
@@ -45,7 +47,7 @@ func setup(key: String, e: Dictionary, lines: Array) -> void:
 func _default_beats() -> void:
 	E = E.duplicate(); E["x"] = float(E.get("x", 170))
 	beats = [{"t": 0.0, "do": "walk", "x0": -60.0, "x1": float(E.x), "dur": 1.6}]
-	if BtMoves.has(k): beats.append({"t": 1.8, "do": "move"})
+	if BtMoves.has(k) or _still: beats.append({"t": 1.8, "do": "move"})
 	var n = L.size()
 	for i in n: beats.append({"t": 0.3 + i * 2.6, "do": "line", "i": i})
 	if not E.has("end"): E["end"] = clampf(0.3 + n * 2.6 + 0.5, 6.0, 12.0)
@@ -87,6 +89,7 @@ func _process(dt: float) -> void:
 	_sync_line()
 	if t >= dur(): end_clip(); return
 	actor.queue_redraw()
+	hint.position.y = sub.position.y + maxf(100.0, sub.size.y + 10.0)   # [p84] 字幕兩行時提示跟住落，唔好俾字幕框遮住
 
 func _sync_line() -> void:
 	var want = -1
@@ -185,7 +188,7 @@ func _draw_actor(cv: Control) -> void:
 	var ctx = BtCtx.new(cv)
 	ctx.save(); ctx.setTransform(_sc, 0, 0, _sc, _off.x + shake() * _sc, _off.y)
 	ctx.save(); ctx.beginPath(); ctx.rect(-8, 0, W + 16, H); ctx.clip()
-	var s = s_now(); var ch = Art.char_h(k) * s
+	var s = s_now(); var ch = (load("res://game/join/join_clip.gd").still_h(k) if _still else Art.char_h(k)) * s
 	var u2 = Time.get_ticks_usec()
 	if _has_palm():
 		var top = _palm_top(); var dropped = _last("drop") != null
@@ -198,7 +201,9 @@ func _draw_actor(cv: Control) -> void:
 	if walking(): o.pose = "move"
 	var mv = _last("move")
 	ctx.save()
-	if mv != null and t < float(mv.t) + BtMoves.TE / 0.7:
+	if _still:
+		_draw_still(ctx, x, FOOT, s, o, mv)
+	elif mv != null and t < float(mv.t) + BtMoves.TE / 0.7:
 		var tau = (t - float(mv.t)) * 0.7
 		var ph = ["windup", tau / BtMoves.TW] if tau < BtMoves.TW else (["strike", (tau - BtMoves.TW) / BtMoves.TS] if tau < BtMoves.TW + BtMoves.TS else ["recover", minf(1, (tau - BtMoves.TW - BtMoves.TS) / BtMoves.TR)])
 		o.pose = ph[0]; o.pt = ph[1]; o["tdx"] = 90.0
@@ -217,6 +222,37 @@ func _draw_actor(cv: Control) -> void:
 	_fx(ctx, x, hy, ch, s)
 	prof[2] += u3 - u2; prof[3] += Time.get_ticks_usec() - u3; prof[4] += 1
 	ctx.restore(); ctx.restore()
+
+# [p84] 立繪整身演出：行＝一跳一跳＋左右擺；待機＝呼吸＋飄；出招＝後仰蓄力→前衝放大→收返；張望＝反轉
+const STILL_TW := 0.45
+const STILL_TS := 0.30
+const STILL_TR := 0.55
+func _draw_still(ctx: Ctx, x: float, y: float, s: float, o: Dictionary, mv) -> void:
+	var img = PtGfx.tex(k)
+	if img == null: return
+	var H = load("res://game/join/join_clip.gd").still_h(k) * s; var Wd = H * float(img.get_width()) / float(img.get_height())
+	var tt = float(o.t); var r = 0.0; var dx = 0.0; var dy = -(3.0 + sin(tt * 2.4) * 3.0) * s
+	var sy = 1.0 + sin(tt * 2.2) * 0.025; var sx = 1.0 - (sy - 1.0) * 0.5
+	if bool(o.get("walk")): r += sin(tt * 9.0) * 0.08; dy -= absf(sin(tt * 9.0)) * 5.0 * s
+	var fl = bool(o.get("flip"))
+	if mv != null:
+		var tau = tt - float(mv.t); var dir = -1.0 if fl else 1.0
+		if tau >= 0.0 and tau < STILL_TW:
+			var p = tau / STILL_TW; r -= 0.14 * p * dir; dx -= 10.0 * s * p * dir; sx *= 1.0 + 0.06 * p; sy *= 1.0 - 0.06 * p
+		elif tau >= STILL_TW and tau < STILL_TW + STILL_TS:
+			var p = (tau - STILL_TW) / STILL_TS; var e = sin(p * PI * 0.5)
+			r += 0.12 * e * dir; dx += (-10.0 + 40.0 * e) * s * dir; sx *= 1.0 + 0.1 * e; sy *= 1.0 + 0.1 * e
+		elif tau >= STILL_TW + STILL_TS and tau < STILL_TW + STILL_TS + STILL_TR:
+			var p = (tau - STILL_TW - STILL_TS) / STILL_TR; var e = 1.0 - p * p * (3.0 - 2.0 * p)
+			r += 0.12 * e * dir; dx += 30.0 * e * s * dir; sx *= 1.0 + 0.1 * e; sy *= 1.0 + 0.1 * e
+	ctx.save()
+	ctx.globalAlpha *= 0.45; ctx.fillStyle = Color(0, 0, 0); ctx.beginPath(); ctx.ellipse(x + dx, y + 1.0 * s, Wd * 0.32, 4.0 * s, 0, 0, TAU); ctx.fill()
+	ctx.restore()
+	ctx.save(); ctx.translate(x + dx, y + dy); ctx.rotate(r)
+	if fl: ctx.scale(-sx, sy)
+	else: ctx.scale(sx, sy)
+	ctx.drawImage(img, -Wd / 2.0, -H, Wd, H)
+	ctx.restore()
 
 func _galah_legs_k() -> float:   # 1＝全腳；s 由 7.2 縮到 1.7 期間 3.0→2.2 交叉淡化
 	if k != "n30_hantugalah" or not load("res://game/onboard/galah_legs.gd").ok(): return 0.0
