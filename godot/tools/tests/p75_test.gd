@@ -30,9 +30,9 @@ func all(t) -> void:
 	var ok = PS.flush_joss()
 	_chk("第二次收件播紙紮輝", ok)
 	await t.get_tree().create_timer(1.0).timeout
-	for i in 40:
+	for i in 70:
 		st.advance(); await t.get_tree().create_timer(0.25).timeout
-		if i in [8, 12, 20]: await _shot(t, "%s_%02d" % [id, i])
+		if i in [10, 20, 28, 36]: await _shot(t, "%s_%02d" % [id, i])
 	await t.get_tree().create_timer(1.0).timeout
 	S.seen[id] = true
 	_chk("見過之後可以賣", PS.hui_met())
