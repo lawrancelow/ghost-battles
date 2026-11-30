@@ -207,13 +207,20 @@ func _draw_actor(cv: Control) -> void:
 		var st = _last("stars")
 		if st != null and t < float(st.t) + float(st.get("dur", 3.0)) and pn[0] == "idle":   # 暈：左搖右擺
 			ctx.translate(x, FOOT); ctx.rotate(sin(t * 5.0) * 0.07); ctx.translate(-x, -FOOT)
-		Art.draw_char(ctx, k, x, FOOT, s, o)
+		var lg = _galah_legs_k()   # [p79] 竹篙鬼加入片段：大個嗰陣先見老闆生成嗰對腳，縮細時淡出換返全身
+		if lg < 1.0: Art.draw_char(ctx, k, x, FOOT, s, _alpha_o(o, 1.0 - lg))
+		if lg > 0.0: load("res://game/onboard/galah_legs.gd").draw(ctx, x, FOOT, -60.0, 16.0, lg, t)
 	ctx.restore()
 	var u3 = Time.get_ticks_usec()
 	_fx(ctx, x, hy, ch, s)
 	prof[2] += u3 - u2; prof[3] += Time.get_ticks_usec() - u3; prof[4] += 1
 	ctx.restore(); ctx.restore()
 
+func _galah_legs_k() -> float:   # 1＝全腳；s 由 7.2 縮到 1.7 期間 3.0→2.2 交叉淡化
+	if k != "n30_hantugalah" or not load("res://game/onboard/galah_legs.gd").ok(): return 0.0
+	return clampf((s_now() - 2.2) / 0.8, 0.0, 1.0)
+func _alpha_o(o: Dictionary, a: float) -> Dictionary:
+	var r = o.duplicate(); r["alpha"] = float(o.get("alpha", 1.0)) * a; return r
 func _has_palm() -> bool:
 	for pr in E.get("props", []): if str(pr.get("kind", "")) == "palm": return true
 	return false

@@ -80,40 +80,10 @@ func _galah(ctx, ty: String, a: String, w: float, h: float, sc: Dictionary, on: 
 		Art.draw_char(ctx, ty, gx, fy, bs, {"t": 0.3, "flip": true, "alpha": 1.0 if (on or k != "normal") else 0.6, "seed": a})
 		ctx.restore()
 
-# 兩條好長好多毛嘅腳（竹竿咁瘦），上半截出畫面
+# [p79] 兩條好長嘅毛腳：老闆 ChatGPT 生成嘅圖（game/onboard/galah_legs.gd），上半截出畫面
 func _legs(ctx, cx: float, h: float, foot: float, alpha: float) -> void:
-	ctx.save(); ctx.globalAlpha = alpha
 	var t = Time.get_ticks_msec() / 1000.0
-	for side in [-1.0, 1.0]:
-		var x0 = cx + side * 34.0; var sway = sin(t * 0.9 + side) * 3.0
-		var top = -40.0; var pts = []
-		for i in 13:
-			var q = float(i) / 12.0; pts.append(Vector2(x0 + sway * q + side * q * 10.0, lerpf(foot, top, q)))
-		# 腳身（灰白皮＋深色描邊），上粗下幼
-		ctx.beginPath()
-		for i in pts.size():
-			var wd = lerpf(9.0, 14.0, float(i) / 12.0); var p = pts[i]
-			if i == 0: ctx.moveTo(p.x - wd, p.y)
-			else: ctx.lineTo(p.x - wd, p.y)
-		for i in range(pts.size() - 1, -1, -1):
-			var wd = lerpf(9.0, 14.0, float(i) / 12.0); var p = pts[i]
-			ctx.lineTo(p.x + wd, p.y)
-		ctx.closePath(); ctx.fillStyle = Color("#d9d2c6"); ctx.fill()
-		ctx.strokeStyle = Color("#3d2a20"); ctx.lineWidth = 3.0; ctx.stroke()
-		# 竹節一樣嘅膝頭紋
-		for kn in [0.35, 0.72]:
-			var p = pts[int(kn * 12)]
-			ctx.strokeStyle = Color(0.24, 0.16, 0.12, 0.7); ctx.lineWidth = 2.0; ctx.beginPath(); ctx.moveTo(p.x - 11, p.y); ctx.quadraticCurveTo(p.x, p.y + 5, p.x + 11, p.y); ctx.stroke()
-		# 腳毛
-		ctx.strokeStyle = Color(0.2, 0.14, 0.1, 0.8); ctx.lineWidth = 1.4
-		for j in 26:
-			var q = 0.06 + j * 0.035; var p = pts[mini(12, int(q * 12))]; var wd = lerpf(9.0, 14.0, q)
-			var sx = p.x + (side * -1.0 if j % 2 == 0 else side) * wd * 0.9
-			ctx.beginPath(); ctx.moveTo(sx, p.y + (j % 3) * 4.0); ctx.lineTo(sx + (j % 2 * 2 - 1) * 6.0, p.y + (j % 3) * 4.0 - 7.0); ctx.stroke()
-		# 腳掌
-		ctx.fillStyle = Color("#cfc7ba"); ctx.beginPath(); ctx.ellipse(x0 + side * 6.0, foot + 2.0, 20.0, 7.0, 0.0, 0.0, TAU); ctx.fill()
-		ctx.strokeStyle = Color("#3d2a20"); ctx.lineWidth = 2.5; ctx.stroke()
-	ctx.restore()
+	load("res://game/onboard/galah_legs.gd").draw(ctx, cx, foot, -40.0, h * 0.03, alpha, t)
 	_anim = true
 
 static func paint_bg(ctx: Ctx, w: float, h: float, bg: String) -> void:
