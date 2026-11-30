@@ -581,7 +581,7 @@ func _draw_top_fx(c: CanvasItem) -> void:
 			var ga = minf(1.0, gt / 0.35) * minf(1.0, (1.8 - gt) / 0.5) * 0.85
 			ctx.save(); ctx.globalAlpha = ga
 			var GL = load("res://game/onboard/galah_legs.gd")   # [p79] 伏筆：閃過嘅係老闆生成嗰對腳（頭喺畫面外）
-			if GL.ok(): GL.draw(ctx, float(gf.x) + gt * 22.0, float(gf.y), float(gf.y) - 900.0, 5.0, 1.0, gt)
+			if GL.ok(): GL.draw(ctx, float(gf.x) + gt * 22.0, float(gf.y), float(gf.y) - 900.0, 9.0, 1.0, gt)   # [p82] 伏筆腳加粗
 			else: Art.draw_char(ctx, "n30_hantugalah", float(gf.x) + gt * 22.0, float(gf.y), 900.0 / Art.char_h("n30_hantugalah"), {"t": 0.3, "flip": true, "alpha": 1.0, "seed": "gfeet"})
 			ctx.restore()
 	for cr in V.get("crows", []):

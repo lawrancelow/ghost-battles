@@ -15,19 +15,23 @@ static func ok() -> bool:
 	return Spr.ok(LEGS) and Spr.get_tex(LEGS) != null
 
 static func draw(ctx, cx: float, foot: float, top: float, w: float, alpha := 1.0, t := 0.0, _gap := -1.0) -> void:
+	# [p82] 唔再淨拉長大髀（老闆話太瘦長）：先試成對腳等比例放大到頂；太闊（超過 w 上限）就用原比例，
+	#   大髀段按原比例「一節節」向上疊，粗幼同原圖一樣
 	if not ok(): return
 	var img = Spr.get_tex(LEGS); var iw = float(img.get_width()); var ih = float(img.get_height())
-	var s = w / LEGW
-	var lw = iw * s; var lh = (ih - SPLIT) * s; var hh = HEM * s
+	var su = (foot - top) / ih; var s = minf(su, w / LEGW)
+	var lw = iw * s; var hh = HEM * s; var th = (SPLIT - HEM) * s; var lh = (ih - SPLIT) * s
 	var sway = sin(t * 0.9) * w * 0.05
 	ctx.save(); ctx.globalAlpha = ctx.globalAlpha * alpha
-	var x = cx - lw * 0.5
 	var knee = foot - lh
-	ctx.drawImage(img, 0.0, SPLIT, iw, ih - SPLIT, x, knee, lw, lh)
-	var thigh_top = minf(top + hh, knee)
+	ctx.drawImage(img, 0.0, SPLIT, iw, ih - SPLIT, cx - lw * 0.5, knee, lw, lh)
 	ctx.save(); ctx.translate(cx, knee); ctx.rotate(sway / maxf(1.0, knee - top))
-	ctx.drawImage(img, 0.0, HEM, iw, SPLIT - HEM, -lw * 0.5, thigh_top - knee, lw, knee - thigh_top + 1.0)
-	ctx.drawImage(img, 0.0, 0.0, iw, HEM, -lw * 0.5, thigh_top - knee - hh + 1.0, lw, hh)
+	var y = 0.0; var need = maxf(th, knee - top - hh)
+	while y < need - 0.5:
+		var seg = minf(th, need - y)
+		ctx.drawImage(img, 0.0, SPLIT - seg / s, iw, seg / s, -lw * 0.5, -y - seg, lw, seg + 1.0)
+		y += seg
+	ctx.drawImage(img, 0.0, 0.0, iw, HEM, -lw * 0.5, -y - hh + 1.0, lw, hh)
 	ctx.restore()
 	ctx.restore()
 

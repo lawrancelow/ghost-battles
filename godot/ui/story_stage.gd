@@ -60,7 +60,7 @@ func _gparams(k: String, w: float, h: float, ch1: float) -> Dictionary:
 	match k:
 		"feet": return {"legs": 1.0, "bs": h * 1.15 / ch1, "foot": h * 1.23 + h, "x": w * 0.60}
 		"tall": return {"legs": 0.0, "bs": h * 1.15 / ch1, "foot": h * 1.23, "x": w * 0.60, "pan": 1.0}
-	return {"legs": 0.0, "bs": 3.1, "foot": h * 0.66, "x": w * 0.76}
+	return {"legs": 0.0, "bs": 255.0 / maxf(1.0, ch1), "foot": h * 0.66, "x": w * 0.76}   # [p82] 正常高度＝阿福約 1.45 倍
 func _galah(ctx, ty: String, a: String, w: float, h: float, sc: Dictionary, on: bool) -> void:
 	var ch1 = Art.char_h(ty)
 	var k = _gstate(sc)
@@ -85,7 +85,7 @@ func _galah(ctx, ty: String, a: String, w: float, h: float, sc: Dictionary, on: 
 # [p79] 兩條好長嘅毛腳：老闆 ChatGPT 生成嘅圖（game/onboard/galah_legs.gd），上半截出畫面
 func _legs(ctx, cx: float, h: float, foot: float, alpha: float) -> void:
 	var t = Time.get_ticks_msec() / 1000.0
-	load("res://game/onboard/galah_legs.gd").draw(ctx, cx, foot, -40.0, h * 0.03, alpha, t)
+	load("res://game/onboard/galah_legs.gd").draw(ctx, cx, foot, -40.0, h * 0.05, alpha, t)   # [p82] 闊度上限加大，等比例放大
 	_anim = true
 
 static func paint_bg(ctx: Ctx, w: float, h: float, bg: String) -> void:
