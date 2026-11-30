@@ -154,9 +154,9 @@ func _logic(t, m) -> void:
 			if J.t(c.get("hi")): nh += 1
 			if J.t(c.get("vip")): nvip += 1
 		var sh = float(nh) / maxf(1.0, cs2.size()); var want = ML.high_share(ci)
-		_chk("主公 Lv%d：高級客比例 %.3f ≈ 上限 %.3f（±0.04）" % [lvv, sh, want], absf(sh - want) < 0.04 and cs2.size() > 1400, [nh, cs2.size()])
-		if lvv == 1: _chk("主公 Lv1：唔出 VIP", nvip == 0, nvip)
-		else: _chk("主公 Lv10：有 VIP（當高級客）", nvip > 0, nvip)
+		_chk("村長 Lv%d：高級客比例 %.3f ≈ 上限 %.3f（±0.04）" % [lvv, sh, want], absf(sh - want) < 0.04 and cs2.size() > 1400, [nh, cs2.size()])
+		if lvv == 1: _chk("村長 Lv1：唔出 VIP", nvip == 0, nvip)
+		else: _chk("村長 Lv10：有 VIP（當高級客）", nvip > 0, nvip)
 	S.lv = 1.0
 	# 排隊中高級客上限
 	sim.custs.clear(); var max_q = 0
@@ -165,7 +165,7 @@ func _logic(t, m) -> void:
 		if sim.custs.size() >= 4: sim.custs.pop_front()
 		sim.spawn_cust()
 		max_q = maxi(max_q, ML.queue_high(sim))
-	_chk("主公 Lv1：排隊入面最多 1 個高級客", max_q == 1, max_q)
+	_chk("村長 Lv1：排隊入面最多 1 個高級客", max_q == 1, max_q)
 	# 新高級貨件數：未賣過 → 1 件
 	sim.custs.clear(); var hq = 0
 	mv.sold = {}

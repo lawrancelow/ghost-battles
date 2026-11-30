@@ -118,7 +118,7 @@ static func collect_early(j: Dictionary, kind: String) -> Dictionary:
 	while j.log.size() > LOG_MAX: j.log.pop_back()
 	if s.get("cnt") is Dictionary: s.cnt["joss"] = J.num(s.cnt.get("joss", 0)) + 1
 	return {"ok": true, "id": "early", "kind": kind, "fest": fest_name(kind), "item": T("一疊冥幣", "一疊冥幣"), "sender": P(o.s), "text": txt, "note": "",
-		"shape": "box", "art": "joss_early", "rw": rw, "more": j.q.size(), "early": true, "backlog": first, "coins": c}
+		"shape": "box", "art": ("joss_early" if int(J.num(j.get("early_n", 0))) % 2 == 1 else "joss_early_b"), "rw": rw, "more": j.q.size(), "early": true, "backlog": first, "coins": c}
 static func qmul(l: int) -> float: return 1.0 + 0.2 * (clampi(l, 1, MAXLV) - 1)   # 數量倍數
 static func rare_mul(l: int) -> float: return 0.3 + 0.15 * clampi(l, 1, MAXLV)      # 稀有信權重倍數
 static func quality_text(l: int) -> String:
@@ -374,14 +374,21 @@ static func collect() -> Dictionary:
 	var s = S()
 	if s != null and s.get("cnt") is Dictionary: s.cnt["joss"] = J.num(s.cnt.get("joss", 0)) + 1
 	return {"ok": true, "id": id, "kind": kind, "fest": fest_name(kind), "item": item_of(o), "sender": sender_of(o), "text": text_of(o), "note": note_of(o),
-		"shape": str(o.get("shape", "box")), "art": str(o.get("art", "")), "rw": rw, "more": j.q.size(), "shift": shift}
+		"shape": str(o.get("shape", "box")), "art": parcel_art(o, int(J.num(j.n))), "rw": rw, "more": j.q.size(), "shift": shift}
+
+# [p77b] 冇專屬圖嘅包裹：衣箱、紅衣袋、藍衣袋輪流（老闆 11-30 14:39 定稿 r16，原版封條）
+const PARCELS := ["joss_yixiang", "joss_yidai_r", "joss_yidai_b"]
+static func parcel_art(o: Dictionary, n: int) -> String:
+	var a = str(o.get("art", ""))
+	if a != "": return a
+	return PARCELS[posmod(n, PARCELS.size())]
 
 # 舊信重溫（唔再派獎勵）
 static func reread(entry: Dictionary) -> Dictionary:
 	var o = letter(str(entry.get("id", "")))
 	if o.is_empty(): return {"ok": false}
 	return {"ok": true, "id": str(o.id), "kind": str(entry.get("k", "n")), "fest": fest_name(str(entry.get("k", "n"))), "item": item_of(o), "sender": sender_of(o),
-		"text": text_of(o), "note": note_of(o), "shape": str(o.get("shape", "box")), "art": str(o.get("art", "")), "rw": [], "old": str(entry.get("r", "")), "more": 0}
+		"text": text_of(o), "note": note_of(o), "shape": str(o.get("shape", "box")), "art": parcel_art(o, abs(str(o.id).hash())), "rw": [], "old": str(entry.get("r", "")), "more": 0}
 
 # ---------------- 獎勵：裝備／紙紮員工／裝飾／加速卡 ----------------
 static func tix_name(k: String) -> String:

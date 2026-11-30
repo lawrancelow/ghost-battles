@@ -296,6 +296,7 @@ func joinGhost(k: String) -> void:
 	S.ghosts.append(g)
 	var i: int = S.team.find(null)
 	if i >= 0: S.team[i] = g.id
+	load("res://game/join/join_clip.gd").play(k)   # [p76] 出場片段
 	sound.emit("gong"); banner.emit("【%s】加入了落魄村！" % d.name)
 	refreshed.emit()
 

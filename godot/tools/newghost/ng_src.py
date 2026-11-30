@@ -194,13 +194,13 @@ ghost("nw_krahang", name="Phi Krahang", title="用簸箕當翼", sys="妖", sc="
       pas=[{"tr": "start", "star": 0, "fx": [{"p": "anti_air", "x": 1.3, "dur": -1, "tg": "self"}]},
            {"tr": "attack", "n": 3, "star": 2, "fx": [{"p": "dmg", "mult": 0.5, "vs_mech": {"飛": 2.0}}]}])
 
-ghost("nw_kapre", name="Kapre", title="樹頂食大煙", sys="妖", sc="吹氣", tier=3, pin="煞", ch=4, mech=["隱", "霸體"], tags=["定", "掃"],
+ghost("nw_kapre", name="Kapre", title="樹頂食雪茄", sys="妖", sc="吹氣", tier=3, pin="煞", ch=4, mech=["隱", "霸體"], tags=["定", "掃"],
       rng="近", role="front", base=[124, 35, 92], h=70,
-      trait="成日坐喺樹頂食煙斗，叫佢落嚟要等佢食完。",
-      lore="菲律賓民間 Kapre：住在大樹上、渾身黑毛的高大巨怪，愛抽大煙（本作畫成煙斗冒煙，不畫任何品牌）。",
+      trait="成日坐喺樹頂食大雪茄，叫佢落嚟要等佢食完。",
+      lore="菲律賓民間 Kapre：住在大樹上、渾身黑毛的高大巨怪，手上長年一支大雪茄（本作不畫任何品牌）。",
       say=["坐低食口煙先，打交唔使咁趕。", "先坐下抽口煙，打架不用這麼趕。"],
-      skill={"name": "大煙圈", "kind": "aoe", "mult": 0.9, "desc": "噴一個大煙圈罩住隊友，入面嘅唔怕迷魂；外面嘅敵人食煙食到咳。"},
-      act={"name": "大煙圈", "tg": {"sel": "self", "shape": "self_circle", "r": 150},
+      skill={"name": "雪茄煙圈", "kind": "aoe", "mult": 0.9, "desc": "噴一個雪茄煙圈罩住隊友，入面嘅唔怕迷魂；外面嘅敵人食煙食到咳。"},
+      act={"name": "雪茄煙圈", "tg": {"sel": "self", "shape": "self_circle", "r": 150},
            "fx": [{"p": "dmg", "mult": M(0.85)}, {"p": "slow", "v": -0.2, "dur": 3.0}, {"p": "taunt", "r": 150, "dur": 3.0}, {"p": "immune", "tags": ["confuse", "fear_aura"], "dur": 6.0, "tg": "allies", "r": 150}],
            "ai": {"n_in": 3, "r": 150, "wait": 5}},
       pas=[{"tr": "start", "star": 0, "fx": [{"p": "immune", "tags": ["down", "push"], "dur": -1, "tg": "self"}]}])

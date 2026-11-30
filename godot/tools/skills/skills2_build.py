@@ -151,7 +151,7 @@ G = {
  "n30_phiam": ("坐心口", "S_STUN", "壓到透唔到氣", "P_SLOW", "夜夜嚟坐", "Q_ACAST"),
  "n30_churel": ("反腳纏身", "S_SAP", "腳跟向前", "P_SLOW", "一去不返", "Q_TEAMATK"),
  "n30_tikbalang": ("馬後踢", "T_SLAM", "長腿", "P_TOUGH", "迷路山林", "Q_SHIELD"),
- "n30_maenak": ("伸手執檸檬", "R_LINE", "等你返嚟", "P_SLOW", "鬼妻情深", "Q_KENERGY"),
+ "n30_maenak": ("伸手執青檸", "R_LINE", "等你返嚟", "P_SLOW", "鬼妻情深", "Q_KENERGY"),
  "n30_aswang": ("夜變", "A_EXEC", "白天扮人", "P_HITHEAL", "長舌吸", "Q_EXEC"),
  "n30_vetala": ("倒吊出謎題", "H_HOT", "答唔到就驚", "P_HEALUP", "二十五則", "Q_TEAMHEAL"),
  "n30_banshee": ("報喪長嘯", "M_FROST", "哭聲", "P_SAPHIT", "家中有人", "Q_KENERGY"),

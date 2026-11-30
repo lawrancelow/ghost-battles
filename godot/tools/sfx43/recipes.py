@@ -82,7 +82,7 @@ add('sub_dash','副技','A_BACK 閃去最後排出手（香花引路…）',[
  ('A','急閃＋落手',[L(MEG2,g=-1,st=1),L(K50('knifeSlice'),t=0.20,g=-3),L(PUN(1),t=0.21,g=-8)],dict(target=B,maxlen=0.8)),
  ('B','雙重破風＋刺',[L(SW(21),g=-2,st=2),L(SW(25),t=0.1,g=-3),L(R80('blade_02'),t=0.18,g=-5)],dict(target=B,maxlen=0.8)),
 ])
-add('sub_shoot','副技','R_SNIPE／R_LINE／R_ANTI 遠程點殺、射穿（買大開細、伸手執檸檬…）',[
+add('sub_shoot','副技','R_SNIPE／R_LINE／R_ANTI 遠程點殺、射穿（買大開細、伸手執青檸…）',[
  ('A','嗖一聲＋中靶',[L(SW(4),g=-1,st=4),L(WD('impactwood13'),t=0.11,g=-4,st=3)],dict(target=B,maxlen=0.7)),
  ('B','彈射出去＋悶擊',[L(BANG('shot_03'),g=-4,lp=4000),L(SW(27),t=0.0,g=-4,st=3),L(PUN(4),t=0.12,g=-6)],dict(target=B,maxlen=0.7)),
 ])

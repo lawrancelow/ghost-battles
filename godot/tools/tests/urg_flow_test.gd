@@ -330,7 +330,7 @@ func _get_mat(t, m, key: String, need: float, depth := 0) -> bool:
 		if not CB.build(bid): _issue("錯誤", "起唔到 %s（%s）" % [CB.bname(bid), str(c)]); return false
 		_ev("玩家", "起 %s" % CB.bname(bid))
 		await _watch(t, m)
-	if CB.has_method("can_hand") and CB.can_hand(bid) and CM.amt(key) < need:   # [p72] 玩家親手做（跟「前往」：有料就親手做）
+	if CB.can_hand(bid) and CM.amt(key) < need:   # [p72] 玩家親手做（跟「前往」：有料就親手做）
 		var per = J.num(CB.outs(bid).get(key, 1.0))
 		var times = int(ceil((need - CM.amt(key)) / maxf(0.01, per)))
 		for ik in CB.ins(bid):

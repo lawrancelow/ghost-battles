@@ -125,11 +125,11 @@ func all(t) -> void:
 			"sell": how = await _do_sell(t, m, q)
 			"guard": how = await _do_guard(t, m, q)
 			"stage": how = await _do_stage(t, m, q)
-		if key == "build:bun":   # 小紙到埗（包子鋪起好就送，唔等主公 4 級）
+		if key == "build:bun":   # 小紙到埗（包子鋪起好就送，唔等村長 4 級）
 			for w in 20:
 				await _skip(t, 2)
 				if _xz() != null: break
-			_chk("包子鋪起好：小紙即刻到（主公 %d 級）" % int(J.num(S.lv)), _xz() != null and J.num(S.lv) < 4, J.num(S.lv))
+			_chk("包子鋪起好：小紙即刻到（村長 %d 級）" % int(J.num(S.lv)), _xz() != null and J.num(S.lv) < 4, J.num(S.lv))
 		await _skip(t, 3)
 		J.mc(_Q(), "check", [])
 		await _w(t, 0.3)

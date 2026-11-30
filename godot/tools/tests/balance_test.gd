@@ -7,7 +7,7 @@
 # 方法（報告：/home/claude/docs/balance_report.md）：
 #   1. 每個場地用真實出擊路徑生成敵人（據點：so_data.stage_of → soul guard_stage → Battle.start → apply_camp → _soften → 第 4 圈頭目；
 #      主線：Battle.start(c, si) → _soften(stage)），陰兵 4 隊、遊魂兵 0 隊（counter.md 9.3）。
-#   2. 我方名鬼用 Battle.mkGhostUnit（同遊戲一樣：三圍×等級、阿福＝主公等級×2），職級按 soul_rhythm.md（第 1–2 章試用、3–5 章正式、第 6 章主任）。
+#   2. 我方名鬼用 Battle.mkGhostUnit（同遊戲一樣：三圍×等級、阿福＝村長等級×2），職級按 soul_rhythm.md（第 1–2 章試用、3–5 章正式、第 6 章主任）。
 #   3. 名鬼池＝劇情加入（STORY_CH ≤ 章）＋之前各章據點駐守鬼＋本章更內圈據點駐守鬼（主線第 s 關當第 s+1 圈）。
 #   4. 三種隊：最佳隊（解析分數揀前 BEST_K 個候選，各跑種子，取表現最好）、全章固定萬能隊（候選隊跑全章，取平均表現最好）、隨機隊（N_RAND 隊）。
 #   5. 表現分 perf＝平均每場（贏：1＋我方剩血比；輸：1−敵方剩血比），0～2；萬能度 U＝平均（萬能隊 perf ÷ 最佳隊 perf）。
@@ -33,7 +33,7 @@ const UP_LV := 3.5         # 容錯：萬能隊練高幾級
 const N_YIN := 4
 const PATH := [Vector2(0, 1500), Vector2(0, 800)]
 const AT := Vector2(0, 640)
-# 主線 p → 主公等級（CHAPTERS.req）；據點用同一把尺內插
+# 主線 p → 村長等級（CHAPTERS.req）；據點用同一把尺內插
 const P2L := [[1, 3], [2, 3], [3, 4], [5, 6], [6, 6], [7, 7], [9, 8], [10, 9], [11, 9], [13, 10], [14, 11], [15, 11], [17, 12], [18, 13], [20, 14], [21, 15], [22, 16], [23, 17]]
 const RANK_CH := [0, 0, 1, 1, 1, 2]   # soul_rhythm：核心名鬼平均職級（章開始時）
 const OUT := "/tmp/bal"

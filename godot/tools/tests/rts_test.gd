@@ -78,7 +78,7 @@ func _has(op, ev: String) -> bool:
 func _prep(t, m) -> void:
 	var S = J.G.S; var sc = m.mv_view
 	if int(J.num(sc.sim.st().ci)) != 0: sc.sim.st().ci = 0.0; sc._after_move(); await _w(t, 1.2)
-	if demo and S.ghosts.size() < 3:   # 示範存檔：多兩隻名鬼、主公 3 級、150 陰兵（6 隊）——睇得清楚三種隊伍
+	if demo and S.ghosts.size() < 3:   # 示範存檔：多兩隻名鬼、村長 3 級、150 陰兵（6 隊）——睇得清楚三種隊伍
 		var have = []
 		for g in S.ghosts: have.append(str(g.k))
 		for k in ["xiaozhi", "toyol"]:
