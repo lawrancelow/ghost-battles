@@ -885,6 +885,7 @@ func open_backyard() -> void:
 var _mq: Array = []
 var _mq_t := 0.0
 func story_modal() -> bool:
+	if get_node_or_null("JoinClip") != null: return true   # [p76] 出場片段播緊：橫額／提示等播完先出
 	if story != null and is_instance_valid(story) and (story.visible or story.busy()): return true
 	var nc = get_node_or_null("NameCard")
 	return nc != null and nc.visible

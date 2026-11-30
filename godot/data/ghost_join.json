@@ -1,0 +1,22 @@
+{
+  "_doc": "[p76] 鬼第一次加入嘅出場片段。冇列嘅鬼唔播（照舊直接加入）。只寫 scene（冇 beats）＝用預設演出（行入場、出一次招、逐句字幕）。beats 欄位說明見 game/join/join_view.gd 頂。對白喺 data/story_v2.json scenes（設計文案組草稿用 tools/join/import_draft.py 匯入）。",
+  "n30_yezi": {
+    "scene": "join_n30_yezi",
+    "bg": "village",
+    "s": 2.3,
+    "x": 170,
+    "end": 10.4,
+    "beats": [
+      {"t": 0.0, "do": "walk", "x0": -60, "x1": 170, "dur": 1.8},
+      {"t": 0.3, "do": "line", "i": 0},
+      {"t": 1.9, "do": "scan", "dur": 2.1, "every": 0.5},
+      {"t": 2.0, "do": "pop", "text": "？", "hy": 1.12, "dur": 0.8, "k": 1.6},
+      {"t": 3.0, "do": "pop", "text": "？？", "hy": 1.12, "dur": 0.8, "k": 1.6},
+      {"t": 4.1, "do": "line", "i": 1},
+      {"t": 4.3, "do": "drop", "piece": "streamer", "from": "sky", "dur": 0.45, "hy": 1.0, "dx": 0},
+      {"t": 4.75, "do": "bonk", "text": "啪！", "hy": 1.0, "dx": 0, "confetti": true},
+      {"t": 4.85, "do": "pose", "pose": "faint", "p0": 0.0, "p1": 1.0, "dur": 0.9},
+      {"t": 6.9, "do": "line", "i": 2}
+    ]
+  }
+}

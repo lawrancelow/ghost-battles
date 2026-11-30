@@ -261,6 +261,7 @@ static func join_ghost(k) -> void:
 	S.ghosts.append(g)
 	var i = S.team.find(null)   # 自動補上空的出陣位
 	if i >= 0: S.team[i] = g.id
+	load("res://game/join/join_clip.gd").play(ks)   # [p76] 第一次加入：出場片段（播緊期間「加入了」橫額排隊，播完先出）
 	_snd("gong"); _fx("banner", ["【%s】加入了落魄村！" % J.str(d.name)])
 	_ui_refresh()
 static func recruit_fodder(rare) -> Dictionary:
