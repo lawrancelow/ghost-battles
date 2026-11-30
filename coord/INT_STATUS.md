@@ -297,3 +297,5 @@
 - 11-30 16:3x [p78 收尾] 打包版 selftest 34/34、full 314s SE 0；pck 有 chest_yx/lv_board、冇 cunzhang_paper/tehlah；跑打包版一條龍男女
 - 11-30 16:5x [p78 收尾] 打包版一條龍 男 ok=8 bad=0 issues=0、女 ok=8 bad=0 issues=0（到市集）；mk78 完成；上線中
 - 11-30 16:5x [p78] 上線 ✓ live ver 78 md5 c3092d7d616cc08d0483fcfca4ee036a（main d5913173，hotfix60＝p78 39370648）；報告 docs/qa/p78/report.md；/tmp/new78 已刪。本對話最後一版，收工。
+- 11-30 17:4x [p79] Chrome 擴充連唔到（老闆用手機），ChatGPT 生成做唔到→保底：刪紗籠方塊（commit 見 p78 分支），p78galah 男女 15/0；截圖 docs/shots/p78/*galah*；未打包、未上線，等統籌
+- 11-30 18:1x [p79] 上線 ✓ live ver 79 md5 064c99aac39e28bf67baa4554bee7f3e（main b537754e，hotfix60＝p78 6281fd6d）：竹篙鬼腳換老闆 ChatGPT 圖（插曲／伏筆／加入片段）；打包版 selftest 34/34 SE 0；開發版 p78galah 15/0；截圖 docs/shots/p78/m_galah_1_feet.png、m_galah_2_tall_neck.png

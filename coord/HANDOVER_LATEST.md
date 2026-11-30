@@ -110,3 +110,4 @@
 ## 8. 最終狀態（本對話收工）
 - live＝補丁 78（md5 c3092d7d616cc08d0483fcfca4ee036a）：公告欄 A、竹篙鬼重做（先見腳、可高可矮）、三色衣箱。hotfix60＝39370648，main＝d5913173。
 - 未做／暫停（下個對話照需要接）：多語言 batch1 四語獨立審稿、文案 zh_fill（補中文底本）、i18n s3prep（分支 i18n 63930b7e 半成品）、主角自訂造型（coord-archive/avatar 半成品）、Tehlah 圖示待審、其餘加入片段與名鬼插曲、5 隻巡邏鬼冇戰鬥骨架。
+- 補丁 79（18:1x）：竹篙鬼腳換老闆 ChatGPT 生成圖（galah_leg_l/r，game/onboard/galah_legs.gd），刪代碼畫紗籠。live md5 064c99aac39e28bf67baa4554bee7f3e，hotfix60＝6281fd6d，main＝b537754e。已知小瑕疵：荒村伏筆腳偏幼。
