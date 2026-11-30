@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>美術試稿意見表</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 審稿單，安靜、直接、方便手機填寫
+   IDEA: 陰間辦公室的「圖稿審批表」：每張圖一欄，蓋章（選用／要改／不用）＋意見
+   PICTURE: 圖片本身，大圖置頂，點擊可全屏
+   COLOUR and TYPE: 遊戲暗紫棕夜色底，燈籠紅做重點；思源宋體標題、思源黑體正文
+   LAYOUT: 單欄卡片，圖在上、用途與意見在下；寬屏兩欄 */
+:root{color-scheme:light dark;--bg:light-dark(#f3eee8,#1b1620);--card:light-dark(#fffdf9,#251e2b);--ink:light-dark(#21182a,#efe6f2);--mute:light-dark(#6b5e72,#b4a6bb);--line:light-dark(#ddd2c8,#3a2f42);--red:#c8322a;--ok:#2f7d4f;--warn:#b7791f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+header{padding:28px max(5vw,16px) 8px;max-width:1240px;margin:auto}
+h1{font:700 clamp(28px,5vw,40px)/1.1 "Noto Serif TC",serif;margin:0 0 8px;text-wrap:balance}
+.lead{color:var(--mute);margin:0;max-width:68ch}
+.status{font-size:14px;color:var(--mute);margin-top:10px}
+.status b{color:var(--ok)}
+main{max-width:1240px;margin:auto;padding:16px max(5vw,16px) 64px;display:grid;gap:22px}
+h2{font:700 22px/1.2 "Noto Serif TC",serif;margin:26px 0 0}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;display:block;cursor:zoom-in;background:#120e16;max-height:560px;object-fit:contain}
+.body{padding:14px 16px 16px;display:grid;gap:10px}
+.top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.id{font-weight:700;color:var(--red)}
+.name{font-weight:700;font-size:17px}
+.use{font-size:15px}
+.use span{color:var(--mute)}
+.desc{font-size:14px;color:var(--mute)}
+.pick{display:flex;gap:8px;flex-wrap:wrap}
+.pick button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px inherit;cursor:pointer}
+.pick button[aria-pressed=true][data-v=ok]{background:var(--ok);border-color:var(--ok);color:#fff}
+.pick button[aria-pressed=true][data-v=fix]{background:var(--warn);border-color:var(--warn);color:#fff}
+.pick button[aria-pressed=true][data-v=no]{background:var(--red);border-color:var(--red);color:#fff}
+textarea{width:100%;min-height:84px;border-radius:10px;border:1px solid var(--line);background:light-dark(#fff,#1d1723);color:var(--ink);font:16px/1.5 inherit;padding:10px 12px;resize:vertical}
+textarea:focus,button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.saved{font-size:13px;color:var(--mute);min-height:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;cursor:pointer}
+.kpi input{width:20px;height:20px;margin-top:3px;accent-color:var(--red)}
+details summary{cursor:pointer;color:var(--red);font-weight:700;min-height:44px;display:flex;align-items:center}.txt{white-space:pre-wrap;font-size:14px;line-height:1.7;max-height:60vh;overflow:auto;border-top:1px solid var(--line);padding-top:8px}
+#zoom{position:fixed;inset:0;background:rgba(10,6,14,.94);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
+#zoom img{max-width:96vw;max-height:94vh}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:hover{transform:translateY(-2px)}}
+.card.done{display:none}body.showall .card.done{display:block;opacity:.55}section.empty{display:none}body.showall section.empty{display:block}#todo{position:sticky;top:0;z-index:5;background:var(--bg,#f4ecdc);padding:10px 12px;border-bottom:1px solid var(--line);font:600 16px inherit;display:flex;gap:12px;align-items:center;flex-wrap:wrap}#todo button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font:500 14px inherit}
+</style>
+</head>
+<body>
+<header>
+<h1>大排檔前大更新＋過勞鬼市集＋名鬼插曲・試稿意見表</h1>
+<p class="lead">這裡只留下還沒審的；你審過的都已收起。每張圖寫明用途。點圖可放大。每張選「選用／要改／不用」，有意見直接寫在框裡，打完字會自動保存，統籌會直接讀取並交給美術組。</p>
+<div class="status" id="st">正在連接保存服務…</div>
+</header>
+<div id="todo"><span id="todoN">讀取中…</span></div>
+<main>
+<section><h2>美術待審</h2><div class="grid" id="g20"></div></section>
+</main>
+<div id="zoom"><img alt=""></div>
+<script>
+{
+const items=[
+{id:"r20_tehlah",g:20,name:"第 3 章商品圖示：Tehlah 紙紮電動轎（補畫）",use:"市集奢侈品街第 3 章新攤「Tehlah 紙紮電動轎」的商品圖示。之前缺這張圖，這個攤一直沒上架",desc:"造型以傳統轎子為主體：方形轎廂、小瓦簷加流蘇、兩側轎桿，底下加四個紙輪，前面一條橫燈條，帶一點電動車的玩笑感，不像任何真實品牌。紙紮竹篾質感，畫風和第 3 章其他商品一致。圖右下是跟第 3 章其他 8 樣商品並排的效果（最右一格）。"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const card=it=>`<article class="card" data-id="${it.id}">${it.noimg?"":`<img src="img/${it.id}.${it.ext||"jpg"}" alt="${esc(it.name)}" loading="lazy">`}<div class="body"><div class="top"><span class="id">${it.id.toUpperCase()}</span><span class="name">${esc(it.name)}</span></div><div class="use"><span>用途：</span>${esc(it.use)}</div><div class="desc">${esc(it.desc)}</div>${it.txt?`<details><summary>睇內容</summary><div class="txt">${esc(it.txt)}</div></details>`:""}<div class="pick">${[["ok","選用"],["fix","要改"],["no","不用"]].map(([v,t])=>`<button type="button" data-v="${v}" aria-pressed="false">${t}</button>`).join("")}</div><textarea data-k="${it.id}" placeholder="${it.noimg?"意見（例如：呢句唔好笑、觸發時機唔啱、改做…）":"意見（例如：顏色再暗一點、表情不夠誇張…）"}"></textarea><div class="saved" data-s="${it.id}"></div></div></article>`;
+document.getElementById("g20").innerHTML=items.filter(i=>i.g==20).map(card).join("");
+const st=document.getElementById("st");
+const state={};
+let db=null;const timers={};
+const mark=(k,t)=>{const e=document.querySelector(`[data-s="${k}"]`);if(e)e.textContent=t};
+async function save(k){
+  const d=state[k]||{};
+  try{localStorage.setItem("rv_"+k,JSON.stringify(d))}catch(e){}
+  if(!db){mark(k,"已暫存在此裝置（保存服務未連上）");return}
+  try{await db.doc("feedback/"+k).set({...d,name:(items.find(i=>i.id==k)||{name:"KPI 懲罰"}).name,t:Date.now()});mark(k,"已保存 ✓")}catch(e){mark(k,"保存失敗，請稍後再改一下重試")}
+}
+const queue=k=>{clearTimeout(timers[k]);mark(k,"保存中…");timers[k]=setTimeout(()=>save(k),600)};
+document.querySelectorAll(".card").forEach(c=>{
+  const k=c.dataset.id;state[k]={pick:"",note:""};
+  c.querySelectorAll(".pick button").forEach(b=>b.addEventListener("click",()=>{
+    c.querySelectorAll(".pick button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+    state[k].pick=b.textContent;queue(k)}));
+  c.querySelector("textarea").addEventListener("input",e=>{state[k].note=e.target.value;queue(k)});
+  c.querySelector("img")?.addEventListener("click",e=>{const z=document.getElementById("zoom");z.querySelector("img").src=e.target.src;z.style.display="flex"});
+});
+state.kpi={pick:"",note:""};
+document.querySelectorAll('#kpi input').forEach(r=>r.addEventListener("change",()=>{state.kpi.pick=r.value;queue("kpi")}));
+document.querySelector('#kpi textarea')?.addEventListener("input",e=>{state.kpi.note=e.target.value;queue("kpi")});
+document.getElementById("zoom").addEventListener("click",e=>e.currentTarget.style.display="none");
+document.addEventListener("keydown",e=>{if(e.key=="Escape")document.getElementById("zoom").style.display="none"});
+
+const DONE=new Set(["選用","不用"]);
+function refreshTodo(){
+  let n=0;
+  document.querySelectorAll(".card").forEach(c=>{const d=state[c.dataset.id]||{};const done=c.dataset.loaded=="1"&&DONE.has(d.pick0||"");c.classList.toggle("done",done);if(!done)n++});
+  document.querySelectorAll("main section").forEach(sec=>{const cs=sec.querySelectorAll(".card");if(cs.length)sec.classList.toggle("empty",[...cs].every(c=>c.classList.contains("done")))});
+  document.getElementById("todoN").textContent=n?`待審 ${n} 項（已通過或不用的不再顯示；選完下次打開就會消失）`:"全部審完 ✓";
+}
+
+function apply(k,d){
+  if(!d)return;state[k]={pick:d.pick||"",note:d.note||"",pick0:d.pick||""};{const _c=document.querySelector(`.card[data-id="${k}"]`);if(_c)_c.dataset.loaded="1"}
+  if(k=="kpi"){document.querySelectorAll('#kpi input').forEach(r=>r.checked=r.value==d.pick);{const _t=document.querySelector('#kpi textarea');if(_t)_t.value=d.note||"";}return}
+  const c=document.querySelector(`.card[data-id="${k}"]`);if(!c)return;
+  c.querySelectorAll(".pick button").forEach(b=>b.setAttribute("aria-pressed",b.textContent==d.pick?"true":"false"));
+  c.querySelector("textarea").value=d.note||"";
+}
+[...items.map(i=>i.id),"kpi"].forEach(k=>{try{apply(k,JSON.parse(localStorage.getItem("rv_"+k)||"null"))}catch(e){}});
+refreshTodo();
+const to=setTimeout(()=>{st.textContent="保存服務未連上：意見會暫存在這台裝置，請截圖或在對話裡告訴統籌。"},10000);
+(async()=>{
+  try{db=await claude.use("db")}catch(e){db=null}
+  clearTimeout(to);
+  if(!db){st.textContent="保存服務未連上：意見會暫存在這台裝置，請截圖或在對話裡告訴統籌。";return}
+  st.innerHTML="<b>已連上</b>：你寫的意見會自動保存，統籌可直接讀取。";
+  for(const k of [...items.map(i=>i.id),"kpi"]){
+    try{const s=await db.doc("feedback/"+k).get();const d=s&&(s.data?s.data():s);if(d&&(d.pick||d.note))apply(k,d)}catch(e){}
+  }
+  for(const b of ["zz_bulk_20261130"]){   // 老闆一次過「全部通過」嘅批量記錄
+    try{const s=await db.doc("feedback/"+b).get();const d=s&&(s.data?s.data():s);
+      if(d&&Array.isArray(d.ids))for(const k of d.ids){if(!(state[k]&&state[k].pick0))apply(k,{pick:d.pick,note:(state[k]&&state[k].note)||d.note})}}catch(e){}
+  }
+  refreshTodo();
+})();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+ "_note": "鍵＝類別.繁中原文 sha1 前 10 位；zh_hant＝繁中（遊戲現行中文模式）；yue＝粵語原文（同繁中一樣就留空）；refs＝出處（最多 6 處，n_refs＝總次數）；flags：internal_cmp＝程式內部比較用（可能唔使譯）、dict_key＝字典鍵、concat_fragment＝拼接碎片（要改成整句模板先好譯）、placeholder＝有佔位符、female_variant＝女主版整句。",
+ "items": [
+  {
+   "key": "image.5bf6a3ef86",
+   "cat": "image",
+   "zh_hant": "拿督",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "assets（cg_dato_plaque）",
+     "ctx": "字直接雕喺圖上（Gemini v3），換語言要重畫或改疊字"
+    }
+   ],
+   "flags": [
+    "baked_in_image"
+   ],
+   "zh_hans_draft": "拿督",
+   "chars": 2
+  }
+ ]
+}

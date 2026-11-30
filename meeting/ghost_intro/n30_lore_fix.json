@@ -1,0 +1,92 @@
+{
+ "v": 1,
+ "note": "民俗核查 r1 修正（統籌 11-30 決定）。程序組下一個補丁套用：逐檔找到該 key 的鬼資料物件，只覆蓋列出的 lore／trait。files 為 godot/data/ 下的相對路徑；同一 key 可能出現在多個檔（如 core.json 鏡像），全部都要改。另需在 core.json 等檔搜尋是否還有舊字串殘留（檸檬、大煙、甲信越、敲牆腳、六隻蜘蛛腳）。",
+ "fix": {
+  "nw_kapre": {
+   "files": [
+    "nat/newghost.json"
+   ],
+   "trait": "成日坐喺樹頂食大雪茄，叫佢落嚟要等佢食完。",
+   "lore": "菲律賓民間 Kapre：住在大樹上、渾身黑毛的高大巨怪，手上長年一支大雪茄（本作不畫任何品牌）。"
+  },
+  "n30_maenak": {
+   "files": [
+    "n30_data.json",
+    "core.json"
+   ],
+   "lore": "泰國最有名的鬼故事：Mae Nak 難產死後仍在家等丈夫 Mak，曾把手臂伸長去撿掉到屋下的青檸。"
+  },
+  "n30_gashadokuro": {
+   "files": [
+    "n30_data.json",
+    "core.json"
+   ],
+   "lore": "日本昭和年代（1960 年代）才流傳開的妖怪「がしゃどくろ」：由許多無人安葬的骸骨聚成的巨大骷髏。並非古籍記載。"
+  },
+  "n30_jenglot": {
+   "files": [
+    "n30_data.json",
+    "core.json"
+   ],
+   "lore": "印尼傳說（多見於爪哇、蘇門答臘）中長髮長指甲、最長約十二公分的小人形乾屍，據說要用血供養。"
+  },
+  "n30_jerangkung": {
+   "files": [
+    "n30_data.json",
+    "core.json"
+   ],
+   "lore": "馬來語 jerangkung 指人的骨架；馬來語辭典《Kamus Dewan》收有「hantu jerangkung」一詞，解作「死人的鬼」。民間把它想像成一副會走動的骷髏；1957 年的馬來電影《Hantu Jerangkung》令這個名字廣為人知。散骨、裝骨等情節是本作演繹。"
+  },
+  "n30_vetala": {
+   "files": [
+    "n30_data.json",
+    "core.json"
+   ],
+   "trait": "你一答啱，佢就飛返上樹，搬佢返村要搬好多轉。"
+  },
+  "pg_tuimo": {
+   "files": [
+    "core.json",
+    "nat/patrol_ghosts.json"
+   ],
+   "lore": "《幽明錄·新死鬼》：新死嘅鬼餓到皮包骨，舊鬼教佢去人哋屋企推磨扮靈驗，佢推咗成晚，主人家只當係老天幫手，一粒米都冇畀。（本作改寫）"
+  },
+  "nw_nurikabe": {
+   "files": [
+    "nat/newghost2.json"
+   ],
+   "trait": "企喺路中間唔郁；你要過，就要識用棍掃佢牆腳。",
+   "lore": "日本九州（筑前、豐前一帶）傳說：夜行時前面忽然出現一道看不見的牆，左右都繞不過；柳田國男〈妖怪名彙〉（1938，後收入《妖怪談義》）記載，用棍子掃一掃牆腳，牆就會消失（打上面就冇用）。"
+  },
+  "nw_kamaitachi": {
+   "files": [
+    "nat/newghost2.json"
+   ],
+   "lore": "日本岐阜縣飛驒一帶傳說：旋風中的鎌鼬三個一組，一個推倒人、一個割開皮肉、一個敷藥，所以傷口很深卻不痛也不流血。"
+  },
+  "nw_bonceng": {
+   "files": [
+    "nat/newghost2.json"
+   ],
+   "lore": "馬來語 bonceng 即坐電單車後座搭順風車。2011 年馬來西亞喜劇鬼片《Hantu Bonceng》令「夜晚電單車後座多咗一位」呢個講法街知巷聞；本作據此演繹。"
+  },
+  "nw_akaname": {
+   "files": [
+    "nat/newghost2.json"
+   ],
+   "trait": "越污糟越開心；全村最受歡迎嘅員工，因為佢肯洗沖涼房。"
+  },
+  "nw_niexiaoqian": {
+   "files": [
+    "nat/newghost2.json"
+   ],
+   "trait": "被人逼住做嘢做咗好多年，最大心願係有人幫手收骨遷葬。"
+  },
+  "nw_ushioni": {
+   "files": [
+    "nat/newghost2.json"
+   ],
+   "trait": "牛頭加一堆蜘蛛腳，行路好快，買褲好難。"
+  }
+ }
+}

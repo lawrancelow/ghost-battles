@@ -1,0 +1,6406 @@
+{
+ "_note": "鍵＝類別.繁中原文 sha1 前 10 位；zh_hant＝繁中（遊戲現行中文模式）；yue＝粵語原文（同繁中一樣就留空）；refs＝出處（最多 6 處，n_refs＝總次數）；flags：internal_cmp＝程式內部比較用（可能唔使譯）、dict_key＝字典鍵、concat_fragment＝拼接碎片（要改成整句模板先好譯）、placeholder＝有佔位符、female_variant＝女主版整句。",
+ "items": [
+  {
+   "key": "names_ghost.2dc0a0ad5c",
+   "cat": "names_ghost",
+   "zh_hant": "全體",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/abil.json:.TAGS.掃.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/codex.json:.TAGS.掃.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "全体",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.a87b6af9cf",
+   "cat": "names_ghost",
+   "zh_hant": "單體爆發",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/abil.json:.TAGS.刺.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/codex.json:.TAGS.刺.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "单体爆发",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.2f24462a5b",
+   "cat": "names_ghost",
+   "zh_hant": "削嚇氣",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 4,
+   "refs": [
+    {
+     "at": "data/abil.json:.TAGS.削.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/codex.json:.TAGS.削.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "game/rts/ab_hud.gd:191",
+     "ctx": "\"heal\": [\"回血\", \"回血\", \"#8affb0\"], \"sap\": [\"削嚇氣\", \"削嚇氣\", \"#9ad0ff\"], \"cc_immune\": [\"霸體\", \"霸體\", \"#d0b090\"],"
+    },
+    {
+     "at": "game/rts/ab_hud.gd:191",
+     "ctx": "\"heal\": [\"回血\", \"回血\", \"#8affb0\"], \"sap\": [\"削嚇氣\", \"削嚇氣\", \"#9ad0ff\"], \"cc_immune\": [\"霸體\", \"霸體\", \"#d0b090\"],"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "削吓气",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.4e2d202de9",
+   "cat": "names_ghost",
+   "zh_hant": "企定定",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/abil.json:.TAGS.定.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/codex.json:.TAGS.定.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "企定定",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.8cbdb34001",
+   "cat": "names_ghost",
+   "zh_hant": "收屍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/abil.json:.TAGS.收.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/codex.json:.TAGS.收.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "收尸",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.08d0177613",
+   "cat": "names_ghost",
+   "zh_hant": "一見生財",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 6,
+   "refs": [
+    {
+     "at": "data/abil.json:.ABIL.baiwu.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.SKILLS.baiwu.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.GHOSTS.baiwu.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.SKILLS.baiwu.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.baiwu.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/scare_squad.json:.SIG.baiwu[3]",
+     "ctx": "key=baiwu"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一见生财",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.510113e1f5",
+   "cat": "names_ghost",
+   "zh_hant": "天下太平",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 5,
+   "refs": [
+    {
+     "at": "data/abil.json:.ABIL.heiwu.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.SKILLS.heiwu.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.GHOSTS.heiwu.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.SKILLS.heiwu.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.heiwu.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "天下太平",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.41f9ecf905",
+   "cat": "names_ghost",
+   "zh_hant": "推磨轉轉轉",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/abil.json:.ABIL.pg_tuimo.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.SKILLS.pg_tuimo.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.SKILLS.pg_tuimo.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "推磨转转转",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.522ddab15e",
+   "cat": "names_ghost",
+   "zh_hant": "變羊回馬槍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/abil.json:.ABIL.pg_songding.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.SKILLS.pg_songding.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.SKILLS.pg_songding.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "变羊回马枪",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.deca409964",
+   "cat": "names_ghost",
+   "zh_hant": "死多一次",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/abil.json:.ABIL.pg_ji.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.SKILLS.pg_ji.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.SKILLS.pg_ji.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "死多一次",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.e354580f53",
+   "cat": "names_ghost",
+   "zh_hant": "我有講錯嗎",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/abil.json:.ABIL.pg_ex.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.SKILLS.pg_ex.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.SKILLS.pg_ex.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "我有讲错吗",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.21660ed7e3",
+   "cat": "names_ghost",
+   "zh_hant": "我講第二次",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/abil.json:.ABIL.pg_landlady.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.SKILLS.pg_landlady.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.SKILLS.pg_landlady.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "我讲第二次",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.06735f2e26",
+   "cat": "names_ghost",
+   "zh_hant": "過勞死打工仔",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.afu.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.afu.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "过劳死打工仔",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.64fc18a777",
+   "cat": "names_ghost",
+   "zh_hant": "媽媽燒來的紙紮人",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.xiaozhi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.xiaozhi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "妈妈烧来的纸扎人",
+   "chars": 8
+  },
+  {
+   "key": "names_ghost.51ad140ed3",
+   "cat": "names_ghost",
+   "zh_hant": "餓了五百年",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.eguiking.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.eguiking.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "饿了五百年",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.95b2029e58",
+   "cat": "names_ghost",
+   "zh_hant": "被主人遺棄的小鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.toyol.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.toyol.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "被主人遗弃的小鬼",
+   "chars": 8
+  },
+  {
+   "key": "names_ghost.5c866fcc99",
+   "cat": "names_ghost",
+   "zh_hant": "大清七品・跳了兩百年",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.laojiang.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.laojiang.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "大清七品・跳了两百年",
+   "chars": 9
+  },
+  {
+   "key": "names_ghost.44e7751c9a",
+   "cat": "names_ghost",
+   "zh_hant": "香蕉樹下的女人",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.pontianak.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.pontianak.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "香蕉树下的女人",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.6ff433ba9e",
+   "cat": "names_ghost",
+   "zh_hant": "只會跳的打工仔",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.pocong.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.pocong.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "只会跳的打工仔",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.99b4216a6e",
+   "cat": "names_ghost",
+   "zh_hant": "只有頭的接生婆",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.penanggal.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.penanggal.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "只有头的接生婆",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.c982074bed",
+   "cat": "names_ghost",
+   "zh_hant": "下班了的廚子",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.mengpo.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.mengpo.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "下班了的厨子",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.9275afe98c",
+   "cat": "names_ghost",
+   "zh_hant": "白無常",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 12,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.baiwu.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.ENEMY_T.baiwu[2]",
+     "ctx": "key=baiwu"
+    },
+    {
+     "at": "data/nat/codex.json:.LIST[9].name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.baiwu.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.ENEMY_T.baiwu[2]",
+     "ctx": "key=baiwu"
+    },
+    {
+     "at": "ui/story_stage.gd:21",
+     "ctx": "var on = a == spk or (spk == \"黑白無常\" and (a == \"白無常\" or a == \"黑無常\"))"
+    }
+   ],
+   "flags": [
+    "dict_key",
+    "internal_cmp"
+   ],
+   "zh_hans_draft": "白无常",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.07084912d5",
+   "cat": "names_ghost",
+   "zh_hant": "在天花板爬了二十年",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.tianhua.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.tianhua.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "在天花板爬了二十年",
+   "chars": 9
+  },
+  {
+   "key": "names_ghost.1cea5db99f",
+   "cat": "names_ghost",
+   "zh_hant": "黑無常",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 11,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.heiwu.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.ENEMY_T.heiwu[2]",
+     "ctx": "key=heiwu"
+    },
+    {
+     "at": "data/nat/codex.json:.LIST[11].name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.GHOSTS.heiwu.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.ENEMY_T.heiwu[2]",
+     "ctx": "key=heiwu"
+    },
+    {
+     "at": "ui/story_stage.gd:21",
+     "ctx": "var on = a == spk or (spk == \"黑白無常\" and (a == \"白無常\" or a == \"黑無常\"))"
+    }
+   ],
+   "flags": [
+    "dict_key",
+    "internal_cmp"
+   ],
+   "zh_hans_draft": "黑无常",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.e913d181b5",
+   "cat": "names_ghost",
+   "zh_hant": "一身補丁",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_qionggui.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_qionggui.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一身补丁",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.565090d670",
+   "cat": "names_ghost",
+   "zh_hant": "自己是鬼都驚鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_danxiao.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_danxiao.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "自己是鬼都惊鬼",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.7516c159cd",
+   "cat": "names_ghost",
+   "zh_hant": "永遠在跌倒",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_maoshi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_maoshi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "永远在跌倒",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.cc7ee5071d",
+   "cat": "names_ghost",
+   "zh_hant": "咳不停",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_yangui.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_yangui.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "game/battle/bt_n30daily.gd:722",
+     "ctx": "[\"yangui\", \"n30_yangui_cough\", \"咳不停\", 2.4, \"彎腰咳咳咳，咳到整個人抖。\", fr_yangui_cough, null, fx_yangui_cough, null],"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "咳不停",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.07a14de9a1",
+   "cat": "names_ghost",
+   "zh_hant": "臉紅紅",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_jiugui.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_jiugui.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "脸红红",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.d39be30d36",
+   "cat": "names_ghost",
+   "zh_hant": "輸到只剩短褲",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_dugui.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_dugui.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "输到只剩短裤",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.e48d720b17",
+   "cat": "names_ghost",
+   "zh_hant": "一毛不拔",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 4,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_guhangui.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_guhangui.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/skills2.json:.SUB.n30_guhangui.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/street.json:.TURF.ULT.n30_guhangui",
+     "ctx": "key=n30_guhangui"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一毛不拔",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.7d1760c746",
+   "cat": "names_ghost",
+   "zh_hant": "拿欠單上門追數",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_taozhai.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_taozhai.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "拿欠单上门追数",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.e0479404d3",
+   "cat": "names_ghost",
+   "zh_hant": "長舌垂到胸口",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_diaosi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_diaosi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "长舌垂到胸口",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.d2c87317d4",
+   "cat": "names_ghost",
+   "zh_hant": "手捧自己的頭",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_wutou.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_wutou.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "手捧自己的头",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.2901f417d5",
+   "cat": "names_ghost",
+   "zh_hant": "冥婚的紅衣新娘",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_guixinniang.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_guixinniang.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "冥婚的红衣新娘",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.f8b87e9b57",
+   "cat": "names_ghost",
+   "zh_hant": "白骨化成的妖婦",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_baigujing.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_baigujing.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "白骨化成的妖妇",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.a5f58fe93b",
+   "cat": "names_ghost",
+   "zh_hant": "獨腳山精",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_shanxiao.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_shanxiao.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "独脚山精",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.a4095752ab",
+   "cat": "names_ghost",
+   "zh_hant": "青面獠牙",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 4,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_yecha.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_yecha.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/scare_squad.json:.SIG.n30_yecha[3]",
+     "ctx": "key=n30_yecha"
+    },
+    {
+     "at": "data/nat/skills2.json:.PERK.n30_yecha[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "青面獠牙",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.07af7fd2b1",
+   "cat": "names_ghost",
+   "zh_hant": "所到之處大旱",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_hanba.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_hanba.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "所到之处大旱",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.25efa4e920",
+   "cat": "names_ghost",
+   "zh_hant": "蟋蟀形的使魔",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_pelesit.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_pelesit.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "蟋蟀形的使魔",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.9eef460f69",
+   "cat": "names_ghost",
+   "zh_hant": "養在瓶子裡的鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_polong.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_polong.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "养在瓶子里的鬼",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.6f98ed14a0",
+   "cat": "names_ghost",
+   "zh_hant": "長髮長指甲的小乾屍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_jenglot.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_jenglot.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "长发长指甲的小干尸",
+   "chars": 9
+  },
+  {
+   "key": "names_ghost.760478dcbd",
+   "cat": "names_ghost",
+   "zh_hant": "高得像竹竿",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_hantugalah.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_hantugalah.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "高得像竹竿",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.a859317b30",
+   "cat": "names_ghost",
+   "zh_hant": "骷髏鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_jerangkung.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_jerangkung.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骷髅鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.3e2ae163b4",
+   "cat": "names_ghost",
+   "zh_hant": "隱身森林的精靈族",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_bunian.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_bunian.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "隐身森林的精灵族",
+   "chars": 8
+  },
+  {
+   "key": "names_ghost.bde8845ee0",
+   "cat": "names_ghost",
+   "zh_hant": "主人的大黑影",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_hanturaya.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_hanturaya.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "主人的大黑影",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.00659f3cf4",
+   "cat": "names_ghost",
+   "zh_hant": "滿身毛的大猩猩鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_genderuwo.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_genderuwo.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "满身毛的大猩猩鬼",
+   "chars": 8
+  },
+  {
+   "key": "names_ghost.1e13c366f9",
+   "cat": "names_ghost",
+   "zh_hant": "坐在胸口的鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_phiam.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_phiam.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "坐在胸口的鬼",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.5b7efb17d8",
+   "cat": "names_ghost",
+   "zh_hant": "雙腳是反的",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_churel.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_churel.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "双脚是反的",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.d2fecbba78",
+   "cat": "names_ghost",
+   "zh_hant": "馬頭長腿怪",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_tikbalang.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_tikbalang.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "马头长腿怪",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.e39e1aa9b2",
+   "cat": "names_ghost",
+   "zh_hant": "泰國的鬼妻",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_maenak.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_maenak.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "泰国的鬼妻",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.107e1cabe2",
+   "cat": "names_ghost",
+   "zh_hant": "菲律賓的變形食屍鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_aswang.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_aswang.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "菲律宾的变形食尸鬼",
+   "chars": 9
+  },
+  {
+   "key": "names_ghost.11f4767aa3",
+   "cat": "names_ghost",
+   "zh_hant": "倒掛的屍鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_vetala.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_vetala.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "倒挂的尸鬼",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.255ac10fcc",
+   "cat": "names_ghost",
+   "zh_hant": "愛爾蘭的報喪女妖",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_banshee.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_banshee.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "爱尔兰的报丧女妖",
+   "chars": 8
+  },
+  {
+   "key": "names_ghost.1abe521c2d",
+   "cat": "names_ghost",
+   "zh_hant": "一隻眼一隻腳的舊雨傘",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_kasaobake.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_kasaobake.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一只眼一只脚的旧雨伞",
+   "chars": 10
+  },
+  {
+   "key": "names_ghost.62c0d23bfc",
+   "cat": "names_ghost",
+   "zh_hant": "破燈籠張開大嘴",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_chochin.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_chochin.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "破灯笼张开大嘴",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.e6192a9306",
+   "cat": "names_ghost",
+   "zh_hant": "頭頂盤子",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_kappa.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_kappa.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "头顶盘子",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.c700af9a8a",
+   "cat": "names_ghost",
+   "zh_hant": "臉上什麼都沒有",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_nopperabo.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_nopperabo.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "脸上什么都没有",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.0702247655",
+   "cat": "names_ghost",
+   "zh_hant": "脖子可以伸很長",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_rokurokubi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_rokurokubi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "脖子可以伸很长",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.1489a87ed9",
+   "cat": "names_ghost",
+   "zh_hant": "戴口罩的女人",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_kuchisake.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_kuchisake.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "戴口罩的女人",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.14bb174d27",
+   "cat": "names_ghost",
+   "zh_hant": "吐出冰霜的白衣女",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_yukionna.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_yukionna.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "吐出冰霜的白衣女",
+   "chars": 8
+  },
+  {
+   "key": "names_ghost.b9bdbf2782",
+   "cat": "names_ghost",
+   "zh_hant": "嫉妒化成的鬼女",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_hannya.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_hannya.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "嫉妒化成的鬼女",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.36b5cc9f57",
+   "cat": "names_ghost",
+   "zh_hant": "巨大骷髏",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_gashadokuro.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_gashadokuro.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "巨大骷髅",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.b7d28b4273",
+   "cat": "names_ghost",
+   "zh_hant": "踩到香蕉皮",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_zipai.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_zipai.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "踩到香蕉皮",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.14ae09d718",
+   "cat": "names_ghost",
+   "zh_hant": "笑到停不下來",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_xiaosi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_xiaosi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "笑到停不下来",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.3e70b47542",
+   "cat": "names_ghost",
+   "zh_hant": "喉嚨卡著湯圓",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_yesi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_yesi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "喉咙卡著汤圆",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.bae3f2cb63",
+   "cat": "names_ghost",
+   "zh_hant": "臉發青",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_shidu.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_shidu.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "脸发青",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.3d909a4146",
+   "cat": "names_ghost",
+   "zh_hant": "網吧通宵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_daji.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_daji.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "网吧通宵",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.ec01c6af21",
+   "cat": "names_ghost",
+   "zh_hant": "頭髮全豎起",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_xiasi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_xiasi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "头发全竖起",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.7be9c7d5f2",
+   "cat": "names_ghost",
+   "zh_hant": "安全帽裂開",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_chehuo.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_chehuo.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "安全帽裂开",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.a88fb01609",
+   "cat": "names_ghost",
+   "zh_hant": "頭頂一個大包",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_yezi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_yezi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "头顶一个大包",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.90c9d73f8d",
+   "cat": "names_ghost",
+   "zh_hant": "滿臉刺孔",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_liulian.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_liulian.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "满脸刺孔",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.418b4a8af1",
+   "cat": "names_ghost",
+   "zh_hant": "曬到通紅",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_zhongshu.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_zhongshu.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/skills2.json:.PERK.n30_zhongshu[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "晒到通红",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.609266dfcf",
+   "cat": "names_ghost",
+   "zh_hant": "吃自助餐撐爆",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_chengsi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_chengsi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "吃自助餐撑爆",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.b3d561ca81",
+   "cat": "names_ghost",
+   "zh_hant": "一條蛇還咬著他",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_shedu.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_shedu.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一条蛇还咬著他",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.831328ad4f",
+   "cat": "names_ghost",
+   "zh_hant": "觸電爆炸頭",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_diansi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_diansi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "触电爆炸头",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.c10e3159c5",
+   "cat": "names_ghost",
+   "zh_hant": "全身結冰",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_dongsi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_dongsi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "全身结冰",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.a7ba748681",
+   "cat": "names_ghost",
+   "zh_hant": "全身焦黑冒煙",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_leipi.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_leipi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "全身焦黑冒烟",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.7e7394390e",
+   "cat": "names_ghost",
+   "zh_hant": "扁得像一張紙",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.n30_xiangcai.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/n30_data.json:.GHOSTS.n30_xiangcai.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "扁得像一张纸",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.197e107149",
+   "cat": "names_ghost",
+   "zh_hant": "幫人推磨推到死第二次",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.pg_tuimo.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.GHOSTS.pg_tuimo.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "帮人推磨推到死第二次",
+   "chars": 10
+  },
+  {
+   "key": "names_ghost.0a89e8164a",
+   "cat": "names_ghost",
+   "zh_hant": "鬼死咗之後嘅鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.pg_ji.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.GHOSTS.pg_ji.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "鬼死咗之后嘅鬼",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.04852d52f7",
+   "cat": "names_ghost",
+   "zh_hant": "拍拖七年，佢只係回「哦」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.pg_ex.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.GHOSTS.pg_ex.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "拍拖七年，佢只系回「哦」",
+   "chars": 9
+  },
+  {
+   "key": "names_ghost.fe015dfde3",
+   "cat": "names_ghost",
+   "zh_hant": "一間屋劏十間房",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/core.json:.GHOSTS.pg_landlady.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/patrol_ghosts.json:.GHOSTS.pg_landlady.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一间屋㓥十间房",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.c0e38dfb30",
+   "cat": "names_ghost",
+   "zh_hant": "遊魂",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 11,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER.youhun.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.ENEMY_T.youhun[2]",
+     "ctx": "key=youhun"
+    },
+    {
+     "at": "data/nat/counter.json:.names.youhun",
+     "ctx": "key=youhun"
+    },
+    {
+     "at": "data/nat/data.json:.FODDER.youhun.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.ENEMY_T.youhun[2]",
+     "ctx": "key=youhun"
+    },
+    {
+     "at": "game/militia/ml_data.gd:437",
+     "ctx": "[\"遊魂\", \"惡鬼收咗我三百年保護費，今日我買件嘢，自己保護自己！\", \"惡鬼收了我三百年保護費，今天我買件傢伙，自己保護自己！\"],"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "游魂",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.d862228b0b",
+   "cat": "names_ghost",
+   "zh_hant": "紙人偶",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 6,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER.zhiren.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.ENEMY_T.zhiren[2]",
+     "ctx": "key=zhiren"
+    },
+    {
+     "at": "data/nat/counter.json:.names.zhiren",
+     "ctx": "key=zhiren"
+    },
+    {
+     "at": "data/nat/data.json:.FODDER.zhiren.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.ENEMY_T.zhiren[2]",
+     "ctx": "key=zhiren"
+    },
+    {
+     "at": "native/standup.gd:7",
+     "ctx": "const NAMES := {\"egui\": \"餓鬼\", \"youhun\": \"遊魂阿強\", \"zombie\": \"殭屍兵\", \"shuigui\": \"水鬼\", \"zhiren\": \"紙人偶\", \"xiaozhi\": \"小紙\", \"n30_xiaosi\": \"笑死鬼\"}"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸人偶",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.cd65534fa9",
+   "cat": "names_ghost",
+   "zh_hant": "餓鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 11,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER.egui.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.ENEMY_T.egui[2]",
+     "ctx": "key=egui"
+    },
+    {
+     "at": "data/nat/counter.json:.names.egui",
+     "ctx": "key=egui"
+    },
+    {
+     "at": "data/nat/data.json:.FODDER.egui.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.ENEMY_T.egui[2]",
+     "ctx": "key=egui"
+    },
+    {
+     "at": "data/nat/tower_data.json:.GH[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [
+    "dict_key"
+   ],
+   "zh_hans_draft": "饿鬼",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.5e42cb8861",
+   "cat": "names_ghost",
+   "zh_hant": "小鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 6,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER.xiaogui.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.ENEMY_T.xiaogui[2]",
+     "ctx": "key=xiaogui"
+    },
+    {
+     "at": "data/nat/counter.json:.names.xiaogui",
+     "ctx": "key=xiaogui"
+    },
+    {
+     "at": "data/nat/data.json:.FODDER.xiaogui.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.ENEMY_T.xiaogui[2]",
+     "ctx": "key=xiaogui"
+    },
+    {
+     "at": "native/station.gd:10",
+     "ctx": "const RNAME := {\"youhun\": \"遊魂\", \"egui\": \"餓鬼\", \"xiaogui\": \"小鬼\", \"zombie\": \"殭屍\", \"zhiren\": \"紙人\", \"shuigui\": \"水鬼\", \"niutou\": \"牛頭\", \"mamian\": \"馬面\", \"bryan\": \"Bryan\""
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "小鬼",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.17f7bd25dd",
+   "cat": "names_ghost",
+   "zh_hant": "殭屍兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 6,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER.zombie.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.ENEMY_T.zombie[2]",
+     "ctx": "key=zombie"
+    },
+    {
+     "at": "data/nat/counter.json:.names.zombie",
+     "ctx": "key=zombie"
+    },
+    {
+     "at": "data/nat/data.json:.FODDER.zombie.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.ENEMY_T.zombie[2]",
+     "ctx": "key=zombie"
+    },
+    {
+     "at": "native/standup.gd:7",
+     "ctx": "const NAMES := {\"egui\": \"餓鬼\", \"youhun\": \"遊魂阿強\", \"zombie\": \"殭屍兵\", \"shuigui\": \"水鬼\", \"zhiren\": \"紙人偶\", \"xiaozhi\": \"小紙\", \"n30_xiaosi\": \"笑死鬼\"}"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "僵尸兵",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.ce9aa18fbc",
+   "cat": "names_ghost",
+   "zh_hant": "水鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 7,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER.shuigui.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/core.json:.ENEMY_T.shuigui[2]",
+     "ctx": "key=shuigui"
+    },
+    {
+     "at": "data/nat/counter.json:.names.shuigui",
+     "ctx": "key=shuigui"
+    },
+    {
+     "at": "data/nat/data.json:.FODDER.shuigui.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/data.json:.ENEMY_T.shuigui[2]",
+     "ctx": "key=shuigui"
+    },
+    {
+     "at": "native/standup.gd:7",
+     "ctx": "const NAMES := {\"egui\": \"餓鬼\", \"youhun\": \"遊魂阿強\", \"zombie\": \"殭屍兵\", \"shuigui\": \"水鬼\", \"zhiren\": \"紙人偶\", \"xiaozhi\": \"小紙\", \"n30_xiaosi\": \"笑死鬼\"}"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "水鬼",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.7646d9921a",
+   "cat": "names_ghost",
+   "zh_hant": "迷路型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.youhun[0].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "迷路型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.b001589e03",
+   "cat": "names_ghost",
+   "zh_hant": "推銷型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.youhun[1].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "推销型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.1b16185e82",
+   "cat": "names_ghost",
+   "zh_hant": "懷舊型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.youhun[2].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "怀旧型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.47b89d5f49",
+   "cat": "names_ghost",
+   "zh_hant": "隨緣型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.youhun[3].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "随缘型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.31ce81c632",
+   "cat": "names_ghost",
+   "zh_hant": "有禮型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.zhiren[0].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "有礼型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.cbd1d4c98d",
+   "cat": "names_ghost",
+   "zh_hant": "易碎型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.zhiren[1].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "易碎型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.1053ca867a",
+   "cat": "names_ghost",
+   "zh_hant": "愛靚型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.zhiren[2].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "爱靓型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.345a5fd694",
+   "cat": "names_ghost",
+   "zh_hant": "冷面型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.zhiren[3].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "冷面型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.8c07af6c33",
+   "cat": "names_ghost",
+   "zh_hant": "大食型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.egui[0].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "大食型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.dc0f98b987",
+   "cat": "names_ghost",
+   "zh_hant": "食評型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.egui[1].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "食评型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.d2b72281c7",
+   "cat": "names_ghost",
+   "zh_hant": "害羞型",
+   "yue": "怕醜型",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.egui[2].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "害羞型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.4a7528ee2f",
+   "cat": "names_ghost",
+   "zh_hant": "精算型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.egui[3].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "精算型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.65eb5446cd",
+   "cat": "names_ghost",
+   "zh_hant": "搗蛋型",
+   "yue": "搞蛋型",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.xiaogui[0].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "捣蛋型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.38698846c1",
+   "cat": "names_ghost",
+   "zh_hant": "老成型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.xiaogui[1].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "老成型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.efa0ad697b",
+   "cat": "names_ghost",
+   "zh_hant": "收藏型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.xiaogui[2].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "收藏型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.09d242b23a",
+   "cat": "names_ghost",
+   "zh_hant": "黏人型",
+   "yue": "黐身型",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.xiaogui[3].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "黏人型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.8aaa0485a9",
+   "cat": "names_ghost",
+   "zh_hant": "操練型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.zombie[0].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "操练型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.da09cdde9c",
+   "cat": "names_ghost",
+   "zh_hant": "睡不飽型",
+   "yue": "瞓唔夠型",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.zombie[1].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "睡不饱型",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.e0d5b5c29a",
+   "cat": "names_ghost",
+   "zh_hant": "固執型",
+   "yue": "硬頸型",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.zombie[2].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "固执型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.ec5bf481f6",
+   "cat": "names_ghost",
+   "zh_hant": "跳舞型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.zombie[3].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "跳舞型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.d172409cfd",
+   "cat": "names_ghost",
+   "zh_hant": "運動型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.shuigui[0].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "运动型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.815f3f5e67",
+   "cat": "names_ghost",
+   "zh_hant": "憂鬱型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.shuigui[1].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "忧郁型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.1efe12331f",
+   "cat": "names_ghost",
+   "zh_hant": "釣魚型",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.shuigui[2].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "钓鱼型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.d842b2fd3e",
+   "cat": "names_ghost",
+   "zh_hant": "潔癖型",
+   "yue": "愛乾淨型",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/core.json:.FODDER_PERS.shuigui[3].tag",
+     "ctx": "key=tag"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "洁癖型",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.3152016f69",
+   "cat": "names_ghost",
+   "zh_hant": "無底大碗",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/equip.json:.ITEMS.ex_bm_taotie.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_king.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "无底大碗",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.c91649ce3c",
+   "cat": "names_ghost",
+   "zh_hant": "餓死鬼小兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 5,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_egs_bing[2]",
+     "ctx": "key=lg_egs_bing"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_boss2.act.fx[2].name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_king.pas[0].fx[0].name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_king.pas[2].fx[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "饿死鬼小兵",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.fc0bc64159",
+   "cat": "names_ghost",
+   "zh_hant": "排咗三十年隊",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_bing.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "排咗三十年队",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.ed1d3026bc",
+   "cat": "names_ghost",
+   "zh_hant": "吐焰餓鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_egs_shoot[2]",
+     "ctx": "key=lg_egs_shoot"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "吐焰饿鬼",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.a9f8508cd7",
+   "cat": "names_ghost",
+   "zh_hant": "一開口就噴火",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_shoot.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一开口就喷火",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.80a166839d",
+   "cat": "names_ghost",
+   "zh_hant": "大肚飯桶鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_egs_tank[2]",
+     "ctx": "key=lg_egs_tank"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "大肚饭桶鬼",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.9f90bf0d7b",
+   "cat": "names_ghost",
+   "zh_hant": "個肚就係飯鑊",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_tank.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "个肚就系饭镬",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.ab4b1fcd23",
+   "cat": "names_ghost",
+   "zh_hant": "搶食鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_egs_elite[2]",
+     "ctx": "key=lg_egs_elite"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "抢食鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.1339865ac6",
+   "cat": "names_ghost",
+   "zh_hant": "包子未出籠已經冇咗",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_elite.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "包子未出笼已经冇咗",
+   "chars": 9
+  },
+  {
+   "key": "names_ghost.8287a585bb",
+   "cat": "names_ghost",
+   "zh_hant": "餓殍將軍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_egs_boss[2]",
+     "ctx": "key=lg_egs_boss"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "饿殍将军",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.da8723b3ad",
+   "cat": "names_ghost",
+   "zh_hant": "倒轉飯鍋當頭盔",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_boss.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "倒转饭锅当头盔",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.57bda0e01a",
+   "cat": "names_ghost",
+   "zh_hant": "飯堂管事鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_egs_boss2[2]",
+     "ctx": "key=lg_egs_boss2"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "饭堂管事鬼",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.7d463a6bb2",
+   "cat": "names_ghost",
+   "zh_hant": "一串空飯票",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_boss2.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一串空饭票",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.5f95932d42",
+   "cat": "names_ghost",
+   "zh_hant": "饑荒鬼王",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_egs_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_egs_king[2]",
+     "ctx": "key=lg_egs_king"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "饥荒鬼王",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.12d01ac48c",
+   "cat": "names_ghost",
+   "zh_hant": "水鬼小兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_sgj_bing[2]",
+     "ctx": "key=lg_sgj_bing"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "水鬼小兵",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.7853486377",
+   "cat": "names_ghost",
+   "zh_hant": "搵緊替身",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_bing.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "揾紧替身",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.e51d1f788d",
+   "cat": "names_ghost",
+   "zh_hant": "噴水鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_sgj_shoot[2]",
+     "ctx": "key=lg_sgj_shoot"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "喷水鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.e24832b251",
+   "cat": "names_ghost",
+   "zh_hant": "鼓埋腮就噴",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_shoot.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "鼓埋腮就喷",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.6975eb5ab1",
+   "cat": "names_ghost",
+   "zh_hant": "浮木盾鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_sgj_tank[2]",
+     "ctx": "key=lg_sgj_tank"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "浮木盾鬼",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.efbdc0a98b",
+   "cat": "names_ghost",
+   "zh_hant": "背住一塊爛門板",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_tank.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "背住一块烂门板",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.00235b00a3",
+   "cat": "names_ghost",
+   "zh_hant": "拖腳鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_sgj_elite[2]",
+     "ctx": "key=lg_sgj_elite"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "拖脚鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.e38a78203b",
+   "cat": "names_ghost",
+   "zh_hant": "地下嗰灘水",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_elite.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "地下𠮶滩水",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.890c3dbef7",
+   "cat": "names_ghost",
+   "zh_hant": "水鬼統領",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_sgj_boss[2]",
+     "ctx": "key=lg_sgj_boss"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "水鬼统领",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.53dc759377",
+   "cat": "names_ghost",
+   "zh_hant": "生鏽鐵錨話事",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_boss.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "生锈铁锚话事",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.dda05a5cf0",
+   "cat": "names_ghost",
+   "zh_hant": "水閘鬼婆",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_sgj_boss2[2]",
+     "ctx": "key=lg_sgj_boss2"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "水闸鬼婆",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.8f0c410e17",
+   "cat": "names_ghost",
+   "zh_hant": "一開閘就淹",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_boss2.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一开闸就淹",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.5ec8f3f20c",
+   "cat": "names_ghost",
+   "zh_hant": "黑潭水鬼王",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_sgj_king[2]",
+     "ctx": "key=lg_sgj_king"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "黑潭水鬼王",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.7d14359625",
+   "cat": "names_ghost",
+   "zh_hant": "下身係個漩渦",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_sgj_king.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "下身系个漩涡",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.858c345995",
+   "cat": "names_ghost",
+   "zh_hant": "紙紮兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 4,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_zzj_bing[2]",
+     "ctx": "key=lg_zzj_bing"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_boss2.pas[0].fx[0].name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_king.pas[0].fx[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸扎兵",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.1d159a1d26",
+   "cat": "names_ghost",
+   "zh_hant": "竹篾骨、銀紙刀",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_bing.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "竹篾骨、银纸刀",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.2b3549aca5",
+   "cat": "names_ghost",
+   "zh_hant": "紙紮弓手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_zzj_shoot[2]",
+     "ctx": "key=lg_zzj_shoot"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸扎弓手",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.b0948d7cc0",
+   "cat": "names_ghost",
+   "zh_hant": "紅紙箭尾",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_shoot.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "红纸箭尾",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.d84d21413d",
+   "cat": "names_ghost",
+   "zh_hant": "紙紮大力士",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_zzj_tank[2]",
+     "ctx": "key=lg_zzj_tank"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸扎大力士",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.fefb382826",
+   "cat": "names_ghost",
+   "zh_hant": "虎頭紙盾",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_tank.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "虎头纸盾",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.0f8cf971c9",
+   "cat": "names_ghost",
+   "zh_hant": "紙紮馬騎兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_zzj_elite[2]",
+     "ctx": "key=lg_zzj_elite"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸扎马骑兵",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.9b0adeca0c",
+   "cat": "names_ghost",
+   "zh_hant": "紅纓紙槍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_elite.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "红缨纸枪",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.30f47f7613",
+   "cat": "names_ghost",
+   "zh_hant": "紙紮將軍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_zzj_boss[2]",
+     "ctx": "key=lg_zzj_boss"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸扎将军",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.5cf554911a",
+   "cat": "names_ghost",
+   "zh_hant": "一身紙甲一把紙關刀",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_boss.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一身纸甲一把纸关刀",
+   "chars": 9
+  },
+  {
+   "key": "names_ghost.4f7e64da4d",
+   "cat": "names_ghost",
+   "zh_hant": "紙紮轎夫頭",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_zzj_boss2[2]",
+     "ctx": "key=lg_zzj_boss2"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸扎轿夫头",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.87fac89a34",
+   "cat": "names_ghost",
+   "zh_hant": "扛住半頂紙轎",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_boss2.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "扛住半顶纸轿",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.0aae9ee239",
+   "cat": "names_ghost",
+   "zh_hant": "紙紮大官",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_zzj_king[2]",
+     "ctx": "key=lg_zzj_king"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸扎大官",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.9c4380f53d",
+   "cat": "names_ghost",
+   "zh_hant": "全身金銀箔",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_zzj_king.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "全身金银箔",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.45a9455aac",
+   "cat": "names_ghost",
+   "zh_hant": "普通衙役殭屍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 4,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_yayi.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_jsj_yayi[2]",
+     "ctx": "key=lg_jsj_yayi"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_jsj_jiangchen.pas[0].fx[0].name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_jsj_jiangchen.pas[1].fx[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "普通衙役僵尸",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.9091b138e7",
+   "cat": "names_ghost",
+   "zh_hant": "涼帽紅纓跳出巡",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_yayi.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "凉帽红缨跳出巡",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.9adf5785e9",
+   "cat": "names_ghost",
+   "zh_hant": "官員殭屍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_guan.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_jsj_guan[2]",
+     "ctx": "key=lg_jsj_guan"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "官员僵尸",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.49def7ff3d",
+   "cat": "names_ghost",
+   "zh_hant": "帶隊升堂",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_guan.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "带队升堂",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.98f1f319d7",
+   "cat": "names_ghost",
+   "zh_hant": "王爺殭屍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_wangye.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_jsj_wangye[2]",
+     "ctx": "key=lg_jsj_wangye"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "王爷僵尸",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.776d1d7a13",
+   "cat": "names_ghost",
+   "zh_hant": "一跳地都震",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_wangye.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一跳地都震",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.af11d6c892",
+   "cat": "names_ghost",
+   "zh_hant": "無頭王爺殭屍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_wutou.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_jsj_wutou[2]",
+     "ctx": "key=lg_jsj_wutou"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "无头王爷僵尸",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.d4924c9f25",
+   "cat": "names_ghost",
+   "zh_hant": "冇頭唔怕嚇",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_wutou.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "冇头唔怕吓",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.3c0c1dd122",
+   "cat": "names_ghost",
+   "zh_hant": "將臣殭屍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_jiangchen.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_jsj_jiangchen[2]",
+     "ctx": "key=lg_jsj_jiangchen"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "将臣僵尸",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.59adac71e2",
+   "cat": "names_ghost",
+   "zh_hant": "殭屍之祖",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_jsj_jiangchen.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "僵尸之祖",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.6039e48c7a",
+   "cat": "names_ghost",
+   "zh_hant": "古惑鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 4,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_dpl_bing[2]",
+     "ctx": "key=lg_dpl_bing"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_boss.pas[0].fx[0].name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_king.pas[0].fx[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "古惑鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.850f37053d",
+   "cat": "names_ghost",
+   "zh_hant": "花恤衫拖鞋揸棍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_bing.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "花恤衫拖鞋揸棍",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.bef74f6b9b",
+   "cat": "names_ghost",
+   "zh_hant": "擲樽鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_dpl_shoot[2]",
+     "ctx": "key=lg_dpl_shoot"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "掷樽鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.bfd69be8b3",
+   "cat": "names_ghost",
+   "zh_hant": "玻璃樽隨手掟",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_shoot.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "玻璃樽随手掟",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.829596f106",
+   "cat": "names_ghost",
+   "zh_hant": "大隻佬鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_dpl_tank[2]",
+     "ctx": "key=lg_dpl_tank"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_king.pas[1].fx[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "大只佬鬼",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.7f17862cf1",
+   "cat": "names_ghost",
+   "zh_hant": "背心紋龍虎",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_tank.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "背心纹龙虎",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.a1606b4293",
+   "cat": "names_ghost",
+   "zh_hant": "收數鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_dpl_elite[2]",
+     "ctx": "key=lg_dpl_elite"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "收数鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.30cb1096be",
+   "cat": "names_ghost",
+   "zh_hant": "賬簿算盤一齊嚟",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_elite.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "账簿算盘一齐嚟",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.6b70402d91",
+   "cat": "names_ghost",
+   "zh_hant": "大佬鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_dpl_boss[2]",
+     "ctx": "key=lg_dpl_boss"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "大佬鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.16c9311696",
+   "cat": "names_ghost",
+   "zh_hant": "金鏈墨鏡揸鐵通",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_boss.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "金链墨镜揸铁通",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.100c7aea71",
+   "cat": "names_ghost",
+   "zh_hant": "睇場鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_dpl_boss2[2]",
+     "ctx": "key=lg_dpl_boss2"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "睇场鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.80b3660afa",
+   "cat": "names_ghost",
+   "zh_hant": "對講機唔離手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_boss2.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "对讲机唔离手",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.cc2d115afe",
+   "cat": "names_ghost",
+   "zh_hant": "龍頭鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_dpl_king[2]",
+     "ctx": "key=lg_dpl_king"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "龙头鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.9c4f50ecca",
+   "cat": "names_ghost",
+   "zh_hant": "玉扳指一轉",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_dpl_king.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "玉扳指一转",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.0c1a5da786",
+   "cat": "names_ghost",
+   "zh_hant": "骷髏步卒",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_klj_bing[2]",
+     "ctx": "key=lg_klj_bing"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_klj_king.pas[0].fx[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骷髅步卒",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.976313e83f",
+   "cat": "names_ghost",
+   "zh_hant": "生鏽兜鍪持戈",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_bing.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "生锈兜鍪持戈",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.ca8cf0559b",
+   "cat": "names_ghost",
+   "zh_hant": "骷髏弩手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_klj_shoot[2]",
+     "ctx": "key=lg_klj_shoot"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骷髅弩手",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.615e8e2c8c",
+   "cat": "names_ghost",
+   "zh_hant": "秦弩上弦",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_shoot.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "秦弩上弦",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.05a988c8c0",
+   "cat": "names_ghost",
+   "zh_hant": "骷髏藤牌兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_klj_tank[2]",
+     "ctx": "key=lg_klj_tank"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骷髅藤牌兵",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.bf10188333",
+   "cat": "names_ghost",
+   "zh_hant": "藤牌短刀",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_tank.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "藤牌短刀",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.fa84a5bf24",
+   "cat": "names_ghost",
+   "zh_hant": "骷髏陌刀手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_klj_elite[2]",
+     "ctx": "key=lg_klj_elite"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骷髅陌刀手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.c3632e4e0f",
+   "cat": "names_ghost",
+   "zh_hant": "唐代長刀橫劈",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_elite.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "唐代长刀横劈",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.e8bdc7a960",
+   "cat": "names_ghost",
+   "zh_hant": "骷髏大將",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_klj_boss[2]",
+     "ctx": "key=lg_klj_boss"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骷髅大将",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.7d542bcf30",
+   "cat": "names_ghost",
+   "zh_hant": "長戟破披風",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_boss.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "长戟破披风",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.4a795001fb",
+   "cat": "names_ghost",
+   "zh_hant": "骷髏軍師",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_klj_boss2[2]",
+     "ctx": "key=lg_klj_boss2"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骷髅军师",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.4f5ec8b2b2",
+   "cat": "names_ghost",
+   "zh_hant": "羽扇綸巾",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_boss2.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_klj_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_klj_boss2.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "羽扇纶巾",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.6c1d9d9950",
+   "cat": "names_ghost",
+   "zh_hant": "骷髏帝王將",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_klj_king[2]",
+     "ctx": "key=lg_klj_king"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骷髅帝王将",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.b1bdaa9b4b",
+   "cat": "names_ghost",
+   "zh_hant": "冕旒骨旗",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_klj_king.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "冕旒骨旗",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.e4583b6189",
+   "cat": "names_ghost",
+   "zh_hant": "倭刀鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_wkj_bing[2]",
+     "ctx": "key=lg_wkj_bing"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "倭刀鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.f06a06f5a4",
+   "cat": "names_ghost",
+   "zh_hant": "頭纏布巾持長刀",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_bing.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "头缠布巾持长刀",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.7059925372",
+   "cat": "names_ghost",
+   "zh_hant": "火繩槍鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_wkj_shoot[2]",
+     "ctx": "key=lg_wkj_shoot"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "火绳枪鬼",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.92299fbc89",
+   "cat": "names_ghost",
+   "zh_hant": "引信冒鬼火",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_shoot.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "引信冒鬼火",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.47da28bf9b",
+   "cat": "names_ghost",
+   "zh_hant": "船錨力士",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_wkj_tank[2]",
+     "ctx": "key=lg_wkj_tank"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "船锚力士",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.03747b78cd",
+   "cat": "names_ghost",
+   "zh_hant": "四爪鐵錨",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_tank.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_wkj_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_wkj_tank.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "四爪铁锚",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.118b17c387",
+   "cat": "names_ghost",
+   "zh_hant": "縱火鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_wkj_elite[2]",
+     "ctx": "key=lg_wkj_elite"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纵火鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.d6a3a00224",
+   "cat": "names_ghost",
+   "zh_hant": "火把火藥罐",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_elite.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "火把火药罐",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.5240e6c70e",
+   "cat": "names_ghost",
+   "zh_hant": "倭寇首領",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_wkj_boss[2]",
+     "ctx": "key=lg_wkj_boss"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "倭寇首领",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.db46966ec8",
+   "cat": "names_ghost",
+   "zh_hant": "雙刀蓑衣",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_boss.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "双刀蓑衣",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.c7829e3df9",
+   "cat": "names_ghost",
+   "zh_hant": "鬼船舵手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_wkj_boss2[2]",
+     "ctx": "key=lg_wkj_boss2"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "鬼船舵手",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.dc49e8dd47",
+   "cat": "names_ghost",
+   "zh_hant": "身纏纜繩",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_boss2.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "身缠缆绳",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.f4f61d4402",
+   "cat": "names_ghost",
+   "zh_hant": "倭寇鬼王",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_wkj_king[2]",
+     "ctx": "key=lg_wkj_king"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "倭寇鬼王",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.fa7d4f81fa",
+   "cat": "names_ghost",
+   "zh_hant": "大薙刀橫掃",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_wkj_king.title",
+     "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_wkj_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_wkj_king.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "大薙刀横扫",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.e63beb0b0b",
+   "cat": "names_ghost",
+   "zh_hant": "食屍鬼小兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 4,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_ssg_bing[2]",
+     "ctx": "key=lg_ssg_bing"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_boss.pas[0].fx[0].name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_king.pas[0].fx[0].name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "食尸鬼小兵",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.c923c22149",
+   "cat": "names_ghost",
+   "zh_hant": "半蹲啃骨",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_bing.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "半蹲啃骨",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.b517145d9d",
+   "cat": "names_ghost",
+   "zh_hant": "腐臭鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_ssg_shoot[2]",
+     "ctx": "key=lg_ssg_shoot"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "腐臭鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.b3527d64a7",
+   "cat": "names_ghost",
+   "zh_hant": "一口毒霧",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_shoot.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "一口毒雾",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.147175211c",
+   "cat": "names_ghost",
+   "zh_hant": "巨食屍鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_ssg_tank[2]",
+     "ctx": "key=lg_ssg_tank"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "巨食尸鬼",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.a27c8893e3",
+   "cat": "names_ghost",
+   "zh_hant": "墓碑當盾",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_tank.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "墓碑当盾",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.b3515327b5",
+   "cat": "names_ghost",
+   "zh_hant": "掘墓鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_ssg_elite[2]",
+     "ctx": "key=lg_ssg_elite"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "掘墓鬼",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.f1d73622ca",
+   "cat": "names_ghost",
+   "zh_hant": "揸鏟一身泥",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_elite.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "揸铲一身泥",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.1733b3f52d",
+   "cat": "names_ghost",
+   "zh_hant": "食屍鬼母",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_ssg_boss[2]",
+     "ctx": "key=lg_ssg_boss"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "食尸鬼母",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.7e37a68b6d",
+   "cat": "names_ghost",
+   "zh_hant": "指甲長過手臂",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_boss.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "指甲长过手臂",
+   "chars": 6
+  },
+  {
+   "key": "names_ghost.0845f0d500",
+   "cat": "names_ghost",
+   "zh_hant": "墳場守夜鬼",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_ssg_boss2[2]",
+     "ctx": "key=lg_ssg_boss2"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "坟场守夜鬼",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.b9c9629816",
+   "cat": "names_ghost",
+   "zh_hant": "提燈揹骨棒",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_boss2.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "提灯揹骨棒",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.9ef99d8924",
+   "cat": "names_ghost",
+   "zh_hant": "萬骨食屍王",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ENEMY_T.lg_ssg_king[2]",
+     "ctx": "key=lg_ssg_king"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "万骨食尸王",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.5a354e3016",
+   "cat": "names_ghost",
+   "zh_hant": "白骨王座",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.GHOSTS.lg_ssg_king.title",
+     "ctx": "key=title"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "白骨王座",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.693117fb69",
+   "cat": "names_ghost",
+   "zh_hant": "搶一啖",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_egs_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_bing.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "抢一啖",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.a76fc777c1",
+   "cat": "names_ghost",
+   "zh_hant": "口噴鬼火",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_egs_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_shoot.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "口喷鬼火",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.1c5d222fc0",
+   "cat": "names_ghost",
+   "zh_hant": "頂住飯鑊",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_egs_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_tank.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "顶住饭镬",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.ddf1945756",
+   "cat": "names_ghost",
+   "zh_hant": "搶包",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_egs_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_elite.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "抢包",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.a8c8064320",
+   "cat": "names_ghost",
+   "zh_hant": "大湯勺掃地",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_egs_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_boss.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "大汤勺扫地",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.d3118e8f2c",
+   "cat": "names_ghost",
+   "zh_hant": "敲鑊開飯",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_egs_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_boss2.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "敲镬开饭",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.d57803bf50",
+   "cat": "names_ghost",
+   "zh_hant": "饑荒",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_egs_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_egs_king.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "饥荒",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.1e79c13c42",
+   "cat": "names_ghost",
+   "zh_hant": "扯落水",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_sgj_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_sgj_bing.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "扯落水",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.a7db56e182",
+   "cat": "names_ghost",
+   "zh_hant": "水柱",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_sgj_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_sgj_shoot.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "水柱",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.eb8dd0c524",
+   "cat": "names_ghost",
+   "zh_hant": "門板擋",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_sgj_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_sgj_tank.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "门板挡",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.7905083b77",
+   "cat": "names_ghost",
+   "zh_hant": "拖腳",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_sgj_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_sgj_elite.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "拖脚",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.d6c08f2773",
+   "cat": "names_ghost",
+   "zh_hant": "鐵錨鈎",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_sgj_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_sgj_boss.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "铁锚钩",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.f1a14fcf75",
+   "cat": "names_ghost",
+   "zh_hant": "開閘放水",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_sgj_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_sgj_boss2.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "开闸放水",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.2c02a86211",
+   "cat": "names_ghost",
+   "zh_hant": "黑潭漩渦",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_sgj_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_sgj_king.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "黑潭漩涡",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.f82c82de8c",
+   "cat": "names_ghost",
+   "zh_hant": "銀紙刀",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_zzj_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_bing.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "银纸刀",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.b676c80e89",
+   "cat": "names_ghost",
+   "zh_hant": "紅尾紙箭",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_zzj_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_shoot.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "红尾纸箭",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.cdd68064f0",
+   "cat": "names_ghost",
+   "zh_hant": "虎頭盾",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_zzj_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_tank.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "虎头盾",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.900af76a1e",
+   "cat": "names_ghost",
+   "zh_hant": "紅纓衝陣",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_zzj_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_elite.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "红缨冲阵",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.1f021db17e",
+   "cat": "names_ghost",
+   "zh_hant": "紙關刀",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_zzj_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_boss.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸关刀",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.57c4b9c3ff",
+   "cat": "names_ghost",
+   "zh_hant": "撞轎",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_zzj_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_boss2.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "撞轿",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.5b3fd1c5bb",
+   "cat": "names_ghost",
+   "zh_hant": "批紙文書",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_zzj_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_zzj_king.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "批纸文书",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.015d39a445",
+   "cat": "names_ghost",
+   "zh_hant": "跳撲",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_jsj_yayi.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_jsj_yayi.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "跳扑",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.4a092b7e79",
+   "cat": "names_ghost",
+   "zh_hant": "升堂",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_jsj_guan.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_jsj_guan.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "升堂",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.b26ef5d72c",
+   "cat": "names_ghost",
+   "zh_hant": "落地震",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_jsj_wangye.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_jsj_wangye.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "落地震",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.0a6fee9b23",
+   "cat": "names_ghost",
+   "zh_hant": "亂撞",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_jsj_wutou.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_jsj_wutou.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "乱撞",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.3558f46eac",
+   "cat": "names_ghost",
+   "zh_hant": "吸精",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_jsj_jiangchen.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_jsj_jiangchen.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "吸精",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.230ff05d96",
+   "cat": "names_ghost",
+   "zh_hant": "揸棍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_dpl_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_bing.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "揸棍",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.440a6b12ce",
+   "cat": "names_ghost",
+   "zh_hant": "擲樽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_dpl_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_shoot.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "game/limbo/lb_run.gd:1102",
+     "ctx": "var lab = {\"atk\": T([\"打\", \"打\"]), \"bottle\": T([\"擲樽\", \"擲瓶\"]) + \" %d\" % int(have(\"bottle\")), \"dash\": T([\"衝\", \"衝\"]), \"light\": T([\"電筒\", \"電筒\"]), \"home\": T([\"回店\", \"回店\""
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "掷樽",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.61bed6b53c",
+   "cat": "names_ghost",
+   "zh_hant": "企埋嚟",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_dpl_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_tank.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [
+    "yue_only"
+   ],
+   "zh_hans_draft": "企埋嚟",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.2bd34b76a3",
+   "cat": "names_ghost",
+   "zh_hant": "追數",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_dpl_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_elite.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "追数",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.604640793c",
+   "cat": "names_ghost",
+   "zh_hant": "叫人",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_dpl_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_boss.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "叫人",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.ab0ae6def7",
+   "cat": "names_ghost",
+   "zh_hant": "清場",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_dpl_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_boss2.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "清场",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.38d981e1ce",
+   "cat": "names_ghost",
+   "zh_hant": "龍頭話事",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_dpl_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_dpl_king.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "龙头话事",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.255cda074f",
+   "cat": "names_ghost",
+   "zh_hant": "持戈啄",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_klj_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_klj_bing.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "持戈啄",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.1ec94ce759",
+   "cat": "names_ghost",
+   "zh_hant": "秦弩",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_klj_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_klj_shoot.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "秦弩",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.e85247484c",
+   "cat": "names_ghost",
+   "zh_hant": "藤牌陣",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_klj_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_klj_tank.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "藤牌阵",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.d5308a2bc8",
+   "cat": "names_ghost",
+   "zh_hant": "陌刀橫劈",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_klj_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_klj_elite.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "陌刀横劈",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.46a90050b0",
+   "cat": "names_ghost",
+   "zh_hant": "長戟突刺",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_klj_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_klj_boss.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "长戟突刺",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.663cfcc7a2",
+   "cat": "names_ghost",
+   "zh_hant": "骨旗令",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_klj_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_klj_king.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骨旗令",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.ff2dec45f2",
+   "cat": "names_ghost",
+   "zh_hant": "長刀斬",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_wkj_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_wkj_bing.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "长刀斩",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.31fb5e9893",
+   "cat": "names_ghost",
+   "zh_hant": "鐵砲",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_wkj_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_wkj_shoot.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "铁砲",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.00bcee861d",
+   "cat": "names_ghost",
+   "zh_hant": "火藥罐",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_wkj_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_wkj_elite.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "火药罐",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.cc7246de7d",
+   "cat": "names_ghost",
+   "zh_hant": "雙刀亂斬",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_wkj_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_wkj_boss.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "双刀乱斩",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.723eeb3e3b",
+   "cat": "names_ghost",
+   "zh_hant": "海霧",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_wkj_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_wkj_boss2.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "海雾",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.0c692d5a6d",
+   "cat": "names_ghost",
+   "zh_hant": "啃骨",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_ssg_bing.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_bing.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "啃骨",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.61f31ced54",
+   "cat": "names_ghost",
+   "zh_hant": "毒霧",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 3,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_ssg_shoot.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_shoot.act.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "game/fxkit/vfx_cat.gd:16",
+     "ctx": "\"miasma\": {\"n\": \"毒霧\", \"col\": \"暗綠／病黃綠\"}, \"wisp\": {\"n\": \"鬼火\", \"col\": \"淡青綠\"}, \"frost\": {\"n\": \"冰霜\", \"col\": \"淡冰藍\"},"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "毒雾",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.56999ddf73",
+   "cat": "names_ghost",
+   "zh_hant": "墓碑盾",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_ssg_tank.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_tank.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "墓碑盾",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.800a0569b6",
+   "cat": "names_ghost",
+   "zh_hant": "鑽地收屍",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_ssg_elite.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_elite.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "钻地收尸",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.5d22e2b982",
+   "cat": "names_ghost",
+   "zh_hant": "長爪撕",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_ssg_boss.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_boss.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "长爪撕",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.339f712a26",
+   "cat": "names_ghost",
+   "zh_hant": "骨頭棒",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_ssg_boss2.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_boss2.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "骨头棒",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.57085b1e44",
+   "cat": "names_ghost",
+   "zh_hant": "白骨毒霧",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 2,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.SKILLS.lg_ssg_king.name",
+     "ctx": "key=name"
+    },
+    {
+     "at": "data/nat/legion.json:.ABIL.lg_ssg_king.act.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "白骨毒雾",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.e9d28c3235",
+   "cat": "names_ghost",
+   "zh_hant": "雜兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 10,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.UNIT.lg_egs_bing.role",
+     "ctx": "key=role"
+    },
+    {
+     "at": "data/nat/legion.json:.UNIT.lg_sgj_bing.role",
+     "ctx": "key=role"
+    },
+    {
+     "at": "data/nat/legion.json:.UNIT.lg_zzj_bing.role",
+     "ctx": "key=role"
+    },
+    {
+     "at": "data/nat/legion.json:.UNIT.lg_jsj_yayi.role",
+     "ctx": "key=role"
+    },
+    {
+     "at": "data/nat/legion.json:.UNIT.lg_dpl_bing.role",
+     "ctx": "key=role"
+    },
+    {
+     "at": "data/nat/legion.json:.UNIT.lg_klj_bing.role",
+     "ctx": "key=role"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "杂兵",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.071054e9d1",
+   "cat": "names_ghost",
+   "zh_hant": "餓死鬼軍團",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.LEG.egs.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "饿死鬼军团",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.faa27d8ff2",
+   "cat": "names_ghost",
+   "zh_hant": "水鬼軍團",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.LEG.sgj.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "水鬼军团",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.65e76b2a80",
+   "cat": "names_ghost",
+   "zh_hant": "紙紮人軍團",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.LEG.zzj.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "纸扎人军团",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.f4f6cd97fc",
+   "cat": "names_ghost",
+   "zh_hant": "殭屍軍團",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.LEG.jsj.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "僵尸军团",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.2f5aa42f3f",
+   "cat": "names_ghost",
+   "zh_hant": "地痞流氓鬼軍團",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.LEG.dpl.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "地痞流氓鬼军团",
+   "chars": 7
+  },
+  {
+   "key": "names_ghost.7d96f80ba9",
+   "cat": "names_ghost",
+   "zh_hant": "中國古代骷髏軍團",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.LEG.klj.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "中国古代骷髅军团",
+   "chars": 8
+  },
+  {
+   "key": "names_ghost.2f97c0412f",
+   "cat": "names_ghost",
+   "zh_hant": "倭寇鬼軍團",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.LEG.wkj.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "倭寇鬼军团",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.93d53f8e5b",
+   "cat": "names_ghost",
+   "zh_hant": "食屍鬼軍團",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.LEG.ssg.name",
+     "ctx": "key=name"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "食尸鬼军团",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.a4a832a1e6",
+   "cat": "names_ghost",
+   "zh_hant": "雜兵營",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 8,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_egs_1.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_sgj_1.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_zzj_1.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_jsj_1.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_dpl_1.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_klj_1.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "杂兵营",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.ee36e81934",
+   "cat": "names_ghost",
+   "zh_hant": "頭目營",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 8,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_egs_2.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_sgj_2.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_zzj_2.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_jsj_2.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_dpl_2.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_klj_2.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "头目营",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.d76fd57864",
+   "cat": "names_ghost",
+   "zh_hant": "軍團王營",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 8,
+   "refs": [
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_egs_3.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_sgj_3.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_zzj_3.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_jsj_3.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_dpl_3.n",
+     "ctx": "key=n"
+    },
+    {
+     "at": "data/nat/legion.json:.CAMPS.lg_klj_3.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "军团王营",
+   "chars": 4
+  },
+  {
+   "key": "names_ghost.6778c01440",
+   "cat": "names_ghost",
+   "zh_hant": "士兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.RANKS[1].n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "士兵",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.5f0cc9e66b",
+   "cat": "names_ghost",
+   "zh_hant": "衛兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.RANKS[2].n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "卫兵",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.3c4d7bdd9a",
+   "cat": "names_ghost",
+   "zh_hant": "親兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.RANKS[3].n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "亲兵",
+   "chars": 2
+  },
+  {
+   "key": "names_ghost.8da4c405fe",
+   "cat": "names_ghost",
+   "zh_hant": "刀盾手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CLASSES[0].n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "刀盾手",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.ed97c61a41",
+   "cat": "names_ghost",
+   "zh_hant": "長兵手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CLASSES[1].n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "长兵手",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.0c8e596e3d",
+   "cat": "names_ghost",
+   "zh_hant": "弓弩手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CLASSES[2].n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "弓弩手",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.335d4473bd",
+   "cat": "names_ghost",
+   "zh_hant": "醫護兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CLASSES[3].n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "医护兵",
+   "chars": 3
+  },
+  {
+   "key": "names_ghost.d11ed5fd77",
+   "cat": "names_ghost",
+   "zh_hant": "雜兵・刀盾手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_jin_za.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "杂兵・刀盾手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.ead18e5dfd",
+   "cat": "names_ghost",
+   "zh_hant": "士兵・刀盾手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_jin_shi.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "士兵・刀盾手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.de36f71300",
+   "cat": "names_ghost",
+   "zh_hant": "衛兵・刀盾手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_jin_wei.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "卫兵・刀盾手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.d54ebee738",
+   "cat": "names_ghost",
+   "zh_hant": "親兵・刀盾手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_jin_qin.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "亲兵・刀盾手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.69b933101b",
+   "cat": "names_ghost",
+   "zh_hant": "雜兵・長兵手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_zhong_za.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "杂兵・长兵手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.3aa5502c11",
+   "cat": "names_ghost",
+   "zh_hant": "士兵・長兵手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_zhong_shi.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "士兵・长兵手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.5505ace897",
+   "cat": "names_ghost",
+   "zh_hant": "衛兵・長兵手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_zhong_wei.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "卫兵・长兵手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.a1d05e72fe",
+   "cat": "names_ghost",
+   "zh_hant": "親兵・長兵手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_zhong_qin.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "亲兵・长兵手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.29ec7ea375",
+   "cat": "names_ghost",
+   "zh_hant": "雜兵・弓弩手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_yuan_za.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "杂兵・弓弩手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.697353f859",
+   "cat": "names_ghost",
+   "zh_hant": "士兵・弓弩手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_yuan_shi.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "士兵・弓弩手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.832c334013",
+   "cat": "names_ghost",
+   "zh_hant": "衛兵・弓弩手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_yuan_wei.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "卫兵・弓弩手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.d91bc27143",
+   "cat": "names_ghost",
+   "zh_hant": "親兵・弓弩手",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_yuan_qin.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "亲兵・弓弩手",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.80d51ae93b",
+   "cat": "names_ghost",
+   "zh_hant": "雜兵・醫護兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_yi_za.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "杂兵・医护兵",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.b4fea3f46e",
+   "cat": "names_ghost",
+   "zh_hant": "士兵・醫護兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_yi_shi.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "士兵・医护兵",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.c0bdee448f",
+   "cat": "names_ghost",
+   "zh_hant": "衛兵・醫護兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_yi_wei.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "卫兵・医护兵",
+   "chars": 5
+  },
+  {
+   "key": "names_ghost.a26c9413be",
+   "cat": "names_ghost",
+   "zh_hant": "親兵・醫護兵",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/nat/yinbing.json:.CELLS.yb_yi_qin.n",
+     "ctx": "key=n"
+    }
+   ],
+   "flags": [],
+   "zh_hans_draft": "亲兵・医护兵",
+   "chars": 5
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+('names_ghost', 'manual_fix') 10
+('names_ghost', 'manual_yue') 17
+('names_ghost', 'opencc') 278
+('names_ghost', 'rule') 2
+('names_item', 'manual_fix') 44
+('names_item', 'manual_yue') 49
+('names_item', 'opencc') 1529
+('names_item', 'rule') 20
+('ui', 'manual_fix') 121
+('ui', 'manual_yue') 897
+('ui', 'opencc') 5680
+('ui', 'rule') 81
+{'标点': 454, '港台动词': 5, '著→着': 106, '地区词': 55, '规范字': 23, '粤语残留': 19, '同形异义': 1}
+issues 3
+('占位符不一致', 'strings_ui.json', '<div class="gs-ph"><b>%s</b><button class="gs-x" id="gs-x" aria-label="離開">離開</button></div><div class="gs-body">%s</div>', '<div class="gs-ph"><b>%s</b><button class="gs-x" id="gs-x" aria-label="离开">离开</button></div><div class="gs-body">%s</div>', '[\'%s\', \'%s\', \'</b>\', \'</button>\', \'</div>\', \'</div>\', \'<b>\', \'<button class="gs-x" id="gs-x" aria-label="離開">\', \'<div class="gs-body">\', \'<div class="gs-ph">\'] vs [\'%s\', \'%s\', \'</b>\', \'</button>\', \'</div>\', \'</div>\', \'<b>\', \'<button class="gs-x" id="gs-x" aria-label="离开">\', \'<div class="gs-body">\', \'<div class="gs-ph">\']')
+('占位符不一致', 'strings_ui.json', '<div class="wa">%s\n      <div class="wa-top"><b>ApaKhabar</b>%s<button class="wa-snd" aria-label="聲音">%s</button><span class="ic">%s</span><span class="ic">%s</span></div>\n      <div class="wa-search">在 ApaKhabar 中搜尋…</div>\n      <div class="wa-chips"><span class="on">全部</span><span>未讀 %d</span><span>群組</span></div>\n      <div class="wa-list">', '<div class="wa">%s\n      <div class="wa-top"><b>ApaKhabar</b>%s<button class="wa-snd" aria-label="声音">%s</button><span class="ic">%s</span><span class="ic">%s</span></div>\n      <div class="wa-search">在 ApaKhabar 中搜索…</div>\n      <div class="wa-chips"><span class="on">全部</span><span>未读 %d</span><span>群组</span></div>\n      <div class="wa-list">', '[\'%d\', \'%s\', \'%s\', \'%s\', \'%s\', \'%s\', \'</b>\', \'</button>\', \'</div>\', \'</div>\', \'</div>\', \'</span>\', \'</span>\', \'</span>\', \'</span>\', \'</span>\', \'<b>\', \'<button class="wa-snd" aria-label="聲音">\', \'<div class="wa">\', \'<div class="wa-chips">\', \'<div class="wa-list">\', \'<div class="wa-search">\', \'<div class="wa-top">\', \'<span class="ic">\', \'<span class="ic">\', \'<span class="on">\', \'<span>\', \'<span>\'] vs [\'%d\', \'%s\', \'%s\', \'%s\', \'%s\', \'%s\', \'</b>\', \'</button>\', \'</div>\', \'</div>\', \'</div>\', \'</span>\', \'</span>\', \'</span>\', \'</span>\', \'</span>\', \'<b>\', \'<button class="wa-snd" aria-label="声音">\', \'<div class="wa">\', \'<div class="wa-chips">\', \'<div class="wa-list">\', \'<div class="wa-search">\', \'<div class="wa-top">\', \'<span class="ic">\', \'<span class="ic">\', \'<span class="on">\', \'<span>\', \'<span>\']')
+('占位符不一致', 'strings_ui.json', '<div id="sc-map">%s<i id="scm-view"></i><div id="scm-dots"></div></div><button id="sc-follow" class="" title="鏡頭跟住點中嘅人（預設關：唔好自己捲走個畫面）">跟</button>', '<div id="sc-map">%s<i id="scm-view"></i><div id="scm-dots"></div></div><button id="sc-follow" class="" title="镜头跟随选中的人（默认关：不会自己把画面卷走）">跟</button>', '[\'%s\', \'</button>\', \'</div>\', \'</div>\', \'</i>\', \'<button id="sc-follow" class="" title="鏡頭跟住點中嘅人（預設關：唔好自己捲走個畫面）">\', \'<div id="sc-map">\', \'<div id="scm-dots">\', \'<i id="scm-view">\'] vs [\'%s\', \'</button>\', \'</div>\', \'</div>\', \'</i>\', \'<button id="sc-follow" class="" title="镜头跟随选中的人（默认关：不会自己把画面卷走）">\', \'<div id="sc-map">\', \'<div id="scm-dots">\', \'<i id="scm-view">\']')
