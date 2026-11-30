@@ -56,13 +56,32 @@ textarea:focus,button:focus-visible{outline:2px solid var(--red);outline-offset:
 <div class="status" id="st">正在連接保存服務…</div>
 </header>
 <main>
-<section><h2>新：化寶爐包裹畫面＋「鬼怪」導航圖示（10 張，Gemini 畫）</h2><div class="grid" id="g8"></div></section>
+<section><h2>新：紙紮輝（輝哥）立繪、表情、頭像、動態、相遇 CG（ChatGPT 畫，Gemini 協助分層）</h2><div class="grid" id="g11"></div></section>
+<section><h2>前期任務節奏（已實裝補丁 65，記錄用，可填意見）</h2><div class="grid" id="g10"></div></section>
+<section><h2>化寶爐包裹畫面＋「鬼怪」導航圖示（10 張，Gemini 畫）</h2><div class="grid" id="g8"></div></section>
 <section><h2>還沒審的 6 張（Gemini 畫的第 5、6 章商品與攤位）</h2><div class="grid" id="g7"></div></section>
 </main>
 <div id="zoom"><img alt=""></div>
 <script>
 {
 const items=[
+{id:"r11_hui_stand_a",g:11,name:"輝哥劇情立繪 A：四分三側身、單手撥算盤",use:"劇情對白時站在畫面上的全身立繪（右邊是縮細放進暗底的樣子）",desc:"比例較高、較寫實，偏「奸商老闆」。與遊戲 Q 版人物放在一起會顯得高大。"},
+{id:"r11_hui_stand_b",g:11,name:"輝哥劇情立繪 B：Q 版大頭、雙手捧算盤前傾（美術組推薦）",use:"劇情對白時站在畫面上的全身立繪；6 款表情和動態都以這款為準",desc:"頭身比和主角、小紙一致。金牙、金鏈、耳夾原子筆、背心都保留。去背邊有一圈淡白描邊（原圖貼紙風），放暗底上可見，要去掉可再修。"},
+{id:"r11_hui_avatar",g:11,name:"輝哥對白頭像 2 款（左 A、右 B）＋放進提示條和對白框的樣子",use:"對白框頭像、頂部提示條小頭像、倉庫總覽「賣貨」一行的小頭像（384×384，規格同陳不辦頭像）",desc:"紫底金圈和陳不辦頭像同大小同位置。B 款臉大、表情清楚，縮到提示條仍認得出，美術組推薦 B。圖中文字只是示意。"},
+{id:"r11_hui_expr",g:11,name:"輝哥表情 6 款（每款半身＋對白頭像）",use:"劇情對白換表情：hui_smirk 奸笑、hui_sell 推銷、hui_disgust 嫌棄、hui_awk 尷尬、hui_money 見錢、hui_pity 扮可憐",desc:"同一張表情表畫出，6 款大小和位置一致，可直接疊換。每款都有 384×384 頭像。"},
+{id:"r11_hui_idle",g:11,ext:"gif",name:"動態預覽：待機（呼吸、輕微左右搖、上下浮）",use:"輝哥站在劇情畫面時的循環動態（2.4 秒一個循環）",desc:"只用立繪 B 整張做呼吸、搖擺、浮動。撥算珠和瞇眼笑要把算盤和眼睛拆成分件才做得到，目前沒有拆；要做的話美術組再出分件。"},
+{id:"r11_hui_appear",g:11,ext:"gif",name:"動態預覽：從紙灰煙霧中突然冒出",use:"輝哥第一次登場時的出場動畫（約 1.6 秒，之後接待機）",desc:"先噴灰白煙和金色紙灰，0.3 秒後輝哥由細彈大（彈過頭少少再回正）。煙霧在遊戲內用現有的 smoke／ember 粒子做，這裡只是示意。"},
+{id:"r11_hui_cg_m",g:11,name:"相遇 CG（男主版）：化寶爐前收完錢嘆氣，輝哥從紙灰煙裡冒出嫌棄小紙",use:"荒村化寶爐、輝哥第一次登場的劇情 CG（cg_hui_meet）",desc:"注意：CG 裡的輝哥牙齒畫成獠牙、比立繪瘦，與立繪 B 不完全一樣。如要統一需重畫。"},
+{id:"r11_hui_cg_f",g:11,name:"相遇 CG（女主版）",use:"同上，女主角存檔用（cg_hui_meet_f）",desc:"背景和輝哥與男主版幾乎一樣；此版輝哥伸手扯住小紙的紅布。同樣有獠牙問題。"},
+{id:"r11_hui_layers_m",g:11,name:"相遇 CG 分層（男主版）：背景／主角／小紙／輝哥＋煙",use:"讓 CG 可以加動態：主角浮動、小紙發抖、輝哥呼吸搖擺、煙霧粒子",desc:"背景是 Gemini 重畫的乾淨版本，畫法和原圖一致但細節不是逐點相同（人物站的位置原本就是背景，蓋住看不出）。人物照原圖像素裁出，位置對齊。"},
+{id:"r11_hui_layers_f",g:11,name:"相遇 CG 分層（女主版）",use:"同上，女主角版",desc:"背景和男主版共用。輝哥層包括他手中扯住的紅布。"},
+{id:"r10_now",g:10,name:"現時時間軸（前 75 分鐘）",use:"節奏體檢：自動遊玩記錄每個打斷玩家的東西",desc:"最擠 5 處：第 12 分鐘 3 秒連彈 5 個；第 22–62 分鐘 6 位考核官一位達標下一位即刻巡查；第 72–75 分鐘 8 樣擠一起；升級對白在修建途中硬彈；開局叫人去未開的冥街夜市。"},
+{id:"r10_new",g:10,name:"新時間軸（補丁 65 已實裝）",use:"節奏方案",desc:"每位考核官前有 3 分鐘休息並預告要什麼；升級對白排隊相隔 ≥45 秒；巡查要玩家點才開始。市集開張由約第 72 分鐘移到約第 90 分鐘。"},
+{id:"r10_p1",g:10,name:"原則：同一時間只放一樣新東西",use:"節奏原則（已實裝，可再調）",desc:"升級獎勵對白等玩家手上空閒（沒有劇情、沒有開面板、沒有劇場）才講。"},
+{id:"r10_p2",g:10,name:"原則：強制彈窗最短相隔 45 秒",use:"節奏原則（已實裝，可再調）",desc:"非玩家觸發的對白窗排隊延後，不丟掉；同一件事連續的劇情、玩家自己點出來的不受限。"},
+{id:"r10_p3",g:10,name:"原則：考核官開完會先嚟（3 分鐘休息期）",use:"節奏原則（已實裝，可再調）",desc:"上一位達標後 3 分鐘才到；第一位在新手連串做完後 3 分鐘。任務條預告下一位要什麼；到了只出提示，玩家點才巡查和開始倒數。"},
+{id:"r10_p4",g:10,name:"原則：升級獎勵只講當時用得着的東西",use:"節奏原則（已實裝，可再調）",desc:"5 級嚇人訓練班、6 級化寶爐的說法由補丁 64 改，其餘在荒村存檔核對過。"},
+{id:"r10_p5",g:10,name:"原則：提示不叫玩家去去不到的地方",use:"節奏原則（已實裝，可再調）",desc:"冥街夜市未開，不出「棟篤笑今晚登台」。"},
 {id:"r9_nav_a",g:8,name:"「鬼怪」導航圖示 A：女鬼爬出框（左邊＋下邊伸手）",use:"底部導航第二格「鬼怪」（上排左：平時；右：選中時紅底；下排：放進遊戲底欄的樣子）",desc:"最有爬出來的動感，但臉偏寫實恐怖，和其他四格的畫風差一點；縮到手機大小時，爬出框的手不太明顯。選中版是 Gemini 另畫的，姿勢有走樣，選了這款會再對齊。"},
 {id:"r9_nav_b",g:8,name:"「鬼怪」導航圖示 B：女鬼趴在框下沿",use:"底部導航第二格「鬼怪」（上：大圖；下：放進底欄）",desc:"臉最接近原本那隻鬼的畫風。缺點：垂下框外的長髮會蓋住下面的「鬼怪」兩個字，選這款要把頭髮剪短。選中（紅底）版選定後再畫。"},
 {id:"r9_nav_c",g:8,name:"「鬼怪」導航圖示 C：女鬼從左上角探出頭（美術組推薦）",use:"底部導航第二格「鬼怪」（上排左：平時；右：選中時紅底；下排：放進遊戲底欄）",desc:"縮到手機大小最清楚：頭、手、頭髮都伸出框外，不會蓋字。注意：平時版的底是黑色，不是其他四格的墨綠；選中版頭髮被畫成棕色。選這款會把底色調回墨綠、頭髮統一成黑色。"},
@@ -84,6 +103,8 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const card=it=>`<article class="card" data-id="${it.id}"><img src="img/${it.id}.${it.ext||"jpg"}" alt="${esc(it.name)}" loading="lazy"><div class="body"><div class="top"><span class="id">${it.id.toUpperCase()}</span><span class="name">${esc(it.name)}</span></div><div class="use"><span>用途：</span>${esc(it.use)}</div><div class="desc">${esc(it.desc)}</div><div class="pick">${[["ok","選用"],["fix","要改"],["no","不用"]].map(([v,t])=>`<button type="button" data-v="${v}" aria-pressed="false">${t}</button>`).join("")}</div><textarea data-k="${it.id}" placeholder="意見（例如：顏色再暗一點、表情不夠誇張…）"></textarea><div class="saved" data-s="${it.id}"></div></div></article>`;
 document.getElementById("g7").innerHTML=items.filter(i=>i.g==7).map(card).join("");
 document.getElementById("g8").innerHTML=items.filter(i=>i.g==8).map(card).join("");
+document.getElementById("g11").innerHTML=items.filter(i=>i.g==11).map(card).join("");
+document.getElementById("g10").innerHTML=items.filter(i=>i.g==10).map(card).join("");
 const st=document.getElementById("st");
 const state={};
 let db=null;const timers={};

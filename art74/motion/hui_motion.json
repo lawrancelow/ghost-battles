@@ -1,0 +1,83 @@
+{
+ "standee": "cut_hui_full_b.png",
+ "pivot": {
+  "feet": [
+   0.5,
+   1.0
+  ],
+  "body": [
+   0.5,
+   0.62
+  ],
+  "abacus": [
+   0.5,
+   0.55
+  ],
+  "note": "以裁切後立繪尺寸歸一化；腳底為縮放/搖擺樞紐"
+ },
+ "idle": {
+  "loop_sec": 2.4,
+  "breathe": {
+   "scale_y": 0.015,
+   "per": 1.2,
+   "pivot": "feet"
+  },
+  "float": {
+   "px": 6,
+   "per": 2.4
+  },
+  "sway": {
+   "deg": 1.2,
+   "per": 2.4,
+   "pivot": "feet"
+  },
+  "expr_swap": {
+   "every_sec": [
+    6,
+    9
+   ],
+   "keys": [
+    "hui_smirk",
+    "hui_money"
+   ],
+   "hold": 1.2,
+   "note": "用 cut_hui_*_bust 換頭需另對齊；目前建議只換對話頭像"
+  },
+  "abacus_flick": "未拆件：算盤與手臂同層，撥珠動畫需另出算盤分件（待決定是否要做）"
+ },
+ "appear": {
+  "total_sec": 1.6,
+  "t0_smoke": 0.0,
+  "smoke": {
+   "type": "smoke",
+   "n": 26,
+   "R_px": 150,
+   "dur": 1.1,
+   "color": "#E0D8E6"
+  },
+  "paper_ash": {
+   "type": "ember",
+   "n": 9,
+   "color": "#C8AA5A"
+  },
+  "t_pop": 0.3,
+  "pop": {
+   "scale": [
+    0.55,
+    1.06,
+    1.0
+   ],
+   "ease": "out_cubic",
+   "dur": 0.45,
+   "alpha": [
+    0,
+    1
+   ]
+  },
+  "then": "idle"
+ },
+ "preview": [
+  "motion/hui_idle.gif",
+  "motion/hui_appear.gif"
+ ]
+}
