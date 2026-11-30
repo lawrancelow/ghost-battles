@@ -373,7 +373,7 @@ static func _render_chest(force: bool) -> void:
 	for c in d:
 		var k = J.str(c.k); var n = int(J.num(c.n))
 		var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 10)
-		var ic = ChestIcon.new(); ic.k = k; ic.custom_minimum_size = Vector2(46, 38); ic.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(ic)
+		var ic = ChestIcon.new(); ic.k = k; ic.custom_minimum_size = Vector2(72, 60); ic.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(ic)   # [p78] 衣箱造型（r17）
 		var r = UIKit.rich("[b]%s ×%d[/b]\n[font_size=12]%s[/font_size]" % [J.str(c.name), n, J.str(c.d)], 14, UIKit.INKTXT); r.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(r)
 		hb.add_child(_btn("開 1", "gold", n > 0, func(): jn("chestOpen", [k, false]); _render_chest(true), true))
 		hb.add_child(_btn("全開", "", n > 1, func(): jn("chestOpen", [k, true]); _render_chest(true), true))
@@ -551,6 +551,11 @@ static func _draw_pres(d) -> void:
 class ChestIcon extends Control:
 	var k := "g"
 	func _draw() -> void:
+		if Spr.ok("chest_yx_" + k):   # [p78] 老闆 14:39：箱子換成衣箱造型，按原本綠／藍／紫上色
+			var tx = Spr.get_tex("chest_yx_" + k)
+			if tx != null:
+				var sc = minf(size.x / tx.get_width(), size.y / tx.get_height()); var sz = Vector2(tx.get_width(), tx.get_height()) * sc
+				draw_texture_rect(tx, Rect2((size - sz) * 0.5, sz), false); return
 		var c = {"g": [Color("#5fa070"), Color("#2e6040")], "b": [Color("#5a86b8"), Color("#2a4a78")], "p": [Color("#9a6ab8"), Color("#5a2e7a")]}[k]
 		var w = size.x; var h = size.y
 		draw_polygon(PackedVector2Array([Vector2(0, 0), Vector2(w, 0), Vector2(w, h), Vector2(0, h)]), PackedColorArray([c[0], c[0], c[1], c[1]]))
