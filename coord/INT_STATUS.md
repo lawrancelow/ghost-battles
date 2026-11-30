@@ -292,3 +292,8 @@
 - 11-30 15:5x [翻譯組-韓文] 大批第一批完成：names_ghost 307＋names_item 1642＝1949 條 → i18n/ko/batch1/（names_ghost.json、names_item.json、notes.md）；腳本核 0 漏 0 空 0 殘漢字、同詞一致；新詞建議入 glossary 見 notes；待獨立審稿
 - 11-30 16:0x [美術組 r20] 盤點完：TODO_20261130.md（遊戲內實缺圖只有第 3 章 Tehlah 紙紮電動轎商品圖示；5 隻巡邏鬼 pg_* 冇戰鬥骨架屬程序；第 4–6 章市集美術已過審待程序接入）。Tehlah 圖示 Gemini 生成＋去底 art_pending/r20/mvi_c3_tehlah.png（160×160），審查表 r20_tehlah 發佈；r17 三色衣箱老闆已全部選用（07:26），已從表移走
 - 11-30 16:2x [清理組] 移除 12 個已 push、乾淨嘅舊 worktree（分支保留）＋/tmp/edt 舊記錄＋live76.pck＋pycache；磁碟 2.2G→13G；清單見 /home/claude/CLEANUP_20261130.md（保留清單附理由）
+- 11-30 16:2x [p78 收尾] p78galah 男女 15/0、p78lv 男女 13/0；cherry-pick 三色衣箱→39370648；跑回歸
+- 11-30 16:4x [p78 收尾] 回歸 p77 男女 80/0、p77b 6/0、p78chest 7/0、joss 76/0、p63 9/0；prep 39370648→/tmp/new78
+- 11-30 16:3x [p78 收尾] 打包版 selftest 34/34、full 314s SE 0；pck 有 chest_yx/lv_board、冇 cunzhang_paper/tehlah；跑打包版一條龍男女
+- 11-30 16:5x [p78 收尾] 打包版一條龍 男 ok=8 bad=0 issues=0、女 ok=8 bad=0 issues=0（到市集）；mk78 完成；上線中
+- 11-30 16:5x [p78] 上線 ✓ live ver 78 md5 c3092d7d616cc08d0483fcfca4ee036a（main d5913173，hotfix60＝p78 39370648）；報告 docs/qa/p78/report.md；/tmp/new78 已刪。本對話最後一版，收工。

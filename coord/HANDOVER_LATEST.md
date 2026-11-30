@@ -106,3 +106,7 @@
 - GitHub 分支（全部已推）：coord-archive（本存檔）、p78、wip-perf（三色衣箱 43122878＋作廢破紙 f2bdfe51）、i18n（63930b7e，s3prep 半成品）、wip-hf60、wip-market、wip-market-bal2（舊 worktree 未提交改動備份）、hotfix60、main。
 - 注意：新對話工作區係空嘅，要由 GitHub clone 呢啲分支接手，唔可以假設 /home/claude 仲喺度。
 - 清理記錄：coord/CLEANUP_20261130.md。meeting/ 底下 2.0G 美術原圖只喺舊工作區（太大冇推），定稿已在 coord-archive/art 同遊戲 repo。
+
+## 8. 最終狀態（本對話收工）
+- live＝補丁 78（md5 c3092d7d616cc08d0483fcfca4ee036a）：公告欄 A、竹篙鬼重做（先見腳、可高可矮）、三色衣箱。hotfix60＝39370648，main＝d5913173。
+- 未做／暫停（下個對話照需要接）：多語言 batch1 四語獨立審稿、文案 zh_fill（補中文底本）、i18n s3prep（分支 i18n 63930b7e 半成品）、主角自訂造型（coord-archive/avatar 半成品）、Tehlah 圖示待審、其餘加入片段與名鬼插曲、5 隻巡邏鬼冇戰鬥骨架。
