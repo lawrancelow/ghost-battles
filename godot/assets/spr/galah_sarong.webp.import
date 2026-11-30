@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4p7mlpe1ng26j"
-path="res://.godot/imported/galah_ks08.webp-af8245b0550b7c0e347b6310797d93fa.ctex"
+uid="uid://q8yfu577lkzz4"
+path="res://.godot/imported/galah_sarong.webp-435927d3e12b3ea1e9d17dc8eda3a389.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/spr/galah_ks08.webp"
-dest_files=["res://.godot/imported/galah_ks08.webp-af8245b0550b7c0e347b6310797d93fa.ctex"]
+source_file="res://assets/spr/galah_sarong.webp"
+dest_files=["res://.godot/imported/galah_sarong.webp-435927d3e12b3ea1e9d17dc8eda3a389.ctex"]
 
 [params]
 
