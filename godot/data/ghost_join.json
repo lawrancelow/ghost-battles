@@ -753,53 +753,6 @@
       }
     ]
   },
-  "n30_hantugalah": {
-    "scene": "join_n30_hantugalah",
-    "bg": "kampung",
-    "s": 7.2,
-    "x": 200,
-    "end": 8.1,
-    "beats": [
-      {
-        "t": 0.0,
-        "do": "walk",
-        "x0": -60,
-        "x1": 170,
-        "dur": 1.6
-      },
-      {
-        "t": 0.3,
-        "do": "line",
-        "i": 0
-      },
-      {
-        "t": 2.9,
-        "do": "line",
-        "i": 1
-      },
-      {
-        "t": 5.5,
-        "do": "line",
-        "i": 2
-      },
-      {
-        "t": 0.8,
-        "do": "pop",
-        "text": "（個頭喺畫面上面）",
-        "hy": 0.42,
-        "dur": 1.6,
-        "k": 0.45
-      },
-      {
-        "t": 3.2,
-        "do": "pop",
-        "text": "望上啲！",
-        "hy": 0.42,
-        "dur": 1.0,
-        "k": 0.45
-      }
-    ]
-  },
   "n30_jerangkung": {
     "scene": "join_n30_jerangkung",
     "bg": "kampung",

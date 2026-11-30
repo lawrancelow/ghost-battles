@@ -12,8 +12,9 @@ static func _seen(S) -> Dictionary:
 static func _fem(S) -> bool:
 	var h = S.get("hero")
 	return h is Dictionary and str(h.get("sex", "")) == "f"
+const ON := false   # [p77] 老闆 14:07 補設定（身高會變、先見腳）→ 竹篙鬼插曲放到 78 做好先開
 static func on_chop(bid: String, x: float, y: float) -> void:
-	if bid != "b_bamboo": return
+	if not ON or bid != "b_bamboo": return
 	var S = _S()
 	if S.is_empty(): return
 	var seen = _seen(S); var ci = ZD.ci()

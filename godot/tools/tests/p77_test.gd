@@ -7,7 +7,7 @@ var bad := 0
 var rows := 0
 var SH := "/home/claude/docs/shots/p77/"
 const LIST := ["n30_qionggui","n30_danxiao","n30_maoshi","n30_yangui","n30_jiugui","n30_dugui","n30_guhangui","n30_taozhai","n30_diaosi","pg_tuimo",
-	"n30_pelesit","n30_polong","n30_jenglot","n30_hantugalah","n30_jerangkung","n30_bunian","n30_hanturaya","n30_genderuwo",
+	"n30_pelesit","n30_polong","n30_jenglot","n30_jerangkung","n30_bunian","n30_hanturaya","n30_genderuwo",
 	"n30_wutou","n30_changgui","n30_guixinniang","n30_baigujing","n30_shanxiao","n30_yecha","n30_hanba"]
 func _chk(n: String, c: bool, info = "") -> void:
 	rows += 1
@@ -51,7 +51,7 @@ func all(t) -> void:
 		var lt = 0
 		for sh in [2.3, 3.4]:
 			v.t = sh; v._sync_line(); v.queue_redraw(); await t.get_tree().process_frame; await t.get_tree().process_frame
-			if k in ["n30_qionggui","n30_hantugalah","n30_jerangkung","n30_shanxiao","n30_pelesit","n30_dugui"]: await _shot(t, "%s_join_%s_%d" % [tag, k, lt])
+			if k in ["n30_qionggui","n30_jerangkung","n30_shanxiao","n30_pelesit","n30_dugui"]: await _shot(t, "%s_join_%s_%d" % [tag, k, lt])
 			lt += 1
 		_chk("%s 字幕有字" % k, str(v.sub_txt.text) != "", str(v.sub_txt.text).left(20))
 		v.t = v.dur() + 0.1; v.end_clip(); await t.get_tree().process_frame; await t.get_tree().process_frame
@@ -81,6 +81,10 @@ func all(t) -> void:
 	await _shot(t, "%s_hui_rig_a" % tag)
 	await _w(t, 0.45); await _shot(t, "%s_hui_rig_b" % tag)
 	await _w(t, 0.45); await _shot(t, "%s_hui_rig_c" % tag)
+	var GI0 = load("res://game/onboard/ghost_intro.gd")
+	if not GI0.ON:
+		_chk("竹篙鬼插曲 77 關閉（78 再開）", JC.entry("n30_hantugalah").is_empty())
+		print("[p77] RESULT ok=%d bad=%d" % [rows - bad, bad]); return
 	# ---- 4. 竹篙鬼登場插曲 ----
 	st.skip_scene(); await _w(t, 0.4)
 	for i in 6:
