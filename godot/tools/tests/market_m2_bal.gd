@@ -8,7 +8,8 @@ const ZD = preload("res://game/zone/zone_data.gd")
 func all(t) -> void: await _go(t, 11, false)
 func rep1(t) -> void: await _go(t, 11, false)
 func rep2(t) -> void: await _go(t, 23, false)
-func rep3(t) -> void: await _go(t, 37, true)   # 第三次順便量櫃檯 1 人對 3 人
+func rep3(t) -> void: await _go(t, 37, false)
+func ctr(t) -> void: await _go(t, 37, true)   # 第三次順便量櫃檯 1 人對 3 人
 func _go(t, seed: int, ctr3: bool) -> void:
 	var T = load("res://tools/tests/market_sim_test.gd").new()
 	var pf = PF.new()
