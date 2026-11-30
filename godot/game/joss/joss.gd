@@ -118,7 +118,7 @@ static func collect_early(j: Dictionary, kind: String) -> Dictionary:
 	while j.log.size() > LOG_MAX: j.log.pop_back()
 	if s.get("cnt") is Dictionary: s.cnt["joss"] = J.num(s.cnt.get("joss", 0)) + 1
 	return {"ok": true, "id": "early", "kind": kind, "fest": fest_name(kind), "item": T("一疊冥幣", "一疊冥幣"), "sender": P(o.s), "text": txt, "note": "",
-		"shape": "box", "art": "joss_early", "rw": rw, "more": j.q.size(), "early": true, "backlog": first, "coins": c}
+		"shape": "box", "art": ("joss_early" if int(J.num(j.get("early_n", 0))) % 2 == 1 else "joss_early_b"), "rw": rw, "more": j.q.size(), "early": true, "backlog": first, "coins": c}
 static func qmul(l: int) -> float: return 1.0 + 0.2 * (clampi(l, 1, MAXLV) - 1)   # 數量倍數
 static func rare_mul(l: int) -> float: return 0.3 + 0.15 * clampi(l, 1, MAXLV)      # 稀有信權重倍數
 static func quality_text(l: int) -> String:
