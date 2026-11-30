@@ -47,4 +47,5 @@ coord-archive（本存檔：coord/、art/、avatar/、i18n/、meeting/、review/
 舊工作區 meeting/ 底下約 2GB 美術原圖冇推（太大），定稿已在 coord-archive/art 同遊戲 repo。
 
 ## 6. 開新對話時點樣叫接手（俾老闆照抄）
-「你係《過勞鬼大作戰》統籌。先讀 Project 文件 claude/HC_GhostBattles_Handover_20261130_Final.md，再由 GitHub lawrancelow/ghost-battles 嘅 coord-archive 分支讀 coord/LINES.md 同 coord/INT_STATUS.md，照住接手。」
+「你係《過勞鬼大作戰》統籌。先把 GitHub repo lawrancelow/ghost-battles 加入對話，clone 佢嘅 coord-archive 分支，讀 coord/HANDOVER_LATEST.md，再讀 coord/LINES.md 同 coord/INT_STATUS.md 尾 30 行，照住接手。」
+（Project 文件位已滿，交接只存 GitHub。）
