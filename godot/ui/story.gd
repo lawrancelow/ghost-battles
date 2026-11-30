@@ -160,11 +160,17 @@ func _show_line() -> void:
 	if talkbox != null:
 		nm.get_parent().visible = who != "旁白"; nm.text = DB.N(who)   # 只換顯示；SPEAKER_ART 照用原講者名
 		var art = "sys" if who == "系統" else DB.D.SPEAKER_ART.get(who)
+		if who == "輝哥": art = "npc_hui"   # [p75] 紙紮輝：對白頭像按行換表情（scene.face {"行號": "hui_awk"}）
+		var face_k = ""
+		if who == "輝哥":
+			var fm = sc.get("face", {})
+			face_k = str(fm.get(str(li), "hui_smirk")) + "_s" if fm is Dictionary else "hui_smirk_s"
 		if art == "youhun": art = Art.soul_of({"seed": who})   # [eastsoul] 遊魂頭像：東方亡魂（同一個講者名＝同一個樣）
 		pt.visible = art != null
 		tx.offset_left = 108 if art != null else 18
 		if art != null and art != "sys":
-			load("res://game/soul/ace_art.gd").dlg_begin(); var r = Art.portrait_region(art); load("res://game/soul/ace_art.gd").dlg_end()   # [p44] 對話：黑白無常、牛頭馬面、孟婆用手持兵器原圖
+			load("res://game/soul/ace_art.gd").dlg_begin(); var r = Art.portrait_region(art); load("res://game/soul/ace_art.gd").dlg_end()
+			if face_k != "" and PtGfx.tex(face_k) != null: var ft = PtGfx.tex(face_k); r = [ft, Rect2(0, 0, ft.get_width(), ft.get_height())]   # [p44] 對話：黑白無常、牛頭馬面、孟婆用手持兵器原圖
 			if r.size(): var at = AtlasTexture.new(); at.atlas = r[0]; at.region = r[1]; pt.texture = at
 			else: pt.visible = false; tx.offset_left = 18
 		elif art == "sys": pt.texture = null
