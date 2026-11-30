@@ -68,8 +68,9 @@ func all(t) -> void:
 	s.erase("joss"); JS.now_override = 1.0e12; s["furnaceAt"] = JS.now() - 100000.0   # 舊 CD 300 秒，過咗 100 秒
 	var j0 = JS.st()
 	_chk("舊 CD 未夠鐘：冇件", JS.count() == 0, JS.count())
-	_chk("舊 CD 未夠鐘：下一件 = 舊 CD 完", absf(J.num(j0.next) - (JS.now() + 200000.0)) < 2.0, J.num(j0.next) - JS.now())
-	JS.now_override = 1.0e12 + 201000.0
+	JS.tick()
+	_chk("[p74] 舊 CD 未夠鐘：下一件最遲 = 新間隔（唔再等舊長 CD）", J.num(j0.next) - JS.now() <= JS.interval_ms(JS.lv()) + 2.0, J.num(j0.next) - JS.now())
+	JS.now_override = 1.0e12 + maxf(201000.0, JS.interval_ms(JS.lv()) + 1000.0)
 	_chk("舊 CD 完咗 → 1 件", JS.count() == 1, JS.count())
 	# 化寶爐冇起：唔派件
 	_reset(0); JS.st()

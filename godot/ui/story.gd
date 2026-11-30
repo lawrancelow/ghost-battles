@@ -168,9 +168,12 @@ func _show_line() -> void:
 		if art == "youhun": art = Art.soul_of({"seed": who})   # [eastsoul] 遊魂頭像：東方亡魂（同一個講者名＝同一個樣）
 		pt.visible = art != null
 		tx.offset_left = 108 if art != null else 18
+		# [p75] 輝哥頭像出框（老闆：頭部要部分跑出框外）：頭像放大、向上伸出對話框頂
+		if face_k != "": pt.position = Vector2(2, -26); pt.size = Vector2(104, 132)
+		else: pt.position = Vector2(8, 22); pt.size = Vector2(92, 92)
 		if art != null and art != "sys":
 			load("res://game/soul/ace_art.gd").dlg_begin(); var r = Art.portrait_region(art); load("res://game/soul/ace_art.gd").dlg_end()
-			if face_k != "" and PtGfx.tex(face_k) != null: var ft = PtGfx.tex(face_k); r = [ft, Rect2(0, 0, ft.get_width(), ft.get_height())]   # [p44] 對話：黑白無常、牛頭馬面、孟婆用手持兵器原圖
+			if face_k != "" and PtGfx.tex(face_k) != null: var ft = PtGfx.tex(face_k); r = [ft, Rect2(0, 0, ft.get_width(), ft.get_height())]
 			if r.size(): var at = AtlasTexture.new(); at.atlas = r[0]; at.region = r[1]; pt.texture = at
 			else: pt.visible = false; tx.offset_left = 18
 		elif art == "sys": pt.texture = null
