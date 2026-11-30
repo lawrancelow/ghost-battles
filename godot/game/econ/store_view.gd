@@ -18,7 +18,7 @@ const EXTRA_USE := {
 	"coins": ["建築升級", "鬼怪升級", "招魂", "過勞鬼市集台升級"],
 	"troops": ["出擊（每 25 個一隊）", "守村防襲擾"],
 }
-const EXTRA_SRC := {"coins": ["化寶爐陽間包裹", "賣材料畀收買佬（倉庫總覽）", "過勞鬼市集賣貨", "打關卡", "開紫箱"], "troops": ["民宅（遊魂自願加入）"], "m_shoubao": ["嘆氣蒸籠", "綠箱"]}
+const EXTRA_SRC := {"coins": ["化寶爐陽間包裹", "賣材料畀紙紮輝（倉庫總覽）", "過勞鬼市集賣貨", "打關卡", "開紫箱"], "troops": ["民宅（遊魂自願加入）"], "m_shoubao": ["嘆氣蒸籠", "綠箱"]}
 
 var focus := ""        # 頂欄撳邊格入嚟（res 鍵）
 var help_txt := ""     # 嗰格嘅說明
@@ -140,15 +140,28 @@ func _row(k: String) -> Control:
 			var q = minf(floor(a), 10.0) if n == 10 else floor(a)
 			if n == -1 and q <= 10.0: continue
 			var got = q * sell_price(k)
-			var b = UIKit.btn(("賣 %s" % M.qty(q) if n == 10 else "全部賣") + "（+%s 冥幣）" % M.qty(got), "", true)
+			var yu = load("res://game/joss/joss.gd").yue()
+			var b = UIKit.btn((("賣 %s 畀輝哥" if yu else "賣 %s 給輝哥") % M.qty(q) if n == 10 else "全部賣") + "（+%s 冥幣）" % M.qty(got), "", true)
 			b.name = "Sell%s_%s" % [str(n), k]; b.add_theme_font_size_override("font_size", 13)
 			var kk: String = k; var qq: float = q
 			b.pressed.connect(func(): sell(kk, qq))
 			hb.add_child(b)
 	return pc
 
-# [p74] 收買佬：材料換冥幣（平過自己用，但前期唔使等化寶爐）。每份價錢：一級 1、二級 3、三級 6、四級以上 10
+# [p74] 紙紮輝收貨：材料換冥幣（平過自己用，但前期唔使等化寶爐）。每份價錢：一級 1、二級 3、三級 6、四級以上 10
+# 老闆 11-30：做成「賣小紙俾阿媽嘅無良紙紮鋪老闆」——陽間紙紮鋪喺陰間開咗收貨部，收平賣貴
 const SELL_P := {1: 1.0, 2: 3.0, 3: 6.0, 4: 10.0}
+# 紙紮輝（輝哥）：陽間紙紮鋪老闆，當年賣小紙俾阿福阿媽（貴價「限量版」），而家喺陰間開收貨部——收平、燒返上去再賣貴
+const HUI_LINES := [
+	["咁殘都攞嚟賣？算你一個冥幣一份，我當做慈善。", "這麼破也拿來賣？算你一個冥幣一份，我當做慈善。"],
+	["小紙用成點呀？當年我賣俾你阿媽係限量版嚟㗎，唔包退。", "小紙用得怎樣？當年我賣給你媽的是限量版，不包退。"],
+	["你阿媽成日嚟幫襯，叫佢下次買埋部紙紮冷氣，我有貨。", "你媽常常來光顧，叫她下次順便買台紙紮冷氣，我有貨。"],
+	["收貨唔講價，講價唔收貨。", "收貨不講價，講價不收貨。"],
+	["我收你一個冥幣，燒返上去賣十個，呢個叫環保循環。", "我收你一個冥幣，燒回去賣十個，這叫環保循環。"],
+	["唔好咁望住我，我都係打工——幫自己打工。", "別這樣看著我，我也是打工的——幫自己打工。"],
+	["小紙嗰對紅鞋係另外計錢㗎，你阿媽仲未找數。", "小紙那雙紅鞋是另外算錢的，你媽還沒付清。"],
+	["陽間啲人燒嘢俾你，我抽少少佣，好合理啫。", "陽間的人燒東西給你，我抽一點佣金，很合理吧。"],
+]
 static func sell_price(k: String) -> float:
 	if k in ["coins", "troops"] or k in SW.EXTRA: return 0.0
 	return float(SELL_P.get(tier_of(k), 0.0))
@@ -161,7 +174,9 @@ func sell(k: String, q: float) -> void:
 	S.res["coins"] = J.num(S.res.get("coins", 0)) + got
 	var m = get_tree().root.get_node_or_null("Main")
 	if m != null:
-		if m.has_method("show_toast"): m.show_toast("收買佬：%s ×%s → 冥幣 +%s" % [nm(k), M.qty(q), M.qty(got)])
+		var line = HUI_LINES[randi() % HUI_LINES.size()]
+		var yue = load("res://game/joss/joss.gd").yue()
+		if m.has_method("show_toast"): m.show_toast(("紙紮輝收咗%s ×%s → 冥幣 +%s\n[color=#ffd08a]輝哥：%s[/color]" if yue else "紙紮輝收了%s ×%s → 冥幣 +%s\n[color=#ffd08a]輝哥：%s[/color]") % [nm(k), M.qty(q), M.qty(got), str(line[0] if yue else line[1])])
 		if m.has_method("refresh"): m.refresh()
 	_render()
 
