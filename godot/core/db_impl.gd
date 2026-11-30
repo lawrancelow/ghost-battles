@@ -18,6 +18,8 @@ var tl_on := false
 var _tlc := {}        # 譯文快取（主角／語言一變就清）
 var _tl_vals := {}    # 已經係譯文嘅字串（避免二次查表當缺譯）
 var TL_MISS := {}     # 缺譯清單：繁中句 → 次數
+var TLP := {}         # [i18n s3] 句型模板：繁中模板（{0}{1}…）→ 譯文模板
+var _tpl_idx := {}    # 模板索引：首字 → [{re, holes, tgt}]；"" ＝ 以變數開頭嘅模板
 var pseudo := false   # +60% 長度測試模式
 var _ts_tr: Translation = null
 signal ui_lang_changed(code)
@@ -202,7 +204,7 @@ func set_pseudo(on: bool) -> void:
 
 # ---------------- [i18n] 語言表 ----------------
 func _tl_load() -> void:
-	TL = {}; TLF = {}; _tlc.clear(); _tl_vals = {}; _nc.clear(); _nsig = ""
+	TL = {}; TLF = {}; TLP = {}; _tpl_idx = {}; _tlc.clear(); _tl_vals = {}; _nc.clear(); _nsig = ""
 	tl_on = TL_LANGS.has(ui_lang)
 	if tl_on:
 		var p = "res://data/i18n/%s.json" % ui_lang
@@ -210,9 +212,12 @@ func _tl_load() -> void:
 		if o is Dictionary:
 			if o.get("t") is Dictionary: TL = o.t
 			if o.get("f") is Dictionary: TLF = o.f
+			if o.get("p") is Dictionary: TLP = o.p
 		if ui_lang == "ko":   # 韓文按「詞」斷行：音節之間插 U+2060（同 KEEP_MARK 一樣唔顯示），只會喺空格換行
 			for k in TL: TL[k] = _ko_keep(str(TL[k]))
 			for k in TLF: TLF[k] = _ko_keep(str(TLF[k]))
+		for k in TLP: TLP[k] = _ko_keep(str(TLP[k])) if ui_lang == "ko" else str(TLP[k])
+		_tpl_build()
 		for k in TL: _tl_vals[TL[k]] = true
 		for k in TLF: _tl_vals[TLF[k]] = true
 	_ts_apply()
@@ -269,6 +274,7 @@ func _N_tl(s: String) -> String:
 		if s == "阿福": r = _hero_loc(h, f)
 		else:
 			r = _tl_get(s, f)
+			if r == null and not TLP.is_empty(): r = _tl_tpl(s, f, 0)   # [i18n s3] 拼接句／printf 句：按句型模板
 			if r != null: r = _rename(str(r), h, f)
 	if r == null:
 		if tl_on: _miss(s)
@@ -302,6 +308,55 @@ func _N_zh_raw(s: String, h: Dictionary) -> String:
 	_nc = {}; var r = _N_zh(s); _nc = save_c; _nsig = save_sig
 	return r
 
+
+# ---------------- [i18n s3] 句型模板 ----------------
+# 程式拼接嘅句（"把" + 名 + "從" + 地 + "趕走了！"、"好評 %s/%s" % [...]）到出口時已經係整句，逐字查唔中。
+# 語言表 "p"：繁中模板 → 譯文模板（{0}{1}… 係變數，譯文可以調次序）。匹配到就拆出變數、逐個再查表，再填入譯文。
+# 只喺外語模式行（粵語／繁中唔載入語言表，呢度唔會行）。
+static func _re_esc(t: String) -> String:
+	var o := ""
+	for ch in t:
+		if "\\^$.|?*+()[]{}/".contains(ch): o += "\\" + ch
+		else: o += ch
+	return o
+
+func _tpl_build() -> void:
+	_tpl_idx = {}
+	var rx_h := RegEx.new(); rx_h.compile("\\{(\\d+)\\}")
+	for k in TLP:
+		var src := str(k)
+		var ms = rx_h.search_all(src)
+		if ms.is_empty(): continue
+		var pat := "^"; var holes := []; var pos := 0
+		for i in ms.size():
+			var m = ms[i]
+			pat += _re_esc(src.substr(pos, m.get_start() - pos).replace("｛", "{").replace("｝", "}"))
+			pat += "(.+)" if (i == ms.size() - 1 and m.get_end() == src.length()) else "(.+?)"
+			holes.append(int(m.get_string(1))); pos = m.get_end()
+		pat += _re_esc(src.substr(pos).replace("｛", "{").replace("｝", "}")) + "$"
+		var re := RegEx.new()
+		if re.compile(pat) != OK: continue
+		var head := "" if ms[0].get_start() == 0 else src.substr(0, 1)
+		if not _tpl_idx.has(head): _tpl_idx[head] = []
+		_tpl_idx[head].append({"re": re, "holes": holes, "tgt": str(TLP[k]), "n": src.length()})
+	for h in _tpl_idx: _tpl_idx[h].sort_custom(func(a, b): return a.n > b.n)   # 長模板（字面多）優先
+
+func _tl_tpl(s: String, f: bool, depth: int):
+	if s == "" or depth > 2: return null
+	var cands: Array = _tpl_idx.get(s.substr(0, 1), []) + _tpl_idx.get("", [])
+	for c in cands:
+		var m = c.re.search(s)
+		if m == null: continue
+		var out: String = c.tgt
+		for i in c.holes.size():
+			var a: String = m.get_string(i + 1)
+			if _has_cjk(a):
+				var t = _tl_get(a, f)
+				if t == null: t = _tl_tpl(a, f, depth + 1)
+				if t != null: a = str(t)
+			out = out.replace("{%d}" % int(c.holes[i]), a)
+		return out
+	return null
 
 # Label／Button 自動翻譯同 canvas 畫字用：整句查表（唔記入快取 _tlc 以外嘅嘢）
 func tr_ui(s: String) -> String:

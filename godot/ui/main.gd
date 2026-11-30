@@ -493,6 +493,10 @@ func _build_top() -> void:
 	var gt = load("res://ui/title/title_view.gd").tex("ico_gear")
 	if gt != null: snd.text = ""; snd.icon = gt; snd.expand_icon = true; snd.offset_left = -38; snd.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	snd.pressed.connect(func(): open_settings(false, true)); top.add_child(snd)
+	# [i18n s3] 外語模式自動縮字（粵語／繁中唔郁）
+	load("res://ui/i18n_fit.gd").add(sm, 56.0); load("res://ui/i18n_fit.gd").add(hp_tag, 33.0); load("res://ui/i18n_fit.gd").add(exp_txt, 64.0); load("res://ui/i18n_fit.gd").add(power_lbl, 80.0)
+	load("res://ui/i18n_fit.gd").add(allb, 43.0)
+	if snd.text != "": load("res://ui/i18n_fit.gd").add(snd, 35.0)
 	var help = {"wood": "槐木：村長親手砍樹，或派鬼怪去[b]伐木場[/b]伐木。", "rice": "糯米：村長親手收割，或派鬼怪去[b]糯米田[/b]割稻。", "planks": "棺材板：在[b]棺材鋪[/b]把 2 槐木做成 1 板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。", "buns": "壽包：在[b]包子鋪[/b]把 2 糯米包成 1 個（智力高的鬼包得快）。綠箱也會開出。用來升級 Lv10 以上鬼怪、出擊口糧。（Lv10 前升級改用普通包子＋冥幣）", "coins": "冥幣：打關卡、開紫箱、賣貨。Toyol 管倉庫時也會「撿到」冥幣。", "troops": "陰兵：村裡的遊魂見你有地盤，自願加入。[b]民宅[/b]越高級來得越快、上限越高。"}   # [joss] 化寶爐唔再燒冥幣
 	for k in ["wood", "rice", "coins", "troops"]:
 		var cell = PanelContainer.new(); cell.custom_minimum_size = Vector2(0, 26); cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -601,6 +605,7 @@ func _build_nav() -> void:
 		if KS.ok(): lb.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); lb.add_theme_constant_override("outline_size", 4); vb.add_theme_constant_override("separation", -4)   # [uikit] 字唔俾底條吃掉
 		vb.add_child(ic); vb.add_child(lb); b.add_child(vb); hb.add_child(b)
 		nav_btns[it[0]] = [b, ic, lb]
+		load("res://ui/i18n_fit.gd").add(lb, func(): return maxf(b.size.x - 4.0, 30.0))   # [i18n s3] 外語自動縮字
 		if it[0] == "roster" and KS.ok(): _nav_ghost_ov(ic)   # [p63] 鬼怪：出框女鬼（畫出框外、喺字底下）
 		var id: String = it[0]
 		b.pressed.connect(func(): _nav(id))

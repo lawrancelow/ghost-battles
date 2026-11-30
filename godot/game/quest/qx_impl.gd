@@ -430,6 +430,7 @@ func _mk_btn(main: Node) -> void:
 	var lb = UIKit.label("任務", 15, Color("#fbe6d6"), "serif", 900); lb.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	lb.add_theme_color_override("font_outline_color", Color(0.12, 0.04, 0.03)); lb.add_theme_constant_override("outline_size", 5)
 	lb.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; lb.position = Vector2(-6, BTN_SZ - 4); lb.size = Vector2(BTN_SZ + 12, 22); btn.add_child(lb)
+	load("res://ui/i18n_fit.gd").add(lb, BTN_SZ + 12.0)   # [i18n s3] 外語自動縮字
 	dot = Panel.new(); dot.add_theme_stylebox_override("panel", UIKit.sb(Color("#d8392b"), 10, Color("#fff3e0"), 2)); dot.size = Vector2(20, 20); dot.position = Vector2(BTN_SZ - 18, -2); dot.mouse_filter = Control.MOUSE_FILTER_IGNORE; btn.add_child(dot)
 	cnt_lbl = UIKit.label("", 12, Color.WHITE, "sans", 900); cnt_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; cnt_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	cnt_lbl.size = Vector2(20, 20); cnt_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE; dot.add_child(cnt_lbl)
