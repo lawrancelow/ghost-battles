@@ -400,7 +400,7 @@ static func chip(x: Dictionary, maxw := 300.0) -> Control:
 
 # ================= 紙紮物（有圖用圖；冇圖就程序畫：紙紮風，平塗＋深邊＋摺痕）=================
 static func draw_item(c: CanvasItem, o: Vector2, s: float, a: float, shape: String, art: String) -> void:
-	if (art == "" or not Spr.ok(art)) and Spr.ok("joss_box"): art = "joss_box"   # [p63] 冇專屬圖嘅包裹：統一用手繪紙紮盒（老闆揀 r9_parcel_b）
+	if (art == "" or not Spr.ok(art)) and Spr.ok("joss_yixiang"): art = "joss_yixiang"   # [p77b] 冇專屬圖嘅包裹後備：衣箱（r16 定稿；輪流由 Joss.parcel_art 決定）
 	if art != "" and Spr.ok(art):
 		var tx = Spr.get_tex(art); var k = s / maxf(tx.get_width() * 0.75, tx.get_height())   # [p63] 闊圖（一疊冥幣）放大啲，唔好縮到細細
 		var sz = Vector2(tx.get_width(), tx.get_height()) * k
