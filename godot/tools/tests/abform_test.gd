@@ -45,7 +45,7 @@ func mk_foe(e: String, p: float, boss := false) -> Dictionary:
 	var T = J.G.ENEMY_T[e]; var hp = (260 + 90 * p) * J.num(T[0])
 	return {"side": 1.0, "k": e, "name": str(T[2]), "hp": hp, "maxhp": hp, "atk": (16 + 7.5 * p) * J.num(T[1]), "range": 140.0 if e in ["zhiren", "penanggal"] else 46.0,
 		"spd": 58.0 if e == "xiaogui" else 42.0, "energy": 30.0 if boss else 0.0, "sk": J.G.SKILLS.get(e), "st": {}, "cd": randf() * 0.6, "boss": boss}
-# 場景：[名, 主公lv, 名鬼lv, 名鬼, 小隊數, 敵人, p, 王]
+# 場景：[名, 村長lv, 名鬼lv, 名鬼, 小隊數, 敵人, p, 王]
 const SCN := [
 	["A 早期 p3（4 隊）", 3, 6, ["afu", "n30_danxiao", "n30_maoshi"], 4, ["egui", "egui", "youhun", "egui", "youhun"], 3.0, ""],
 	["B 中期 p7（8 隊）", 8, 20, ["afu", "laojiang", "n30_jiugui"], 8, ["zombie", "shuigui", "egui", "egui", "niutou", "pocong"], 7.0, ""],

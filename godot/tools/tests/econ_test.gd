@@ -109,16 +109,16 @@ func upgrade() -> void:
 func pace() -> void:
 	_p("===== 3. 前期節奏（安頓期／練手期／正常）=====")
 	_setup(1); PACE.force = -1
-	_chk("主公 Lv1、第 1 圖＝安頓期", PACE.phase() == 0, PACE.phase())
+	_chk("村長 Lv1、第 1 圖＝安頓期", PACE.phase() == 0, PACE.phase())
 	_chk("安頓期：冇鬼潮、冇告急、冇襲擾", not PACE.wave_on() and not PACE.alarm_on() and not PACE.raid_on())
 	_chk("安頓期：襲擾 hold_reason = pace（或新手）", load("res://game/raid/raid.gd").hold_reason() in ["pace", "newbie", "story", "battle"], load("res://game/raid/raid.gd").hold_reason())
 	_S()["lv"] = 4.0
-	_chk("主公 Lv4＝練手期", PACE.phase() == 1)
+	_chk("村長 Lv4＝練手期", PACE.phase() == 1)
 	_chk("練手期鬼潮 8 分鐘一波", PACE.wave_gap() == 480.0, PACE.wave_gap())
 	_chk("練手期告急倒數 5 分鐘", PACE.alarm_t() == 300.0)
 	_chk("練手期襲擾間隔 ×1.8", PACE.raid_mul() == 1.8)
 	_S()["lv"] = 6.0
-	_chk("主公 Lv6＝正常（原數值 4 分鐘）", PACE.phase() == 2 and PACE.wave_gap() == 240.0)
+	_chk("村長 Lv6＝正常（原數值 4 分鐘）", PACE.phase() == 2 and PACE.wave_gap() == 240.0)
 	_S()["lv"] = 1.0; _S()["pace_lock"] = {"wave": true}; _S()["lv"] = 8.0
 	_chk("功能開關：pace_lock.wave 鎖住鬼潮", not PACE.wave_on())
 	_S().erase("pace_lock")
