@@ -80,7 +80,7 @@ func _galah(ctx, ty: String, a: String, w: float, h: float, sc: Dictionary, on: 
 		Art.draw_char(ctx, ty, gx, fy, bs, {"t": 0.3, "flip": true, "alpha": 1.0 if (on or k != "normal") else 0.6, "seed": a})
 		ctx.restore()
 
-# 兩條好長好多毛嘅腳（竹竿咁瘦），上半截出畫面；腳上掛住幾條紗籠
+# 兩條好長好多毛嘅腳（竹竿咁瘦），上半截出畫面
 func _legs(ctx, cx: float, h: float, foot: float, alpha: float) -> void:
 	ctx.save(); ctx.globalAlpha = alpha
 	var t = Time.get_ticks_msec() / 1000.0
@@ -113,17 +113,6 @@ func _legs(ctx, cx: float, h: float, foot: float, alpha: float) -> void:
 		# 腳掌
 		ctx.fillStyle = Color("#cfc7ba"); ctx.beginPath(); ctx.ellipse(x0 + side * 6.0, foot + 2.0, 20.0, 7.0, 0.0, 0.0, TAU); ctx.fill()
 		ctx.strokeStyle = Color("#3d2a20"); ctx.lineWidth = 2.5; ctx.stroke()
-	# 掛喺腳上嘅紗籠（甘榜晾衫）
-	var cols = [Color("#8a3b4a"), Color("#3f6a8a"), Color("#c99a3a"), Color("#4f7a4a")]
-	for i in 4:
-		var yy = foot - 150.0 - i * 120.0; var xx = cx + (34.0 if i % 2 == 0 else -34.0)
-		var sw = sin(t * 1.3 + i) * 0.06
-		ctx.save(); ctx.translate(xx, yy); ctx.rotate(sw)
-		ctx.fillStyle = cols[i]; ctx.fillRect(-26, 0, 52, 62)
-		ctx.strokeStyle = Color(0.15, 0.1, 0.08, 0.9); ctx.lineWidth = 2.0; ctx.strokeRect(-26, 0, 52, 62)
-		ctx.strokeStyle = Color(1, 0.95, 0.8, 0.35); ctx.lineWidth = 2.0
-		for r in 3: ctx.beginPath(); ctx.moveTo(-26, 14 + r * 16); ctx.lineTo(26, 14 + r * 16); ctx.stroke()
-		ctx.restore()
 	ctx.restore()
 	_anim = true
 
