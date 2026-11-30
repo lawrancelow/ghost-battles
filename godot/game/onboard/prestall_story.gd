@@ -10,7 +10,7 @@
 #   只限睇過新開場（op2_arrive／opf2_arrive）嘅存檔；舊存檔唔觸發。CHAPTERS[0].intro 亦保留 stall_hook（備用）
 extends RefCounted
 
-const EV := {"joss_repaired": "joss_reopen", "tavern_open": "tav_open", "joss_open": "joss_shift"}
+const EV := {"joss_repaired": "joss_reopen", "tavern_open": "tav_open", "joss_open": "joss_shift", "joss_second": "hui_meet"}   # [p75] 第二次收件（第一件普通包裹）→ 紙紮輝登場
 
 static func _S():
 	var S = J.G.get("S")
@@ -67,7 +67,7 @@ static func hook() -> void:
 # 化寶爐收件：開箱畫面收起之後先播劇情（唔好疊住開箱畫面）
 static var _pend = null
 static func defer_joss(r) -> void:
-	if r is Dictionary and (bool(r.get("backlog", false)) or bool(r.get("shift", false))): _pend = r
+	if r is Dictionary and (bool(r.get("backlog", false)) or bool(r.get("shift", false)) or (bool(r.get("early", false)) and scene_for("joss_second") != "")): _pend = r
 static func flush_joss() -> bool:
 	var r = _pend; _pend = null
 	return on_joss_result(r)
@@ -82,6 +82,7 @@ static func joss_mode(S = null) -> String:
 static func on_joss_result(r, cb: Callable = Callable()) -> bool:
 	if not (r is Dictionary): return false
 	if bool(r.get("backlog", false)): return play("joss_repaired", cb)
+	if bool(r.get("early", false)): return play("joss_second", cb)   # [p75] 第一件普通包裹：嫌冥幣少 → 紙紮輝登場
 	if bool(r.get("shift", false)):
 		var S = _S(); var seen = S.get("seen", {})
 		if seen is Dictionary and seen.has("joss_shift"): return false
@@ -90,3 +91,11 @@ static func on_joss_result(r, cb: Callable = Callable()) -> bool:
 		J.mc(st, "queue", ["joss_shift", cb] if cb.is_valid() else ["joss_shift"])
 		return true
 	return false
+
+# [p75] 見過紙紮輝未（倉庫總覽「賣畀輝哥」要見過先開；舊存檔／冇荒村開場嘅存檔照開）
+static func hui_met(S = null) -> bool:
+	if S == null: S = _S()
+	var seen = S.get("seen", {})
+	if not (seen is Dictionary): return true
+	if not (seen.has("op2_arrive") or seen.has("opf2_arrive")): return true
+	return seen.has("hui_meet") or seen.has("hui_meet_f") or seen.has("stall_hook")

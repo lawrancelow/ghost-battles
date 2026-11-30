@@ -134,7 +134,7 @@ func _row(k: String) -> Control:
 	var use = EXTRA_USE.get(k, []) + SW.uses(k)
 	if src.size(): vb.add_child(_rich("[color=#6e5838]來自：%s[/color]" % "、".join(_uniq(src).slice(0, 5)), 12))
 	if use.size(): vb.add_child(_rich("[color=#6e5838]用途：%s[/color]" % "、".join(_uniq(use).slice(0, 6)), 12))
-	if sell_price(k) > 0.0 and a >= 1.0:   # [p74] 老闆 11-30：大排檔前都要有冥幣來源 → 賣畀收買佬
+	if sell_price(k) > 0.0 and a >= 1.0 and load("res://game/onboard/prestall_story.gd").hui_met():   # [p74]［p75 見過紙紮輝先有］ 老闆 11-30：大排檔前都要有冥幣來源 → 賣畀收買佬
 		var hb = HBoxContainer.new(); hb.alignment = BoxContainer.ALIGNMENT_END; hb.add_theme_constant_override("separation", 8); vb.add_child(hb)
 		for n in [10, -1]:
 			var q = minf(floor(a), 10.0) if n == 10 else floor(a)
