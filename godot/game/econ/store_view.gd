@@ -18,7 +18,7 @@ const EXTRA_USE := {
 	"coins": ["建築升級", "鬼怪升級", "招魂", "過勞鬼市集台升級"],
 	"troops": ["出擊（每 25 個一隊）", "守村防襲擾"],
 }
-const EXTRA_SRC := {"coins": ["過勞鬼市集賣貨", "打關卡", "開紫箱"], "troops": ["民宅（遊魂自願加入）"], "m_shoubao": ["嘆氣蒸籠", "綠箱"]}
+const EXTRA_SRC := {"coins": ["化寶爐陽間包裹", "賣材料畀收買佬（倉庫總覽）", "過勞鬼市集賣貨", "打關卡", "開紫箱"], "troops": ["民宅（遊魂自願加入）"], "m_shoubao": ["嘆氣蒸籠", "綠箱"]}
 
 var focus := ""        # 頂欄撳邊格入嚟（res 鍵）
 var help_txt := ""     # 嗰格嘅說明
@@ -134,7 +134,36 @@ func _row(k: String) -> Control:
 	var use = EXTRA_USE.get(k, []) + SW.uses(k)
 	if src.size(): vb.add_child(_rich("[color=#6e5838]來自：%s[/color]" % "、".join(_uniq(src).slice(0, 5)), 12))
 	if use.size(): vb.add_child(_rich("[color=#6e5838]用途：%s[/color]" % "、".join(_uniq(use).slice(0, 6)), 12))
+	if sell_price(k) > 0.0 and a >= 1.0:   # [p74] 老闆 11-30：大排檔前都要有冥幣來源 → 賣畀收買佬
+		var hb = HBoxContainer.new(); hb.alignment = BoxContainer.ALIGNMENT_END; hb.add_theme_constant_override("separation", 8); vb.add_child(hb)
+		for n in [10, -1]:
+			var q = minf(floor(a), 10.0) if n == 10 else floor(a)
+			if n == -1 and q <= 10.0: continue
+			var got = q * sell_price(k)
+			var b = UIKit.btn(("賣 %s" % M.qty(q) if n == 10 else "全部賣") + "（+%s 冥幣）" % M.qty(got), "", true)
+			b.name = "Sell%s_%s" % [str(n), k]; b.add_theme_font_size_override("font_size", 13)
+			var kk: String = k; var qq: float = q
+			b.pressed.connect(func(): sell(kk, qq))
+			hb.add_child(b)
 	return pc
+
+# [p74] 收買佬：材料換冥幣（平過自己用，但前期唔使等化寶爐）。每份價錢：一級 1、二級 3、三級 6、四級以上 10
+const SELL_P := {1: 1.0, 2: 3.0, 3: 6.0, 4: 10.0}
+static func sell_price(k: String) -> float:
+	if k in ["coins", "troops"] or k in SW.EXTRA: return 0.0
+	return float(SELL_P.get(tier_of(k), 0.0))
+func sell(k: String, q: float) -> void:
+	q = minf(q, floor(SW.amt(k)))
+	if q < 1.0: return
+	if not M.take({k: q}): return
+	var got = q * sell_price(k)
+	var S = J.G.S
+	S.res["coins"] = J.num(S.res.get("coins", 0)) + got
+	var m = get_tree().root.get_node_or_null("Main")
+	if m != null:
+		if m.has_method("show_toast"): m.show_toast("收買佬：%s ×%s → 冥幣 +%s" % [nm(k), M.qty(q), M.qty(got)])
+		if m.has_method("refresh"): m.refresh()
+	_render()
 
 static func _uniq(a: Array) -> Array:
 	var o = []

@@ -168,6 +168,7 @@ static func tick() -> int:
 		if J.num(j.n) <= 0 and j.q.is_empty(): j["next"] = t + FIRST_MS / tscale()
 	elif float(l) != J.num(j.lvseen): j["lvseen"] = float(l)
 	if J.num(j.next) <= 0: j["next"] = t + interval_ms(l)
+	if J.num(j.next) > t + interval_ms(l): j["next"] = t + interval_ms(l)   # [p74] 舊存檔：以前 40 分鐘一件定落嘅「下一件」時間，縮短後即刻跟新間隔
 	var guard = 0
 	while t >= J.num(j.next) and guard < 50:
 		guard += 1
