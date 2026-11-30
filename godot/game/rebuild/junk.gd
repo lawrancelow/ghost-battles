@@ -264,6 +264,7 @@ static func hit(village, d: Dictionary) -> void:
 	J.mc(J.G.get("Sound"), "play", ["chop" if str(d.kind) in ["coffin", "weed"] else "click"])
 	if J.num(d.left) > 0:
 		_float(J.num(d.x), J.num(d.y) - 26, T("回收中…", "回收中…"), "#e8d8b0"); return
+	load("res://game/onboard/ghost_intro.gd").on_junk()   # [p84] 冒失鬼（荒村）／Polong（甘榜）
 	# 清完：回收資源
 	var s = S(); var got = []; var m = mult()
 	var RN = J.G.get("RES_NAMES")

@@ -29,6 +29,7 @@ var _tabs := []
 var _t := 0.0
 
 func _ready() -> void:
+	load("res://game/onboard/ghost_intro.gd").on_store()   # [p84] Toyol（甘榜第一次開倉庫）
 	layer = 100; name = "StoreView"
 	_root = Control.new(); _root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); _root.mouse_filter = Control.MOUSE_FILTER_STOP; add_child(_root)
 	var dim = ColorRect.new(); dim.color = Color(0.02, 0.01, 0.03, 0.75); dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); _root.add_child(dim)
@@ -172,6 +173,7 @@ func sell(k: String, q: float) -> void:
 	var got = q * sell_price(k)
 	var S = J.G.S
 	S.res["coins"] = J.num(S.res.get("coins", 0)) + got
+	load("res://game/onboard/ghost_intro.gd").on_sell()   # [p84] 孤寒鬼／白骨精（古道）
 	var m = get_tree().root.get_node_or_null("Main")
 	if m != null:
 		var line = HUI_LINES[randi() % HUI_LINES.size()]

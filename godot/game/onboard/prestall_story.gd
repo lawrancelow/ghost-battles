@@ -70,7 +70,9 @@ static func defer_joss(r) -> void:
 	if r is Dictionary and (bool(r.get("backlog", false)) or bool(r.get("shift", false)) or (bool(r.get("early", false)) and scene_for("joss_second") != "")): _pend = r
 static func flush_joss() -> bool:
 	var r = _pend; _pend = null
-	return on_joss_result(r)
+	var ok = on_joss_result(r)
+	load("res://game/onboard/ghost_intro.gd").ev("gi_yangui", true)   # [p84] 煙鬼：第一次收包裹（開箱畫面收起後；有劇情排緊就等佢播完）
+	return ok
 
 # 化寶爐模式："cash"（前期冥幣）／"offer"（大排檔後收祭品）
 static func joss_mode(S = null) -> String:

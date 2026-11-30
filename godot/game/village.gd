@@ -180,6 +180,7 @@ func _do_act(dt: float) -> void:
 				H.act = null; fx_float(H.x, H.y - 60, ("%s用完了，做好 %d 份" % [RN[src], a.done]) if a.done else ("%s不夠（要 4）" % RN[src]), "#ff9a9a"); return
 			S.res[src] = float(S.res[src]) - 4; S.res[out] = float(S.res[out]) + 2
 			var ck = "craftPlank" if plank else "craftBun"; S.cnt[ck] = int(S.cnt[ck]) + 1; G.gainExp(1); G.sound.emit("craft")
+			if not plank: load("res://game/onboard/ghost_intro.gd").ev("gi_eguiking")   # [p84] 餓鬼王
 			a.done += 1; a.n -= 1; G.quest_check()
 			var more: bool = a.n > 0 and float(S.res[src]) >= 4
 			if a.want == 1: fx_float(H.x, H.y - 60, "%s +2　好評 +1" % RN[out], "#a8ffcf"); G.praise.emit("craft")

@@ -291,6 +291,7 @@ static func _harvest(V: Dictionary, bid: String, i: int) -> void:
 	var got = M.add_capped(mid, float(n))
 	var s = S()
 	if s.get("cnt") is Dictionary: s.cnt["gather"] = J.num(s.cnt.get("gather", 0)) + 1.0
+	load("res://game/onboard/ghost_intro.gd").on_harvest(bid)   # [p84] Pelesit／Genderuwo／Jenglot／山魈／旱魃
 	var ge = J.G.get("gainExp")
 	if ge != null: J.cl(ge, null, [1.0])
 	_sound("treeFall" if str(cfg(bid).act) == "chop" else "harvest")

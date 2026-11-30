@@ -575,6 +575,7 @@ static func v_do_act(this_, dt: float) -> void:
 			if plank: S.res[out] = J.num(S.res[out]) + 2
 			else: CM.add("m_bao", 2)   # [chain]
 			var ck = "craftPlank" if plank else "craftBun"; S.cnt[ck] = J.num(S.cnt.get(ck)) + 1; gain.call(1.0); _snd("craft")
+			if not plank: load("res://game/onboard/ghost_intro.gd").ev("gi_eguiking")   # [p84] 餓鬼王
 			a["done"] = J.num(a.done) + 1; a["n"] = J.num(a.n) - 1; qcheck.call()
 			var more = J.num(a.n) > 0 and J.num(S.res[src]) >= 4
 			if J.num(a.want) == 1: _float(H.x, J.num(H.y) - 60, "%s +2　好評 +1" % J.str(RN[out]), "#a8ffcf"); _fx("praise", ["craft"])
@@ -1422,12 +1423,12 @@ static func n_bld_act(id, a, arg):
 	var S = _S(); var F = _g("F"); var sid = J.str(id); var act = J.str(a); var B = _g("BUILDINGS")[sid]; var UI = _ui()
 	if act == "build":
 		if load("res://game/rebuild/rb.gd").build_hook(sid): return "close"   # [rebuild] 荒村：清雜物→搭棚→開張
-		if not J.t(_c("canPay", [B.build])): _why(load("res://game/onboard/need.gd").bld_why(sid, "build")); return null   # [p56] 缺料講清楚
+		if not J.t(_c("canPay", [B.build])): _why(load("res://game/onboard/need.gd").bld_why(sid, "build")); load("res://game/onboard/ghost_intro.gd").on_cost_fail(B.build); return null   # [p56] 缺料講清楚；[p84] 冥幣唔夠→窮鬼
 		_snd("build"); _c("pay", [B.build]); S.bld[sid] = 1.0; _c("gainExp", [15.0]); _fx("banner", ["%s 建好了！" % J.str(B.name)]); J.mc(_g("Quest"), "check", []); BK().on_built(sid)   # [barracks] 兵營第一次建成劇情
 		load("res://ui/juice.gd").celebrate_banner(true)   # [juice] 建成：粒子＋彈＋震機
 	if act == "up":
 		var c = J.mc(F, "upCost", [id, S.bld[sid]])
-		if not J.t(_c("canPay", [c])) or J.num(S.bld[sid]) >= J.num(J.mc(F, "bldMax", [id])): _why(load("res://game/onboard/need.gd").bld_why(sid, "up")); return null   # [p56]
+		if not J.t(_c("canPay", [c])) or J.num(S.bld[sid]) >= J.num(J.mc(F, "bldMax", [id])): _why(load("res://game/onboard/need.gd").bld_why(sid, "up")); load("res://game/onboard/ghost_intro.gd").on_cost_fail(c); return null   # [p56]；[p84] 窮鬼
 		_snd("build"); _c("pay", [c]); S.bld[sid] = J.num(S.bld[sid]) + 1; _c("gainExp", [10 + 8 * J.num(S.bld[sid])]); _fx("banner", ["%s 升到 Lv %s" % [J.str(B.name), J.str(S.bld[sid])]]); J.mc(_g("Quest"), "check", [])
 		load("res://ui/juice.gd").celebrate_banner(false)   # [juice] 升級：粒子
 	if act == "craft":

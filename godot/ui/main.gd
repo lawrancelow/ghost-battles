@@ -344,6 +344,7 @@ func _process(dt: float) -> void:
 			DisplayServer.clipboard_set(log_tail(200))
 		return
 	load("res://game/pace/pace.gd").pump(self)   # [pace] 升級獎勵對白排隊：得閒＋相隔 45 秒先出
+	if not G.S.is_empty(): load("res://game/onboard/ghost_intro.gd").pump(dt)   # [p84] 名鬼插曲：待播／狀態類觸發
 	_process_js_state()
 	if not G.S.is_empty():   # [ux] 庫存監察（倉庫總覽／頂欄 +n）
 		load("res://game/econ/stock_watch.gd").tick(dt); _res_float(dt)
@@ -1202,7 +1203,7 @@ func _render_chests() -> void:
 			for i in n:
 				var gg = G.chestGain(k)
 				for r in gg: tot[r] = tot.get(r, 0) + gg[r]
-			S.chests[k] = int(S.chests[k]) - n; S.cnt.chest = int(S.cnt.chest) + n; show_toast("開箱：" + G.give(tot)); G.save(); refresh(); _render_chests()
+			S.chests[k] = int(S.chests[k]) - n; S.cnt.chest = int(S.cnt.chest) + n; show_toast("開箱：" + G.give(tot)); G.save(); refresh(); _render_chests(); load("res://game/onboard/ghost_intro.gd").ev("gi_dugui", true)   # [p84] 賭鬼
 		_row("[b]%s ×%s[/b]\n[font_size=12]%s[/font_size]" % [c[1], G.fmt(have), c[2]], [_act(UIKit.btn("開 1", "gold", true), func(): open_n.call(1), have > 0), _act(UIKit.btn("全開", "", true), func(): open_n.call(int(S.chests[k])), have > 1)])
 
 # --- 劇情／設定 ---

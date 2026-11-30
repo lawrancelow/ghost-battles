@@ -226,7 +226,7 @@ static func press_assign(e: Dictionary, gid) -> String:
 	var r = PO.assign(e, gid)
 	last_msg = r
 	if r != "ok": _rts().toast(r)
-	else: Snd.play("click")
+	else: Snd.play("click"); load("res://game/onboard/ghost_intro.gd").on_assign()   # [p84] Hantu Raya（甘榜）／倀鬼（古道）
 	open_card(e)
 	return r
 static func press_feed(e: Dictionary) -> String:

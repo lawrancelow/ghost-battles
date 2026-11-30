@@ -101,6 +101,7 @@ static func on_end(sc) -> void:
 	var QXs = load("res://game/quest/qx_impl.gd")
 	if not J.t(J.gp(sc, "headless")):   # 計數：許可證考驗用（完成一晚、嚇走幾多人）
 		QXs.bump("scareNight")
+		load("res://game/onboard/ghost_intro.gd").ev("gi_danxiao", true)   # [p84] 膽小鬼
 		var nf = 0
 		for n in J.gp(sc, "npcs") if J.gp(sc, "npcs") is Array else []: if J.t(J.gp(n, "fleeing")): nf += 1
 		if nf > 0: QXs.bump("scareFled", nf)

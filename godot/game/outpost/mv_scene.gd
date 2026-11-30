@@ -1864,7 +1864,7 @@ func tap(p: Vector2) -> void:
 				elif not IDL.unlock_req(sim, a[1])[0]:   # [idle]
 					var rq2 = IDL.unlock_req(sim, a[1])
 					_float(p + Vector2(0, -30), MD.S("unl_need", "要 %s 升到 Lv%d 先解鎖到", "要 %s 升到 Lv%d 才能解鎖") % [MD.T(MD.st_def(rq2[1]).get("n")), rq2[2]], Color("#ffb0a0"), 15); _snd("click")
-				else: _float(p + Vector2(0, -30), MD.S("no_coin", "冥幣唔夠", "冥幣不夠"), Color("#ffb0a0"), 16); _snd("click")
+				else: _float(p + Vector2(0, -30), MD.S("no_coin", "冥幣唔夠", "冥幣不夠"), Color("#ffb0a0"), 16); _snd("click"); load("res://game/onboard/ghost_intro.gd").on_no_coin()   # [p84] 窮鬼
 				return
 			"campa", "campc": camp.tap(a[0], a[1]); _snd("click"); return   # [camp]
 			"slot": _open_picker(a[1], int(a[2])); return
