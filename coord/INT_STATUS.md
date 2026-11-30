@@ -299,3 +299,7 @@
 - 11-30 16:5x [p78] 上線 ✓ live ver 78 md5 c3092d7d616cc08d0483fcfca4ee036a（main d5913173，hotfix60＝p78 39370648）；報告 docs/qa/p78/report.md；/tmp/new78 已刪。本對話最後一版，收工。
 - 11-30 17:4x [p79] Chrome 擴充連唔到（老闆用手機），ChatGPT 生成做唔到→保底：刪紗籠方塊（commit 見 p78 分支），p78galah 男女 15/0；截圖 docs/shots/p78/*galah*；未打包、未上線，等統籌
 - 11-30 18:1x [p79] 上線 ✓ live ver 79 md5 064c99aac39e28bf67baa4554bee7f3e（main b537754e，hotfix60＝p78 6281fd6d）：竹篙鬼腳換老闆 ChatGPT 圖（插曲／伏筆／加入片段）；打包版 selftest 34/34 SE 0；開發版 p78galah 15/0；截圖 docs/shots/p78/m_galah_1_feet.png、m_galah_2_tall_neck.png
+- 11-30 19:1x [美術組 galah_ks08] 內置瀏覽器 ChatGPT 係免費版、輸入框有老闆未送出草稿、冇上傳工具，冇生成；提示詞寫好 /home/claude/meeting/art_pending/galah_ks08/PROMPTS.md（參考圖 ref_KS08.jpg），交老闆自己生成
+- 11-30 20:0x [p81] 上線 ✓ live ver 81 md5 fe6749fad8a1c68fc6862c7dd92f54e7（main 7f24ef96，hotfix60＝p78 ab2a1ced）：竹篙鬼換 KS08 紗籠版（ChatGPT 生成：竹腳見腳／伏筆／加入片段，紗籠全身＋頭像），插曲背景換夜晚竹林 bg_bamboo；之前 p80（褲版，main 64b2d3c1，md5 249e9e5e…）已被 81 取代；打包版 selftest 34/34 SE 0；開發版 p78galah 15/0；截圖 docs/shots/p81/，對比圖 meeting/art_pending/galah_ks08/compare_galah_ks08.png
+- 2026-11-30 20:25 p82 上線：竹篙鬼正常高度≈阿福1.45倍、長腳等比例（大髀唔再拉瘦）、伏筆腳加粗；md5 8676ac4a990e6b42578a2959530946a8；main 0904efc4；p78=hotfix60=1c5d6a7f
+- 2026-11-30 20:42 p83 上線：竹篙鬼紗籠圖／竹腳圖由原圖重新去底，再按老闆塗色標記清走頭髮縫灰塊、右手臂與衫之間白縫；冇跑測試（老闆指示）；md5 9bfc4af960457b9d273809535ff1f91d；main 3cad9eeb；p78=hotfix60=911647d1
