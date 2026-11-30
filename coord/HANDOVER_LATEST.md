@@ -101,3 +101,8 @@
   - `art74/`：輝哥
   - 衣箱衣袋定稿 `art_pending/r16/final/`（原版封條 seal_ref.png 由老闆提供）
 - 公告欄 A 素材：`art_pending/r19/`（board_a_blank.png、README 座標）
+
+## 7. 收工前存檔（16:2x）
+- GitHub 分支（全部已推）：coord-archive（本存檔）、p78、wip-perf（三色衣箱 43122878＋作廢破紙 f2bdfe51）、i18n（63930b7e，s3prep 半成品）、wip-hf60、wip-market、wip-market-bal2（舊 worktree 未提交改動備份）、hotfix60、main。
+- 注意：新對話工作區係空嘅，要由 GitHub clone 呢啲分支接手，唔可以假設 /home/claude 仲喺度。
+- 清理記錄：coord/CLEANUP_20261130.md。meeting/ 底下 2.0G 美術原圖只喺舊工作區（太大冇推），定稿已在 coord-archive/art 同遊戲 repo。

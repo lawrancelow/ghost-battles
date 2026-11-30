@@ -291,3 +291,4 @@
 - 11-30 15:5x [翻譯組-簡中] batch1（names_ghost 307、names_item 1642、ui 6779＝8728 條）完成 → i18n/zh_hans/batch1/；OpenCC 照用 7487、規則改 103、粵語原句重寫 963、殘留粵語／港台詞人工改 175；「」0、殘留繁體 0、glossary 不一致 0；待獨立審稿
 - 11-30 15:5x [翻譯組-韓文] 大批第一批完成：names_ghost 307＋names_item 1642＝1949 條 → i18n/ko/batch1/（names_ghost.json、names_item.json、notes.md）；腳本核 0 漏 0 空 0 殘漢字、同詞一致；新詞建議入 glossary 見 notes；待獨立審稿
 - 11-30 16:0x [美術組 r20] 盤點完：TODO_20261130.md（遊戲內實缺圖只有第 3 章 Tehlah 紙紮電動轎商品圖示；5 隻巡邏鬼 pg_* 冇戰鬥骨架屬程序；第 4–6 章市集美術已過審待程序接入）。Tehlah 圖示 Gemini 生成＋去底 art_pending/r20/mvi_c3_tehlah.png（160×160），審查表 r20_tehlah 發佈；r17 三色衣箱老闆已全部選用（07:26），已從表移走
+- 11-30 16:2x [清理組] 移除 12 個已 push、乾淨嘅舊 worktree（分支保留）＋/tmp/edt 舊記錄＋live76.pck＋pycache；磁碟 2.2G→13G；清單見 /home/claude/CLEANUP_20261130.md（保留清單附理由）
