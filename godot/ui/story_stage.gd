@@ -30,7 +30,9 @@ func _draw() -> void:
 			HR.draw(ctx, x, y + (0.0 if on else 6.0), Art.char_h(ty) * ss, x > w / 2, Time.get_ticks_msec() / 1000.0)
 			ctx.restore(); _anim = true
 			continue
-		Art.draw_char(ctx, ty, x, y + (0.0 if on else 6.0), base if on else base * 0.9, {"t": 0.3, "flip": x > w / 2, "alpha": 1.0 if on else 0.45, "seed": a})
+		var bs = base if on else base * 0.9
+		if ty == "n30_hantugalah": bs *= 3.3   # [p77] 按傳說：竹篙鬼高瘦似竹竿，頭頂超出畫面，只見長腳同半截身
+		Art.draw_char(ctx, ty, x, y + (0.0 if on else 6.0), bs, {"t": 0.3, "flip": x > w / 2, "alpha": 1.0 if on else 0.45, "seed": a})
 	ACE.dlg_end()
 
 func _process(_d: float) -> void:

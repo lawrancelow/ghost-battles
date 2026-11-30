@@ -284,7 +284,7 @@ func _palm_top() -> Vector2:
 func _fx(ctx: Ctx, x: float, hy: float, ch: float, s: float) -> void:
 	var S = {"tt": t, "H": ch, "fw": 1.0}
 	for b in _active("pop"):
-		BtN30.pop(ctx, S, x, FOOT - ch * float(b.get("hy", 1.1)), str(b.text), 0.16 * ch * float(b.get("k", 1.0)), b.get("col", "#ffe066"), float(b.t), float(b.get("dur", 0.8)))
+		BtN30.pop(ctx, S, x, FOOT - ch * float(b.get("hy", 1.1)), DB.L(str(b.text)), 0.16 * ch * float(b.get("k", 1.0)), b.get("col", "#ffe066"), float(b.t), float(b.get("dur", 0.8)))
 	for b in _active("zzz"):
 		var p = t - float(b.t); var d = float(b.get("dur", 1.5))
 		if p < d:
@@ -312,7 +312,7 @@ func _fx(ctx: Ctx, x: float, hy: float, ch: float, s: float) -> void:
 	for b in _active("bonk"):
 		var p = t - float(b.t); var hp = Vector2(x + float(b.get("dx", 4.0)), FOOT - ch * float(b.get("hy", 0.9)))
 		if p < 0.15: BtMoves.burst(ctx, hp.x, hp.y, 0.4 * ch, 1 - p / 0.15, "#fff0c0", 805, 10)
-		BtN30.pop(ctx, S, hp.x + 30, hp.y - 20, str(b.get("text", "咚！")), 0.3 * ch, "#ffe066", float(b.t), 0.6)
+		BtN30.pop(ctx, S, hp.x + 30, hp.y - 20, DB.L(str(b.get("text", "咚！"))), 0.3 * ch, "#ffe066", float(b.t), 0.6)
 		if b.get("confetti", false): _confetti(ctx, hp, p)
 	var bp = _last("bump")
 	if bp != null:
