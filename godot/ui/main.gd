@@ -463,8 +463,18 @@ func _build_top() -> void:
 	if KS.ok():   # [uikit] 村長等級牌
 		var pl = StyleBoxTexture.new(); pl.texture = KS.tex("lord_plaque"); seal.add_theme_stylebox_override("panel", pl); seal.rotation = 0.0
 		seal.position = Vector2(4, 18); seal.size = Vector2(68, 66)
-	var sm = UIKit.label("村長", 11, Color("#fbe6d6"), "serif", 700); sm.position = Vector2(0, 5); sm.size = Vector2(58, 14); sm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(sm)
-	lv_lbl = UIKit.label("1", 26, Color("#fbe6d6"), "serif", 900); lv_lbl.position = Vector2(0, 20); lv_lbl.size = Vector2(seal.size.x, 36); lv_lbl.add_theme_color_override("font_outline_color", Color(0.1, 0.02, 0.02)); lv_lbl.add_theme_constant_override("outline_size", 5); lv_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(lv_lbl)
+	var lvb = KS.tex("lv_board") if KS.ok() else null
+	if lvb != null:   # [p78] 老闆 11-30 15:26 揀 A 款：小瓦頂破舊告示牌，破紙毛筆「村長」（Yuji Boku OFL 烘焙入圖），等級寫喺下面橫木牌
+		seal.add_theme_stylebox_override("panel", StyleBoxEmpty.new()); seal.rotation = 0.0
+		seal.position = Vector2(5, 1); seal.size = Vector2(70, 100); seal.name = "LvBoard"
+		var bd = TextureRect.new(); bd.name = "LvBoardTex"; bd.texture = lvb; bd.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; bd.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		bd.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); bd.mouse_filter = Control.MOUSE_FILTER_IGNORE; seal.add_child(bd)
+		lv_lbl = UIKit.label("1", 19, Color("#fff1d6"), "serif", 900); lv_lbl.name = "LvNum"; lv_lbl.position = Vector2(12, 69); lv_lbl.size = Vector2(46, 30)
+		lv_lbl.add_theme_color_override("font_outline_color", Color(0.12, 0.06, 0.03)); lv_lbl.add_theme_constant_override("outline_size", 6)
+		lv_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; lv_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER; lv_lbl.clip_text = false; seal.add_child(lv_lbl)
+	else:
+		var sm = UIKit.label("村長", 11, Color("#fbe6d6"), "serif", 700); sm.position = Vector2(0, 5); sm.size = Vector2(58, 14); sm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(sm)
+		lv_lbl = UIKit.label("1", 26, Color("#fbe6d6"), "serif", 900); lv_lbl.position = Vector2(0, 20); lv_lbl.size = Vector2(seal.size.x, 36); lv_lbl.add_theme_color_override("font_outline_color", Color(0.1, 0.02, 0.02)); lv_lbl.add_theme_constant_override("outline_size", 5); lv_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; seal.add_child(lv_lbl)
 	# 好評條
 	# [p73] 老闆 11-29：戰力同好評要分清——左邊「好評」字＋條＋數字；戰力搬去右邊（設置左邊）自成一格
 	var hp_tag = UIKit.label("好評", 12, Color("#e8d6b8"), "sans", 900); hp_tag.name = "HaopingTag"; hp_tag.position = Vector2(78, 9); hp_tag.mouse_filter = Control.MOUSE_FILTER_IGNORE

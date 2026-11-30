@@ -279,7 +279,7 @@ static func do_act(V: Dictionary, dt: float) -> void:
 		J.mc(V, "impact", [float(nd.x) + 6.0, float(nd.y) - 22.0, "wood" if str(cf.fx) == "wood" else "dust", 1.1 if first else 0.9])
 		_sound("chop")
 		_float(float(nd.x), float(nd.y) - 50.0, L("咚！", "咚！"), "#ffe9a8")
-		if first: load("res://game/onboard/ghost_intro.gd").on_chop(bid, float(nd.x), float(nd.y))   # [p77] 竹篙鬼登場插曲
+		if first: load("res://game/onboard/ghost_intro.gd").on_chop(bid, float(nd.x), float(nd.y), V)   # [p77] 竹篙鬼登場插曲
 		if J.num(e.hp[i]) > 0: return
 	else:
 		e.hp[i] = 0.0

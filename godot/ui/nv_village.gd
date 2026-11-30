@@ -573,6 +573,15 @@ func _draw_top_fx(c: CanvasItem) -> void:
 				var w = im.get_width() * s; var h = im.get_height() * s
 				c.draw_texture_rect(im, Rect2(-w / 2, -h / 2, w, h), false, Color(1, 1, 1, a))
 	c.draw_set_transform_matrix(Transform2D.IDENTITY)
+	var gf = V.get("gfeet")   # [p78] 竹篙鬼伏筆：一對好長嘅腳喺竹林閃過（1.8 秒淡入淡出，頭喺畫面外）
+	if gf is Dictionary:
+		var gt = (Time.get_ticks_msec() - int(gf.t0)) / 1000.0
+		if gt > 1.8: V.erase("gfeet")
+		else:
+			var ga = minf(1.0, gt / 0.35) * minf(1.0, (1.8 - gt) / 0.5) * 0.85
+			ctx.save(); ctx.globalAlpha = ga
+			Art.draw_char(ctx, "n30_hantugalah", float(gf.x) + gt * 22.0, float(gf.y), 900.0 / Art.char_h("n30_hantugalah"), {"t": 0.3, "flip": true, "alpha": 1.0, "seed": "gfeet"})
+			ctx.restore()
 	for cr in V.get("crows", []):
 		var ga = minf(1, (J.num(cr.life) - J.num(cr.t)) / 0.6)
 		ctx.save(); ctx.globalAlpha = ga; Art.draw_crow(ctx, J.num(cr.x), J.num(cr.y), J.num(cr.s), J.num(cr.ph), J.num(cr.vx), false); ctx.restore()

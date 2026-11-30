@@ -11,6 +11,7 @@
 #    bump  {hy,dx}                        頭頂起個大包（之後一直喺度）
 #    stars {dur,hy}                       暈圈
 #    line  {i}                            字幕換第 i 句（劇本 scenes[join_<鬼>]）
+#    size  {s0,s1,dur}                    [p78] 鬼嘅大細由 s0 變到 s1（竹篙鬼：先見腳，之後縮返正常）
 #    end  （entry.end 秒）                片段完
 #  條目冇 beats：用預設演出（行入場→出一次專屬招→逐句字幕），方便草稿成批匯入
 extends Control
@@ -119,6 +120,11 @@ func end_clip() -> void:
 	load("res://game/join/join_clip.gd").finish(get_parent())
 
 # ---------------- 畫 ----------------
+func s_now() -> float:   # [p78] size 拍子：鬼嘅大細按時間變（smoothstep）
+	var b = _last("size")
+	if b == null: return float(E.get("s", 1.5))
+	var q = clampf((t - float(b.t)) / maxf(0.01, float(b.get("dur", 1.0))), 0.0, 1.0); q = q * q * (3.0 - 2.0 * q)
+	return lerpf(float(b.s0), float(b.s1), q)
 func _active(name: String) -> Array:
 	var o = []
 	for b in beats: if str(b.do) == name and float(b.t) <= t: o.append(b)
@@ -179,7 +185,7 @@ func _draw_actor(cv: Control) -> void:
 	var ctx = BtCtx.new(cv)
 	ctx.save(); ctx.setTransform(_sc, 0, 0, _sc, _off.x + shake() * _sc, _off.y)
 	ctx.save(); ctx.beginPath(); ctx.rect(-8, 0, W + 16, H); ctx.clip()
-	var s = float(E.get("s", 1.5)); var ch = Art.char_h(k) * s
+	var s = s_now(); var ch = Art.char_h(k) * s
 	var u2 = Time.get_ticks_usec()
 	if _has_palm():
 		var top = _palm_top(); var dropped = _last("drop") != null
