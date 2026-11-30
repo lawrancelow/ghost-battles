@@ -80,7 +80,7 @@ static func _patch_list(Q) -> void:
 	by["assign:1"]["text"] = "派小紙去包子鋪打工"; by["assign:1"]["go"] = "bun"
 	by["bLevel:wood"]["onStart"] = ["ob_village"]
 	by["build:plank"]["onStart"] = ["ob_coffin"]
-	by["level:3"]["note"] = "村裡的遊魂自願當陰兵（陰兵 +60）；出村門外的過勞鬼市集開放了"
+	by["level:3"]["note"] = "村裡的遊魂自願當陰兵（陰兵 +60）"   # [qa64] 唔再講「市集開放了」：市集要過晒考核（龐總）先開，3 級講會誤導
 	Q.clear()
 	for k in EARLY: Q.append(by[k])
 	for q in rest: Q.append(q)

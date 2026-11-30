@@ -693,6 +693,9 @@ static func v_quest_target():
 		var tb = RBm.target_bld(go)
 		if not tb.is_empty(): RBm.last_kind = str(tb.kind); return [(tb.p as Vector2).x, (tb.p as Vector2).y]
 	var nl = load("res://game/onboard/need.gd").quest_lack(q)   # [p56] 缺料：箭頭／前往指去上游建築（例：民宅缺板 → 棺材鋪）
+	if not nl.is_empty() and load("res://game/onboard/need.gd")._hand_where(str(nl.k)) != "":   # [qa64] 槐木／糯米：指去有木嘅槐樹／熟咗嘅稻田（主公親手）
+		var arr = S.trees if str(nl.k) == "wood" else S.paddy
+		for j in arr.size(): if J.num(arr[j]) > 0: RBm.last_kind = "tree" if str(nl.k) == "wood" else ""; return _pos("TREE_POS" if str(nl.k) == "wood" else "PADDY_POS", j)
 	if not nl.is_empty() and POS.get(str(nl.up)) != null: return POS[str(nl.up)]
 	if go == "tree":
 		var i = -1

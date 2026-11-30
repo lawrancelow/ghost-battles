@@ -6,7 +6,8 @@ const GAP := 45.0
 static var q: Array = []
 static var last_s := -1.0e9
 static var force := false   # 測試：GB_TEST 下預設即出（舊行為），pace 測試開 force 驗排隊
-static func _now() -> float: return float(Time.get_ticks_msec()) / 1000.0
+static var t_add := 0.0   # 測試：快進時間（秒）
+static func _now() -> float: return float(Time.get_ticks_msec()) / 1000.0 + t_add
 static func on() -> bool: return force or not OS.has_environment("GB_TEST")
 static func push(sc) -> void:
 	if not on():
