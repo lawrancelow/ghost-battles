@@ -527,7 +527,7 @@
      "ctx": "key=baiwu"
     },
     {
-     "at": "ui/story_stage.gd:21",
+     "at": "ui/story_stage.gd:29",
      "ctx": "var on = a == spk or (spk == \"黑白無常\" and (a == \"白無常\" or a == \"黑無常\"))"
     }
    ],
@@ -588,7 +588,7 @@
      "ctx": "key=heiwu"
     },
     {
-     "at": "ui/story_stage.gd:21",
+     "at": "ui/story_stage.gd:29",
      "ctx": "var on = a == spk or (spk == \"黑白無常\" and (a == \"白無常\" or a == \"黑無常\"))"
     }
    ],
@@ -1463,9 +1463,9 @@
    "key": "names_ghost.14ae09d718",
    "cat": "names_ghost",
    "zh_hant": "笑到停不下來",
-   "yue": "",
+   "yue": "笑到停唔到",
    "speaker": "",
-   "n_refs": 2,
+   "n_refs": 3,
    "refs": [
     {
      "at": "data/core.json:.GHOSTS.n30_xiaosi.title",
@@ -1474,6 +1474,10 @@
     {
      "at": "data/n30_data.json:.GHOSTS.n30_xiaosi.title",
      "ctx": "key=title"
+    },
+    {
+     "at": "data/nat/skills2.json:.SUB.n30_xiaosi.name",
+     "ctx": "key=name"
     }
    ],
    "flags": [],
@@ -1800,10 +1804,10 @@
    "chars": 10
   },
   {
-   "key": "names_ghost.0a89e8164a",
+   "key": "names_ghost.c7b9a97456",
    "cat": "names_ghost",
-   "zh_hant": "鬼死咗之後嘅鬼",
-   "yue": "",
+   "zh_hant": "鬼死了之後變成的鬼",
+   "yue": "鬼死咗之後嘅鬼",
    "speaker": "",
    "n_refs": 2,
    "refs": [
@@ -1816,17 +1820,15 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "鬼死咗之后嘅鬼",
-   "chars": 7
+   "flags": [],
+   "zh_hans_draft": "鬼死了之后变成的鬼",
+   "chars": 9
   },
   {
-   "key": "names_ghost.04852d52f7",
+   "key": "names_ghost.4d470e60a9",
    "cat": "names_ghost",
-   "zh_hant": "拍拖七年，佢只係回「哦」",
-   "yue": "",
+   "zh_hant": "交往七年，他只會回「哦」",
+   "yue": "拍拖七年，佢只係回「哦」",
    "speaker": "",
    "n_refs": 2,
    "refs": [
@@ -1839,10 +1841,8 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "拍拖七年，佢只系回「哦」",
+   "flags": [],
+   "zh_hans_draft": "交往七年，他只会回「哦」",
    "chars": 9
   },
   {
@@ -2553,10 +2553,10 @@
    "chars": 5
   },
   {
-   "key": "names_ghost.fc0bc64159",
+   "key": "names_ghost.e55b4b3020",
    "cat": "names_ghost",
-   "zh_hant": "排咗三十年隊",
-   "yue": "",
+   "zh_hant": "排了三十年的隊",
+   "yue": "排咗三十年隊",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -2565,11 +2565,9 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "排咗三十年队",
-   "chars": 6
+   "flags": [],
+   "zh_hans_draft": "排了三十年的队",
+   "chars": 7
   },
   {
    "key": "names_ghost.ed1d3026bc",
@@ -2631,10 +2629,10 @@
    "chars": 5
   },
   {
-   "key": "names_ghost.9f90bf0d7b",
+   "key": "names_ghost.fc15813d35",
    "cat": "names_ghost",
-   "zh_hant": "個肚就係飯鑊",
-   "yue": "",
+   "zh_hant": "肚子就是飯鍋",
+   "yue": "個肚就係飯鑊",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -2643,10 +2641,8 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "个肚就系饭镬",
+   "flags": [],
+   "zh_hans_draft": "肚子就是饭锅",
    "chars": 6
   },
   {
@@ -2671,10 +2667,10 @@
    "chars": 3
   },
   {
-   "key": "names_ghost.1339865ac6",
+   "key": "names_ghost.e098426346",
    "cat": "names_ghost",
-   "zh_hant": "包子未出籠已經冇咗",
-   "yue": "",
+   "zh_hant": "包子還沒出籠就沒了",
+   "yue": "包子未出籠已經冇咗",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -2683,10 +2679,8 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "包子未出笼已经冇咗",
+   "flags": [],
+   "zh_hans_draft": "包子还没出笼就没了",
    "chars": 9
   },
   {
@@ -3036,10 +3030,10 @@
    "chars": 5
   },
   {
-   "key": "names_ghost.7d14359625",
+   "key": "names_ghost.4f9e074afc",
    "cat": "names_ghost",
-   "zh_hant": "下身係個漩渦",
-   "yue": "",
+   "zh_hant": "下半身是個漩渦",
+   "yue": "下身係個漩渦",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -3048,11 +3042,9 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "下身系个漩涡",
-   "chars": 6
+   "flags": [],
+   "zh_hans_draft": "下半身是个漩涡",
+   "chars": 7
   },
   {
    "key": "names_ghost.858c345995",
@@ -3472,10 +3464,10 @@
    "chars": 6
   },
   {
-   "key": "names_ghost.d4924c9f25",
+   "key": "names_ghost.412efabde4",
    "cat": "names_ghost",
-   "zh_hant": "冇頭唔怕嚇",
-   "yue": "",
+   "zh_hant": "沒頭，不怕嚇",
+   "yue": "冇頭唔怕嚇",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -3484,10 +3476,8 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "冇头唔怕吓",
+   "flags": [],
+   "zh_hans_draft": "没头，不怕吓",
    "chars": 5
   },
   {
@@ -3676,10 +3666,10 @@
    "chars": 3
   },
   {
-   "key": "names_ghost.30cb1096be",
+   "key": "names_ghost.bbbac10690",
    "cat": "names_ghost",
-   "zh_hant": "賬簿算盤一齊嚟",
-   "yue": "",
+   "zh_hant": "帳簿算盤一起來",
+   "yue": "賬簿算盤一齊嚟",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -3688,10 +3678,8 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "账簿算盘一齐嚟",
+   "flags": [],
+   "zh_hans_draft": "帐簿算盘一起来",
    "chars": 7
   },
   {
@@ -3733,10 +3721,10 @@
    "chars": 7
   },
   {
-   "key": "names_ghost.100c7aea71",
+   "key": "names_ghost.f0a28bb58a",
    "cat": "names_ghost",
-   "zh_hant": "睇場鬼",
-   "yue": "",
+   "zh_hant": "看場鬼",
+   "yue": "睇場鬼",
    "speaker": "",
    "n_refs": 2,
    "refs": [
@@ -3749,17 +3737,15 @@
      "ctx": "key=lg_dpl_boss2"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "睇场鬼",
+   "flags": [],
+   "zh_hans_draft": "看场鬼",
    "chars": 3
   },
   {
-   "key": "names_ghost.80b3660afa",
+   "key": "names_ghost.59b72b3f68",
    "cat": "names_ghost",
-   "zh_hant": "對講機唔離手",
-   "yue": "",
+   "zh_hant": "對講機不離手",
+   "yue": "對講機唔離手",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -3768,10 +3754,8 @@
      "ctx": "key=title"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "对讲机唔离手",
+   "flags": [],
+   "zh_hans_draft": "对讲机不离手",
    "chars": 6
   },
   {
@@ -5239,10 +5223,10 @@
    "chars": 2
   },
   {
-   "key": "names_ghost.61bed6b53c",
+   "key": "names_ghost.629b4021a3",
    "cat": "names_ghost",
-   "zh_hant": "企埋嚟",
-   "yue": "",
+   "zh_hant": "站過來",
+   "yue": "企埋嚟",
    "speaker": "",
    "n_refs": 2,
    "refs": [
@@ -5255,10 +5239,8 @@
      "ctx": "key=name"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "企埋嚟",
+   "flags": [],
+   "zh_hans_draft": "站过来",
    "chars": 3
   },
   {

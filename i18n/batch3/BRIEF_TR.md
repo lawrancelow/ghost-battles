@@ -29,3 +29,6 @@
 
 ## 規矩
 同統籌溝通一律用中文。唔好用任何 Fable 模型。做完用中文回覆：條數、核對結果、最難三句、要拍板的事（如有）。
+
+## 補譯 batch3b（12-02 追加）
+抽字底本 12-02 重抽（source/ 已更新，舊底本在 source_v1_20261130/）。新增未譯的 943 條（主要係 story_v2.json 新加嘅名鬼劇情、女主版場景 *_f、core.json 新鬼名同台詞）放喺 `batch3/in_b.json`。做法同上，輸出 `<語言>/batch3/story_pb.json` 同 `notes_pb.md`。**必須先讀同語言已審定嘅 story_p1–p4.json、CONSOLIDATE.md、glossary.md（第三批新節）**，同一人物、同一梗、男女版同場景要同已譯部分一致（女主版場景 *_f 要對照男主版譯文）。

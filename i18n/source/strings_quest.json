@@ -172,460 +172,6 @@
    "chars": 14
   },
   {
-   "key": "quest.39f0c1b811",
-   "cat": "quest",
-   "zh_hant": "膽小鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 9,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_danxiao.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_danxiao[2]",
-     "ctx": "key=n30_danxiao"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_danxiao.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_danxiao[2]",
-     "ctx": "key=n30_danxiao"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_danxiao[0][0]",
-     "ctx": "key=n30_danxiao"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_danxiao[2][0]",
-     "ctx": "key=n30_danxiao"
-    }
-   ],
-   "flags": [],
-   "zh_hans_draft": "胆小鬼",
-   "chars": 3
-  },
-  {
-   "key": "quest.b00c0e8c50",
-   "cat": "quest",
-   "zh_hant": "冒失鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 8,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_maoshi.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_maoshi[2]",
-     "ctx": "key=n30_maoshi"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_maoshi.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_maoshi[2]",
-     "ctx": "key=n30_maoshi"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_maoshi[0][0]",
-     "ctx": "key=n30_maoshi"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_maoshi[2][0]",
-     "ctx": "key=n30_maoshi"
-    }
-   ],
-   "flags": [],
-   "zh_hans_draft": "冒失鬼",
-   "chars": 3
-  },
-  {
-   "key": "quest.bf62d4cf13",
-   "cat": "quest",
-   "zh_hant": "煙鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 9,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_yangui.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_yangui[2]",
-     "ctx": "key=n30_yangui"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_yangui.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_yangui[2]",
-     "ctx": "key=n30_yangui"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_yangui[0][0]",
-     "ctx": "key=n30_yangui"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_yangui[2][0]",
-     "ctx": "key=n30_yangui"
-    }
-   ],
-   "flags": [],
-   "zh_hans_draft": "烟鬼",
-   "chars": 2
-  },
-  {
-   "key": "quest.72d1b1fd80",
-   "cat": "quest",
-   "zh_hant": "酒鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 9,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_jiugui.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_jiugui[2]",
-     "ctx": "key=n30_jiugui"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_jiugui.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_jiugui[2]",
-     "ctx": "key=n30_jiugui"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_jiugui[0][0]",
-     "ctx": "key=n30_jiugui"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_jiugui[2][0]",
-     "ctx": "key=n30_jiugui"
-    }
-   ],
-   "flags": [],
-   "zh_hans_draft": "酒鬼",
-   "chars": 2
-  },
-  {
-   "key": "quest.6c07b5b95a",
-   "cat": "quest",
-   "zh_hant": "賭鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 10,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_dugui.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_dugui[2]",
-     "ctx": "key=n30_dugui"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_dugui.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_dugui[2]",
-     "ctx": "key=n30_dugui"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_dugui[0][0]",
-     "ctx": "key=n30_dugui"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_dugui[2][0]",
-     "ctx": "key=n30_dugui"
-    }
-   ],
-   "flags": [
-    "dict_key"
-   ],
-   "zh_hans_draft": "赌鬼",
-   "chars": 2
-  },
-  {
-   "key": "quest.3833a7e51d",
-   "cat": "quest",
-   "zh_hant": "討債鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 10,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_taozhai.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_taozhai[2]",
-     "ctx": "key=n30_taozhai"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_taozhai.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_taozhai[2]",
-     "ctx": "key=n30_taozhai"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_taozhai[0][0]",
-     "ctx": "key=n30_taozhai"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_taozhai[2][0]",
-     "ctx": "key=n30_taozhai"
-    }
-   ],
-   "flags": [
-    "dict_key"
-   ],
-   "zh_hans_draft": "讨债鬼",
-   "chars": 3
-  },
-  {
-   "key": "quest.732427a9fa",
-   "cat": "quest",
-   "zh_hant": "吊死鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 9,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_diaosi.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_diaosi[2]",
-     "ctx": "key=n30_diaosi"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_diaosi.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_diaosi[2]",
-     "ctx": "key=n30_diaosi"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_diaosi[0][0]",
-     "ctx": "key=n30_diaosi"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_diaosi[2][0]",
-     "ctx": "key=n30_diaosi"
-    }
-   ],
-   "flags": [],
-   "zh_hans_draft": "吊死鬼",
-   "chars": 3
-  },
-  {
-   "key": "quest.89977234be",
-   "cat": "quest",
-   "zh_hant": "無頭鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 10,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_wutou.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_wutou[2]",
-     "ctx": "key=n30_wutou"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_wutou.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_wutou[2]",
-     "ctx": "key=n30_wutou"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_wutou[0][0]",
-     "ctx": "key=n30_wutou"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_wutou[2][0]",
-     "ctx": "key=n30_wutou"
-    }
-   ],
-   "flags": [
-    "dict_key"
-   ],
-   "zh_hans_draft": "无头鬼",
-   "chars": 3
-  },
-  {
-   "key": "quest.f160d5667e",
-   "cat": "quest",
-   "zh_hant": "白骨精",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 10,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_baigujing.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_baigujing[2]",
-     "ctx": "key=n30_baigujing"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_baigujing.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_baigujing[2]",
-     "ctx": "key=n30_baigujing"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_baigujing[0][0]",
-     "ctx": "key=n30_baigujing"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_baigujing[2][0]",
-     "ctx": "key=n30_baigujing"
-    }
-   ],
-   "flags": [
-    "dict_key"
-   ],
-   "zh_hans_draft": "白骨精",
-   "chars": 3
-  },
-  {
-   "key": "quest.4d79abe875",
-   "cat": "quest",
-   "zh_hant": "山魈",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 14,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_shanxiao.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_shanxiao[2]",
-     "ctx": "key=n30_shanxiao"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_shanxiao.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_shanxiao[2]",
-     "ctx": "key=n30_shanxiao"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_shanxiao[0][0]",
-     "ctx": "key=n30_shanxiao"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_shanxiao[2][0]",
-     "ctx": "key=n30_shanxiao"
-    }
-   ],
-   "flags": [
-    "dict_key"
-   ],
-   "zh_hans_draft": "山魈",
-   "chars": 2
-  },
-  {
-   "key": "quest.0c93c27add",
-   "cat": "quest",
-   "zh_hant": "夜叉",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 9,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_yecha.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_yecha[2]",
-     "ctx": "key=n30_yecha"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_yecha.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_yecha[2]",
-     "ctx": "key=n30_yecha"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_yecha[0][0]",
-     "ctx": "key=n30_yecha"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_yecha[2][0]",
-     "ctx": "key=n30_yecha"
-    }
-   ],
-   "flags": [],
-   "zh_hans_draft": "夜叉",
-   "chars": 2
-  },
-  {
-   "key": "quest.d4eff4de16",
-   "cat": "quest",
-   "zh_hant": "旱魃",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 9,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.n30_hanba.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.n30_hanba[2]",
-     "ctx": "key=n30_hanba"
-    },
-    {
-     "at": "data/n30_data.json:.GHOSTS.n30_hanba.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/n30_data.json:.ENEMY_T.n30_hanba[2]",
-     "ctx": "key=n30_hanba"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_hanba[0][0]",
-     "ctx": "key=n30_hanba"
-    },
-    {
-     "at": "data/quests.json:.recruit.n30_hanba[2][0]",
-     "ctx": "key=n30_hanba"
-    }
-   ],
-   "flags": [],
-   "zh_hans_draft": "旱魃",
-   "chars": 2
-  },
-  {
    "key": "quest.28d7ad92c4",
    "cat": "quest",
    "zh_hant": "唐傘妖",
@@ -1415,45 +961,6 @@
    "flags": [],
    "zh_hans_draft": "大象踩扁鬼",
    "chars": 5
-  },
-  {
-   "key": "quest.edf7c7910b",
-   "cat": "quest",
-   "zh_hant": "推磨鬼",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 11,
-   "refs": [
-    {
-     "at": "data/core.json:.GHOSTS.pg_tuimo.name",
-     "ctx": "key=name"
-    },
-    {
-     "at": "data/core.json:.ENEMY_T.pg_tuimo[2]",
-     "ctx": "key=pg_tuimo"
-    },
-    {
-     "at": "data/quests.json:.recruit.pg_tuimo[0][0]",
-     "ctx": "key=pg_tuimo"
-    },
-    {
-     "at": "data/quests.json:.recruit.pg_tuimo[2][0]",
-     "ctx": "key=pg_tuimo"
-    },
-    {
-     "at": "data/quests.json:.recruit.pg_tuimo[4][0]",
-     "ctx": "key=pg_tuimo"
-    },
-    {
-     "at": "data/nat/codex.json:.LIST[68].name",
-     "ctx": "key=name"
-    }
-   ],
-   "flags": [
-    "dict_key"
-   ],
-   "zh_hans_draft": "推磨鬼",
-   "chars": 3
   },
   {
    "key": "quest.2c4c40a510",
@@ -3975,23 +3482,6 @@
    "chars": 12
   },
   {
-   "key": "quest.8b9e7efbc7",
-   "cat": "quest",
-   "zh_hant": "唧！唧唧！唧唧唧唧！",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.side[5].start.lines[0][1]",
-     "ctx": "key=lines"
-    }
-   ],
-   "flags": [],
-   "zh_hans_draft": "唧！唧唧！唧唧唧唧！",
-   "chars": 7
-  },
-  {
    "key": "quest.5668187410",
    "cat": "quest",
    "zh_hant": "拿下椰林深處（Hantu Raya、Polong）",
@@ -5814,34 +5304,15 @@
    "chars": 41
   },
   {
-   "key": "quest.7c072a330e",
-   "cat": "quest",
-   "zh_hant": "我唔使排。間舖係我嘅。",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.beats[24].story.lines_f[1][1][0]",
-     "ctx": "key=lines_f"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "我唔使排。间舖系我嘅。",
-   "chars": 9
-  },
-  {
    "key": "quest.789e7f39e6",
    "cat": "quest",
    "zh_hant": "我不用排。這家店是我的。",
-   "yue": "",
+   "yue": "我唔使排。間舖係我嘅。",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.beats[24].story.lines_f[1][1][1]",
+     "at": "data/quests.json:.beats[24].story.lines_f[1][1]",
      "ctx": "key=lines_f"
     }
    ],
@@ -7043,34 +6514,15 @@
    "chars": 8
   },
   {
-   "key": "quest.15297932b1",
-   "cat": "quest",
-   "zh_hant": "……即係我唔使俾錢？",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_guhangui[2][1][0]",
-     "ctx": "key=n30_guhangui"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "……即系我唔使俾钱？",
-   "chars": 7
-  },
-  {
    "key": "quest.2faa621df1",
    "cat": "quest",
    "zh_hant": "……也就是我不用付錢？",
-   "yue": "",
+   "yue": "……即係我唔使俾錢？",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_guhangui[2][1][1]",
+     "at": "data/quests.json:.recruit.n30_guhangui[2][1]",
      "ctx": "key=n30_guhangui"
     }
    ],
@@ -7079,34 +6531,15 @@
    "chars": 8
   },
   {
-   "key": "quest.5c5450262b",
-   "cat": "quest",
-   "zh_hant": "唔使。",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_guhangui[3][1][0]",
-     "ctx": "key=n30_guhangui"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "唔使。",
-   "chars": 2
-  },
-  {
    "key": "quest.ca942de3ac",
    "cat": "quest",
    "zh_hant": "不用。",
-   "yue": "",
+   "yue": "唔使。",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_guhangui[3][1][1]",
+     "at": "data/quests.json:.recruit.n30_guhangui[3][1]",
      "ctx": "key=n30_guhangui"
     }
    ],
@@ -7285,34 +6718,15 @@
    "chars": 14
   },
   {
-   "key": "quest.a14c82b1a5",
-   "cat": "quest",
-   "zh_hant": "見到。佢喺度望住我。",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_wutou[1][1][0]",
-     "ctx": "key=n30_wutou"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "见到。佢喺度望住我。",
-   "chars": 8
-  },
-  {
    "key": "quest.4ffda8368b",
    "cat": "quest",
    "zh_hant": "看到了。它在看著我。",
-   "yue": "",
+   "yue": "見到。佢喺度望住我。",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_wutou[1][1][1]",
+     "at": "data/quests.json:.recruit.n30_wutou[1][1]",
      "ctx": "key=n30_wutou"
     }
    ],
@@ -7457,34 +6871,15 @@
    "chars": 15
   },
   {
-   "key": "quest.6bdf1388a1",
-   "cat": "quest",
-   "zh_hant": "唔緊要，返村慢慢諗。",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_changgui[5][1][0]",
-     "ctx": "key=n30_changgui"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "唔紧要，返村慢慢谂。",
-   "chars": 8
-  },
-  {
    "key": "quest.4ca7e87004",
    "cat": "quest",
    "zh_hant": "沒關係，回村慢慢想。",
-   "yue": "",
+   "yue": "唔緊要，返村慢慢諗。",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_changgui[5][1][1]",
+     "at": "data/quests.json:.recruit.n30_changgui[5][1]",
      "ctx": "key=n30_changgui"
     }
    ],
@@ -7612,34 +7007,15 @@
    "chars": 18
   },
   {
-   "key": "quest.50dda76ede",
-   "cat": "quest",
-   "zh_hant": "咁有乜嘢食？",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_baigujing[2][1][0]",
-     "ctx": "key=n30_baigujing"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "咁有乜嘢食？",
-   "chars": 5
-  },
-  {
    "key": "quest.407dc4718a",
    "cat": "quest",
    "zh_hant": "那有什麼吃的？",
-   "yue": "",
+   "yue": "咁有乜嘢食？",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_baigujing[2][1][1]",
+     "at": "data/quests.json:.recruit.n30_baigujing[2][1]",
      "ctx": "key=n30_baigujing"
     }
    ],
@@ -8736,34 +8112,15 @@
    "chars": 12
   },
   {
-   "key": "quest.4d24905356",
-   "cat": "quest",
-   "zh_hant": "……（諗咗好耐）……你點解唔早啲講？",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_churel[4][1][0]",
-     "ctx": "key=n30_churel"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "……（谂咗好耐）……你点解唔早啲讲？",
-   "chars": 11
-  },
-  {
    "key": "quest.a42a9aaf69",
    "cat": "quest",
    "zh_hant": "……（想了很久）……你為什麼不早點說？",
-   "yue": "",
+   "yue": "……（諗咗好耐）……你點解唔早啲講？",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_churel[4][1][1]",
+     "at": "data/quests.json:.recruit.n30_churel[4][1]",
      "ctx": "key=n30_churel"
     }
    ],
@@ -8840,34 +8197,15 @@
    "chars": 10
   },
   {
-   "key": "quest.1cc0a3d99e",
-   "cat": "quest",
-   "zh_hant": "佢收咗工好耐。",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_maenak[1][1][0]",
-     "ctx": "key=n30_maenak"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "佢收咗工好耐。",
-   "chars": 6
-  },
-  {
    "key": "quest.7e1bc3794e",
    "cat": "quest",
    "zh_hant": "他早就下班了。",
-   "yue": "",
+   "yue": "佢收咗工好耐。",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_maenak[1][1][1]",
+     "at": "data/quests.json:.recruit.n30_maenak[1][1]",
      "ctx": "key=n30_maenak"
     }
    ],
@@ -8876,34 +8214,15 @@
    "chars": 6
   },
   {
-   "key": "quest.73f2ee0922",
-   "cat": "quest",
-   "zh_hant": "咁佢點解唔返嚟？",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_maenak[2][1][0]",
-     "ctx": "key=n30_maenak"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "咁佢点解唔返嚟？",
-   "chars": 7
-  },
-  {
    "key": "quest.19c824e6dc",
    "cat": "quest",
    "zh_hant": "那他為什麼不回來？",
-   "yue": "",
+   "yue": "咁佢點解唔返嚟？",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_maenak[2][1][1]",
+     "at": "data/quests.json:.recruit.n30_maenak[2][1]",
      "ctx": "key=n30_maenak"
     }
    ],
@@ -9184,34 +8503,15 @@
    "chars": 8
   },
   {
-   "key": "quest.bf2f5a697c",
-   "cat": "quest",
-   "zh_hant": "你係咪俾人唔要咗？",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_kasaobake[1][1][0]",
-     "ctx": "key=n30_kasaobake"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "你系咪俾人唔要咗？",
-   "chars": 8
-  },
-  {
    "key": "quest.ee08317ab4",
    "cat": "quest",
    "zh_hant": "你是不是被人丟了？",
-   "yue": "",
+   "yue": "你係咪俾人唔要咗？",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_kasaobake[1][1][1]",
+     "at": "data/quests.json:.recruit.n30_kasaobake[1][1]",
      "ctx": "key=n30_kasaobake"
     }
    ],
@@ -9322,34 +8622,15 @@
    "chars": 7
   },
   {
-   "key": "quest.6af74018de",
-   "cat": "quest",
-   "zh_hant": "咁我啱晒。我照住你哋返屋企。",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_chochin[4][1][0]",
-     "ctx": "key=n30_chochin"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "咁我啱晒。我照住你哋返屋企。",
-   "chars": 12
-  },
-  {
    "key": "quest.67b7892428",
    "cat": "quest",
    "zh_hant": "那我正合適。我照著你們回家。",
-   "yue": "",
+   "yue": "咁我啱晒。我照住你哋返屋企。",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_chochin[4][1][1]",
+     "at": "data/quests.json:.recruit.n30_chochin[4][1]",
      "ctx": "key=n30_chochin"
     }
    ],
@@ -9936,34 +9217,15 @@
    "chars": 17
   },
   {
-   "key": "quest.fdf9fda02a",
-   "cat": "quest",
-   "zh_hant": "咁你仲影？",
-   "yue": "",
-   "speaker": "",
-   "n_refs": 1,
-   "refs": [
-    {
-     "at": "data/quests.json:.recruit.n30_zipai[3][1][0]",
-     "ctx": "key=n30_zipai"
-    }
-   ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "咁你仲影？",
-   "chars": 4
-  },
-  {
    "key": "quest.14096052e0",
    "cat": "quest",
    "zh_hant": "那你還拍？",
-   "yue": "",
+   "yue": "咁你仲影？",
    "speaker": "",
    "n_refs": 1,
    "refs": [
     {
-     "at": "data/quests.json:.recruit.n30_zipai[3][1][1]",
+     "at": "data/quests.json:.recruit.n30_zipai[3][1]",
      "ctx": "key=n30_zipai"
     }
    ],
@@ -11757,10 +11019,10 @@
    "chars": 4
   },
   {
-   "key": "quest.9e1f5dd8c3",
+   "key": "quest.67755a5975",
    "cat": "quest",
-   "zh_hant": "每做 n 件 out 扣一次 in；台每轉出 out(lv) 件，扣 in × out(lv) ÷ n；唔夠一轉就等料",
-   "yue": "",
+   "zh_hant": "每做 n 件 out 扣一次 in；工作台每轉出 out(lv) 件，扣 in × out(lv) ÷ n；不夠一輪就等材料",
+   "yue": "每做 n 件 out 扣一次 in；台每轉出 out(lv) 件，扣 in × out(lv) ÷ n；唔夠一轉就等料",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -11769,11 +11031,9 @@
      "ctx": "key=recipe"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "每做 n 件 out 扣一次 in；台每转出 out(lv) 件，扣 in × out(lv) ÷ n；唔够一转就等料",
-   "chars": 19
+   "flags": [],
+   "zh_hans_draft": "每做 n 件 out 扣一次 in；工作台每转出 out(lv) 件，扣 in × out(lv) ÷ n；不够一轮就等材料",
+   "chars": 22
   },
   {
    "key": "quest.934a38c253",
@@ -11810,10 +11070,10 @@
    "chars": 10
   },
   {
-   "key": "quest.69cef998dd",
+   "key": "quest.887e97bfc9",
    "cat": "quest",
-   "zh_hant": "ci：移動村去到第幾張圖（0 起）先起得；cost：起建築要嘅材料",
-   "yue": "",
+   "zh_hant": "ci：移動村要到第幾張地圖（從 0 起算）才能建造；cost：建造建築需要的材料",
+   "yue": "ci：移動村去到第幾張圖（0 起）先起得；cost：起建築要嘅材料",
    "speaker": "",
    "n_refs": 1,
    "refs": [
@@ -11822,11 +11082,9 @@
      "ctx": "key=unlock"
     }
    ],
-   "flags": [
-    "yue_only"
-   ],
-   "zh_hans_draft": "ci：移动村去到第几张图（0 起）先起得；cost：起建筑要嘅材料",
-   "chars": 20
+   "flags": [],
+   "zh_hans_draft": "ci：移动村要到第几张地图（从 0 起算）才能建造；cost：建造建筑需要的材料",
+   "chars": 26
   },
   {
    "key": "quest.e8106521fb",
@@ -12606,10 +11864,10 @@
    "chars": 41
   },
   {
-   "key": "quest.9835a7a9e6",
+   "key": "quest.8c7bf99b1c",
    "cat": "quest",
-   "zh_hant": "霧谷茶葉沖枯井水；檸檬掉到高腳屋底下，Mae Nak 把手伸長兩丈撿上來，所以每杯都是剛撿的。",
-   "yue": "霧谷茶葉沖枯井水；檸檬跌咗落高腳屋底，Mae Nak 隻手伸長兩丈執返上嚟，所以杯杯都係啱啱執嘅。",
+   "zh_hant": "霧谷茶葉沖枯井水；青檸掉到高腳屋底下，Mae Nak 把手伸長兩丈撿上來，所以每杯都是剛撿的。",
+   "yue": "霧谷茶葉沖枯井水；青檸跌咗落高腳屋底，Mae Nak 隻手伸長兩丈執返上嚟，所以杯杯都係啱啱執嘅。",
    "speaker": "",
    "n_refs": 2,
    "refs": [
@@ -12623,7 +11881,7 @@
     }
    ],
    "flags": [],
-   "zh_hans_draft": "雾谷茶叶冲枯井水；柠檬掉到高脚屋底下，Mae Nak 把手伸长两丈捡上来，所以每杯都是刚捡的。",
+   "zh_hans_draft": "雾谷茶叶冲枯井水；青柠掉到高脚屋底下，Mae Nak 把手伸长两丈捡上来，所以每杯都是刚捡的。",
    "chars": 35
   },
   {
@@ -12648,10 +11906,10 @@
    "chars": 37
   },
   {
-   "key": "quest.eea3b71517",
+   "key": "quest.626707ce46",
    "cat": "quest",
-   "zh_hant": "一片生膠片包住竹紙能吹兩個；吹氣的那位在水底，每吹一個要喝一杯凍檸茶才夠力氣，你只聽到他說「放心，不會沉」。",
-   "yue": "一塊生膠片包竹紙吹得兩個；吹氣嗰個喺水底，每吹一個要飲杯凍檸茶先夠氣，你淨係聽到佢講「放心，唔會沉」。",
+   "zh_hant": "一片生膠片包住竹紙能吹兩個；吹氣的那位在水底，每吹一個要喝一杯凍青檸茶才夠力氣，你只聽到他說「放心，不會沉」。",
+   "yue": "一塊生膠片包竹紙吹得兩個；吹氣嗰個喺水底，每吹一個要飲杯凍青檸茶先夠氣，你淨係聽到佢講「放心，唔會沉」。",
    "speaker": "",
    "n_refs": 2,
    "refs": [
@@ -12665,8 +11923,8 @@
     }
    ],
    "flags": [],
-   "zh_hans_draft": "一片生胶片包住竹纸能吹两个；吹气的那位在水底，每吹一个要喝一杯冻柠茶才够力气，你只听到他说「放心，不会沉」。",
-   "chars": 47
+   "zh_hans_draft": "一片生胶片包住竹纸能吹两个；吹气的那位在水底，每吹一个要喝一杯冻青柠茶才够力气，你只听到他说「放心，不会沉」。",
+   "chars": 48
   },
   {
    "key": "quest.2e2ab38469",
@@ -13746,11 +13004,15 @@
    "zh_hant": "買了的鬼會留下當義勇軍，幫忙守村",
    "yue": "買咗嘅鬼會留低做義勇軍，幫手守村",
    "speaker": "",
-   "n_refs": 2,
+   "n_refs": 3,
    "refs": [
     {
      "at": "data/nat/chain.json:.STRINGS.gear_tip",
      "ctx": "key=gear_tip"
+    },
+    {
+     "at": "game/outpost/chain_panel.gd:427",
+     "ctx": "v.add_child(_wl(S(\"cp_gear\", \"裝備：攻 +%s　防 +%s　血 +%s\", \"裝備：攻 +%s　防 +%s　血 +%s\") % [qty(J.num(gd.get(\"atk\", 0))), qty(J.num(gd.get(\"def\", 0))), qty(J.num(gd.get(\"hp"
     },
     {
      "at": "game/outpost/chain_panel.gd:427",

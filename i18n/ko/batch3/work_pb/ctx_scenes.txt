@@ -1,0 +1,2445 @@
+### gi_laojiang  title=老殭
+0|旁白|義莊後院，阿福敲了一下銅鑼。「噹——」一排殭屍立刻跳出來，排好隊。
+    NEW story.b8a8fa0f2d
+1|旁白|銅鑼下面的舊錄音機自己響起：「生人迴避——」
+    NEW story.8a1a807ba2
+2|老殭|（跳）（跳）（跳）
+    NEW story.1f22a4f2cc
+3|系統|叮！語言包：對方以跳躍溝通，請參考《跳躍語》附錄～
+    NEW story.5e04bfe2c2
+4|小紙|少爺，跳三下，應該是「到」。
+    NEW story.1efd33acf0
+5|阿福|你們的趕屍匠呢？
+    NEW story.4039af7f65
+6|老殭|（跳）……（跳）（跳）
+    NEW story.9fc444c17d
+7|小紙|他說：趕屍匠走失了。沒人敲鑼，他們不知道什麼時候下班。
+    NEW story.d1ba4c6783
+8|阿福|（再敲一下）下班！
+    NEW story.fdde594c74
+9|旁白|整排殭屍跳回義莊，門關上了。過了一會兒，門又開了——整排殭屍又跳了出來。
+    NEW story.e04921e38c
+10|小紙|少爺，他們說：沒人說「辛苦了」，就是要加班。
+    NEW story.f1d21ab8e8
+11|老殭|（跳）（跳）
+    NEW story.b372b72881
+### gi_laojiang_f  title=老殭
+0|旁白|義莊後院，阿福敲了一下銅鑼。「噹——」一排殭屍立刻跳出來，排好隊。
+    NEW story.b8a8fa0f2d
+1|旁白|銅鑼下面的舊錄音機自己響起：「生人迴避——」
+    NEW story.8a1a807ba2
+2|老殭|（跳）（跳）（跳）
+    NEW story.1f22a4f2cc
+3|系統|叮！語言包：對方以跳躍溝通，請參考《跳躍語》附錄～
+    NEW story.5e04bfe2c2
+4|小紙|大小姐，跳三下，應該是「到」。
+    NEW story.be29fa6aaa
+5|阿福|你們的趕屍匠呢？
+    NEW story.4039af7f65
+6|老殭|（跳）……（跳）（跳）
+    NEW story.9fc444c17d
+7|小紙|他說：趕屍匠走失了。沒人敲鑼，他們不知道什麼時候下班。
+    NEW story.d1ba4c6783
+8|阿福|（再敲一下）下班！
+    NEW story.fdde594c74
+9|旁白|整排殭屍跳回義莊，門關上了。過了一會兒，門又開了——整排殭屍又跳了出來。
+    NEW story.e04921e38c
+10|小紙|大小姐，他們說：沒人說「辛苦了」，就是要加班。
+    NEW story.c326057b48
+11|老殭|（跳）（跳）
+    NEW story.b372b72881
+### gi_hanba  title=旱魃
+0|旁白|一刀割下禾稈坡，整片禾稈立刻乾到冒煙。
+    NEW story.127d339a3f
+1|旱魃|赫赫炎炎，云我無所。
+    NEW story.dd9834c7f1
+2|系統|叮！偵測到《詩經》四言。本機溫度過高，已自動降頻，翻譯速度：每分鐘一個字～
+    NEW story.43cddf3025
+3|阿福|你是……旱魃？
+    NEW story.143320a4bf
+4|旱魃|人人見到我都關門。沒有朋友。
+    NEW story.9c4006c7d9
+5|小紙|少爺，他渾身熱烘烘的，可以幫我們曬糯米。
+    NEW story.9f688c04e9
+6|旁白|旱魃很久沒人找他做事，眼眶都濕了——一滴眼淚立刻蒸發。
+    NEW story.5f6ea371cd
+7|系統|叮！第一句翻譯完成：「熱死了，沒地方躲。」
+    NEW story.3083bda1fe
+8|系統|叮！意譯：「有沒有冰檸檬茶？」
+    NEW story.077bc7f57a
+### gi_hanba_f  title=旱魃
+0|旁白|一刀割下禾稈坡，整片禾稈立刻乾到冒煙。
+    NEW story.127d339a3f
+1|旱魃|赫赫炎炎，云我無所。
+    NEW story.dd9834c7f1
+2|系統|叮！偵測到《詩經》四言。本機溫度過高，已自動降頻，翻譯速度：每分鐘一個字～
+    NEW story.43cddf3025
+3|阿福|你是……旱魃？
+    NEW story.143320a4bf
+4|旱魃|人人見到我都關門。沒有朋友。
+    NEW story.9c4006c7d9
+5|小紙|大小姐，他渾身熱烘烘的，可以幫我們曬糯米。
+    NEW story.c207eb7c3b
+6|旁白|旱魃很久沒人找他做事，眼眶都濕了——一滴眼淚立刻蒸發。
+    NEW story.5f6ea371cd
+7|系統|叮！第一句翻譯完成：「熱死了，沒地方躲。」
+    NEW story.3083bda1fe
+8|系統|叮！意譯：「有沒有冰檸檬茶？」
+    NEW story.077bc7f57a
+### gi_yecha  title=夜叉
+0|旁白|斷橋渡口，橋頭站著一個拿著鋼叉的鬼。
+    NEW story.ad2526969a
+1|夜叉|何人敢過此橋？〔文言：誰敢過這座橋？〕
+    NEW story.87062679e8
+2|旁白|他再說一次，換成馬來語。再一次，英語。再一次，日語……一共說了二十次。
+    NEW story.332765685b
+3|系統|叮！已翻譯二十次。內容全部是：「不准過。」
+    NEW story.921914252a
+4|阿福|你會二十種語言？
+    NEW story.f1ecbd2e31
+5|夜叉|守橋守得久，路過的人說什麼話，我都會了。不過每一種……都只會這一句。
+    NEW story.d3373841d0
+6|小紙|少爺，他在這裡守了多久？
+    NEW story.00251a5a35
+7|夜叉|……不記得了。
+    NEW story.a8d221d82b
+8|阿福|那現在有人跟你說：下班。
+    NEW story.06500a3aab
+9|旁白|夜叉放下了鋼叉。他很想說一句謝謝。
+    NEW story.ebd5fa867e
+10|夜叉|Jangan lalu. 通るな。No passing.……不准過。
+    NEW story.fa5f76837c
+11|系統|叮！意譯完成：「謝謝。」（本系統猜的）
+    NEW story.9b7dab514a
+### gi_yecha_f  title=夜叉
+0|旁白|斷橋渡口，橋頭站著一個拿著鋼叉的鬼。
+    NEW story.ad2526969a
+1|夜叉|何人敢過此橋？〔文言：誰敢過這座橋？〕
+    NEW story.87062679e8
+2|旁白|他再說一次，換成馬來語。再一次，英語。再一次，日語……一共說了二十次。
+    NEW story.332765685b
+3|系統|叮！已翻譯二十次。內容全部是：「不准過。」
+    NEW story.921914252a
+4|阿福|你會二十種語言？
+    NEW story.f1ecbd2e31
+5|夜叉|守橋守得久，路過的人說什麼話，我都會了。不過每一種……都只會這一句。
+    NEW story.d3373841d0
+6|小紙|大小姐，他在這裡守了多久？
+    NEW story.b3b7410cf3
+7|夜叉|……不記得了。
+    NEW story.a8d221d82b
+8|阿福|那現在有人跟你說：下班。
+    NEW story.06500a3aab
+9|旁白|夜叉放下了鋼叉。他很想說一句謝謝。
+    NEW story.ebd5fa867e
+10|夜叉|Jangan lalu. 通るな。No passing.……不准過。
+    NEW story.fa5f76837c
+11|系統|叮！意譯完成：「謝謝。」（本系統猜的）
+    NEW story.9b7dab514a
+### gi_shanxiao  title=山魈
+0|旁白|茶田遠處「劈哩啪啦」一陣鞭炮聲。一個單腳的山精跳上樹，全身的毛都豎了起來。
+    NEW story.bcf42d65d3
+1|山魈|勿爆竹！勿爆竹！〔文言：不要放鞭炮！不要放鞭炮！〕
+    NEW story.8500bf8864
+2|系統|叮！古翻今：「不要放——」（嗶——）
+    NEW story.1b567163c0
+3|旁白|又一串鞭炮，字幕被炸掉一半。
+    NEW story.d55f8f59c4
+4|阿福|你很怕鞭炮？
+    NEW story.4e4d6ea70d
+5|小紙|少爺，《荊楚歲時記》有寫：正月初一在門前放爆竹，嚇走山臊惡鬼。
+    NEW story.760538bbe2
+6|山魈|書上只寫正月初一。誰知道整座山一年有三百天都有人放。
+    NEW story.472a85191b
+7|阿福|我們村過年不放鞭炮，大家圍在一起吃火鍋。
+    NEW story.fdf07d9f3a
+8|旁白|山魈單腳跳了兩下，很開心。
+    NEW story.7710ca08f3
+9|山魈|吃火鍋……幾點開始？
+    NEW story.fc67db4c29
+10|阿福|除夕夜，七點——
+    NEW story.4b46cfd777
+11|旁白|「劈哩啪啦——」
+    NEW story.9d8941015d
+12|山魈|……幾點？！
+    NEW story.95ea527336
+### gi_shanxiao_f  title=山魈
+0|旁白|茶田遠處「劈哩啪啦」一陣鞭炮聲。一個單腳的山精跳上樹，全身的毛都豎了起來。
+    NEW story.bcf42d65d3
+1|山魈|勿爆竹！勿爆竹！〔文言：不要放鞭炮！不要放鞭炮！〕
+    NEW story.8500bf8864
+2|系統|叮！古翻今：「不要放——」（嗶——）
+    NEW story.1b567163c0
+3|旁白|又一串鞭炮，字幕被炸掉一半。
+    NEW story.d55f8f59c4
+4|阿福|你很怕鞭炮？
+    NEW story.4e4d6ea70d
+5|小紙|大小姐，《荊楚歲時記》有寫：正月初一在門前放爆竹，嚇走山臊惡鬼。
+    NEW story.d1c0316207
+6|山魈|書上只寫正月初一。誰知道整座山一年有三百天都有人放。
+    NEW story.472a85191b
+7|阿福|我們村過年不放鞭炮，大家圍在一起吃火鍋。
+    NEW story.fdf07d9f3a
+8|旁白|山魈單腳跳了兩下，很開心。
+    NEW story.7710ca08f3
+9|山魈|吃火鍋……幾點開始？
+    NEW story.fc67db4c29
+10|阿福|除夕夜，七點——
+    NEW story.4b46cfd777
+11|旁白|「劈哩啪啦——」
+    NEW story.9d8941015d
+12|山魈|……幾點？！
+    NEW story.95ea527336
+### gi_baigujing  title=白骨精
+0|旁白|古道市集，有個客人走過來講價。講到一半，換了一張臉。再講，又換。
+    NEW story.3ef0f7edda
+1|白骨精|客官，這荒山野嶺，可要吃些飯食？〔明清白話：客人，這荒山野地，要不要吃點東西？〕
+    NEW story.a59a4019ee
+2|系統|叮！古翻今完成。偵測到對方外貌變更，重新翻譯中……
+    NEW story.6c5600de88
+3|白骨精|（變成老婆婆）年輕人，便宜點吧。
+    NEW story.ce5e7cc13a
+4|系統|叮！外貌再次變更，重新翻譯中……
+    NEW story.5d5f8b3e63
+5|白骨精|（變成老伯伯）三個價錢都講過了，挑一個吧。
+    NEW story.637499ce94
+6|系統|叮！語言包已重啟三次。本系統申請休長假～
+    NEW story.f4fe0cc767
+7|阿福|你為什麼要變這麼多張臉？
+    NEW story.06e47673ce
+8|白骨精|我每天早上照鏡子三個小時。三個上司，喜歡三種樣子。
+    NEW story.4cb165097b
+9|阿福|我們村不用你裝。
+    NEW story.d952384b54
+10|旁白|白骨精想了一會兒，變了第四次——變回自己。一副白骨，站得筆直。
+    NEW story.add8d3f54e
+11|系統|叮！偵測到新用戶，歡迎註冊～
+    NEW story.2a8319e224
+12|白骨精|……原來我本人，連系統都不認得。
+    NEW story.9f4b40b3e2
+### gi_baigujing_f  title=白骨精
+0|旁白|古道市集，有個客人走過來講價。講到一半，換了一張臉。再講，又換。
+    NEW story.3ef0f7edda
+1|白骨精|客官，這荒山野嶺，可要吃些飯食？〔明清白話：客人，這荒山野地，要不要吃點東西？〕
+    NEW story.a59a4019ee
+2|系統|叮！古翻今完成。偵測到對方外貌變更，重新翻譯中……
+    NEW story.6c5600de88
+3|白骨精|（變成老婆婆）小姑娘，便宜點吧。
+    NEW story.1e69578d4d
+4|系統|叮！外貌再次變更，重新翻譯中……
+    NEW story.5d5f8b3e63
+5|白骨精|（變成老伯伯）三個價錢都講過了，挑一個吧。
+    NEW story.637499ce94
+6|系統|叮！語言包已重啟三次。本系統申請休長假～
+    NEW story.f4fe0cc767
+7|阿福|你為什麼要變這麼多張臉？
+    NEW story.06e47673ce
+8|白骨精|我每天早上照鏡子三個小時。三個上司，喜歡三種樣子。
+    NEW story.4cb165097b
+9|阿福|我們村不用你裝。
+    NEW story.d952384b54
+10|旁白|白骨精想了一會兒，變了第四次——變回自己。一副白骨，站得筆直。
+    NEW story.add8d3f54e
+11|系統|叮！偵測到新用戶，歡迎註冊～
+    NEW story.2a8319e224
+12|白骨精|……原來我本人，連系統都不認得。
+    NEW story.9f4b40b3e2
+### gi_guixinniang  title=鬼新娘
+0|旁白|荒廢客棧二樓，紅燭自己點亮了。一個穿紅衣、戴紅蓋頭的新娘，站在樓梯口。
+    NEW story.45e072f443
+1|鬼新娘|良辰吉日，天作之合，請新人入席。〔古式吉祥話：好日子，天生一對，請新人入座。〕
+    NEW story.70a900510f
+2|系統|叮！古翻今：已將《婚書》轉換成現代《冥婚合約》，共三百二十頁，請詳閱～
+    NEW story.4cc0f9064a
+3|旁白|合約一直往下捲，怎麼捲都捲不完。
+    NEW story.624a55eaf4
+4|小紙|少爺，最後一頁小字寫著：新娘不能選，不能退，不能休假。
+    NEW story.bcbc1290b8
+5|阿福|這份不是婚書，是賣身契。
+    NEW story.44ec484490
+6|鬼新娘|我戴著這個蓋頭幾十年了……可不可以拿下來？
+    NEW story.7f8a87465d
+7|阿福|在我們村，想拿就拿。
+    NEW story.2cc461e163
+8|旁白|鬼新娘慢慢掀起蓋頭。
+    NEW story.882e5802e4
+9|鬼新娘|第一個問題：你們村，有沒有婚假？
+    NEW story.e4a6285e83
+### gi_guixinniang_f  title=鬼新娘
+0|旁白|荒廢客棧二樓，紅燭自己點亮了。一個穿紅衣、戴紅蓋頭的新娘，站在樓梯口。
+    NEW story.45e072f443
+1|鬼新娘|良辰吉日，天作之合，請新人入席。〔古式吉祥話：好日子，天生一對，請新人入座。〕
+    NEW story.70a900510f
+2|系統|叮！古翻今：已將《婚書》轉換成現代《冥婚合約》，共三百二十頁，請詳閱～
+    NEW story.4cc0f9064a
+3|旁白|合約一直往下捲，怎麼捲都捲不完。
+    NEW story.624a55eaf4
+4|小紙|大小姐，最後一頁小字寫著：新娘不能選，不能退，不能休假。
+    NEW story.1d79124c51
+5|阿福|這份不是合約，是單方面條款。
+    NEW story.910d16fa6e
+6|鬼新娘|我戴著這個蓋頭幾十年了……可不可以拿下來？
+    NEW story.7f8a87465d
+7|阿福|在我們村，想拿就拿。
+    NEW story.2cc461e163
+8|旁白|鬼新娘慢慢掀起蓋頭。
+    NEW story.882e5802e4
+9|鬼新娘|第一個問題：你們村，有沒有婚假？
+    NEW story.e4a6285e83
+### gi_changgui  title=倀鬼
+0|旁白|派遣隊伍一出發，有個鬼自己走到最前面帶路。
+    NEW story.121b321228
+1|倀鬼|大王，那邊有肉，跟俺來。〔話本白話：老大，那邊有肉，跟我來。〕
+    NEW story.2c5ee438e5
+2|系統|叮！古翻今：「老闆，那邊有生意，跟我來。」（以上內容僅代表老虎意見）
+    NEW story.adc1cf63e2
+3|阿福|哪裡有老虎？
+    NEW story.335b095748
+4|倀鬼|沒有老虎？……沒有老虎，我說話誰負責？
+    NEW story.c8cc5fbf79
+5|小紙|少爺，他是倀鬼。被老虎吃掉之後，就要幫老虎帶路找人。
+    NEW story.6f58549728
+6|倀鬼|（很緊張）你……可不可以當我的老虎？
+    NEW story.e384cc1c62
+7|阿福|不行。在我們村，你說的話，你自己負責。
+    NEW story.45805b1e4a
+8|倀鬼|自己……負責？
+    NEW story.2349ae3591
+9|旁白|倀鬼想了很久，終於說了一句自己的意見。
+    NEW story.79505ddad0
+10|倀鬼|我……覺得今天天氣不錯。
+    NEW story.f9d53d72b6
+11|系統|（以上內容僅代表老虎意見）
+    NEW story.fb8ae1789e
+12|倀鬼|（嚇得跳開）哪裡有老虎？！
+    NEW story.7340c2f567
+### gi_changgui_f  title=倀鬼
+0|旁白|派遣隊伍一出發，有個鬼自己走到最前面帶路。
+    NEW story.121b321228
+1|倀鬼|大王，那邊有肉，跟俺來。〔話本白話：老大，那邊有肉，跟我來。〕
+    NEW story.2c5ee438e5
+2|系統|叮！古翻今：「老闆，那邊有生意，跟我來。」（以上內容僅代表老虎意見）
+    NEW story.adc1cf63e2
+3|阿福|這一帶沒有老虎出沒記錄。
+    NEW story.2c4259ccf9
+4|倀鬼|沒有老虎？……沒有老虎，我說話誰負責？
+    NEW story.c8cc5fbf79
+5|小紙|大小姐，他是倀鬼。被老虎吃掉之後，就要幫老虎帶路找人。
+    NEW story.5c3042c3e8
+6|倀鬼|（很緊張）你……可不可以當我的老虎？
+    NEW story.e384cc1c62
+7|阿福|不行。在我們村，你說的話，你自己負責。
+    NEW story.45805b1e4a
+8|倀鬼|自己……負責？
+    NEW story.2349ae3591
+9|旁白|倀鬼想了很久，終於說了一句自己的意見。
+    NEW story.79505ddad0
+10|倀鬼|我……覺得今天天氣不錯。
+    NEW story.f9d53d72b6
+11|系統|（以上內容僅代表老虎意見）
+    NEW story.fb8ae1789e
+12|倀鬼|（嚇得跳開）哪裡有老虎？！
+    NEW story.7340c2f567
+### gi_wutou  title=無頭鬼
+0|旁白|古道路邊，頭和身體分開了，在那裡說話。
+    NEW story.a972f1ae58
+1|無頭鬼|（頭）你看不看得見我的頭？
+    NEW story.6abbcd261f
+2|旁白|身體指著頭，點了點頭。
+    NEW story.5e7e173f45
+3|無頭鬼|（頭）好，沒問題，馬上做。
+    NEW story.3819d961fb
+4|旁白|身體拚命搖手。
+    NEW story.92c885ef34
+5|系統|叮！手語翻譯：「不要。」
+    NEW story.d22d8524b9
+6|阿福|你的身體，好像有自己的主意。
+    NEW story.bc9054cc8e
+7|無頭鬼|（頭）我生前開會也是這樣。嘴上說沒問題，身體已經想走了。
+    NEW story.f1786408ae
+8|系統|叮！正在合併上下兩行字幕……合併失敗。雙方意見不一致～
+    NEW story.32fcb627ce
+9|小紙|少爺，我做個籃子給他放頭。
+    NEW story.1157ff70f5
+10|旁白|頭一放進籃子，身體就自己拍拍手，下班去了。
+    NEW story.5ab9589118
+11|無頭鬼|（頭在籃子裡）……喂？等等我啊！
+    NEW story.e997bbd90d
+### gi_wutou_f  title=無頭鬼
+0|旁白|古道路邊，頭和身體分開了，在那裡說話。
+    NEW story.a972f1ae58
+1|無頭鬼|（頭）你看不看得見我的頭？
+    NEW story.6abbcd261f
+2|旁白|身體指著頭，點了點頭。
+    NEW story.5e7e173f45
+3|無頭鬼|（頭）好，沒問題，馬上做。
+    NEW story.3819d961fb
+4|旁白|身體拚命搖手。
+    NEW story.92c885ef34
+5|系統|叮！手語翻譯：「不要。」
+    NEW story.d22d8524b9
+6|阿福|頭和身體，意見分歧。
+    NEW story.380d0a927a
+7|無頭鬼|（頭）我生前開會也是這樣。嘴上說沒問題，身體已經想走了。
+    NEW story.f1786408ae
+8|系統|叮！正在合併上下兩行字幕……合併失敗。雙方意見不一致～
+    NEW story.32fcb627ce
+9|小紙|大小姐，我做個籃子給他放頭。
+    NEW story.f2849bc829
+10|旁白|頭一放進籃子，身體就自己拍拍手，下班去了。
+    NEW story.5ab9589118
+11|無頭鬼|（頭在籃子裡）……喂？等等我啊！
+    NEW story.e997bbd90d
+### gi_genderuwo  title=Genderuwo
+0|旁白|阿福剛砍下一顆椰子，椰子自己從樹頂飛下來，差點砸中他的頭。
+    NEW story.202d156f32
+1|旁白|樹頂有個渾身長毛的大塊頭鬼，笑得在地上打滾。
+    NEW story.08aa5fff17
+2|Genderuwo|Sapa sing ndhelikake gedhangku?
+    ??
+3|系統|叮！偵測到爪哇語。本服務已外包給馬來語供應商，再由他外包給中文供應商，請稍候～
+    NEW story.b40824424a
+4|旁白|字幕等了很久。
+    NEW story.8d66f72ce4
+5|系統|叮！翻譯完成：「誰把我的香蕉藏起來了？」
+    NEW story.6ea85b21b0
+6|小紙|少爺，你剛才砍的是椰子，不是香蕉。
+    NEW story.6730afb0c7
+7|Genderuwo|Hoooo——hohoho——HOOOO——！
+    ??
+8|系統|叮！外包中……再外包中……
+    NEW story.4a09396561
+9|系統|叮！翻譯完成：「吼。」
+    NEW story.0eddf4a903
+10|阿福|等了這麼久，就是一個「吼」字？
+    NEW story.e17d3d2dcd
+11|小紙|少爺，我看他的意思是：他想有人陪他玩。
+    NEW story.8d4bb9ccf3
+12|旁白|Genderuwo 用力點頭，又丟下來一顆椰子。
+    NEW story.a0268353fc
+### gi_genderuwo_f  title=Genderuwo
+0|旁白|阿福剛砍下一顆椰子，椰子自己從樹頂飛下來，差點砸中他的頭。
+    NEW story.202d156f32
+1|旁白|樹頂有個渾身長毛的大塊頭鬼，笑得在地上打滾。
+    NEW story.08aa5fff17
+2|Genderuwo|Sapa sing ndhelikake gedhangku?
+    ??
+3|系統|叮！偵測到爪哇語。本服務已外包給馬來語供應商，再由他外包給中文供應商，請稍候～
+    NEW story.b40824424a
+4|旁白|字幕等了很久。
+    NEW story.8d66f72ce4
+5|系統|叮！翻譯完成：「誰把我的香蕉藏起來了？」
+    NEW story.6ea85b21b0
+6|小紙|大小姐，你剛才砍的是椰子，不是香蕉。
+    NEW story.2f89200947
+7|Genderuwo|Hoooo——hohoho——HOOOO——！
+    ??
+8|系統|叮！外包中……再外包中……
+    NEW story.4a09396561
+9|系統|叮！翻譯完成：「吼。」
+    NEW story.0eddf4a903
+10|阿福|等了這麼久，原文只有一個字。
+    NEW story.1ddb0122a9
+11|小紙|大小姐，我看他的意思是：他想有人陪他玩。
+    NEW story.3593f4ef2d
+12|旁白|Genderuwo 用力點頭，又丟下來一顆椰子。
+    NEW story.a0268353fc
+### gi_hanturaya  title=Hantu Raya
+0|旁白|阿福一按「派遣」，旁邊多了一個阿福。
+    NEW story.bae5f6d1f9
+1|Hantu Raya|Tuan, nak suruh buat apa? 〔馬來語：主人，要我做什麼？〕
+    NEW story.471e6c5ef6
+2|旁白|說到第二句，他的聲音已經變成阿福的聲音。
+    NEW story.8f2b486d89
+3|Hantu Raya|收到，馬上做。
+    NEW story.d2db9e48ed
+4|系統|叮！語言包：對方使用您本人的語言和口頭禪，無須翻譯。……本系統覺得有點恐怖。
+    NEW story.241ebf4fb8
+5|小紙|（看看左邊又看看右邊）少爺……哪個是你？
+    NEW story.7aa62f2c6e
+6|阿福|我啊。
+    NEW story.0bea642ed3
+7|Hantu Raya|我才是。
+    NEW story.f6b0c9a3cf
+8|小紙|那我問一題：明天放假，你做不做事？
+    NEW story.73659df0b9
+9|阿福|做。
+    NEW story.1aec37204b
+10|Hantu Raya|做，還可以加班。
+    NEW story.354738c5be
+11|小紙|……兩個都是真的。
+    NEW story.dd44cfc2a0
+### gi_hanturaya_f  title=Hantu Raya
+0|旁白|阿福一按「派遣」，旁邊多了一個阿福。
+    NEW story.bae5f6d1f9
+1|Hantu Raya|Tuan, nak suruh buat apa? 〔馬來語：主人，要我做什麼？〕
+    NEW story.471e6c5ef6
+2|旁白|說到第二句，他的聲音已經變成阿福的聲音。
+    NEW story.8f2b486d89
+3|Hantu Raya|收到，今晚之前交。
+    NEW story.0789e21767
+4|系統|叮！語言包：對方使用您本人的語言和口頭禪，無須翻譯。……本系統覺得有點恐怖。
+    NEW story.241ebf4fb8
+5|小紙|（看看左邊又看看右邊）大小姐……哪個是你？
+    NEW story.8206202a67
+6|阿福|我啊。
+    NEW story.0bea642ed3
+7|Hantu Raya|我才是。
+    NEW story.f6b0c9a3cf
+8|小紙|那我問一題：明天放假，你做不做事？
+    NEW story.73659df0b9
+9|阿福|做。複習。
+    NEW story.bbdffbfcbf
+10|Hantu Raya|做，複習兩遍。
+    NEW story.87c53484bb
+11|小紙|……兩個都是真的。
+    NEW story.dd44cfc2a0
+### gi_bunian  title=Orang Bunian
+0|旁白|椰林裡的曬衣竹竿不動了。有個聲音，在阿福旁邊說話。
+    NEW story.ca0a9baa8f
+1|Orang Bunian|Kau tak nampak aku, kan? 〔馬來語：你看不見我，對吧？〕
+    NEW story.f361fbb35e
+2|系統|叮！語言包：找不到說話者。請對方站在鏡頭前面～
+    NEW story.7ecbf4d3ec
+3|Orang Bunian|Aku dah ada sini tiga malam. 〔我在這裡巡了三個晚上。〕
+    NEW story.4a6ccdd547
+4|阿福|三個晚上？我一點都沒察覺。
+    NEW story.c87a9acfa0
+5|Orang Bunian|Di pejabat pun sama. Semua kerja aku buat, tak ada orang pernah nampak aku. 〔在公司也是這樣。事情全是我做的，沒人見過我。〕
+    NEW story.febf0e5397
+6|阿福|……你在哪？
+    NEW story.ad53410c60
+7|小紙|少爺，你左手邊。……不對，再左一點。
+    NEW story.6bd599f64c
+8|系統|叮！已找到說話者！為表重視，已即時寄出《員工滿意度調查》一份，請於三秒內填妥～
+    NEW story.a6b54939a4
+9|Orang Bunian|……原來被人看見，這麼麻煩。
+    NEW story.31d307bb59
+### gi_bunian_f  title=Orang Bunian
+0|旁白|椰林裡的曬衣竹竿不動了。有個聲音，在阿福旁邊說話。
+    NEW story.ca0a9baa8f
+1|Orang Bunian|Kau tak nampak aku, kan? 〔馬來語：你看不見我，對吧？〕
+    NEW story.f361fbb35e
+2|系統|叮！語言包：找不到說話者。請對方站在鏡頭前面～
+    NEW story.7ecbf4d3ec
+3|Orang Bunian|Aku dah ada sini tiga malam. 〔我在這裡巡了三個晚上。〕
+    NEW story.4a6ccdd547
+4|阿福|三個晚上？我的觀察記錄裡沒有你。
+    NEW story.8bcb68ac5c
+5|Orang Bunian|Di pejabat pun sama. Semua kerja aku buat, tak ada orang pernah nampak aku. 〔在公司也是這樣。事情全是我做的，沒人見過我。〕
+    NEW story.febf0e5397
+6|阿福|……你在哪？
+    NEW story.ad53410c60
+7|小紙|大小姐，你左手邊。……不對，再左一點。
+    NEW story.ce0de3dfd3
+8|系統|叮！已找到說話者！為表重視，已即時寄出《員工滿意度調查》一份，請於三秒內填妥～
+    NEW story.a6b54939a4
+9|Orang Bunian|……原來被人看見，這麼麻煩。
+    NEW story.31d307bb59
+### gi_jerangkung  title=Hantu Jerangkung
+0|旁白|打完墳場頭目，地上只剩一堆骨頭。
+    NEW story.aa7493a004
+1|Hantu Jerangkung|Eh, tangan aku jatuh lagi…… 〔馬來語：咦，我的手又掉了……〕
+    NEW story.18d3e0f3c6
+2|旁白|骨堆想坐起來，話說到一半，下巴「咔」一聲掉在地上。字幕也斷了一半。
+    NEW story.129e4198d9
+3|系統|叮！語言包：說話者結構不完整，翻譯可能有缺漏～
+    NEW story.45e62bea8d
+4|小紙|（撿起下巴）少爺，你幫他裝回去。
+    NEW story.d86c9cd409
+5|旁白|阿福幫他裝好下巴。字幕馬上接上了。
+    NEW story.a727866fd7
+6|Hantu Jerangkung|Tangan kiri orang lain punya, tulang rusuk ni buluh je. 〔左手是別人的，肋骨是竹枝做的。〕
+    NEW story.77491b2683
+7|阿福|拼裝的都站得這麼穩，比我公司的系統還好。
+    NEW story.1a6384a6a2
+8|Hantu Jerangkung|Terima…… 〔謝……〕
+    NEW story.74c683ebb9
+9|旁白|下巴又掉了。字幕只出了半個字。
+    NEW story.cd79de64a1
+10|Hantu Jerangkung|（撿回下巴）……算了。說一半也夠了，反正沒人會聽完下半句。
+    NEW story.a873493bdc
+### gi_jerangkung_f  title=Hantu Jerangkung
+0|旁白|打完墳場頭目，地上只剩一堆骨頭。
+    NEW story.aa7493a004
+1|Hantu Jerangkung|Eh, tangan aku jatuh lagi…… 〔馬來語：咦，我的手又掉了……〕
+    NEW story.18d3e0f3c6
+2|旁白|骨堆想坐起來，話說到一半，下巴「咔」一聲掉在地上。字幕也斷了一半。
+    NEW story.129e4198d9
+3|系統|叮！語言包：說話者結構不完整，翻譯可能有缺漏～
+    NEW story.45e62bea8d
+4|小紙|（撿起下巴）大小姐，你幫他裝回去。
+    NEW story.bc244d85e6
+5|旁白|阿福幫他裝好下巴。字幕馬上接上了。
+    NEW story.a727866fd7
+6|Hantu Jerangkung|Tangan kiri orang lain punya, tulang rusuk ni buluh je. 〔左手是別人的，肋骨是竹枝做的。〕
+    NEW story.77491b2683
+7|阿福|拼裝的都站得這麼穩，比我們的分組報告還好。
+    NEW story.210d33bbb2
+8|Hantu Jerangkung|Terima…… 〔謝……〕
+    NEW story.74c683ebb9
+9|旁白|下巴又掉了。字幕只出了半個字。
+    NEW story.cd79de64a1
+10|Hantu Jerangkung|（撿回下巴）……算了。說一半也夠了，反正沒人會聽完下半句。
+    NEW story.a873493bdc
+### gi_jenglot  title=Jenglot
+0|旁白|割膠割到一半，膠杯裡有個小小的東西動了一下。頭髮全黏滿了膠。
+    NEW story.3efd1fa9e9
+1|Jenglot|Jangan pegang rambutku! 〔印尼語：別碰我的頭髮！〕
+    NEW story.28154f9b97
+2|系統|叮！偵測到語言：馬來語。
+    NEW story.3fa63ec3ae
+3|Jenglot|Aku dari Jawa! 〔我是從爪哇來的！〕
+    NEW story.67697bf07a
+4|系統|叮！已更正：印尼語。親，馬來語和印尼語像兩兄弟，很多字一樣，不過不是同一種語言～
+    NEW story.d0c96ab183
+5|小紙|少爺，我幫他把膠洗掉。
+    NEW story.4dd861ed4c
+6|阿福|你為什麼躲在膠杯裡？
+    NEW story.0876680082
+7|Jenglot|Mereka bilang aku jaga mangkuk getah, karena aku tidak makan tempat. 〔他們叫我守膠杯，因為我不占地方。〕
+    NEW story.f20db7a28a
+8|阿福|……我以前的桌子，也是擺在影印機旁邊。同一個原因。
+    NEW story.096c787b6c
+9|旁白|小紙洗了一整晚，終於洗乾淨。他一放手——頭髮長得垂到地上，又黏回膠杯裡。
+    NEW story.dbd7c7901f
+10|Jenglot|……Sudahlah. 〔算了吧。〕
+    NEW story.1d3cb6b473
+### gi_jenglot_f  title=Jenglot
+0|旁白|割膠割到一半，膠杯裡有個小小的東西動了一下。頭髮全黏滿了膠。
+    NEW story.3efd1fa9e9
+1|Jenglot|Jangan pegang rambutku! 〔印尼語：別碰我的頭髮！〕
+    NEW story.28154f9b97
+2|系統|叮！偵測到語言：馬來語。
+    NEW story.3fa63ec3ae
+3|Jenglot|Aku dari Jawa! 〔我是從爪哇來的！〕
+    NEW story.67697bf07a
+4|系統|叮！已更正：印尼語。親，馬來語和印尼語像兩兄弟，很多字一樣，不過不是同一種語言～
+    NEW story.d0c96ab183
+5|小紙|大小姐，我幫他把膠洗掉。
+    NEW story.a527834de6
+6|阿福|你為什麼躲在膠杯裡？
+    NEW story.0876680082
+7|Jenglot|Mereka bilang aku jaga mangkuk getah, karena aku tidak makan tempat. 〔他們叫我守膠杯，因為我不占地方。〕
+    NEW story.f20db7a28a
+8|阿福|……我以前在教室，也是坐在垃圾桶旁邊。同一個原因。
+    NEW story.2b0c38494d
+9|旁白|小紙洗了一整晚，終於洗乾淨。他一放手——頭髮長得垂到地上，又黏回膠杯裡。
+    NEW story.dbd7c7901f
+10|Jenglot|……Sudahlah. 〔算了吧。〕
+    NEW story.1d3cb6b473
+### gi_polong  title=Polong
+0|旁白|雜物堆裡，有一個舊玻璃瓶。瓶子裡，有個小小的聲音。
+    NEW story.ed2606dbd7
+1|Polong|Jangan pecahkan botol aku! 〔馬來語：別打破我的瓶子！〕
+    NEW story.e1f9095e48
+2|系統|叮！語言包：對方位於密封容器內，聲音失真。請打開瓶蓋～
+    NEW story.52d65d271c
+3|旁白|阿福伸手去轉瓶蓋。
+    NEW story.19d06f12c0
+4|Polong|JANGAN! 〔不要！〕
+    NEW story.7b8b9b906e
+5|小紙|少爺，他不想出來。
+    NEW story.1936129873
+6|Polong|Kat luar terlalu luas. Tak selamat. 〔外面太大，沒有安全感。〕
+    NEW story.70e7eaefce
+7|阿福|那我連瓶子一起帶你走。
+    NEW story.33b299b58f
+8|旁白|瓶口塞出了一張小紙條——要求清單。
+    NEW story.4eb14afdcb
+9|小紙|（念出來）一，瓶身要貼「勿擾」。二，側面要鑽一個小洞。
+    NEW story.5050caeb61
+10|阿福|鑽洞幹什麼？
+    NEW story.6e9545dd69
+11|Polong|Untuk WFH. 〔好讓我在家辦公。〕
+    NEW story.41f99060ad
+### gi_polong_f  title=Polong
+0|旁白|雜物堆裡，有一個舊玻璃瓶。瓶子裡，有個小小的聲音。
+    NEW story.ed2606dbd7
+1|Polong|Jangan pecahkan botol aku! 〔馬來語：別打破我的瓶子！〕
+    NEW story.e1f9095e48
+2|系統|叮！語言包：對方位於密封容器內，聲音失真。請打開瓶蓋～
+    NEW story.52d65d271c
+3|旁白|阿福伸手去轉瓶蓋。
+    NEW story.19d06f12c0
+4|Polong|JANGAN! 〔不要！〕
+    NEW story.7b8b9b906e
+5|小紙|大小姐，他不想出來。
+    NEW story.956bac1a6e
+6|Polong|Kat luar terlalu luas. Tak selamat. 〔外面太大，沒有安全感。〕
+    NEW story.70e7eaefce
+7|阿福|那我們連瓶子一起搬，就當你遠端入職。
+    NEW story.95ead0d949
+8|旁白|瓶口塞出了一張小紙條——要求清單。
+    NEW story.4eb14afdcb
+9|小紙|（念出來）一，瓶身要貼「勿擾」。二，側面要鑽一個小洞。
+    NEW story.5050caeb61
+10|阿福|鑽洞幹什麼？
+    NEW story.6e9545dd69
+11|Polong|Untuk WFH. 〔好讓我在家辦公。〕
+    NEW story.41f99060ad
+### gi_pelesit  title=Pelesit
+0|旁白|夜晚的椰林。阿福砍椰子，樹頂「唧唧」聲大到連自己下刀都聽不見。
+    NEW story.96cf4cb2bb
+1|阿福|Boleh perlahan sikit tak? 〔馬來語：可不可以小聲一點？〕
+    NEW story.63175ec228
+2|Pelesit|唧！唧唧唧！
+    NEW story.48e644de07
+3|系統|叮！語言包不支援「唧唧」。請下載「蚱蜢語」擴充包（僅限 VIP 會員）～
+    NEW story.83e27f355a
+4|小紙|少爺，我聽得懂。紙紮舖每晚都有蟋蟀，我聽了很多年。
+    NEW story.a0eb8ad394
+5|Pelesit|唧唧，唧——唧唧唧。
+    NEW story.21445780c0
+6|小紙|他說，他以前的主人整晚派他出去害人。他不想害人，只想唱歌。
+    NEW story.a394a39f5f
+7|Pelesit|唧。
+    NEW story.f9c19c87c8
+8|小紙|他說，他以為唱滿一百首，就可以下班。
+    NEW story.1157fa5eb7
+9|阿福|那他唱了幾首？
+    NEW story.8e1d9a017b
+10|Pelesit|（唧了很長很長一串）
+    NEW story.fb8763c0f4
+11|小紙|……一萬首。沒有人告訴過他什麼時候下班。
+    NEW story.61d83a973f
+### gi_pelesit_f  title=Pelesit
+0|旁白|夜晚的椰林。阿福砍椰子，樹頂「唧唧」聲大到連自己下刀都聽不見。
+    NEW story.96cf4cb2bb
+1|阿福|Maaf, boleh perlahan sedikit? 〔馬來語：不好意思，可以小聲一點嗎？〕
+    NEW story.cda6e3460f
+2|Pelesit|唧！唧唧唧！
+    NEW story.48e644de07
+3|系統|叮！語言包不支援「唧唧」。請下載「蚱蜢語」擴充包（僅限 VIP 會員）～
+    NEW story.83e27f355a
+4|小紙|大小姐，我聽得懂。紙紮舖每晚都有蟋蟀，我聽了很多年。
+    NEW story.c344364c86
+5|Pelesit|唧唧，唧——唧唧唧。
+    NEW story.21445780c0
+6|小紙|他說，他以前的主人整晚派他出去害人。他不想害人，只想唱歌。
+    NEW story.a394a39f5f
+7|Pelesit|唧。
+    NEW story.f9c19c87c8
+8|小紙|他說，他以為唱滿一百首，就可以下班。
+    NEW story.1157fa5eb7
+9|阿福|那他唱了幾首？
+    NEW story.8e1d9a017b
+10|Pelesit|（唧了很長很長一串）
+    NEW story.fb8763c0f4
+11|小紙|……一萬首。沒有人告訴過他什麼時候下班。
+    NEW story.61d83a973f
+### gi_toyol  title=Toyol
+0|旁白|倉庫一打開，冥幣的數字自己跳了幾下——變少了。
+    NEW story.b7c1852fe9
+1|旁白|倉庫角落，一個光頭小孩抱著一疊冥幣，數得很認真。
+    NEW story.25d4644a50
+2|Toyol|Eh, duit apa ni? Tak laku langsung! 〔馬來語：咦，這是什麼錢？完全不能用！〕
+    NEW story.48003288a2
+3|系統|叮！偵測到馬來語。陰間語言包（試用版）：今日免費翻譯額度已用完～
+    NEW story.f106e92b53
+4|阿福|Toyol？你偷我的錢？
+    NEW story.988158f20e
+5|Toyol|Aku nak pulangkan. Tapi ada caj. 〔我想還給你。不過要收手續費。〕
+    NEW story.a4b33234d8
+6|小紙|少爺，他說要還錢，不過要收「退貨手續費」。
+    NEW story.5b46ebaef0
+7|阿福|偷我的錢，還錢還要我付手續費？
+    NEW story.a29cde92d5
+8|旁白|Toyol 在系統畫面上按了幾下。剛才偷的那疊冥幣，剛好全部付掉。
+    NEW story.216a71be9b
+9|系統|叮！付款成功！今日翻譯額度已解鎖，感謝惠顧～
+    NEW story.520ffc440a
+10|Toyol|好了，現在你聽得懂了。我想說：冥幣在上面沒用，我老闆不收。我回不去交數了。
+    NEW story.506defde91
+11|阿福|……你跟我一樣。被人派出來賺錢，賺到的錢，又不是自己的。
+    NEW story.5065e1d18f
+12|Toyol|（摸摸光頭）那你們請不請人？
+    NEW story.aab39dd380
+### gi_toyol_f  title=Toyol
+0|旁白|倉庫一打開，冥幣的數字自己跳了幾下——變少了。
+    NEW story.b7c1852fe9
+1|旁白|倉庫角落，一個光頭小孩抱著一疊冥幣，數得很認真。
+    NEW story.25d4644a50
+2|Toyol|Eh, duit apa ni? Tak laku langsung! 〔馬來語：咦，這是什麼錢？完全不能用！〕
+    NEW story.48003288a2
+3|系統|叮！偵測到馬來語。陰間語言包（試用版）：今日免費翻譯額度已用完～
+    NEW story.f106e92b53
+4|阿福|Toyol——馬來傳說裡，專幫主人偷錢的小鬼。
+    NEW story.a06c0ba66f
+5|Toyol|Aku nak pulangkan. Tapi ada caj. 〔我想還給你。不過要收手續費。〕
+    NEW story.a4b33234d8
+6|小紙|大小姐，他說要還錢，不過要收「退貨手續費」。
+    NEW story.212df217f9
+7|阿福|偷我的錢，還錢還要我付手續費？
+    NEW story.a29cde92d5
+8|旁白|Toyol 在系統畫面上按了幾下。剛才偷的那疊冥幣，剛好全部付掉。
+    NEW story.216a71be9b
+9|系統|叮！付款成功！今日翻譯額度已解鎖，感謝惠顧～
+    NEW story.520ffc440a
+10|Toyol|好了，現在你聽得懂了。我想說：冥幣在上面沒用，我老闆不收。我回不去交數了。
+    NEW story.506defde91
+11|阿福|你跟打工一樣：錢是你賺的，工資進了別人的口袋。
+    NEW story.27b64fe6bf
+12|Toyol|（摸摸光頭）那你們請不請人？
+    NEW story.aab39dd380
+### gi_eguiking  title=餓鬼王
+0|旁白|一籠包子剛出爐，窗口伸進一隻大手，一抓就抓走整籠。
+    NEW story.3effdcc4fd
+1|餓鬼王|嗯嗯唔唔！唔唔！
+    NEW story.bc50a3605c
+2|系統|叮！語言包：口腔內有異物，無法辨識。
+    NEW story.0ed0564050
+3|小紙|（遞過一杯水）先喝口水。
+    NEW story.04a5f0fe89
+4|旁白|餓鬼王一口喝光了那杯水。
+    NEW story.142a564721
+5|餓鬼王|再來一籠！
+    NEW story.bb53c40f38
+6|阿福|你是哪位？
+    NEW story.0f3f4b689b
+7|餓鬼王|本王守著這一帶搶包子。上頭說，餓鬼也要有 KPI：一天搶滿一百籠。
+    NEW story.56eaa39f2f
+8|阿福|那你吃了多少？
+    NEW story.cbdecd5b8c
+9|旁白|餓鬼王張開嘴——整籠包子，一個不少，還在他嘴裡。
+    NEW story.c55abb1a5d
+10|小紙|少爺，他一個都還沒吞下去。
+    NEW story.19dc4ee29c
+11|餓鬼王|（含著包子）吃了……就交不了數。
+    NEW story.ca8a79433a
+### gi_eguiking_f  title=餓鬼王
+0|旁白|一籠包子剛出爐，窗口伸進一隻大手，一抓就抓走整籠。
+    NEW story.3effdcc4fd
+1|餓鬼王|嗯嗯唔唔！唔唔！
+    NEW story.bc50a3605c
+2|系統|叮！語言包：口腔內有異物，無法辨識。
+    NEW story.0ed0564050
+3|小紙|（遞過一杯水）先喝口水。
+    NEW story.04a5f0fe89
+4|旁白|餓鬼王一口喝光了那杯水。
+    NEW story.142a564721
+5|餓鬼王|再來一籠！
+    NEW story.bb53c40f38
+6|阿福|你是哪位？
+    NEW story.0f3f4b689b
+7|餓鬼王|本王守著這一帶搶包子。上頭說，餓鬼也要有 KPI：一天搶滿一百籠。
+    NEW story.56eaa39f2f
+8|阿福|那你實際攝取量是多少？
+    NEW story.bebf40ca60
+9|旁白|餓鬼王張開嘴——整籠包子，一個不少，還在他嘴裡。
+    NEW story.c55abb1a5d
+10|小紙|大小姐，他一個都還沒吞下去。
+    NEW story.ef24effaac
+11|餓鬼王|（含著包子）吃了……就交不了數。
+    NEW story.ca8a79433a
+### gi_tuimo  title=推磨鬼
+0|旁白|斷了頭的石磨，又自己轉了起來。
+    NEW story.4d0ab28969
+1|推磨鬼|汝何人也？此磨，吾推之千載矣。〔文言：你是誰？這盤磨，我推了一千年了。〕
+    NEW story.6ce2727e40
+2|系統|叮！「古翻今」模式啟動：「你這傢伙是誰？這盤磨，老子推了一千年了！」
+    NEW story.fa87f6ada2
+3|阿福|……他好像在罵我。
+    NEW story.8bd0632f55
+4|小紙|少爺，他沒罵你。是語言包翻得太直了。
+    NEW story.866944b393
+5|推磨鬼|吾夜夜推磨，主人謂之天助。〔我每晚推磨，主人說是老天爺幫忙。〕
+    NEW story.b2f30ccea7
+6|系統|叮！古翻今：「我每晚累得跟狗一樣，老闆說是『天意』。」
+    NEW story.d2cf4c5dc5
+7|阿福|在我們村，誰做的，就記誰的名字。
+    NEW story.fe710211be
+8|推磨鬼|（停下手）……工錢幾何？〔工資多少？〕
+    NEW story.52f5e23f5b
+9|阿福|沒有。
+    NEW story.a19f8f68b4
+10|旁白|推磨鬼看著阿福，看了很久。
+    NEW story.bcb001af37
+11|推磨鬼|（哭了出來）一千年……第一次有人說實話。
+    NEW story.9faa69a157
+### gi_tuimo_f  title=推磨鬼
+0|旁白|斷了頭的石磨，又自己轉了起來。
+    NEW story.4d0ab28969
+1|推磨鬼|汝何人也？此磨，吾推之千載矣。〔文言：你是誰？這盤磨，我推了一千年了。〕
+    NEW story.6ce2727e40
+2|系統|叮！「古翻今」模式啟動：「你這傢伙是誰？這盤磨，老子推了一千年了！」
+    NEW story.fa87f6ada2
+3|阿福|……他好像在罵我。
+    NEW story.8bd0632f55
+4|小紙|大小姐，他沒罵你。是語言包翻得太直了。
+    NEW story.17a5f920b5
+5|推磨鬼|吾夜夜推磨，主人謂之天助。〔我每晚推磨，主人說是老天爺幫忙。〕
+    NEW story.b2f30ccea7
+6|系統|叮！古翻今：「我每晚累得跟狗一樣，老闆說是『天意』。」
+    NEW story.d2cf4c5dc5
+7|阿福|在我們村，誰做的，就記誰的名字。
+    NEW story.fe710211be
+8|推磨鬼|（停下手）……工錢幾何？〔工資多少？〕
+    NEW story.52f5e23f5b
+9|阿福|沒有。
+    NEW story.a19f8f68b4
+10|旁白|推磨鬼看著阿福，看了很久。
+    NEW story.bcb001af37
+11|推磨鬼|（哭了出來）一千年……第一次有人說實話。
+    NEW story.9faa69a157
+### gi_diaosi  title=吊死鬼
+0|旁白|曬衣架上沒有衣服，掛滿了收據。有個鬼一張一張摺好，再一張一張夾回去。
+    NEW story.a95d3af460
+1|吊死鬼|那條繩……不要碰它。
+    NEW story.92d8a79bc3
+2|系統|叮！職場翻譯：……無法翻譯。建議：問他一句「你還好嗎」。
+    NEW story.8a7ea6480d
+3|小紙|少爺，這些是……報銷單？
+    NEW story.20e2f4dcc5
+4|吊死鬼|公司的。摺了很多年，沒有一張批下來。
+    NEW story.9d793dc135
+5|阿福|（沒有問他為什麼在這裡，只是坐下來）你是不是很累？
+    NEW story.5c14ba6bd9
+6|旁白|他的手停了下來。很久，沒有人問過他這句話。
+    NEW story.45fb3568b2
+7|吊死鬼|……有一點。
+    NEW story.90b5b3c8cf
+8|小紙|我幫你摺。
+    NEW story.3b0fde5621
+9|旁白|小紙摺得很快，比他還快。摺到第一百張，摺出了一隻紙鶴。
+    NEW story.e7c5b30f16
+10|吊死鬼|（看著那隻紙鶴很久）……這張，批了。
+    NEW story.2d545f670d
+### gi_diaosi_f  title=吊死鬼
+0|旁白|曬衣架上沒有衣服，掛滿了收據。有個鬼一張一張摺好，再一張一張夾回去。
+    NEW story.a95d3af460
+1|吊死鬼|那條繩……不要碰它。
+    NEW story.92d8a79bc3
+2|系統|叮！職場翻譯：……無法翻譯。建議：問他一句「你還好嗎」。
+    NEW story.8a7ea6480d
+3|小紙|大小姐，這些是……報銷單？
+    NEW story.034019c831
+4|吊死鬼|公司的。摺了很多年，沒有一張批下來。
+    NEW story.9d793dc135
+5|阿福|（沒有問他為什麼在這裡，只是坐下來）你是不是很累？
+    NEW story.5c14ba6bd9
+6|旁白|他的手停了下來。很久，沒有人問過他這句話。
+    NEW story.45fb3568b2
+7|吊死鬼|……有一點。
+    NEW story.90b5b3c8cf
+8|小紙|我幫你摺。
+    NEW story.3b0fde5621
+9|旁白|小紙摺得很快，比他還快。摺到第一百張，摺出了一隻紙鶴。
+    NEW story.e7c5b30f16
+10|吊死鬼|（看著那隻紙鶴很久）……這張，批了。
+    NEW story.2d545f670d
+### gi_taozhai  title=討債鬼
+0|旁白|冥幣剛過三百，門口就有人拍門，拍得整間屋子都在震。
+    NEW story.9ed9ecd7a6
+1|討債鬼|開門！還錢！今天不還，明天再來！
+    NEW story.4269028d8b
+2|系統|叮！職場翻譯：「溫馨提示：您的帳單已逾期。」
+    NEW story.08099c1851
+3|阿福|我欠你什麼錢？
+    NEW story.148d262cbc
+4|討債鬼|（拿出一疊欠單，翻開第一張）你生前那張信用卡。
+    NEW story.009d577a4b
+5|阿福|我已經死了。
+    KO  저 이미 죽었는데요.
+6|討債鬼|死了才最好找。你不會搬家。
+    NEW story.9cf34e7738
+7|小紙|（翻了翻欠單）少爺，這疊單子上每一個名字，他都追了幾百年……沒有一個還過。
+    NEW story.28cf368538
+8|討債鬼|我也不知道什麼時候才能下班。
+    NEW story.cd794fa4fd
+9|阿福|（掏出一個冥幣）那……就當是利息。
+    NEW story.af4747f2fa
+10|旁白|討債鬼收下冥幣，在單子上劃了一筆——欠款變多了。
+    NEW story.cc3847d600
+11|討債鬼|收利息，要收行政費。
+    NEW story.fc706d043d
+### gi_taozhai_f  title=討債鬼
+0|旁白|冥幣剛過三百，門口就有人拍門，拍得整間屋子都在震。
+    NEW story.9ed9ecd7a6
+1|討債鬼|開門！還錢！今天不還，明天再來！
+    NEW story.4269028d8b
+2|系統|叮！職場翻譯：「溫馨提示：您的帳單已逾期。」
+    NEW story.08099c1851
+3|阿福|我欠你什麼錢？
+    NEW story.148d262cbc
+4|討債鬼|（拿出一疊欠單，翻開第一張）你生前的 PTPTN 學貸。
+    NEW story.b6a20a1c9b
+5|阿福|我已經死了。
+    KO  저 이미 죽었는데요.
+6|討債鬼|死了才最好找。你不會搬家。
+    NEW story.9cf34e7738
+7|小紙|（翻了翻欠單）大小姐，這疊單子上每一個名字，他都追了幾百年……沒有一個還過。
+    NEW story.faf2af81f6
+8|討債鬼|我也不知道什麼時候才能下班。
+    NEW story.cd794fa4fd
+9|阿福|（掏出一個冥幣）那……就當是利息。
+    NEW story.af4747f2fa
+10|旁白|討債鬼收下冥幣，在單子上劃了一筆——欠款變多了。
+    NEW story.cc3847d600
+11|討債鬼|收利息，要收行政費。
+    NEW story.fc706d043d
+### gi_guhangui  title=孤寒鬼
+0|旁白|阿福把貨交給紙紮輝，輝哥撥了兩下算盤：一份一個冥幣。
+    NEW story.1eb48626c6
+1|孤寒鬼|（在旁邊咬著一個冥幣驗真假）算清楚，一毛都不能少。
+    NEW story.90224b9d83
+2|系統|叮！職場翻譯：「請提供報價單，一式三份。」
+    NEW story.f49d2a67f7
+3|輝哥|不講價！
+    NEW story.4639eedb6d
+4|孤寒鬼|我沒講價。我在講折扣。
+    NEW story.db5ac22329
+5|旁白|兩個鬼你一句我一句，講到輝哥的算盤都撥掉了一顆珠子。
+    NEW story.ee3b3aeef7
+6|輝哥|……好好好，給你加一個！
+    NEW story.671bb64b97
+7|孤寒鬼|（轉身看著阿福）成交。代為議價服務費，兩個冥幣。
+    NEW story.26dec2acbf
+8|阿福|你幫我多爭一個，收我兩個？
+    NEW story.4a8b35a2be
+9|孤寒鬼|爭回來的那個是你的，服務費是我的。兩件事，不要混在一起算。
+    NEW story.e35811646c
+### gi_guhangui_f  title=孤寒鬼
+0|旁白|阿福把貨交給紙紮輝，輝哥撥了兩下算盤：一份一個冥幣。
+    NEW story.1eb48626c6
+1|孤寒鬼|（在旁邊咬著一個冥幣驗真假）算清楚，一毛都不能少。
+    NEW story.90224b9d83
+2|系統|叮！職場翻譯：「請提供報價單，一式三份。」
+    NEW story.f49d2a67f7
+3|輝哥|不講價！
+    NEW story.4639eedb6d
+4|孤寒鬼|我沒講價。我在講折扣。
+    NEW story.db5ac22329
+5|旁白|兩個鬼你一句我一句，講到輝哥的算盤都撥掉了一顆珠子。
+    NEW story.ee3b3aeef7
+6|輝哥|……好好好，給你加一個！
+    NEW story.671bb64b97
+7|孤寒鬼|（轉身看著阿福）成交。代為議價服務費，兩個冥幣。
+    NEW story.26dec2acbf
+8|阿福|淨算，我虧一個。
+    NEW story.bd5cbc493c
+9|孤寒鬼|爭回來的那個是你的，服務費是我的。兩件事，不要混在一起算。
+    NEW story.e35811646c
+### gi_dugui  title=賭鬼
+0|旁白|衣箱一打開，一個只穿著短褲的鬼從箱子裡彈了出來。
+    NEW story.26cd3c4840
+1|賭鬼|這一把一定翻本！
+    NEW story.3ce6ab7b74
+2|系統|叮！職場翻譯：「本季虧損屬一次性項目。」
+    NEW story.c4def44175
+3|賭鬼|開箱跟賭錢一樣，下一個一定出好東西。
+    NEW story.df5eebd78e
+4|系統|叮！限時「十連開」優惠！親，多開十個，好運也多十倍～
+    NEW story.9f20f43f19
+5|小紙|少爺，機率不是這樣算的。
+    NEW story.9586e76b6f
+6|賭鬼|我會算！（扳手指）贏、輸、輸、輸、輸、輸……（扳完十根手指）……咦。
+    NEW story.47478fdae9
+7|阿福|你從來沒贏過？
+    NEW story.acd7b475a9
+8|賭鬼|贏過一次。公司尾牙抽獎，做了二十年，抽中一包紙巾。
+    NEW story.a31b452ba8
+9|旁白|他一邊說，一邊翻開衣箱底。裡面疊得整整齊齊，是一條長褲。
+    NEW story.b2311b6073
+10|賭鬼|……我的褲子。上一把，就是輸給了這個箱子。
+    NEW story.5d6aac08a2
+### gi_dugui_f  title=賭鬼
+0|旁白|衣箱一打開，一個只穿著短褲的鬼從箱子裡彈了出來。
+    NEW story.26cd3c4840
+1|賭鬼|這一把一定翻本！
+    NEW story.3ce6ab7b74
+2|系統|叮！職場翻譯：「本季虧損屬一次性項目。」
+    NEW story.c4def44175
+3|賭鬼|開箱跟賭錢一樣，下一個一定出好東西。
+    NEW story.df5eebd78e
+4|系統|叮！限時「十連開」優惠！親，多開十個，好運也多十倍～
+    NEW story.9f20f43f19
+5|小紙|大小姐，機率不是這樣算的。
+    NEW story.5896d9d980
+6|賭鬼|我會算！（扳手指）贏、輸、輸、輸、輸、輸……（扳完十根手指）……咦。
+    NEW story.47478fdae9
+7|阿福|照你這樣算，你的勝率是零。
+    NEW story.88425c2842
+8|賭鬼|贏過一次。公司尾牙抽獎，做了二十年，抽中一包紙巾。
+    NEW story.a31b452ba8
+9|旁白|他一邊說，一邊翻開衣箱底。裡面疊得整整齊齊，是一條長褲。
+    NEW story.b2311b6073
+10|賭鬼|……我的褲子。上一把，就是輸給了這個箱子。
+    NEW story.5d6aac08a2
+### gi_jiugui  title=酒鬼
+0|旁白|陰間酒館剛開張，第一張桌子已經坐了一個滿臉通紅的鬼。
+    NEW story.18b5c65a8a
+1|酒鬼|嗝～再喝一杯再說！
+    NEW story.ccda26075f
+2|系統|叮！職場翻譯：「建議以非正式會議形式討論。」
+    NEW story.1f8ed809e5
+3|阿福|不喝了。我生前應酬，喝到胃出血。
+    NEW story.3134836c3e
+4|酒鬼|我也是。死之前老闆對我說：「喝了這杯，單子就簽。」
+    NEW story.36574dec22
+5|小紙|那單子簽了沒有？
+    NEW story.7d5ed3188f
+6|酒鬼|簽了。（又喝一杯，臉又紅了一層）
+    NEW story.4aa896da79
+7|小紙|（聞了聞他的杯子）少爺……這杯是茶。
+    NEW story.0e314cb8b2
+8|酒鬼|噓——小聲點。我戒了十年，公司飯局要裝。
+    NEW story.f56d37376d
+9|阿福|你都已經死了，還裝給誰看？
+    NEW story.ec9540e7eb
+10|酒鬼|（看了看隔壁桌）……陰間也有飯局。
+    NEW story.db3d744889
+### gi_jiugui_f  title=酒鬼
+0|旁白|陰間酒館剛開張，第一張桌子已經坐了一個滿臉通紅的鬼。
+    NEW story.18b5c65a8a
+1|酒鬼|嗝～再喝一杯再說！
+    NEW story.ccda26075f
+2|系統|叮！職場翻譯：「建議以非正式會議形式討論。」
+    NEW story.1f8ed809e5
+3|阿福|不喝了，我還沒滿十八歲。
+    NEW story.bcc185b49b
+4|酒鬼|我也是。死之前老闆對我說：「喝了這杯，單子就簽。」
+    NEW story.36574dec22
+5|小紙|那單子簽了沒有？
+    NEW story.7d5ed3188f
+6|酒鬼|簽了。（又喝一杯，臉又紅了一層）
+    NEW story.4aa896da79
+7|小紙|（聞了聞他的杯子）大小姐……這杯是茶。
+    NEW story.f46d9322ab
+8|酒鬼|噓——小聲點。我戒了十年，公司飯局要裝。
+    NEW story.f56d37376d
+9|阿福|你都已經死了，裝給誰看？
+    NEW story.8ad6907f5c
+10|酒鬼|（看了看隔壁桌）……陰間也有飯局。
+    NEW story.db3d744889
+### gi_yangui  title=煙鬼
+0|旁白|化寶爐口的青煙一散，煙裡有個人，還在深呼吸。
+    NEW story.2170598b59
+1|煙鬼|咳咳……沒事，再抽一口就好。
+    NEW story.43867dd4a9
+2|系統|叮！職場翻譯：「預計完成時間：未知。」
+    NEW story.e30cec0e6d
+3|阿福|這裡是化寶爐，燒東西給先人的。
+    NEW story.d5366a4672
+4|煙鬼|真巧，我就是先人。我還以為這裡是吸煙區。
+    NEW story.fa247ef63c
+5|煙鬼|生前一天只有兩次小休，全部用來抽煙。
+    NEW story.c85327abac
+6|小紙|少爺，他以為「休息」和「抽煙」是同一件事。
+    NEW story.7ed1e7deb6
+7|煙鬼|難道不是嗎？
+    NEW story.7487e8da8e
+8|旁白|爐口「噗」的一聲，又掉出一個包裹——上面寫著他的名字。
+    NEW story.5952460ddb
+9|煙鬼|家裡人燒給我的？（拆開）……戒煙貼。
+    NEW story.39f1dd875d
+10|阿福|他們都是為你好。
+    NEW story.3eead2902f
+11|旁白|煙鬼感動得眼眶發紅，拿起一張戒煙貼，捲一捲，就這樣點著了。
+    NEW story.972a1abf31
+12|煙鬼|……太感謝了。
+    NEW story.ae129169b9
+### gi_yangui_f  title=煙鬼
+0|旁白|化寶爐口的青煙一散，煙裡有個人，還在深呼吸。
+    NEW story.2170598b59
+1|煙鬼|咳咳……沒事，再抽一口就好。
+    NEW story.43867dd4a9
+2|系統|叮！職場翻譯：「預計完成時間：未知。」
+    NEW story.e30cec0e6d
+3|阿福|這裡是化寶爐，燒東西給先人的。
+    NEW story.d5366a4672
+4|煙鬼|真巧，我就是先人。我還以為這裡是吸煙區。
+    NEW story.fa247ef63c
+5|煙鬼|生前一天只有兩次小休，全部用來抽煙。
+    NEW story.c85327abac
+6|小紙|大小姐，他以為「休息」和「抽煙」是同一件事。
+    NEW story.b5a9df8d7d
+7|煙鬼|難道不是嗎？
+    NEW story.7487e8da8e
+8|旁白|爐口「噗」的一聲，又掉出一個包裹——上面寫著他的名字。
+    NEW story.5952460ddb
+9|煙鬼|家裡人燒給我的？（拆開）……戒煙貼。
+    NEW story.39f1dd875d
+10|阿福|研究顯示，戒煙貼是用來貼的，不是用來抽的。
+    NEW story.4b7bca52e2
+11|旁白|煙鬼感動得眼眶發紅，拿起一張戒煙貼，捲一捲，就這樣點著了。
+    NEW story.972a1abf31
+12|煙鬼|……太感謝了。
+    NEW story.ae129169b9
+### gi_maoshi  title=冒失鬼
+0|旁白|阿福剛清走一堆雜物，一轉頭——原地又多了一堆。
+    NEW story.16f44fdd27
+1|冒失鬼|對不起！我不是故意的！（抱著一大疊箱子衝過來，又摔倒了）
+    NEW story.bda2dc2a19
+2|系統|叮！職場翻譯：「事故報告第三份，已存檔。」
+    NEW story.c1804e0bf2
+3|冒失鬼|我是陰間搬家公司派來送貨的。
+    NEW story.f5bb23043f
+4|小紙|（看了看單子）少爺，送貨地址是隔壁村。
+    NEW story.f6db10735c
+5|冒失鬼|沒關係！公司 KPI 算「送出多少件」，不算「送對多少件」。
+    NEW story.6b0042c117
+6|阿福|那你送了多少件？
+    NEW story.81ec1b217a
+7|冒失鬼|這個月四百件。（想了想）送對的……算上這堆，零件。
+    NEW story.446484d7a5
+8|旁白|他遞了一張簽收單給阿福。單上「客戶意見」那一格，已經勾了「非常滿意」。
+    NEW story.a6ecbb48ae
+9|冒失鬼|簽這裡就行。你不簽，我也幫你簽好了。
+    NEW story.619779ffb7
+### gi_maoshi_f  title=冒失鬼
+0|旁白|阿福剛清走一堆雜物，一轉頭——原地又多了一堆。
+    NEW story.16f44fdd27
+1|冒失鬼|對不起！我不是故意的！（抱著一大疊箱子衝過來，又摔倒了）
+    NEW story.bda2dc2a19
+2|系統|叮！職場翻譯：「事故報告第三份，已存檔。」
+    NEW story.c1804e0bf2
+3|冒失鬼|我是陰間搬家公司派來送貨的。
+    NEW story.f5bb23043f
+4|小紙|（看了看單子）大小姐，送貨地址是隔壁村。
+    NEW story.668fd4705c
+5|冒失鬼|沒關係！公司 KPI 算「送出多少件」，不算「送對多少件」。
+    NEW story.6b0042c117
+6|阿福|那你的送錯率是多少？
+    NEW story.5bbd7ff237
+7|冒失鬼|這個月四百件。（想了想）送對的……算上這堆，零件。
+    NEW story.446484d7a5
+8|旁白|他遞了一張簽收單給阿福。單上「客戶意見」那一格，已經勾了「非常滿意」。
+    NEW story.a6ecbb48ae
+9|冒失鬼|簽這裡就行。你不簽，我也幫你簽好了。
+    NEW story.619779ffb7
+### gi_danxiao  title=膽小鬼
+0|旁白|夜間嚇人開始。排在隊尾的那隻鬼，從頭到尾閉著眼睛。
+    NEW story.8c49adbdc2
+1|阿福|你為什麼閉著眼睛？
+    NEW story.81f098f702
+2|膽小鬼|你、你不要嚇我啊……
+    NEW story.0b72fb8ff2
+3|系統|叮！職場翻譯：「請勿在下班時間聯絡本人。」
+    NEW story.0e03e8f1ca
+4|膽小鬼|我是膽小鬼。公司說我要「走出舒適圈」，幫我報了嚇人訓練班。
+    NEW story.78d74f634f
+5|阿福|那你去嚇嚇人試試。
+    NEW story.139f5e4579
+6|旁白|他睜開眼，一轉身——看見自己的影子，「哇」一聲跳了三尺高。
+    NEW story.a20a82236a
+7|小紙|少爺，他把自己嚇到了。
+    NEW story.5527b2c532
+8|系統|叮！學員評分出爐：嚇人，零分；被嚇，滿分～
+    NEW story.fe95ce6f15
+9|膽小鬼|那……我可不可以轉做「被嚇體驗官」？
+    NEW story.f8730d3eed
+10|系統|叮！新職位已開設！「被嚇體驗官」：月薪負三百冥幣，學費自付，親～
+    NEW story.0fbf95d25a
+11|膽小鬼|……上班還要付錢。這比見鬼還恐怖。
+    NEW story.d890a8911e
+### gi_danxiao_f  title=膽小鬼
+0|旁白|夜間嚇人開始。排在隊尾的那隻鬼，從頭到尾閉著眼睛。
+    NEW story.8c49adbdc2
+1|阿福|你為什麼閉著眼睛？
+    NEW story.81f098f702
+2|膽小鬼|你、你不要嚇我啊……
+    NEW story.0b72fb8ff2
+3|系統|叮！職場翻譯：「請勿在下班時間聯絡本人。」
+    NEW story.0e03e8f1ca
+4|膽小鬼|我是膽小鬼。公司說我要「走出舒適圈」，幫我報了嚇人訓練班。
+    NEW story.78d74f634f
+5|阿福|根據課程大綱，你要嚇到一個人才能畢業。
+    NEW story.67bf691a0e
+6|旁白|他睜開眼，一轉身——看見自己的影子，「哇」一聲跳了三尺高。
+    NEW story.a20a82236a
+7|小紙|大小姐，他把自己嚇到了。
+    NEW story.05345ab488
+8|系統|叮！學員評分出爐：嚇人，零分；被嚇，滿分～
+    NEW story.fe95ce6f15
+9|膽小鬼|那……我可不可以轉做「被嚇體驗官」？
+    NEW story.f8730d3eed
+10|系統|叮！新職位已開設！「被嚇體驗官」：月薪負三百冥幣，學費自付，親～
+    NEW story.0fbf95d25a
+11|膽小鬼|……上班還要付錢。這比見鬼還恐怖。
+    NEW story.d890a8911e
+### gi_qionggui  title=窮鬼
+0|旁白|「冥幣不夠」四個字一彈出來，地上就冒出一縷灰煙。
+    NEW story.e112869667
+1|窮鬼|（一身補丁，湊過來嗅了嗅）……這股味道，跟我一樣。
+    NEW story.0602232d5f
+2|阿福|你是哪位？
+    NEW story.0f3f4b689b
+3|窮鬼|先借我，有錢馬上還……大概。
+    NEW story.06c8be0bac
+4|系統|叮！職場翻譯：「客戶申請無限期延遲付款。」
+    NEW story.246eaf5b09
+5|窮鬼|我是窮鬼。每年都有人燒紙船送我走，我走到哪，哪裡就沒錢。
+    NEW story.1c55ca3c31
+6|阿福|那你走吧。
+    NEW story.d419a2845a
+7|窮鬼|我也想走。沒車錢。
+    NEW story.7f9c52d9a4
+8|系統|叮！陰司「冥幣分期」火熱推出：零首付，這輩子借，下輩子還～
+    NEW story.de7e55ce0f
+9|窮鬼|（眼睛都亮了）下輩子也行？那我借十輩子。
+    NEW story.86bf90fe91
+10|小紙|少爺，不用借。多做點事、多交點貨，冥幣自然會有。
+    NEW story.a14fd11eac
+11|窮鬼|自己做？……這麼辛苦，我寧願欠著。
+    NEW story.fc425cc3bc
+12|旁白|他從懷裡摸出一封信，信封上印著銀行的標誌。
+    NEW story.0f9fd70fd4
+13|窮鬼|年費通知。我死了三十年，那張卡還在自己續約。
+    NEW story.1df2afc83c
+### gi_qionggui_f  title=窮鬼
+0|旁白|「冥幣不夠」四個字一彈出來，地上就冒出一縷灰煙。
+    NEW story.e112869667
+1|窮鬼|（一身補丁，湊過來嗅了嗅）……這股味道，跟我一樣。
+    NEW story.0602232d5f
+2|阿福|請問你是？
+    NEW story.582ee30b6f
+3|窮鬼|先借我，有錢馬上還……大概。
+    NEW story.06c8be0bac
+4|系統|叮！職場翻譯：「客戶申請無限期延遲付款。」
+    NEW story.246eaf5b09
+5|窮鬼|我是窮鬼。每年都有人燒紙船送我走，我走到哪，哪裡就沒錢。
+    NEW story.1c55ca3c31
+6|阿福|照你的說法，你走了，我們就有錢。
+    NEW story.6d22a6c14c
+7|窮鬼|我也想走。沒車錢。
+    NEW story.7f9c52d9a4
+8|系統|叮！陰司「冥幣分期」火熱推出：零首付，這輩子借，下輩子還～
+    NEW story.de7e55ce0f
+9|窮鬼|（眼睛都亮了）下輩子也行？那我借十輩子。
+    NEW story.86bf90fe91
+10|小紙|大小姐，不用借。多做點事、多交點貨，冥幣自然會有。
+    NEW story.eb846c4f77
+11|窮鬼|自己做？……這麼辛苦，我寧願欠著。
+    NEW story.fc425cc3bc
+12|旁白|他從懷裡摸出一封信，信封上印著銀行的標誌。
+    NEW story.0f9fd70fd4
+13|窮鬼|年費通知。我死了三十年，那張卡還在自己續約。
+    NEW story.1df2afc83c
+### join_nw_poltergeist  title=None
+0|Poltergeist|Ich war's nicht!〔德文：不是我！〕
+    NEW story.729d99024e
+1|旁白|全村的碗盤、椅子、紙紮娃娃一起飛上半空。
+    NEW story.4dca1beb7d
+2|小紙|（在半空中）……他真的很有誠意。
+    NEW story.47249a3c84
+### join_nw_dokkaebi  title=None
+0|Dokkaebi|금 나와라, 뚝딱!〔韓文：金子出來，咚！〕
+    NEW story.97240b6dcd
+1|旁白|「咚」——地上出現一疊 KPI 報告。
+    NEW story.0091e48f3c
+2|Dokkaebi|……這根棒在陰間用久了，變不回金子。
+    NEW story.b66146e80f
+### join_nw_nuno  title=None
+0|阿福|Tabi tabi po.〔菲律賓語：借過，打擾了。〕
+    NEW story.7b1001c712
+1|Nuno sa Punso|（從蟻丘探出頭）……你會說？
+    NEW story.07f8990ae4
+2|Nuno sa Punso|我等這句等了一百年。好，我跟你走。
+    NEW story.dd7439c598
+### join_nw_nuno_f  title=None
+0|阿福|Tabi tabi po.〔菲律賓語：借過，打擾了。〕（書裡讀過）
+    NEW story.136d0ede3f
+1|Nuno sa Punso|（從蟻丘探出頭）……你會說？
+    NEW story.07f8990ae4
+2|Nuno sa Punso|我等這句等了一百年。好，我跟你走。
+    NEW story.dd7439c598
+### join_nw_manananggal  title=None
+0|Manananggal|Teka, naiwan ko ang kalahati ko!〔菲律賓語：等等，我把另一半留下了！〕
+    NEW story.a0d4d8e4d9
+1|旁白|村口，一雙腿自己站著等。
+    NEW story.8c96bbf0fd
+2|小紙|她的腿很有耐心。
+    NEW story.d0aa3808dd
+### join_nw_nangtani  title=None
+0|Nang Tani|หิวไหม〔泰語：餓不餓？〕
+    NEW story.4adb567b1f
+1|旁白|全村的鬼立刻坐在香蕉樹下，排得整整齊齊。
+    NEW story.f40cc591aa
+2|Nang Tani|……我還沒煮。
+    NEW story.9293a864de
+### join_nw_bonceng  title=None
+0|Hantu Bonceng|Tumpang, bang.〔馬來語：大哥，搭個便車。〕
+    NEW story.8b70082e4d
+1|阿福|（走得很辛苦）……為什麼今天這麼重？
+    NEW story.5aff3eb685
+2|小紙|少爺，你背上多了一位。
+    NEW story.2f0e2eb10c
+### join_nw_bonceng_f  title=None
+0|Hantu Bonceng|Tumpang, dik.〔馬來語：小妹，搭個便車。〕
+    NEW story.5ba0f158ff
+1|阿福|（走得很辛苦）……為什麼今天這麼重？
+    NEW story.5aff3eb685
+2|小紙|大小姐，你背上多了一位。
+    NEW story.81383471fb
+### join_nw_banaspati  title=None
+0|Banaspati|Awas, panas!〔印尼語：小心，很燙！〕
+    NEW story.b87fc34f83
+1|旁白|一團火倒立走進村，兩隻腳朝天噴火。全村拍手。
+    NEW story.60f8ffc648
+2|Banaspati|……我不是表演，我平常就這樣走路。
+    NEW story.18cf03302c
+### join_nw_harimau  title=None
+0|Harimau Jadian|Dah pukul lima. Aku balik dulu.〔馬來語：五點了，我先走了。〕
+    NEW story.d915394a50
+1|旁白|時鐘一到五點，他變成一隻老虎。
+    NEW story.8d59c36ba6
+2|Harimau Jadian|（老虎）……不要叫我加班。
+    NEW story.f876a0a166
+### join_nw_nekomata  title=None
+0|貓又|にゃあ……〔日文：喵……〕
+    NEW story.69de10108c
+1|旁白|牠分叉的尾巴一揮，兩個倒在地上的紙紮娃娃站起來，抬著牠進村。
+    NEW story.4a031b8341
+2|小紙|……牠叫了我兩個同事幹活。
+    NEW story.37b8d17456
+### join_nw_ushioni  title=None
+0|牛鬼|モォ……〔日文：（牛叫）〕
+    NEW story.77a64dad7c
+1|小紙|（拿著幾條褲子）你、你穿哪條？
+    NEW story.7c7f3ef866
+2|牛鬼|……我一直都不穿。
+    NEW story.c7dc896d7b
+### join_nw_jinmenken  title=None
+0|人面犬|ほっといてくれ。〔日文：別管我。〕
+    NEW story.6b1c70cfb2
+1|旁白|全村的鬼圍得更近了。
+    NEW story.a6fecf2bd3
+2|人面犬|……我下班不想應酬。
+    NEW story.264c4bd669
+### join_nw_ungaikyo  title=None
+0|雲外鏡|映してあげる。〔日文：讓我照出你的真身。〕（照著系統）
+    NEW story.a90873e8b5
+1|旁白|鏡子裡出現一個戴耳機、黑眼圈的客服。
+    NEW story.a18f34a275
+2|系統|……叮！親，鏡子裡那個不是本系統呢～（小聲）放過我。
+    NEW story.455e18d8e0
+### join_nw_dodomeki  title=None
+0|百々目鬼|見えてるよ。〔日文：我看到了。〕
+    NEW story.e077495da4
+1|旁白|她手臂上一百對眼睛一起眨。
+    NEW story.b90420bdd4
+2|百々目鬼|三個在倉庫睡覺，一個假裝工作，還有一個……是系統。
+    NEW story.0aed234cb6
+### join_nw_makuragaeshi  title=None
+0|枕返|おやすみ。〔日文：晚安。〕
+    NEW story.a008bb2302
+1|旁白|「入加員成新」——整個畫面反過來了。
+    NEW story.36e1c9b363
+2|系統|叮！已校正畫面方向。……又反過來了。
+    NEW story.94468321c1
+### join_nw_akaname  title=None
+0|垢嘗|お風呂、どこ？〔日文：浴室在哪？〕
+    NEW story.28ea597c94
+1|旁白|全村鬼立刻拍手、放煙火、拉橫幅：「熱烈歡迎清潔專家」。
+    NEW story.39e9a20a6e
+2|垢嘗|……我不是來做清潔的，我是肚子餓。
+    NEW story.cddc7b1feb
+### join_nw_nurikabe  title=None
+0|塗壁|…………〔（牆，不說話）〕
+    NEW story.3d0fe27de3
+1|小紙|少爺，民俗書上說要用棍子掃它的牆腳。（拿棍子掃兩下）
+    NEW story.92f4a5cd09
+2|塗壁|（讓開）……謝謝。很久沒人懂得怎麼跟我溝通。
+    NEW story.b6e33d7d70
+### join_nw_nurikabe_f  title=None
+0|塗壁|…………〔（牆，不說話）〕
+    NEW story.3d0fe27de3
+1|小紙|大小姐，民俗書上說要用棍子掃它的牆腳。（拿棍子掃兩下）
+    NEW story.f06d75fcd4
+2|塗壁|（讓開）……謝謝。很久沒人懂得怎麼跟我溝通。
+    NEW story.b6e33d7d70
+### join_nw_kamaitachi  title=None
+0|鎌鼬|せーの！〔日文：一、二、三！〕
+    NEW story.c48d837b9b
+1|旁白|第一隻推開門，第二隻「唰」一聲剪綵，第三隻幫綵帶擦藥。
+    NEW story.887d1c7e06
+2|小紙|……綵帶不會痛的。
+    NEW story.bdbd8a3b3c
+### join_nw_mosinna  title=None
+0|魔神仔|來，吃雞腿！〔台語：Lâi, tsia̍h ke-thuí!〕
+    NEW story.69adc3411c
+1|小紙|……牠們會跳。
+    NEW story.bd092d2ba4
+2|魔神仔|新鮮嘛。
+    NEW story.12ce89155d
+### join_nw_dikseigwai  title=None
+0|搭的士鬼|前面那裡下車。
+    NEW story.c6d0893265
+1|旁白|他遞給司機一疊冥紙。
+    NEW story.0250668afc
+2|的士司機鬼|剛好。陰間也是收這種。
+    NEW story.967c4a4f05
+### join_nw_paakbok  title=None
+0|旁白|（拍拍）有人拍阿福的肩膀。
+    NEW story.92ccc34d1d
+1|阿福|（回頭）誰？
+    NEW story.c40c4bf991
+2|小紙|他已經去拍第七個了。他說：歡迎他自己加入。
+    NEW story.1ea21f364d
+### join_nw_paakbok_f  title=None
+0|旁白|（拍拍）有人拍阿福的肩膀。
+    NEW story.92ccc34d1d
+1|阿福|（不回頭）……我知道老人家說晚上不要回頭。
+    NEW story.056f7fa731
+2|小紙|他已經去拍第七個了。他說：歡迎他自己加入。
+    NEW story.1ea21f364d
+### join_nw_guisihknai  title=None
+0|鬼食泥|謝謝大家，我打算在這裡，就這樣，就是說，那些，你懂嗎……
+    NEW story.765cba3ead
+1|系統|叮！翻譯失敗。原因：原文本身沒有意思。
+    NEW story.648a03221c
+2|鬼食泥|……我自己也不懂，所以你們不用懂。
+    NEW story.a0fbbcf074
+### join_nw_guiamngaan  title=None
+0|阿福|新成員在哪裡？
+    NEW story.395e69b2e6
+1|旁白|他就站在阿福面前，雙手遮住阿福的眼睛。
+    NEW story.1a6ab786b1
+2|鬼揞眼|（放開手）在這裡。你的鑰匙也在桌上。
+    NEW story.29c709f22d
+### join_nw_luotoumin  title=None
+0|落頭民|吾首先至，身在後。〔我的頭先到，身體在後面。〕
+    NEW story.6167a9933f
+1|小紙|你的身體什麼時候到？
+    NEW story.7cd03c8ad5
+2|落頭民|天亮。它不喜歡早起。
+    NEW story.e6221d3103
+### join_nw_zhizhama  title=None
+0|紙紮馬|（抬起前腳）嘶——
+    NEW story.bbd697fa7a
+1|旁白|一滴雨。
+    NEW story.b860f5eb9e
+2|紙紮馬|（馬上躲到屋簷下）……今天不出車。
+    NEW story.f59d480d3c
+### join_nw_niexiaoqian  title=None
+0|聶小倩|妾身朽骨，可有人肯歸葬安宅？〔我的骨頭……有沒有人願意替我找個安穩的地方安葬？〕
+    NEW story.59ad13e774
+1|小紙|（遞上一個紙紮骨罈）我做了一個。
+    NEW story.9a22221e5a
+2|聶小倩|……紙紮的？
+    NEW story.cbe8e14041
+3|小紙|輝記限量版 1/1。
+    NEW story.ea4c82a0b4
+### join_nw_wangliang  title=None
+0|魍魎|（進村，馬上撿地上的東西）這個我的，這個我的……
+    NEW story.4c3ca9bb20
+1|旁白|他撿一件吃一件。村口乾淨到反光。
+    NEW story.87d8ee53fe
+2|系統|叮！本村清潔費已節省九成。親，系統會好好運用～
+    NEW story.4736fc82be
+### join_nw_shen  title=None
+0|蜃|（吐一口氣）送你們一排新樓。
+    NEW story.8a49898e5e
+1|旁白|村後面浮出一排豪宅。小紙一摸——散了。
+    NEW story.812b921639
+2|蜃|我說過了，不包產權。
+    NEW story.7d4d7c5f89
+### join_nw_nian  title=None
+0|年獸|（衝進村）過年啦！上班！
+    NEW story.f68548ee0a
+1|小紙|今天不是除夕。
+    NEW story.304b2dce58
+2|年獸|……那我回來幹嘛？（轉身回去睡）
+    NEW story.c60d1ada80
+### join_nw_qiongqi  title=None
+0|旁白|村口兩隻鬼為了排班在吵架。
+    NEW story.eef34a3da5
+1|窮奇|孰為直者？〔誰說得對？〕
+    NEW story.c167c891eb
+2|小紙|……他們兩個都不對。
+    NEW story.d241183952
+3|窮奇|（坐下）那我沒得咬。這裡好悶。
+    NEW story.cca162606d
+### join_nw_bifang  title=None
+0|畢方|畢方！畢方！〔古書說牠的叫聲就是自己的名字〕
+    NEW story.513e3cb36e
+1|旁白|牠單腳降落。腳底一冒煙，一隻鬼立刻提著水桶衝出來。
+    NEW story.fe4aedca1f
+2|畢方|……每次都這樣歡迎我。
+    NEW story.b55b477e57
+### join_mamian  title=None
+0|馬面|（打開自己的檔案）姓名：馬面。資歷：八百年。
+    NEW story.5dd7731793
+1|馬面|審批結果……待定。
+    NEW story.df02cda5b8
+2|阿福|誰審你？
+    NEW story.ba1c1e4315
+3|馬面|（合上本子）……我。我一直都沒空。
+    NEW story.31faf017e5
+### join_niutou  title=None
+0|牛頭|來，一個一個拿號碼！一號、二號……
+    NEW story.7c3647f574
+1|小紙|牛頭大哥，你自己呢？
+    NEW story.52e95e030d
+2|牛頭|……八百年，從來沒人發過號碼牌給我。
+    NEW story.64163d4bbd
+### join_nw_dullahan  title=None
+0|Dullahan|Haigh!〔愛爾蘭語：嗨！〕
+    NEW story.1275eeb01e
+1|旁白|他的頭看著阿福，身體卻跟旁邊的燈柱握手。
+    NEW story.5cbb9c4197
+2|Dullahan|……圍巾買小了，頭沒辦法放回去看。
+    NEW story.962980dcb7
+### join_nw_yeleng_sales  title=None
+0|夜冷村推銷員|打擾一分鐘！（對著字幕）你們有沒有考慮過長遠規劃？
+    NEW story.3104e47ad8
+1|旁白|「新成員加入」幾個字慢慢縮小，想離開。
+    NEW story.21b43e82fa
+2|夜冷村推銷員|別走！還有買一送一！
+    NEW story.e0b5d248c2
+### join_nw_yeleng_guard  title=None
+0|夜冷村保安|站住！先登記。
+    NEW story.eaa9f4fdee
+1|阿福|這是我的村。
+    NEW story.36f2aac8a8
+2|夜冷村保安|是不是你的，登記了才知道。
+    NEW story.fd6f7620ab
+### join_nw_yeleng_guard_f  title=None
+0|夜冷村保安|站住！先登記。
+    NEW story.eaa9f4fdee
+1|阿福|這條村是我的，我有地契。
+    NEW story.30bb7587f6
+2|夜冷村保安|是不是你的，登記了才知道。
+    NEW story.fd6f7620ab
+### join_nw_toutai  title=None
+0|投胎辦事處職員|進村？先拿號碼。（撕一張給自己）
+    NEW story.eaa96cb053
+1|旁白|號碼牌寫著：8,000,001。
+    NEW story.1d6f910ddf
+2|投胎辦事處職員|今天叫到三百號……我明天再來。
+    NEW story.6d4534aff5
+### join_nw_shenpi  title=None
+0|陰司審批官|（看著自己的入職表）第三欄填錯。退回。
+    NEW story.b58e6953f8
+1|旁白|他改好，再遞給自己。
+    NEW story.b5d1559b5a
+2|陰司審批官|……字跡潦草。退回。
+    NEW story.e1cc6d48d4
+### join_nw_zzhouse  title=None
+0|旁白|一棟三層半的紙紮大屋，自己走進村口，停下。
+    NEW story.d7dad55af2
+1|紙紮大屋|（大門自己打開）……有人要租嗎？包傭人、包車、包電器。
+    NEW story.b2c09e06ed
+2|二房東|（在遠處）我來！我幫你隔！
+    NEW story.336a64a326
+### join_nw_kuaidi  title=None
+0|陰司快遞員|陳大福？簽收。
+    NEW story.7017638dc6
+1|阿福|（簽完）這是什麼？
+    NEW story.77d1aea189
+2|陰司快遞員|（拆開，裡面是自己的入職信）……原來我在送我自己。
+    NEW story.c8dc836ac7
+### join_nw_zzcar  title=None
+0|紙紮跑車|Vroom——〔（引擎聲，其實是它自己用嘴巴發的）〕
+    NEW story.9dc53a862e
+1|旁白|它衝進村，想帥氣地停下——沒有煞車。
+    NEW story.c4da3fd06b
+2|紙紮跑車|（在坡底）……紙紮的，煞車也是畫上去的。
+    NEW story.dca3f47cff
+### join_nw_zzphone  title=None
+0|紙紮手機|叮叮！新成員已上線——
+    NEW story.fe95c6ff9e
+1|旁白|畫面跳出：「系統更新中 1%」。然後黑了。
+    NEW story.693d941d91
+2|小紙|它沒電了。它是燒下來的，沒有充電線。
+    NEW story.487b5c416e
+### join_nw_mummy  title=None
+0|木乃伊|Uhhh……〔英文：（怪獸片的呻吟聲）〕
+    NEW story.811bf92654
+1|旁白|他一跛一跛走進村，後面拖著一張椅子。
+    NEW story.a7f0658694
+2|小紙|他的繃帶勾住了椅子。
+    NEW story.d2f56651ee
+3|木乃伊|……三千年，原來不是我腳跛。
+    NEW story.b89eeb251c
+### join_nw_honeonna  title=None
+0|骨女|今夜も来たわ。〔日文：今晚我又來了。〕
+    NEW story.0d8f026a44
+1|旁白|她每經過一間屋，冷氣就「嗶」一聲關掉。
+    NEW story.59c88c1539
+2|骨女|沒人在，開這麼冷幹嘛。
+    NEW story.56f0a292da
+### join_nw_kapre  title=None
+0|Kapre|Teka lang, uubusin ko lang 'to.〔菲律賓語：等一下，讓我抽完。〕
+    NEW story.b9a6bbecaf
+1|系統|叮！加入片段暫停中。預計等候時間：三十分鐘。
+    NEW story.a729de425c
+2|Kapre|（下來）……其實那根雪茄我早就抽完了，我只是喜歡坐在上面。
+    NEW story.94acdb3673
+### join_nw_krahang  title=None
+0|Phi Krahang|บินได้นะ！〔泰語：我會飛的！〕
+    NEW story.f32c46d89a
+1|旁白|他拍著兩個簸箕飛進來——「砰」——降落在米倉屋頂。
+    NEW story.d64b9f2bc1
+2|Phi Krahang|會飛，還不會降落。
+    NEW story.6a016e7e34
+### join_nw_tisi  title=None
+0|旁白|「乒」——村裡有一隻碗摔破了。
+    NEW story.e75dac0ecd
+1|替死鬼|（立刻舉手）是我。
+    NEW story.84adb1aa62
+2|阿福|你剛剛才到。
+    NEW story.036f74e266
+3|替死鬼|習慣了。公司每件壞事都要有人認。
+    NEW story.a4ef9ba5b7
+### join_nw_tisi_f  title=None
+0|旁白|「乒」——村裡有一隻碗摔破了。
+    NEW story.e75dac0ecd
+1|替死鬼|（立刻舉手）是我。
+    NEW story.84adb1aa62
+2|阿福|你剛剛才到，時間上不可能。
+    NEW story.5b6c53a049
+3|替死鬼|習慣了。公司每件壞事都要有人認。
+    NEW story.a4ef9ba5b7
+### join_nw_tiangou  title=None
+0|天狗|榴榴！〔古書記載的天狗叫聲〕
+    NEW story.8730dace46
+1|旁白|牠望著天上的月亮，口水滴了一地。
+    NEW story.e3d963a99b
+2|小紙|那個不能吃，是村裡的公用照明。
+    NEW story.ecc62b1961
+### join_nw_shejing  title=None
+0|蛇精|新公司，新開始。（脫下一層皮）
+    NEW story.6fd83c6edd
+1|小紙|這張皮怎麼處理？
+    NEW story.78554cabd7
+2|蛇精|放進人事部，當我的舊履歷。
+    NEW story.22b5321709
+### join_nw_ameonna  title=None
+0|雨女|傘、持ってる？〔日文：你有帶傘嗎？〕
+    NEW story.4abed5adcf
+1|旁白|全村下起大雨。所有鬼一起衝出去收衣服。
+    NEW story.67fa2e93e6
+2|雨女|……我每到一個地方，大家第一件事都是跑走。
+    NEW story.6aecab597a
+### join_nw_huapi  title=None
+0|畫皮|且容我描畫片刻。〔讓我再畫一會兒。〕（攤開一張皮）
+    NEW story.1178f1e948
+1|系統|叮！大頭相拍攝倒數：三、二……
+    NEW story.84ef2d9d48
+2|畫皮|等等！眼線還沒畫——
+    NEW story.adc009ca88
+### join_nw_ganshi  title=None
+0|趕屍匠|陰人上路，陽人迴避——一、二、三……
+    NEW story.595828d601
+1|趕屍匠|……十九。少了一個。
+    NEW story.e0e0d638fe
+2|小紙|你沒有數你自己。
+    NEW story.134356db98
+### join_nw_daqiang  title=None
+0|鬼打牆|我進來了。（繞一圈，回到村口）……我進來了。
+    NEW story.221683051f
+1|小紙|（牽著他的手）這邊。
+    NEW story.e9cd59f43c
+2|鬼打牆|……三十年來，第一次有人牽著我走。
+    NEW story.37b2cd3253
+### join_nw_buhuagu  title=None
+0|不化骨|誰說我骨頭痛？（敲一敲自己的手骨，噹噹響）
+    NEW story.0de56731d7
+1|旁白|村口跌打館的招牌自己翻過來：「東主有喜，休息一年」。
+    NEW story.4bf5d5bffb
+2|不化骨|我還沒進去啊。
+    NEW story.268e5d5461
+### join_nw_baimao  title=None
+0|白毛殭屍|好熱……（全身白毛豎起來）
+    NEW story.6f596aeb1e
+1|旁白|他四處找冷氣，找到雪女旁邊，坐下不動。
+    NEW story.bb5c6b2283
+2|白毛殭屍|這個位置，我包下整個夏天。
+    NEW story.7cacd4380c
+### join_nw_teketeke  title=None
+0|Teke Teke|テケテケテケ……〔日文：（手肘爬地聲）〕
+    NEW story.88bade2b00
+1|旁白|「新成員加入」幾個字還沒飛進畫面，她已經到了。
+    NEW story.37755ad325
+2|Teke Teke|字幕，你遲到了。
+    NEW story.456ed61dc6
+### join_nw_bajang  title=None
+0|Bajang|Luasnya!〔馬來語：哇，好大！〕（鑽出竹筒）
+    NEW story.6a5f159021
+1|旁白|牠看了村子一眼，又鑽回竹筒。
+    NEW story.2bc9111674
+2|Bajang|（竹筒裡）……可以幫我把房子也做成竹筒那麼大嗎？
+    NEW story.d8c4ec6b23
+### join_nw_huli  title=None
+0|狐妖|汝之笑，偽也。〔你的笑容是假的。〕（看著系統）
+    NEW story.49b5fd9ccb
+1|系統|叮！親，本系統一直都很真誠呢～
+    NEW story.415d3a4779
+2|狐妖|千年道行，第一次看到假到連自己都相信。
+    NEW story.563d8cba7d
+### join_nw_guihuo  title=None
+0|鬼火|（飄進村）這裡好黑。
+    NEW story.3624bcccd7
+1|旁白|全村的鬼立刻拿著工作圍過來，圍著他上夜班。
+    NEW story.5fa90c3cf0
+2|鬼火|……我是來加入的，不是來當燈的。
+    NEW story.6c5f998b29
+### join_pg_landlady  title=None
+0|二房東|（進屋，立刻用粉筆畫線）這裡一間，這裡一間，廁所上面一間……
+    NEW story.b916c902ec
+1|小紙|這間是給你自己住的。
+    NEW story.f44be9f063
+2|二房東|（粉筆停在半空）……整間？
+    NEW story.eafb4a92c6
+### join_pg_ex  title=None
+0|前女友鬼|手機給我看看。
+    NEW story.743f0038d4
+1|旁白|她滑了一會，停在系統訊息：「親，今天有新任務呢～」
+    NEW story.61b747821d
+2|前女友鬼|你回它「哦」。……你連系統都這樣對待？
+    NEW story.c691115eb5
+### join_pg_ex_f  title=None
+0|前女友鬼|手機給我看看。
+    NEW story.743f0038d4
+1|旁白|她滑了一會，停在系統訊息：「親，今天有新任務呢～」
+    NEW story.61b747821d
+2|前女友鬼|你回它「哦」。……你連系統都不理？
+    NEW story.49d78451da
+### join_pg_ji  title=None
+0|系統|叮！偵測到新成員。……請把螢幕亮度調到最高。
+    NEW story.933c2af156
+1|旁白|畫面越來越亮。終於看到一個很淡的影子。
+    NEW story.3be6331deb
+2|聻|……不用這麼亮，我會淡得更快。
+    NEW story.5d13bc2437
+### join_pg_songding  title=None
+0|被賣鬼|先立個字據：不賣、不轉讓、不准叫我變羊。
+    NEW story.f75a84bf11
+1|阿福|（簽名）
+    NEW story.6b041ac2c3
+2|被賣鬼|……再加一條：不准叫我「親」。
+    NEW story.23c5f342e9
+### join_pg_songding_f  title=None
+0|被賣鬼|先立個字據：不賣、不轉讓、不准叫我變羊。
+    NEW story.f75a84bf11
+1|阿福|（簽名）另外加一條：甲方有權隨時離開。
+    NEW story.44f4c90844
+2|被賣鬼|……再加一條：不准叫我「親」。
+    NEW story.23c5f342e9
+### join_n30_xiangcai  title=None
+0|大象踩扁鬼|我進來了——（從門縫底下滑進來）
+    NEW story.69c86c460e
+1|小紙|（拿出打氣筒）少爺，我幫他打點氣。
+    NEW story.d30505bcf8
+2|大象踩扁鬼|打到兩吋就好，太厚我進不了屋。
+    NEW story.34d0ea7670
+### join_n30_xiangcai_f  title=None
+0|大象踩扁鬼|我進來了——（從門縫底下滑進來）
+    NEW story.69c86c460e
+1|小紙|（拿出打氣筒）大小姐，我幫他打點氣。
+    NEW story.8a8635fe79
+2|大象踩扁鬼|打到兩吋就好，太厚我進不了屋。
+    NEW story.34d0ea7670
+### join_n30_leipi  title=None
+0|旁白|「轟隆——」天邊一聲雷。
+    NEW story.4988d2d416
+1|雷劈鬼|（把雨傘丟得很遠）不關我的事！
+    NEW story.a0003e15fa
+2|系統|親，那是加入音效，不是真的雷呢～
+    NEW story.c247babbd6
+### join_n30_dongsi  title=None
+0|凍死鬼|哈啾！你、你好。（伸手）
+    NEW story.94669c9261
+1|旁白|兩隻手一握——黏住了。
+    NEW story.2ae5d8a998
+2|阿福|……我們現在算很要好了嗎？
+    NEW story.9caa22cf33
+### join_n30_dongsi_f  title=None
+0|凍死鬼|哈啾！你、你好。（伸手）
+    NEW story.94669c9261
+1|旁白|兩隻手一握——黏住了。
+    NEW story.2ae5d8a998
+2|阿福|……根據物理，要等它融化。
+    NEW story.e158e2c9f4
+### join_n30_diansi  title=None
+0|電死鬼|（走進村）……燈為什麼自己亮了？
+    NEW story.ca6346d98d
+1|旁白|全村燈籠一齊閃，紅綠藍輪流換。
+    NEW story.78fb43f9c6
+2|系統|叮！本月電費已由對方的頭髮全額支付。
+    NEW story.952bd252ef
+### join_n30_shedu  title=None
+0|蛇咬鬼|我跟牠一起加入，牠不肯鬆口。
+    NEW story.9882ef1e7b
+1|旁白|那條蛇搖了搖尾巴，指著名牌。
+    NEW story.c5aaa47645
+2|小紙|好吧，再做一個。（寫：「咬著蛇咬鬼的蛇」）
+    NEW story.7f84330ace
+### join_n30_chengsi  title=None
+0|撐死鬼|等等，我吃完這盤再進去。
+    NEW story.e34bd0339d
+1|旁白|他的肚子卡在村口牌坊。
+    NEW story.0a84c85177
+2|撐死鬼|（被推進村）……謝謝。另外，你們有甜點嗎？
+    NEW story.00da96abb5
+### join_n30_zhongshu  title=None
+0|中暑鬼|進村要排隊嗎？（自動站到最後面）
+    NEW story.7a61109b92
+1|阿福|不用，只有你一個。
+    NEW story.b7a00886bc
+2|中暑鬼|……沒人排隊我不習慣。（冰棒融到地上）
+    NEW story.32293452e3
+### join_n30_liulian  title=None
+0|榴槤砸死鬼|大家好！我是——
+    NEW story.fda62b06ae
+1|旁白|一陣榴槤味飄過整條村。所有鬼立刻排隊。
+    NEW story.2e134b5bd4
+2|榴槤砸死鬼|沒得吃！這個味道是我的頭！
+    NEW story.ad4eca65b7
+### join_n30_chehuo  title=None
+0|旁白|他衝到村口——前面沒車、沒人、沒燈。
+    NEW story.f85c18285a
+1|車禍鬼|（急煞，看左看右再看左）……安全。
+    NEW story.43e9335c1f
+2|小紙|我們村沒有馬路。
+    NEW story.4271443e7f
+3|車禍鬼|我知道。不過這次我想先看清楚。
+    NEW story.1ce876f4e2
+### join_n30_xiasi  title=None
+0|旁白|小紙把寫著「嚇死鬼」的名牌掛在他胸口。
+    NEW story.6b67f957ca
+1|嚇死鬼|（低頭看到「死」字）哇！！
+    NEW story.b2cbe3c8e2
+2|嚇死鬼|……咦，原來是我自己。
+    NEW story.cf2761582e
+### join_n30_daji  title=None
+0|打機猝死鬼|Loading 這麼久？可以 skip 嗎？（狂按）
+    NEW story.e02829b2ec
+1|系統|叮！加入片段不可跳過。
+    NEW story.524ca3beff
+2|打機猝死鬼|……新遊戲耶，沒有新手教學的嗎？
+    NEW story.491c7a9eeb
+### join_n30_shidu  title=None
+0|食物中毒鬼|你好，我叫——（臉色一變）……廁所在哪？！
+    NEW story.c68184f589
+1|旁白|加入進度：50%。（暫停中）
+    NEW story.c4bf8d4fa7
+2|小紙|他說：剩下那一半，回來再做。
+    NEW story.286b55a9c8
+### join_n30_yesi  title=None
+0|噎死鬼|嗯……嗯……（指著喉嚨）
+    NEW story.1fed367294
+1|旁白|「噗」——一顆湯圓飛出來，在地上彈了兩下。
+    NEW story.d47dcc8082
+2|噎死鬼|……原來我的聲音是這樣的。
+    NEW story.7a7318f328
+### join_n30_xiaosi  title=None
+0|笑死鬼|哈哈哈哈——對不起，我看到你的村名就想笑。
+    NEW story.61126e9983
+1|阿福|我們的村名有什麼好笑？
+    NEW story.fecdd14b70
+2|笑死鬼|沒什麼好笑……（笑到滾在地上）就是沒什麼好笑才好笑！
+    NEW story.e37dd1f0f7
+### join_n30_zipai  title=None
+0|自拍跌死鬼|來，拍張入村紀念！往後退一點……
+    NEW story.d43460a99b
+1|旁白|「嗞」——又踩到香蕉皮。
+    NEW story.21bfc53ae6
+2|自拍跌死鬼|（在地上）……這張也不錯，角度很特別。
+    NEW story.d5384c4ab8
+### join_n30_gashadokuro  title=None
+0|餓者髑髏|腹が減った……〔日文：肚子餓……〕
+    NEW story.367eb35c63
+1|旁白|畫面外伸進一根巨大的骨手指，輕輕按了「確認加入」。
+    NEW story.c21fd28c41
+2|系統|叮！已確認。另外，包子鋪庫存已自動減少九成。
+    NEW story.1804d35459
+### join_n30_hannya  title=None
+0|般若|なんであの人だけ！〔日文：為什麼只有他有！〕
+    NEW story.f7bba43132
+1|旁白|她頭頂冒煙，冒到變成一朵煙花。
+    NEW story.5bbe53f7a5
+2|小紙|……現在妳也有了。
+    NEW story.9c3da49010
+### join_n30_yukionna  title=None
+0|雪女|寒くない？〔日文：冷不冷？〕
+    NEW story.9f38800345
+1|旁白|整條村一秒鐘鋪滿了雪。
+    NEW story.330eaa2a78
+2|阿福|（全身發抖）……冷、冷氣房待慣了，沒、沒事。
+    NEW story.0a7affb9d9
+### join_n30_yukionna_f  title=None
+0|雪女|寒くない？〔日文：冷不冷？〕
+    NEW story.9f38800345
+1|旁白|整條村一秒鐘鋪滿了雪。
+    NEW story.330eaa2a78
+2|阿福|（全身發抖）……自、自修室的冷氣，比你還冷。
+    NEW story.06cc6f0f9a
+### join_n30_kuchisake  title=None
+0|裂口女|わたし、きれい？〔日文：我漂亮嗎？〕
+    NEW story.f8b122e0df
+1|系統|叮！已為您評分：★★★★★。親，感謝支持～
+    NEW story.6788026126
+2|裂口女|……我還沒摘口罩啊。
+    NEW story.3a6b4ed68c
+### join_n30_rokurokubi  title=None
+0|轆轤首|すみません、首だけ先に。〔日文：不好意思，頭先到。〕
+    NEW story.6515c3b9d1
+1|旁白|一條很長的脖子從夜市一路伸到村口。
+    NEW story.43a96343b0
+2|轆轤首|身體還在排隊買宵夜。
+    NEW story.11ebba275f
+### join_n30_nopperabo  title=None
+0|無臉鬼|こんばんは。〔日文：晚上好。〕
+    NEW story.dca7abeab2
+1|系統|叮！正在對焦……正在對焦……請對方看鏡頭。
+    NEW story.82c024bd67
+2|無臉鬼|我已經在看了。公司員工證也是這樣拍的。
+    NEW story.34c7ef45ee
+### join_n30_kappa  title=None
+0|河童|こぼれる……こぼれる……〔日文：要灑了……要灑了……〕
+    NEW story.b062c3a3a4
+1|旁白|牠扶著頭頂的碟子，一步一步走。三分鐘走了三步。
+    NEW story.1ff84a5aad
+2|河童|到了。（整碟水倒在自己身上）……啊。
+    NEW story.30f2569d9e
+### join_n30_chochin  title=None
+0|提燈妖|足元、照らしましょうか？〔日文：幫你照亮腳下好嗎？〕
+    NEW story.6b000deb49
+1|旁白|（噗）燈滅了。
+    NEW story.62dde34990
+2|提燈妖|……可以你拿著我嗎？我沒電了。
+    NEW story.74ac30ef0d
+### join_n30_kasaobake  title=None
+0|唐傘妖|雨だ！〔日文：下雨了！〕（一撐開，整個飛上天）
+    NEW story.3d569033dd
+1|小紙|（拉住它的舌頭）下來！
+    NEW story.67ab16b043
+2|唐傘妖|……今天其實沒下雨，我太興奮了。
+    NEW story.64512dc2d1
+### join_n30_banshee  title=None
+0|Banshee|Och—〔愛爾蘭語：唉——〕
+    NEW story.91e34b90e6
+1|旁白|全村立刻摀住耳朵。
+    NEW story.8ee4b96c7b
+2|Banshee|……哈啾！（忍住了）……不好意思，我改成打噴嚏了。
+    NEW story.fd6ab13ea1
+### join_n30_vetala  title=None
+0|Vetala|एक पहेली सुनो।〔印地語：聽我出個謎語。〕
+    NEW story.c993d79a18
+1|Vetala|什麼東西天天做，永遠做不完？
+    NEW story.222ceea9bd
+2|阿福|工作。
+    NEW story.dd2664d583
+3|Vetala|（掉到地上）……答得這麼快，你一定做過。
+    NEW story.75734d076f
+### join_n30_vetala_f  title=None
+0|Vetala|एक पहेली सुनो।〔印地語：聽我出個謎語。〕
+    NEW story.c993d79a18
+1|Vetala|什麼東西天天做，永遠做不完？
+    NEW story.222ceea9bd
+2|阿福|功課。
+    NEW story.525da23960
+3|Vetala|（掉到地上）……答得這麼快，你一定念過。
+    NEW story.afd6617ee2
+### join_n30_aswang  title=None
+0|Aswang|Hello po! Normal lang ako!〔菲律賓語：您好！我很正常！〕
+    NEW story.f0bda6a11a
+1|旁白|太陽下山了。她的舌頭變長了，長得像一根吸管。
+    NEW story.808bfbcb5f
+2|Aswang|……下次我早點出門。
+    NEW story.58d690e178
+### join_n30_maenak  title=None
+0|Mae Nak|พี่มากขา〔泰語：Mak 哥……〕……啊，不是你。
+    NEW story.cf1ce32e82
+1|旁白|她的手伸長了十丈，從隔壁村拿了一顆青檸回來。
+    NEW story.999a566020
+2|Mae Nak|見面禮。家裡只有青檸。
+    NEW story.0bbc4ff6e8
+### join_n30_tikbalang  title=None
+0|Tikbalang|Sundan mo ako!〔菲律賓語：跟我來！〕
+    NEW story.93abb375c4
+1|旁白|兩個小時後。他們回到出發點。
+    NEW story.2aaf5d61a5
+2|Tikbalang|你看，到了。
+    NEW story.49d08af75f
+### join_n30_churel  title=None
+0|Churel|मैं आ गई!〔印地語：我來了！〕
+    NEW story.323bd89174
+1|旁白|她一步步往前走——腳印一步步往外。
+    NEW story.501e425d05
+2|小紙|少爺，她正走出村子。
+    NEW story.541667f391
+### join_n30_churel_f  title=None
+0|Churel|मैं आ गई!〔印地語：我來了！〕
+    NEW story.323bd89174
+1|旁白|她一步步往前走——腳印一步步往外。
+    NEW story.501e425d05
+2|小紙|大小姐，她正走出村子。
+    NEW story.04c1dfe8d4
+### join_n30_phiam  title=None
+0|Phi Am|ขอนั่งแป๊บนึงนะ〔泰語：讓我坐一下下。〕（坐到阿福胸口上）
+    NEW story.4814926e45
+1|阿福|（躺在地上）……歡迎加入。
+    NEW story.191120a2c8
+2|Phi Am|你比椅子舒服。
+    NEW story.cdba0babc8
+### gi_galah  title=竹篙鬼
+0|旁白|刀砍下第一下，「咚」——整根竹子震了一震，竹葉落了滿頭滿臉。
+    NEW story.05302260c0
+1|？？？|Aduh! Aduh! Siapa tetak kaki aku ni?! 〔馬來語：哎喲！哎喲！誰在砍我的腳？！〕
+    NEW story.f7e9b18d05
+2|阿福|（嚇得整個人彈起來）……這根竹子會說話。
+    NEW story.6c876c7e11
+3|小紙|少爺！千萬不要抬頭往上看！
+    NEW story.437e5a2725
+4|旁白|太遲了。阿福已經抬頭看了上去——脖子「咔」一聲，卡住了。
+    NEW story.7417958410
+5|系統|叮！偵測到用戶頸椎角度九十度。親，生前低頭看了十年手機，現在抬頭看回去，就當拉筋吧～
+    NEW story.f290fc0bba
+6|旁白|竹林裡，兩根「竹子」動了一動。不是竹子——是兩條很長、毛很多的腿。腿上掛滿紗籠，一路掛進雲裡。
+    NEW story.1c11d3866a
+7|Hantu Galah|Ini bukan buluh! Ini kaki aku! Kaki! 〔這不是竹子！是我的腳！腳啊！〕
+    NEW story.25b5f0c521
+8|阿福|（脖子還卡著望天）Sorry, saya faham sikit-sikit je…… 〔對不起，我只懂一點點……〕
+    NEW story.9f6303f882
+9|系統|叮！已為您自動安裝「陰間標準語言包」。從現在開始，對方說什麼您都聽得懂～
+    NEW story.94bb368d01
+10|Hantu Galah|……
+    ??
+11|旁白|字幕出來了。不過晚了三秒。
+    NEW story.e3356abd3b
+12|Hantu Galah|（三秒後）你知不知道我在這裡站了多久？
+    NEW story.a539642396
+13|系統|親，對方的頭離地十丈，聲音傳下來需要時間，請耐心等候～網路繁忙，不是本系統的問題呢～
+    NEW story.8025844602
+14|Hantu Galah|三十年。整條甘榜的紗籠都晾在我這裡。沒有一個人說過謝謝。
+    NEW story.99ec76acfb
+15|阿福|我懂。我上了十年班，公司的人都以為我是傢俱，什麼都往我這兒放。
+    NEW story.b8c623db6e
+16|Hantu Galah|今天還有人來砍我。
+    NEW story.f3e730a9e4
+17|系統|叮！溫馨小知識：馬來民間傳說，折斷一根樹枝，Hantu Galah 就會立刻消失呢～
+    NEW story.f7e748bc2e
+18|小紙|少爺，你剛才砍那一刀……照理說他應該已經消失了。
+    NEW story.5de0b2409f
+19|Hantu Galah|我試過消失。消失了一天，整條村沒地方晾衣服，投訴到我只好回來。
+    NEW story.f1debed889
+20|阿福|……連消失都要排期。
+    NEW story.5dc86387e6
+21|小紙|少爺，你看不到下面，我念給你聽：他左腿貼著一張紙。
+    NEW story.a8c7112b28
+22|旁白|紙上寫著：「輝記晾衣位　每格五毛　月租另計　恕不議價」。
+    NEW story.0e10ebdbd9
+23|Hantu Galah|（三秒後）……每格五毛？收了三十年？
+    NEW story.23f12f4d8d
+24|系統|叮！輝記是本系統認證商戶，親～
+    NEW story.cec000b954
+25|Hantu Galah|（三秒後）……我還以為自己在當義工。
+    NEW story.e196b14a1d
+### gi_galah_f  title=竹篙鬼
+0|旁白|刀砍下第一下，「咚」——整根竹子震了一震，竹葉落了滿頭滿臉。
+    NEW story.05302260c0
+1|？？？|Aduh! Aduh! Siapa tetak kaki aku ni?! 〔馬來語：哎喲！哎喲！誰在砍我的腳？！〕
+    NEW story.f7e9b18d05
+2|阿福|（退後半步）竹子……發出人聲。聲源在上方。
+    NEW story.800e7a1991
+3|小紙|大小姐！千萬不要抬頭往上看！
+    NEW story.deab8164c0
+4|旁白|太遲了。阿福已經抬頭看了上去——脖子「咔」一聲，卡住了。
+    NEW story.7417958410
+5|系統|叮！偵測到用戶頸椎角度九十度。親，生前低頭念了十二年書，現在抬頭看回去，就當拉筋吧～
+    NEW story.dcf4e9fe21
+6|旁白|竹林裡，兩根「竹子」動了一動。不是竹子——是兩條很長、毛很多的腿。腿上掛滿紗籠，一路掛進雲裡。
+    NEW story.1c11d3866a
+7|Hantu Galah|Ini bukan buluh! Ini kaki aku! Kaki! 〔這不是竹子！是我的腳！腳啊！〕
+    NEW story.25b5f0c521
+8|阿福|（脖子還卡著望天）Maaf, encik. Saya ingatkan ini buluh. 〔對不起，先生。我以為是竹子。〕
+    NEW story.43989f56e4
+9|阿福|我 SPM 馬來文拿 A+，不需要語言包。
+    NEW story.f09ecea5d1
+10|系統|叮！語言包已經安裝好，親，恕不退款呢～
+    NEW story.b5306476ba
+11|Hantu Galah|……
+    ??
+12|旁白|字幕出來了。不過晚了三秒。
+    NEW story.e3356abd3b
+13|Hantu Galah|（三秒後）你知不知道我在這裡站了多久？
+    NEW story.a539642396
+14|系統|親，對方的頭離地十丈，聲音傳下來需要時間，請耐心等候～網路繁忙，不是本系統的問題呢～
+    NEW story.8025844602
+15|Hantu Galah|三十年。整條甘榜的紗籠都晾在我這裡。沒有一個人說過謝謝。
+    NEW story.99ec76acfb
+16|阿福|我懂。分組報告，我就是那根竹竿——全組的東西都掛在我身上。
+    NEW story.154b94301f
+17|Hantu Galah|今天還有人來砍我。
+    NEW story.f3e730a9e4
+18|系統|叮！溫馨小知識：馬來民間傳說，折斷一根樹枝，Hantu Galah 就會立刻消失呢～
+    NEW story.f7e748bc2e
+19|小紙|大小姐，你剛才砍那一刀……照理說他應該已經消失了。
+    NEW story.b855710c55
+20|Hantu Galah|我試過消失。消失了一天，整條村沒地方晾衣服，投訴到我只好回來。
+    NEW story.f1debed889
+21|阿福|也就是說，你的離職申請，被整條村否決了。
+    NEW story.30127e9600
+22|小紙|大小姐，你看不到下面，我念給你聽：他左腿貼著一張紙。
+    NEW story.5bd1eddf7e
+23|旁白|紙上寫著：「輝記晾衣位　每格五毛　月租另計　恕不議價」。
+    NEW story.0e10ebdbd9
+24|Hantu Galah|（三秒後）……每格五毛？收了三十年？
+    NEW story.23f12f4d8d
+25|系統|叮！輝記是本系統認證商戶，親～
+    NEW story.cec000b954
+26|Hantu Galah|（三秒後）……我還以為自己在當義工。
+    NEW story.e196b14a1d
+### join_n30_hanba  title=None
+0|旁白|「新成員加入」幾個字開始變軟、往下流。
+    NEW story.0d2f127292
+1|旱魃|吾來矣，勿閉門。〔我來了，別關門。〕
+    NEW story.970259095f
+2|小紙|（遞上一杯冰）……先喝了它。
+    NEW story.54cfbc4646
+### join_n30_yecha  title=None
+0|夜叉|止步！文書何在？〔站住！證件呢？〕
+    NEW story.aed1bf2ad3
+1|阿福|你自己有嗎？
+    NEW story.d319eb422f
+2|夜叉|（搜身）……守了這麼久，從來沒人查過我。
+    NEW story.a7b739e53e
+### join_n30_yecha_f  title=None
+0|夜叉|止步！文書何在？〔站住！證件呢？〕
+    NEW story.aed1bf2ad3
+1|阿福|按規矩，查人的人也要有證件。
+    NEW story.ac8b51a720
+2|夜叉|（搜身）……守了這麼久，從來沒人查過我。
+    NEW story.a7b739e53e
+### join_n30_shanxiao  title=None
+0|旁白|「劈哩啪啦——」加入音效響起。
+    NEW story.7d33e45f1b
+1|山魈|（單腳跳上樹頂）何物作響？！〔什麼聲音？！〕
+    NEW story.7a9a05ed93
+2|系統|叮！已將加入音效改為「火鍋滾水聲」。
+    NEW story.6caeb8f48f
+### join_n30_baigujing  title=None
+0|白骨精|且慢，待我換個模樣。〔等一下，讓我換個樣子。〕
+    NEW story.471d249dd8
+1|系統|叮！頭像已更新。……已更新。……已更新。
+    NEW story.d98ef6c503
+2|系統|親，頭像框已經過勞，請您選定一個～
+    NEW story.533c766067
+### join_n30_guixinniang  title=None
+0|旁白|一頂紅色花轎抬到村口。
+    NEW story.ea9d7ea16b
+1|轎夫鬼|到了。過了子時，加收三成。
+    NEW story.8b324822ef
+2|鬼新娘|（掀開轎簾）……這次我自己下轎。
+    NEW story.e0693abba0
+### join_n30_changgui  title=None
+0|倀鬼|（回頭）大王，小的可否進去？〔老大，我可以進去嗎？〕
+    NEW story.c8f3d5a68e
+1|旁白|後面一個人也沒有，只有一陣風。
+    NEW story.687a9c61a9
+2|倀鬼|……他沒反對，就是批准了。
+    NEW story.ec8245425a
+### join_n30_wutou  title=None
+0|旁白|一顆頭飛過村口牌坊。
+    NEW story.94f8414ec9
+1|無頭鬼|（頭在半空中）接住啊——
+    NEW story.834f517fbc
+2|旁白|身體衝進來接住，交接完美。
+    NEW story.67d7f64025
+3|無頭鬼|生前做物流，習慣先寄貨再出發。
+    NEW story.b0a87b7fcf
+### join_n30_genderuwo  title=None
+0|旁白|一隻拖鞋從天上掉到村口。
+    NEW story.d94d776130
+1|Genderuwo|Iki sandalku!〔爪哇語：這是我的拖鞋！〕（跳下來撿）
+    NEW story.bb6d3b4d4e
+2|小紙|他自己丟，自己撿，自己很開心。
+    NEW story.f7e47be1e8
+### join_n30_hanturaya  title=None
+0|Hantu Raya|Saya dah sedia.〔我準備好了。〕（變成阿福的樣子）
+    NEW story.46480b8b43
+1|旁白|兩個阿福握手。
+    NEW story.3181566083
+2|阿福|……你可以變回自己嗎？我覺得自己很累。
+    NEW story.0a17a82dca
+3|Hantu Raya|我想不起自己長什麼樣。上一次變回自己，是三十年前。
+    NEW story.deb4e425fc
+### join_n30_hanturaya_f  title=None
+0|Hantu Raya|Saya dah sedia.〔我準備好了。〕（變成阿福的樣子）
+    NEW story.46480b8b43
+1|旁白|兩個阿福握手。
+    NEW story.3181566083
+2|阿福|……你可以變回自己嗎？我看著自己的黑眼圈很不習慣。
+    NEW story.2eff4640d8
+3|Hantu Raya|我想不起自己長什麼樣。上一次變回自己，是三十年前。
+    NEW story.deb4e425fc
+### join_n30_bunian  title=None
+0|旁白|「新成員加入」——畫面中間只有一個名牌浮在半空。
+    NEW story.31875fd25a
+1|Orang Bunian|Terima kasih sebab panggil aku.〔謝謝你叫我。〕
+    NEW story.f5e86b44ba
+2|旁白|名牌點了一下頭。
+    NEW story.54d04926ef
+### join_n30_jerangkung  title=None
+0|Hantu Jerangkung|Aku dah sampai!〔我到了！〕（跳進村，全身骨頭散了一地）
+    NEW story.2018360f1a
+1|小紙|少爺，這條脊骨哪一頭朝上？
+    NEW story.8778675702
+2|Hantu Jerangkung|（頭在地上）……隨便啦，我自己也不記得了。
+    NEW story.91cdc37d77
+### join_n30_jerangkung_f  title=None
+0|Hantu Jerangkung|Aku dah sampai!〔我到了！〕（跳進村，全身骨頭散了一地）
+    NEW story.2018360f1a
+1|小紙|大小姐，這條脊骨哪一頭朝上？
+    NEW story.fda21731ba
+2|Hantu Jerangkung|（頭在地上）……隨便啦，我自己也不記得了。
+    NEW story.91cdc37d77
+### join_n30_hantugalah  title=None
+0|Hantu Galah|（畫面外）Tumpang lalu, ya.〔借過，謝謝。〕
+    NEW story.61994521d7
+1|旁白|兩條長腿一步跨過村口。鏡頭往上移……移……移不完。
+    NEW story.0bbb9b348e
+2|系統|叮！畫面已到頂。親，對方的頭請自行想像～
+    NEW story.162e1fa678
+### join_n30_jenglot  title=None
+0|Jenglot|Aku di sini!〔我在這裡！〕
+    NEW story.23a3b6e612
+1|小紙|（拿出放大鏡）……找到了，在光圈正中間。
+    NEW story.aa973fe47c
+2|Jenglot|特效做那麼大幹嘛？我最多只有十二公分！
+    NEW story.3cbcdccccf
+### join_n30_polong  title=None
+0|Polong|Jangan goncang! Jangan goncang!〔不要搖！不要搖！〕
+    NEW story.b56a85956d
+1|旁白|一個玻璃瓶自己順著斜坡滾進村，滾到村口停下。
+    NEW story.a3f7cf70a1
+2|Polong|（瓶子裡，很暈）……我、我到了沒？
+    NEW story.57085bac48
+### join_n30_pelesit  title=None
+0|Pelesit|Krik! Krik krik!〔蟋蟀叫聲〕
+    NEW story.a5da398d05
+1|旁白|字幕：唧唧唧唧唧唧唧唧唧唧唧……
+    NEW story.a2458a60c1
+2|旁白|字幕最後一格：唧唧唧——謝謝。
+    NEW story.a44d111197
+### join_pg_tuimo  title=None
+0|旁白|推磨鬼一進村，就雙手推著空氣，繞圈走。
+    NEW story.971c9d8e18
+1|小紙|他繞三圈了……
+    NEW story.f8d8be32e1
+2|推磨鬼|（停下）……沒有磨嗎？那……我的手放哪裡？
+    NEW story.7490372d96
+### join_n30_diaosi  title=None
+0|吊死鬼|……我可以坐下嗎？
+    NEW story.236812cefd
+1|阿福|坐吧。
+    NEW story.2cc4336744
+2|旁白|他坐下，長長地嘆了一口氣。整條村的樹葉都跟著動了一下。
+    NEW story.a617481dbf
+### join_n30_taozhai  title=None
+0|討債鬼|入村可以，你先在這裡簽個名。
+    NEW story.170c3c3219
+1|阿福|這張是什麼？
+    KO  이건 뭐야?
+2|討債鬼|我欠你們村三碗粥的收據。我追了別人三百年債，第一次有人肯借東西給我。
+    NEW story.c8c41f8fbe
+### join_n30_taozhai_f  title=None
+0|討債鬼|入村可以，你先在這裡簽個名。
+    NEW story.170c3c3219
+1|阿福|簽之前，我要看清楚條款。
+    NEW story.e1115b4ff2
+2|討債鬼|我欠你們村三碗粥的收據。我追了別人三百年債，第一次有人肯借東西給我。
+    NEW story.c8c41f8fbe
+### join_n30_guhangui  title=None
+0|旁白|（出場煙花準備就緒）
+    NEW story.a3f8fa97c3
+1|孤寒鬼|不用放！一支多少錢？……砰。（用嘴巴說）砰砰。
+    NEW story.c954928c51
+2|系統|叮！已為您節省煙花費用。親，省下來的錢，系統會好好保管～
+    NEW story.9a5b8c1cd7
+### join_n30_dugui  title=None
+0|賭鬼|正面就進，反面就不進。（擲硬幣）……反面。
+    NEW story.479f9b22c5
+1|賭鬼|三局兩勝。……五局三勝。……十局六勝！
+    NEW story.3a27b5bebc
+2|阿福|你直接進來吧。
+    NEW story.0a6a25cde8
+3|賭鬼|不行，我要贏了才進。（擲第十一次）
+    NEW story.ac62c22aa8
+### join_n30_dugui_f  title=None
+0|賭鬼|正面就進，反面就不進。（擲硬幣）……反面。
+    NEW story.479f9b22c5
+1|賭鬼|三局兩勝。……五局三勝。……十局六勝！
+    NEW story.3a27b5bebc
+2|阿福|按機率，你擲到天亮也是一半一半。
+    NEW story.32698f5fcd
+3|賭鬼|不行，我要贏了才進。（擲第十一次）
+    NEW story.ac62c22aa8
+### join_n30_jiugui  title=None
+0|酒鬼|嗝～（左搖右擺走進村）
+    NEW story.da7524cd86
+1|小紙|少爺，他不是醉了，他背著一大罈酒，重得走不直。
+    NEW story.212bf9c3c7
+2|酒鬼|放下了……（站得很直）……好像不太習慣。
+    NEW story.936b0946fc
+### join_n30_jiugui_f  title=None
+0|酒鬼|嗝～（左搖右擺走進村）
+    NEW story.da7524cd86
+1|小紙|大小姐，他不是醉了，他背著一大罈酒，重得走不直。
+    NEW story.6543930621
+2|酒鬼|放下了……（站得很直）……好像不太習慣。
+    NEW story.936b0946fc
+### join_n30_yangui  title=None
+0|旁白|一大團煙湧進村子，什麼都看不見。
+    NEW story.915e831b05
+1|煙鬼|咳……（煙散了，他已經坐在村口）……我來了很久了。
+    NEW story.5c5f724c1d
+2|阿福|村裡不准抽煙。
+    NEW story.4b7dc56b7a
+3|煙鬼|收到。（打開煙盒——裡面是一盒口香糖）
+    NEW story.188b931faa
+### join_n30_yangui_f  title=None
+0|旁白|一大團煙湧進村子，什麼都看不見。
+    NEW story.915e831b05
+1|煙鬼|咳……（煙散了，他已經坐在村口）……我來了很久了。
+    NEW story.5c5f724c1d
+2|阿福|根據村規第一條：不准抽煙。
+    NEW story.45d531f9eb
+3|煙鬼|收到。（打開煙盒——裡面是一盒口香糖）
+    NEW story.188b931faa
+### join_n30_maoshi  title=None
+0|冒失鬼|我來了——（撞倒「新成員加入」大字牌）
+    NEW story.fa8f7c95ff
+1|旁白|大字牌倒下，「加」字正好壓在他身上。
+    NEW story.8575224ce4
+2|冒失鬼|（在字底下）……我加入了。
+    NEW story.d2ed361aeb
+### join_n30_danxiao  title=None
+0|旁白|「砰！」出場音效一響——
+    NEW story.9a7669c2c2
+1|膽小鬼|哇啊！誰？！……（縮回地下，只露出一雙眼睛）
+    NEW story.816f8bd939
+2|小紙|少爺，那個聲音是他自己的。
+    NEW story.46835aaa16
+### join_n30_danxiao_f  title=None
+0|旁白|「砰！」出場音效一響——
+    NEW story.9a7669c2c2
+1|膽小鬼|哇啊！誰？！……（縮回地下，只露出一雙眼睛）
+    NEW story.816f8bd939
+2|小紙|大小姐，那個聲音是他自己的。
+    NEW story.f4dc0e798a
+### join_n30_qionggui  title=None
+0|窮鬼|（出場煙霧噴到一半停了）……不好意思，特效是賒的。
+    NEW story.0fffec5b55
+1|阿福|那怎麼辦？
+    KO  그럼 어떡해요?
+2|窮鬼|你先幫我付，我入村馬上還……大概。
+    NEW story.208ab06e8d
+### join_n30_qionggui_f  title=None
+0|窮鬼|（出場煙霧噴到一半停了）……不好意思，特效是賒的。
+    NEW story.0fffec5b55
+1|阿福|賒帳也有利息的，你算過嗎？
+    NEW story.e707a919bd
+2|窮鬼|你先幫我付，我入村馬上還……大概。
+    NEW story.208ab06e8d
+### join_n30_yezi  title=None
+0|椰子砸死鬼|（進村，立刻看天）……沒有椰子樹？真的沒有？
+    NEW story.a74a41db9f
+1|旁白|「啪」——頭頂掉下一團歡迎彩帶。
+    NEW story.c5c4e914b5
+2|椰子砸死鬼|（倒在地上）……我以為又來了。
+    NEW story.58f43d1e1e

@@ -1,0 +1,6920 @@
+{
+ "_note": "鍵＝類別.繁中原文 sha1 前 10 位；zh_hant＝繁中（遊戲現行中文模式）；yue＝粵語原文（同繁中一樣就留空）；refs＝出處（最多 6 處，n_refs＝總次數）；flags：internal_cmp＝程式內部比較用（可能唔使譯）、dict_key＝字典鍵、concat_fragment＝拼接碎片（要改成整句模板先好譯）、placeholder＝有佔位符、female_variant＝女主版整句。",
+ "items": [
+  {
+   "key": "fem.e594588099",
+   "cat": "fem",
+   "zh_hant": "陳大福，女，十八歲，死因：過勞。吉隆坡今季第三千二百八十四個。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大福，男，三十三歲，死因：過勞。吉隆坡今季第三千二百八十四個。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈大福，女，十八岁，死因：过劳。吉隆坡今季第三千二百八十四个。",
+   "chars": 25
+  },
+  {
+   "key": "fem.15124eadb9",
+   "cat": "fem",
+   "zh_hant": "陳大福，女，十八歲，死因：過勞。吉隆坡本季第三千二百八十四個。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大福，男，三十三歲，死因：過勞。吉隆坡本季第三千二百八十四個。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈大福，女，十八岁，死因：过劳。吉隆坡本季第三千二百八十四个。",
+   "chars": 25
+  },
+  {
+   "key": "fem.6e42a57b7b",
+   "cat": "fem",
+   "zh_hant": "又一個。你哋陽間啲大學，而家勾魂都勤力過我哋。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：又一個。你哋陽間啲公司，勾魂仲勤力過我哋。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "又一个。你哋阳间啲大学，而家勾魂都勤力过我哋。",
+   "chars": 20
+  },
+  {
+   "key": "fem.e11e2cb4e8",
+   "cat": "fem",
+   "zh_hant": "又一個。你們陽間的大學，現在勾魂都比我們勤快。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：又一個。你們人間的公司，比我們勾魂還勤快。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "又一个。你们阳间的大学，现在勾魂都比我们勤快。",
+   "chars": 20
+  },
+  {
+   "key": "fem.4d1d44484d",
+   "cat": "fem",
+   "zh_hant": "等等……我死咗？咁份功課點算？九點仲要考試——",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：等等……我死咗？咁份 PPT 點算？黃總話九點要——"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "等等……我死咗？咁份功课点算？九点仲要考试——",
+   "chars": 17
+  },
+  {
+   "key": "fem.27c45f674c",
+   "cat": "fem",
+   "zh_hant": "等等……我死了？那份功課怎麼辦？九點還要考試——",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：等等……我死了？那 PPT 呢？黃總說九點要——"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "等等……我死了？那份功课怎么办？九点还要考试——",
+   "chars": 18
+  },
+  {
+   "key": "fem.5f91abe018",
+   "cat": "fem",
+   "zh_hant": "你睇，死咗都仲擔心考試。呢種鬼，地府最鍾意。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你睇，死咗都仲擔心份 PPT。呢種鬼，地府最鍾意。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你睇，死咗都仲担心考试。呢种鬼，地府最钟意。",
+   "chars": 18
+  },
+  {
+   "key": "fem.9d680a09e0",
+   "cat": "fem",
+   "zh_hant": "你看，死了還在擔心考試。這種鬼，地府最喜歡。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你看，連死了都在擔心 PPT。這種鬼，地府最喜歡。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你看，死了还在担心考试。这种鬼，地府最喜欢。",
+   "chars": 18
+  },
+  {
+   "key": "fem.daeb0ec688",
+   "cat": "fem",
+   "zh_hant": "凌晨兩點四十七分，吉隆坡某大學，二十四小時自修室。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：凌晨兩點四十七分，吉隆坡某商業大樓二十三樓。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "凌晨两点四十七分，吉隆坡某大学，二十四小时自修室。",
+   "chars": 22
+  },
+  {
+   "key": "fem.7844de2d60",
+   "cat": "fem",
+   "zh_hant": "陳大福，十八歲。在按下「傳送」的同時，她的心臟按下了「關機」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大福，三十三歲。在按下「傳送」的同時，他的心臟按下了「關機」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈大福，十八岁。在按下「传送」的同时，她的心脏按下了「关机」。",
+   "chars": 23
+  },
+  {
+   "key": "fem.a83b5a0f56",
+   "cat": "fem",
+   "zh_hant": "她人生最後一個念頭是——那個「好」字後面，忘了加句號。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：他人生最後一個念頭是——那個「好」字後面，忘了加句號。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "她人生最后一个念头是——那个「好」字后面，忘了加句号。",
+   "chars": 21
+  },
+  {
+   "key": "fem.b42e4b573a",
+   "cat": "fem",
+   "zh_hant": "陳大福。同學叫我學霸。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大福。公司啲人叫我 Kelvin。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈大福。同学叫我学霸。",
+   "chars": 9
+  },
+  {
+   "key": "fem.8a77c65915",
+   "cat": "fem",
+   "zh_hant": "陳大福。同學都叫我學霸。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大福。公司的人叫我 Kelvin。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈大福。同学都叫我学霸。",
+   "chars": 10
+  },
+  {
+   "key": "fem.b59d9dcf3e",
+   "cat": "fem",
+   "zh_hant": "過勞。死喺大學二十四小時自修室。考試週，我同時溫緊三科、趕緊兩份功課，仲幫成組同學包底。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：過勞。死喺會議室。個會題目叫《如何減少加班》，六點半開，已經係第三次開——專登討論點解頭兩次開到咁夜。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "过劳。死喺大学二十四小时自修室。考试周，我同时温紧三科、赶紧两份功课，仲帮成组同学包底。",
+   "chars": 38
+  },
+  {
+   "key": "fem.365ee4c9b0",
+   "cat": "fem",
+   "zh_hant": "過勞。死在大學的二十四小時自修室。考試週，我同時在溫三科、趕兩份功課，還替整組同學收尾。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：過勞。死在會議室。那個會的題目叫《如何減少加班》，六點半開，已經是第三次開——專門討論為什麼前兩次開到那麼晚。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "过劳。死在大学的二十四小时自修室。考试周，我同时在温三科、赶两份功课，还替整组同学收尾。",
+   "chars": 38
+  },
+  {
+   "key": "fem.4b7b50e0d6",
+   "cat": "fem",
+   "zh_hant": "兩點四十七分，我喺分組群組覆咗一個「好」字，就趴喺一疊筆記上面，走咗。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：開到兩點四十七分，我喺枱底覆咗老細一個「好」字，就趴喺手提電腦個鍵盤度，走咗。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "两点四十七分，我喺分组群组覆咗一个「好」字，就趴喺一叠笔记上面，走咗。",
+   "chars": 29
+  },
+  {
+   "key": "fem.1421d010a9",
+   "cat": "fem",
+   "zh_hant": "兩點四十七分，我在分組群組回了一個「好」字，就趴在一疊筆記上，走了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：開到兩點四十七分，我在桌子底下回了老闆一個「好」字，就趴在手提電腦的鍵盤上，走了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "两点四十七分，我在分组群组回了一个「好」字，就趴在一叠笔记上，走了。",
+   "chars": 28
+  },
+  {
+   "key": "fem.c30b3edc51",
+   "cat": "fem",
+   "zh_hant": "出席紀錄點寫？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：會議紀錄點寫？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "出席纪录点写？",
+   "chars": 6
+  },
+  {
+   "key": "fem.d94250511d",
+   "cat": "fem",
+   "zh_hant": "出席紀錄怎麼寫？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：會議紀錄怎麼寫？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "出席纪录怎么写？",
+   "chars": 7
+  },
+  {
+   "key": "fem.c1d925fd7b",
+   "cat": "fem",
+   "zh_hant": "「B23 號位：霸位一晚，提早離場。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：「與會者一名，提早離場。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "「B23 号位：霸位一晚，提早离场。」",
+   "chars": 10
+  },
+  {
+   "key": "fem.0c7c5048d5",
+   "cat": "fem",
+   "zh_hant": "「B23 號座位：佔位一整晚，提早離場。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：「與會者一名，提前離場。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "「B23 号座位：占位一整晚，提早离场。」",
+   "chars": 12
+  },
+  {
+   "key": "fem.a557b3c861",
+   "cat": "fem",
+   "zh_hant": "第二朝清潔阿姨經過，見我仲趴住，佢話：「呢個妹妹好勤力。」第三日組員先發覺唔對路——因為我冇喺群組覆「收到」。入大學以嚟，第一次冇覆。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第二朝老細經過，見我仲趴住，佢話：「好！呢個肯搏。」第三日佢先發覺唔對路——因為我冇覆佢 ApaKhabar。入職以嚟，第一次冇覆。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "第二朝清洁阿姨经过，见我仲趴住，佢话：「呢个妹妹好勤力。」第三日组员先发觉唔对路——因为我冇喺群组覆「收到」。入大学以嚟，第一次冇覆。",
+   "chars": 54
+  },
+  {
+   "key": "fem.3357b3c683",
+   "cat": "fem",
+   "zh_hant": "第二天早上清潔阿姨經過，看到我還趴著，她說：「這個妹妹好用功。」第三天組員才發現不對勁——因為我沒在群組回「收到」。上大學以來，第一次沒回。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第二天早上老闆經過，看到我還趴著，他說：「好！這個肯拼。」第三天他才發現不對勁——因為我沒有回他 ApaKhabar。入職以來，第一次沒回。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "第二天早上清洁阿姨经过，看到我还趴著，她说：「这个妹妹好用功。」第三天组员才发现不对劲——因为我没在群组回「收到」。上大学以来，第一次没回。",
+   "chars": 57
+  },
+  {
+   "key": "fem.9d51a75ca3",
+   "cat": "fem",
+   "zh_hant": "讀緊大學一年級。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：打工嘅。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "读紧大学一年级。",
+   "chars": 7
+  },
+  {
+   "key": "fem.316c271c15",
+   "cat": "fem",
+   "zh_hant": "大學一年級。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：打工的。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "大学一年级。",
+   "chars": 5
+  },
+  {
+   "key": "fem.9567a95a14",
+   "cat": "fem",
+   "zh_hant": "（即刻合埋本簿）大學一年級，仲要考試週……咁你唔使審喇。你喺上面，已經捱過地獄。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（即刻合埋本簿）咁你唔使審喇。你喺上面，已經捱過地獄。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "（即刻合埋本簿）大学一年级，仲要考试周……咁你唔使审喇。你喺上面，已经挨过地狱。",
+   "chars": 32
+  },
+  {
+   "key": "fem.e00991a2e8",
+   "cat": "fem",
+   "zh_hant": "（馬上合上本子）大學一年級，還是考試週……那你不用審了。你在上面，已經熬過地獄了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（馬上合上本子）那你不用審了。你在上面，已經熬過地獄了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "（马上合上本子）大学一年级，还是考试周……那你不用审了。你在上面，已经熬过地狱了。",
+   "chars": 33
+  },
+  {
+   "key": "fem.c2dc1d3ce5",
+   "cat": "fem",
+   "zh_hant": "知。我考試週每日得十分鐘食飯，仲要邊食邊背書。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：知。我上世每日晏晝得十分鐘食飯。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "知。我考试周每日得十分钟食饭，仲要边食边背书。",
+   "chars": 20
+  },
+  {
+   "key": "fem.48ff3c2c87",
+   "cat": "fem",
+   "zh_hant": "知道。我考試週每天只有十分鐘吃飯，還要邊吃邊背書。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：知道。我上輩子每天中午只有十分鐘吃飯。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "知道。我考试周每天只有十分钟吃饭，还要边吃边背书。",
+   "chars": 22
+  },
+  {
+   "key": "fem.98c6c022b9",
+   "cat": "fem",
+   "zh_hant": "……呢句說話，聽落好似有個真人喺背後寫。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……呢句說話，我好似喺邊度聽過。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……呢句说话，听落好似有个真人喺背后写。",
+   "chars": 16
+  },
+  {
+   "key": "fem.dceba47003",
+   "cat": "fem",
+   "zh_hant": "……這句話，聽起來好像有個真人在背後寫的。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……這句話，我好像在哪裡聽過。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……这句话，听起来好像有个真人在背后写的。",
+   "chars": 17
+  },
+  {
+   "key": "fem.ae56503e15",
+   "cat": "fem",
+   "zh_hant": "阿福：媽燒咗個工人俾你。你以前成日話要溫書，冇時間食飯、冇時間洗衫，而家下面有人幫你喇。乖，記得食飯，睇書唔好成日除眼鏡揉眼。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：媽燒咗個工人俾你。你以前成日話冇時間食飯、冇時間洗衫，而家下面有人幫你喇。乖，記得食飯。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阿福：妈烧咗个工人俾你。你以前成日话要温书，冇时间食饭、冇时间洗衫，而家下面有人帮你喇。乖，记得食饭，睇书唔好成日除眼镜揉眼。——妈",
+   "chars": 55
+  },
+  {
+   "key": "fem.eb057bcb81",
+   "cat": "fem",
+   "zh_hant": "阿福：媽媽給你燒了一個傭人。你以前總說要溫書，沒時間吃飯、沒時間洗衣服，下面有人幫你了。乖，記得吃飯，看書別老是摘眼鏡揉眼睛。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：媽媽給你燒了一個傭人。你以前總說沒時間吃飯、沒時間洗衣服，下面有人幫你了。乖，記得吃飯。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福：妈妈给你烧了一个佣人。你以前总说要温书，没时间吃饭、没时间洗衣服，下面有人帮你了。乖，记得吃饭，看书别老是摘眼镜揉眼睛。——妈",
+   "chars": 55
+  },
+  {
+   "key": "fem.ee3fa945e1",
+   "cat": "fem",
+   "zh_hant": "阿福：媽燒咗部新手機俾你，叫舖頭幫你裝好 ApaKhabar。不過媽諗吓，入面唔好裝你啲分組群組。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：媽燒咗部新手機俾你，叫舖頭幫你裝好 ApaKhabar。不過媽諗吓，入面唔好裝你老細。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阿福：妈烧咗部新手机俾你，叫舖头帮你装好 ApaKhabar。不过妈谂吓，入面唔好装你啲分组群组。——妈",
+   "chars": 35
+  },
+  {
+   "key": "fem.a37c251100",
+   "cat": "fem",
+   "zh_hant": "阿福：媽媽給你燒了一部新手機，叫店家幫你裝好了 ApaKhabar。不過媽想了想，裡面不要裝你那些分組群組。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：媽媽給你燒了一部新手機，叫店家幫你裝好了 ApaKhabar。不過媽想了想，裡面不要裝你老闆。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福：妈妈给你烧了一部新手机，叫店家帮你装好了 ApaKhabar。不过妈想了想，里面不要装你那些分组群组。——妈",
+   "zhs_rules": [
+    "里面→里面"
+   ],
+   "chars": 40
+  },
+  {
+   "key": "fem.658aa1d018",
+   "cat": "fem",
+   "zh_hant": "阿福：媽聽講下面啲路唔好行，燒咗架跑車俾你。舖頭話係最新款，媽都睇唔明。你仲未考車牌，下面應該冇人查。揸車記得戴眼鏡，揸慢啲。生前你趕完一份功課又一份，死咗就慢慢嚟。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：媽聽講下面啲路唔好行，燒咗架跑車俾你。舖頭話係最新款，媽都睇唔明。你記得揸慢啲，生前你咁趕，死咗就慢慢嚟。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阿福：妈听讲下面啲路唔好行，烧咗架跑车俾你。舖头话系最新款，妈都睇唔明。你仲未考车牌，下面应该冇人查。揸车记得戴眼镜，揸慢啲。生前你赶完一份功课又一份，死咗就慢慢嚟。——妈",
+   "chars": 73
+  },
+  {
+   "key": "fem.97a0b91106",
+   "cat": "fem",
+   "zh_hant": "阿福：媽聽說下面的路不好走，給你燒了一台跑車。店家說是最新款，媽也看不懂。你還沒考駕照，下面應該沒人查。開車記得戴眼鏡，開慢點。生前你趕完一份功課又一份，死了就慢慢來。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：媽聽說下面的路不好走，給你燒了一台跑車。店家說是最新款，媽也看不懂。你記得開慢點，生前你那麼急，死了就慢慢來。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福：妈听说下面的路不好走，给你烧了一台跑车。店家说是最新款，妈也看不懂。你还没考驾照，下面应该没人查。开车记得戴眼镜，开慢点。生前你赶完一份功课又一份，死了就慢慢来。——妈",
+   "chars": 74
+  },
+  {
+   "key": "fem.cf9448b778",
+   "cat": "fem",
+   "zh_hant": "阿福：今年清明，媽諗咗好耐，唔知燒咩俾你好。手機燒過，車燒過，工人都燒過。媽就燒張假紙俾你啦。你生前一堂都冇走過，放假都匿喺自修室，而家媽俾你放假，放好耐好耐嘅假。唔使覆信，媽知你忙。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：今年清明，媽諗咗好耐，唔知燒咩俾你好。手機燒過，車燒過，工人都燒過。媽就燒張假紙俾你啦。你生前一日假都冇請過，而家媽俾你放假，放好耐好耐嘅假。唔使覆信，媽"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阿福：今年清明，妈谂咗好耐，唔知烧咩俾你好。手机烧过，车烧过，工人都烧过。妈就烧张假纸俾你啦。你生前一堂都冇走过，放假都匿喺自修室，而家妈俾你放假，放好耐好耐嘅假。唔使复信，妈知你忙。——妈",
+   "chars": 79
+  },
+  {
+   "key": "fem.d9c7844596",
+   "cat": "fem",
+   "zh_hant": "阿福：今年清明，媽想了很久，不知道給你燒什麼好。手機燒過了，車也燒過了，傭人也燒過了。媽就給你燒一張假條吧。你生前一堂課都沒缺過，放假也躲在自修室，現在媽給你放假，放很久很久的假。不用回信，媽知道你忙。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：今年清明，媽想了很久，不知道給你燒什麼好。手機燒過了，車也燒過了，傭人也燒過了。媽就給你燒一張假條吧。你生前一天都沒請過假，現在媽給你放假，放很久很久的假"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福：今年清明，妈想了很久，不知道给你烧什么好。手机烧过了，车也烧过了，佣人也烧过了。妈就给你烧一张假条吧。你生前一堂课都没缺过，放假也躲在自修室，现在妈给你放假，放很久很久的假。不用回信，妈知道你忙。——妈",
+   "chars": 88
+  },
+  {
+   "key": "fem.0776c81536",
+   "cat": "fem",
+   "zh_hant": "她拿起筆，寫了生平第一封不是功課的東西：一封信。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：他拿起筆，寫了生平第一封不是寫給老闆的信。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "她拿起笔，写了生平第一封不是功课的东西：一封信。",
+   "chars": 21
+  },
+  {
+   "key": "fem.94dbc51489",
+   "cat": "fem",
+   "zh_hant": "阿福：你以前溫書溫到唔記得食飯，飯堂阿姨都識晒你。媽燒個飯盒俾你，三層：一層飯、一層餸、一層湯。下面嘅老闆如果唔俾你食，你就話係媽講嘅。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：你以前嗰個老闆，成日唔俾你食飯。媽燒個飯盒俾你，三層：一層飯、一層餸、一層湯。下面嘅老闆如果唔俾你食，你就話係媽講嘅。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阿福：你以前温书温到唔记得食饭，饭堂阿姨都识晒你。妈烧个饭盒俾你，三层：一层饭、一层𩠌、一层汤。下面嘅老板如果唔俾你食，你就话系妈讲嘅。——妈",
+   "chars": 59
+  },
+  {
+   "key": "fem.e2c516f135",
+   "cat": "fem",
+   "zh_hant": "阿福：你以前溫書溫到忘了吃飯，連食堂阿姨都認得你。媽給你燒了個飯盒，三層：一層飯、一層菜、一層湯。下面的老闆要是不讓你吃，你就說是媽說的。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：你以前那個老闆，總是不讓你吃飯。媽給你燒了個飯盒，三層：一層飯、一層菜、一層湯。下面的老闆要是不讓你吃，你就說是媽說的。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福：你以前温书温到忘了吃饭，连食堂阿姨都认得你。妈给你烧了个饭盒，三层：一层饭、一层菜、一层汤。下面的老板要是不让你吃，你就说是妈说的。——妈",
+   "chars": 60
+  },
+  {
+   "key": "fem.e48eade7fd",
+   "cat": "fem",
+   "zh_hant": "阿福：你以前喺自修室坐到成晚，返到屋企條腰都直唔返。媽燒對拖鞋俾你，軟底嘅。膏藥係隔籬陳太俾嘅，佢話貼腰有效。仲有，睇書要開大燈，唔好再深多二百度。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：你以前企到成晚，返到屋企對腳腫到著唔落鞋。媽燒對拖鞋俾你，軟底嘅。膏藥係隔籬陳太俾嘅，佢話貼腰有效。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阿福：你以前喺自修室坐到成晚，返到屋企条腰都直唔返。妈烧对拖鞋俾你，软底嘅。膏药系隔篱陈太俾嘅，佢话贴腰有效。仲有，睇书要开大灯，唔好再深多二百度。——妈",
+   "chars": 65
+  },
+  {
+   "key": "fem.a77cbcb9c5",
+   "cat": "fem",
+   "zh_hant": "阿福：你以前在自修室坐一整晚，回到家腰都直不起來。媽給你燒一雙拖鞋，軟底的。膏藥是隔壁陳太給的，她說貼腰有效。還有，看書要開大燈，別再加深兩百度了。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：你以前站一整晚，回到家腳腫得穿不下鞋。媽給你燒一雙拖鞋，軟底的。膏藥是隔壁陳太給的，她說貼腰有效。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福：你以前在自修室坐一整晚，回到家腰都直不起来。妈给你烧一双拖鞋，软底的。膏药是隔壁陈太给的，她说贴腰有效。还有，看书要开大灯，别再加深两百度了。——妈",
+   "chars": 65
+  },
+  {
+   "key": "fem.2fda892d81",
+   "cat": "fem",
+   "zh_hant": "阿福：媽問過紙紮舖，佢話可以燒病假紙。媽燒咗一年份俾你。你以前發燒都照去考試，下面唔准再咁。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：媽問過紙紮舖，佢話可以燒病假紙。媽燒咗一年份俾你。你以前病咗都要返工，下面唔准再咁。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阿福：妈问过纸扎舖，佢话可以烧病假纸。妈烧咗一年份俾你。你以前发烧都照去考试，下面唔准再咁。——妈",
+   "chars": 41
+  },
+  {
+   "key": "fem.b1007d599a",
+   "cat": "fem",
+   "zh_hant": "阿福：媽問過紙紮店，老闆說可以燒病假單。媽給你燒了一年份。你以前發燒也照樣去考試，下面不准再這樣。——媽",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福：媽問過紙紮店，他說可以燒病假單。媽給你燒了一年份。你以前生病了都要上班，下面不准再這樣。——媽"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福：妈问过纸扎店，老板说可以烧病假单。妈给你烧了一年份。你以前发烧也照样去考试，下面不准再这样。——妈",
+   "chars": 44
+  },
+  {
+   "key": "fem.094ca4546d",
+   "cat": "fem",
+   "zh_hant": "歡迎收聽午夜怪談熱線。今晚第一通電話，嚟自落魄村嘅陳小姐。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：歡迎收聽午夜怪談熱線。今晚第一通電話，嚟自落魄村嘅陳生。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "欢迎收听午夜怪谈热线。今晚第一通电话，嚟自落魄村嘅陈小姐。",
+   "chars": 26
+  },
+  {
+   "key": "fem.0b6cce3cf6",
+   "cat": "fem",
+   "zh_hant": "歡迎收聽午夜怪談熱線。今晚第一通電話，來自落魄村的陳小姐。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：歡迎收聽午夜怪談熱線。今晚第一通電話，來自落魄村的陳先生。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "欢迎收听午夜怪谈热线。今晚第一通电话，来自落魄村的陈小姐。",
+   "chars": 26
+  },
+  {
+   "key": "fem.10469934b8",
+   "cat": "fem",
+   "zh_hant": "下一首歌送俾陳小姐。祝你好運。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：下一首歌送俾陳生。祝你好運。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "下一首歌送俾陈小姐。祝你好运。",
+   "chars": 13
+  },
+  {
+   "key": "fem.cc5e69457d",
+   "cat": "fem",
+   "zh_hant": "下一首歌送給陳小姐。祝你好運。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：下一首歌送給陳先生。祝你好運。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "下一首歌送给陈小姐。祝你好运。",
+   "chars": 13
+  },
+  {
+   "key": "fem.c5607a7f59",
+   "cat": "fem",
+   "zh_hant": "我係女仔。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我唔係男人，我係鬼。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我系女仔。",
+   "chars": 4
+  },
+  {
+   "key": "fem.32b2fdd407",
+   "cat": "fem",
+   "zh_hant": "我是女生。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我不是男人，我是鬼。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我是女生。",
+   "chars": 4
+  },
+  {
+   "key": "fem.5b65e6a096",
+   "cat": "fem",
+   "zh_hant": "女仔？……咁我更加要問：你有冇講過「走唔開」？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：咁你哋啲男鬼，都一樣。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "女仔？……咁我更加要问：你有冇讲过「走唔开」？",
+   "chars": 16
+  },
+  {
+   "key": "fem.54f015850f",
+   "cat": "fem",
+   "zh_hant": "女生？……那我更要問：你有沒有說過「走不開」？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：那你們男鬼，也是一樣的。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "女生？……那我更要问：你有没有说过「走不开」？",
+   "chars": 16
+  },
+  {
+   "key": "fem.02a9bb3fd2",
+   "cat": "fem",
+   "zh_hant": "你唔出聲，即係講過。講「走唔開」嘅人，唔理男定女，全部都要付出代價！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你哋呢班講「公司走唔開」嘅男人，全部都要付出代價！"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你唔出声，即系讲过。讲「走唔开」嘅人，唔理男定女，全部都要付出代价！",
+   "chars": 27
+  },
+  {
+   "key": "fem.aa74da21c1",
+   "cat": "fem",
+   "zh_hant": "你不說話，就是說過。說「走不開」的人，不管男女，全都要付出代價！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你們這些說「公司走不開」的男人，都要付出代價！"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你不说话，就是说过。说「走不开」的人，不管男女，全都要付出代价！",
+   "chars": 25
+  },
+  {
+   "key": "fem.fd075f839e",
+   "cat": "fem",
+   "zh_hant": "但係我生前，都講過差唔多嘅說話。同我媽講：「考完試先返嚟。」……我冇返到。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：但係我生前，都講過一模一樣嘅說話。同我媽講。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "但系我生前，都讲过差唔多嘅说话。同我妈讲：「考完试先返嚟。」……我冇返到。",
+   "chars": 28
+  },
+  {
+   "key": "fem.2d81d1fc99",
+   "cat": "fem",
+   "zh_hant": "可是我生前，也說過差不多的話。跟我媽說：「考完試再回去。」……我沒回成。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：但我生前，也說過一樣的話。對我媽。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "可是我生前，也说过差不多的话。跟我妈说：「考完试再回去。」……我没回成。",
+   "chars": 27
+  },
+  {
+   "key": "fem.9d20da2b45",
+   "cat": "fem",
+   "zh_hant": "午夜怪談熱線，今晚第二通電話，又係落魄村陳小姐。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：午夜怪談熱線，今晚第二通電話，又係落魄村陳先生。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "午夜怪谈热线，今晚第二通电话，又系落魄村陈小姐。",
+   "chars": 21
+  },
+  {
+   "key": "fem.609964a09f",
+   "cat": "fem",
+   "zh_hant": "午夜怪談熱線，今晚第二通電話，又是落魄村的陳小姐。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：午夜怪談熱線，今晚第二通電話，又是落魄村的陳先生。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "午夜怪谈热线，今晚第二通电话，又是落魄村的陈小姐。",
+   "chars": 22
+  },
+  {
+   "key": "fem.2efaa9504b",
+   "cat": "fem",
+   "zh_hant": "下一首歌，送俾陳小姐。歌名叫《慢慢行》。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：下一首歌，送俾陳先生。歌名叫《慢慢行》。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "下一首歌，送俾陈小姐。歌名叫《慢慢行》。",
+   "chars": 15
+  },
+  {
+   "key": "fem.ef5bdebf82",
+   "cat": "fem",
+   "zh_hant": "下一首歌，送給陳小姐。歌名叫《慢慢走》。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：下一首歌，送給陳先生。歌名叫《慢慢走》。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "下一首歌，送给陈小姐。歌名叫《慢慢走》。",
+   "chars": 15
+  },
+  {
+   "key": "fem.ff77bf631d",
+   "cat": "fem",
+   "zh_hant": "……好。陳小姐，你仲喺唔喺度聽？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……好。陳先生，你仲喺唔喺度聽？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……好。陈小姐，你仲喺唔喺度听？",
+   "chars": 11
+  },
+  {
+   "key": "fem.4665deb9f0",
+   "cat": "fem",
+   "zh_hant": "……好。陳小姐，你還在聽嗎？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……好。陳先生，你還在聽嗎？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……好。陈小姐，你还在听吗？",
+   "chars": 9
+  },
+  {
+   "key": "fem.bd27c4ac29",
+   "cat": "fem",
+   "zh_hant": "你就係阿福？成個地府都講緊你條村。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福呀，好耐冇見。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你就系阿福？成个地府都讲紧你条村。",
+   "chars": 15
+  },
+  {
+   "key": "fem.fc0bc0302b",
+   "cat": "fem",
+   "zh_hant": "你就是阿福？整個地府都在談你那條村。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福啊，好久不見。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你就是阿福？整个地府都在谈你那条村。",
+   "chars": 16
+  },
+  {
+   "key": "fem.6aa86f6cad",
+   "cat": "fem",
+   "zh_hant": "你就係 KPI 轉型顧問？你又係點落嚟㗎——",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：黃總？！你點解都——"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你就系 KPI 转型顾问？你又系点落嚟㗎——",
+   "chars": 14
+  },
+  {
+   "key": "fem.3438cb34aa",
+   "cat": "fem",
+   "zh_hant": "你就是 KPI 轉型顧問？你又是怎麼下來的——",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：黃總？！你怎麼也——"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你就是 KPI 转型顾问？你又是怎么下来的——",
+   "chars": 15
+  },
+  {
+   "key": "fem.75386960f5",
+   "cat": "fem",
+   "zh_hant": "陳大福小姐您好。系統監測到落魄村近期出現以下違規行為：一、給員工發福利；二、不排夜班；三、讓小偷管倉庫；四、對系統說「閉嘴」。請於今夜子時，到地府集團總部頂樓，與本部 KPI 轉型顧問面談。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大福先生您好。系統監測到落魄村近期出現以下違規行為：一、給員工發福利；二、不排夜班；三、讓小偷管倉庫；四、對系統說「閉嘴」。請於今夜子時，到地府集團總部頂樓，"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈大福小姐您好。系统监测到落魄村近期出现以下违规行为：一、给员工发福利；二、不排夜班；三、让小偷管仓库；四、对系统说「闭嘴」。请于今夜子时，到地府集团总部顶楼，与本部 KPI 转型顾问面谈。",
+   "chars": 75
+  },
+  {
+   "key": "fem.e5229c2391",
+   "cat": "fem",
+   "zh_hant": "關於陳大福小姐今晚到訪總部之安排",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：關於陳大福先生今晚到訪總部之安排"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "关于陈大福小姐今晚到访总部之安排",
+   "chars": 16
+  },
+  {
+   "key": "fem.359b55f91b",
+   "cat": "fem",
+   "zh_hant": "陳小姐您好。總部歡迎您。請於停車場登記、於大門打卡、於值班室接受約談、於頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳先生您好。總部歡迎您。請於停車場登記、於大門打卡、於值班室接受約談、於頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈小姐您好。总部欢迎您。请于停车场登记、于大门打卡、于值班室接受约谈、于顶楼接受考核。各楼层均设有茶水间，请勿使用。祝工作愉快。",
+   "chars": 55
+  },
+  {
+   "key": "fem.74e19ee54f",
+   "cat": "fem",
+   "zh_hant": "陳小姐您好。總部歡迎您。請在停車場登記、在大門打卡、在值班室接受約談、在頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳先生您好。總部歡迎您。請在停車場登記、在大門打卡、在值班室接受約談、在頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈小姐您好。总部欢迎您。请在停车场登记、在大门打卡、在值班室接受约谈、在顶楼接受考核。各楼层均设有茶水间，请勿使用。祝工作愉快。",
+   "chars": 55
+  },
+  {
+   "key": "fem.75e850b534",
+   "cat": "fem",
+   "zh_hant": "事件：陳大福小姐於上週拒絕系統建議 47 次。系統建議：好好反省。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：事件：陳大福先生於上週拒絕系統建議 47 次。系統建議：好好反省。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "事件：陈大福小姐于上周拒绝系统建议 47 次。系统建议：好好反省。",
+   "chars": 25
+  },
+  {
+   "key": "fem.4712b84158",
+   "cat": "fem",
+   "zh_hant": "後生女，上樓之前，飲碗湯先啦。飲咗，咩都唔記得，就唔攰喇。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，上樓之前，飲碗湯先啦。飲咗，咩都唔記得，就唔攰喇。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，上楼之前，饮碗汤先啦。饮咗，咩都唔记得，就唔攰喇。",
+   "chars": 23
+  },
+  {
+   "key": "fem.36e023e360",
+   "cat": "fem",
+   "zh_hant": "小姑娘，上樓之前，先喝碗湯吧。喝了，什麼都不記得，就不累了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年輕人，上樓之前，喝碗湯吧。喝了，什麼都忘了，就不累了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姑娘，上楼之前，先喝碗汤吧。喝了，什么都不记得，就不累了。",
+   "chars": 24
+  },
+  {
+   "key": "fem.287d0fd970",
+   "cat": "fem",
+   "zh_hant": "……你係邊位？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……Bryan。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……你系边位？",
+   "chars": 4
+  },
+  {
+   "key": "fem.1989def51d",
+   "cat": "fem",
+   "zh_hant": "我叫 Bryan！你一定好想知我點落嚟：上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，入咗！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我有冇同你講過我點落嚟？上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，入咗！"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我叫 Bryan！你一定好想知我点落嚟：上个月公司篮球赛，最后一球，slam dunk，太兴奋，心口一痛——人生最后一球，入咗！",
+   "chars": 39
+  },
+  {
+   "key": "fem.9b9386b58d",
+   "cat": "fem",
+   "zh_hant": "我叫 Bryan！你一定很想知道我怎麼下來的：上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，進了！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我有沒有跟你說過我怎麼下來的？上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，進了！"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我叫 Bryan！你一定很想知道我怎么下来的：上个月公司篮球赛，最后一球，slam dunk，太兴奋，心口一痛——人生最后一球，进了！",
+   "chars": 42
+  },
+  {
+   "key": "fem.5fdd17f7f6",
+   "cat": "fem",
+   "zh_hant": "……恭喜。仲有，我係女仔。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……恭喜。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……恭喜。仲有，我系女仔。",
+   "chars": 8
+  },
+  {
+   "key": "fem.3850f735a2",
+   "cat": "fem",
+   "zh_hant": "精神上係兄弟！我而家日頭喺集團做業務拓展，夜晚兼隔籬夜冷村村長。你啱啱打贏槐林邊嗰班遊魂？好嘢！我幫你報咗上去喇。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我而家日頭喺集團做業務拓展，夜晚兼隔籬夜冷村村長。你啱啱打贏槐林邊嗰班遊魂？好嘢！我幫你報咗上去喇。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "精神上系兄弟！我而家日头喺集团做业务拓展，夜晚兼隔篱夜冷村村长。你啱啱打赢槐林边𠮶班游魂？好嘢！我帮你报咗上去喇。",
+   "chars": 51
+  },
+  {
+   "key": "fem.c8f19cc3d9",
+   "cat": "fem",
+   "zh_hant": "精神上是兄弟！我現在白天在集團做業務拓展，晚上兼隔壁夜冷村村長。你剛打贏槐林邊那群遊魂？厲害！我幫你報上去了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我現在白天在集團做業務拓展，晚上兼隔壁夜冷村村長。你剛打贏槐林邊那群遊魂？厲害！我幫你報上去了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "精神上是兄弟！我现在白天在集团做业务拓展，晚上兼隔壁夜冷村村长。你刚打赢槐林边那群游魂？厉害！我帮你报上去了。",
+   "chars": 49
+  },
+  {
+   "key": "fem.ead2ce5dde",
+   "cat": "fem",
+   "zh_hant": "……你邊位？識我㗎？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……Bryan？你點會喺度？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……你边位？识我㗎？",
+   "chars": 6
+  },
+  {
+   "key": "fem.ae1b908ae2",
+   "cat": "fem",
+   "zh_hant": "……你誰啊？認識我嗎？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……Bryan？你怎麼會在這裡？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……你谁啊？认识我吗？",
+   "chars": 7
+  },
+  {
+   "key": "fem.bcc59b3b3b",
+   "cat": "fem",
+   "zh_hant": "兄弟！我叫 Bryan！上個月公司籃球賽，我入咗個 slam dunk，太興奮，就落咗嚟。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：兄弟！好耐冇見！上個月公司籃球賽，我入咗個 slam dunk，太興奮，就落咗嚟。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "兄弟！我叫 Bryan！上个月公司篮球赛，我入咗个 slam dunk，太兴奋，就落咗嚟。",
+   "chars": 23
+  },
+  {
+   "key": "fem.f6cf66e764",
+   "cat": "fem",
+   "zh_hant": "兄弟！我叫 Bryan！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：兄弟！好久不見！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "兄弟！我叫 Bryan！上个月公司篮球赛，我灌了个 slam dunk，太兴奋，就下来了。",
+   "chars": 23
+  },
+  {
+   "key": "fem.44be5516a6",
+   "cat": "fem",
+   "zh_hant": "而家我喺地府集團做業務拓展。由今日起，我哋係同事喇！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：而家我喺地府集團做業務拓展。我哋又係同事喇！"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "而家我喺地府集团做业务拓展。由今日起，我哋系同事喇！",
+   "chars": 23
+  },
+  {
+   "key": "fem.f945f17c06",
+   "cat": "fem",
+   "zh_hant": "現在我在地府集團做業務拓展。從今天起，我們是同事了！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：現在我在地府集團做業務拓展。我們又是同事了！"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "现在我在地府集团做业务拓展。从今天起，我们是同事了！",
+   "chars": 23
+  },
+  {
+   "key": "fem.a735cd93bd",
+   "cat": "fem",
+   "zh_hant": "（細細聲）唔識佢。佢自己封咗自己做我嘅護花使者。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（細細聲）生前佢坐我隔籬。我做嘅 report，佢 present。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "（细细声）唔识佢。佢自己封咗自己做我嘅护花使者。",
+   "chars": 20
+  },
+  {
+   "key": "fem.45e7db7787",
+   "cat": "fem",
+   "zh_hant": "（小聲）不認識他。他自己封自己做我的護花使者。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（小小聲）他生前坐我隔壁。我做的 report，他 present。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "（小声）不认识他。他自己封自己做我的护花使者。",
+   "chars": 19
+  },
+  {
+   "key": "fem.e3e9322eb0",
+   "cat": "fem",
+   "zh_hant": "（細細聲）識咗佢兩晚，佢護咗我兩次——兩次都係戰鬥結束之後先到。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（細細聲）生前佢坐我隔籬。我做嘅 report，佢 present。死咗都冇變。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "（细细声）识咗佢两晚，佢护咗我两次——两次都系战斗结束之后先到。",
+   "chars": 26
+  },
+  {
+   "key": "fem.f3be624bda",
+   "cat": "fem",
+   "zh_hant": "（小聲）認識他兩晚，他護了我兩次——兩次都是戰鬥結束後才到。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（小聲）生前他坐我隔壁。我做的 report，他來 present。死了也沒變。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "（小声）认识他两晚，他护了我两次——两次都是战斗结束后才到。",
+   "chars": 24
+  },
+  {
+   "key": "fem.bb3c58ccd2",
+   "cat": "fem",
+   "zh_hant": "唔緊要，我會記得你。我會同人講：「嗰個阿福，我一早睇好佢。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：唔緊要，我會記得你。我會同人講：「嗰個阿福，我以前帶過佢。」"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "唔紧要，我会记得你。我会同人讲：「𠮶个阿福，我一早睇好佢。」",
+   "chars": 23
+  },
+  {
+   "key": "fem.294c0bb1cc",
+   "cat": "fem",
+   "zh_hant": "沒關係，我會記得你。我會跟人說：「那個阿福，我早就看好她。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：沒關係，我會記得你。我會跟人說：「那個阿福，我以前帶過他。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "没关系，我会记得你。我会跟人说：「那个阿福，我早就看好她。」",
+   "chars": 23
+  },
+  {
+   "key": "fem.5b298c134a",
+   "cat": "fem",
+   "zh_hant": "阿福看著手機，手指在發抖。整個學期，她每晚都是這樣，一看到群組訊息就馬上回覆「收到」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福看著手機，手指在發抖。三年來，他每晚都是這樣，馬上回覆「收到」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福看著手机，手指在发抖。整个学期，她每晚都是这样，一看到群组消息就马上回复「收到」。",
+   "zhs_rules": [
+    "讯息→消息"
+   ],
+   "chars": 36
+  },
+  {
+   "key": "fem.cdf2085060",
+   "cat": "fem",
+   "zh_hant": "阿福一句「收到」，全村陪她加班。懲罰：全村工作速度 −15%（5 分鐘）。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福一句「收到」，全村陪他加班。懲罰：全村工作速度 −15%（5 分鐘）。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福一句「收到」，全村陪她加班。惩罚：全村工作速度 −15%（5 分钟）。",
+   "chars": 22
+  },
+  {
+   "key": "fem.55cdc80cb6",
+   "cat": "fem",
+   "zh_hant": "落魄村阿福小姐？請坐。請拎籌。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：落魄村阿福先生？請坐。請拎籌。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "落魄村阿福小姐？请坐。请拎筹。",
+   "chars": 12
+  },
+  {
+   "key": "fem.799221a3a3",
+   "cat": "fem",
+   "zh_hant": "落魄村的阿福小姐？請坐。請先取號。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：落魄村的阿福先生？請坐。請先取號。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "落魄村的阿福小姐？请坐。请先取号。",
+   "chars": 14
+  },
+  {
+   "key": "fem.604c7fcee0",
+   "cat": "fem",
+   "zh_hant": "小姐，關於呢架車，我作出幾點跟進。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：先生，關於呢架車，我作出幾點跟進。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姐，关于呢架车，我作出几点跟进。",
+   "chars": 14
+  },
+  {
+   "key": "fem.17b285efd9",
+   "cat": "fem",
+   "zh_hant": "小姐，關於這輛車，我做出幾點跟進。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：先生，關於這輛車，我做出幾點跟進。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姐，关于这辆车，我做出几点跟进。",
+   "chars": 14
+  },
+  {
+   "key": "fem.477f687133",
+   "cat": "fem",
+   "zh_hant": "喂，後生女，唔好岳高頭望。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：喂，後生仔，唔好岳高頭望。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "喂，后生女，唔好岳高头望。",
+   "chars": 10
+  },
+  {
+   "key": "fem.fdbfd025d0",
+   "cat": "fem",
+   "zh_hant": "喂，小姑娘，不要抬頭看。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：喂，年輕人，不要抬頭看。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "喂，小姑娘，不要抬头看。",
+   "chars": 9
+  },
+  {
+   "key": "fem.1968c869fd",
+   "cat": "fem",
+   "zh_hant": "後生女，你返嚟喇？上次碗湯好唔好飲？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，你返嚟喇？上次碗湯好唔好飲？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，你返嚟喇？上次碗汤好唔好饮？",
+   "chars": 15
+  },
+  {
+   "key": "fem.44abd60de8",
+   "cat": "fem",
+   "zh_hant": "小姑娘，你回來了？上次那碗湯好不好喝？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年輕人，你回來啦？上次那碗湯好不好喝？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姑娘，你回来了？上次那碗汤好不好喝？",
+   "chars": 16
+  },
+  {
+   "key": "fem.8c26fafc33",
+   "cat": "fem",
+   "zh_hant": "後生女，老身今日開始喺包子鋪幫手。有咩唔識，問我。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，老身今日開始喺包子鋪幫手。有咩唔識，問我。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，老身今日开始喺包子铺帮手。有咩唔识，问我。",
+   "chars": 21
+  },
+  {
+   "key": "fem.97d98fff26",
+   "cat": "fem",
+   "zh_hant": "小姑娘，老身今天開始在包子鋪幫忙。有什麼不懂，問我。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年輕人，老身今天開始在包子鋪幫忙。有什麼不懂，問我。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姑娘，老身今天开始在包子铺帮忙。有什么不懂，问我。",
+   "chars": 22
+  },
+  {
+   "key": "fem.e5635857c1",
+   "cat": "fem",
+   "zh_hant": "後生女，幫幫手。呢個窰熄咗火三十年，我燒唔到磚，冇得交貨。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，幫幫手。呢個窰熄咗火三十年，我燒唔到磚，冇得交貨。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，帮帮手。呢个窰熄咗火三十年，我烧唔到砖，冇得交货。",
+   "chars": 24
+  },
+  {
+   "key": "fem.2582b51663",
+   "cat": "fem",
+   "zh_hant": "小姑娘，幫幫忙。這座窯熄火三十年了，我燒不了磚，交不了貨。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年輕人，幫幫忙。這座窯熄火三十年了，我燒不了磚，交不了貨。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姑娘，帮帮忙。这座窑熄火三十年了，我烧不了砖，交不了货。",
+   "chars": 24
+  },
+  {
+   "key": "fem.6a81a617a0",
+   "cat": "fem",
+   "zh_hant": "後生女，買嘢呀？可以賒，寫低就得。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，買嘢呀？可以賒，寫低就得。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，买嘢呀？可以赊，写低就得。",
+   "chars": 13
+  },
+  {
+   "key": "fem.3763bc04d0",
+   "cat": "fem",
+   "zh_hant": "小姑娘，買東西嗎？可以賒，寫下來就行。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年輕人，買東西嗎？可以賒帳，寫下來就行。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姑娘，买东西吗？可以赊，写下来就行。",
+   "chars": 15
+  },
+  {
+   "key": "fem.c758533117",
+   "cat": "fem",
+   "zh_hant": "後生女，你有冇見過我老公？瘦瘦地，成日喺度幫我推鞦韆。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，你有冇見過我老公？瘦瘦地，成日喺度幫我推鞦韆。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，你有冇见过我老公？瘦瘦地，成日喺度帮我推秋千。",
+   "chars": 23
+  },
+  {
+   "key": "fem.338c80e222",
+   "cat": "fem",
+   "zh_hant": "小姑娘，你有沒有見過我老公？瘦瘦的，總是在這裡幫我推鞦韆。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年輕人，你有沒有見過我老公？瘦瘦的，總是在這裡幫我推鞦韆。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姑娘，你有没有见过我老公？瘦瘦的，总是在这里帮我推秋千。",
+   "chars": 25
+  },
+  {
+   "key": "fem.f9eadb3de7",
+   "cat": "fem",
+   "zh_hant": "後生女，以前呢個灣，夜晚光到好似白天。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，以前呢個灣，夜晚光到好似白天。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "后生女，以前呢个湾，夜晚光到好似白天。",
+   "chars": 16
+  },
+  {
+   "key": "fem.4dd31ed7ce",
+   "cat": "fem",
+   "zh_hant": "小姑娘，以前這個海灣，晚上亮得像白天。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年輕人，以前這個灣，晚上亮得像白天。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姑娘，以前这个海湾，晚上亮得像白天。",
+   "chars": 16
+  },
+  {
+   "key": "fem.0ee19bf004",
+   "cat": "fem",
+   "zh_hant": "（拍拍身上嘅塵）唉，路途遙遠。後生女，有冇茶？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（拍拍身上嘅塵）唉，路途遙遠。後生仔，有冇茶？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "（拍拍身上嘅尘）唉，路途遥远。后生女，有冇茶？",
+   "chars": 17
+  },
+  {
+   "key": "fem.9f841ffaea",
+   "cat": "fem",
+   "zh_hant": "（拍拍身上的灰）唉，路途遙遠。小姑娘，有茶嗎？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（拍拍身上的灰）唉，路途遙遠。年輕人，有茶嗎？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "（拍拍身上的灰）唉，路途遥远。小姑娘，有茶吗？",
+   "chars": 17
+  },
+  {
+   "key": "fem.02fcb97f41",
+   "cat": "fem",
+   "zh_hant": "……你叫我後生女？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……你叫我後生仔？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……你叫我后生女？",
+   "chars": 6
+  },
+  {
+   "key": "fem.c9defb0954",
+   "cat": "fem",
+   "zh_hant": "……你叫我小姑娘？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……你叫我年輕人？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……你叫我小姑娘？",
+   "chars": 6
+  },
+  {
+   "key": "fem.3ca8aa9d01",
+   "cat": "fem",
+   "zh_hant": "細細隻，叫阿福「後生女」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：細細隻，叫阿福「後生仔」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "细细只，叫阿福「后生女」。",
+   "chars": 9
+  },
+  {
+   "key": "fem.dabd3c0211",
+   "cat": "fem",
+   "zh_hant": "個子小小，叫阿福「小姑娘」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：小小一隻，叫阿福「年輕人」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "个子小小，叫阿福「小姑娘」。",
+   "chars": 10
+  },
+  {
+   "key": "fem.8d7fe5c27e",
+   "cat": "fem",
+   "zh_hant": "你好陳小姐，你生前張信用卡仲欠四千二",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你好陳生，你生前張信用卡仲欠四千二"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你好陈小姐，你生前张信用卡仲欠四千二",
+   "chars": 17
+  },
+  {
+   "key": "fem.d2e062edb0",
+   "cat": "fem",
+   "zh_hant": "你好陳小姐，你生前信用卡還欠四千二",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你好陳先生，你生前信用卡還欠四千二"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你好陈小姐，你生前信用卡还欠四千二",
+   "chars": 16
+  },
+  {
+   "key": "fem.5f47d09f0d",
+   "cat": "fem",
+   "zh_hant": "陳小姐，聽說您走了，節哀。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳先生，聽說您走了，節哀。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈小姐，听说您走了，节哀。",
+   "chars": 10
+  },
+  {
+   "key": "fem.3921c0aa9a",
+   "cat": "fem",
+   "zh_hant": "陳小姐，系統顯示您已 3 年 2 個月未到店。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳先生，系統顯示您已 3 年 2 個月未到店。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈小姐，系统显示您已 3 年 2 个月未到店。",
+   "chars": 15
+  },
+  {
+   "key": "fem.6721d38fc8",
+   "cat": "fem",
+   "zh_hant": "陳小姐您好！人生無常，有沒有興趣看看我們的人壽保險？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳先生您好！人生無常，有沒有興趣看看我們的人壽保險？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈小姐您好！人生无常，有没有兴趣看看我们的人寿保险？",
+   "chars": 23
+  },
+  {
+   "key": "fem.047cc42ce9",
+   "cat": "fem",
+   "zh_hant": "Hi 陳小姐！您已經 3 年沒來了，現在 renew 打 8 折哦！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：Hi 陳先生！您已經 3 年沒來了，現在 renew 打 8 折哦！"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "Hi 陈小姐！您已经 3 年没来了，现在 renew 打 8 折哦！",
+   "chars": 15
+  },
+  {
+   "key": "fem.baac882b37",
+   "cat": "fem",
+   "zh_hant": "陳小姐，您的體檢報告出來了，請盡快回來見醫生。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳先生，您的體檢報告出來了，請盡快回來見醫生。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈小姐，您的体检报告出来了，请尽快回来见医生。",
+   "chars": 20
+  },
+  {
+   "key": "fem.990a98eab1",
+   "cat": "fem",
+   "zh_hant": "你哋呢啲後生，個個都回「哦」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你哋男人，個個都回「哦」。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你哋呢啲后生，个个都回「哦」。",
+   "chars": 11
+  },
+  {
+   "key": "fem.8a02b8991e",
+   "cat": "fem",
+   "zh_hant": "你們這些年輕人，每個都回「哦」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你們男人，每個都回「哦」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你们这些年轻人，每个都回「哦」。",
+   "chars": 12
+  },
+  {
+   "key": "fem.279013b21b",
+   "cat": "fem",
+   "zh_hant": "你哋後生嗰班，覆訊息淨係識「哦」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你哋男人，覆訊息淨係識「哦」。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你哋后生𠮶班，覆消息净系识「哦」。",
+   "zhs_rules": [
+    "讯息→消息"
+   ],
+   "chars": 13
+  },
+  {
+   "key": "fem.387410326f",
+   "cat": "fem",
+   "zh_hant": "你們年輕一輩，回訊息只會「哦」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你們男人，回訊息只會「哦」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你们年轻一辈，回消息只会「哦」。",
+   "zhs_rules": [
+    "讯息→消息"
+   ],
+   "chars": 12
+  },
+  {
+   "key": "fem.50b2ee1854",
+   "cat": "fem",
+   "zh_hant": "我生前宿舍廚房嗰塊抹枱布。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我生前公司茶水間嗰塊抹枱布。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我生前宿舍厨房𠮶块抹枱布。",
+   "chars": 12
+  },
+  {
+   "key": "fem.da6330093e",
+   "cat": "fem",
+   "zh_hant": "我生前宿舍廚房那塊抹布。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我生前公司茶水間那塊抹布。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我生前宿舍厨房那块抹布。",
+   "chars": 11
+  },
+  {
+   "key": "fem.d77cc6cf22",
+   "cat": "fem",
+   "zh_hant": "我叫陳大福。我生前做分組功課，次次都俾組員賣咗，我知道係咩感覺。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我叫陳大福。我生前畀人賣咗成世，我知道係咩感覺。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我叫陈大福。我生前做分组功课，次次都俾组员卖咗，我知道系咩感觉。",
+   "chars": 28
+  },
+  {
+   "key": "fem.4fb814c0de",
+   "cat": "fem",
+   "zh_hant": "我叫陳大福。我生前做分組報告，每次都被組員出賣，我知道那是什麼感覺。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我叫陳大福。我生前被人賣了一輩子，我知道那是什麼感覺。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我叫陈大福。我生前做分组报告，每次都被组员出卖，我知道那是什么感觉。",
+   "chars": 30
+  },
+  {
+   "key": "fem.d5d7ccc714",
+   "cat": "fem",
+   "zh_hant": "少爺，我幫你執好屋喇！你啲筆記我分咗類：溫咗、溫緊、同埋你諗住考試前一晚先睇嘅。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，我幫你執好屋喇！你啲 report 我分咗類：未做、做緊、同埋你諗住扮冇睇過嘅。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "少爷，我帮你执好屋喇！你啲笔记我分咗类：温咗、温紧、同埋你谂住考试前一晚先睇嘅。",
+   "chars": 34
+  },
+  {
+   "key": "fem.dd637ed28a",
+   "cat": "fem",
+   "zh_hant": "少爺，我幫你整理好房間了！你的筆記我分了類：溫過的、在溫的、還有你打算考前一晚才看的。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，我幫你整理好房間了！你的 report 我分了類：沒做的、做緊的、還有你打算假裝沒看到的。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "少爷，我帮你整理好房间了！你的笔记我分了类：温过的、在温的、还有你打算考前一晚才看的。",
+   "chars": 37
+  },
+  {
+   "key": "fem.87a0859c4b",
+   "cat": "fem",
+   "zh_hant": "少爺，我幫你個房執好咗。啲筆記分咗類：溫咗、溫緊、扮溫咗。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，我幫你個房執好咗。啲 report 分咗類：未做、做緊、扮冇睇過。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "少爷，我帮你个房执好咗。啲笔记分咗类：温咗、温紧、扮温咗。",
+   "chars": 23
+  },
+  {
+   "key": "fem.a61b56cc91",
+   "cat": "fem",
+   "zh_hant": "少爺，你的房間我整理好了。筆記分了類：溫過、在溫、假裝溫過。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，你的房間我整理好了。report 分了類：沒做、做緊、假裝沒看過。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "少爷，你的房间我整理好了。笔记分了类：温过、在温、假装温过。",
+   "chars": 24
+  },
+  {
+   "key": "fem.71f1de2047",
+   "cat": "fem",
+   "zh_hant": "少爺，您嘅鞋已擦好。您嘅床已整好。您嘅筆記……我唔敢掂，貼滿晒螢光貼紙。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，您嘅鞋已擦好。您嘅床已整好。您嘅 report……我唔敢掂。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "少爷，您嘅鞋已擦好。您嘅床已整好。您嘅笔记……我唔敢掂，贴满晒萤光贴纸。",
+   "chars": 29
+  },
+  {
+   "key": "fem.28997cd6a9",
+   "cat": "fem",
+   "zh_hant": "少爺，您的鞋已擦好。床已鋪好。您的筆記……我不敢碰，貼滿了螢光標籤。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，您的鞋已擦好。床已鋪好。您的 report……我不敢碰。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "少爷，您的鞋已擦好。床已铺好。您的笔记……我不敢碰，贴满了萤光标签。",
+   "chars": 27
+  },
+  {
+   "key": "fem.cf8fa8c0eb",
+   "cat": "fem",
+   "zh_hant": "原來通頂溫書會死，迎新營冇教過。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：原來加班會死，公司 training 冇教過。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "原来通顶温书会死，迎新营冇教过。",
+   "chars": 14
+  },
+  {
+   "key": "fem.d8ab0a5f07",
+   "cat": "fem",
+   "zh_hant": "原來熬夜溫書會死，新生營沒教過。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：原來加班會死，公司 training 沒教過。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "原来熬夜温书会死，新生营没教过。",
+   "chars": 14
+  },
+  {
+   "key": "fem.5abee011a3",
+   "cat": "fem",
+   "zh_hant": "瑜伽班仲扣緊我錢。違約金，可以分期。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：健身室仲扣緊我錢。違約金，可以分期。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "瑜伽班仲扣紧我钱。违约金，可以分期。",
+   "chars": 15
+  },
+  {
+   "key": "fem.b673fe8111",
+   "cat": "fem",
+   "zh_hant": "瑜伽班還在扣我的錢。違約金，可以分期。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：健身房還在扣我的錢。違約金，可以分期。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "瑜伽班还在扣我的钱。违约金，可以分期。",
+   "chars": 16
+  },
+  {
+   "key": "fem.fa10560b64",
+   "cat": "fem",
+   "zh_hant": "做村長同做分組組長一樣：出事搵我，搞掂就係大家功勞。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：做村長同做 manager 一樣：出事搵我，搞掂就係大家功勞。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "做村长同做分组组长一样：出事揾我，搞掂就系大家功劳。",
+   "chars": 23
+  },
+  {
+   "key": "fem.886c97be65",
+   "cat": "fem",
+   "zh_hant": "當村長跟當分組組長一樣：出事找我，搞定是大家的功勞。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：當村長跟當 manager 一樣：出事找我，搞定是大家的功勞。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "当村长跟当分组组长一样：出事找我，搞定是大家的功劳。",
+   "chars": 23
+  },
+  {
+   "key": "fem.dafdf8dbc6",
+   "cat": "fem",
+   "zh_hant": "我死嗰日，份功課仲未 save。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我死嗰日，個 report 仲未 save。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我死𠮶日，份功课仲未 save。",
+   "chars": 9
+  },
+  {
+   "key": "fem.0e5ec50ccb",
+   "cat": "fem",
+   "zh_hant": "我死那天，那份功課還沒 save。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我死那天，那份 report 還沒 save。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我死那天，那份功课还没 save。",
+   "chars": 10
+  },
+  {
+   "key": "fem.c5cfab4697",
+   "cat": "fem",
+   "zh_hant": "陰間最大嘅福利：冇人叫我「學霸，幫幫手」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陰間最大嘅福利：冇人叫我「Fu 哥，幫幫手」。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阴间最大嘅福利：冇人叫我「学霸，帮帮手」。",
+   "chars": 16
+  },
+  {
+   "key": "fem.7b788be21d",
+   "cat": "fem",
+   "zh_hant": "陰間最大的福利：沒人叫我「學霸，幫個忙」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陰間最大的福利：沒人叫我「Fu 哥，幫個忙」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阴间最大的福利：没人叫我「学霸，帮个忙」。",
+   "chars": 16
+  },
+  {
+   "key": "fem.1fd4fea820",
+   "cat": "fem",
+   "zh_hant": "我而家知點解自修室話「二十四小時開放」——原來係叫你瞓喺度。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我而家知點解老闆成日話「當自己屋企」——原來係叫你瞓喺度。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我而家知点解自修室话「二十四小时开放」——原来系叫你瞓喺度。",
+   "chars": 25
+  },
+  {
+   "key": "fem.a78ce810b5",
+   "cat": "fem",
+   "zh_hant": "我現在懂為什麼自修室說「二十四小時開放」——原來是叫你睡在這裡。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我現在懂為什麼老闆總說「當自己家」——原來是叫你睡在這裡。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我现在懂为什么自修室说「二十四小时开放」——原来是叫你睡在这里。",
+   "chars": 27
+  },
+  {
+   "key": "fem.618d083889",
+   "cat": "fem",
+   "zh_hant": "三點。我條件反射打開咗分組群組。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：三點。我條件反射打開咗 email。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "三点。我条件反射打开咗分组群组。",
+   "chars": 14
+  },
+  {
+   "key": "fem.2f24e89283",
+   "cat": "fem",
+   "zh_hant": "三點。我條件反射打開了分組群組。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：三點。我條件反射打開了 email。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "三点。我条件反射打开了分组群组。",
+   "chars": 14
+  },
+  {
+   "key": "fem.fd164d013f",
+   "cat": "fem",
+   "zh_hant": "打贏咗。如果生前考試都可以打到教授投降就好。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：打贏咗。如果生前打工都可以打贏老闆就好。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "打赢咗。如果生前考试都可以打到教授投降就好。",
+   "chars": 20
+  },
+  {
+   "key": "fem.9fb887aa7f",
+   "cat": "fem",
+   "zh_hant": "打贏了。如果生前考試也能打到教授投降就好了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：打贏了。如果生前上班也能打贏老闆就好了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "打赢了。如果生前考试也能打到教授投降就好了。",
+   "chars": 20
+  },
+  {
+   "key": "fem.b1429879d1",
+   "cat": "fem",
+   "zh_hant": "輸咗唔緊要。我生前考第二，都係咁過。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：輸咗唔緊要，我生前每個 appraisal 都係咁過。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "输咗唔紧要。我生前考第二，都系咁过。",
+   "chars": 15
+  },
+  {
+   "key": "fem.d3c2046c0d",
+   "cat": "fem",
+   "zh_hant": "輸了沒關係。我生前考第二名，也是這樣過的。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：輸了沒關係，我生前每次考核都是這樣過的。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "输了没关系。我生前考第二名，也是这样过的。",
+   "chars": 18
+  },
+  {
+   "key": "fem.7750fdcdc8",
+   "cat": "fem",
+   "zh_hant": "龐總嚟完，我隻眼皮跳咗成個鐘。同派試卷之前嗰種跳法一模一樣。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：龐總嚟完，我隻眼皮跳咗成個鐘。生前留低嘅後遺症。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "庞总嚟完，我只眼皮跳咗成个钟。同派试卷之前𠮶种跳法一模一样。",
+   "chars": 27
+  },
+  {
+   "key": "fem.e01f66b8ca",
+   "cat": "fem",
+   "zh_hant": "龐總來過以後，我眼皮跳了一個鐘頭。跟發考卷前那種跳法一模一樣。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：龐總來過以後，我眼皮跳了一個鐘頭。生前留下的後遺症。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "庞总来过以后，我眼皮跳了一个钟头。跟发考卷前那种跳法一模一样。",
+   "chars": 28
+  },
+  {
+   "key": "fem.bf386ae7fd",
+   "cat": "fem",
+   "zh_hant": "Bryan 又話佢功勞大。我諗起我分組功課嗰班組員。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：Bryan 又話佢功勞大。我諗起我上一份工個 team lead。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "Bryan 又话佢功劳大。我谂起我分组功课𠮶班组员。",
+   "chars": 18
+  },
+  {
+   "key": "fem.c21e210482",
+   "cat": "fem",
+   "zh_hant": "Bryan 又說他功勞大。我想起分組報告那群組員。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：Bryan 又說他功勞大。我想起上一份工的 team lead。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "Bryan 又说他功劳大。我想起分组报告那群组员。",
+   "chars": 17
+  },
+  {
+   "key": "fem.e04f0dc0b1",
+   "cat": "fem",
+   "zh_hant": "我頭先幫個試算表加咗個 pivot table。我又變返學霸。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我頭先幫個試算表加咗個 pivot table。我又變返打工仔。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我头先帮个试算表加咗个 pivot table。我又变返学霸。",
+   "chars": 17
+  },
+  {
+   "key": "fem.b309524d26",
+   "cat": "fem",
+   "zh_hant": "我剛才幫試算表加了個 pivot table。我又變回學霸了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我剛才幫試算表加了個 pivot table。我又變回打工仔了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我刚才帮试算表加了个 pivot table。我又变回学霸了。",
+   "chars": 17
+  },
+  {
+   "key": "fem.b35f1b1447",
+   "cat": "fem",
+   "zh_hant": "原來熬夜溫書會死，這件事新生營沒教過。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：原來加班會死，這件事公司培訓沒教過。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "原来熬夜温书会死，这件事新生营没教过。",
+   "chars": 17
+  },
+  {
+   "key": "fem.00b22b3e05",
+   "cat": "fem",
+   "zh_hant": "東西壞了，是我。東西修好了，是組員。跟分組報告一模一樣。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：東西壞了，是我。東西修好了，是技術員。跟在公司一模一樣。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "东西坏了，是我。东西修好了，是组员。跟分组报告一模一样。",
+   "chars": 23
+  },
+  {
+   "key": "fem.324d5df2c3",
+   "cat": "fem",
+   "zh_hant": "我上輩子抄筆記練出來的那隻手，終於派上用場了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我上輩子打字練出來的那隻手，終於派上用場了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我上辈子抄笔记练出来的那只手，终于派上用场了。",
+   "chars": 21
+  },
+  {
+   "key": "fem.7d366a9da2",
+   "cat": "fem",
+   "zh_hant": "誇獎還有實物？比我那群組員大方。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：誇獎還有實物？比黃總大方。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "夸奖还有实物？比我那群组员大方。",
+   "chars": 14
+  },
+  {
+   "key": "fem.618d11347e",
+   "cat": "fem",
+   "zh_hant": "我生前報了一年瑜伽班，一次都沒去過。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我生前 gym 會籍繳了三年，一次都沒去過。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我生前报了一年瑜伽班，一次都没去过。",
+   "chars": 16
+  },
+  {
+   "key": "fem.9e19d035ff",
+   "cat": "fem",
+   "zh_hant": "東西多到要擴倉。我生前住的宿舍，連鞋都要放床底。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：東西多到要擴倉。我生前租的房間，連鞋都要放床底。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "东西多到要扩仓。我生前住的宿舍，连鞋都要放床底。",
+   "chars": 21
+  },
+  {
+   "key": "fem.9b841d21dc",
+   "cat": "fem",
+   "zh_hant": "團隊合作？這個我在分組報告聽過一萬次，第一次覺得有用。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：團隊合作？這個我在會議室聽過一萬次，第一次覺得有用。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "团队合作？这个我在分组报告听过一万次，第一次觉得有用。",
+   "chars": 24
+  },
+  {
+   "key": "fem.e7a5aa4a93",
+   "cat": "fem",
+   "zh_hant": "這把斧頭，比親以前教授改卷的紅筆還鋒利。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：這把斧頭，比親前公司的人事部還鋒利。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "这把斧头，比亲以前教授改卷的红笔还锋利。",
+   "chars": 18
+  },
+  {
+   "key": "fem.498b75c577",
+   "cat": "fem",
+   "zh_hant": "過勞死學霸",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：過勞死打工仔"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "过劳死学霸",
+   "chars": 5
+  },
+  {
+   "key": "fem.cf57e2d9e5",
+   "cat": "fem",
+   "zh_hant": "……即係同我生前做分組功課一樣。冇人記得我做過咩，最後份功課連我個名都冇埋。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……即係同我生前份工一樣。冇人記得我做過咩，最後連個位都冇埋。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……即系同我生前做分组功课一样。冇人记得我做过咩，最后份功课连我个名都冇埋。",
+   "chars": 33
+  },
+  {
+   "key": "fem.67a6429e59",
+   "cat": "fem",
+   "zh_hant": "……就跟我生前做分組報告一樣。沒人記得我做過什麼，最後報告上連我的名字都沒有。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……就跟我生前那份工作一樣。沒人記得我做過什麼，最後連座位都沒了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……就跟我生前做分组报告一样。没人记得我做过什么，最后报告上连我的名字都没有。",
+   "chars": 34
+  },
+  {
+   "key": "fem.14c7818449",
+   "cat": "fem",
+   "zh_hant": "……生前張學生證都差唔多。成班同學淨係認得我副眼鏡。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……生前張員工證都差唔多。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……生前张学生证都差唔多。成班同学净系认得我副眼镜。",
+   "chars": 22
+  },
+  {
+   "key": "fem.b2ac6f0a90",
+   "cat": "fem",
+   "zh_hant": "……生前那張學生證也差不多。全班同學只認得我的眼鏡。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……生前那張員工證也差不多。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……生前那张学生证也差不多。全班同学只认得我的眼镜。",
+   "chars": 22
+  },
+  {
+   "key": "fem.1970208ed9",
+   "cat": "fem",
+   "zh_hant": "……我終於明白，我以前做分組組長嗰陣，點解成日想喊。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……我終於明白我以前個組長點解成日喺後樓梯嘆氣。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……我终于明白，我以前做分组组长𠮶阵，点解成日想喊。",
+   "chars": 21
+  },
+  {
+   "key": "fem.7a7615708f",
+   "cat": "fem",
+   "zh_hant": "……我終於明白，我以前當分組組長的時候，為什麼總是想哭。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……我終於明白我以前的組長為什麼總在後樓梯嘆氣。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……我终于明白，我以前当分组组长的时候，为什么总是想哭。",
+   "chars": 23
+  },
+  {
+   "key": "fem.cb07c5ca45",
+   "cat": "fem",
+   "zh_hant": "阿福企喺門口望咗好耐。佢生前做咗咁多份分組功課，封面從來冇過佢個名。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福企喺門口望咗好耐。佢生前做咗八年，門口從來冇過佢個名。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "阿福企喺门口望咗好耐。佢生前做咗咁多份分组功课，封面从来冇过佢个名。",
+   "chars": 31
+  },
+  {
+   "key": "fem.852173a004",
+   "cat": "fem",
+   "zh_hant": "阿福站在門口看了很久。她生前做了那麼多份分組報告，封面上從來沒有過她的名字。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福站在門口看了很久。他生前做了八年，門上從來沒有過他的名字。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福站在门口看了很久。她生前做了那么多份分组报告，封面上从来没有过她的名字。",
+   "chars": 35
+  },
+  {
+   "key": "fem.c3915a0482",
+   "cat": "fem",
+   "zh_hant": "昨晚嗰個保安阿伯，同佢女講：「今晚公司有啲嘢。」……佢唔識我，但係佢記得我。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：昨晚嗰個保安阿伯，同佢女講：「今晚公司有啲嘢。」佢記得我。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "昨晚𠮶个保安阿伯，同佢女讲：「今晚公司有啲嘢。」……佢唔识我，但系佢记得我。",
+   "chars": 29
+  },
+  {
+   "key": "fem.b4215e9822",
+   "cat": "fem",
+   "zh_hant": "昨晚那個保安阿伯，跟他女兒說：「今晚公司有點怪。」……他不認識我，但他記得我。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：昨晚那個保安阿伯，跟他女兒說：「今晚公司有點怪。」他記得我。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "昨晚那个保安阿伯，跟他女儿说：「今晚公司有点怪。」……他不认识我，但他记得我。",
+   "chars": 30
+  },
+  {
+   "key": "fem.cabeaaf530",
+   "cat": "fem",
+   "zh_hant": "……原來係咁。好似分組討論嗰陣，大家講緊嘢，冇人望我。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……原來係咁。好似開會嗰陣，大家講緊嘢，冇人望我。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……原来系咁。好似分组讨论𠮶阵，大家讲紧嘢，冇人望我。",
+   "chars": 21
+  },
+  {
+   "key": "fem.f46c313b15",
+   "cat": "fem",
+   "zh_hant": "……原來是這樣。就像分組討論的時候，大家在講話，沒人看我。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……原來是這樣。就像開會的時候，大家在講話，沒人看我。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……原来是这样。就像分组讨论的时候，大家在讲话，没人看我。",
+   "chars": 23
+  },
+  {
+   "key": "fem.4fad7183f8",
+   "cat": "fem",
+   "zh_hant": "阿福收到一封信，信封寫著「機密・限本人拆閱」。拆開之前，龐總已經飄在她身後。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福收到一封信，信封寫著「機密・限本人拆閱」。拆開之前，龐總已經飄在他身後。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福收到一封信，信封写著「机密・限本人拆阅」。拆开之前，庞总已经飘在她身后。",
+   "chars": 31
+  },
+  {
+   "key": "fem.9c71ac5c40",
+   "cat": "fem",
+   "zh_hant": "阿福低頭看自己的手。她看見了地面，透過自己的手看見的。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福低頭看自己的手。他看見了地面，透過自己的手看見的。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福低头看自己的手。她看见了地面，通过自己的手看见的。",
+   "zhs_rules": [
+    "透过→通过"
+   ],
+   "chars": 24
+  },
+  {
+   "key": "fem.73ca3c65cd",
+   "cat": "fem",
+   "zh_hant": "【淡化危機】三天內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束，只是阿福會一直淡下去，直到有人記得她。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：【淡化危機】三天內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束，只是阿福會一直淡下去，直到有人記得他。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "【淡化危机】三天内回阳间完成一晚（一星或以上），阿福就会被记起。不会游戏结束，只是阿福会一直淡下去，直到有人记得她。",
+   "chars": 49
+  },
+  {
+   "key": "fem.0d01f7feda",
+   "cat": "fem",
+   "zh_hant": "……等陣。我死喺大學自修室，都計埋落嗰三千二百八十四個？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……等陣。我就係嗰三千二百八十四個其中一個。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……等阵。我死喺大学自修室，都计埋落𠮶三千二百八十四个？",
+   "chars": 23
+  },
+  {
+   "key": "fem.b23fca2600",
+   "cat": "fem",
+   "zh_hant": "……等一下。我死在大學自修室，也算進那三千二百八十四個？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……等一下。我就是那三千二百八十四個其中一個。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……等一下。我死在大学自修室，也算进那三千二百八十四个？",
+   "chars": 23
+  },
+  {
+   "key": "fem.299e4e418e",
+   "cat": "fem",
+   "zh_hant": "你哋同陽間啲寫字樓，係咪有分成㗎？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你哋同我老細，係咪有分成㗎？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你哋同阳间啲写字楼，系咪有分成㗎？",
+   "chars": 15
+  },
+  {
+   "key": "fem.4ed1b1727b",
+   "cat": "fem",
+   "zh_hant": "你們跟陽間那些辦公室，是不是有分成的？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你們跟我老闆，是不是有分成的？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你们跟阳间那些办公室，是不是有分成的？",
+   "chars": 17
+  },
+  {
+   "key": "fem.221bf7c3a1",
+   "cat": "fem",
+   "zh_hant": "我嗰班組員，係兩點十三分開始 send 嘅。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我收到嗰個，係兩點十三分。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我𠮶班组员，系两点十三分开始 send 嘅。",
+   "chars": 14
+  },
+  {
+   "key": "fem.a4d63590d8",
+   "cat": "fem",
+   "zh_hant": "我那群組員，是兩點十三分開始傳的。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我收到的那個，是兩點十三分。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我那群组员，是两点十三分开始传的。",
+   "chars": 15
+  },
+  {
+   "key": "fem.2df1dd8b5f",
+   "cat": "fem",
+   "zh_hant": "阿福生前是全組的電腦救火隊。要幫忙嗎？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福生前是公司的 IT 救火隊。要幫忙嗎？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福生前是全组的电脑救火队。要帮忙吗？",
+   "chars": 17
+  },
+  {
+   "key": "fem.cc13e9c6c0",
+   "cat": "fem",
+   "zh_hant": "阿福，講件事你知。你嗰晚，生死簿上面有兩個名：陳大福，同埋陳家偉。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福，講件事你知。你嗰晚，生死簿上面有兩個名：陳大福，同埋陳大富。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福，讲件事你知。你𠮶晚，生死簿上面有两个名：陈大福，同埋陈家伟。",
+   "chars": 27
+  },
+  {
+   "key": "fem.e733bb31ce",
+   "cat": "fem",
+   "zh_hant": "阿福，跟你說件事。你那晚，生死簿上面有兩個名字：陳大福，還有陳家偉。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福，跟你說件事。你那晚，生死簿上面有兩個名字：陳大福，還有陳大富。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福，跟你说件事。你那晚，生死簿上面有两个名字：陈大福，还有陈家伟。",
+   "chars": 28
+  },
+  {
+   "key": "fem.be051078c5",
+   "cat": "fem",
+   "zh_hant": "陳家偉係邊個？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大富係邊個？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "陈家伟系边个？",
+   "chars": 6
+  },
+  {
+   "key": "fem.e29cbc5c62",
+   "cat": "fem",
+   "zh_hant": "陳家偉是誰？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大富是誰？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈家伟是谁？",
+   "chars": 5
+  },
+  {
+   "key": "fem.de53c36c50",
+   "cat": "fem",
+   "zh_hant": "少爺，佢將個水晶球擺咗喺窗口嗰個空位。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，佢將個水晶球擺咗喺你以前個位。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "少爷，佢将个水晶球摆咗喺窗口𠮶个空位。",
+   "chars": 17
+  },
+  {
+   "key": "fem.2fdc7c39f7",
+   "cat": "fem",
+   "zh_hant": "少爺，他把水晶球擺在窗邊那個空位。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，他把水晶球擺在你以前的位子。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "少爷，他把水晶球摆在窗边那个空位。",
+   "chars": 15
+  },
+  {
+   "key": "fem.78ab08340f",
+   "cat": "fem",
+   "zh_hant": "……死過人嘅位，旺佢？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……我個位旺佢？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……死过人嘅位，旺佢？",
+   "chars": 7
+  },
+  {
+   "key": "fem.83f0660a2f",
+   "cat": "fem",
+   "zh_hant": "……死過人的位子，旺他？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……我的位子旺他？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……死过人的位子，旺他？",
+   "chars": 8
+  },
+  {
+   "key": "fem.927fae1aaa",
+   "cat": "fem",
+   "zh_hant": "少爺，佢要人哋嘅運，唔要人哋張櫈。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，佢要你嘅運，唔要你張櫈。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "少爷，佢要人哋嘅运，唔要人哋张櫈。",
+   "chars": 14
+  },
+  {
+   "key": "fem.2b6d5a8792",
+   "cat": "fem",
+   "zh_hant": "少爺，他要別人的運，不要別人的椅子。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，他要你的運，不要你的椅子。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "少爷，他要别人的运，不要别人的椅子。",
+   "chars": 15
+  },
+  {
+   "key": "fem.87d650b387",
+   "cat": "fem",
+   "zh_hant": "DJ，我死咗之後終於唔使考試，但係我瞓唔著。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：DJ，我死咗之後終於唔使返工，但係我瞓唔著。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "DJ，我死咗之后终于唔使考试，但系我瞓唔著。",
+   "chars": 17
+  },
+  {
+   "key": "fem.434910a4b6",
+   "cat": "fem",
+   "zh_hant": "DJ，我死了以後終於不用考試，可是我睡不著。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：DJ，我死了以後終於不用上班，可是我睡不著。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "DJ，我死了以后终于不用考试，可是我睡不著。",
+   "chars": 17
+  },
+  {
+   "key": "fem.d2c4528a1d",
+   "cat": "fem",
+   "zh_hant": "我習慣咗每晚兩點四十七分醒一醒，睇吓分組群組有冇人 tag 我。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我習慣咗每晚兩點四十七分醒一醒，睇吓老細有冇 ApaKhabar。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我习惯咗每晚两点四十七分醒一醒，睇吓分组群组有冇人 tag 我。",
+   "chars": 25
+  },
+  {
+   "key": "fem.8376883700",
+   "cat": "fem",
+   "zh_hant": "我習慣了每晚兩點四十七分醒一下，看看分組群組有沒有人 tag 我。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我習慣了每晚兩點四十七分醒一下，看看老闆有沒有 ApaKhabar。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我习惯了每晚两点四十七分醒一下，看看分组群组有没有人 tag 我。",
+   "chars": 26
+  },
+  {
+   "key": "fem.e094a81805",
+   "cat": "fem",
+   "zh_hant": "……下一首歌，送俾陳小姐。祝你早日失憶。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……下一首歌，送俾陳先生。祝你早日失憶。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……下一首歌，送俾陈小姐。祝你早日失忆。",
+   "chars": 15
+  },
+  {
+   "key": "fem.552f43a0f8",
+   "cat": "fem",
+   "zh_hant": "……下一首歌，送給陳小姐。祝你早日失憶。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……下一首歌，送給陳先生。祝你早日失憶。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……下一首歌，送给陈小姐。祝你早日失忆。",
+   "chars": 15
+  },
+  {
+   "key": "fem.f6e957019c",
+   "cat": "fem",
+   "zh_hant": "親愛嘅同事～好消息！陽間大學嘅點名系統同我哋對接咗。你上個月：全勤。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：親愛嘅同事～好消息！陽間公司嘅 HR 系統同我哋對接咗。你上個月：全勤。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "亲爱嘅同事～好消息！阳间大学嘅点名系统同我哋对接咗。你上个月：全勤。",
+   "chars": 29
+  },
+  {
+   "key": "fem.87a45524fb",
+   "cat": "fem",
+   "zh_hant": "親愛的同事～好消息！陽間大學的點名系統跟我們對接了。你上個月：全勤。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：親愛的同事～好消息！陽間公司的 HR 系統跟我們對接了。你上個月：全勤。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "亲爱的同事～好消息！阳间大学的点名系统跟我们对接了。你上个月：全勤。",
+   "chars": 29
+  },
+  {
+   "key": "fem.beb7c24d54",
+   "cat": "fem",
+   "zh_hant": "課室部點名機每朝八點五十九分都認到你個樣，仲同你講「早晨」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：打卡機每朝八點五十九分都認到你個樣，仲同你講「早晨」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "课室部点名机每朝八点五十九分都认到你个样，仲同你讲「早晨」。",
+   "chars": 26
+  },
+  {
+   "key": "fem.03b1f60771",
+   "cat": "fem",
+   "zh_hant": "教室的點名機每天早上八點五十九分都認得你的臉，還跟你說「早安」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：打卡機每天早上八點五十九分都認得出你的臉，還跟你說「早安」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "教室的点名机每天早上八点五十九分都认得你的脸，还跟你说「早安」。",
+   "chars": 28
+  },
+  {
+   "key": "fem.9ebf474ee7",
+   "cat": "fem",
+   "zh_hant": "可能我個樣同死之前冇分別：一樣白，一樣攰，一樣戴住眼鏡。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：可能我個樣同死之前冇分別：一樣白，一樣攰，一樣冇表情。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "可能我个样同死之前冇分别：一样白，一样攰，一样戴住眼镜。",
+   "chars": 24
+  },
+  {
+   "key": "fem.11732bbbd2",
+   "cat": "fem",
+   "zh_hant": "可能我的臉跟死之前沒分別：一樣白，一樣累，一樣戴著眼鏡。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：可能我的臉跟死之前沒分別：一樣白，一樣累，一樣沒表情。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "可能我的脸跟死之前没分别：一样白，一样累，一样戴著眼镜。",
+   "chars": 24
+  },
+  {
+   "key": "fem.e0379a3ed8",
+   "cat": "fem",
+   "zh_hant": "學期尾仲有全勤獎。教授喺台上講：「大家要向佢學習。」台下同學全部低晒頭。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年底仲有全勤獎。老細喺台上講：「大家要向佢學習。」台下同事全部低晒頭。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "学期尾仲有全勤奖。教授喺台上讲：「大家要向佢学习。」台下同学全部低晒头。",
+   "chars": 30
+  },
+  {
+   "key": "fem.56a868dad4",
+   "cat": "fem",
+   "zh_hant": "學期末還有全勤獎。教授在台上說：「大家要向她學習。」台下同學全部低下頭。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年底還有全勤獎。老闆在台上說：「大家要向他學習。」台下同事全部低下頭。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "学期末还有全勤奖。教授在台上说：「大家要向她学习。」台下同学全部低下头。",
+   "chars": 30
+  },
+  {
+   "key": "fem.988a0d7749",
+   "cat": "fem",
+   "zh_hant": "咁獎學金呢？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：咁人工呢？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "咁奖学金呢？",
+   "chars": 5
+  },
+  {
+   "key": "fem.a4827a6e1b",
+   "cat": "fem",
+   "zh_hant": "那獎學金呢？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：那薪水呢？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "那奖学金呢？",
+   "chars": 5
+  },
+  {
+   "key": "fem.4b55099277",
+   "cat": "fem",
+   "zh_hant": "你死咗第二日已經停咗。成間大學，得呢個部門效率最高。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你死咗第二日已經停咗。成間公司，得呢個部門效率最高。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你死咗第二日已经停咗。成间大学，得呢个部门效率最高。",
+   "chars": 23
+  },
+  {
+   "key": "fem.e9654fe707",
+   "cat": "fem",
+   "zh_hant": "你死的第二天就停了。整間大學，只有這個部門效率最高。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你死的第二天就停了。整間公司，只有這個部門效率最高。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你死的第二天就停了。整间大学，只有这个部门效率最高。",
+   "chars": 23
+  },
+  {
+   "key": "fem.a836b79a78",
+   "cat": "fem",
+   "zh_hant": "系統仲幫你打咗今個學期評語：「符合期望」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：系統仲幫你打咗今年績效：「符合期望」。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "系统仲帮你打咗今个学期评语：「符合期望」。",
+   "chars": 17
+  },
+  {
+   "key": "fem.3a0cba263e",
+   "cat": "fem",
+   "zh_hant": "系統還幫你打了這學期的評語：「符合期望」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：系統還幫你打了今年的績效：「符合期望」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "系统还帮你打了这学期的评语：「符合期望」。",
+   "chars": 17
+  },
+  {
+   "key": "fem.20bf71bdf0",
+   "cat": "fem",
+   "zh_hant": "我生前科科攞 A，評語係「有待改進」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我生前拼死拼活，係「有待改進」。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我生前科科攞 A，评语系「有待改进」。",
+   "chars": 13
+  },
+  {
+   "key": "fem.8f04210f5e",
+   "cat": "fem",
+   "zh_hant": "我生前每科都拿 A，評語是「有待改進」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我活著拼死拼活，是「有待改進」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我生前每科都拿 A，评语是「有待改进」。",
+   "chars": 14
+  },
+  {
+   "key": "fem.c782e4d69e",
+   "cat": "fem",
+   "zh_hant": "所以你而家先係大學最理想嘅學生：準時出現，唔出聲，唔問問題。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：所以你而家先係公司最理想嘅員工：準時出現，唔出聲，唔使出糧。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "所以你而家先系大学最理想嘅学生：准时出现，唔出声，唔问问题。",
+   "chars": 26
+  },
+  {
+   "key": "fem.db611cabb4",
+   "cat": "fem",
+   "zh_hant": "所以你現在才是大學最理想的學生：準時出現，不講話，不問問題。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：所以你現在才是公司最理想的員工：準時出現，不講話，不用發薪水。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "所以你现在才是大学最理想的学生：准时出现，不讲话，不问问题。",
+   "chars": 26
+  },
+  {
+   "key": "fem.83c6240c8c",
+   "cat": "fem",
+   "zh_hant": "……我喪禮嗰份 PPT，組員都係用呢種模板。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……我喪禮嗰份 PPT，都係用呢個模板。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……我丧礼𠮶份 PPT，组员都系用呢种模板。",
+   "chars": 14
+  },
+  {
+   "key": "fem.33127f6b0d",
+   "cat": "fem",
+   "zh_hant": "……我喪禮那份 PPT，組員也是用這種模板。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……我喪禮那份 PPT，也是用這個模板。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……我丧礼那份 PPT，组员也是用这种模板。",
+   "chars": 14
+  },
+  {
+   "key": "fem.5c9ac50d6c",
+   "cat": "fem",
+   "zh_hant": "第三頁有個圖表，我每個學期通頂次數，條線一路向上，最後一個學期斷咗。組員解釋：「呢條係佢嘅成長曲線。」台下有人抄筆記。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第三頁有個圖表，我每年 OT 時數，條線一路向上，最後一年斷咗。同事解釋：「呢條係佢嘅成長曲線。」台下有人抄筆記。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "第三页有个图表，我每个学期通顶次数，条线一路向上，最后一个学期断咗。组员解释：「呢条系佢嘅成长曲线。」台下有人抄笔记。",
+   "chars": 50
+  },
+  {
+   "key": "fem.0800fb51fd",
+   "cat": "fem",
+   "zh_hant": "第三頁有個圖表，我每學期的通宵次數，那條線一直往上，最後一個學期斷了。組員解釋：「這是她的成長曲線。」台下有人在抄筆記。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第三頁有個圖表，我每年的 OT 時數，那條線一直往上，最後一年斷了。同事解釋：「這是他的成長曲線。」台下有人在抄筆記。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "第三页有个图表，我每学期的通宵次数，那条线一直往上，最后一个学期断了。组员解释：「这是她的成长曲线。」台下有人在抄笔记。",
+   "chars": 51
+  },
+  {
+   "key": "fem.40dd041d5c",
+   "cat": "fem",
+   "zh_hant": "從不遲到，從不拒絕幫人做 project，喺自修室堅持到最後一刻。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：從不遲到，從不拒絕加班，喺會議上堅持到最後一刻。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "从不迟到，从不拒绝帮人做 project，喺自修室坚持到最后一刻。",
+   "chars": 22
+  },
+  {
+   "key": "fem.e2a204a385",
+   "cat": "fem",
+   "zh_hant": "從不遲到，從不拒絕幫人做 project，在自修室堅持到最後一刻。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：從不遲到，從不拒絕加班，在會議上堅持到最後一刻。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "从不迟到，从不拒绝帮人做 project，在自修室坚持到最后一刻。",
+   "chars": 22
+  },
+  {
+   "key": "fem.af965b3754",
+   "cat": "fem",
+   "zh_hant": "上次留空：「呢一頁，留俾大家自己諗。」全場同學第一次真係喺度諗。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：上次留空：「呢一頁，留俾大家自己諗。」全場同事第一次真係喺度諗。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "上次留空：「呢一页，留俾大家自己谂。」全场同学第一次真系喺度谂。",
+   "chars": 26
+  },
+  {
+   "key": "fem.a581fd2eba",
+   "cat": "fem",
+   "zh_hant": "上次留白：「這一頁，留給大家自己思考。」全場同學第一次真的在思考。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：上次留白：「這一頁，留給大家自己思考。」全場同事第一次真的在思考。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "上次留白：「这一页，留给大家自己思考。」全场同学第一次真的在思考。",
+   "chars": 27
+  },
+  {
+   "key": "fem.1916d9509a",
+   "cat": "fem",
+   "zh_hant": "有。我表姐舉手：「佢部手提電腦而家邊個用緊？」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：有。我表姐舉手：「佢架車而家邊個揸緊？」"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "有。我表姐举手：「佢部手提电脑而家边个用紧？」",
+   "chars": 18
+  },
+  {
+   "key": "fem.0152d6847e",
+   "cat": "fem",
+   "zh_hant": "有。我表姐舉手：「她那台筆電現在誰在用？」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：有。我表姐舉手：「他那輛車，現在誰在開？」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "有。我表姐举手：「她那台笔电现在谁在用？」",
+   "chars": 16
+  },
+  {
+   "key": "fem.26cbccd7fe",
+   "cat": "fem",
+   "zh_hant": "（認真咁記低）好問題。部手提而家邊個用緊？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（認真咁記低）好問題。架車而家邊個揸緊？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "（认真咁记低）好问题。部手提而家边个用紧？",
+   "chars": 17
+  },
+  {
+   "key": "fem.b46392063b",
+   "cat": "fem",
+   "zh_hant": "（認真地記下）好問題。那台筆電現在誰在用？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（認真地記下來）好問題。那輛車現在誰在開？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "（认真地记下）好问题。那台笔电现在谁在用？",
+   "chars": 17
+  },
+  {
+   "key": "fem.d8df1ef78f",
+   "cat": "fem",
+   "zh_hant": "親的通宵時數，打敗了全校 99% 的同學！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：親的加班時數，打敗了全公司 99% 的同事！"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "亲的通宵时数，打败了全校 99% 的同学！",
+   "chars": 14
+  },
+  {
+   "key": "fem.38827f0055",
+   "cat": "fem",
+   "zh_hant": "是自修室的飲水機呢親。它也從沒關過機。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：是老闆養的魚呢親。牠也從沒下過班。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "是自修室的饮水机呢亲。它也从没关过机。",
+   "chars": 17
+  },
+  {
+   "key": "fem.0cee4999a7",
+   "cat": "fem",
+   "zh_hant": "年度關鍵字：「好」。年度歌曲：翻書聲。年度最長相處對象：自修室的冷氣。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年度關鍵字：「好」。年度歌曲：鍵盤聲。年度最長相處對象：會議室的冷氣。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "年度关键字：「好」。年度歌曲：翻书声。年度最长相处对象：自修室的冷气。",
+   "chars": 27
+  },
+  {
+   "key": "fem.b0f898b502",
+   "cat": "fem",
+   "zh_hant": "公司 IT 部收到投訴：二十三樓有部電腦，每晚三點自己開機，開咗個 Wurd 檔，標題係《分組報告・最終版》。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：公司 IT 部收到投訴：二十三樓有部電腦，每晚三點自己開機，打一句「好的老闆，收到」。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "公司 IT 部收到投诉：二十三楼有部电脑，每晚三点自己开机，开咗个 Wurd 档，标题系《分组报告・最终版》。",
+   "chars": 37
+  },
+  {
+   "key": "fem.eab802c5ab",
+   "cat": "fem",
+   "zh_hant": "公司 IT 部收到投訴：二十三樓有一部電腦，每晚三點自己開機，打開一個 Wurd 檔，標題是《分組報告・最終版》。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：公司 IT 部收到投訴：二十三樓有一部電腦，每晚三點自己開機，打一句「好的老闆，收到」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "公司 IT 部收到投诉：二十三楼有一部电脑，每晚三点自己开机，打开一个 Wurd 档，标题是《分组报告・最终版》。",
+   "chars": 39
+  },
+  {
+   "key": "fem.edafd0aa68",
+   "cat": "fem",
+   "zh_hant": "我淨係想交埋份功課先走。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我淨係想交埋份報告先走。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我净系想交埋份功课先走。",
+   "chars": 11
+  },
+  {
+   "key": "fem.94c9f31d54",
+   "cat": "fem",
+   "zh_hant": "我只是想交完那份功課再走。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我只是想把報告交了再走。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我只是想交完那份功课再走。",
+   "chars": 12
+  },
+  {
+   "key": "fem.2017f77e3d",
+   "cat": "fem",
+   "zh_hant": "份功課冇人收。但成層樓都記得咗佢個名。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：份報告冇人收。但成間公司都記得咗佢個名。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "份功课冇人收。但成层楼都记得咗佢个名。",
+   "chars": 17
+  },
+  {
+   "key": "fem.06641e8a4b",
+   "cat": "fem",
+   "zh_hant": "那份功課沒有人收。但整層樓都記住了她的名字。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：那份報告沒有人收。但整間公司都記住了他的名字。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "那份功课没有人收。但整层楼都记住了她的名字。",
+   "chars": 20
+  },
+  {
+   "key": "fem.b36ac3c157",
+   "cat": "fem",
+   "zh_hant": "半夜自己開機的電腦",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：半夜亮著燈的空工位"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "半夜自己开机的电脑",
+   "chars": 9
+  },
+  {
+   "key": "fem.92ffb1d909",
+   "cat": "fem",
+   "zh_hant": "寫字樓・二十三樓",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：舊公司・二十三樓"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "写字楼・二十三楼",
+   "chars": 7
+  },
+  {
+   "key": "fem.8390daa8b2",
+   "cat": "fem",
+   "zh_hant": "福哥的舊訊息",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福哥的舊訊息"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "福哥的旧消息",
+   "zhs_rules": [
+    "讯息→消息"
+   ],
+   "chars": 6
+  },
+  {
+   "key": "fem.523926aede",
+   "cat": "fem",
+   "zh_hant": "福哥的生日蛋糕（三個月前，辦公室）",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福哥的生日蛋糕（三個月前，辦公室）"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "福哥的生日蛋糕（三个月前，办公室）",
+   "chars": 14
+  },
+  {
+   "key": "fem.2058ec557c",
+   "cat": "fem",
+   "zh_hant": "桌布換成福哥的員工證",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：桌布換成阿福哥的員工證"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "桌布换成福哥的员工证",
+   "chars": 10
+  },
+  {
+   "key": "fem.7f903a2f7c",
+   "cat": "fem",
+   "zh_hant": "……福哥張工作證，點解會喺度？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……阿福哥張工作證，點解會喺度？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "……福哥张工作证，点解会喺度？",
+   "chars": 11
+  },
+  {
+   "key": "fem.d49c289709",
+   "cat": "fem",
+   "zh_hant": "……福哥的員工證，怎麼會在這裡？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……阿福哥的員工證，怎麼會在這裡？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "……福哥的员工证，怎么会在这里？",
+   "chars": 12
+  },
+  {
+   "key": "fem.eee7ea8a10",
+   "cat": "fem",
+   "zh_hant": "阿……福哥？你個號碼……仲用緊？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿……阿福哥？你個號碼……仲用緊？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿……福哥？你个号码……仲用紧？",
+   "chars": 10
+  },
+  {
+   "key": "fem.4e50b8b026",
+   "cat": "fem",
+   "zh_hant": "阿……福哥？你的號碼……還在用？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿……阿福哥？你的號碼……還在用？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿……福哥？你的号码……还在用？",
+   "chars": 10
+  },
+  {
+   "key": "fem.fb7ade0e34",
+   "cat": "fem",
+   "zh_hant": "福哥，你都早點走。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福哥，你都早點走。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "福哥，你都早点走。",
+   "chars": 7
+  },
+  {
+   "key": "fem.01bef7890e",
+   "cat": "fem",
+   "zh_hant": "密碼是 12345678。你連上了，看到分組群組在問：「阿福走了，她那份誰做？」……沒人回。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：密碼是 12345678。你連上了，看到舊同事在群組問：「阿福走了，他的工作誰接？」……沒人回。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "密码是 12345678。你连上了，看到分组群组在问：「阿福走了，她那份谁做？」……没人回。",
+   "chars": 27
+  },
+  {
+   "key": "fem.0c02d7b8b5",
+   "cat": "fem",
+   "zh_hant": "「我媽在家等我」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：「我老婆在等我」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "「我妈在家等我」",
+   "chars": 6
+  },
+  {
+   "key": "fem.f77f5345f9",
+   "cat": "fem",
+   "zh_hant": "三隻鬼齊聲說：「聽媽媽話好，聽媽媽話會發達。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：三隻鬼齊聲說：「怕老婆好，怕老婆會發達。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "三只鬼齐声说：「听妈妈话好，听妈妈话会发达。」",
+   "chars": 18
+  },
+  {
+   "key": "fem.add308b0d9",
+   "cat": "fem",
+   "zh_hant": "又 premium？上次 premium 係分組功課得我一個做。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：又 premium？上次 premium 係加班冇補水。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "又 premium？上次 premium 系分组功课得我一个做。",
+   "chars": 13
+  },
+  {
+   "key": "fem.81866beab6",
+   "cat": "fem",
+   "zh_hant": "同上堂一樣，要坐定定扮識。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：同返工一樣，要坐定定扮忙。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "同上堂一样，要坐定定扮识。",
+   "chars": 11
+  },
+  {
+   "key": "fem.1d655663ab",
+   "cat": "fem",
+   "zh_hant": "我係死喺大學自修室嘅，唔關間屋事。不過死咗之後，我成日返屋企搞吓嘢：開吓燈、跌吓碗，等阿媽知我仲掛住佢。結果佢同阿爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有少少故事。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我係死喺公司會議室嘅，唔關間屋事。不過死咗之後，我成日返屋企搞吓嘢：開吓燈、跌吓碗，等阿媽知我仲掛住佢。結果佢同阿爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我系死喺大学自修室嘅，唔关间屋事。不过死咗之后，我成日返屋企搞吓嘢：开吓灯、跌吓碗，等阿妈知我仲挂住佢。结果佢同阿爸决定卖屋，放上网写：双层排屋，近学校，近巴刹，有少少故事。",
+   "chars": 74
+  },
+  {
+   "key": "fem.cf4e516dea",
+   "cat": "fem",
+   "zh_hant": "我是死在大學自修室的，跟屋子沒關係。不過死了以後，我常常回家弄點動靜：開開燈、摔個碗，讓我媽知道我還想著她。結果她跟我爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有點故事。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我是死在公司會議室的，跟屋子沒關係。不過死了以後，我常常回家弄點動靜：開開燈、摔個碗，讓我媽知道我還想著她。結果她跟我爸決定賣屋，放上網寫：雙層排屋，近學校，近"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我是死在大学自修室的，跟屋子没关系。不过死了以后，我常常回家弄点动静：开开灯、摔个碗，让我妈知道我还想著她。结果她跟我爸决定卖屋，放上网写：双层排屋，近学校，近巴刹，有点故事。",
+   "chars": 75
+  },
+  {
+   "key": "fem.755e9a289a",
+   "cat": "fem",
+   "zh_hant": "我喺呢間屋大咗十八年，死咗都冇搬走，而家返屋企，第一次要睇人哋屋規。我變咗租客。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我喺呢間屋大咗三十年，死咗三年都冇搬走，而家返屋企，第一次要睇人哋屋規。我變咗租客。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我喺呢间屋大咗十八年，死咗都冇搬走，而家返屋企，第一次要睇人哋屋规。我变咗租客。",
+   "chars": 35
+  },
+  {
+   "key": "fem.d68f79c016",
+   "cat": "fem",
+   "zh_hant": "我在這間屋子長大十八年，死了都沒搬走，現在回家，第一次要看別人的屋規。我變成租客了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我在這間屋子長大三十年，死了三年都沒搬走，現在回家，第一次要看別人的屋規。我變成租客了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我在这间屋子长大十八年，死了都没搬走，现在回家，第一次要看别人的屋规。我变成租客了。",
+   "chars": 37
+  },
+  {
+   "key": "fem.c152696287",
+   "cat": "fem",
+   "zh_hant": "大家好，我是學霸。哦不對，以前是。現在是打工鬼。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：大家好，我是打工人。哦不對，以前是。現在是打工鬼。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "大家好，我是学霸。哦不对，以前是。现在是打工鬼。",
+   "chars": 19
+  },
+  {
+   "key": "fem.bfaca3b88a",
+   "cat": "fem",
+   "zh_hant": "同學叫我學霸，只有我媽叫我阿福。我死的那晚，兩點四十七分，在分組群組回了一個「好」字，就趴在筆記上走了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：公司的人叫我 Kelvin，只有我媽叫我阿福。我死的那晚，兩點四十七分，回了老闆一個「好」字，就趴在鍵盤上走了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "同学叫我学霸，只有我妈叫我阿福。我死的那晚，两点四十七分，在分组群组回了一个「好」字，就趴在笔记上走了。",
+   "chars": 44
+  },
+  {
+   "key": "fem.dd74a868f2",
+   "cat": "fem",
+   "zh_hant": "第二天早上，清潔阿姨經過，看到我趴著，她說：「這個妹妹好勤力。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第二天早上，老闆經過，看到我趴著，他說：「好！這個肯拼。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "第二天早上，清洁阿姨经过，看到我趴著，她说：「这个妹妹好勤力。」",
+   "chars": 25
+  },
+  {
+   "key": "fem.db71b1e45b",
+   "cat": "fem",
+   "zh_hant": "第三天組員才發現不對。因為我沒有在群組回「收到」。那是我上大學以來，第一次沒回。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第三天他才發現不對。因為我沒有回他的 ApaKhabar。那是我入職以來，第一次沒回。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "第三天组员才发现不对。因为我没有在群组回「收到」。那是我上大学以来，第一次没回。",
+   "chars": 34
+  },
+  {
+   "key": "fem.ec23fa069d",
+   "cat": "fem",
+   "zh_hant": "喪禮那天，組員很認真給我鞠躬，然後轉頭小聲講：「她那份還沒交，雲端的密碼我找誰要？」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：喪禮那天，老闆很認真給我鞠了三個躬，然後轉頭小聲講：「這傢伙東西都沒交接，PPT 的密碼我找誰要？」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "丧礼那天，组员很认真给我鞠躬，然后转头小声讲：「她那份还没交，云端的密码我找谁要？」",
+   "chars": 35
+  },
+  {
+   "key": "fem.645a03895f",
+   "cat": "fem",
+   "zh_hant": "到了下面，入職處的審核員翻開本子問我：「你生前做什麼的？」我說：「大學一年級，考試週。」他馬上把本子合起來：「那你不用審了。你已經在地獄待過了。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：到了下面，入職處的審核員翻開本子問我：「你生前做什麼的？」我說：「打工的。」他馬上把本子合起來：「那你不用審了。你已經在地獄待過了。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "到了下面，入职处的审核员翻开本子问我：「你生前做什么的？」我说：「大学一年级，考试周。」他马上把本子合起来：「那你不用审了。你已经在地狱待过了。」",
+   "chars": 58
+  },
+  {
+   "key": "fem.d34c8afde5",
+   "cat": "fem",
+   "zh_hant": "頭七那天我回家。我媽在哭，我爸在哭，我的手機在響。是組員：「明天九點 present，記得出席。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：頭七那天我回家。我媽在哭，我爸在哭，我的手機在響。是老闆：「明天九點的 meeting，記得出席。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "头七那天我回家。我妈在哭，我爸在哭，我的手机在响。是组员：「明天九点 present，记得出席。」",
+   "chars": 32
+  },
+  {
+   "key": "fem.1524a74342",
+   "cat": "fem",
+   "zh_hant": "我去了。第二天九點，課室的燈閃了一整個鐘頭。那是我做了那麼多份分組報告，第一次在 present 的時候，有存在感。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我去了。第二天九點，會議室的燈閃了一整個鐘頭。那是我打工十年，第一次在會議裡，有存在感。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我去了。第二天九点，课室的灯闪了一整个钟头。那是我做了那么多份分组报告，第一次在 present 的时候，有存在感。",
+   "chars": 43
+  },
+  {
+   "key": "fem.b1e3f573f8",
+   "cat": "fem",
+   "zh_hant": "我弟問：「媽，這個麵粉不是給姐姐踩的嗎？」我媽說：「她只踩了一個腳印，其他的還很乾淨。浪費糧食，你姐在下面會難過。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我弟問：「媽，這個麵粉不是給哥哥踩的嗎？」我媽說：「他只踩了一個腳印，其他的還很乾淨。浪費糧食，你哥在下面會難過。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我弟问：「妈，这个面粉不是给姐姐踩的吗？」我妈说：「她只踩了一个脚印，其他的还很干净。浪费粮食，你姐在下面会难过。」",
+   "chars": 46
+  },
+  {
+   "key": "fem.3e3f36961c",
+   "cat": "fem",
+   "zh_hant": "我還在上學",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我還在上班"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我还在上学",
+   "chars": 5
+  },
+  {
+   "key": "fem.0f0686bf29",
+   "cat": "fem",
+   "zh_hant": "大家好。我死了，可是我們大學，到現在還不知道。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：大家好。我死了，可是我們公司，到現在還不知道。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "大家好。我死了，可是我们大学，到现在还不知道。",
+   "chars": 19
+  },
+  {
+   "key": "fem.836384740e",
+   "cat": "fem",
+   "zh_hant": "不是沒人通知。系主任有來我的喪禮，還簽了名。可是學校的系統，沒有人通知它。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：不是沒人通知。HR 有來我的喪禮，還簽了名。可是公司的系統，沒有人通知它。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "不是没人通知。系主任有来我的丧礼，还签了名。可是学校的系统，没有人通知它。",
+   "chars": 32
+  },
+  {
+   "key": "fem.237a23a10d",
+   "cat": "fem",
+   "zh_hant": "每天早上八點五十九分，課室的點名機自動認到我：「早安，陳同學。」可能是我的臉跟死之前沒什麼分別。一樣白，一樣累，一樣戴著眼鏡。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：每天早上八點五十九分，打卡機的人臉辨識自動認到我：「早安，Kelvin。」可能是我的臉跟死之前沒什麼分別。一樣白，一樣累，一樣沒有表情。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "每天早上八点五十九分，课室的点名机自动认到我：「早安，陈同学。」可能是我的脸跟死之前没什么分别。一样白，一样累，一样戴著眼镜。",
+   "chars": 53
+  },
+  {
+   "key": "fem.d67f576513",
+   "cat": "fem",
+   "zh_hant": "學期尾學校發全勤獎。全系只有一個人拿到：我。教授在台上講：「大家要向陳同學學習。」台下的同學，全部低頭。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：年底公司發全勤獎。全公司只有一個人拿到：我。老闆在台上講：「大家要向 Kelvin 學習。」台下的同事，全部低頭。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "学期尾学校发全勤奖。全系只有一个人拿到：我。教授在台上讲：「大家要向陈同学学习。」台下的同学，全部低头。",
+   "chars": 43
+  },
+  {
+   "key": "fem.f72396938b",
+   "cat": "fem",
+   "zh_hant": "那獎學金呢？停了。我死的第二天就停了。整間大學，只有這個部門，效率最高。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：那薪水呢？停了。我死的第二天就停了。整間公司，只有這個部門，效率最高。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "那奖学金呢？停了。我死的第二天就停了。整间大学，只有这个部门，效率最高。",
+   "chars": 30
+  },
+  {
+   "key": "fem.f9092880f6",
+   "cat": "fem",
+   "zh_hant": "今個學期系統幫我打的評語是「符合期望」。我活著科科拿 A 的時候，評語是「有待改進」。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：今年系統幫我打的績效是「符合期望」。我活著拼死拼活的時候，評語是「有待改進」。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "今个学期系统帮我打的评语是「符合期望」。我活著科科拿 A 的时候，评语是「有待改进」。",
+   "chars": 33
+  },
+  {
+   "key": "fem.4d286829bd",
+   "cat": "fem",
+   "zh_hant": "原來學校對我的期望，一直都是這樣：準時出現，不講話，不問問題。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：原來公司對我的期望，一直都是這樣：準時出現，不講話，不拿薪水。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "原来学校对我的期望，一直都是这样：准时出现，不讲话，不问问题。",
+   "chars": 26
+  },
+  {
+   "key": "fem.1d6d651c96",
+   "cat": "fem",
+   "zh_hant": "（台下有鬼舉手問：你們大學還收人嗎？）",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（台下有鬼舉手問：你們公司還請人嗎？）"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "（台下有鬼举手问：你们大学还收人吗？）",
+   "chars": 15
+  },
+  {
+   "key": "fem.fd2df692da",
+   "cat": "fem",
+   "zh_hant": "大家好。我的喪禮，是組員幫忙辦的。他們很用心，做了一個 PPT。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：大家好。我的喪禮，是同事幫忙辦的。他很用心，做了一個 PPT。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "大家好。我的丧礼，是组员帮忙办的。他们很用心，做了一个 PPT。",
+   "chars": 23
+  },
+  {
+   "key": "fem.85a4554d80",
+   "cat": "fem",
+   "zh_hant": "用分組報告的模板。第一頁，藍色背景，校徽，標題：「陳同學：回顧與展望」。展望。我都死了，還要展望。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：用公司的模板。第一頁，藍色背景，公司 logo，標題：「Kelvin：回顧與展望」。展望。我都死了，還要展望。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "用分组报告的模板。第一页，蓝色背景，校徽，标题：「陈同学：回顾与展望」。展望。我都死了，还要展望。",
+   "chars": 37
+  },
+  {
+   "key": "fem.b300aee61c",
+   "cat": "fem",
+   "zh_hant": "第三頁有一個圖表：我每個學期的通宵次數，一條線一直往上，往上，往上。到最後一個學期，線斷了。組員解釋：「這是陳同學的成長曲線。」台下有人在抄筆記。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第三頁有一個圖表：我每年的加班時數，一條線一直往上，往上，往上。到最後一年，線斷了。同事解釋：「這是 Kelvin 的成長曲線。」台下有人在抄筆記。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "第三页有一个图表：我每个学期的通宵次数，一条线一直往上，往上，往上。到最后一个学期，线断了。组员解释：「这是陈同学的成长曲线。」台下有人在抄笔记。",
+   "chars": 61
+  },
+  {
+   "key": "fem.0bd50c9497",
+   "cat": "fem",
+   "zh_hant": "第四頁「主要成就」：一，從不遲到。二，從不拒絕幫人做 project。三，在自修室，堅持到最後一刻。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第四頁「主要成就」：一，從不遲到。二，從不拒絕加班。三，在崗位上，堅持到最後一刻。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "第四页「主要成就」：一，从不迟到。二，从不拒绝帮人做 project。三，在自修室，坚持到最后一刻。",
+   "chars": 32
+  },
+  {
+   "key": "fem.05bacbb425",
+   "cat": "fem",
+   "zh_hant": "第五頁「經驗教訓」，空白。組員說：「這一頁，留給大家自己思考。」全場同學，第一次，真的在思考。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第五頁「經驗教訓」，空白。同事說：「這一頁，留給大家自己思考。」全場同事，第一次，真的在思考。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "第五页「经验教训」，空白。组员说：「这一页，留给大家自己思考。」全场同学，第一次，真的在思考。",
+   "chars": 35
+  },
+  {
+   "key": "fem.ca16688877",
+   "cat": "fem",
+   "zh_hant": "最後一頁「Q&A」。真的有人舉手。我表姐問：「她那台筆電，現在誰在用？」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：最後一頁「Q&A」。真的有人舉手。我表姐問：「他那輛車，現在誰在開？」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "最后一页「Q&A」。真的有人举手。我表姐问：「她那台笔电，现在谁在用？」",
+   "chars": 24
+  },
+  {
+   "key": "fem.4782603eed",
+   "cat": "fem",
+   "zh_hant": "整場喪禮，我最滿意的，是那個 PPT 沒有超時。因為我這輩子開的分組會議，沒有一個是準時結束的。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：整場喪禮，我最滿意的，是那個 PPT 沒有超時。因為我這輩子開的會，沒有一個是準時結束的。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "整场丧礼，我最满意的，是那个 PPT 没有超时。因为我这辈子开的分组会议，没有一个是准时结束的。",
+   "chars": 38
+  },
+  {
+   "key": "fem.c9e2e3506f",
+   "cat": "fem",
+   "zh_hant": "我媽很自然：「我女兒。她生前，最愛吃這個鹹魚。」那天晚上，鹹魚賣光了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我媽很自然：「我兒子。他生前，最愛吃這個鹹魚。」那天晚上，鹹魚賣光了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我妈很自然：「我女儿。她生前，最爱吃这个咸鱼。」那天晚上，咸鱼卖光了。",
+   "chars": 27
+  },
+  {
+   "key": "fem.0b71f59b98",
+   "cat": "fem",
+   "zh_hant": "第二天賣醬油：「我女兒生前最愛這個醬油。」第三天賣廁紙：「我女兒生前最愛這個廁紙。」我生前，從來沒有愛過廁紙。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：第二天賣醬油：「我兒子生前最愛這個醬油。」第三天賣廁紙：「我兒子生前最愛這個廁紙。」我生前，從來沒有愛過廁紙。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "第二天卖酱油：「我女儿生前最爱这个酱油。」第三天卖厕纸：「我女儿生前最爱这个厕纸。」我生前，从来没有爱过厕纸。",
+   "chars": 45
+  },
+  {
+   "key": "fem.383713d672",
+   "cat": "fem",
+   "zh_hant": "上個禮拜她賣到第三十樣。我爸小聲問：「你女兒到底愛多少樣東西？」我媽說：「她愛什麼，看庫存。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：上個禮拜她賣到第三十樣。我爸小聲問：「你兒子到底愛多少樣東西？」我媽說：「他愛什麼，看庫存。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "上个礼拜她卖到第三十样。我爸小声问：「你女儿到底爱多少样东西？」我妈说：「她爱什么，看库存。」",
+   "chars": 37
+  },
+  {
+   "key": "fem.dd27590bb9",
+   "cat": "fem",
+   "zh_hant": "我活著的時候，被組員白用。死了以後，被我媽白用。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我活著的時候，被公司白用。死了以後，被我媽白用。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我活著的时候，被组员白用。死了以后，被我妈白用。",
+   "chars": 20
+  },
+  {
+   "key": "fem.bd58507be7",
+   "cat": "fem",
+   "zh_hant": "寫系統的人也下來了",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：老闆也下來了"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "写系统的人也下来了",
+   "chars": 9
+  },
+  {
+   "key": "fem.8989638789",
+   "cat": "fem",
+   "zh_hant": "大家好。今天我要宣布一件大事：寫我們那套系統的人，也下來了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：大家好。今天我要宣布一件大事：我的老闆，也下來了。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "大家好。今天我要宣布一件大事：写我们那套系统的人，也下来了。",
+   "chars": 26
+  },
+  {
+   "key": "fem.70f0785d30",
+   "cat": "fem",
+   "zh_hant": "他一下來看到我，第一句不是「你好」。是：「阿福，那份 PPT 做完了沒有？」我說：「黃總，我們第一次見面。」他說：「那就是遲交。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：他一下來看到我，第一句不是「好久不見」。是：「阿福，上次那份 PPT 做完了沒有？」我說：「黃總，我死了。」他說：「那就是遲交。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "他一下来看到我，第一句不是「你好」。是：「阿福，那份 PPT 做完了没有？」我说：「黄总，我们第一次见面。」他说：「那就是迟交。」",
+   "chars": 42
+  },
+  {
+   "key": "fem.7d3c3371ed",
+   "cat": "fem",
+   "zh_hant": "我啱死嗰陣都係咁，仲諗住第二朝要考試。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我啱死嗰陣都係咁，仲諗住第二朝要返工。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我啱死𠮶阵都系咁，仲谂住第二朝要考试。",
+   "chars": 17
+  },
+  {
+   "key": "fem.81cb3de0ea",
+   "cat": "fem",
+   "zh_hant": "我剛死的時候也是這樣，還想著第二天要考試。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我剛死的時候也是這樣，還想著第二天要上班。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我刚死的时候也是这样，还想著第二天要考试。",
+   "chars": 19
+  },
+  {
+   "key": "fem.e66e6add96",
+   "cat": "fem",
+   "zh_hant": "小姐，關於拔營，我作出三點跟進。第一，過馬路望三次。第二，揸慢啲。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：先生，關於拔營，我作出三點跟進。第一，過馬路望三次。第二，揸慢啲。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "小姐，关于拔营，我作出三点跟进。第一，过马路望三次。第二，揸慢啲。",
+   "chars": 26
+  },
+  {
+   "key": "fem.338b3ba0b0",
+   "cat": "fem",
+   "zh_hant": "小姐，關於拔營，我提出三點跟進。第一，過馬路看三次。第二，開慢一點。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：先生，關於拔營，我提出三點跟進。第一，過馬路看三次。第二，開慢一點。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "小姐，关于拔营，我提出三点跟进。第一，过马路看三次。第二，开慢一点。",
+   "chars": 27
+  },
+  {
+   "key": "fem.e9e4144d42",
+   "cat": "fem",
+   "zh_hant": "阿福把「營業中」的牌子翻過來，背面是她自己寫的：「東主有事，休息一晚。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：阿福把「營業中」的牌子翻過來，背面是他自己寫的：「東主有事，休息一晚。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "阿福把「营业中」的牌子翻过来，背面是她自己写的：「东主有事，休息一晚。」",
+   "chars": 28
+  },
+  {
+   "key": "fem.81d7d7044d",
+   "cat": "fem",
+   "zh_hant": "人走咗，樹照跌果。好似我以前張書枱，人走咗，啲功課通知照入。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：人走咗，樹照跌果。好似我以前張枱，人走咗，啲 email 照入。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "人走咗，树照跌果。好似我以前张书枱，人走咗，啲功课通知照入。",
+   "chars": 25
+  },
+  {
+   "key": "fem.0e1e16da77",
+   "cat": "fem",
+   "zh_hant": "人走了，樹照樣掉果子。就像我以前那張書桌，人走了，功課通知照樣進來。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：人走了，樹照樣掉果子。就像我以前那張桌子，人走了，郵件照樣進來。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "人走了，树照样掉果子。就像我以前那张书桌，人走了，功课通知照样进来。",
+   "chars": 29
+  },
+  {
+   "key": "fem.7c26ee34e6",
+   "cat": "fem",
+   "zh_hant": "跳得最高嗰個做頭目。……同我以前學生會一樣。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：跳得最高嗰個做頭目。……同我以前公司一樣。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "跳得最高𠮶个做头目。……同我以前学生会一样。",
+   "chars": 18
+  },
+  {
+   "key": "fem.27cf33d326",
+   "cat": "fem",
+   "zh_hant": "跳得最高的那個當頭目。……跟我以前的學生會一樣。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：跳得最高的那個當頭目。……跟我以前的公司一樣。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "跳得最高的那个当头目。……跟我以前的学生会一样。",
+   "chars": 20
+  },
+  {
+   "key": "fem.b8b4f52524",
+   "cat": "fem",
+   "zh_hant": "落魄村陳小姐喺線上。陳小姐，點解揀喺呢度開檔？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：落魄村陳生喺線上。陳生，點解揀喺呢度開檔？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "落魄村陈小姐喺线上。陈小姐，点解拣喺呢度开档？",
+   "chars": 20
+  },
+  {
+   "key": "fem.85ec0420eb",
+   "cat": "fem",
+   "zh_hant": "落魄村的陳小姐在線上。陳小姐，為什麼選在這裡開攤？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：落魄村的陳先生在線上。陳先生，為什麼選在這裡開攤？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "落魄村的陈小姐在线上。陈小姐，为什么选在这里开摊？",
+   "chars": 22
+  },
+  {
+   "key": "fem.90ef67abff",
+   "cat": "fem",
+   "zh_hant": "落魄村陳小姐點一首歌，送畀佢阿媽。佢叫我讀一句：「媽，我今晚準時瞓覺，唔再通頂。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：落魄村陳生點一首歌，送畀佢阿媽。佢叫我讀一句：「媽，我今晚準時收工。」"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "落魄村陈小姐点一首歌，送畀佢阿妈。佢叫我读一句：「妈，我今晚准时瞓觉，唔再通顶。」",
+   "chars": 33
+  },
+  {
+   "key": "fem.d6d040f3b2",
+   "cat": "fem",
+   "zh_hant": "落魄村的陳小姐點了一首歌，送給她媽媽。她要我念一句：「媽，我今晚準時睡覺，不再熬通宵。」",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：落魄村的陳先生點了一首歌，送給他媽媽。他要我念一句：「媽，我今晚準時下班。」"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "落魄村的陈小姐点了一首歌，送给她妈妈。她要我念一句：「妈，我今晚准时睡觉，不再熬通宵。」",
+   "chars": 36
+  },
+  {
+   "key": "fem.26ca7ee097",
+   "cat": "fem",
+   "zh_hant": "陳小姐，聽講你又要拔營？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳生，聽講你又要拔營？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈小姐，听讲你又要拔营？",
+   "chars": 10
+  },
+  {
+   "key": "fem.79ea0ce0ab",
+   "cat": "fem",
+   "zh_hant": "陳小姐，聽說妳又要拔營了？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳先生，聽說你又要拔營了？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈小姐，听说妳又要拔营了？",
+   "chars": 11
+  },
+  {
+   "key": "fem.7e19714f2d",
+   "cat": "fem",
+   "zh_hant": "後生女，返去食多兩碗飯先啦。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，返去食多兩碗飯先啦。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "后生女，返去食多两碗饭先啦。",
+   "chars": 12
+  },
+  {
+   "key": "fem.c25195006e",
+   "cat": "fem",
+   "zh_hant": "後生女，做嘢要有耐性，好似我咁。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，做嘢要有耐性，好似我咁。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，做嘢要有耐性，好似我咁。",
+   "chars": 13
+  },
+  {
+   "key": "fem.2dda3a4d82",
+   "cat": "fem",
+   "zh_hant": "你生前溫書都係咁慢㗎？怪唔得。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你生前返工都係咁慢㗎？怪唔得。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你生前温书都系咁慢㗎？怪唔得。",
+   "chars": 13
+  },
+  {
+   "key": "fem.d5678ca17e",
+   "cat": "fem",
+   "zh_hant": "你生前唸書也是這麼慢嗎？難怪。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你生前上班也是這麼慢嗎？難怪。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你生前念书也是这么慢吗？难怪。",
+   "chars": 13
+  },
+  {
+   "key": "fem.0539b5ace4",
+   "cat": "fem",
+   "zh_hant": "我搶包，快過你以前趕死線交功課。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我搶包，快過你以前返工打卡。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我抢包，快过你以前赶死线交功课。",
+   "chars": 14
+  },
+  {
+   "key": "fem.437ee44173",
+   "cat": "fem",
+   "zh_hant": "我搶包子，比你以前趕死線交作業還快。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我搶包子，比你以前上班打卡還快。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我抢包子，比你以前赶死线交作业还快。",
+   "chars": 16
+  },
+  {
+   "key": "fem.6998f1e217",
+   "cat": "fem",
+   "zh_hant": "你生前啲零用錢，夠唔夠我偷一晚？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你生前份人工，夠唔夠我偷一晚？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "你生前啲零用钱，够唔够我偷一晚？",
+   "chars": 14
+  },
+  {
+   "key": "fem.81ddce69a5",
+   "cat": "fem",
+   "zh_hant": "你生前的零用錢，夠我偷一個晚上嗎？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你生前的工資，夠我偷一個晚上嗎？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你生前的零用钱，够我偷一个晚上吗？",
+   "chars": 15
+  },
+  {
+   "key": "fem.898dd682a9",
+   "cat": "fem",
+   "zh_hant": "唔好淨係識讀書啦，做老闆！做我下線！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：唔好做打工仔啦，做老闆！做我下線！"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "唔好净系识读书啦，做老板！做我下线！",
+   "chars": 15
+  },
+  {
+   "key": "fem.5097d1a03d",
+   "cat": "fem",
+   "zh_hant": "別光會唸書了，當老闆！當我下線！",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：別當打工族了，當老闆！當我下線！"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "别光会念书了，当老板！当我下线！",
+   "chars": 13
+  },
+  {
+   "key": "fem.00dbed631e",
+   "cat": "fem",
+   "zh_hant": "你今晚又要匿埋通頂溫書？呵呵呵。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你今晚又要留低加班？呵呵呵。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你今晚又要匿埋通顶温书？呵呵呵。",
+   "chars": 14
+  },
+  {
+   "key": "fem.f6de9f20bb",
+   "cat": "fem",
+   "zh_hant": "今晚又要躲起來熬夜唸書了？呵呵呵。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：今晚又要留下來加班了？呵呵呵。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "今晚又要躲起来熬夜念书了？呵呵呵。",
+   "chars": 15
+  },
+  {
+   "key": "fem.6de7a236f3",
+   "cat": "fem",
+   "zh_hant": "你份成績表，得兩個字：過勞。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你份履歷，得兩個字：過勞。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你份成绩表，得两个字：过劳。",
+   "chars": 11
+  },
+  {
+   "key": "fem.b9fdac92b5",
+   "cat": "fem",
+   "zh_hant": "你的成績單上，只有兩個字：過勞。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：你的履歷上，只有兩個字：過勞。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "你的成绩单上，只有两个字：过劳。",
+   "chars": 13
+  },
+  {
+   "key": "fem.3ece398b51",
+   "cat": "fem",
+   "zh_hant": "後生女，我幫你破篾，唔收錢。當交租。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，我幫你破篾，唔收錢。當交租。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，我帮你破篾，唔收钱。当交租。",
+   "chars": 14
+  },
+  {
+   "key": "fem.dc72f343b2",
+   "cat": "fem",
+   "zh_hant": "後生女，你哋係新搬嚟嘅？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：後生仔，你哋係新搬嚟嘅？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "后生女，你哋系新搬嚟嘅？",
+   "chars": 10
+  },
+  {
+   "key": "fem.4f24aa174b",
+   "cat": "fem",
+   "zh_hant": "我生前讀書，都係咁：抄完一份筆記，又抄過第二份。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我生前份工，都係咁。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "我生前读书，都系咁：抄完一份笔记，又抄过第二份。",
+   "chars": 20
+  },
+  {
+   "key": "fem.1181296878",
+   "cat": "fem",
+   "zh_hant": "我生前唸書，也是這樣：抄完一份筆記，又抄另一份。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我生前的工作，也是這樣。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "我生前念书，也是这样：抄完一份笔记，又抄另一份。",
+   "chars": 20
+  },
+  {
+   "key": "fem.3c5bf04ae2",
+   "cat": "fem",
+   "zh_hant": "認得。佢係我實習公司老細，我見過佢一次……一次就夠。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：認得。我以前每朝九點都見佢。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "认得。佢系我实习公司老细，我见过佢一次……一次就够。",
+   "chars": 21
+  },
+  {
+   "key": "fem.7e036d3884",
+   "cat": "fem",
+   "zh_hant": "認得。他是我實習公司的老闆，我見過他一次……一次就夠了。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：認得。我以前每天早上九點都見到他。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "认得。他是我实习公司的老板，我见过他一次……一次就够了。",
+   "chars": 23
+  },
+  {
+   "key": "fem.c36a5138b7",
+   "cat": "fem",
+   "zh_hant": "同學！上次槐林邊一別，我日日都擔心你——擔心冇我喺度，你點打得贏。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：兄弟！上次槐林邊一別，我日日都掛住你——掛住你嘅功勞。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "同学！上次槐林边一别，我日日都担心你——担心冇我喺度，你点打得赢。",
+   "chars": 27
+  },
+  {
+   "key": "fem.8256d592ef",
+   "cat": "fem",
+   "zh_hant": "同學！上次槐林邊一別，我天天都擔心你——擔心沒有我在，你怎麼打得贏。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：兄弟！上次槐林邊一別，我天天都想著你——想著你的功勞。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "同学！上次槐林边一别，我天天都担心你——担心没有我在，你怎么打得赢。",
+   "chars": 28
+  },
+  {
+   "key": "fem.9be8de8d42",
+   "cat": "fem",
+   "zh_hant": "大小姐，你生前最遠只去過圖書館頂樓。今次當係交流團啦。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，你生前一次都冇去過旅行。今次當係出差啦。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "大小姐，你生前最远只去过图书馆顶楼。今次当系交流团啦。",
+   "chars": 24
+  },
+  {
+   "key": "fem.c0a3593cee",
+   "cat": "fem",
+   "zh_hant": "大小姐，你生前最遠只去過圖書館頂樓。這次就當交流團吧。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：少爺，你生前一次都沒去過旅行。這次就當出差吧。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "大小姐，你生前最远只去过图书馆顶楼。这次就当交流团吧。",
+   "chars": 24
+  },
+  {
+   "key": "fem.fcaac6ef1c",
+   "cat": "fem",
+   "zh_hant": "交流團我識。交流團即係去第二度寫報告。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：出差我識。出差即係喺第二度加班。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "交流团我识。交流团即系去第二度写报告。",
+   "chars": 17
+  },
+  {
+   "key": "fem.ab01e93f11",
+   "cat": "fem",
+   "zh_hant": "交流團我懂。交流團就是換個地方寫報告。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：出差我懂。出差就是換個地方加班。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "交流团我懂。交流团就是换个地方写报告。",
+   "chars": 17
+  },
+  {
+   "key": "fem.8668b0e72c",
+   "cat": "fem",
+   "zh_hant": "考第一？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：買樓？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "考第一？",
+   "chars": 3
+  },
+  {
+   "key": "fem.8ef8113e76",
+   "cat": "fem",
+   "zh_hant": "考第一名？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：買房子？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "考第一名？",
+   "chars": 4
+  },
+  {
+   "key": "fem.3d4d21b7d2",
+   "cat": "fem",
+   "zh_hant": "習慣。分組群組每次催人交嘢，我都要加句『唔好意思』。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：職業病。生前每封 email 都要加句『唔好意思打擾』。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "习惯。分组群组每次催人交嘢，我都要加句『唔好意思』。",
+   "chars": 21
+  },
+  {
+   "key": "fem.8065a10fc1",
+   "cat": "fem",
+   "zh_hant": "習慣。分組群組每次催人交作業，我都要加一句『不好意思』。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：職業病。生前每封 email 都要加一句『不好意思打擾』。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "习惯。分组群组每次催人交作业，我都要加一句『不好意思』。",
+   "chars": 23
+  },
+  {
+   "key": "fem.22c2ebd747",
+   "cat": "fem",
+   "zh_hant": "陳大福，讀書讀死，死咗幾個月，返上去採購，會返嚟。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大福，過勞，死咗幾個月，返上去採購，會返嚟。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "陈大福，读书读死，死咗几个月，返上去采购，会返嚟。",
+   "chars": 20
+  },
+  {
+   "key": "fem.6e9801ebed",
+   "cat": "fem",
+   "zh_hant": "陳大福，讀書讀死，死了幾個月，回去採購，會回來。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：陳大福，過勞，死了幾個月，回去採購，會回來。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "陈大福，读书读死，死了几个月，回去采购，会回来。",
+   "chars": 19
+  },
+  {
+   "key": "fem.678090b818",
+   "cat": "fem",
+   "zh_hant": "（望咗佢好耐，冇蓋印）讀書讀死嘅鬼最危險。一上去見到自修室，條件反射霸位溫書，跟住就唔記得返嚟。上年有三個，而家仲喺大學圖書館溫緊 final。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（望咗佢好耐，冇蓋印）過勞嘅鬼最危險。一上去見到電腦，條件反射坐低開工，跟住就唔記得返嚟。上年有三個，而家仲喺陽間 OT 緊。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "（望咗佢好耐，冇盖印）读书读死嘅鬼最危险。一上去见到自修室，条件反射霸位温书，跟住就唔记得返嚟。上年有三个，而家仲喺大学图书馆温紧 final。",
+   "chars": 57
+  },
+  {
+   "key": "fem.01e7a6784a",
+   "cat": "fem",
+   "zh_hant": "（看了她很久，沒蓋印）讀書讀死的鬼最危險。一上去看到自習室，條件反射佔位溫書，然後就忘了回來。去年有三個，現在還在大學圖書館準備期末考。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：（看了他很久，沒蓋印）過勞的鬼最危險。一上去看到電腦，條件反射坐下開工，然後就忘了回來。去年有三個，現在還在陽間加班。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "（看了她很久，没盖印）读书读死的鬼最危险。一上去看到自习室，条件反射占位温书，然后就忘了回来。去年有三个，现在还在大学图书馆准备期末考。",
+   "chars": 59
+  },
+  {
+   "key": "fem.271adeae34",
+   "cat": "fem",
+   "zh_hant": "呢個答案連陽間都冇人信。而家係手袋，仲要影到個 logo。最後一題：陽間人求鬼放過佢，通常點做？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：舊答案。而家係手袋，仲要影到個 logo。最後一題：陽間人求鬼放過佢，通常點做？"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "呢个答案连阳间都冇人信。而家系手袋，仲要影到个 logo。最后一题：阳间人求鬼放过佢，通常点做？",
+   "chars": 37
+  },
+  {
+   "key": "fem.21a870cafd",
+   "cat": "fem",
+   "zh_hant": "這個答案連陽間都沒人信了。現在是手袋，還要拍到 logo。最後一題：陽間的人求鬼放過他，通常怎麼做？",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：過時的答案。現在是手袋，還要拍到 logo。最後一題：陽間的人求鬼放過他，通常怎麼做？"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "这个答案连阳间都没人信了。现在是手袋，还要拍到 logo。最后一题：阳间的人求鬼放过他，通常怎么做？",
+   "chars": 39
+  },
+  {
+   "key": "fem.67d0c578fd",
+   "cat": "fem",
+   "zh_hant": "那碗東西沒有成分表。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：那碗東西像茶水間的杯底。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "那碗东西没有成分表。",
+   "chars": 9
+  },
+  {
+   "key": "fem.b9014b3e52",
+   "cat": "fem",
+   "zh_hant": "根據過往數據，「發展空間」等於工作量乘以二。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：我有不好的預感。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "根据过往数据，「发展空间」等于工作量乘以二。",
+   "chars": 18
+  },
+  {
+   "key": "fem.5f8d51ed20",
+   "cat": "fem",
+   "zh_hant": "紙紮店老闆的情報網，比地府還快。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：……媽連這個都知道。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "纸扎店老板的情报网，比地府还快。",
+   "chars": 14
+  },
+  {
+   "key": "fem.3a380279d3",
+   "cat": "fem",
+   "zh_hant": "又是你。上次你問老身要成分表。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：又是你。上次你說老身這碗湯像茶水間的杯底。"
+    }
+   ],
+   "flags": [
+    "female_variant"
+   ],
+   "zh_hans_draft": "又是你。上次你问老身要成分表。",
+   "chars": 13
+  },
+  {
+   "key": "fem.893533f2af",
+   "cat": "fem",
+   "zh_hant": "又係你。上次你問老身要成分表。",
+   "yue": "",
+   "speaker": "",
+   "n_refs": 1,
+   "refs": [
+    {
+     "at": "data/fem.json",
+     "ctx": "男主原句：又係你。上次你話老身碗湯似茶水間個杯底。"
+    }
+   ],
+   "flags": [
+    "female_variant",
+    "yue_only"
+   ],
+   "zh_hans_draft": "又系你。上次你问老身要成分表。",
+   "chars": 13
+  }
+ ]
+}
