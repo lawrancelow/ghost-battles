@@ -149,14 +149,18 @@ static func build(bid: String) -> bool:
 	if not is_new(bid) or lv(bid) > 0 or not unlocked(bid): return false
 	if ZD.on() and not ZD.bid_ok(bid): return false   # [zone] 資源區未佔領／加工廠嘅資源田未夠級
 	if load("res://game/rebuild/rb.gd").build_hook(bid): return true   # [rebuild]
+	if load("res://game/build/bq.gd").is_busy(bid): return false
 	if not pay(build_cost(bid)): return false
+	if load("res://game/build/bq.gd").start(bid, "build", 1, "chain", CF.is_field(bid)): return true   # [p85] 要時間
 	S().bld[bid] = 1.0
 	_gain(15.0)
 	return true
 static func upgrade(bid: String) -> bool:
 	var l = lv(bid)
 	if not is_new(bid) or l <= 0 or l >= max_lv(bid): return false
+	if load("res://game/build/bq.gd").is_busy(bid): return false
 	if not pay(up_cost(bid, l)): return false
+	if load("res://game/build/bq.gd").start(bid, "up", l + 1, "chain"): return true   # [p85] 要時間
 	S().bld[bid] = float(l + 1)
 	_gain(10.0 + 8.0 * (l + 1))
 	return true
@@ -298,6 +302,8 @@ static func old_effect(id: String, html: bool) -> String:
 static func card(bid: String) -> Dictionary:
 	var l = lv(bid); var d = def(bid)
 	var o = {"id": bid, "name": bname(bid), "flavor": T(d.get("how", "")), "desc": card_desc(bid), "lv": float(l), "house": float(house())}
+	var bqb = load("res://game/build/bq.gd").busy(bid)
+	if not bqb.is_empty(): o["bq"] = [bqb.k, bqb.to]   # [p85] 建造／升級中
 	if l <= 0:
 		var c = build_cost(bid)
 		o["unlocked"] = unlocked(bid) and zone_lock(bid) == ""; o["cost"] = cost_bb(c); o["canBuild"] = o.unlocked and can_pay(c)   # [zone]
@@ -317,12 +323,16 @@ static func card(bid: String) -> Dictionary:
 static func act(bid: String, a: String, arg) -> Variant:
 	match a:
 		"build":
-			if build(bid):
-				Snd.play("build"); _fx("banner", [(L("%s 開墾好咗！可以派鬼", "%s 開墾好了！可以派鬼") if CF.is_field(bid) else L("%s 起好咗！", "%s 建好了！")) % bname(bid)])
+			if load("res://game/build/bq.gd").is_busy(bid): pass   # [p85] 建造中（撳第二下／啱啱入隊）
+			elif build(bid):
+				if load("res://game/build/bq.gd").is_busy(bid): pass   # [p85] 入咗隊：時間到先出「建好了」
+				else: Snd.play("build"); _fx("banner", [(L("%s 開墾好咗！可以派鬼", "%s 開墾好了！可以派鬼") if CF.is_field(bid) else L("%s 起好咗！", "%s 建好了！")) % bname(bid)])
 			else: _why(zone_lock(bid) if zone_lock(bid) != "" else NEED().chain_hint(build_cost(bid)))   # [p56] 缺料講清楚
 		"up":
-			if upgrade(bid):
-				Snd.play("build"); _fx("banner", [L("%s 升到 Lv %d", "%s 升到 Lv %d") % [bname(bid), lv(bid)]])
+			if load("res://game/build/bq.gd").is_busy(bid): pass   # [p85] 升級中：唔再撳多次
+			elif upgrade(bid):
+				if load("res://game/build/bq.gd").is_busy(bid): pass   # [p85] 入咗隊
+				else: Snd.play("build"); _fx("banner", [L("%s 升到 Lv %d", "%s 升到 Lv %d") % [bname(bid), lv(bid)]])
 			elif lv(bid) > 0 and lv(bid) < max_lv(bid): _why(NEED().chain_hint(up_cost(bid, lv(bid))))   # [p56]
 		"unassign": unassign(arg)
 		"hand":   # [p72] 親手做

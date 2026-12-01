@@ -150,6 +150,10 @@ static func _draw_bld(id: String, d) -> void:
 	_p(J.str(d.flavor), 14.5, UIKit.INKTXT, "serif"); _body().add_child(UIKit.hsep())
 	_p(bb(d.desc), 14)
 	var lv = int(J.num(d.lv))
+	var BQ = load("res://game/build/bq.gd")
+	if BQ.is_busy(id) and lv == 0:   # [p85] 撳咗建造：即刻「建造中」＋進度條
+		BQ.panel_row(_body(), id, func(): _render_bld(id, true))
+		return
 	if lv == 0:
 		if not J.t(d.unlocked): _p("[color=#c2362b]尚未解鎖。[/color]")
 		else: _row(("%s費用：" % J.str(d.get("buildLbl")) if d.get("buildLbl") != null else "建造費用：") + bb(d.cost), [_btn_need(J.str(d.get("buildLbl")) if d.get("buildLbl") != null else "建造", "gold", J.t(d.canBuild), func(): _act_bld(id, "build"))])   # [village2] 資源田：「開墾」
@@ -159,7 +163,8 @@ static func _draw_bld(id: String, d) -> void:
 	if eff != "":
 		var ep = PanelContainer.new(); ep.add_theme_stylebox_override("panel", UIKit.sb(Color(0.3, 0.22, 0.1, 0.12), 3, Color(0, 0, 0, 0), 0, Vector4(10, 6, 10, 6)))
 		ep.add_child(_rich(eff, 13.5, Color("#3a2e1a"))); _body().add_child(ep)
-	if d.get("upCost") != null:
+	if BQ.is_busy(id): BQ.panel_row(_body(), id, func(): _render_bld(id, true))   # [p85] 升級中＋進度條
+	elif d.get("upCost") != null:
 		var disc = int(J.num(d.get("disc", 0)))
 		_row("升級：" + bb(d.upCost) + ("\n[font_size=12]工頭省了 %d%% 棺材板[/font_size]" % disc if disc else ""), [_btn_need("升級", "gold", J.t(d.canUp), func(): _act_bld(id, "up"))])
 	else: _p("已達最高等級。" if id == "house" else "已達上限，先升級鬼宅。")

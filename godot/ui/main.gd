@@ -1023,6 +1023,9 @@ func _act(b: Button, f: Callable, enabled := true) -> Button:
 	b.disabled = not enabled; b.pressed.connect(f); return b
 
 # --- 建築 ---
+const BQ_ = preload("res://game/build/bq.gd")   # [p85] 建造／升級要時間
+func _bq_rerender(id: String) -> void:
+	if sheet.visible: _render_building(id)
 func open_building(id: String) -> void:
 	var render = func() -> void: _render_building(id)
 	open_sheet(DB.D.BUILDINGS[id].name, func(): pass)
@@ -1036,16 +1039,22 @@ func _render_building(id: String) -> void:
 	var re = func(): G.save(); refresh(); _render_building(id)
 	if lv == 0:
 		if not G.bldUnlocked(id): _p("[color=#c2362b]尚未解鎖。[/color]")
+		elif BQ_.is_busy(id): BQ_.panel_row(sheet_body, id, _bq_rerender.bind(id))   # [p85] 建造中＋進度條
 		else: _row("建造費用：" + G.costText(b.build), [_act(UIKit.btn("建造", "gold"), func():
-			G.pay(b.build); S.bld[id] = 1; G.gainExp(15); show_banner("%s 建好了！" % b.name); G.quest_check(); re.call(), G.canPay(b.build))])
+			G.pay(b.build)
+			if BQ_.start(id, "build", 1, "old"): re.call(); return   # [p85] 要時間
+			S.bld[id] = 1; G.gainExp(15); show_banner("%s 建好了！" % b.name); G.quest_check(); re.call(), G.canPay(b.build))])
 		return
 	_p("等級 [b]Lv %d[/b]%s" % [lv, "" if id == "house" else "（上限 = 鬼宅等級 %d）" % int(S.bld.house)], 15, UIKit.INKTXT)
 	var eff = _bld_effect(id)
 	if eff != "": _p(eff, 13.5, Color("#2e5d55"))
-	if lv < G.bldMax(id):
+	if BQ_.is_busy(id): BQ_.panel_row(sheet_body, id, _bq_rerender.bind(id))   # [p85] 升級中＋進度條
+	elif lv < G.bldMax(id):
 		var c = G.upCost(id, lv); var bd = G.builderDiscount()
 		_row("升級：" + G.costText(c) + ("\n[font_size=12]工頭省了 %d%% 棺材板[/font_size]" % int(round(bd * 100)) if bd else ""), [_act(UIKit.btn("升級", "gold"), func():
-			var c2 = G.upCost(id, int(S.bld[id])); G.pay(c2); S.bld[id] = int(S.bld[id]) + 1; G.gainExp(10 + 8 * int(S.bld[id])); show_banner("%s 升到 Lv %d" % [b.name, int(S.bld[id])]); G.quest_check(); re.call(), G.canPay(c))])
+			var c2 = G.upCost(id, int(S.bld[id])); G.pay(c2)
+			if BQ_.start(id, "up", int(S.bld[id]) + 1, "old"): re.call(); return   # [p85]
+			S.bld[id] = int(S.bld[id]) + 1; G.gainExp(10 + 8 * int(S.bld[id])); show_banner("%s 升到 Lv %d" % [b.name, int(S.bld[id])]); G.quest_check(); re.call(), G.canPay(c))])
 	else: _p("已達最高等級。" if id == "house" else "已達上限，先升級鬼宅。")
 	if id == "plank" or id == "bun":
 		var src = "wood" if id == "plank" else "rice"; var can = int(floor(float(S.res[src]) / 4))

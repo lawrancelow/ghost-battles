@@ -246,7 +246,7 @@ func draw_ruin(ctx: Ctx, x: float, y: float, name: String, can: bool, seed: int,
 	if ruin_part != 2: _ruin_body(ctx, x, y, seed)   # [perf]
 	if ruin_part == 1: return
 	var rid2 = RUIN_IDS[seed] if seed >= 0 and seed < RUIN_IDS.size() else ""
-	if rid2 != "" and load("res://game/rebuild/rb.gd").fixing(rid2): return   # [rebuild3] 搭緊棚：唔好再畫「可重建」木牌（細棟例如化寶爐、招魂台會喺竹棚後面露出一塊牌）
+	if rid2 != "" and (load("res://game/rebuild/rb.gd").fixing(rid2) or load("res://game/build/bq.gd").building(rid2)): return   # [p85] 建造中同樣唔畫牌   # [rebuild3] 搭緊棚：唔好再畫「可重建」木牌（細棟例如化寶爐、招魂台會喺竹棚後面露出一塊牌）
 	if rid2 != "" and Spr.ok(rid2 + "_ruin"):   # [rebuild4] 有專屬廢墟圖：木牌擺喺廢墟腳邊（唔好遮住幅圖），冇樁
 		var sr: Rect2 = ruin_sign_rect(rid2, name, req, can)
 		_ruin_sign(ctx, x, y + sr.position.y + 50.0, name, can, t, req, sr.size.x)

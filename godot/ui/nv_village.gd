@@ -294,7 +294,7 @@ func _sync_statics() -> void:
 		elif BUILDINGS.get(id) != null:   # [ruins13] 未起：廢墟；已解鎖加「可重建」牌（撳得），未解鎖淨係廢墟（撳唔到）
 			var nm = J.str(BUILDINGS[id].name); var can = J.t(J.cl(bunl, null, [id])); var sd = BLD_SEED.find(id)
 			var rq = "" if can else str(load("res://native/game.gd").bld_req(id))
-			var RBk = load("res://game/rebuild/rb.gd"); var rbk = [RBk.left_of(id) if RBk.active() and RBk.PILES.has(id) else -1, RBk.fixing(id)]   # [rebuild2] 雜物剩幾多／搭緊棚：烘圖要重畫
+			var RBk = load("res://game/rebuild/rb.gd"); var rbk = [RBk.left_of(id) if RBk.active() and RBk.PILES.has(id) else -1, RBk.fixing(id) or load("res://game/build/bq.gd").building(str(id))]   # [p85] 建造中都唔畫「可重建」牌   # [rebuild2] 雜物剩幾多／搭緊棚：烘圖要重畫
 			if Spr.ok(str(id) + "_ruin"):   # [rebuild4] 木牌喺廢墟腳邊：另開一層、深度用牌底（唔好俾隔籬建築嘅前景雜草遮住）
 				_static("b_" + id, p[1], ["ruin", can, rq, rbk], false, func(ctx): _ruin_part(ctx, 1, p, nm, can, sd, rq))
 				if not rbk[1]:
@@ -335,6 +335,7 @@ func _sync_statics() -> void:
 		i += 1
 	load("res://game/zone/landmark.gd").statics(self)   # [landmark] 地標圖（跟建築一齊 y 排序）
 	load("res://game/rebuild/rb.gd").statics(self)   # [rebuild] 雜物堆、搭棚
+	load("res://game/build/bq.gd").statics(self)   # [p85] 建造／升級中：建築頂進度條
 	load("res://game/rebuild/junk.gd").statics(self)   # [p64] 隨機雜物（回收資源）
 	for k in statics:
 		var s = statics[k]

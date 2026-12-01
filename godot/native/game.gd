@@ -330,6 +330,7 @@ static func q_check(this_) -> void:
 	var S = _S()
 	var RBm = load("res://game/rebuild/rb.gd")
 	RBm.tick()   # [rebuild] 搭棚計時
+	load("res://game/build/bq.gd").tick()   # [p85] 建造／升級計時
 	load("res://game/rebuild/junk.gd").tick()   # [p64] 隨機雜物刷新
 	if RBm.opening_due() and not J.t(J.mc(_g("Story"), "busy", [])): RBm.queue_opening()   # [rebuild] 地府→孟婆湯→流放→荒村
 	var q = J.mc(this_, "cur", [])
@@ -1379,6 +1380,8 @@ static func n_bld(id) -> Dictionary:
 	var S = _S(); var F = _g("F"); var sid = J.str(id); var b = _g("BUILDINGS")[sid]; var lv = J.num(S.bld.get(sid)) if J.t(S.bld.get(sid)) else 0.0
 	var FL = _g("FLAVOR")
 	var o = {"id": id, "name": b.name, "flavor": FL[sid] if FL.has(sid) and J.t(FL[sid]) else "", "desc": b.desc, "lv": lv, "house": S.bld.house}
+	var bqb = load("res://game/build/bq.gd").busy(sid)
+	if not bqb.is_empty(): o["bq"] = [bqb.k, bqb.to]   # [p85] 建造／升級中（面板畫進度條）
 	if not lv:
 		o["unlocked"] = J.t(_c("bldUnlocked", [id])); o["cost"] = _c("costText", [b.build]); o["canBuild"] = _c("canPay", [b.build]); return o
 	var rx = RegEx.create_from_string("</?div[^>]*>")
@@ -1422,14 +1425,20 @@ static func _why(txt: String) -> void:   # [p56] 付唔起／做唔到：提示�
 static func n_bld_act(id, a, arg):
 	var S = _S(); var F = _g("F"); var sid = J.str(id); var act = J.str(a); var B = _g("BUILDINGS")[sid]; var UI = _ui()
 	if act == "build":
-		if load("res://game/rebuild/rb.gd").build_hook(sid): return "close"   # [rebuild] 荒村：清雜物→搭棚→開張
+		if load("res://game/build/bq.gd").is_busy(sid): return null   # [p85] 建造中：唔再撳多次
+		if load("res://game/rebuild/rb.gd").build_hook(sid): _c("save"); m(UI, "refresh"); return null   # [rebuild] 荒村：清雜物→搭棚→開張；[p85] 面板即刻轉「建造中」（唔再 close 留住舊「建造」掣）
 		if not J.t(_c("canPay", [B.build])): _why(load("res://game/onboard/need.gd").bld_why(sid, "build")); load("res://game/onboard/ghost_intro.gd").on_cost_fail(B.build); return null   # [p56] 缺料講清楚；[p84] 冥幣唔夠→窮鬼
-		_snd("build"); _c("pay", [B.build]); S.bld[sid] = 1.0; _c("gainExp", [15.0]); _fx("banner", ["%s 建好了！" % J.str(B.name)]); J.mc(_g("Quest"), "check", []); BK().on_built(sid)   # [barracks] 兵營第一次建成劇情
+		_c("pay", [B.build])
+		if load("res://game/build/bq.gd").start(sid, "build", 1, "old"): return null   # [p85] 要時間：入隊，時間到先建好
+		_snd("build"); S.bld[sid] = 1.0; _c("gainExp", [15.0]); _fx("banner", ["%s 建好了！" % J.str(B.name)]); J.mc(_g("Quest"), "check", []); BK().on_built(sid)   # [barracks] 兵營第一次建成劇情
 		load("res://ui/juice.gd").celebrate_banner(true)   # [juice] 建成：粒子＋彈＋震機
 	if act == "up":
+		if load("res://game/build/bq.gd").is_busy(sid): return null   # [p85] 升級中
 		var c = J.mc(F, "upCost", [id, S.bld[sid]])
 		if not J.t(_c("canPay", [c])) or J.num(S.bld[sid]) >= J.num(J.mc(F, "bldMax", [id])): _why(load("res://game/onboard/need.gd").bld_why(sid, "up")); load("res://game/onboard/ghost_intro.gd").on_cost_fail(c); return null   # [p56]；[p84] 窮鬼
-		_snd("build"); _c("pay", [c]); S.bld[sid] = J.num(S.bld[sid]) + 1; _c("gainExp", [10 + 8 * J.num(S.bld[sid])]); _fx("banner", ["%s 升到 Lv %s" % [J.str(B.name), J.str(S.bld[sid])]]); J.mc(_g("Quest"), "check", [])
+		_c("pay", [c])
+		if load("res://game/build/bq.gd").start(sid, "up", int(J.num(S.bld[sid])) + 1, "old"): return null   # [p85] 升級要時間
+		_snd("build"); S.bld[sid] = J.num(S.bld[sid]) + 1; _c("gainExp", [10 + 8 * J.num(S.bld[sid])]); _fx("banner", ["%s 升到 Lv %s" % [J.str(B.name), J.str(S.bld[sid])]]); J.mc(_g("Quest"), "check", [])
 		load("res://ui/juice.gd").celebrate_banner(false)   # [juice] 升級：粒子
 	if act == "craft":
 		m(UI, "close"); J.mc(_V(), "craft", [id, J.num(arg) if J.t(J.num(arg)) else 1.0]); return "close"
