@@ -8,7 +8,7 @@ extends RefCounted
 
 static var force := false
 
-static func on() -> bool: return force or not OS.has_environment("GB_TEST")
+static func on() -> bool: return force or not OS.has_environment("GB_TEST") or OS.has_environment("GB_BQ")   # GB_BQ：測試都用真時間（一條龍驗收用）
 static func S(): return J.G.get("S")
 static func T(yue: String, zh: String) -> String: return DB.N(zh if DB.lang != "yue" else yue)
 static func now_ms() -> float: return J.now()
