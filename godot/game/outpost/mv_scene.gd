@@ -2131,6 +2131,13 @@ func _open_picker(list: String, i: int) -> void:
 		row.pressed.connect(func():
 			if sim.assign(list, i, gid): _save()
 			_close_picker(); _after_assign())
+		# [p84] 老闆 11-29：所有派遣名單，每隻鬼旁邊都要有明顯「派遣」掣（撳成行效果一樣）
+		var db = UIKit.btn(MD.S("dispatch", "派遣", "派遣"), "gold", true); db.custom_minimum_size = Vector2(70, 40); db.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		db.focus_mode = Control.FOCUS_NONE; db.name = "DispatchBtn"
+		db.pressed.connect(func():
+			if sim.assign(list, i, gid): _save()
+			_close_picker(); _after_assign())
+		hb.add_child(db)
 		lst.add_child(row)
 
 func _after_assign() -> void:

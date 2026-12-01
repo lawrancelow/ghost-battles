@@ -64,6 +64,9 @@ static func _merge_market_goods() -> void:   # [market M1] 已過審新商品（
 	for gid in o.GOODS: if not _D.GOODS.has(gid): _D.GOODS[gid] = o.GOODS[gid]
 	if o.get("STATIONS") is Dictionary: for sid in o.STATIONS: if not _D.STATIONS.has(sid): _D.STATIONS[sid] = o.STATIONS[sid]
 	_live = o
+	var ics = o.get("icon_set", {})   # [p84] 已過審嘅本章商品圖示（第 4–6 章定稿；只換本章獨有商品，跨章招牌唔郁）
+	if ics is Dictionary:
+		for gid in ics: if _D.GOODS.has(gid) and _D.GOODS[gid] is Dictionary: _D.GOODS[gid]["icon"] = str(ics[gid])
 	var wl = o.get("wants_like", {}); var gci = o.get("ci", {})
 	if not (wl is Dictionary): return
 	var by_map = {}   # 客人 id → 佢出現喺邊啲章

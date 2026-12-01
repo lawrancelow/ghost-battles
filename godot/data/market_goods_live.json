@@ -1,5 +1,5 @@
 {
- "_doc": "過勞鬼市集新商品（已過審美術）：只有貨、冇攤，做現有攤嘅副貨（Lv25 解鎖）。mv_data.reload 併入 GOODS；wants_like＝想買主貨嘅客人都會買呢樣。價錢＝寄賣攤主貨價 × 街階倍率比（舊價格體系；按章重算延後）。　STATIONS＝已過審新攤（第 2 章 5 台，三段外觀：art、art_2（Lv25）、art_3（Lv100））；maps_add＝呢啲攤擺邊章邊條街。　2026-11-28 18:10 老闆選用第 3 章新攤 9 台與商品：上架 8 台（Tehlah 紙紮電動轎商品圖示未畫，未上架）；價錢照舊價格體系（同街上一階 ×5），解鎖＝價 ×30、升級起價＝價 ×9。",
+ "_doc": "過勞鬼市集新商品（已過審美術）：只有貨、冇攤，做現有攤嘅副貨（Lv25 解鎖）。mv_data.reload 併入 GOODS；wants_like＝想買主貨嘅客人都會買呢樣。價錢＝寄賣攤主貨價 × 街階倍率比（舊價格體系；按章重算延後）。　STATIONS＝已過審新攤（第 2 章 5 台，三段外觀：art、art_2（Lv25）、art_3（Lv100））；maps_add＝呢啲攤擺邊章邊條街。　2026-11-28 18:10 老闆選用第 3 章新攤 9 台與商品：上架 8 台（Tehlah 紙紮電動轎商品圖示未畫，未上架）；價錢照舊價格體系（同街上一階 ×5），解鎖＝價 ×30、升級起價＝價 ×9。　2026-12-01 [p84] 第 4–6 章已過審新攤 26 台＋商品（第 5 章用紙紮重畫版 r14）：價＝market_ops goods 已排價，解鎖＝價 ×30、升級起價＝價 ×9；icon_set＝本章獨有現有商品換定稿圖示（跨章招牌唔換）。",
  "GOODS": {
   "m_c1_huaihua": {
    "n": [
@@ -144,6 +144,214 @@
    ],
    "icon": "mvi_c3_luichar",
    "price": 90000
+  },
+  "m_c4_zhaxiangjiao": {
+   "n": [
+    "炸香蕉",
+    "炸香蕉"
+   ],
+   "icon": "mvi_c4_zhaxiangjiao",
+   "price": 2500
+  },
+  "m_c4_beixin": {
+   "n": [
+    "碼頭工人背心",
+    "碼頭工人背心"
+   ],
+   "icon": "mvi_c4_beixin",
+   "price": 12500
+  },
+  "m_c4_kebaya": {
+   "n": [
+    "可峇雅紙衫",
+    "可峇雅紙衫"
+   ],
+   "icon": "mvi_c4_kebaya",
+   "price": 62500
+  },
+  "m_c4_jingdun": {
+   "n": [
+    "香蕉莖盾",
+    "香蕉莖盾"
+   ],
+   "icon": "mvi_c4_jingdun",
+   "price": 25000
+  },
+  "m_c4_tieding": {
+   "n": [
+    "鐵釘護頸",
+    "鐵釘護頸"
+   ],
+   "icon": "mvi_c4_tieding",
+   "price": 600000
+  },
+  "m_c4_baihua": {
+   "n": [
+    "白花髮夾",
+    "白花髮夾"
+   ],
+   "icon": "mvi_c4_baihua",
+   "price": 12500
+  },
+  "m_c4_xiekou": {
+   "n": [
+    "紅鞋鞋扣",
+    "紅鞋鞋扣"
+   ],
+   "icon": "mvi_c4_xiekou",
+   "price": 62500
+  },
+  "m_c4_duckson": {
+   "n": [
+    "Duckson 紙紮風筒",
+    "Duckson 紙紮吹風機"
+   ],
+   "icon": "mvi_c4_duckson",
+   "price": 1000000
+  },
+  "m_c4_luichar": {
+   "n": [
+    "Lui Char 熱帶限定款",
+    "Lui Char 熱帶限定款"
+   ],
+   "icon": "mvi_c4_luichar",
+   "price": 4000000
+  },
+  "m_c5_baizhou": {
+   "n": [
+    "白粥鹹蛋",
+    "白粥配鹹蛋"
+   ],
+   "icon": "mvi_c5_baizhou",
+   "price": 12500
+  },
+  "m_c5_shalong": {
+   "n": [
+    "紗籠",
+    "紗籠"
+   ],
+   "icon": "mvi_c5_shalong",
+   "price": 62500
+  },
+  "m_c5_lalian": {
+   "n": [
+    "免綁裹屍布（拉鍊款）",
+    "免綁裹屍布（拉鍊款）"
+   ],
+   "icon": "mvi_c5_lalian",
+   "price": 312500
+  },
+  "m_c5_bolizui": {
+   "n": [
+    "玻璃碎罐",
+    "玻璃碎罐"
+   ],
+   "icon": "mvi_c5_bolizui",
+   "price": 125000
+  },
+  "m_c5_jingji": {
+   "n": [
+    "荊棘欄柵",
+    "荊棘欄柵"
+   ],
+   "icon": "mvi_c5_jingji",
+   "price": 625000
+  },
+  "m_c5_xiangnang": {
+   "n": [
+    "墳頭定位香囊",
+    "墳頭定位香囊"
+   ],
+   "icon": "mvi_c5_xiangnang",
+   "price": 62500
+  },
+  "m_c5_jingquan": {
+   "n": [
+    "飛頭頸圈",
+    "飛頭頸圈"
+   ],
+   "icon": "mvi_c5_jingquan",
+   "price": 312500
+  },
+  "m_c5_neckflip": {
+   "n": [
+    "Neckflip 陰間串流年卡",
+    "Neckflip 陰間串流年卡"
+   ],
+   "icon": "mvi_c5_neckflip",
+   "price": 75000000
+  },
+  "m_c6_canquan": {
+   "n": [
+    "員工飯票",
+    "員工餐券"
+   ],
+   "icon": "mvi_c6_canquan",
+   "price": 62500
+  },
+  "m_c6_biandang": {
+   "n": [
+    "加班飯盒",
+    "加班便當"
+   ],
+   "icon": "mvi_c6_biandang",
+   "price": 312500
+  },
+  "m_c6_lifu": {
+   "n": [
+    "晉升禮服",
+    "晉升禮服"
+   ],
+   "icon": "mvi_c6_lifu",
+   "price": 7500000
+  },
+  "m_c6_wenjia": {
+   "n": [
+    "文件夾盾",
+    "公文夾盾"
+   ],
+   "icon": "mvi_c6_wenjia",
+   "price": 625000
+  },
+  "m_c6_dakaqiang": {
+   "n": [
+    "簽到打卡槍",
+    "簽到打卡槍"
+   ],
+   "icon": "mvi_c6_dakaqiang",
+   "price": 3125000
+  },
+  "m_c6_diaosheng": {
+   "n": [
+    "員工證掛繩",
+    "員工證吊繩"
+   ],
+   "icon": "mvi_c6_diaosheng",
+   "price": 312500
+  },
+  "m_c6_xiongzhang": {
+   "n": [
+    "升職襟章",
+    "晉升胸章"
+   ],
+   "icon": "mvi_c6_xiongzhang",
+   "price": 1562500
+  },
+  "m_c6_luichar": {
+   "n": [
+    "Lui Char 董事會限量款",
+    "Lui Char 董事會限量款"
+   ],
+   "icon": "mvi_c6_luichar",
+   "price": 100000000
+  },
+  "m_c6_tehlah": {
+   "n": [
+    "Tehlah 集團專車",
+    "Tehlah 集團專車"
+   ],
+   "icon": "mvi_c6_tehlah",
+   "price": 375000000
   }
  },
  "wants_like": {
@@ -164,7 +372,33 @@
   "m_c3_taomu": "m_jiuban",
   "m_c3_tongling": "m_xunren",
   "m_c3_huangfu": "m_xunren",
-  "m_c3_luichar": "m_huajiao"
+  "m_c3_luichar": "m_huajiao",
+  "m_c4_zhaxiangjiao": "m_jiaoye",
+  "m_c4_beixin": "m_jiushengquan",
+  "m_c4_kebaya": "m_jiaoye",
+  "m_c4_jingdun": "m_jiushengquan",
+  "m_c4_tieding": "m_jiushengquan",
+  "m_c4_baihua": "m_jiaoye",
+  "m_c4_xiekou": "m_jiaoye",
+  "m_c4_duckson": "m_ningmengcha",
+  "m_c4_luichar": "m_ningmengcha",
+  "m_c5_baizhou": "m_waimai",
+  "m_c5_shalong": "m_waimai",
+  "m_c5_lalian": "m_mingbiao",
+  "m_c5_bolizui": "m_mingbiao",
+  "m_c5_jingji": "m_mingbiao",
+  "m_c5_xiangnang": "m_mingbiao",
+  "m_c5_jingquan": "m_mingbiao",
+  "m_c5_neckflip": "m_ifon",
+  "m_c6_canquan": "m_mengpotang",
+  "m_c6_biandang": "m_mengpotang",
+  "m_c6_lifu": "m_xizhuang",
+  "m_c6_wenjia": "m_zhiku",
+  "m_c6_dakaqiang": "m_zhiku",
+  "m_c6_diaosheng": "m_jiabandeng",
+  "m_c6_xiongzhang": "m_jiabandeng",
+  "m_c6_luichar": "m_tangyi",
+  "m_c6_tehlah": "m_tangyi"
  },
  "ci": {
   "m_c1_huaihua": 0,
@@ -184,7 +418,33 @@
   "m_c3_taomu": 2,
   "m_c3_tongling": 2,
   "m_c3_huangfu": 2,
-  "m_c3_luichar": 2
+  "m_c3_luichar": 2,
+  "m_c4_zhaxiangjiao": 3,
+  "m_c4_beixin": 3,
+  "m_c4_kebaya": 3,
+  "m_c4_jingdun": 3,
+  "m_c4_tieding": 3,
+  "m_c4_baihua": 3,
+  "m_c4_xiekou": 3,
+  "m_c4_duckson": 3,
+  "m_c4_luichar": 3,
+  "m_c5_baizhou": 4,
+  "m_c5_shalong": 4,
+  "m_c5_lalian": 4,
+  "m_c5_bolizui": 4,
+  "m_c5_jingji": 4,
+  "m_c5_xiangnang": 4,
+  "m_c5_jingquan": 4,
+  "m_c5_neckflip": 4,
+  "m_c6_canquan": 5,
+  "m_c6_biandang": 5,
+  "m_c6_lifu": 5,
+  "m_c6_wenjia": 5,
+  "m_c6_dakaqiang": 5,
+  "m_c6_diaosheng": 5,
+  "m_c6_xiongzhang": 5,
+  "m_c6_luichar": 5,
+  "m_c6_tehlah": 5
  },
  "STATIONS": {
   "st_c2_banlan": {
@@ -745,6 +1005,1124 @@
     ],
     "c": "#e0a040"
    }
+  },
+  "st_c4_zhaxiangjiao": {
+   "n": [
+    "炸香蕉檔",
+    "炸香蕉攤"
+   ],
+   "art": "mvs_c4_zhaxiangjiao",
+   "good": "m_c4_zhaxiangjiao",
+   "how": [
+    "炸到咔咔聲，香到樹上嗰位都探個頭落嚟。",
+    "炸得咔咔響，香到樹上那位都探頭下來。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 75000,
+   "up_cost0": 22500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c4_beixin": {
+   "n": [
+    "碼頭工人背心檔",
+    "碼頭工人背心攤"
+   ],
+   "art": "mvs_c4_beixin",
+   "good": "m_c4_beixin",
+   "how": [
+    "碼頭搬貨搬到天光，件背心濕咗又乾，乾咗又濕。",
+    "碼頭搬貨搬到天亮，背心濕了又乾，乾了又濕。"
+   ],
+   "base_time": 3,
+   "base_out": 1,
+   "unlock_cost": 375000,
+   "up_cost0": 112500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c4_kebaya": {
+   "n": [
+    "可峇雅紙衫檔",
+    "可峇雅紙衫攤"
+   ],
+   "art": "mvs_c4_kebaya",
+   "good": "m_c4_kebaya",
+   "how": [
+    "娘惹手繡花樣，著住好似去飲喜酒——唔好揀白色。",
+    "娘惹手繡花樣，穿上像去喝喜酒——別挑白色。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 1875000,
+   "up_cost0": 562500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c4_jingdun": {
+   "n": [
+    "香蕉莖盾檔",
+    "香蕉莖盾攤"
+   ],
+   "art": "mvs_c4_jingdun",
+   "good": "m_c4_jingdun",
+   "how": [
+    "香蕉莖夠韌，擋得住指甲，擋唔住樹上嗰陣笑聲。",
+    "香蕉莖夠韌，擋得住指甲，擋不住樹上那陣笑聲。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 750000,
+   "up_cost0": 225000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c4_tieding": {
+   "n": [
+    "鐵釘護頸檔",
+    "鐵釘護頸攤"
+   ],
+   "art": "mvs_c4_tieding",
+   "good": "m_c4_tieding",
+   "how": [
+    "傳說一口釘釘入佢後頸，佢就變返做人。我哋做成護頸——自己戴，安心啲。",
+    "傳說一根釘子釘進她的後頸，她就變回人。我們做成護頸——自己戴，安心點。"
+   ],
+   "base_time": 6,
+   "base_out": 1,
+   "unlock_cost": 18000000,
+   "up_cost0": 5400000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c4_baihua": {
+   "n": [
+    "白花髮夾檔",
+    "白花髮夾攤"
+   ],
+   "art": "mvs_c4_baihua",
+   "good": "m_c4_baihua",
+   "how": [
+    "雞蛋花香飄過嚟，唔一定係佢——可能係你個髮夾。",
+    "雞蛋花香飄過來，不一定是她——可能是你的髮夾。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 375000,
+   "up_cost0": 112500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c4_xiekou": {
+   "n": [
+    "紅鞋鞋扣檔",
+    "紅鞋鞋扣攤"
+   ],
+   "art": "mvs_c4_xiekou",
+   "good": "m_c4_xiekou",
+   "how": [
+    "扣好紅鞋扣，行夜路唔怕甩鞋——甩咗都冇人敢執。",
+    "扣好紅鞋扣，走夜路不怕掉鞋——掉了也沒人敢撿。"
+   ],
+   "base_time": 5,
+   "base_out": 1,
+   "unlock_cost": 1875000,
+   "up_cost0": 562500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c4_duckson": {
+   "n": [
+    "Duckson 紙紮風筒檔",
+    "Duckson 紙紮吹風機攤"
+   ],
+   "art": "mvs_c4_duckson",
+   "good": "m_c4_duckson",
+   "how": [
+    "長頭髮洗完唔使再掛上樹晾，一吹就乾。",
+    "長髮洗完不用再掛上樹晾，一吹就乾。"
+   ],
+   "base_time": 5,
+   "base_out": 1,
+   "unlock_cost": 30000000,
+   "up_cost0": 9000000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c4_luichar": {
+   "n": [
+    "Lui Char 熱帶限定款檔",
+    "Lui Char 熱帶限定款攤"
+   ],
+   "art": "mvs_c4_luichar",
+   "good": "m_c4_luichar",
+   "how": [
+    "蕉葉綠，碼頭限定，排隊排到落水。",
+    "蕉葉綠，碼頭限定，排隊排到水裡去。"
+   ],
+   "base_time": 6,
+   "base_out": 1,
+   "unlock_cost": 120000000,
+   "up_cost0": 36000000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c5_baizhou": {
+   "n": [
+    "白粥鹹蛋檔",
+    "白粥配鹹蛋攤"
+   ],
+   "art": "mvs_c5_baizhou",
+   "good": "m_c5_baizhou",
+   "how": [
+    "清清淡淡，食完好好上路。鹹蛋幫你剝埋——你成身包住，唔方便。",
+    "清清淡淡，吃完好好上路。鹹蛋幫你剝好——你全身裹著，不方便。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 375000,
+   "up_cost0": 112500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c5_shalong": {
+   "n": [
+    "紗籠檔",
+    "紗籠攤"
+   ],
+   "art": "mvs_c5_shalong",
+   "good": "m_c5_shalong",
+   "how": [
+    "一條布，男女老幼都著得，著住瞓都得。",
+    "一塊布，男女老少都能穿，穿著睡覺也行。"
+   ],
+   "base_time": 3,
+   "base_out": 1,
+   "unlock_cost": 1875000,
+   "up_cost0": 562500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c5_lalian": {
+   "n": [
+    "免綁裹屍布檔",
+    "免綁裹屍布攤"
+   ],
+   "art": "mvs_c5_lalian",
+   "good": "m_c5_lalian",
+   "how": [
+    "唔使再搵人幫你解繩，自己一拉就得——Pocong 排晒隊。",
+    "不用再找人幫你解繩，自己一拉就行——Pocong 都在排隊。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 9375000,
+   "up_cost0": 2812500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c5_bolizui": {
+   "n": [
+    "玻璃碎罐檔",
+    "玻璃碎罐攤"
+   ],
+   "art": "mvs_c5_bolizui",
+   "good": "m_c5_bolizui",
+   "how": [
+    "擺喺窗口閃吓閃吓，飛頭見到都要兜路。",
+    "擺在窗口閃閃發光，飛頭看見都要繞路。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 3750000,
+   "up_cost0": 1125000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c5_jingji": {
+   "n": [
+    "荊棘欄柵檔",
+    "荊棘欄柵攤"
+   ],
+   "art": "mvs_c5_jingji",
+   "good": "m_c5_jingji",
+   "how": [
+    "鄉下人喺屋邊種有刺嘅植物，等飛頭唔敢低飛——我哋做成欄柵，砌埋就用得。",
+    "鄉下人在屋邊種帶刺的植物，讓飛頭不敢低飛——我們做成欄柵，拼好就能用。"
+   ],
+   "base_time": 5,
+   "base_out": 1,
+   "unlock_cost": 18750000,
+   "up_cost0": 5625000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c5_xiangnang": {
+   "n": [
+    "墳頭定位香囊檔",
+    "墳頭定位香囊攤"
+   ],
+   "art": "mvs_c5_xiangnang",
+   "good": "m_c5_xiangnang",
+   "how": [
+    "跳到半路唔記得返邊個墳？索一索就搵到路。",
+    "跳到半路忘了回哪個墳？聞一聞就找到路。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 1875000,
+   "up_cost0": 562500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c5_jingquan": {
+   "n": [
+    "飛頭頸圈檔",
+    "飛頭頸圈攤"
+   ],
+   "art": "mvs_c5_jingquan",
+   "good": "m_c5_jingquan",
+   "how": [
+    "個頭飛出去之前戴好，返嚟對位一秒搞掂。",
+    "頭飛出去之前戴好，回來對位一秒搞定。"
+   ],
+   "base_time": 5,
+   "base_out": 1,
+   "unlock_cost": 9375000,
+   "up_cost0": 2812500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c5_neckflip": {
+   "n": [
+    "Neckflip 年卡檔",
+    "Neckflip 年卡攤"
+   ],
+   "art": "mvs_c5_neckflip",
+   "good": "m_c5_neckflip",
+   "how": [
+    "追劇唔使飛出去，喺棺材入面睇到天光。",
+    "追劇不用飛出去，在棺材裡看到天亮。"
+   ],
+   "base_time": 7,
+   "base_out": 1,
+   "unlock_cost": 2250000000,
+   "up_cost0": 675000000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_canquan": {
+   "n": [
+    "員工飯票檔",
+    "員工餐券攤"
+   ],
+   "art": "mvs_c6_canquan",
+   "good": "m_c6_canquan",
+   "how": [
+    "一張飯票食一餐，過咗十二點就作廢——同你啲假期一樣。",
+    "一張餐券吃一頓，過了十二點就作廢——跟你的假期一樣。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 1875000,
+   "up_cost0": 562500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_biandang": {
+   "n": [
+    "加班飯盒檔",
+    "加班便當攤"
+   ],
+   "art": "mvs_c6_biandang",
+   "good": "m_c6_biandang",
+   "how": [
+    "八點派、九點凍、十點食，十一點仲喺度做。",
+    "八點發、九點涼、十點吃，十一點還在做。"
+   ],
+   "base_time": 5,
+   "base_out": 1,
+   "unlock_cost": 9375000,
+   "up_cost0": 2812500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_lifu": {
+   "n": [
+    "晉升禮服檔",
+    "晉升禮服攤"
+   ],
+   "art": "mvs_c6_lifu",
+   "good": "m_c6_lifu",
+   "how": [
+    "升職典禮著一次就收埋——因為下一次唔知幾時。",
+    "升職典禮穿一次就收起來——因為下一次不知道是什麼時候。"
+   ],
+   "base_time": 5,
+   "base_out": 1,
+   "unlock_cost": 225000000,
+   "up_cost0": 67500000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_wenjia": {
+   "n": [
+    "文件夾盾檔",
+    "公文夾盾攤"
+   ],
+   "art": "mvs_c6_wenjia",
+   "good": "m_c6_wenjia",
+   "how": [
+    "擋得住老細掟埋嚟嘅文件，擋唔住佢跟住打嚟嘅電話。",
+    "擋得住老闆丟過來的文件，擋不住他接著打來的電話。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 18750000,
+   "up_cost0": 5625000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_dakaqiang": {
+   "n": [
+    "簽到打卡槍檔",
+    "簽到打卡槍攤"
+   ],
+   "art": "mvs_c6_dakaqiang",
+   "good": "m_c6_dakaqiang",
+   "how": [
+    "一槍一個印，遲到一分鐘都抹唔甩。",
+    "一槍一個印，遲到一分鐘都抹不掉。"
+   ],
+   "base_time": 5,
+   "base_out": 1,
+   "unlock_cost": 93750000,
+   "up_cost0": 28125000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_diaosheng": {
+   "n": [
+    "員工證掛繩檔",
+    "員工證吊繩攤"
+   ],
+   "art": "mvs_c6_diaosheng",
+   "good": "m_c6_diaosheng",
+   "how": [
+    "條繩掛喺頸度，放咗工都除唔低。",
+    "繩子掛在脖子上，下了班也摘不下來。"
+   ],
+   "base_time": 4,
+   "base_out": 1,
+   "unlock_cost": 9375000,
+   "up_cost0": 2812500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_xiongzhang": {
+   "n": [
+    "升職襟章檔",
+    "晉升胸章攤"
+   ],
+   "art": "mvs_c6_xiongzhang",
+   "good": "m_c6_xiongzhang",
+   "how": [
+    "金光閃閃，襟咗上心口，人工都冇加。",
+    "金光閃閃，別在胸前，工資也沒加。"
+   ],
+   "base_time": 5,
+   "base_out": 1,
+   "unlock_cost": 46875000,
+   "up_cost0": 14062500,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_luichar": {
+   "n": [
+    "Lui Char 董事會限量款檔",
+    "Lui Char 董事會限量款攤"
+   ],
+   "art": "mvs_c6_luichar",
+   "good": "m_c6_luichar",
+   "how": [
+    "董事局每人一個，你嗰個入面淨係得會議紀錄。",
+    "董事會每人一個，你那個裡面只有會議紀錄。"
+   ],
+   "base_time": 6,
+   "base_out": 1,
+   "unlock_cost": 3000000000,
+   "up_cost0": 900000000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
+  },
+  "st_c6_tehlah": {
+   "n": [
+    "Tehlah 集團專車檔",
+    "Tehlah 集團專車攤"
+   ],
+   "art": "mvs_c6_tehlah",
+   "good": "m_c6_tehlah",
+   "how": [
+    "自動駕駛，自動返公司，自動 OT。",
+    "自動駕駛，自動回公司，自動加班。"
+   ],
+   "base_time": 7,
+   "base_out": 1,
+   "unlock_cost": 11250000000,
+   "up_cost0": 3375000000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
   }
  },
  "maps_add": {
@@ -782,10 +2160,90 @@
    "lux": [
     "st_c3_luichar"
    ]
+  },
+  "3": {
+   "food": [
+    "st_c4_zhaxiangjiao"
+   ],
+   "cloth": [
+    "st_c4_beixin",
+    "st_c4_kebaya"
+   ],
+   "weapon": [
+    "st_c4_jingdun",
+    "st_c4_tieding"
+   ],
+   "acc": [
+    "st_c4_baihua",
+    "st_c4_xiekou"
+   ],
+   "lux": [
+    "st_c4_duckson",
+    "st_c4_luichar"
+   ]
+  },
+  "4": {
+   "food": [
+    "st_c5_baizhou"
+   ],
+   "cloth": [
+    "st_c5_shalong",
+    "st_c5_lalian"
+   ],
+   "weapon": [
+    "st_c5_bolizui",
+    "st_c5_jingji"
+   ],
+   "acc": [
+    "st_c5_xiangnang",
+    "st_c5_jingquan"
+   ],
+   "lux": [
+    "st_c5_neckflip"
+   ]
+  },
+  "5": {
+   "food": [
+    "st_c6_canquan",
+    "st_c6_biandang"
+   ],
+   "cloth": [
+    "st_c6_lifu"
+   ],
+   "weapon": [
+    "st_c6_wenjia",
+    "st_c6_dakaqiang"
+   ],
+   "acc": [
+    "st_c6_diaosheng",
+    "st_c6_xiongzhang"
+   ],
+   "lux": [
+    "st_c6_luichar",
+    "st_c6_tehlah"
+   ]
   }
  },
  "art_stages": [
   25,
   100
- ]
+ ],
+ "icon_set": {
+  "m_jiaoye": "mvi_c4_jiaoye",
+  "m_xianyu": "mvi_c4_xianyu",
+  "m_ningmengcha": "mvi_c4_ningmeng",
+  "m_jiushengquan": "mvi_c4_jiushengquan",
+  "m_waimai": "mvi_c5_waimai",
+  "m_shougongcu": "mvi_c5_shougongcu",
+  "m_baogu": "mvi_c5_baogu",
+  "m_mingbiao": "mvi_c5_mingbiao",
+  "m_ifon": "mvi_c5_ifon",
+  "m_xifei": "mvi_c5_xifei",
+  "m_paoche": "mvi_c5_paoche",
+  "m_mengpotang": "mvi_c6_mengpotang",
+  "m_zhiku": "mvi_c6_zhiku",
+  "m_xizhuang": "mvi_c6_xizhuang",
+  "m_jiabandeng": "mvi_c6_jiabandeng",
+  "m_tangyi": "mvi_c6_tangyi"
+ }
 }

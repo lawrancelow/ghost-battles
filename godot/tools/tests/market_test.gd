@@ -403,9 +403,24 @@ func _ops(t, sim, sc, c: int, food: Array, cloth: Array) -> void:
 		for lvx in [1.0, 25.0, 100.0]: if not Spr.ok(MD.stall_art(sid, lvx)) or Spr.get_tex(MD.stall_art(sid, lvx)) == null: c3bad.append([sid, lvx])
 	_chk("第 3 章新攤 8 台上架、三段外觀＋商品圖示齊（2026-11-28 老闆選用）", c3bad.is_empty(), c3bad)
 	_chk("第 3 章街道：食 2／衣 1／兵器 2／飾品 2／奢侈品 1；Tehlah 電動轎未有圖示唔上架", MK.street_of(2, "st_c3_zong") == "food" and MK.street_of(2, "st_c3_bangtui") == "cloth" and MK.street_of(2, "st_c3_taomu") == "weapon" and MK.street_of(2, "st_c3_huangfu") == "acc" and MK.street_of(2, "st_c3_luichar") == "lux" and not c3.has("st_c3_tehlah"))
-	var late_bad = []
-	for cx in [3, 4, 5]: for x in MK.stall_list(cx): if str(x).begins_with("st_c"): late_bad.append(x)
-	_chk("第 4–6 章冇新攤（未過審唔開放）", late_bad.is_empty(), late_bad)
+	# [p84] 第 4–6 章已過審新攤上架（r7／r8／r14 紙紮版）：每台三段外觀＋商品圖示、喺啱嘅街、有該章客人會買
+	var live = MD._live; var late_bad = []
+	for cx in [3, 4, 5]:
+		var Lx = MK.stall_list(cx); var add = live.get("maps_add", {}).get(str(cx), {})
+		for street in add:
+			for sid in add[street]:
+				if not Lx.has(sid) and not MKO.sub_only(cx).has(sid): late_bad.append([cx, sid, "冇上架"])
+				if MK.street_of(cx, sid) != str(street): late_bad.append([cx, sid, "街"])
+				var gdx = MD.good_def(str(MD.st_def(sid).get("good", "")))
+				if gdx.is_empty() or not Spr.ok(str(gdx.get("icon", ""))) or Spr.get_tex(str(gdx.icon)) == null: late_bad.append([cx, sid, "icon"])
+				for lvx in [1.0, 25.0, 100.0]: if not Spr.ok(MD.stall_art(sid, lvx)) or Spr.get_tex(MD.stall_art(sid, lvx)) == null: late_bad.append([cx, sid, lvx])
+				var wn2 = 0
+				for cd8 in MD.D().CUSTOMERS: if cd8.wants.has(str(MD.st_def(sid).good)): wn2 += 1
+				if wn2 == 0: late_bad.append([cx, sid, "冇客"])
+	_chk("第 4–6 章新攤 26 台上架：三段外觀＋商品圖示齊、街啱、有客人買", late_bad.is_empty() and live.get("maps_add", {}).has("5"), late_bad)
+	var ic_bad = []
+	for gid in live.get("icon_set", {}): if str(MD.good_def(gid).get("icon", "")) != str(live.icon_set[gid]) or not Spr.ok(str(live.icon_set[gid])): ic_bad.append(gid)
+	_chk("第 4–6 章本章獨有商品換定稿圖示（16 樣；招牌唔換）", ic_bad.is_empty() and live.get("icon_set", {}).size() == 16 and not live.icon_set.has("m_shoubao"), ic_bad)
 	if c == 0:
 		sim.sst("st_shoubao").lv = 25.0; MKO.st().sub.erase("st_shoubao")
 		_chk("嘆氣蒸籠 Lv25 預設副貨＝槐花粥；紙紮兵器可揀槐木棍／蒸籠盾", MKO.sub_of("st_shoubao") == "m_c1_huaihua" and MKO.default_sub(0, "st_bingqi") == "m_c1_gun", MKO.sub_of("st_shoubao"))
