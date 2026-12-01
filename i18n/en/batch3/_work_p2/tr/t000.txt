@@ -1,0 +1,150 @@
+0	One more thing. Bryan, you always say the last shot of your life was a slam dunk.
+1	I had IT pull the footage from the company basketball game. That ball bounced out.
+2	Young Master, that's the first time he hasn't said anything.
+3	After Qingming, the tomb-sweeping festival, a leather-bound notebook is left on the stone bench at the village gate.
+4	Young Master, it's Bryan's gratitude journal. The first hundred and three pages are all torn out.
+5	How many pages are left?
+6	One.
+7	Ding! Customer satisfaction: 4.9, dear. The missing 0.1 stars have already been deducted from the Village Chief's salary~
+8	...The ghosts want trendy stuff.
+9	Young Master, everything down here is burned for us by people up there. Whatever the living burn, that's what we get.
+10	So the living world sets the trends.
+11	So why not go up and do some research? We can pick up supplies while we're there.
+12	Supplies? Why would the living burn anything for a village they've never heard of?
+13	We scare them. Scare them until they beg for mercy, and they'll go to a spirit medium or call a Taoist priest. Then we can name our terms.
+14	Hee hee, boss, you mean... we rob them?
+15	Not rob. Negotiate.
+16	Ding! The System detects that you want to expand your supply chain into the living world, dear! That's so aligned with our values~ However, cross-realm trade requires a permit. Please apply in person at the Yin-Yang Customs Office.
+17	Didn't you just say it was aligned with your values?
+18	The values are aligned, dear. The paperwork isn't~
+19	Young Master, you never once took a trip while you were alive. Think of this as a business trip.
+20	Business trips I understand. A business trip is overtime somewhere else.
+21	At the end of the Ghost Street Night Market stands a new archway. The shop has one glass display case. The case holds one handbag.
+22	Everyone! Ghostique is a high-end venture I masterminded personally. On my very first day, I said it: we are going upmarket.
+23	On your very first day, you told me to recruit five Wandering Souls.
+24	Recruiting Wandering Souls was the first step upmarket. It's called vision.
+25	Dear colleagues~ Before you open: business license, fire certificate, and proof of provenance for luxury goods, in triplicate.
+26	The proof of provenance must be signed by the person who burned the goods.
+27	Ms. Seen, the receipt is real. The living person had the paper-offerings shop owner write it up specially.
+28	(flipping through the handbook) ...Page one thousand two hundred: a genuine receipt. Rare. Approved.
+29	(standing at the display case) ...There's only one?
+30	Ding! That's called limited edition, dear. Limited means valuable, valuable means lines, and lines mean KPIs~
+31	Ten minutes later, the line outside Ghostique stretches three streets. Not a single ghost knows what they're lining up for.
+32	Young Master, the three-tier lunch box Madam burned for you... could it go in the case next to it?
+33	Put it in the best spot.
+34	Ghostique's seventh night. The line now reaches into the Banana Plantation.
+35	Oh my... I'm lining up on the ceiling, so nobody shoves me. But my back...
+36	Boss, does it come in other colors? My ex-boyfriend gave me one exactly like this. He called it a "tribute edition."
+37	Hee hee hee... I don't want the bag. I want the dust bag. It's white. It goes with my dress.
+38	I'm lining up too! What's it for?
+39	Your Majesty, this is the line for a handbag.
+40	...Are there buns in the handbag?
+41	I've been in line three nights. I'm not buying. I just want a photo to prove I lined up.
+42	Ding! Ghostique foot traffic has broken the record! We recommend tripling the price immediately, dear~
+43	No.
+44	...We recommend doubling the price, dear~
+45	Also no.
+46	Village Chief, do you know why I'm willing to wait? I once waited a whole night in a delivery room, for a man who said he "couldn't get away from the office." This time, I chose what I'm waiting for.
+47	(hugging a big box, flicking his hair) Ladies! No need to line up! Bryan's treat!
+48	A Lui Chair, latest model. Exclusive Bargain Bin Village distributor. Pure prestige.
+49	(one glance) Lui Chair. There's an extra i.
+50	The i stands for innovation.
+51	Young Master, his bag has four legs.
+52	A handbag you can sit on! Functional luxury! Tired of waiting in line? Take a seat!
+53	(flipping the bag over) Hee hee, there's a little note on the bottom: "Bryan recommends. 30 Hell Money per catty."
+54	You're using your sticky rice price tag on handbags now?
+55	Hee hee hee... You're giving me a stool?
+56	It's not a stool! It's a Lui Chair! It's... an homage!
+57	Oh my... young man, give that stool to me. I'll sit on it upside down. No bending over.
+58	Bryan, why don't you just go up to the living world and buy the real thing?
+59	Bro, I've applied for the permit three times. Officer Stamp says my proof of employment... was signed by me.
+60	(clutching the box, he bows his head and writes two lines in the leather notebook) I don't keep score. Really.
+61	Paper Fai
+62	As the smoke clears, a tiny paper packet drops out of the furnace.
+63	(opening it) Forty-six Hell Money... Three months of backlog came to several hundred, and a whole week gets me forty-six?
+64	It's inflation up there, dear. Even Hell Money has to wait its turn at the printer~
+65	Clack, clack, clack—the rattle of an abacus. With a BANG, a huge cloud of paper ash bursts out beside the furnace.
+66	(doubled over, coughing) Hack, hack—pardon me, pardon me, came in a little hot... Whoa, handsome! Grand opening? Kung hei fat choy—prosperity to you! Got anything to sell?
+67	Are you human, or a ghost?
+68	I'm a businessman—wherever there's money, there I am. Fai Kee Paper Offerings, up in the living world. They call me Paper Fai. Fair prices for kids and grannies alike!
+69	(grabs Paige and flips her over) Huh? Where'd this one come from? Head glued on crooked, skirt coming apart, eyes painted two different sizes—who's got the nerve to sell craftsmanship like this?
+70	(dangling in midair) Madam said... she bought me at Fai Kee.
+71	...There are lots of Fai Kees. Knockoffs are everywhere these days.
+72	There's a price tag on the bottom of my foot.
+73	The tag reads: "FAI KEE PAPER OFFERINGS · LIMITED EDITION 1/1 · $3,800 · NO REFUNDS."
+74	(sets her down and brushes off her dress) ...Handmade. It's got soul. A little crooked? That's character.
+75	Madam said Mrs. Chan next door bought one too. Exactly the same.
+76	(eyes on the sky) ...1/1 means one per customer.
+77	Speaking of which—your mom still owes me for a pair of red shoes. Two hundred.
+78	I'm dead, though.
+79	Dead people pay too. I collect in both worlds.
+80	Tell you what—seeing as you're down on your luck, here's a deal. I've opened a buying counter down here: wood, rice, coffin boards. One Hell Money apiece, cash on the spot!
+81	And once you burn them back up, how much do you sell them for?
+82	Ten. It's called recycling. I'm saving the planet.
+83	Ding! Fai Kee is a System-certified merchant with a five-star rating, dear~
+84	How much did he pay you?
+85	Sorry, dear, I didn't quite understand the question~ Would you like to rate this chat?
+86	(very quietly) Young Master... am I not worth thirty-eight hundred?
+87	You're worth a lot more than that.
+88	(flicks the abacus twice) Buying price: one Hell Money apiece.
+89	(silently picks up an axe)
+90	No haggling! You haggle, the deal's off! (shoves a business card at him and leaps into the furnace—)
+91	The fire goes out with a pfft.
+92	(still standing in the furnace, two seconds later) ...Which way's out of the village?
+93	The card reads: "FAI KEE BUYING COUNTER · HELL MONEY PAID ON THE SPOT · NO HAGGLING." (Tap "All" in the top bar to sell materials to Paper Fai.)
+94	(opening it, already doing the math) Forty-six Hell Money. Three months of backlog came to several hundred. Averaged per week, that's... this one's below average.
+95	(doubled over, coughing) Hack, hack—pardon me, pardon me, came in a little hot... Whoa, gorgeous! Grand opening? Kung hei fat choy—prosperity to you! Got anything to sell?
+96	Are you human, or a ghost? Logically, the living shouldn't be down here.
+97	I'm dead. Legally, any debts are—
+98	Laws are for the living. I collect in both worlds.
+99	Buy at one, sell at ten. That's a ninety percent margin.
+100	Not ninety percent—ten times! ...(flicks the abacus) Huh.
+101	(very quietly) Miss... am I not worth thirty-eight hundred?
+102	(straightens Paige's head) You're a one-of-one.
+103	(silently picks up her ruler)
+104	Chan Tai Fook. Male, thirty-three. Cause of death: overwork. Kuala Lumpur's three thousand two hundred and eighty-fourth this quarter.
+105	And you've already had yours, dear! So nothing can stop you now~ First task: clear the five junk piles outside the haunted house. Complete it for good reviews!
+106	Haunted house?
+107	Your office-slash-dorm, dear! The glowing piles are junk. Tap each one three times, clear them all, and you can start repairs~
+108	I live at work?
+109	Zero commute! It's an industry-leading perk, dear~
+110	Get enough and you level up! And once you level up, you can... repair more houses!
+111	You should learn from them too, dear. Your attitude toward life could use a change~
+112	...I feel like I've heard that line somewhere before.
+113	Ding! The System has no record of that, dear.
+114	You again. Last time you said my soup tasted like the dregs of a pantry mug.
+115	Before I died, I'd already signed an outsourcing deal with the Underworld Group: they issue the death certificates, I issue the overtime slips. That System of yours? I wrote it at two in the morning. Now that I'm down here too, I'm officially your KPI Transformation Consultant.
+116	So all that "it's a privilege," "dear," "until your dying breath," "change your attitude toward life"—
+117	Ah Fook! Nine sharp tomorrow morning, you'd better—
+118	Not this time. No "copy that."
+119	After the Epilogue · Page 3,001
+120	Day two of the holiday. A new notice board has gone up at the Rockbottom Village gate.
+121	Dear colleagues~ The handbook has three thousand pages. I've searched it for a thousand years and never found a single page about "clocking out."
+122	So I added a page myself. Page three thousand and one has just one rule: "Every ghost gets to clock out."
+123	In triplicate?
+124	One copy goes up here, one is for you, and one... (looks at Paige) we won't burn just yet.
+125	Thank you, Ms. Seen!
+126	(drifting over) I've been championing this rule all along. We're one big family, and family members clock out, of course.
+127	Young Master, he's at it again.
+128	Let him. This time, what he's stealing credit for is a good thing.
+129	...Ah Fook, I'm clocking out early tonight too.
+130	Just outside the village gate, a man stands holding a basketball. He stands there a long time, too afraid to come in.
+131	Bro... Bargain Bin Village closed down. My promotion, after re-evaluation... is gone.
+132	Is your village still hiring? I... I can write reports.
+133	We're hiring. But nobody writes reports here.
+134	If you want in, you do the work with your own hands.
+135	...(stares at the ball in his hands for a long time) Copy that.
+136	You don't have to say "copy that." "Okay" is fine.
+137	Boss! I'm not looking for a master anymore.
+138	Because now I have a boss. A boss comes back. A master doesn't.
+139	Beside the Joss Furnace, the sick note Mom burned down is pinned under a lunch box by Paige, so the wind can't blow it away.
+140	Ding. 【Netherworld Feel-Good System】 friendly reminder: you're off the clock for today. See you tomorrow, dear.
+141	2:47 a.m. He wakes up slumped over the long table in the meeting room, his phone screen still lit.
+142	...Fell asleep? 2:47. Fine, it's not light out yet. Still time to fix it.
+143	On his phone, after his "ok," Boss Wong has sent one more message: "ok? Where's the period?"
+144	No period after "ok"... Boss Wong notices even that.
+145	He sends it again: "ok."—with a period this time. The little clock beside the message keeps spinning: Sending.
+146	Still spinning? The office wifi's down again.
+147	Whatever. He's not receiving it; it's not that I'm not replying. That's not on me.
+148	The meeting room door swings open. The night-shift security guard sweeps his flashlight across the room.
+149	Uncle, sorry about this. I dozed off after the meeting. I'll pack up and go right now.

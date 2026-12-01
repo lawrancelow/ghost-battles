@@ -1,0 +1,150 @@
+150	(into his walkie-talkie) Twenty-third floor meeting room. Nobody here.
+151	The security guard walks straight toward Ah Fook—and straight through him, without missing a step.
+152	...Uncle, you just walked through me. Not even an "excuse me"?
+153	(shivers) Aircon's blasting again... Who forgot to turn it off?
+154	PERSONAL BELONGINGS\nFOR COLLECTION BY FAMILY
+155	He goes back to his desk. It's been wiped clean. Everything he owned is packed into a cardboard box.
+156	On the box, in marker: "PERSONAL BELONGINGS · FOR COLLECTION BY FAMILY."
+157	Who packed up my desk? I hadn't even saved my PPT.
+158	The tear-off calendar on the wall is seven pages further along than he remembers.
+159	Seven more days... I slept for a whole week?
+160	Then what happens to my perfect attendance this month?
+161	He doesn't remember how he got back. When he comes to, he's standing at his own front door.
+162	A thin layer of flour is spread across the floor by the door. Smooth and even. Not a single footprint.
+163	Flour everywhere... Is Mom trying another bread recipe from the internet?
+164	Don't want to mess it up. I'll step over it.
+165	In the living room, the mirror, the glass cabinet doors, even the TV—all covered with cloth.
+166	Why are all the mirrors covered? Even the TV... I can't even get a look at myself.
+167	The table is set. His bowl and chopsticks are there too, at the seat where he always used to sit.
+168	In the middle of the table, a pot of soup, still steaming.
+169	Lotus root soup... It's been ages since I had Mom's soup.
+170	(through the bedroom door) Ah Fook, come eat. I made your favorite—lotus root soup.
+171	Mom? What are you doing in there? Come out and eat with me.
+172	(through the bedroom door) Mom won't come out just yet. Take your time eating. No rush.
+173	...Every time she called to tell me to come home for dinner, I said I couldn't get away from the office.
+174	On the desk in her room: a bowl of pork liver congee and a glass of hot milk, still steaming.
+175	The books are stacked neatly, the pens back in their holder—she never once tidied up like that herself.
+176	Pork liver congee... Mom always made this the night before an exam. She said it was brain food.
+177	(through the bedroom door) Ah Fook, Mom made congee. Don't study too late.
+178	Mom? You're in the next room? Come out. I'll eat with you.
+179	(through the bedroom door) Mom won't come out just yet. Take your time. Study after you've eaten.
+180	...Every night she brought it in, and I said "just leave it there" without even looking up.
+181	In the middle of the living room stands an enlarged black-and-white photo.
+182	This... is the photo from my staff ID?
+183	I haven't had another photo taken in ten years... but did they have to use this one? I look like I pulled an all-nighter.
+184	No way. It has to be someone's sick joke. ...It has to be.
+185	Step by step, he backs away, back to the front door—and his foot lands in the flour.
+186	In the smooth, even flour, there is now one faint footprint.
+187	The bedroom door opens a crack.
+188	(staring at the footprint) A footprint... He's back... He really came back...
+189	Mom, I've been here the whole time.
+190	In the middle of the living room stands an enlarged black-and-white photo. In front of it sits her spare pair of glasses.
+191	This... is the photo from my student ID?
+192	Taken on enrollment day, glasses and all... Of all the photos, why this one?
+193	No way. There has to be a mistake. ...There has to be.
+194	Step by step, she backs away, back to the top of the stairs—and her foot lands in the flour.
+195	(staring at the footprint) A footprint... My girl's back... My daughter really came back...
+196	Outside the door stand two tall figures, one in black, one in white.
+197	(checking his watch) Time's up.
+198	Are you... from the company? Here to collect my laptop?
+199	On the seventh night, you get to come home for one last look. That's the rule. Done looking?
+200	Are you... the exam proctors? I still have one paper left to sit...
+201	2:47 a.m. She wakes up slumped over a desk in the university's 24-hour study room, glasses knocked crooked, phone screen still lit.
+202	...Fell asleep? 2:47. Six hours until the deadline. Enough time to finish the conclusion.
+203	In the group chat, after her "ok," someone has added: "Since you're at it, can you fix the formatting too? Thx genius!"
+204	Formatting too... Fine. Doing it myself is faster than teaching them.
+205	She replies "ok." The little clock beside the message keeps spinning: Sending.
+206	Still spinning? The study room wifi's down again.
+207	Never mind. It can send itself. I'll keep working.
+208	Outside the study room's glass door, the night-shift security guard walks past with a flashlight and sweeps it around the room.
+209	Uncle, I'm still studying. This place is open all night, you don't have to kick me out.
+210	(into his walkie-talkie) Study room. Nobody here. Lights off.
+211	The lights go out one by one. The guard pushes the door open, walks a lap around the room, and passes right through her.
+212	...Uncle, you walked into me and can't even say sorry?
+213	(hunching his shoulders) Why's the study room colder than a fridge...
+214	At her usual seat, the books and notes have been packed into a cardboard box. A sheet of paper is taped to it: "THE GENIUS'S EFFECTS."
+215	My notes. Who was kind enough to pack them... I haven't finished revising.
+216	The bulletin board on the wall, as she remembers it, said "7 DAYS TO FINALS." Now the 7 is a 0.
+217	Zero days? I slept for a whole week?
+218	Exams start today... and I haven't finished studying for my first paper.
+219	THE GENIUS'S EFFECTS
+220	FINALS IN\n0 DAYS
+221	Final Project Deadline Squad
+222	You + 3 group members
+223	G
+224	02:13|Guys, report's due at 9 a.m. Where's everyone at?
+225	02:14|I've got something on tomorrow morning, can our genius do my part of the conclusion too
+226	02:14|I'm halfway through my part... genius, can you wrap it up for me
+227	02:15|Our genius is the best!! Bubble tea on me tomorrow morning
+228	02:16|I'm gonna sleep, I'll check it at 7
+229	02:46|Got it.
+230	02:46|Genius, respect
+231	She doesn't remember how she got back. When she comes to, she's standing outside her building—the shutter of Mom's sundry shop is pulled halfway down.
+232	On the wooden staircase leading up, every step is dusted with a thin layer of flour. Smooth and even. Not a single footprint.
+233	Flour on the whole staircase... Did Mom order the wrong stock again?
+234	Don't want to smudge it. I'll keep close to the handrail on the way up.
+235	Upstairs in the living room, the wall covered in her certificates is draped in white cloth. The mirror and the TV are covered too.
+236	Even my certificates are covered? ...Mom said she'd keep my first-place one on the wall for the rest of her life.
+237	West Hunan Corpse Drivers, Team 7
+238	Another one. Your companies up there reap souls faster than we do.
+239	Wait... I'm dead? What about the PPT? Boss Wong said nine o'clock—
+240	See? Dead, and still worried about a PPT. The Group loves this kind of ghost.
+241	Per procedure, new ghosts go to headquarters first and report to the Regional Manager.
+242	I have to report in even after I'm dead?
+243	Being dead is exactly why you report in. When you were alive, you just reported in late.
+244	Underworld Group HQ · Lobby
+245	Underworld Group headquarters. The line of ghosts in the lobby is longer than a bank's before Chinese New Year.
+246	(without looking up) Take a number.
+247	Escorting a new ghost to see Boss Pong.
+248	(looks up, sees the Black and White Impermanence, and stands straight at once) Seniors, right this way. VIP lane.
+249	There's a VIP lane?
+250	There is. For the escorts. The escorted don't count.
+251	Regional Manager's Office
+252	A plaque hangs on the office wall: "OVERTIME IS A PRIVILEGE." Under the plaque sits a paper shredder.
+253	Sit. Relax. This isn't about you, it's about your file. (flipping) Chan Tai Fook. One thousand and ninety-five days of overtime in a row. Zero leave. Zero complaints. Very good. Very good.
+254	Thank you, Boss Pong.
+255	Talent like this, the Group must nurture. Meng Po—onboarding soup.
+256	The door opens. An old woman comes in carrying a bowl of soup. Its surface is still bubbling.
+257	Young man, onboarding procedure. Drink it, and your past is wiped clean. Then you can focus on work.
+258	(eyeing the soup) ...Granny, what color is this soup?
+259	Meng Po color.
+260	The Refusal
+261	It's bubbling.
+262	It's hot.
+263	But the bowl is cold.
+264	There was a mug in our office pantry nobody washed for three months. The stuff growing at the bottom was exactly this color. In the end, Admin had to call the police on it.
+265	(sets the bowl down) I have been simmering this pot for a thousand years! A thousand years! You're the first to say it looks like the office pantry!
+266	Sorry, I didn't say it looks like the pantry. I said it looks like the bottom of a pantry mug.
+267	Boss Pong!
+268	Exile
+269	(deep breath) Ah Fook. Refusing the soup means rejecting our corporate culture.
+270	I just don't want to drink that stuff—
+271	We are one big family. When family refuses the soup, it hurts me. But I'm a very generous man. I'm giving you a promotion.
+272	A promotion?
+273	(stamps the paper) Effective immediately, you are appointed "Village Chief of Rockbottom Village."
+274	(quietly) Rockbottom's last Village Chief burned out from overwork last month. Soul scattered to the winds.
+275	(quietly) So did the one before that.
+276	The Village Chief position is, in name, a promotion.
+277	And in reality?
+278	In reality, also a promotion. The no-raise kind. You'll be hands-on, building the community—chopping trees, harvesting rice, hauling lumber. All of it is room for growth.
+279	So, manual labor?
+280	We don't call it manual labor. We call it "Full-Stack Village Chief." Meng Po, pour out the soup.
+281	(pours the soup into a potted plant; the plant dies on the spot) ...
+282	(looking at the plant) ...
+283	(without blinking) That plant was due to be replaced anyway.
+284	Rockbottom Village
+285	The Black and White Impermanence deliver Ah Fook to a village gate. The archway leans halfway over. On its sign, "ROCKBOTTOM VILLAGE," the "ROCK" has fallen off.
+286	We're here.
+287	Does... anyone live here?
+288	They used to.
+289	Collapsed houses, an empty coffin shop, fields overgrown with weeds. The only thing still standing is a grove of pagoda trees.
+290	On the door of the Village Chief's house is a yellowed handover note.
+291	"To whoever takes over: the axe is under the tree, the rice paddy is to the east, the wok is in the bun shop, and the bun shop has no roof. Good luck. PS: Don't believe Boss Pong when he says it's 'just temporary.'"
+292	...I have to build this whole village by myself?
+293	Not by yourself.
+294	Who else, then?
+295	There's also a System.
+296	Chan Tai Fook. Female, eighteen. Enrolled university student. Cause of death: overwork from studying. Number three thousand two hundred and eighty-five this quarter.
+297	Hold on, the report isn't in yet. It's due at nine. I'm responsible for the conclusion, plus two other people's parts.
+298	Your group members are asleep.
+299	...I knew it.

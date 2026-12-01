@@ -1,0 +1,150 @@
+450	Hou signs the employment contract. On day one, he claims the spot in the air-conditioned room closest to the vent.
+451	Little girl, how did you know what I'm afraid of?
+452	There are books about you in the library. I took notes.
+453	There are books about me?
+454	They say you're very impressive. They don't mention you losing to a college student.
+455	That part... could you maybe not write it down?
+456	Hou signs the employment contract. Ah Fook files the notes away in a drawer.
+457	My nails are longer than your contract.
+458	No problem. I'll print a longer contract.
+459	I hear Pontianak is in your village?
+460	She waits for you under the banana tree every day.
+461	...Then I'll go see how my junior's been getting on.
+462	Langsuir signs the employment contract. It takes three printed pages to leave enough room for her to sign with her nails.
+463	You're not afraid of me?
+464	I am. But I'm more afraid of deadlines.
+465	Deadlines?
+466	The homework kind. You fly fast. Could you deliver my report to the Underworld Academy?
+467	Hundreds of years as a ghost, and this is the first time anyone's asked me to deliver homework.
+468	Langsuir signs the employment contract. The report is handed in on time.
+469	Your village is this dark at night? How will you manage without me?
+470	We really can't afford streetlights.
+471	I glow on my own. No electricity bill.
+472	Cheaper than paper lanterns.
+473	It's settled, then. Every night I'll fly a lap and do the night watch.
+474	Krasue signs the employment contract and takes charge of night lighting at the village gate.
+475	You've been staring at my head for a long time.
+476	I was wondering if you glow the same way fireflies do.
+477	Are you insulting me?
+478	No, it's a compliment. You're this bright without even being plugged in. That's impressive.
+479	Well, why didn't you say so!
+480	Krasue signs the employment contract. At night she keeps Ah Fook company while she studies, and doubles as a desk lamp.
+481	I didn't lose. This is a strategic adjustment.
+482	So you're willing to join?
+483	It's a "secondment." We are one big family.
+484	Then your boss is now me.
+485	...I'll pretend I didn't hear that.
+486	Boss Pong signs the employment contract. In the job title box, he writes "Consultant" himself.
+487	Which intern are you?
+488	I'm an enrolled university student, not an intern.
+489	Same thing.
+490	Not the same. You're on my team now. You submit a weekly report every week.
+491	On time.
+492	Boss Pong signs the employment contract. His first weekly report is three days late.
+493	Your village has no sake. Only buns.
+494	We have rice in the sticky rice paddies. We can brew rice wine.
+495	...Say that again?
+496	The Sighing Steamer has fire, and we can get the paper-offerings master to make the wine jars.
+497	Good! From tonight, I'm your brewmaster!
+498	Shuten-doji signs the employment contract. He drinks half of his first jar of rice wine himself.
+499	Little lady, how about a couple of drinks?
+500	No thanks. Hot water's fine for me.
+501	Hot water? You must be very boring.
+502	Not boring. A hot water flask works as a weapon too.
+503	Ha! I like you! I'm with you!
+504	Shuten-doji signs the employment contract and gives Ah Fook a sake gourd to carry her hot water in.
+505	Old Newspapers
+506	Paper Sports Car
+507	Back-Hill Bamboo
+508	Coconut Grove
+509	Misty Valley Tea Fields
+510	Paper Hut
+511	Bamboo-Splitting Shed
+512	Coconut-Grating Hut
+513	Rubber Sheet Room
+514	Rope-Twisting Shed
+515	...Okay.
+516	Okay.
+517	靈
+518	煞
+519	凡
+520	Ghost Fire
+521	Fox Spirit
+522	White-Haired Jiangshi
+523	Unrotting Bones
+524	Ghost Wall
+525	趕屍匠
+526	Painted Skin
+527	Ame-onna
+528	Snake Spirit
+529	Tengu
+530	Scapegoat Ghost
+531	Hone-onna
+532	Mummy
+533	Paper Phone
+534	Underworld Courier
+535	Paper Mansion
+536	Underworld Approvals Officer
+537	Reincarnation Office Clerk
+538	Bargain Bin Village Security Guard
+539	Bargain Bin Village Salesman
+540	Bifang
+541	Qiongqi
+542	Nian Beast
+543	Shen, the Mirage Clam
+544	Wangliang
+545	Nie Xiaoqian
+546	Paper Horse
+547	Luotoumin
+548	Eye-Covering Ghost
+549	Mud-Eating Ghost
+550	Shoulder-Tap Ghost
+551	Taxi-Hailing Ghost
+552	Mo-sin-a
+553	Kamaitachi
+554	Nurikabe
+555	Akaname
+556	Makuragaeshi
+557	Dodomeki
+558	Ungaikyo
+559	Jinmenken
+560	Ushi-oni
+561	Nekomata
+562	Clock out? Not yet. One more round.
+563	Young Master, paper dolls have to work too. Tell me who to hit, and I'll hit them.
+564	Buns! Got buns, I'm with you! No buns... I'm still with you, for now!
+565	Boss, just one touch, only one. I promise I won't touch anything in the village.
+566	This official has hopped for two hundred years. Today, you are permitted to hop alongside this official.
+567	Hee hee hee... Can't get away from the office? Then I'll come to you.
+568	You hiring? I hop really fast. Don't believe me? Watch!
+569	Hurry, hurry! After this bite I have to go back and soak in vinegar!
+570	Young one, drink after the fight. Once you drink, you won't remember the pain.
+571	Number three hundred and twenty-one this month. Please present your ID. Thank you for your cooperation.
+572	Oh my... my back. Stand clear, everyone, I'm coming down.
+573	Another one. Let's go.
+574	Hungry Ghost Pit Gang
+575	Mass Graves Skeletons
+576	Hell Money Maze
+577	Barren Field Untimely-Death Crew
+578	Abandoned Rubber Factory Hill Spirits
+579	Coconut & Rubber Estate Untimely-Death Crew
+580	Bamboo Grove Gambling Den
+581	Coffin Home Corpse Squad
+582	Boulder Gorge Mountain Fiends
+583	Old Road Debt Collectors
+584	Misty Valley Hanging Woods
+585	Mangrove Brides
+586	Shipwreck Beach Water Fiends
+587	Estuary Substitute Squad
+588	Banana Grove Night Wails
+589	Old Cinema Ghost Women
+590	Car Park Untimely-Death Crew
+591	Bus Stop Urban Legends
+592	Old Village Well
+593	Group Security Department
+594	Board Approvals Department
+595	Basement Paper Offerings Department
+596	Rooftop Machine Room
+597	Skeleton Soldier
+598	Untimely-Dead Newbie
+599	Woman in Red

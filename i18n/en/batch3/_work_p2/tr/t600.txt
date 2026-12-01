@@ -1,0 +1,150 @@
+600	Errand Ghost
+601	Hill Spirit
+602	Water Monkey
+603	Underworld Constable
+604	Paper Horse
+605	Two towering figures arrive at the village gate, one with an ox's head, one with a horse's face. Their name badges read "OFFICE OF UNDERWORLD DEMOLITION & REDEVELOPMENT."
+606	(loudly) By order of Director Chan, we are here to inspect Rockbottom Village's redevelopment progress!
+607	(flipping through the file) Six buildings. Repaired... {rebuilt}.
+608	Target not met! Per procedure, the next zone stays closed!
+609	I haven't stopped working for three days.
+610	According to the construction log, materials for the remaining three are already on the way. Estimated completion is—
+611	Estimates don't count! Only stamps count!
+612	(hands over a box of ink paste) Brother Ox-Head, your stamp pad's drying out.
+613	(eyes light up, then he puts on a stern face) Accepting gifts requires a receipt. In triplicate.
+614	(stamp, stamp, stamp) Three buildings, rounded up... is six.
+615	How does three round up to six?
+616	Per procedure, once it's stamped, it does.
+617	Brother Horse-Face, here's a Plain Bun, fresh out of the steamer.
+618	I'm a civil servant. I don't accept money.
+619	It's not money. It's a bun.
+620	(three-second pause) ...Buns are not covered by the regulations. (takes it and bites) Inspection complete. Site conditions are good.
+621	(hands Hell Money to Horse-Face) A small token of appreciation.
+622	(pushes it back) Taking money sends you to hell.
+623	Aren't we already in hell?
+624	So you'd go down another level. Do you know how many levels there are below this one?
+625	...How many?
+626	Eighteen. This is only the first.
+627	Ox-Head has only just pocketed the ink paste when someone coughs behind him.
+628	(holding an enormous stamp) Per procedure, gifts must be declared in advance.
+629	D-D-Director! I wrote a receipt! In triplicate!
+630	And the fourth copy?
+631	What fourth copy?
+632	The one for me. (confiscates the ink paste) Bribe invalid. KPI plus two buildings.
+633	...So you're the one I was supposed to bribe.
+634	(taking notes) "Bribe recipients should include superiors. Correct next time."
+635	(pretending not to hear) Per procedure, come to the office earlier next time.
+636	Target met! Next zone open!
+637	(quietly) Good work. You lasted longer than the last Village Chief.
+638	How long did the last one last?
+639	Two months.
+640	The one before that, two weeks.
+641	Congratulations on passing your inspection, dear! Good reviews +10! A new zone is open~ Go develop the new zone first. Once it's in shape, the next Inspector will come, dear~
+642	Ox-Head carries a giant alarm clock on his back. Horse-Face pushes a bamboo rocking chair. On it lies an old ghost, snoring.
+643	By order of Director Ho, we are here to inspect the bamboo grove! (the alarm clock rings)
+644	(still asleep) ...Mm...
+645	The Director says the KPI is thirty bamboo and ten bamboo strips.
+646	(checking the storehouse) Twenty-six bamboo.
+647	Target not met! (the alarm clock rings again)
+648	(rolling over) Five more minutes...
+649	Is he always like this?
+650	When was the last time he was awake?
+651	(checking the records) The last inspection. Three years ago.
+652	(slips a paper memory-foam pillow under Director Ho's head) Director, this is for you.
+653	(sighs contentedly) ...Target met.
+654	The Director has spoken! Target met!
+655	He's talking in his sleep.
+656	Sleep talk is still the Director's word. Per procedure, it goes on the record.
+657	(holds out a paper coffee) Brother Ox-Head, for waking the Director.
+658	(horrified) You want to wake the Director?
+659	Doesn't the inspection need him awake?
+660	The last one who woke him got transferred to guard the gate of the eighteenth level.
+661	Coffee confiscated! Bamboo KPI plus ten, for emotional damages.
+662	As Ox-Head takes the pillow, the alarm clock gets knocked to the ground. It rings so loud the whole bamboo grove shakes.
+663	(sitting up, eyes bloodshot) ...Who.
+664	D-D-Director! We were accepting gifts per procedure!
+665	(looking at Ah Fook) You. For the inspection, you came all the way to the bamboo grove and hauled twenty-six bamboo.
+666	Far too hardworking. It's exhausting just watching you. (lies back down) KPI halved. Fifteen. You go get some rest too.
+667	(quietly) The Director can't stand seeing anyone work overtime.
+668	I had to die to finally meet a normal boss.
+669	(taking notes) "This zone's boss's weakness: empathy."
+670	Target met! Dry Well Lane is open!
+671	(talking in his sleep) ...The bamboo grove... is yours now... Remember your afternoon nap...
+672	Congratulations, dear! A new zone is open~ Develop Dry Well Lane, and Inspector Watertight Chin will come~ He says you're paying his travel expenses, dear~
+673	Ox-Head holds an abacus; a magnifying glass hangs from Horse-Face's neck. Behind them comes a scrawny old ghost hugging a thick ledger.
+674	I am Watertight Chin. Watertight means not a single coin leaks out.
+675	KPI: twenty buckets of well water, ten stacks of paper, and five hundred Hell Money in savings.
+676	(flipping through the ledger) Travel fee, tea fee, inspection fee, ledger-flipping fee. Forty-two Hell Money in total, deducted from your savings.
+677	The inspection costs money too?
+678	An inspection that's free is an inspection that's disrespected.
+679	(head down, checking the bills) ...After deductions, savings are four hundred and fifty-eight. Target not met.
+680	Controller, please accept this paper safe. Only you will know the combination.
+681	(runs his hands over it for a long time) ...Any loopholes?
+682	Not even an ant could get in.
+683	(puts the ledger inside, locks it, his face softening) Savings of four hundred and fifty-eight... rounded... five hundred.
+684	On the record!
+685	(pauses) On the receipt for the safe, remember to write "donation," not "gift." Gifts are taxable.
+686	(handing over Hell Money) A small token of appreciation.
+687	(bites every single coin) ...The seventeenth one.
+688	What's wrong?
+689	Counterfeit.
+690	Impossible. Our tavern took that in itself.
+691	The Underworld Mint changed the design last year. This one's the old design. Old design equals counterfeit. KPI plus one hundred, as a verification fee.
+692	(quietly) That redesign last year was his idea.
+693	As Ox-Head is pocketing the Hell Money, Watertight Chin pops up from behind his ledger.
+694	Ox-Head. Which line is this money going on?
+695	(sweating) "Other income"...
+696	Other income—thirty percent goes to me.
+697	But per procedure—
+698	Per procedure, procedure gets thirty percent too.
+699	The two ghosts argue over "thirty percent" for as long as it takes an incense stick to burn down. By the end of it, Watertight Chin discovers he's made a mistake in his math.
+700	(going pale) ...I-I miscalculated? I've never miscalculated in my life.
+701	It's fine. When I was alive and making PPTs, my boss changed the numbers every day.
+702	It's fine, I'll double-check it for you. (three seconds) Done.
+703	(so moved he hugs his ledger even tighter) ...No KPI increase. This time, the verification fee is waived.
+704	Target met. (pause) The inspection fee... this time, it's on me.
+705	(stunned) The Controller is treating?
+706	Just this once. It's written in the ledger. You'll pay it back next time.
+707	Congratulations, dear! Dry Well Lane is open~ Also, Director-General Dato' Ming says the tavern license is now up for discussion, dear~
+708	Two big black umbrellas drift slowly through the village gate. Beneath them stands a portly old ghost in formal dress and a songkok. Ox-Head and Horse-Face hold the umbrellas, one on each side.
+709	(proclaiming) Director-General of the Underworld Liquor & Entertainment Licensing Board, Honorary President for Life of the Underworld Chamber of Commerce, Non-Executive Advisor to the Underworld Group, Founding Chairman of the Naihe Bridge Rotary Club—Dato' Ming has arrived!
+710	Dato', the tavern would like to apply for a license.
+711	Currently, there are none at all.
+712	(pulls off the red cloth) Dato', the whole village presents you with this gold plaque.
+713	"OUTSTANDING UNDERWORLD TYCOON"
+714	(switching titles at once) Outstanding Underworld Tycoon, Dato' Ming—
+715	Does deferred mean target met?
+716	Dato', the whole village presents you with this gold plaque.
+717	"OUTSTANDING UNDERWORLD TYPHOON"
+718	...Typhoon.
+719	(quietly) Which ghost wrote this?
+720	...My PPTs used to do this all the time when I was alive.
+721	(taking notes) "Proofread before giving gifts."
+722	Dato' Ming is posing for photos, clutching the gold plaque, when Boss Pong's voice sounds behind him.
+723	Dato'. "Outstanding Underworld Tycoon"—I believe I'm the one who awarded that.
+724	We are one big family. When family members praise each other, I'm very gratified. (takes the plaque) This one goes in my office.
+725	You still have nine. (drifts away)
+726	Dato' Ming looks at Ah Fook and says nothing for a long time.
+727	If I make one, what about the KPI?
+728	(poking her head out of the tavern) Dato', I've been open a hundred years, and you're only licensing me today?
+729	Congratulations, dear! The Underworld Tavern is officially open~ Famous Ghost recruitment is fully open, and the Barren Field Straw Yard is open too! Also, Director Granny Sticky says she's hungry, dear~
+730	Ox-Head shoulders a big scale. Horse-Face wears an apron that says "TASTE TESTER." The old woman between them is already holding half a bun.
+731	(talking with her mouth full) I'm Director Ng of the Agriculture Bureau. Everyone calls me Granny Sticky. The KPI is simple: thirty bundles of straw and fifty Plain Buns.
+732	(weighing) Thirty bundles of straw, target met! Buns...
+733	(picks up another) Buns must be inspected.
+734	(counting) Fifty to start with. Forty-one after inspection.
+735	Forty-one. Target not met.
+736	You ate nine of them.
+737	Based on observation, the entire KPI shortfall comes from the Inspector.
+738	Granny Sticky, this batch is new. Thin skin, lots of filling.
+739	(takes a bite, freezes, eyes slowly widening) ...Who made these?
+740	(raising her hand) Me! {少爺} said to add a little extra love.
+741	(hugging the whole steamer) Target met! Not only that, the Agriculture Bureau is giving you a bag of good rice seed!
+742	Director, does this count as a bribe?
+743	This is called "quality certification."
+744	(holding out a steamer) Granny Sticky, please try one.
+745	(takes a bite; her face freezes) ...It's cold.
+746	It sat out for a bit.
+747	A cold bun is an insult to sticky rice! KPI plus twenty! Hot ones!
+748	(quietly) The last time someone gave her a cold bun, she sat in their field for three days and wouldn't leave.
+749	Horse-Face is sneaking his second bun when Granny Sticky's hand lands on his shoulder.

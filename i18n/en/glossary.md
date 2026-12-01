@@ -1,4 +1,4 @@
-# 《過勞鬼大作戰》英文術語表 (EN Glossary) v2 — 2026-11-30（r1 審稿後改）
+# 《過勞鬼大作戰》英文術語表 (EN Glossary) v4 — 2026-12-02（第三批跨 part 統一後；v3 跨批同步；v2 2026-11-30）
 
 > 狀態：**定** = 英文組定譯；**提** = 提案，人名／遊戲名等要老闆拍板；**待** = 未見上下文，等程序組抽字後補。
 > 改動任何「定」條目都要同步通知審稿和其他語種組。
@@ -47,7 +47,7 @@
 | 考核 | **inspection**（考核官＝**Inspector**） | — | 定 | 比 assessment 短，有「上級巡查」壓迫感 |
 | 雜物 | **junk** | — | 定 | |
 | 木頭 / 米糧 / 棺材板 | **wood / rice / coffin boards** | Wood / Rice / Boards | 定 | |
-| 糯米 | **sticky rice** | Rice（放不下時） | 待老闆拍板 | r1 建議：讓 Granny Sticky 的名字有根據 |
+| 糯米 | **sticky rice** | Rice（放不下時） | 定（老闆 11-30） | 讓 Granny Sticky 的名字有根據 |
 | 市集 | **the market** | Market | 定 | |
 
 ## C. 主要角色
@@ -68,13 +68,13 @@
 | 餓鬼 / 餓鬼王 | **Hungry Ghost / Hungry Ghost King** | 定 | 佛教「餓鬼」標準英文，盂蘭節＝Hungry Ghost Festival |
 | 老殭 | **Old Jiangshi** | 定 | jiangshi 已是英文借詞 |
 | Bryan | Bryan | 定 | 原文已是英文 |
-| 龐總 / 黃總 | **Boss Pong / Boss Wong** | 待老闆拍板 | 「總」＝老總。注意英式／大馬英文 pong＝臭味，低風險，知會老闆 |
-| 保安伯 | **Uncle Security** | 提 | 待看上下文 |
-| 冼小姐 | 待（**不用 Miss Sin**） | 待 | sin＝罪，宗教詞，踩紅線。待讀角色上下文，備選 Ms. Seen 或給她英文名 |
+| 龐總 / 黃總 / 陳總 | **Boss Pong / Boss Wong / Boss Chan** | 定（老闆 12-01 #10：黃總≠陳總） | 「總」＝老總。注意英式／大馬英文 pong＝臭味，低風險，知會老闆 |
+| 保安伯 | **Security Uncle** | 定 | 統籌 12-02 |
+| 冼小姐 | **Ms. Sinn** | 定 | 統籌 12-02：照粵拼、雙 n 避開 Miss Sin（罪）同 Seen（已讀）歧義 |
 | 遊魂阿強 | **Ah Keung the Wanderer** | 提 | |
-| 三更嬸 / 天花姐 | 待 | 待 | 未讀上下文 |
+| 三更嬸 | **Auntie Midnight** | 定 | D27；陰間酒館老闆娘（三更＝半夜）。天花姐＝Sister Ceiling（見 G2） |
 
-## D. 考核官（**待老闆拍板**）
+## D. 考核官（老闆 11-30 已定）
 格式：**綽號在前、姓在後**（跟 Paper Fai 同一格式）。r1 指出「中文姓＋英文雙關名」（如 Chan Pending）會被讀成英文世界的辱華假名玩笑（"Sum Ting Wong" 類），所以改格式：雙關放在綽號，笑的是他的官僚作風，不是他的姓。另外 Ho 後面不可接搞笑詞（ho 是英文俚語髒字），一律加職銜。
 
 | 中文 | 說話者標籤 | 對白中被叫 | 部門 | 原梗 → 新梗 |
@@ -173,3 +173,155 @@
 
 ## 老闆定案 11-30
 見 /home/claude/LINES.md「命名定案」：简中「吓人训练班」；英文考核官綽號在前；英文名 Ghost Battles: Overworked & Undead；sticky rice；日文考核官名照提案、陳＝チン、桃まん。原「待老闆拍板」各項以此為準。
+
+## F. 老闆定案 12-01／12-02（DECISIONS_20261201.md，所有批次照守）
+
+| # | 中文 | 英文 | 備註 |
+|---|---|---|---|
+| 1 | 棟篤笑 | **stand-up**（stand-up show / stand-up comedy） | |
+| 5 | 長臂凍檸茶／凍青檸茶（m_ningmengcha） | **Long-Arm Iced Lime Tea**／**Iced Lime Tea** | Mae Nak 傳說＝青檸；凡係 Mae Nak 長臂梗同商品 m_ningmengcha（包括救生圈配方、水鬼地圖事件）一律 **lime**（統籌 12-02）。普通凍檸茶（非長臂梗）＝**Iced Lemon Tea / iced lemon tea** |
+| 6 | 細喉搶食（餓鬼王地盤技能） | **Thin-Throat Food Grab** | 保留原名照譯；**唔准**用 needle（老闆：唔用「喉細如針」） |
+| 7 | 英文用詞政策（方案 B） | 拼寫一律美式（armor、flavor、center、tire、story、molting、gray…） | 保留大馬特色詞：**kopitiam、five-foot way、aircon、lift、car park、flats**；改走美國人會誤解嘅：bonnet→**hood**、loo→**bathroom**、set square→**triangle ruler**、sweets→**candy**、rota→**schedule**、lost property→**lost item**、plant room→**machine room**；統一 **line**（唔用 queue）、**trash**（唔用 rubbish／bin）；**Hawker Center**；外賣一律 **takeout**（唔用 takeaway）；手推車＝**cart**（唔用 trolley） |
+| 10 | 黃總 / 陳總 | **Boss Wong / Boss Chan** | 兩個人：黃總＝大老闆（第 6 章打高爾夫一桿入洞心臟病發死，落陰間做頭目）；陳總＝陽間被嚇嘅老闆、黃總下屬 |
+| 11 | 紙紮大屋 | **Paper Mansion** | 移動村主建築；介面、教學跟用（main.gd、mv_bridge.gd）。鬼節紙紮大屋＝Ghost Festival Paper Mansion。紙紮屋鬼天賦「大屋」＝Big House（技能名，唔使跟） |
+| 12 | 紙紮外賣 | **Paper Takeout** | 物品名；引用寫 "a Paper Takeout box" |
+| 13 | 冥街夜市 | **Ghost Street Night Market** | 「冥街夜市・暗巷」＝Ghost Street Night Market: Back Alley；單講「夜市」＝Night Market |
+| — | 商店名 | **Ghost Battles: Overworked & Undead** | 老闆 11-30 |
+
+（12-02 #14–17 係日文／韓文定案，英文唔涉及；英文對應梗見下表「企業家→企業象」。）
+
+## G. 第一、二批新定譯名（定）
+
+### G1. 地點、建築、系統
+| 中文 | 英文 | 來源 |
+|---|---|---|
+| 槐（槐林、槐木、槐花） | **Pagoda Tree**（槐林荒村＝Pagoda Tree Ruins） | b1 |
+| 組屋 | **Flats**（唔用 HDB） | b1 |
+| 茶室／樓下茶餐室 | **Kopitiam** | b1 |
+| 茶餐廳 | **Cha Chaan Teng**（套裝名）／cafe（地圖位置） | b1 |
+| 五腳基 | **Five-Foot Way** | b1 |
+| 拿督公神位 | **Datuk Kong Shrine** | b1 |
+| 鹹煎餅 | **Ham Chim Peng** | b1 |
+| 巴剎／濕巴剎停車場 | market／**Wet Market Car Park** | b1 |
+| 義莊 | **Coffin Home**（唔用 funeral parlor；參照 Tung Wah Coffin Home） | b1 審稿必改 |
+| 休息室 | **Break Room**（唔用 rest room） | b1 審稿必改 |
+| 地區分類 | 野外區 Wild Zone／資源區 Resource Zone／開放區 Open Zone／地標 Landmark（「區　名」→「區: 名」） | b1 |
+| 嚇人訓練班／嚇人訓練 | **Scare School**／Scare Training | b1 |
+| 地府門神 | **Underworld Gatekeeper**（地府一律 Underworld，Hell 只留畀 Hell Money） | b1 審稿必改 |
+| 夜冷村 | **Bargain Bin Village** | b2 |
+| 冥牌坊 | **Ghostique** | b2 |
+| 陰間酒館 | **Underworld Tavern** | b2 |
+| 隨村台 | **Traveling Bench** | b2 |
+| 物料等級 | Tier 1 Raw Materials／Tier 2 Semi-Finished／Tier 3–5 Goods | b2 |
+| 戰鬥道具／紙紮裝備 | Battle Items／Paper Gear | b2 |
+| 義勇軍 | volunteer militia | b2 |
+| 夜班巡陰：第 N 章 N-N | **Night Patrol: Ch. N · N-N** | b2 |
+
+### G2. 人物、稱呼
+| 中文 | 英文 | 來源 |
+|---|---|---|
+| 冼小姐 | **Ms. Sinn**（統籌 12-02 定；禁用 Miss Sin／Ms. Seen） | b1 |
+| 名鬼 | **Famous Ghost(s)** | b1/b2 |
+| 陳大福 | **Chan Tai Fook** | b2 |
+| 蓋 Sir | **Officer Stamp** | b2 |
+| 天花姐 | **Sister Ceiling** | b2 |
+| 潮鬼／伯伯鬼／八卦餓鬼 | Hypebeast Ghost／Old Uncle Ghost／Nosy Hungry Ghost | b2 |
+| 碼頭苦力鬼 | **Dockhand Ghost**（禁用 coolie，種族侮辱詞） | b1 審稿必改 |
+| 布哥／跳哥（市集熟客） | **Shroud Bro／Hopper Bro** | b1 |
+| 伯（稱謂）／黃伯 | **Old Uncle**／Old Uncle Wong（唔用 Grand-Uncle） | b1 審稿必改 |
+| 太（稱謂） | **Mrs.**（Madam 留畀小紙叫夫人） | b1 審稿必改 |
+| 保安阿伯 | **Security Uncle**（統籌 12-02 定） | b1 |
+| Bryan 叫女主「同學」 | **Scholar** | b2 |
+| 師傅（驅鬼） | Taoist master／master | b2 |
+
+### G3. 物品、梗
+| 中文 | 英文 | 來源 |
+|---|---|---|
+| 保全手電筒 | **Security Flashlight**（Torch 留畀火把） | b1 審稿必改 |
+| 白／黑無常帽字 一見生財／天下太平 | Fortune at First Sight／Peace Under Heaven | b1 |
+| 聻／聻字當頭 | The Ghost of a Dead Ghost／The Ji Talisman | b1 |
+| 黃總一號木桿 | Boss Wong's Driver | b1 |
+| 已讀不回 | Read, No Reply（審稿建議 Left on Read，未採） | b1 |
+| 「哦」（前女友鬼） | **"k."**（統籌 12-02 定，全套統一：天賦 k.、支線 No Replying "k."） | b1/b2 |
+| Hellmès Burnkin 鉑金包 | **Hellmes Burnkin Bag**（字型冇 è） | b2 |
+| 企業家→企業象（Dato' 冥金匾錯字） | **Tycoon → Typhoon**：正確版 Outstanding Underworld Tycoon，錯版 Outstanding Underworld Typhoon，牛頭／馬面 "...Typhoon." | b2 |
+| 鹹魚翻身 | "Every salted fish gets its comeback" | b2 |
+| 四號（香水）「夠衰」 | 加半句 "sounds like 'death' in Chinese" | b2 |
+| 躺平 | lie flat（陣營名 Lie-Flat Ghosts） | b1/b2 |
+
+## H. 第三批新定譯名（story p1–p4，統籌 12-02 跨 part 統一後，定）
+
+> 「勿用」欄＝第三批出現過、已統一走嘅譯法，之後任何批次唔好再用。
+
+### H1. 系統、機構、地點
+| 中文 | 英文 | 勿用 | 備註 |
+|---|---|---|---|
+| 陰司好好系統（系統重啟後新名） | **【Netherworld Nice System】**（台詞內無【】時 the Netherworld Nice System） | Netherworld Feel-Good System、Netherworld Wellbeing System | 統籌 12-02；對 Netherworld KPI System |
+| 陰間新聞台 | **Underworld News** | Underworld News Network | 標題同主播口播一致 |
+| 午夜怪談熱線 FM 4.44 | **Midnight Ghost Stories Hotline**（FM 4.44） | Midnight Ghost Story Hotline、Midnight Spooky Hotline | |
+| 鬼門／鬼門關（七月鬼門開） | **the Ghost Gate** | Gates of Hell | Hell 只用喺 Hell Money；「地獄」作比喻（熬過地獄）照用小寫 hell |
+| 黃泉路 | **the Road to the Underworld** | the road to the Yellow Springs | |
+| 奈何橋 | **Naihe Bridge**（句中可加 the） | | 酒館木匾「奈河一杯」＝ONE FOR THE NAIHE |
+| 生死簿 | **Book of Life and Death** | | |
+| 地府銀行 | **Underworld Bank** | | |
+| 陰陽通關署（・落魄分署） | **Underworld Border Control**（· Rockbottom Branch） | Yin-Yang Customs Office | |
+| 陰間入職處 | **Underworld Onboarding Office**（· Take-a-Number Desk／· Vetting） | | |
+| 投胎辦事處／職員 | **Reincarnation Office**／Reincarnation Office Clerk | | |
+| 總裁辦／總裁辦公室 | **Office of the CEO** | CEO's Office | D27 |
+| 橫死路口 | **Fatal Crossroads** | Untimely Death Crossroads | D27；敵群「X橫死組」＝X Untimely-Death Crew、雜兵橫死新鬼＝Untimely-Dead Newbie（唔同物，照留） |
+| 河口蕉園／南下古道／甘榜夜路 | Estuary Banana Grove／Old Southern Road／Kampung Night Road | | |
+| 出殯巡遊・過勞鬼市集 | Funeral Procession · Overworked Ghost Market | | |
+| X 分村（槐林／甘榜／古道／蕉園／路口） | **X Branch Village**（Pagoda Grove／Kampung／Old Road／Banana Grove／Crossroads） | | |
+| 陰間酒館・三更 | Underworld Tavern · Midnight | | |
+| 陰間拆遷及重建辦事處 | Office of Underworld Demolition & Redevelopment | | 跟 D 表 |
+| 地府集團職銜 | 區域經理 Regional Manager；營運總監 Director of Operations；集團業務總監 Director of Business；KPI 轉型顧問 KPI Transformation Consultant；主席 the Chairman | | |
+
+### H2. 人物、稱呼、口頭禪
+| 中文 | 英文 | 勿用 | 備註 |
+|---|---|---|---|
+| 收到（回覆上司／群組，包括女主學生群組） | **Copy that** | Noted、Got it、Received | D22／D30。「收件」本義照普通英文（got it mom／received a complaint）。黃總「照抄」寫 copy it word for word，唔好寫成 "Copy that" |
+| 「好」（阿福回覆） | "ok"／"OK" | | 句號梗 |
+| 福報（黃總口頭禪） | **privilege**（What a privilege／OVERTIME IS A PRIVILEGE） | blessed、blessing | D22 |
+| Bryan 叫阿福「兄弟」 | **Bro／bros**（女主版「精神上是兄弟」＝Bros in spirit） | My man、brothers | D27；Bro 係 Bryan 專屬 |
+| 餓鬼王叫阿福「兄弟」 | **Brother** | | D27 |
+| 拍膊頭鬼「喂，兄弟」 | **Hey, buddy.** | Hey, bro.、pal | 統籌 12-02；Bro 留畀 Bryan |
+| 其他角色叫「兄弟」（遊魂阿強、倀鬼、竹竿鬼等） | Brother | bro | |
+| 牛頭大哥 | Brother Ox-Head | Mr. Ox-Head | |
+| 打工人／打工鬼（自嘲） | wage slave／**wage ghost**（打工鬼年度報告＝Wage Ghost: Year in Review） | worker ghost、Overworked Ghost: Year in Review | 鬼名「打工鬼」（batch1）另計 |
+| 學霸（女主） | **genius**（自稱 the class genius／My classmates call me Genius） | the Brain | Bryan 叫「同學」仍係 Scholar |
+| 過勞死學霸（女主稱號） | Studied to Death | | |
+| 頭七 | **the Seventh Day**（on my seventh day） | the seventh night | |
+| 本官（老殭自稱） | this official（第三人稱） | him（指自己） | |
+| 陳先生／陳小姐（DJ 稱阿福） | Mr. Chan／Ms. Chan | | |
+| 陳大富／陳家偉 | Chan Tai Fu／Chan Ka Wai | | 生死簿撞名梗 |
+| 三更嬸／抬棺鬼 | Auntie Midnight／**Coffin-Bearer Ghost** | Pallbearer Ghost | D27 |
+| 遊魂（甲乙丙） | Wandering Soul(s)（A／B／C） | | |
+| 後生女／小姑娘 | young lady | | |
+| 女主版小紙稱呼（底本寫少爺／大小姐） | Miss | Young Master | D30 |
+
+### H3. 新鬼圖鑑名（以 part 2 codex 為準）
+Ghost Fire、Fox Spirit、White-Haired Jiangshi、Unrotting Bones、Ghost Wall、Painted Skin、Ame-onna、Snake Spirit、Tengu、Scapegoat Ghost、Hone-onna、Mummy、Paper Phone、Paper Sports Car、Underworld Courier、Paper Mansion、Underworld Approvals Officer、Reincarnation Office Clerk、Bargain Bin Village Security Guard／Salesman、Bifang、Qiongqi、Nian Beast、Shen, the Mirage Clam、Wangliang、Nie Xiaoqian、Paper Horse、Luotoumin、Eye-Covering Ghost（鬼揞眼）、Mud-Eating Ghost（鬼食泥）、Shoulder-Tap Ghost（拍膊頭鬼）、Taxi-Hailing Ghost（搭的士鬼）、Mo-sin-a、Kamaitachi、Nurikabe、Akaname、Makuragaeshi、Dodomeki、Ungaikyo、Jinmenken、Ushi-oni、Nekomata、Taotie、Hou、Shuten-doji、Jembalang、Krasue、Phi Krahang、Kapre、Manananggal、Hantu Bonceng。
+- lore 內指該鬼本身時用圖鑑大寫寫法（the Kamaitachi、a Nekomata）；泛指民間概念可用小寫（"ghost fire" 磷火、fox-spirit tales）。
+- 趕屍匠：圖鑑 dict_key 照留中文，顯示名 **Corpse Driver**（程序組對應）。
+- 雜兵：Skeleton Soldier、Untimely-Dead Newbie、Woman in Red、Errand Ghost、Hill Spirit、Water Monkey、Underworld Constable、Paper Horse。
+- 牛頭台詞「鬼差上班…」＝Ghost bailiff on duty（鬼差；描述牛頭馬面身份用 ghost runner）。
+
+### H4. 物品、梗、戰鬥術語
+| 中文 | 英文 | 備註 |
+|---|---|---|
+| 嚇氣 | Fear | 跟 batch1 Fear Drain |
+| 霸體／隱／分身／迷魂／屍變 | Unstoppable／Stealth／Clone／charm／Reanimating | 機制 dict_key 照留中文，顯示層程序組對應 |
+| 腳軟 | weak in the knees（狀態） | 勿用 weak at the knees；程序組同戰鬥 UI 狀態名對齊 |
+| 斬殺 | finish off／execute | |
+| 七品 | Seventh Rank（標題）／seventh rank | 唔用 Seventh Grade |
+| 會動的竹蒸籠 | Wriggling Bamboo Steamer | 跟 batch1 |
+| 媽燒嘅三層飯盒 | lunch box | 唔用 tiffin carrier（Tiffin 係餓鬼王物品） |
+| 萬字 | 4D | 大馬 |
+| 歌台 | getai | |
+| 殺豬盤 | pig-butchering | |
+| 問米 | spirit medium | |
+| 為虎作倀（倀鬼稱號） | Leads Prey to the Tiger | |
+| 人話／鬼話 | human being → ghost being | |
+| 待定（船票） | TBD（To Be Determined） | |
+| 東主有事 | Closed for personal reasons | |
+| 手冊第 666 條 | Article 666 | D22 |

@@ -1,0 +1,150 @@
+300	Per procedure, new ghosts report to headquarters first.
+301	What documents do I need to bring? Student ID? Transcript?
+302	Just bring yourself.
+303	(takes out a notebook) Then I'll write it down first. "Day one after death: report in."
+304	Underworld Group headquarters. The line of ghosts is longer than course registration on the first day of term.
+305	Take a number.
+306	Excuse me—are ticket numbers assigned by time of death or time of arrival?
+307	...(flips through the regulations for a very long time)
+308	(with a sigh of relief) Seniors, right this way. (quietly, to Ah Fook) I'll put your question in the annual review.
+309	Sit. Relax, this isn't an interview. It's onboarding. (flipping through the file) Eighteen, straight A's, does three reports a semester for her group members. Very good. The Group needs people like this.
+310	Boss Pong, do you provide internship certificates here?
+311	No. Down here, once you're dead, you're a full-time employee. Meng Po—onboarding soup.
+312	Young lady, drink it, and your past is wiped clean. Then you can focus on work.
+313	(pushes up her glasses) Granny, may I see the ingredients list first?
+314	...The what list?
+315	Ingredients, nutrition label, food safety certificate, expiry date. At least one of those.
+316	I have been brewing soup for a thousand years, and nobody has ever asked me for a certificate!
+317	(pokes the surface with her pen) There's a film on top, shading from dark green to grayish purple, and it's bubbling even though the bowl is cold—Granny, that's fermentation. Our biochem lab Petri dishes looked exactly like this on day five.
+318	Pe-tri dish-es?
+319	That batch of Petri dishes ended up sealed off by the teacher.
+320	(veins bulging) Boss Pong! This girl is treating my soup like bacteria!
+321	Not treating. Inferring, based on observation.
+322	Ah Fook. Questioning the onboarding soup means questioning corporate process.
+323	I'm only raising a reasonable concern.
+324	Excellent. The Group encourages questions. So I'm giving you a platform to shine—(stamps the paper) effective immediately, you are appointed "Village Chief of Rockbottom Village."
+325	Village Chief? I have no management experience. I've never even been a group leader—
+326	You have. You did reports for three group members. That's management.
+327	That's called being exploited.
+328	In the Group, those are synonyms. Village Chief is a promotion in name. In practice, you start at the bottom—chopping trees, harvesting rice, hauling lumber. Hands-on learning. Think of it as an exchange program.
+329	(pours the soup into a potted plant; the plant dies on the spot)
+330	(immediately writing in her notebook) "Sample caused plant death in under three seconds."
+331	Don't you write that down!
+332	The archway leans halfway over. On its sign, "ROCKBOTTOM VILLAGE," the "ROCK" has fallen off.
+333	The archway's missing letters. That should be reported for repair.
+334	You're the one who'll be repairing it.
+335	Collapsed houses, an empty coffin shop, weed-choked fields. Only a grove of pagoda trees still stands. A handover note is stuck to the door of the Village Chief's house.
+336	(takes a photo for the record) Exhibit A.
+337	What are you doing?
+338	Collecting evidence. Once I've built the village, I'm filing a complaint.
+339	(quietly, to the Black Impermanence) This one's going to be harder to handle than the last.
+340	The Furnace Relit
+341	Behind the Village Chief's house stands a moss-covered furnace. There's a crack down its side, and its mouth is stuffed with dead leaves.
+342	Abandoned Joss Furnace detected, dear! Fix it up and you can receive "support" from your relatives in the living world~
+343	The living world? Someone would burn things for me?
+344	According to the Registry, your address has been updated to "Rockbottom Village," dear. Anything the living burn for you will be delivered here.
+345	(The Joss Furnace has been repaired.)
+346	The moment the furnace lights up, a plume of smoke bursts out with a WHOOMPH. When it clears, the ground is piled with paper parcels, every one stamped "UNDERWORLD POST · OVERDUE — UNCLAIMED."
+347	...This many?
+348	(in a postal uniform, poking his head out of the smoke) Rockbottom Village? Finally, somebody's signing for these! Your parcels have been sitting in our warehouse for three months. They've taken up three whole shelves!
+349	Three months?
+350	Your mom burns some every week. And every week, we can't return them to sender.
+351	The parcel on top is a stack of Hell Money with a note tucked inside.
+352	"Ah Fook: Mom doesn't know if you've got money to spend down there, so here's a little to start. If it's not enough, make the lights flicker. —Mom"
+353	(looks at it for a long time) ...Mom.
+354	Young Master, the money Madam burned is enough to buy lots of rice.
+355	Ding! You've received Hell Money, dear! The System recommends investing it in village construction for the highest ROI~
+356	(folds the note and puts it in his pocket) Rice first. The rest goes to fixing the roof.
+357	(quietly, just before leaving) The last Village Chief—his furnace was always broken. ...There were no parcels for him in our warehouse.
+358	Does the Joss Furnace work by combustion-based transfer? Then physically, how does something burned in the living world get sent here—
+359	The System is unable to answer that question, dear.
+360	The moment the furnace lights up, a plume of smoke bursts out. When it clears, the ground is piled with paper parcels, all stamped "UNDERWORLD POST · OVERDUE — UNCLAIMED."
+361	(in a postal uniform) Rockbottom Village? Finally, somebody's signing for these! Your parcels have been sitting around for three months!
+362	(sorting through the parcels) Hell Money, a paper notebook, a paper calculator... and a box of paper bubble tea.
+363	The bubble tea's from a different sender.
+364	"Ah Fook: Mom doesn't know if you've got money to spend down there, so here's a little to start. Don't stay up so late studying. —Mom"
+365	"Genius: We wrote the conclusion ourselves. Got a B. Sorry. Here's the bubble tea we promised you. It's late. —Ah Sze"
+366	(a long pause; she pushes up her glasses) ...A B.
+367	Miss, is a B good or bad?
+368	...For the first time, a B feels okay.
+369	Ding! You've received Hell Money, dear!
+370	(opening her notebook) "Joss Furnace: operating normally. Hell Money uses: one, buy rice; two, fix the roof; three, save a little for later."
+371	This time, the furnace doesn't spit out Hell Money. It spits out a paper rice cooker, a bag of rice, and a letter.
+372	"Ah Fook: The paper-offerings shop owner says you've opened a stall down there and you're making money now. Mom is very happy. So from now on, Mom won't burn money. I'll burn you things you can use. —Mom"
+373	...Mom even knows about that.
+374	Dear, the Joss Furnace has switched to "Offering Mode"! From now on, your relatives up there will burn items, materials, and special gifts. As for Hell Money, please earn it yourself at the Overworked Ghost Market~
+375	Underworld Tavern · Midnight
+376	In a corner of Central Village stands a run-down tavern with a red lantern over the door. The wooden sign reads: "ONE FOR THE NAIHE."
+377	The new Village Chief? I hear you won't drink Meng Po's soup.
+378	That stuff looks like the bottom of a pantry mug.
+379	(roaring with laughter) Good! A hundred years I've run this place, and you're the first with the guts to tell the truth. My Meng Po Soup Lite comes with an ingredients list.
+380	And the ingredients are?
+381	Herbal tea.
+382	Your village needs hands, right? All the Famous Ghosts drink here. The talented ones, the ones with names—they're all here. Buy one a drink, and if you two hit it off, they'll go with you.
+383	Does it cost money?
+384	One drink's worth of Hell Money buys you a ghost for life—no, wait, for the next life. Ah, ghosts don't get a next life. Anyway, it's a bargain.
+385	One more thing. Working ghosts need a late-night snack. Give them one Plain Bun every shift, or they'll go on strike.
+386	Ghosts go on strike?
+387	Ghosts are the best at going on strike. They put up with it their whole lives.
+388	Boss Pong's New Policy
+389	Boss Pong comes to Rockbottom Village in person for the first time. He looks at the neat fields, the smoking stoves, the Famous Ghosts working their shifts—and says nothing for a long time.
+390	...We are one big family. When family does well, I'm very gratified.
+391	So I've decided to give you more room for growth.
+392	I have a bad feeling about this.
+393	That empty lot by the village gate—from now on it's the Overworked Ghost Market. Process your goods and sell them to passing Wandering Souls for Hell Money. The Group calls this "diversification."
+394	But there are Hungry Ghosts out there. They steal buns...
+395	That's your "stretch KPI."
+396	Ding! New policy now live~ The Overworked Ghost Market opens soon! The more you sell, dear, the more good reviews you get!
+397	Lam
+398	Ming
+399	Taotie
+400	Never, Ever Full
+401	From the Zuo Zhuan (Duke Wen, Year 18): "The Jinyun clan had a worthless son, greedy for food and drink, grasping for goods and bribes... The people of the realm counted him among the Three Fiends and called him Taotie." The end point of Chapter 1's "hunger": even the Hungry Ghost King is one of the employees he starved.
+402	Your village's buns? I'd finish them in one bite. I wouldn't even leave you the steamer.
+403	Boss of the Kampung Underground
+404	Jembalang, the earth spirit of Malay folk belief: break ground or clear land without its leave, and it will haunt you. Recorded in Skeat's Malay Magic (1900). Orang Minyak was originally planned for this slot, but was replaced because the core of its legend involves sexual assault.
+405	You're building houses on top of my head. Did you ask me first?
+406	Hou
+407	Top of the Jiangshi Ranks
+408	From jiangshi folklore: a jiangshi can become a Hanba, and a Hanba can become a Hou, the highest rank of corpse monster. The Ming-dynasty writer Chen Jiru's Yanpu Tanyu also records a beast called Hou in the East Sea that could fight dragons. (Sources to be rechecked against the original text before the art is finalized.)
+409	Old Jiangshi is only seventh rank. I'm first rank. When you see me, you hop on your knees.
+410	Nails Longer Than Her Contract
+411	Langsuir of Malay folk belief: a flying female ghost formed from a woman who died after childbirth. Her nails are extremely long, and she is the source of the Pontianak legend. Recorded in Skeat's Malay Magic (1900).
+412	The one under the banana tree is my junior. Everything she knows, she learned from me.
+413	The Flying Glow-Head
+414	Krasue of Thai and Cambodian folk belief: a female ghost who flies out at night to feed, nothing but a head trailing a long, glowing tail. Same family as Chapter 5's Penanggal, only fiercer. (In this game, no organs are drawn; below the neck is drawn as a glowing lantern tail.)
+415	Your Penanggal has to soak in vinegar? Not me. I glow on my own.
+416	Underworld Group Regional Manager
+417	Original to this game (STORY_BIBLE character card): Regional Manager of the Underworld Group and Ah Fook's direct superior. Catchphrase: "We are one big family." He never admits he's wrong, so he never surrenders. Portrait uses the boss's original art (placeholder until finalized).
+418	We are one big family. So tonight, your whole family works overtime.
+419	Shuten-doji
+420	Shows Up Drunk, Starts Trouble
+421	From the Shuten-doji legend of Mount Oe, Japan (Otogizoshi and others): a sake-loving demon king, gotten drunk and slain by Minamoto no Raiko and his band. Once all six chapter Demon Kings are defeated, he appears at the Demon King's stronghold in Stage 1.
+422	Your village is famous for buns? I only drink. I don't eat buns.
+423	I've been thinking for a long time... Your village's buns—is it true there are always more after you finish them?
+424	Yes. We steam them every day. But you have to work to eat them.
+425	Work? I've been a boss for thousands of years. I've never tried having a job.
+426	Meals and lodging included, plus overtime pay.
+427	Overtime pay... means a few more buns? Deal!
+428	Taotie signs the employment contract. That night, the kitchen fires up three more steamers.
+429	You little brat, you were doing math while fighting me?
+430	I was calculating how many buns you eat a day. Answer: a whole village's monthly supply.
+431	So I've made you a meal plan. Five meals a day, every meal on time.
+432	A plan I can eat by... That sounds kind of reassuring.
+433	Taotie signs the employment contract and, while he's at it, sticks the meal plan to his chest.
+434	Before you built on top of my head, did you ask me?
+435	No... So today I've come to file the application retroactively.
+436	Here's the form. Sign in the bottom right corner.
+437	Hundreds of years underground, and this is the first time anyone's bothered to fill out a form.
+438	From now on, whenever the village breaks ground, we'll ask you first.
+439	Jembalang signs the employment contract. Job title: "Construction Site Consultant."
+440	Stomping on my head again?
+441	Not stomping. Surveying. I've drawn an underground map. Your home is here. Our buildings will avoid it.
+442	...You're the first one ever to draw my home on a map.
+443	We covered it in surveying class. No need to thank me.
+444	Then from now on, wherever you want to build, I'll check the ground for you.
+445	Jembalang signs the employment contract. It takes the underground map with it, down underground.
+446	I'm a first-rank jiangshi. How could I lose to some office drone?
+447	Because I'm used to all-nighters. You're not.
+448	Boss, their village has air-conditioned rooms.
+449	Air-conditioned rooms... Fine. I'll hop along.

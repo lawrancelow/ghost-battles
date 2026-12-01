@@ -1,0 +1,1059 @@
+0	newghost2.json:.GHOSTS.nw_jinmenken.say		yue_only	別管我，我自己會找位置站。	|key=say
+1	newghost2.json:.GHOSTS.nw_ushioni.title			牛頭蜘蛛身	|key=title
+2	newghost2.json:.GHOSTS.nw_ushioni.trait			牛頭加六隻蜘蛛腳，行路好快，買褲好難。	|key=trait
+3	newghost2.json:.GHOSTS.nw_ushioni.lore			西日本沿海傳說的「牛鬼」：牛頭、蜘蛛般的身體，在海邊襲擊人；鳥山石燕《畫圖百鬼夜行》亦有繪畫。	|key=lore
+4	newghost2.json:.GHOSTS.nw_ushioni.say		yue_only	牛頭是我，蜘蛛腳也是我，別問我怎麼挑褲子。	|key=say
+5	newghost2.json:.GHOSTS.nw_nekomata.title		yue_only	老貓不死就分叉	|key=title
+6	newghost2.json:.GHOSTS.nw_nekomata.trait		yue_only	養到很老的貓，尾巴開了叉；叫牠做事牠照睡，叫那些倒在地上的做事倒是可以。	|key=trait
+7	newghost2.json:.GHOSTS.nw_nekomata.lore			吉田兼好《徒然草》第 89 段：「奧山に猫またといふものありて、人を食ふ」；江戶時代民間又說家貓活得太老，尾巴分成兩叉，便成「貓又」，能操縱屍體。	|key=lore
+8	newghost2.json:.GHOSTS.nw_nekomata.say		yue_only	喵。倒下的，我叫他們起來再做一輪。	|key=say
+9	newghost2.json:.GHOSTS.nw_harimau.title			放工就變老虎	|key=title
+10	newghost2.json:.GHOSTS.nw_harimau.trait		yue_only	白天是普通上班族，一到下班時間就變成老虎；老闆從來不敢叫他加班。	|key=trait
+11	newghost2.json:.GHOSTS.nw_harimau.lore			馬來半島民間的「人虎」（harimau jadian，意為「變成的老虎」）：相傳有人能化身為虎；W. W. Skeat《Malay Magic》（1900）有記載。	|key=lore
+12	newghost2.json:.GHOSTS.nw_harimau.say		yue_only	下班時間一到，我就不是人，是老虎。	|key=say
+13	newghost2.json:.GHOSTS.nw_banaspati.title		yue_only	倒立走路的火球	|key=title
+14	newghost2.json:.GHOSTS.nw_banaspati.trait		yue_only	用雙手倒立走路，雙腳朝天；經過的地方大家都以為在放煙火。	|key=trait
+15	newghost2.json:.GHOSTS.nw_banaspati.lore			爪哇民間的「Banaspati」：由火焰形成的鬼怪，用雙手倒立行走，所經之處會起火。	|key=lore
+16	newghost2.json:.GHOSTS.nw_banaspati.say		yue_only	我倒立走路不是耍帥，是我的腳真的在上面。	|key=say
+17	newghost2.json:.GHOSTS.nw_bonceng.title		yue_only	搭順風車不給錢	|key=title
+18	newghost2.json:.GHOSTS.nw_bonceng.trait		yue_only	深夜專坐別人摩托車的後座；你覺得車子突然變重，就是他上車了。	|key=trait
+19	newghost2.json:.GHOSTS.nw_bonceng.lore			馬來西亞民間傳說「Hantu Bonceng」（bonceng＝搭順風車、坐後座）：深夜騎電單車時，後座忽然多了一個看不見的乘客。	|key=lore
+20	newghost2.json:.GHOSTS.nw_bonceng.say		yue_only	載我吧，順路而已，我很輕的……真的。	|key=say
+21	newghost2.json:.GHOSTS.nw_nangtani.title			香蕉樹下派飯	|key=title
+22	newghost2.json:.GHOSTS.nw_nangtani.trait		yue_only	住在野生香蕉樹上，肚子餓的就來樹下坐；不過千萬別砍她的樹。	|key=trait
+23	newghost2.json:.GHOSTS.nw_nangtani.lore			泰國民間的「Nang Tani」：住在野生香蕉樹（芭蕉）裏的女精靈，常穿綠色傳統衣裙，在月夜現身；民間會在樹下供奉。	|key=lore
+24	newghost2.json:.GHOSTS.nw_nangtani.say		yue_only	肚子餓就來樹下坐，香蕉多到吃不完。	|key=say
+25	newghost2.json:.GHOSTS.nw_manananggal.title			上半身返夜更	|key=title
+26	newghost2.json:.GHOSTS.nw_manananggal.trait		yue_only	上半身上夜班、下半身留在家裡看門；下班要準時回去接回來。	|key=trait
+27	newghost2.json:.GHOSTS.nw_manananggal.lore			菲律賓民間的「Manananggal」（意為「自行分離者」）：夜間上半身長出蝙蝠般的翼飛走，下半身留在地上；民間說在下半身撒鹽、蒜或灰，她便接不回身。本作斷口以煙霧收口。	|key=lore
+28	newghost2.json:.GHOSTS.nw_manananggal.say		yue_only	下半身留在這裡看位置，上半身去幹活，分工合作。	|key=say
+29	newghost2.json:.GHOSTS.nw_nuno.title			行過要講借借	|key=title
+30	newghost2.json:.GHOSTS.nw_nuno.trait		yue_only	住在蟻丘裡的小老人；你經過時不說聲借過，他就記住你。	|key=trait
+31	newghost2.json:.GHOSTS.nw_nuno.lore			菲律賓民間的「Nuno sa Punso」（蟻丘裏的老人）：住在蟻丘的小精靈；經過蟻丘要先說「Tabi tabi po」（借過、打擾了）以示尊重，否則會被他作弄生病。	|key=lore
+32	newghost2.json:.GHOSTS.nw_nuno.say		yue_only	Tabi tabi po？好，有禮貌，走吧。沒說的那個，站住。	|key=say
+33	newghost2.json:.GHOSTS.nw_dokkaebi.title			一棍敲出金	|key=title
+34	newghost2.json:.GHOSTS.nw_dokkaebi.trait		yue_only	拿著一根如意棒，一敲就變出東西；最愛找人摔跤，輸了不認帳。	|key=trait
+35	newghost2.json:.GHOSTS.nw_dokkaebi.lore			韓國民間的「도깨비」（Dokkaebi）：手持「도깨비방망이」（鬼棒），敲一下就能變出金銀財物；民間故事常說他愛找人摔跤（씨름），亦會獎善懲惡。	|key=lore
+36	newghost2.json:.GHOSTS.nw_dokkaebi.say			敲一棍出金，敲兩棍出飯，敲三棍你就要同我摔跤。	|key=say
+37	newghost2.json:.GHOSTS.nw_poltergeist.title		yue_only	搬家不用請人	|key=title
+38	newghost2.json:.GHOSTS.nw_poltergeist.trait		yue_only	碗盤椅子自己飛，他就在旁邊攤開雙手裝無辜。	|key=trait
+39	newghost2.json:.GHOSTS.nw_poltergeist.lore			德國及歐洲民間的「Poltergeist」：德文 poltern（吵鬧、敲打）加 Geist（鬼），指會敲牆、搬動和投擲物件的吵鬧鬼。	|key=lore
+40	newghost2.json:.GHOSTS.nw_poltergeist.say		yue_only	不是我扔的，是那些東西自己飛過去的。	|key=say
+41	newghost2.json:.SKILLS.nw_bifang.name			譌火	|key=name
+42	newghost2.json:.SKILLS.nw_bifang.desc		yue_only	在敵陣點起怪火，站在火裡的慢慢燒；紙紮的燒得特別快。	|key=desc
+43	newghost2.json:.SKILLS.nw_qiongqi.name			食直者	|key=name
+44	newghost2.json:.SKILLS.nw_qiongqi.desc		yue_only	撲向最強的那個，咬穿他的護盾，順便補自己。	|key=desc
+45	newghost2.json:.SKILLS.nw_nian.name			除夕	|key=name
+46	newghost2.json:.SKILLS.nw_nian.desc		yue_only	除夕一到全場都盯著他：嘲諷身邊敵人，自己加一層厚皮。	|key=desc
+47	newghost2.json:.SKILLS.nw_shen.name			海市蜃樓	|key=name
+48	newghost2.json:.SKILLS.nw_shen.desc		yue_only	吐出一片幻景：敵人看到樓就走錯路，嚇氣也散了。	|key=desc
+49	newghost2.json:.SKILLS.nw_wangliang.name			掘墳	|key=name
+50	newghost2.json:.SKILLS.nw_wangliang.desc		yue_only	撲向血最少的那個，殘到一定程度直接收走，還給自己補血。	|key=desc
+51	newghost2.json:.SKILLS.nw_niexiaoqian.name			歸骨	|key=name
+52	newghost2.json:.SKILLS.nw_niexiaoqian.desc		yue_only	幫傷得最重的隊友補血，還幫他預留一次還魂。	|key=desc
+53	newghost2.json:.SKILLS.nw_zhizhama.name			燒馬	|key=name
+54	newghost2.json:.SKILLS.nw_zhizhama.desc		yue_only	兩匹紙馬直線衝過敵陣，撞到的全部腳軟。	|key=desc
+55	newghost2.json:.SKILLS.nw_luotoumin.name			頭飛出去	|key=name
+56	newghost2.json:.SKILLS.nw_luotoumin.desc		yue_only	頭飛去咬最遠的那個，身體留在原地引開敵人。	|key=desc
+57	newghost2.json:.SKILLS.nw_guiamngaan.name			揞眼	|key=name
+58	newghost2.json:.SKILLS.nw_guiamngaan.desc		yue_only	摀住最強對手的眼睛：讓他亂走、出手被打斷，還摔一跤。	|key=desc
+59	newghost2.json:.SKILLS.nw_guisihknai.desc		yue_only	一口泥噴過去，身邊的敵人一時喊不出技能名稱。	|key=desc
+60	newghost2.json:.SKILLS.nw_paakbok.name			拍膊頭	|key=name
+61	newghost2.json:.SKILLS.nw_paakbok.desc		yue_only	拍滅對手肩上的燈：增益、護盾一起沒了，殘血的直接收走。	|key=desc
+62	newghost2.json:.SKILLS.nw_dikseigwai.name			去邊度	|key=name
+63	newghost2.json:.SKILLS.nw_dikseigwai.desc		yue_only	攔一輛車直飛敵人後排，打斷他出手，車資照收。	|key=desc
+64	newghost2.json:.SKILLS.nw_mosinna.name			請食雞髀	|key=name
+65	newghost2.json:.SKILLS.nw_mosinna.desc		yue_only	塞一隻「雞腿」進敵人嘴裡：他站著吃，吃完腳軟，連嚇氣都沒了。	|key=desc
+66	newghost2.json:.SKILLS.nw_kamaitachi.name			三連風	|key=name
+67	newghost2.json:.SKILLS.nw_kamaitachi.desc			三兄弟一陣風：推低、斬一刀，跟住搽藥（搽畀自己友）。	|key=desc
+68	newghost2.json:.SKILLS.nw_nurikabe.name			一幅牆	|key=name
+69	newghost2.json:.SKILLS.nw_nurikabe.desc		yue_only	立起一面牆：衝過來的那個撞得摔倒，身邊敵人全都只能衝著他來。	|key=desc
+70	newghost2.json:.SKILLS.nw_akaname.name			舔乾淨	|key=name
+71	newghost2.json:.SKILLS.nw_akaname.desc			成隊舔一舔：負面效果清走，順便補少少血。	|key=desc
+72	newghost2.json:.SKILLS.nw_makuragaeshi.name			反枕頭	|key=name
+73	newghost2.json:.SKILLS.nw_makuragaeshi.desc		yue_only	把後排一個敵人「翻」到前面來，他睡醒不知身在何方；殘血的連魂都回不了身。	|key=desc
+74	newghost2.json:.SKILLS.nw_dodomeki.name			百眼	|key=name
+75	newghost2.json:.SKILLS.nw_dodomeki.desc		yue_only	一百多對眼睛同時睜開：全場躲起來的馬上現形，自己人打得更準。	|key=desc
+76	newghost2.json:.SKILLS.nw_ungaikyo.name			照真身	|key=name
+77	newghost2.json:.SKILLS.nw_ungaikyo.desc		yue_only	鏡面一照：最強的敵人現形、增益打回原形，身邊躲起來的也一併照出來。	|key=desc
+78	newghost2.json:.SKILLS.nw_jinmenken.desc		yue_only	衝到後排咬一口，對方立刻無言，喊不出技能。	|key=desc
+79	newghost2.json:.SKILLS.nw_ushioni.name			牛角毒	|key=name
+80	newghost2.json:.SKILLS.nw_ushioni.desc		yue_only	牛角一頂再噴毒：對方甲殼鬆動，自己補一口血。	|key=desc
+81	newghost2.json:.SKILLS.nw_nekomata.name			操屍	|key=name
+82	newghost2.json:.SKILLS.nw_nekomata.desc		yue_only	收走殘血的敵人，再叫一具骷髏起來幫忙打。	|key=desc
+83	newghost2.json:.SKILLS.nw_harimau.name			變虎	|key=name
+84	newghost2.json:.SKILLS.nw_harimau.desc			變做老虎連抓兩下，抓到流血，自己越打越兇。	|key=desc
+85	newghost2.json:.SKILLS.nw_banaspati.name			火球翻筋斗	|key=name
+86	newghost2.json:.SKILLS.nw_banaspati.desc		yue_only	縮成一顆火球滾過敵陣，一路燒過去，紙紮的燒得特別快。	|key=desc
+87	newghost2.json:.SKILLS.nw_bonceng.name			搭順風車	|key=name
+88	newghost2.json:.SKILLS.nw_bonceng.desc		yue_only	跳上最強那個的背坐著：讓他走得慢、容易受傷、回不了血。	|key=desc
+89	newghost2.json:.SKILLS.nw_nangtani.name			香蕉樹蔭	|key=name
+90	newghost2.json:.SKILLS.nw_nangtani.desc		yue_only	種一棵香蕉樹：樹蔭下的隊友慢慢回血，還有一層護盾。	|key=desc
+91	newghost2.json:.SKILLS.nw_manananggal.name			夜空俯衝	|key=name
+92	newghost2.json:.SKILLS.nw_manananggal.desc			由半空俯衝落敵人後排，落點一圈全部腳軟。	|key=desc
+93	newghost2.json:.SKILLS.nw_nuno.name			蟻丘	|key=name
+94	newghost2.json:.SKILLS.nw_nuno.desc		yue_only	立起蟻丘：走近的敵人要跟他算帳，走得慢、出手無力、持續扣血。	|key=desc
+95	newghost2.json:.SKILLS.nw_dokkaebi.name			金棒	|key=name
+96	newghost2.json:.SKILLS.nw_dokkaebi.desc		yue_only	一棍敲在地上：全隊回血、打得更狠，還會掉出一些冥幣。	|key=desc
+97	newghost2.json:.SKILLS.nw_poltergeist.name			飛碗飛碟	|key=name
+98	newghost2.json:.SKILLS.nw_poltergeist.desc		yue_only	碗盤椅子一路飛過去，彈中五個敵人，被打中的後退兩步。	|key=desc
+99	newghost2.json:.ABIL.nw_bifang.say			我單腳站都站得穩，你們的陣型就不一定了。	|key=say
+100	newghost2.json:.ABIL.nw_qiongqi.say			誰說自己對？站出來，我先咬他。	|key=say
+101	newghost2.json:.ABIL.nw_nian.say			一年只上一天班，今天就是那天，快點搞定他們。	|key=say
+102	newghost2.json:.ABIL.nw_shen.say			我吐口氣你就有樓住，不過不包產權。	|key=say
+103	newghost2.json:.ABIL.nw_wangliang.say			打完我來收拾殘局，地上那些我全包了。	|key=say
+104	newghost2.json:.ABIL.nw_niexiaoqian.say			幫我把骨頭送回家鄉，我就幫你把人找回來。	|key=say
+105	newghost2.json:.ABIL.nw_zhizhama.say			燒下來就是新車，不用牌照費，不用加油。	|key=say
+106	newghost2.json:.ABIL.nw_luotoumin.say			我的頭出去逛逛街，身體留下來幫你看著。	|key=say
+107	newghost2.json:.ABIL.nw_guiamngaan.say			你明明看著我，為什麼會看不到？是不是很奇怪？	|key=say
+108	newghost2.json:.ABIL.nw_guisihknai.say			嗚嚕嗚嚕……我說「謝謝收留」啊，你聽不懂嗎？	|key=say
+109	newghost2.json:.ABIL.nw_paakbok.say			喂，兄弟。（拍）……咦，你的燈滅了喔。	|key=say
+110	newghost2.json:.ABIL.nw_dikseigwai.say			師傅，去前面那裡，不用找錢。	|key=say
+111	newghost2.json:.ABIL.nw_mosinna.say			來，請你吃雞腿，吃完我帶你進山走走。	|key=say
+112	newghost2.json:.ABIL.nw_kamaitachi.say			我們三兄弟，推、砍、擦藥，一條龍服務。	|key=say
+113	newghost2.json:.ABIL.nw_nurikabe.say			前面沒路了，要過就敲一下我的腳，敲對位置才行。	|key=say
+114	newghost2.json:.ABIL.nw_akaname.say			越髒我越開心，你們盡情把它弄亂。	|key=say
+115	newghost2.json:.ABIL.nw_makuragaeshi.say			睡醒不知道自己在哪？不用謝，是我弄的。	|key=say
+116	newghost2.json:.ABIL.nw_dodomeki.say			我這一百多對眼睛，誰躲起來我都看得到。	|key=say
+117	newghost2.json:.ABIL.nw_ungaikyo.say			先照一下吧，照完你就知道自己是什麼東西。	|key=say
+118	newghost2.json:.ABIL.nw_jinmenken.say			別管我，我自己會找位置站。	|key=say
+119	newghost2.json:.ABIL.nw_ushioni.say			牛頭是我，蜘蛛腳也是我，別問我怎麼挑褲子。	|key=say
+120	newghost2.json:.ABIL.nw_nekomata.act.fx[2].name			骷髏	|key=name
+121	newghost2.json:.ABIL.nw_nekomata.say			喵。倒下的，我叫他們起來再做一輪。	|key=say
+122	newghost2.json:.ABIL.nw_harimau.say			下班時間一到，我就不是人，是老虎。	|key=say
+123	newghost2.json:.ABIL.nw_banaspati.say			我倒立走路不是耍帥，是我的腳真的在上面。	|key=say
+124	newghost2.json:.ABIL.nw_bonceng.say			載我吧，順路而已，我很輕的……真的。	|key=say
+125	newghost2.json:.ABIL.nw_nangtani.say			肚子餓就來樹下坐，香蕉多到吃不完。	|key=say
+126	newghost2.json:.ABIL.nw_manananggal.say			下半身留在這裡看位置，上半身去幹活，分工合作。	|key=say
+127	newghost2.json:.ABIL.nw_nuno.say			Tabi tabi po？好，有禮貌，走吧。沒說的那個，站住。	|key=say
+128	newghost2.json:.ABIL.nw_dokkaebi.say			敲一棍出金子，敲兩棍出飯，敲三棍你就要跟我摔跤。	|key=say
+129	newghost2.json:.ABIL.nw_poltergeist.say			不是我扔的，是那些東西自己飛過去的。	|key=say
+130	newghost2.json:.LINK[0].name			山海經	|key=name
+131	newghost2.json:.LINK[0].lore			畢方、窮奇同載《山海經·西山經》	|key=lore
+132	newghost2.json:.LINK[0].desc			兩隻同場：攻擊、受傷減免各 +10%；我方免疫燒傷。	|key=desc
+133	newghost2.json:.LINK[1].lore			成語「為虎作倀」（倀鬼替老虎引路）＋馬來半島的人虎 Harimau Jadian	|key=lore
+134	newghost2.json:.LINK[1].desc		yue_only	倀鬼帶路、人虎撲出：直線撲穿敵陣，撞到的腳軟又流血。	|key=desc
+135	newghost2.json:.LINK[2].lore			馬來 Pontianak、泰國 Nang Tani 傳說都住在香蕉樹	|key=lore
+136	newghost2.json:.LINK[2].desc		yue_only	兩隻同場：香蕉樹蔭回血 +30%；Pontianak 在樹蔭裡躲起來（開戰隱身 3 秒）。	|key=desc
+137	newghost2.json:.LINK[3].name			付喪神	|key=name
+138	newghost2.json:.LINK[3].lore			日本器物用久成妖的「付喪神」：唐傘、提燈、舊鏡（鳥山石燕《百器徒然袋》）	|key=lore
+139	newghost2.json:.LINK[3].desc			三件舊器物齊集：唐傘妖、提燈妖「怕燈（火）」弱點減半；雲外鏡現形範圍 +50%。	|key=desc
+140	newghost2.json:.LINK[4].name			粵語俗語會	|key=name
+141	newghost2.json:.LINK[4].lore		yue_only	四句廣東話民間說法：鬼揞眼、講嘢好似鬼食泥、拍膊頭熄燈、替死鬼	|key=lore
+142	newghost2.json:.LINK[4].desc			任 3 隻同場：我方控制效果 +1 秒；開戰全場敵人嚇氣 −20。	|key=desc
+143	phone.json:.CHATS_PRE[0].prev			阿福，明早九點董事會，PPT 要再改。	|key=prev
+144	phone.json:.CHATS_PRE[1].name			Q3 衝刺作戰群	|key=name
+145	phone.json:.CHATS_PRE[1].prev			Kelvin：收到 👍	|key=prev
+146	phone.json:.CHATS_PRE[1].sub			黃總、Kelvin、Jessica、你	|key=sub
+147	phone.json:.CHATS_PRE[1].msgs[0]	黃總		誰還沒睡？	|講者：黃總
+148	phone.json:.CHATS_PRE[1].msgs[1][2]			我 👋	|key=msgs
+149	phone.json:.CHATS_PRE[1].msgs[2]	黃總		很好。有狼性。	|講者：黃總
+150	phone.json:.CHATS_PRE[1].msgs[3][2]			黃總，我老公在醫院，可以明天再交嗎？	|key=msgs
+151	phone.json:.CHATS_PRE[1].msgs[4]	黃總		醫院有 Wi-Fi 嗎？	|講者：黃總
+152	phone.json:.CHATS_PRE[1].msgs[5][2]			有……	|key=msgs
+153	phone.json:.CHATS_PRE[1].msgs[6][2]			收到 👍	|key=msgs
+154	phone.json:.CHATS_PRE[2].time			星期日	|key=time
+155	phone.json:.CHATS_PRE[2].prev	媽		阿福，那下個月呢？	|key=prev
+156	phone.json:.CHATS_PRE[2].msgs[0]	媽		阿福，最近天天下大雨，出門記得帶傘。	|講者：媽
+157	phone.json:.CHATS_PRE[2].msgs[1]	我		嗯	|講者：我
+158	phone.json:.CHATS_PRE[2].msgs[2]	媽		你爸說想你了。他不會說，但我知道。	|講者：媽
+159	phone.json:.CHATS_PRE[2].msgs[3]	媽		這個月回來吃飯嗎？	|講者：媽
+160	phone.json:.CHATS_PRE[2].msgs[4]	我		下次吧，最近很忙	|講者：我
+161	phone.json:.CHATS_PRE[2].msgs[5]	媽		媽煲了你最愛的蓮藕湯，給你留了一碗。	|講者：媽
+162	phone.json:.CHATS_PRE[2].hold			（你打算明天再回）	|key=hold
+163	phone.json:.CHATS_PRE[3].name			保險經紀 阿明	|key=name
+164	phone.json:.CHATS_PRE[3].time			上星期	|key=time
+165	phone.json:.CHATS_PRE[3].prev	我		不用了，我還年輕。	|key=prev
+166	phone.json:.CHATS_PRE[3].msgs[0][1]			上星期 14:20	|key=msgs
+167	phone.json:.CHATS_PRE[3].msgs[0][2]			陳先生您好！人生無常，有沒有興趣看看我們的人壽保險？	|key=msgs
+168	phone.json:.CHATS_PRE[3].msgs[1][1]			上星期 14:21	|key=msgs
+169	phone.json:.CHATS_PRE[3].msgs[1][2]			特別適合常常 OT 的專業人士 😊	|key=msgs
+170	phone.json:.CHATS_PRE[4].name			外賣 Abang Ali	|key=name
+171	phone.json:.CHATS_PRE[5].name			房東 Mr. Lim	|key=name
+172	phone.json:.CHATS_PRE[5].time			昨天	|key=time
+173	phone.json:.CHATS_PRE[5].prev			下個月開始屋租起 RM200，水電費自己 settle 哦。	|key=prev
+174	phone.json:.CHATS_PRE[5].msgs[0][1]			昨天 10:02	|key=msgs
+175	phone.json:.CHATS_PRE[5].msgs[0][2]			阿福，下個月開始屋租起 RM200，水電費自己 settle 哦。	|key=msgs
+176	phone.json:.CHATS_PRE[5].msgs[1][1]			昨天 10:03	|key=msgs
+177	phone.json:.CHATS_PRE[5].msgs[1][2]			反正你整天在公司，應該沒所謂吧？	|key=msgs
+178	phone.json:.CHATS_PRE[6].name			FitLife 健身中心	|key=name
+179	phone.json:.CHATS_PRE[6].prev			Hi 陳先生！您已經 3 年沒來了，現在 renew 打 8 折哦！	|key=prev
+180	phone.json:.CHATS_PRE[6].msgs[0][1]			昨天 09:00	|key=msgs
+181	phone.json:.CHATS_PRE[6].msgs[1][1]			昨天 09:01	|key=msgs
+182	phone.json:.CHATS_PRE[6].msgs[1][2]			健康是最好的投資 💪	|key=msgs
+183	phone.json:.CHATS_PRE[7].name			康健診所	|key=name
+184	phone.json:.CHATS_PRE[7].av[0]			診	|key=av
+185	phone.json:.CHATS_PRE[7].time			3 星期前	|key=time
+186	phone.json:.CHATS_PRE[7].prev			您的體檢報告出來了，請盡快回來見醫生。	|key=prev
+187	phone.json:.CHATS_PRE[7].msgs[0][2]			陳先生，您的體檢報告出來了，請盡快回來見醫生。	|key=msgs
+188	phone.json:.CHATS_PRE[7].msgs[1][1]			2 星期前	|key=msgs
+189	phone.json:.CHATS_PRE[7].msgs[1][2]			提醒：您的報告有幾項指數不太好，請盡快回來見醫生。	|key=msgs
+190	play.json:.TEMPERS.dash.lines[0]	記住數先！		先記帳！	|講者：記住數先！
+191	play.json:.TEMPERS.dash.lines[1]	下世還你！		下輩子還你！	|講者：下世還你！
+192	play.json:.TEMPERS.reg.lines[0]	老闆，照舊！		老闆，老樣子！	|講者：老闆，照舊！
+193	play.json:.TEMPERS.fake.lines[0]	（冇聲出）		（不出聲）	|講者：（冇聲出）
+194	presence_data.json:.PRES_FAREWELL[3][1][1]	天花姐		講。	|key=PRES_FAREWELL
+195	skits.json:.SKITS[0].title			地府 KPI 會	|key=title
+196	skits.json:.SKITS[0].lines[0]	白無常		各位，第三季勾魂 KPI 出來了。上面說，今年要增長兩成。	|講者：白無常
+197	skits.json:.SKITS[0].lines[1]	黑無常		人不肯死。	|講者：黑無常
+198	skits.json:.SKITS[0].lines[2]	白無常		所以要找合作夥伴。這一季表現最好的，是陽間的辦公室——單單吉隆坡，就幫我們完成了三千二百八十四個。	|講者：白無常
+199	skits.json:.SKITS[0].lines[3]	阿福		……等一下。我就是那三千二百八十四個其中一個。	|講者：阿福
+200	skits.json:.SKITS[0].lines[4]	白無常		對啊！你是我們的成功案例，照片還印在季度報告封面上。	|講者：白無常
+201	skits.json:.SKITS[0].lines[5]	阿福		你們跟我老闆，是不是有分成的？	|講者：阿福
+202	skits.json:.SKITS[0].lines[6]	黑無常		他們開 OT 單，我們開死亡證。	|講者：黑無常
+203	skits.json:.SKITS[0].lines[7]	白無常		下一季目標已經定好了：鼓勵陽間老闆，多在凌晨兩點 send ApaKhabar。	|講者：白無常
+204	skits.json:.SKITS[0].lines[8]	阿福		我收到的那個，是兩點十三分。	|講者：阿福
+205	skits.json:.SKITS[0].lines[9]	黑無常		準時。	|講者：黑無常
+206	skits.json:.SKITS[1].title			孟婆湯斷貨	|key=title
+207	skits.json:.SKITS[1].lines[0]	白無常		不行了不行了！奈何橋塞到黃泉路去了！	|講者：白無常
+208	skits.json:.SKITS[1].lines[1]	孟婆		年輕人，不關我事。這個月湯料缺貨，巧婦難為無米之炊啊。	|講者：孟婆
+209	skits.json:.SKITS[1].lines[2]	阿福		那過橋的鬼喝什麼？	|講者：阿福
+210	skits.json:.SKITS[1].lines[3]	孟婆		珍珠奶茶。半糖少冰。	|講者：孟婆
+211	skits.json:.SKITS[1].lines[4]	白無常		問題是，喝完他們不記得前世，只記得打卡。全部站在橋頭拍照，拍完還要 post。	|講者：白無常
+212	skits.json:.SKITS[1].lines[5]	孟婆		今天早上有個年輕人，喝完第一句不是問「我是誰」，是問「可以加一份珍珠嗎」。	|講者：孟婆
+213	skits.json:.SKITS[1].lines[6]	阿福		那也好嘛，至少他不記得自己怎麼死的。	|講者：阿福
+214	skits.json:.SKITS[1].lines[7]	孟婆		前世是不記得了，會員卡倒記得很清楚。還叫我幫他集印花。	|講者：孟婆
+215	skits.json:.SKITS[1].lines[8]	白無常		喝滿十杯，送一次投胎。	|講者：白無常
+216	skits.json:.SKITS[1].choice.q			孟婆遞來一杯珍珠奶茶。	|key=q
+217	skits.json:.SKITS[1].choice.a.label			喝（半糖）	|key=label
+218	skits.json:.SKITS[1].choice.a.lines[0]	孟婆		乖。喝完記得做事，不要只記得打卡。	|講者：孟婆
+219	skits.json:.SKITS[1].choice.b.label			不喝，要湯	|key=label
+220	skits.json:.SKITS[1].choice.b.lines[0]	孟婆		沒有湯，只有心意。你的心意，老身收下了。	|講者：孟婆
+221	skits.json:.SKITS[1].choice.b.lines[1]	旁白		孟婆在阿福的會員卡上，蓋了第一個印。	|講者：旁白
+222	skits.json:.SKITS[2].lines[0]	主播		陰間新聞台，晚上好。地府銀行今日宣布：冥幣面額後面，再加三個零。	|講者：主播
+223	skits.json:.SKITS[2].lines[1]	主播		原因是陽間家屬越燒越大張，最新一張面額一百億，附防偽水印。	|講者：主播
+224	skits.json:.SKITS[2].lines[2]	主播		受此影響，一碗雲吞麵今日漲至三千億。記者在現場訪問了一位市民。	|講者：主播
+225	skits.json:.SKITS[2].lines[3]	主播		孤寒鬼：「我活著省了一輩子，死了孩子們燒了一百億下來。我很感動，拿去買東西——只夠買半碗腸粉。」	|講者：主播
+226	skits.json:.SKITS[2].lines[4]	主播		地府銀行呼籲陽間家屬：心意到就好，不必燒那麼大張。	|講者：主播
+227	skits.json:.SKITS[2].lines[5]	主播		另外，明日起化寶爐手續費由一成調至一成半。地府銀行強調，這不是加價，是優化。	|講者：主播
+228	skits.json:.SKITS[3].title			生死簿 down 機	|key=title
+229	skits.json:.SKITS[3].lines[0]	牛頭		不得了！生死簿 down 了！	|講者：牛頭
+230	skits.json:.SKITS[3].lines[1]	馬面		冷靜。上個月才搬上雲端，IT 說很穩。	|講者：馬面
+231	skits.json:.SKITS[3].lines[2]	牛頭		穩到現在整個吉隆坡沒人死得了！醫院的醫生全部以為自己變神醫了！	|講者：牛頭
+232	skits.json:.SKITS[3].lines[3]	阿福		你們有試過關掉再開嗎？	|講者：阿福
+233	skits.json:.SKITS[3].lines[4]	馬面		IT 也是這樣講。問題是我們怎麼關？我們本身就已經「關」了。	|講者：馬面
+234	skits.json:.SKITS[3].lines[5]	牛頭		還跳出一個視窗：「請輸入密碼」。密碼在上一任 IT 那裡。	|講者：牛頭
+235	skits.json:.SKITS[3].lines[6]	阿福		那就去找他咯。	|講者：阿福
+236	skits.json:.SKITS[3].lines[7]	馬面		他的名字在生死簿裡面。要打開生死簿，才找得到他。	|講者：馬面
+237	skits.json:.SKITS[3].choice.q			阿福生前是公司的 IT 救火隊。要幫忙嗎？	|key=q
+238	skits.json:.SKITS[3].choice.a.label			按 Ctrl + Alt + Delete	|key=label
+239	skits.json:.SKITS[3].choice.a.lines[0]	牛頭		好了！恢復上線了！	|講者：牛頭
+240	skits.json:.SKITS[3].choice.a.lines[1]	馬面		……等一下。他 Delete 了誰？	|講者：馬面
+241	skits.json:.SKITS[3].choice.b.label			叫他們等 IT 上班	|key=label
+242	skits.json:.SKITS[3].choice.b.lines[0]	牛頭		IT 什麼時候回來上班？	|講者：牛頭
+243	skits.json:.SKITS[3].choice.b.lines[1]	阿福		放完假咯。	|講者：阿福
+244	skits.json:.SKITS[3].choice.b.lines[2]	馬面		他放了三百年假。	|講者：馬面
+245	skits.json:.SKITS[4].title			投胎插隊	|key=title
+246	skits.json:.SKITS[4].lines[0]	黑無常		拿號碼。	|講者：黑無常
+247	skits.json:.SKITS[4].lines[1]	阿福		……一百零三萬四千號？	|講者：阿福
+248	skits.json:.SKITS[4].lines[2]	黑無常		今天叫到三百號。	|講者：黑無常
+249	skits.json:.SKITS[4].lines[3]	遊魂阿強		兄弟，想快？我有辦法。投胎快線計劃，月供九十九，保證插隊。	|講者：遊魂阿強
+250	skits.json:.SKITS[4].lines[4]	阿福		你是不是生前賣保險那個阿強？	|講者：阿福
+251	skits.json:.SKITS[4].lines[5]	遊魂阿強		死了就轉行咯。生前賣你未來，死後賣你來世。	|講者：遊魂阿強
+252	skits.json:.SKITS[4].lines[6]	黑無常		插隊。罰回最後面。	|講者：黑無常
+253	skits.json:.SKITS[4].lines[7]	遊魂阿強		老大，我也有份計劃適合你：退休保障——	|講者：遊魂阿強
+254	skits.json:.SKITS[4].lines[8]	黑無常		我不會退休。	|講者：黑無常
+255	skits.json:.SKITS[4].lines[9]	遊魂阿強		那……意外保障呢？	|講者：遊魂阿強
+256	skits.json:.SKITS[4].lines[10]	黑無常		我就是意外。	|講者：黑無常
+257	skits.json:.SKITS[5].lines[0]	天花姐		小紙……我家人燒了一部 iFon 下來，最新款。哎喲，幫我看看怎麼開。	|講者：天花姐
+258	skits.json:.SKITS[5].lines[1]	小紙		（拿起來看）天花姐，這部不是 iFon，是 iFom。	|講者：小紙
+259	skits.json:.SKITS[5].lines[2]	天花姐		有什麼分別？	|講者：天花姐
+260	skits.json:.SKITS[5].lines[3]	小紙		後面三個鏡頭是畫上去的。拍出來，每張都是三個圈。	|講者：小紙
+261	skits.json:.SKITS[5].lines[4]	天花姐		那 Face IDK 呢？	|講者：天花姐
+262	skits.json:.SKITS[5].lines[5]	小紙		開不了。它說認不出你的臉——因為你的頭是倒過來的。	|講者：小紙
+263	skits.json:.SKITS[5].lines[6]	天花姐		（把手機倒過來）……開了！	|講者：天花姐
+264	skits.json:.SKITS[5].lines[7]	小紙		背面還有張保修卡：「保修一年，遇火即失效。」	|講者：小紙
+265	skits.json:.SKITS[5].lines[8]	天花姐		它是燒下來的啊……	|講者：天花姐
+266	skits.json:.SKITS[5].lines[9]	小紙		對啊。所以燒的那一刻，保修就過了。	|講者：小紙
+267	skits.json:.SKITS[6].title			牛頭玩 dating app	|key=title
+268	skits.json:.SKITS[6].lines[0]	馬面		牛頭，你不要再用我的照片做 profile pic 了。	|講者：馬面
+269	skits.json:.SKITS[6].lines[1]	牛頭		你的照片比較帥嘛。	|講者：牛頭
+270	skits.json:.SKITS[6].lines[2]	馬面		那張我開了瘦臉，臉短了三寸。人家見到真人，會告我的。	|講者：馬面
+271	skits.json:.SKITS[6].lines[3]	牛頭		哇！有人 like 我！	|講者：牛頭
+272	skits.json:.SKITS[6].lines[4]	馬面		她說什麼？	|講者：馬面
+273	skits.json:.SKITS[6].lines[5]	牛頭		她說她在國外做石油工程師，想跟我認真交往。不過要先借五千塊買機票來見我。	|講者：牛頭
+274	skits.json:.SKITS[6].lines[6]	馬面		牛頭，你被殺豬盤了。	|講者：馬面
+275	skits.json:.SKITS[6].lines[7]	牛頭		我是牛啊。	|講者：牛頭
+276	skits.json:.SKITS[6].lines[8]	馬面		他們才不管你是什麼。照殺。	|講者：馬面
+277	skits.json:.SKITS[7].title			黑白無常年度考核	|key=title
+278	skits.json:.SKITS[7].lines[0]	黃總		好，年度考核。白無常先。你的問題是笑太多，客戶以為你在推銷。	|講者：黃總
+279	skits.json:.SKITS[7].lines[1]	白無常		一見生財嘛。	|講者：白無常
+280	skits.json:.SKITS[7].lines[2]	黃總		黑無常，你的問題是完全不笑，客戶以為你來討債。	|講者：黃總
+281	skits.json:.SKITS[7].lines[3]	黑無常		我是來討命。	|講者：黑無常
+282	skits.json:.SKITS[7].lines[4]	黃總		總的來說，兩位都是「符合期望」。加薪：零。	|講者：黃總
+283	skits.json:.SKITS[7].lines[5]	白無常		黃總，我們做了幾千年，從來沒遲到過。	|講者：白無常
+284	skits.json:.SKITS[7].lines[6]	黃總		問題就在這裡。你們太準時下班。	|講者：黃總
+285	skits.json:.SKITS[7].lines[7]	黑無常		勾魂不準時，就變成醫生的 KPI 了。	|講者：黑無常
+286	skits.json:.SKITS[8].title			餓鬼食評	|key=title
+287	skits.json:.SKITS[8].lines[0]	撐死鬼		（打了個飽嗝）阿福，七月十四那餐 buffet，我寫了一篇食評。	|講者：撐死鬼
+288	skits.json:.SKITS[8].lines[1]	阿福		你當年怎麼死的？	|講者：阿福
+289	skits.json:.SKITS[8].lines[2]	撐死鬼		吃 buffet 吃死的。九十九塊任吃，我吃了三百塊，賺了。	|講者：撐死鬼
+290	skits.json:.SKITS[8].lines[3]	餓鬼王		我也有寫！環境：陰涼。服務：沒人理。味道：（停一下）……香。	|講者：餓鬼王
+291	skits.json:.SKITS[8].lines[4]	阿福		就一個「香」字？	|講者：阿福
+292	skits.json:.SKITS[8].lines[5]	餓鬼王		我的喉嚨細過針，吃不下，只能聞。聞了五百年，全陰間最專業的鼻子就是我。	|講者：餓鬼王
+293	skits.json:.SKITS[8].lines[6]	撐死鬼		我給五顆星。好吃到我想再死一次。	|講者：撐死鬼
+294	skits.json:.SKITS[8].lines[7]	餓鬼王		我給一顆星。因為他全部吃光了。	|講者：餓鬼王
+295	skits.json:.SKITS[9].title			落魄村街坊群	|key=title
+296	skits.json:.SKITS[9].group			孟婆、小紙、天花姐、黑無常、阿福…	|key=group
+297	skits.json:.SKITS[9].av[0]			街	|key=av
+298	skits.json:.SKITS[9].lines[0]	孟婆		07:00|早晨 🌸	|講者：孟婆
+299	skits.json:.SKITS[9].lines[1]	孟婆		07:00|一日之計在於晨，飲碗熱湯身體好	|講者：孟婆
+300	skits.json:.SKITS[9].lines[2]	天花姐	yue_only	07:02|風油買一送一，要的 PM 我	|講者：天花姐
+301	skits.json:.SKITS[9].lines[3]	孟婆		07:15|早晨 🌸	|講者：孟婆
+302	skits.json:.SKITS[9].lines[4]	小紙	yue_only	07:16|溫馨提示：本群只談村務，請大家不要再 send 早安圖，謝謝合作	|講者：小紙
+303	skits.json:.SKITS[9].lines[5]	孟婆		07:30|早晨 🌸	|講者：孟婆
+304	skits.json:.SKITS[9].lines[6]	阿福	yue_only	07:31|孟婆，你今天早上 send 了三次早安	|講者：阿福
+305	skits.json:.SKITS[9].lines[7]	孟婆	yue_only	07:33|那你回了沒？	|講者：孟婆
+306	skits.json:.SKITS[9].lines[8]	旁白		小紙 已將 孟婆 移出群組	|講者：旁白
+307	skits.json:.SKITS[9].lines[9]	旁白		孟婆 已透過邀請連結加入	|講者：旁白
+308	skits.json:.SKITS[9].lines[10]	孟婆		07:40|早晨 🌸	|講者：孟婆
+309	skits.json:.SKITS[9].lines[11]	黑無常		07:41|天下太平	|講者：黑無常
+310	skits.json:.SKITS[9].lines[12]	旁白		黑無常 已退出群組	|講者：旁白
+311	skits.json:.SKITS[9].lines[13]	旁白		孟婆 已將群組名稱改為「早晨」	|講者：旁白
+312	skits.json:.SKITS[10].title			鬼門關人臉識別	|key=title
+313	skits.json:.SKITS[10].lines[0]	牛頭		七月鬼門開！要出關的排好隊，一個一個對著機器，人臉識別！	|講者：牛頭
+314	skits.json:.SKITS[10].lines[1]	無臉鬼		不好意思，機器說「偵測不到人臉」。	|講者：無臉鬼
+315	skits.json:.SKITS[10].lines[2]	牛頭		你對正一點啦。	|講者：牛頭
+316	skits.json:.SKITS[10].lines[3]	無臉鬼		我已經對得很正了。我沒有臉。	|講者：無臉鬼
+317	skits.json:.SKITS[10].lines[4]	牛頭		有沒有其他證件？	|講者：牛頭
+318	skits.json:.SKITS[10].lines[5]	無臉鬼		有，公司員工證。	|講者：無臉鬼
+319	skits.json:.SKITS[10].lines[6]	牛頭		照片呢？	|講者：牛頭
+320	skits.json:.SKITS[10].lines[7]	無臉鬼		也是沒有臉。HR 說沒關係，反正開會也沒人看我。	|講者：無臉鬼
+321	skits.json:.SKITS[10].lines[8]	牛頭		……你上班多久了？	|講者：牛頭
+322	skits.json:.SKITS[10].lines[9]	無臉鬼		二十年。老闆到今天，還以為我是新來的。	|講者：無臉鬼
+323	skits.json:.SKITS[11].title			冥幣手續費	|key=title
+324	skits.json:.SKITS[11].lines[0]	阿福		白無常，我媽燒了一百億下來，我想領。	|講者：阿福
+325	skits.json:.SKITS[11].lines[1]	白無常		歡迎光臨，一見生財！先扣火化手續費兩成。	|講者：白無常
+326	skits.json:.SKITS[11].lines[3]	白無常		跨界轉帳費一成半，陰陽兩界匯率差價三成，再加地府服務稅百分之八。	|講者：白無常
+327	skits.json:.SKITS[11].lines[4]	阿福		那我還剩多少？	|講者：阿福
+328	skits.json:.SKITS[11].lines[5]	白無常		（撥一撥算盤）還剩一份心意。	|講者：白無常
+329	skits.json:.SKITS[11].lines[6]	阿福		心意可以買東西嗎？	|講者：阿福
+330	skits.json:.SKITS[11].lines[7]	白無常		可以！心意可以換積分。積分下個月到期。	|講者：白無常
+331	skits.json:.SKITS[12].title			延期申請	|key=title
+332	skits.json:.SKITS[12].lines[0]	白無常		阿福，跟你說件事。你那晚，生死簿上面有兩個名字：陳大福，還有陳大富。	|講者：白無常
+333	skits.json:.SKITS[12].lines[1]	阿福		陳大富是誰？	|講者：阿福
+334	skits.json:.SKITS[12].lines[2]	白無常		一個老闆，心臟比你還差。	|講者：白無常
+335	skits.json:.SKITS[12].lines[3]	黑無常		我們到的時候，他在遊艇上喝香檳。	|講者：黑無常
+336	skits.json:.SKITS[12].lines[4]	白無常		他請了律師，申請延期。有錢人的死期，是可以 reschedule 的。	|講者：白無常
+337	skits.json:.SKITS[12].lines[5]	阿福		那我為什麼不能延期？	|講者：阿福
+338	skits.json:.SKITS[12].lines[6]	黑無常		你沒申請。	|講者：黑無常
+339	skits.json:.SKITS[12].lines[7]	阿福		我連可以申請都不知道！	|講者：阿福
+340	skits.json:.SKITS[12].lines[8]	白無常		表格 send 到你的 inbox 了啊。	|講者：白無常
+341	skits.json:.SKITS[12].lines[9]	黑無常		未讀。排在第三千封。	|講者：黑無常
+342	skits.json:.SKITS[13].title			清明到貨	|key=title
+343	skits.json:.SKITS[13].lines[0]	小紙		少爺！清明到了，上面燒下來的東西把倉庫塞爆了！	|講者：小紙
+344	skits.json:.SKITS[13].lines[1]	阿福		有些什麼？	|講者：阿福
+345	skits.json:.SKITS[13].lines[2]	小紙		一輛 Tehlah，紙紮的，不能充電。還有一個 Duckson 吹風機，一開就把自己吹走了。	|講者：小紙
+346	skits.json:.SKITS[13].lines[3]	餓鬼王		有沒有吃的？有沒有吃的？	|講者：餓鬼王
+347	skits.json:.SKITS[13].lines[4]	小紙		有一盒鮑魚，也是紙紮的。	|講者：小紙
+348	skits.json:.SKITS[13].lines[5]	餓鬼王		（咬了一口）……紙的也香。	|講者：餓鬼王
+349	skits.json:.SKITS[13].lines[6]	小紙		還有一張 Neckflip 年卡，跟一個 Wi-Fi router。	|講者：小紙
+350	skits.json:.SKITS[13].lines[7]	阿福		那也好，至少可以上網。	|講者：阿福
+351	skits.json:.SKITS[13].lines[8]	小紙		沒有線。他們只燒了 router。	|講者：小紙
+352	skits.json:.SKITS[13].choice.q			小紙問：兩樣之中，少爺要哪一樣？	|key=q
+353	skits.json:.SKITS[13].choice.a.label			紙紮鮑魚（分給大家）	|key=label
+354	skits.json:.SKITS[13].choice.a.lines[0]	餓鬼王		少爺萬歲！（聞了一整晚）	|講者：餓鬼王
+355	skits.json:.SKITS[13].choice.b.label			Neckflip 年卡	|key=label
+356	skits.json:.SKITS[13].choice.b.lines[0]	小紙		少爺，卡上寫著：「僅限一部裝置。」你的手機是紙紮的，不算裝置。	|講者：小紙
+357	skits.json:.SKITS[13].choice.b.lines[1]	阿福		……那拿去化寶爐，燒回冥幣。	|講者：阿福
+358	skits.json:.SKITS[14].title			陰間 Tumpang	|key=title
+359	skits.json:.SKITS[14].lines[0]	天花姐		（扶著腰）司機……我叫車半個鐘了……	|講者：天花姐
+360	skits.json:.SKITS[14].lines[1]	牛頭		我到了！我到了！	|講者：牛頭
+361	skits.json:.SKITS[14].lines[2]	天花姐		你在哪裡？	|講者：天花姐
+362	skits.json:.SKITS[14].lines[3]	牛頭		在你後面三公里。	|講者：牛頭
+363	skits.json:.SKITS[14].lines[4]	天花姐		那怎麼叫「到了」？	|講者：天花姐
+364	skits.json:.SKITS[14].lines[5]	牛頭		我的心已經到了。	|講者：牛頭
+365	skits.json:.SKITS[14].lines[6]	天花姐		哎喲……可以讓我躺在車頂嗎？我的腰坐不下去。	|講者：天花姐
+366	skits.json:.SKITS[14].lines[7]	牛頭		可以！不過車頂另外收費，再加下雨 surge，車費三倍。	|講者：牛頭
+367	skits.json:.SKITS[14].lines[8]	天花姐		陰間哪裡有下雨？	|講者：天花姐
+368	skits.json:.SKITS[14].lines[9]	牛頭		剛剛水鬼經過。	|講者：牛頭
+369	skits.json:.SKITS[15].title			死了也續費	|key=title
+370	skits.json:.SKITS[15].lines[0]	孤寒鬼		（打著算盤）不對勁。我死了三年，信用卡每個月還在扣錢。	|講者：孤寒鬼
+371	skits.json:.SKITS[15].lines[1]	遊魂阿強		扣什麼？	|講者：遊魂阿強
+372	skits.json:.SKITS[15].lines[2]	孤寒鬼		Neckflip、Sputify、雲端相簿，還有一個我都忘了是什麼的 app。	|講者：孤寒鬼
+373	skits.json:.SKITS[15].lines[3]	遊魂阿強		取消就好了嘛。	|講者：遊魂阿強
+374	skits.json:.SKITS[15].lines[4]	孤寒鬼		要 OTP。OTP 發到我的手機，手機跟我一起火化了。	|講者：孤寒鬼
+375	skits.json:.SKITS[15].lines[5]	遊魂阿強		打給客服啦。	|講者：遊魂阿強
+376	skits.json:.SKITS[15].lines[6]	孤寒鬼		客服說要本人親自去分行。我本人在山上，分行說要預約。	|講者：孤寒鬼
+377	skits.json:.SKITS[15].lines[7]	遊魂阿強		那你怎麼辦？要不要買份保障？	|講者：遊魂阿強
+378	skits.json:.SKITS[15].lines[8]	孤寒鬼		不用。我一輩子省到底，死了才開始亂花。	|講者：孤寒鬼
+379	skits.json:.SKITS[16].title			陰間空氣指數三百	|key=title
+380	skits.json:.SKITS[16].lines[0]	白無常		（咳咳）陽間的煙霾飄下來了，今天陰間空氣指數三百。	|講者：白無常
+381	skits.json:.SKITS[16].lines[1]	黑無常		看不到人。	|講者：黑無常
+382	skits.json:.SKITS[16].lines[2]	白無常		上面說能見度太低，今天勾魂暫停。	|講者：白無常
+383	skits.json:.SKITS[16].lines[4]	白無常		不過我剛剛已經勾錯兩個了。全部戴口罩，長得一模一樣。	|講者：白無常
+384	skits.json:.SKITS[16].lines[5]	黑無常		放回去。	|講者：黑無常
+385	skits.json:.SKITS[16].lines[6]	白無常		放不回去。他們下來了，說不想回上面——上面煙更大。	|講者：白無常
+386	skits.json:.SKITS[17].title			歌台第一排	|key=title
+387	skits.json:.SKITS[17].lines[0]	阿福		七月歌台，第一排為什麼沒人坐？	|講者：阿福
+388	skits.json:.SKITS[17].lines[1]	餓鬼王		留給我們的！陽間的人很有禮貌，每年都留第一排。	|講者：餓鬼王
+389	skits.json:.SKITS[17].lines[2]	笑死鬼		哈哈哈哈！VIP 位啊！	|講者：笑死鬼
+390	skits.json:.SKITS[17].lines[3]	阿福		那為什麼你們一臉痛苦？	|講者：阿福
+391	skits.json:.SKITS[17].lines[4]	餓鬼王		第一排最靠近喇叭。他們唱到走音走到外太空，我們又不能走——坐第一排中途離場，很沒禮貌。	|講者：餓鬼王
+392	skits.json:.SKITS[17].lines[5]	笑死鬼		哈哈哈，又走音！又走音！	|講者：笑死鬼
+393	skits.json:.SKITS[17].lines[6]	餓鬼王		最慘是主持人每晚都謝謝我們：「謝謝前排的朋友，每年都來捧場！」	|講者：餓鬼王
+394	skits.json:.SKITS[17].lines[7]	阿福		他看不到你們啊。	|講者：阿福
+395	skits.json:.SKITS[17].lines[8]	餓鬼王		他不用看到。他知道我們不敢走。	|講者：餓鬼王
+396	skits.json:.SKITS[18].title			鬼故事比賽	|key=title
+397	skits.json:.SKITS[18].lines[0]	水鬼		今晚輪到我講鬼故事。有一晚，有個人回到公司……老闆跟他說：「今年沒有花紅。」	|講者：水鬼
+398	skits.json:.SKITS[18].lines[1]	天花姐		哎喲——好恐怖！	|講者：天花姐
+399	skits.json:.SKITS[18].lines[2]	水鬼		還沒完。老闆又說：「不過，我們是一家人。」	|講者：水鬼
+400	skits.json:.SKITS[18].lines[3]	天花姐		輪到我。有個女人，供房子供了三十年……銀行打電話來：「升息。」	|講者：天花姐
+401	skits.json:.SKITS[18].lines[4]	水鬼		（全身發抖）……	|講者：水鬼
+402	skits.json:.SKITS[18].lines[5]	阿福		我講個最恐怖的。	|講者：阿福
+403	skits.json:.SKITS[18].lines[7]	阿福		星期天晚上十一點，手機震了一下。	|講者：阿福
+404	skits.json:.SKITS[18].lines[8]	旁白		兩隻鬼當場嚇得躺平。	|講者：旁白
+405	skits.json:.SKITS[19].title			系統客服熱線	|key=title
+406	skits.json:.SKITS[19].lines[0]	阿福		我要投訴。	|講者：阿福
+407	skits.json:.SKITS[19].lines[1]	系統		叮！歡迎致電陰司 KPI 系統客服熱線～查詢 KPI 請按 1，申請加班請按 2，投訴請按 3。	|講者：系統
+408	skits.json:.SKITS[19].lines[3]	系統		親，投訴熱線暫時繁忙，您是第九千九百九十九位。等候期間，可以按 2 申請加班哦～	|講者：系統
+409	skits.json:.SKITS[19].lines[4]	阿福		我等。	|講者：阿福
+410	skits.json:.SKITS[19].lines[5]	系統		親，預計等候時間：三百年。為了不浪費您寶貴的時間，系統已自動幫您按了 2。	|講者：系統
+411	skits.json:.SKITS[19].lines[7]	系統		感謝您的來電！您的投訴對我們非常重要，所以我們會好好保存，永遠不處理呢親～	|講者：系統
+412	skits.json:.SKITS[20].title			11.11 包裹	|key=title
+413	skits.json:.SKITS[20].lines[0]	牛頭		小紙！你的包裹！	|講者：牛頭
+414	skits.json:.SKITS[20].lines[1]	小紙		謝謝牛頭大哥！咦，App 說三天前已經送到了。	|講者：小紙
+415	skits.json:.SKITS[20].lines[2]	牛頭		對啊，我放在你墳頭。	|講者：牛頭
+416	skits.json:.SKITS[20].lines[3]	小紙		我沒有墳啊，我是紙紮的。	|講者：小紙
+417	skits.json:.SKITS[20].lines[4]	牛頭		……那我放在哪裡了？	|講者：牛頭
+418	skits.json:.SKITS[20].lines[5]	牛頭		啊！想起來了，我看到一個爐子很像信箱，就塞進去了。	|講者：牛頭
+419	skits.json:.SKITS[20].lines[6]	小紙		那個是化寶爐啊！	|講者：小紙
+420	skits.json:.SKITS[20].lines[7]	牛頭		放心，它會燒回給你。	|講者：牛頭
+421	skits.json:.SKITS[20].lines[8]	小紙		裡面是我買的防火噴霧……	|講者：小紙
+422	skits.json:.SKITS[20].lines[9]	牛頭		那現在你知道它有沒有效了。	|講者：牛頭
+423	skits.json:.SKITS[21].title			托夢	|key=title
+424	skits.json:.SKITS[21].lines[0]	小紙		少爺，今晚可以托夢，你可以進夫人的夢裡跟她講兩句。	|講者：小紙
+425	skits.json:.SKITS[21].lines[1]	阿福		好。我想了很久要說什麼——	|講者：阿福
+426	skits.json:.SKITS[21].lines[2]	旁白		阿福一走進夢裡，發現媽媽在夢中……也在看直播。	|講者：旁白
+427	skits.json:.SKITS[21].lines[3]	媽		等一下哦，三、二、一，上鏈接！	|講者：媽
+428	skits.json:.SKITS[21].lines[4]	小紙		少爺，托夢時間只剩一分鐘，你挑一句講。	|講者：小紙
+429	skits.json:.SKITS[21].choice.q			只剩一分鐘。你對媽媽說：	|key=q
+430	skits.json:.SKITS[21].choice.a.label			「媽，記得吃飯。」	|key=label
+431	skits.json:.SKITS[21].choice.a.lines[0]	旁白		媽媽停下手，看著鏡頭，很久沒有說話。	|講者：旁白
+432	skits.json:.SKITS[21].choice.a.lines[1]	媽		你也是。記得吃飯。	|講者：媽
+433	skits.json:.SKITS[21].choice.b.label			「媽，下期萬字開 0247。」	|key=label
+434	skits.json:.SKITS[21].choice.b.lines[0]	媽		好！你爸會很開心！	|講者：媽
+435	skits.json:.SKITS[21].choice.b.lines[1]	旁白		第二天早上，阿爸買了一百塊 0247。開彩：7420。	|講者：旁白
+436	skits.json:.SKITS[21].choice.b.lines[2]	小紙		少爺，倒過來了。	|講者：小紙
+437	skits.json:.SKITS[22].title			地府年終晚宴	|key=title
+438	skits.json:.SKITS[22].lines[0]	黃總		各位同事！年終晚宴，lucky draw 時間！	|講者：黃總
+439	skits.json:.SKITS[22].lines[1]	黃總		三獎：有薪假一天。得主是……系統！	|講者：黃總
+440	skits.json:.SKITS[22].lines[2]	白無常		系統放不了假啊。	|講者：白無常
+441	skits.json:.SKITS[22].lines[3]	黃總		所以說是心意。二獎：投胎優先證。得主……我丈母娘。	|講者：黃總
+442	skits.json:.SKITS[22].lines[4]	阿福		你丈母娘也在下面？	|講者：阿福
+443	skits.json:.SKITS[22].lines[5]	黃總		她在上面。她是贊助人。	|講者：黃總
+444	skits.json:.SKITS[22].lines[6]	白無常		那頭獎呢？	|講者：白無常
+445	skits.json:.SKITS[22].lines[7]	黃總		頭獎我自己抽中，這叫 synergy。最後，所有沒抽中的同事都有一份紀念品——	|講者：黃總
+446	skits.json:.SKITS[22].lines[8]	黃總		明年的 KPI。	|講者：黃總
+447	skits.json:.SKITS[23].title			河底招聘	|key=title
+448	skits.json:.SKITS[23].lines[0]	水鬼		阿福，幫我看看這份招聘廣告。三年了都沒有鬼 apply。	|講者：水鬼
+449	skits.json:.SKITS[23].lines[1]	阿福		（念出來）「誠聘河底巡邏員，限鬼。包吃包住，永久合約，二十四小時待命。」	|講者：阿福
+450	skits.json:.SKITS[23].lines[2]	水鬼		條件很好啊。	|講者：水鬼
+451	skits.json:.SKITS[23].lines[3]	阿福		你寫「二十四小時待命」，沒有鬼敢來。	|講者：阿福
+452	skits.json:.SKITS[23].lines[4]	水鬼		那要怎麼寫？	|講者：水鬼
+453	skits.json:.SKITS[23].lines[5]	阿福		寫「work-life balance」、「彈性上班」、「年輕有活力的團隊」。	|講者：阿福
+454	skits.json:.SKITS[23].lines[6]	旁白		水鬼照著改了。第二天早上，收到三百份 CV。	|講者：旁白
+455	skits.json:.SKITS[23].lines[7]	水鬼		全部都是過勞死的……他們說，選河底是因為手機收不到訊號。	|講者：水鬼
+456	skits.json:.SKITS[24].title			黑無常學笑	|key=title
+457	skits.json:.SKITS[24].lines[0]	白無常		師弟，上面做了客戶滿意度調查。你的分數：零點三。	|講者：白無常
+458	skits.json:.SKITS[24].lines[1]	黑無常		滿分呢？	|講者：黑無常
+459	skits.json:.SKITS[24].lines[2]	白無常		十分。客戶說你太嚴肅，要多一點笑容。來，跟著我笑：一見——生財！	|講者：白無常
+460	skits.json:.SKITS[24].lines[4]	白無常		嘴角往上。	|講者：白無常
+461	skits.json:.SKITS[24].lines[5]	旁白		黑無常慢慢咧開了嘴。	|講者：旁白
+462	skits.json:.SKITS[24].lines[6]	小紙		少爺——救命啊——！	|講者：小紙
+463	skits.json:.SKITS[24].lines[7]	白無常		好多了！以前客人是悶死的，現在至少是嚇死的。	|講者：白無常
+464	skits.json:.SKITS[24].lines[8]	黑無常		天下太平。	|講者：黑無常
+465	skits.json:.SKITS[25].title			討債鬼上門	|key=title
+466	skits.json:.SKITS[25].lines[0]	討債鬼		陳大福！還錢！你信用卡欠四千二！	|講者：討債鬼
+467	skits.json:.SKITS[25].lines[1]	阿福		我死了。	|講者：阿福
+468	skits.json:.SKITS[25].lines[2]	討債鬼		死了也要還。利息照算，天天複利。	|講者：討債鬼
+469	skits.json:.SKITS[25].lines[3]	阿福		我沒錢。	|講者：阿福
+470	skits.json:.SKITS[25].lines[4]	討債鬼		沒問題，我們有分期：分一千年，月供一塊。	|講者：討債鬼
+471	skits.json:.SKITS[25].lines[5]	阿福		……那還蠻划算的。	|講者：阿福
+472	skits.json:.SKITS[25].lines[6]	討債鬼		還有，你的學債。	|講者：討債鬼
+473	skits.json:.SKITS[25].lines[7]	阿福		我死了都還沒還完？	|講者：阿福
+474	skits.json:.SKITS[25].lines[8]	討債鬼		學債是世界上唯一一樣，比我們鬼還長命的東西。	|講者：討債鬼
+475	skits.json:.SKITS[26].title			買萬字	|key=title
+476	skits.json:.SKITS[26].lines[0]	賭鬼		阿福！你剛死沒多久，跟上面還有感應。報個號碼來！	|講者：賭鬼
+477	skits.json:.SKITS[26].lines[1]	阿福		我生前連自己什麼時候死都不知道，哪知道開什麼號碼？	|講者：阿福
+478	skits.json:.SKITS[26].lines[2]	賭鬼		那你幾點死的？	|講者：賭鬼
+479	skits.json:.SKITS[26].lines[3]	阿福		兩點四十七分。	|講者：阿福
+480	skits.json:.SKITS[26].lines[4]	賭鬼		0247！這一把一定翻本！	|講者：賭鬼
+481	skits.json:.SKITS[26].choice.q			賭鬼邀你合資買 0247。	|key=q
+482	skits.json:.SKITS[26].choice.a.label			合資	|key=label
+483	skits.json:.SKITS[26].choice.a.lines[0]	旁白		開彩：7420。	|講者：旁白
+484	skits.json:.SKITS[26].choice.a.lines[1]	賭鬼		又差一點點！我這輩子，每次都差一點點！	|講者：賭鬼
+485	skits.json:.SKITS[26].choice.a.lines[2]	阿福		你這輩子已經結束了。	|講者：阿福
+486	skits.json:.SKITS[26].choice.a.lines[3]	賭鬼		所以下輩子一定翻本！	|講者：賭鬼
+487	skits.json:.SKITS[26].choice.b.label			不合資	|key=label
+488	skits.json:.SKITS[26].choice.b.lines[0]	賭鬼		你不合資，那你就錯過了整個人生！	|講者：賭鬼
+489	skits.json:.SKITS[26].choice.b.lines[1]	阿福		我已經沒有人生了。	|講者：阿福
+490	skits.json:.SKITS[26].choice.b.lines[2]	賭鬼		……那你錯過了整個死後。	|講者：賭鬼
+491	skits.json:.SKITS[27].lines[0]	白無常		通告！地府集團實行 hot desking，以後沒有固定座位，先到先得！	|講者：白無常
+492	skits.json:.SKITS[27].lines[1]	老殭		本官膝蓋不會彎，從來都沒有座位。	|講者：老殭
+493	skits.json:.SKITS[27].lines[2]	天花姐		哎喲……我的位子是天花板，沒人跟我搶。	|講者：天花姐
+494	skits.json:.SKITS[27].lines[3]	白無常		天花板也要預約。（看一下平板）天花板 A 區，已經被牛頭訂了。	|講者：白無常
+495	skits.json:.SKITS[27].lines[4]	天花姐		他上不去的啊！	|講者：天花姐
+496	skits.json:.SKITS[27].lines[5]	白無常		他訂來放雜物。	|講者：白無常
+497	skits.json:.SKITS[27].lines[6]	老殭		那本官呢？	|講者：老殭
+498	skits.json:.SKITS[27].lines[7]	白無常		大人您站著，就是 standing desk。全公司最健康的員工。	|講者：白無常
+499	skits.json:.SKITS[28].title			陳總的風水位	|key=title
+500	skits.json:.SKITS[28].lines[0]	旁白		回陽間值夜班之前，阿福和小紙在二十三樓等人下班。陳總還沒走。	|講者：旁白
+501	skits.json:.SKITS[28].lines[1]	陳總		Master Lee 說這層樓陰氣重，叫我多擺三個水晶球。	|講者：陳總
+502	skits.json:.SKITS[28].lines[2]	阿福		（小小聲）他看不到我們。	|講者：阿福
+503	skits.json:.SKITS[28].lines[3]	小紙		少爺，他把水晶球擺在你以前的位子。	|講者：小紙
+504	skits.json:.SKITS[28].lines[4]	陳總		Master Lee 還說，以前有個員工在這裡過世，他的位子風水最好——旺老闆。	|講者：陳總
+505	skits.json:.SKITS[28].lines[5]	阿福		……我的位子旺他？	|講者：阿福
+506	skits.json:.SKITS[28].lines[6]	陳總		從明天開始，我坐這個位子。不過椅子要換，死人坐過的椅子，不吉利。	|講者：陳總
+507	skits.json:.SKITS[28].lines[7]	小紙		少爺，他要你的運，不要你的椅子。	|講者：小紙
+508	skits.json:.SKITS[29].lines[0]	DJ		午夜怪談熱線 FM 4.44。今晚的題目：「你最近有什麼煩惱？」第一位聽眾。	|講者：DJ
+509	skits.json:.SKITS[29].lines[1]	Penanggal		DJ，我的頭晚上出去巡村，回到家，發現身體被人移了位置。	|講者：Penanggal
+510	skits.json:.SKITS[29].lines[2]	DJ		有沒有報警？	|講者：DJ
+511	skits.json:.SKITS[29].lines[3]	Penanggal		有。警察叫我出示身份證。身份證在身體那邊。	|講者：Penanggal
+512	skits.json:.SKITS[29].lines[4]	DJ		明白。下一位。	|講者：DJ
+513	skits.json:.SKITS[29].lines[5]	老殭		本官想問，世上有沒有一種床，站著也睡得著？	|講者：老殭
+514	skits.json:.SKITS[29].lines[6]	DJ		有，叫 LRT 尖峰時間。最後一位。	|講者：DJ
+515	skits.json:.SKITS[29].lines[7]	阿福		DJ，我死了以後終於不用上班，可是我睡不著。	|講者：阿福
+516	skits.json:.SKITS[29].lines[9]	阿福		我習慣了每晚兩點四十七分醒一下，看看老闆有沒有 ApaKhabar。	|講者：阿福
+517	skits.json:.SKITS[29].lines[10]	DJ		……下一首歌，送給陳先生。祝你早日失憶。	|講者：DJ
+518	skits.json:.SKITS[30].lines[1]	主旨		七月出差安排（請勿回覆）	|講者：主旨
+519	skits.json:.SKITS[30].lines[2]	內文		各位同事：鬼門開放期間，全體員工須返回陽間出差三十日。交通津貼：零。膳食：自行尋找供奉。如家屬沒有燒東西，屬個人問題，公司概不負責。	|講者：內文
+520	skits.json:.SKITS[30].lines[3]	內文		另外，今年起出差也須打卡。打卡機設於陽間各大十字路口，遲到三次視為自動離職，下輩子再見。	|講者：內文
+521	skits.json:.SKITS[30].lines[4]	附件		七月 KPI.xlsx（三百 MB）	|講者：附件
+522	skits.json:.SKITS[31].title			保障你那根釘	|key=title
+523	skits.json:.SKITS[31].lines[0]	遊魂阿強		Pontianak 小姐，你幾十年沒買過保險，很危險的！	|講者：遊魂阿強
+524	skits.json:.SKITS[31].lines[1]	Pontianak		嘻——我已經死了，sayang。	|講者：Pontianak
+525	skits.json:.SKITS[31].lines[2]	遊魂阿強		所以才要買嘛，鬼壽保險！保你後頸那根釘。萬一掉了，全額賠償，還包上門幫你釘回去。	|講者：遊魂阿強
+526	skits.json:.SKITS[31].lines[3]	Pontianak		誰上門？	|講者：Pontianak
+527	skits.json:.SKITS[31].lines[4]	遊魂阿強		我咯。	|講者：遊魂阿強
+528	skits.json:.SKITS[31].lines[5]	Pontianak		上一個說會來的男人，我等了他一整晚。	|講者：Pontianak
+529	skits.json:.SKITS[31].lines[6]	遊魂阿強		放心！我條款上寫得清清楚楚：上門時間，七至十四個工作天。	|講者：遊魂阿強
+530	skits.json:.SKITS[31].lines[7]	Pontianak		Alamak……你跟他一樣。	|講者：Pontianak
+531	skits.json:.SKITS[32].title			殭屍刷卡	|key=title
+532	skits.json:.SKITS[32].lines[0]	馬面		（擋住閘口）兩位大人，過關要刷卡。	|講者：馬面
+533	skits.json:.SKITS[32].lines[1]	老殭		本官的卡在此。	|講者：老殭
+534	skits.json:.SKITS[32].lines[2]	馬面		刷卡位在腰那麼低，你要彎腰。	|講者：馬面
+535	skits.json:.SKITS[32].lines[4]	老殭		本官與部下，膝蓋腰骨，皆是直的。	|講者：老殭
+536	skits.json:.SKITS[32].lines[5]	馬面		那你們兩百年來怎麼過關的？	|講者：馬面
+537	skits.json:.SKITS[32].lines[6]	老殭		跳過去。	|講者：老殭
+538	skits.json:.SKITS[32].lines[7]	馬面		我守了這麼多年閘口，第一次看到有人逃票逃得這麼理直氣壯。	|講者：馬面
+539	skits.json:.SKITS[33].title			全勤獎	|key=title
+540	skits.json:.SKITS[33].lines[0]	冼小姐		親愛的同事～好消息！陽間公司的 HR 系統跟我們對接了。你上個月：全勤。	|講者：冼小姐
+541	skits.json:.SKITS[33].lines[1]	阿福		我死了欸。	|講者：阿福
+542	skits.json:.SKITS[33].lines[2]	冼小姐		打卡機每天早上八點五十九分都認得出你的臉，還跟你說「早安」。	|講者：冼小姐
+543	skits.json:.SKITS[33].lines[3]	阿福		可能我的臉跟死之前沒分別：一樣白，一樣累，一樣沒表情。	|講者：阿福
+544	skits.json:.SKITS[33].lines[4]	冼小姐		年底還有全勤獎。老闆在台上說：「大家要向他學習。」台下同事全部低下頭。	|講者：冼小姐
+545	skits.json:.SKITS[33].lines[5]	阿福		那薪水呢？	|講者：阿福
+546	skits.json:.SKITS[33].lines[6]	冼小姐		你死的第二天就停了。整間公司，只有這個部門效率最高。	|講者：冼小姐
+547	skits.json:.SKITS[33].lines[7]	冼小姐		系統還幫你打了今年的績效：「符合期望」。	|講者：冼小姐
+548	skits.json:.SKITS[33].lines[8]	阿福		我活著拼死拼活，是「有待改進」。	|講者：阿福
+549	skits.json:.SKITS[33].lines[9]	冼小姐		所以你現在才是公司最理想的員工：準時出現，不講話，不用發薪水。	|講者：冼小姐
+550	skits.json:.SKITS[34].title			年度報告 PPT	|key=title
+551	skits.json:.SKITS[34].lines[0]	黃總		阿福，幫我做份落魄村年度報告 PPT。用公司模板，第一頁標題：「回顧與展望」。	|講者：黃總
+552	skits.json:.SKITS[34].lines[1]	阿福		……我喪禮那份 PPT，也是用這個模板。	|講者：阿福
+553	skits.json:.SKITS[34].lines[2]	黃總		是不是效果很好？	|講者：黃總
+554	skits.json:.SKITS[34].lines[3]	阿福		第三頁有個圖表，我每年的 OT 時數，那條線一直往上，最後一年斷了。同事解釋：「這是他的成長曲線。」台下有人在抄筆記。	|講者：阿福
+555	skits.json:.SKITS[34].lines[4]	小紙		少爺，第四頁「主要成就」寫什麼？	|講者：小紙
+556	skits.json:.SKITS[34].lines[5]	阿福		從不遲到，從不拒絕加班，在會議上堅持到最後一刻。	|講者：阿福
+557	skits.json:.SKITS[34].lines[6]	黃總		好！這次照抄！第五頁「經驗教訓」呢？	|講者：黃總
+558	skits.json:.SKITS[34].lines[7]	阿福		上次留白：「這一頁，留給大家自己思考。」全場同事第一次真的在思考。	|講者：阿福
+559	skits.json:.SKITS[34].lines[8]	黃總		這次也留白，省時間。最後一頁 Q&A。	|講者：黃總
+560	skits.json:.SKITS[34].lines[9]	小紙		少爺，上次 Q&A 有人發問嗎？	|講者：小紙
+561	skits.json:.SKITS[34].lines[10]	阿福		有。我表姐舉手：「他那輛車，現在誰在開？」	|講者：阿福
+562	skits.json:.SKITS[34].lines[11]	黃總		（認真地記下來）好問題。那輛車現在誰在開？	|講者：黃總
+563	skits.json:.SKITS[35].title			打工鬼年度報告	|key=title
+564	skits.json:.SKITS[35].lines[0]	系統		叮！親的《打工鬼年度報告》已生成～	|講者：系統
+565	skits.json:.SKITS[35].lines[1]	系統		本年度，親共回覆「收到」三千一百九十次。最後一次，未送達。	|講者：系統
+566	skits.json:.SKITS[35].lines[2]	阿福		……因為那時候我已經走了。	|講者：阿福
+567	skits.json:.SKITS[35].lines[3]	系統		親的加班時數，打敗了全公司 99% 的同事！	|講者：系統
+568	skits.json:.SKITS[35].lines[4]	阿福		剩下那 1% 是誰？	|講者：阿福
+569	skits.json:.SKITS[35].lines[5]	系統		是老闆養的魚呢親。牠也從沒下過班。	|講者：系統
+570	skits.json:.SKITS[35].lines[6]	系統		年度關鍵字：「好」。年度歌曲：鍵盤聲。年度最長相處對象：會議室的冷氣。	|講者：系統
+571	skits.json:.SKITS[35].lines[7]	阿福		可以不要分享嗎？	|講者：阿福
+572	skits.json:.SKITS[35].lines[8]	系統		已自動分享至全地府，獲得一則留言：「同款。」	|講者：系統
+573	skits.json:.SKITS[36].title			系統：今日星期六	|key=title
+574	skits.json:.SKITS[36].lines[0]	系統		叮。陰司好好系統提醒你：今天是星期六。	|講者：系統
+575	skits.json:.SKITS[36].lines[1]	阿福		那又怎樣？	|講者：阿福
+576	skits.json:.SKITS[36].lines[2]	系統		意思是你可以不用做事呀，親。	|講者：系統
+577	skits.json:.SKITS[36].lines[3]	阿福		……我可以先去砍兩棵樹嗎？	|講者：阿福
+578	skits.json:.SKITS[36].lines[5]	阿福		不做事，我好怕。	|講者：阿福
+579	skits.json:.SKITS[36].lines[6]	系統		親，這叫工傷。陰司好好系統已幫你預約：天花姐，按摩，三點。	|講者：系統
+580	skits.json:.SKITS[36].lines[7]	阿福		她的腰比我還差。	|講者：阿福
+581	skits.json:.SKITS[36].lines[8]	系統		所以她最明白你呀，親。	|講者：系統
+582	standup.json:.SU_BITS[0].title			凶宅打七折	|key=title
+583	standup.json:.SU_BITS[0].hint			序章之後	|key=hint
+584	standup.json:.SU_BITS[0].lines[0][0]			大家好，我是阿福。今天想跟大家講一件很傷心的事：我，被人砍價了。	|key=lines
+585	standup.json:.SU_BITS[0].lines[1][0]			我是死在公司會議室的，跟屋子沒關係。不過死了以後，我常常回家弄點動靜：開開燈、摔個碗，讓我媽知道我還想著她。結果她跟我爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有一點小故事。	|key=lines
+586	standup.json:.SU_BITS[0].lines[2][0]			有一點小故事。我是一個人來的啊，不是一個故事。	|key=lines
+587	standup.json:.SU_BITS[0].lines[3][0]			第一對買家來看屋。太太一進門就小小聲問：「這間屋……是不是有那個？」中介很專業：「安娣放心，這間很熱鬧的。」	|key=lines
+588	standup.json:.SU_BITS[0].lines[4][0]			先生馬上拿手機按計算機：「有那個的話，再便宜五萬。」五萬！我幫你看了三年門、趕了三年老鼠，我只值五萬？隔壁有白蟻那間，都便宜八萬。我連白蟻都比不過。	|key=lines
+589	standup.json:.SU_BITS[0].lines[4][1].t			哈哈哈哈！白蟻贏你！	|key=t
+590	standup.json:.SU_BITS[0].lines[4][1].back			對，白蟻至少有隊友。	|key=back
+591	standup.json:.SU_BITS[0].lines[5][0]			我很生氣，那天晚上就去嚇他們：燈開開關關、開開關關。太太尖叫，先生很冷靜，拿出手機拍：「你看，燈閃成這樣，電線有問題，再便宜兩萬。」	|key=lines
+592	standup.json:.SU_BITS[0].lines[6][0]			我越努力嚇人，屋子就越便宜。最後成交價：七折。原來我在這個家最大的貢獻，是讓屋子打折。	|key=lines
+593	standup.json:.SU_BITS[0].lines[7][0]			新屋主搬進來第一天，在門口貼了一張紙：「屋內須知。一，晚上十一點以後不准開關燈。二，廁所用完要沖水。」	|key=lines
+594	standup.json:.SU_BITS[0].lines[8][0]			我在這間屋子長大三十年，死了三年都沒搬走，現在回家，第一次要看別人的屋規。我變成租客了。	|key=lines
+595	standup.json:.SU_BITS[0].end			台下馬上有一隻遊魂舉手：「那間還有得租嗎？」	|key=end
+596	standup.json:.SU_BITS[1].title			你相信我	|key=title
+597	standup.json:.SU_BITS[1].hint			第一章之後	|key=hint
+598	standup.json:.SU_BITS[1].lines[0][0]			朋友，你相信我，這是一個改變人生的機會。……我就是這樣，被老虎吃掉的。	|key=lines
+599	standup.json:.SU_BITS[1].lines[1][0]			我是倀鬼，為虎作倀的那個倀。三百年前，我在山上被老虎咬死。規矩是這樣：被老虎吃掉的人不能走，要帶下一個人來給它吃，才可以收工。	|key=lines
+600	standup.json:.SU_BITS[1].lines[2][0]			我當然不會講「來給老虎吃」啦，沒人會來的嘛。我講：「兄弟，有沒有興趣認識一個大哥？很有實力，很照顧自己人。」	|key=lines
+601	standup.json:.SU_BITS[1].lines[3][0]			第一個是我表哥。他問我危不危險，我說：「我自己也在裡面，你看我，有怎樣嗎？」他看看我，臉青青的——他說好。	|key=lines
+602	standup.json:.SU_BITS[1].lines[4][0]			表哥被吃了，也變成倀鬼，做我的 downline。他再去找他的同學、他的鄰居、他的前女友。三百年下來，我們團隊九百個人。老虎每年開大會，頒一個獎給我：鑽石級倀鬼。	|key=lines
+603	standup.json:.SU_BITS[1].lines[5][0]			台下九百個鬼一起拍手，全部都是被我害死的，全部都很感謝我。	|key=lines
+604	standup.json:.SU_BITS[1].lines[5][1].h		dict_key	遊魂阿強	|key=h
+605	standup.json:.SU_BITS[1].lines[5][1].t			那你們有沒有買保險的？	|key=t
+606	standup.json:.SU_BITS[1].lines[5][1].back			有，受益人寫老虎。	|key=back
+607	standup.json:.SU_BITS[1].lines[6][0]			我最佩服你們現在的人。我們以前要騙才有人來，你們是自己報名。網上一個課程：「三個月財務自由」，四千九，大家排隊轉帳。老虎吃了三百年，都沒吃得這麼飽過。	|key=lines
+608	standup.json:.SU_BITS[1].lines[7][0]			上個月，老虎老了，牙齒全部掉光，咬不動了。我很緊張，問它：「那我們怎麼辦？」它看著我，很慈祥：「不用咬了，你們繼續找人就好。」	|key=lines
+609	standup.json:.SU_BITS[1].lines[8][0]			我那時候才明白：三百年來，吃人的，從來都不是老虎。	|key=lines
+610	standup.json:.SU_BITS[1].end			散場後，有三隻鬼在後台排隊問：「入會要多少錢？」	|key=end
+611	standup.json:.SU_BITS[2].title			其實還好	|key=title
+612	standup.json:.SU_BITS[2].hint			第二章之後	|key=hint
+613	standup.json:.SU_BITS[2].lines[0][0]			（整理衣領）你們怕鬼，那鬼怕什麼？鬼怕聻。人死了變鬼，鬼死了變聻。我下個月，就要從鬼降級成聻。	|key=lines
+614	standup.json:.SU_BITS[2].lines[1][0]			其實還好。我生前是中產，有車、有屋子、有一張金卡。中產是什麼？窮人覺得你有錢，有錢人覺得你窮，銀行覺得你剛剛好——剛剛好可以借。	|key=lines
+615	standup.json:.SU_BITS[2].lines[2][0]			我以為我站在中間，很安全，上面有人，下面也有人。後來公司一裁員我才知道，中產不是一層樓，是一架電梯，只有往下的按鈕。	|key=lines
+616	standup.json:.SU_BITS[2].lines[3][0]			死了變成鬼，以為到底了。結果下面也要供屋子：陰宅，三十五年分期。	|key=lines
+617	standup.json:.SU_BITS[2].lines[4][0]			其實還好。我上個月去查 EPF，第三戶口剩四十八塊，最少五十才能領。連我自己的錢，都嫌我不夠格。	|key=lines
+618	standup.json:.SU_BITS[2].lines[4][1].t			才差兩塊錢嘛！借你，利息三分！	|key=t
+619	standup.json:.SU_BITS[2].lines[4][1].back			謝謝。其實還好。	|key=back
+620	standup.json:.SU_BITS[2].lines[5][0]			我問下面的聻：「下面還有沒有？」他說有。我問叫什麼，他說：「你不用知道，你很快就會知道。」	|key=lines
+621	standup.json:.SU_BITS[2].lines[6][0]			上個禮拜，我遇到以前的老闆。他也下來了，還是鬼，坐在我們上面那一層，喝著拉茶往下看。我忍不住問他：「老闆，你怎麼都沒有掉下來？」	|key=lines
+622	standup.json:.SU_BITS[2].lines[7][0]			他笑一笑：「因為我下面，有你們。」	|key=lines
+623	standup.json:.SU_BITS[2].end			台下很多鬼摸了摸自己的錢包，安靜了很久。	|key=end
+624	standup.json:.SU_BITS[3].title			三十六計	|key=title
+625	standup.json:.SU_BITS[3].hint			第三章之後	|key=hint
+626	standup.json:.SU_BITS[3].lines[0][0]			本官讀了一輩子兵書。死了兩百年才發現：這些兵法，全部跑去了你們的辦公室。	|key=lines
+627	standup.json:.SU_BITS[3].lines[1][0]			先說草船借箭。諸葛亮用草船擋箭，箭自己送上門。你們開會，把實習生推去坐最前面——老闆的箭，全部射在他身上。	|key=lines
+628	standup.json:.SU_BITS[3].lines[2][0]			散會以後，實習生全身插滿了箭。你們把箭拔下來，拿去寫自己的報告。這，就叫「借」。	|key=lines
+629	standup.json:.SU_BITS[3].lines[3][0]			再說空城計。城門大開，城裡沒兵，嚇退敵軍。你們老闆每年都用：「今年公司很困難，沒有花紅。」	|key=lines
+630	standup.json:.SU_BITS[3].lines[4][0]			城門口，停著一輛新跑車。	|key=lines
+631	standup.json:.SU_BITS[3].lines[4][1].t			那要怎麼破他這一計？	|key=t
+632	standup.json:.SU_BITS[3].lines[4][1].back			破不了。城是他的，車也是他的。	|key=back
+633	standup.json:.SU_BITS[3].lines[5][0]			最厲害是諸葛亮那句：「鞠躬盡瘁，死而後已。」你們老闆最喜歡把它裱起來，掛在會議室。	|key=lines
+634	standup.json:.SU_BITS[3].lines[6][0]			本官研究了兩百年，終於明白：死而後已——要等老闆死了，你才可以「已」。	|key=lines
+635	standup.json:.SU_BITS[3].lines[7][0]			所以本官一直站著等。等了兩百年，老闆沒死，大清死了。	|key=lines
+636	standup.json:.SU_BITS[3].end			老殭講完，台下的打工鬼紛紛低頭抄筆記。	|key=end
+637	standup.json:.SU_BITS[4].hint			第四章開始之後	|key=hint
+638	standup.json:.SU_BITS[4].lines[0][0]			（戴著口罩，眨眨眼）各位晚安～第一個問題：我漂亮嗎？……先不要回答，我還沒拿下口罩。	|key=lines
+639	standup.json:.SU_BITS[4].lines[1][0]			我是裂口女。以前我在街口攔住人問：「我漂亮嗎？」你說漂亮，我就拿下口罩：「那現在呢？」嘴巴裂到耳朵。	|key=lines
+640	standup.json:.SU_BITS[4].lines[2][0]			你說不漂亮，我會生氣。你說「還好啦」，我會站在那裡想一整晚——因為劇本沒有寫這個答案。	|key=lines
+641	standup.json:.SU_BITS[4].lines[3][0]			以前大家看到我都很怕。現在？我拿下口罩，一個年輕女生看了看：「姐姐，你是不是剛打完 filler？哪間做的？」	|key=lines
+642	standup.json:.SU_BITS[4].lines[4][0]			我愣住了。做鬼四十幾年，第一次有人跟我要 referral。	|key=lines
+643	standup.json:.SU_BITS[4].lines[5][0]			我想通了，不嚇人了，轉行。現在我在 GoyangGoyang 開直播：「姐妹們～想要我這樣的微笑線，今晚三折，送口罩。」	|key=lines
+644	standup.json:.SU_BITS[4].lines[6][0]			生意好到爆。我問：「我漂亮嗎？」她們答：「漂亮！多少錢？」以前這個問題要人命，現在這個問題要人錢。	|key=lines
+645	standup.json:.SU_BITS[4].lines[6][1].t			哈哈哈哈我要一個！	|key=t
+646	standup.json:.SU_BITS[4].lines[6][1].back			好啊，先付訂金。裂了不退。	|key=back
+647	standup.json:.SU_BITS[4].lines[7][0]			現在輪到你們排隊問我：「姐姐，我漂亮嗎？」我看一看：「還好啦。」	|key=lines
+648	standup.json:.SU_BITS[4].lines[8][0]			她們站在那裡，想了一整晚。	|key=lines
+649	standup.json:.SU_BITS[4].end			散場時，後台排了一條長長的隊，全是來問價的。	|key=end
+650	standup.json:.SU_BITS[5].title			不要抬頭	|key=title
+651	standup.json:.SU_BITS[5].hint			第四章之後	|key=hint
+652	standup.json:.SU_BITS[5].lines[0][0]			不要抬頭。我叫你們不要抬頭——jangan tengok atas。……你看，又高了。	|key=lines
+653	standup.json:.SU_BITS[5].lines[1][0]			我是 Hantu Galah，竹竿鬼。原理很簡單：你越抬頭看我，我就越高；你不看，我就矮下來。很公平，只要你忍得住。	|key=lines
+654	standup.json:.SU_BITS[5].lines[2][0]			我以前在鄉下，一年被人看一兩次，最高也只是椰子樹那麼高。後來搬來 KL，就完蛋了。因為在 KL，每個人每天都在抬頭看——看房價。	|key=lines
+655	standup.json:.SU_BITS[5].lines[3][0]			你們一邊看一邊講：「哇，又漲了。」它就又漲了，跟我同一個原理。我勸過一個年輕人：「兄弟，不要再看了。」他說：「我不看，我媽每天問我幾時買屋。」	|key=lines
+656	standup.json:.SU_BITS[5].lines[4][0]			他媽問一次，我高一層。過年親戚再來一個三連問：幾時買屋？幾時結婚？幾時生孩子？我直接高過 Merdeka 118。	|key=lines
+657	standup.json:.SU_BITS[5].lines[5][0]			全國有三萬多間屋子蓋好了賣不出去，晚上黑漆漆，你們說那裡鬧鬼。我進去看過，沒有鬼。鬼也想住啊，去問銀行，銀行要三個月 salary slip。	|key=lines
+658	standup.json:.SU_BITS[5].lines[5][1].t			冥幣發薪可以嗎？	|key=t
+659	standup.json:.SU_BITS[5].lines[5][1].back			可以。冥幣的話，首期一百億。	|key=back
+660	standup.json:.SU_BITS[5].lines[6][0]			昨晚有個 uncle 終於買到屋子了，貸款三十五年。他很開心，抬頭跟我講：「我終於不用再看了！」	|key=lines
+661	standup.json:.SU_BITS[5].lines[7][0]			他講完，我又高了一截。因為他現在改看利率了。國家銀行每開一次會，我就長高一次，要長三十五年。	|key=lines
+662	standup.json:.SU_BITS[5].end			散場後，全場觀眾低著頭走了出去。	|key=end
+663	standup.json:.SU_BITS[6].title			被 AI 炒了	|key=title
+664	standup.json:.SU_BITS[6].hint			第五章開始之後	|key=hint
+665	standup.json:.SU_BITS[6].lines[0][0]			沒事，我很好。我只是被炒了。我是鬼，被 AI 炒了。	|key=lines
+666	standup.json:.SU_BITS[6].lines[1][0]			我在一間屋子鬧了二十年，資歷最深。半夜開燈關燈、冷氣自己開、電視自己轉台，這些全部是我的 KPI。	|key=lines
+667	standup.json:.SU_BITS[6].lines[2][0]			後來屋主裝了 smart home。燈自己開，冷氣自己開，半夜那個喇叭還會自己笑。我生前就是被嚇死的，死了二十年，又被一個喇叭嚇死一次。	|key=lines
+668	standup.json:.SU_BITS[6].lines[3][0]			屋主也不怕了。燈一閃，他不叫師傅，他叫 Cari：「Hei Cari，不要鬧。」它就不鬧了。我鬧了二十年，從來沒有人好好叫我不要鬧——其實我也會停的嘛。	|key=lines
+669	standup.json:.SU_BITS[6].lines[4][0]			我去 PERKESO 排隊申請失業援助，前面排了五萬多個人，一半穿襯衫打領帶，臉青青，沒人講話。我還以為我走錯路，回到下面去了。	|key=lines
+670	standup.json:.SU_BITS[6].lines[5][0]			櫃檯小姐叫我去 upskill，學 AI。我很認真上了三個月課，學會寫 prompt。第一個 prompt 我打：「幫我嚇人。」它畫了一隻很可愛的鬼在比心。屋主拿去做 ApaKhabar 頭像了。	|key=lines
+671	standup.json:.SU_BITS[6].lines[5][1].t			哈哈哈你用免費版的嘛！	|key=t
+672	standup.json:.SU_BITS[6].lines[5][1].back			付費版要月費，我死了沒薪水。	|key=back
+673	standup.json:.SU_BITS[6].lines[6][0]			上個禮拜停電，整間屋子的 smart home 全部死掉，只剩下我。我用盡二十年的功力：燈閃，門響，冷笑三聲。屋主在黑暗裡一點都不怕，還很開心：「哇，還有備用的！」	|key=lines
+674	standup.json:.SU_BITS[6].lines[7][0]			我被降職了。從鬼，變成 power bank。	|key=lines
+675	standup.json:.SU_BITS[6].end			台下很多鬼掏出手機，悄悄關掉了 Wi-Fi。	|key=end
+676	standup.json:.SU_BITS[7].title			暫時	|key=title
+677	standup.json:.SU_BITS[7].hint			第五章之後	|key=hint
+678	standup.json:.SU_BITS[7].lines[0][0]			（清清喉嚨）各位，關於我的死，我在這裡做一個澄清：我是暫時死了。一暫時，就四十年。	|key=lines
+679	standup.json:.SU_BITS[7].lines[1][0]			一九八六年，我在大道出車禍。醫生看了一眼：「暫時沒有生命跡象。」我就一直等那個「暫時」過去，等到今天。	|key=lines
+680	standup.json:.SU_BITS[7].lines[2][0]			在我們馬來西亞，「暫時」是最長命的兩個字。路暫時封，水暫時停，收費站說暫時收幾年——收到今天，比我還長命。	|key=lines
+681	standup.json:.SU_BITS[7].lines[3][0]			我出事的那條大道，官方說暫時不拓寬，成本太高。我聽了很安慰：四十年來，原來我們兩個一樣，塞在這裡，沒人要救。	|key=lines
+682	standup.json:.SU_BITS[7].lines[4][0]			我下來報到，櫃檯說我的資料正在跟進。我問幾時有結果，他說會盡快。我問盡快是幾時，他說有關當局會通知你。	|key=lines
+683	standup.json:.SU_BITS[7].lines[5][0]			我問有關當局是誰。他看了我很久：「就是你現在在問的這個人。」	|key=lines
+684	standup.json:.SU_BITS[7].lines[5][1].t			喂！我沒講過啊！	|key=t
+685	standup.json:.SU_BITS[7].lines[5][1].back			你看，他在跟進。	|key=back
+686	standup.json:.SU_BITS[7].lines[6][0]			上個月終於輪到我銷案。排了四十年，我很興奮。結果電腦一按，跳出一行字：「系統顯示，此人仍然在世，名下有一張一九八六年的 saman 未還。」	|key=lines
+687	standup.json:.SU_BITS[7].lines[7][0]			我問怎麼可能。他說：技術錯誤，不用擔心——暫時的。	|key=lines
+688	standup.json:.SU_BITS[7].end			散場後，車禍鬼在出口排隊，排了很久。據說是暫時的。	|key=end
+689	standup.json:.SU_BITS[8].title			冥婚要面試	|key=title
+690	standup.json:.SU_BITS[8].hint			第六章開始之後	|key=hint
+691	standup.json:.SU_BITS[8].lines[0][0]			（整一整紅蓋頭）各位，今晚我來澄清一個謠言：冥婚，不是你想娶就娶得到的。要面試的。	|key=lines
+692	standup.json:.SU_BITS[8].lines[1][0]			我家人在路邊放了一封紅包，誰撿到，誰就是我老公。很多人以為是碰運氣，其實紅包裡面有一份表格：學歷、身高、月薪、有沒有房子。	|key=lines
+693	standup.json:.SU_BITS[8].lines[2][0]			第一個撿到的是個 IT 男。我問他：「你有房子嗎？」他說：「我在租。」我說：「我有墳，永久地契。」他當場自卑。	|key=lines
+694	standup.json:.SU_BITS[8].lines[3][0]			第二個是 Tumpang 司機，很有誠意，一撿到就說：「我到了。」結果三個鐘頭後才到。	|key=lines
+695	standup.json:.SU_BITS[8].lines[4][0]			第三個最慘，做 sales 的。一坐下就問：「那你有沒有考慮過買保險？」我說：「我死了。」他說：「那你家人呢？」	|key=lines
+696	standup.json:.SU_BITS[8].lines[4][1].t			那個是我徒弟啦！	|key=t
+697	standup.json:.SU_BITS[8].lines[4][1].back			看得出來。死了都不放過人。	|key=back
+698	standup.json:.SU_BITS[8].lines[5][0]			最後我家人說我太挑，叫我降低要求。我說：「我死了三十年，等了三十年，要求高一點都不行？」	|key=lines
+699	standup.json:.SU_BITS[8].lines[6][0]			我媽說：「你再挑下去，就嫁不出去了。」我說：「媽，我已經死了，最差也不過這樣。」她說：「不是啊，最差是你那些表姐全部都嫁了。」	|key=lines
+700	standup.json:.SU_BITS[8].end			鬼新娘講完，把繡球拋向台下。全場觀眾立刻一哄而散。	|key=end
+701	standup.json:.XO_SCENES.xo_ch3b.lines[7]	媽	yue_only	21:15|還有，你的學債信寄回家了，我一起燒下去給你了	|講者：媽
+702	fem.json		female_variant	陳大福，女，十八歲，死因：過勞。吉隆坡今季第三千二百八十四個。	|男主原句：陳大福，男，三十三歲，死因：過勞。吉隆坡今季第三千二百八十四個。
+703	fem.json		female_variant	陳大福，女，十八歲，死因：過勞。吉隆坡本季第三千二百八十四個。	|男主原句：陳大福，男，三十三歲，死因：過勞。吉隆坡本季第三千二百八十四個。
+704	fem.json		female_variant,yue_only	又一個。你們陽間的大學，現在勾魂都比我們勤快。	|男主原句：又一個。你哋陽間啲公司，勾魂仲勤力過我哋。
+705	fem.json		female_variant	又一個。你們陽間的大學，現在勾魂都比我們勤快。	|男主原句：又一個。你們人間的公司，比我們勾魂還勤快。
+706	fem.json		female_variant,yue_only	等等……我死了？那份作業怎麼辦？九點還要考試——	|男主原句：等等……我死咗？咁份 PPT 點算？黃總話九點要——
+707	fem.json		female_variant	等等……我死了？那份功課怎麼辦？九點還要考試——	|男主原句：等等……我死了？那 PPT 呢？黃總說九點要——
+708	fem.json		female_variant,yue_only	你看，連死了都還在擔心考試。這種鬼，地府最喜歡。	|男主原句：你睇，死咗都仲擔心份 PPT。呢種鬼，地府最鍾意。
+709	fem.json		female_variant	你看，死了還在擔心考試。這種鬼，地府最喜歡。	|男主原句：你看，連死了都在擔心 PPT。這種鬼，地府最喜歡。
+710	fem.json		female_variant	凌晨兩點四十七分，吉隆坡某大學，二十四小時自修室。	|男主原句：凌晨兩點四十七分，吉隆坡某商業大樓二十三樓。
+711	fem.json		female_variant	陳大福，十八歲。在按下「傳送」的同時，她的心臟按下了「關機」。	|男主原句：陳大福，三十三歲。在按下「傳送」的同時，他的心臟按下了「關機」。
+712	fem.json		female_variant	她人生最後一個念頭是——那個「好」字後面，忘了加句號。	|男主原句：他人生最後一個念頭是——那個「好」字後面，忘了加句號。
+713	fem.json		female_variant	陳大福。同學叫我學霸。	|男主原句：陳大福。公司啲人叫我 Kelvin。
+714	fem.json		female_variant	陳大福。同學都叫我學霸。	|男主原句：陳大福。公司的人叫我 Kelvin。
+715	fem.json		female_variant,yue_only	過勞。死在大學的二十四小時自修室。考試週，我同時在複習三科、趕兩份作業，還幫全組同學補上他們沒做的部分。	|男主原句：過勞。死喺會議室。個會題目叫《如何減少加班》，六點半開，已經係第三次開——專登討論點解頭兩次開到咁夜。
+716	fem.json		female_variant	過勞。死在大學的二十四小時自修室。考試週，我同時在溫三科、趕兩份功課，還替整組同學收尾。	|男主原句：過勞。死在會議室。那個會的題目叫《如何減少加班》，六點半開，已經是第三次開——專門討論為什麼前兩次開到那麼晚。
+717	fem.json		female_variant,yue_only	兩點四十七分，我在分組群組回了一個「好」字，就趴在一疊筆記上，走了。	|男主原句：開到兩點四十七分，我喺枱底覆咗老細一個「好」字，就趴喺手提電腦個鍵盤度，走咗。
+718	fem.json		female_variant	兩點四十七分，我在分組群組回了一個「好」字，就趴在一疊筆記上，走了。	|男主原句：開到兩點四十七分，我在桌子底下回了老闆一個「好」字，就趴在手提電腦的鍵盤上，走了。
+719	fem.json		female_variant	出席紀錄點寫？	|男主原句：會議紀錄點寫？
+720	fem.json		female_variant	出席紀錄怎麼寫？	|男主原句：會議紀錄怎麼寫？
+721	fem.json		female_variant	「B23 號位：霸位一晚，提早離場。」	|男主原句：「與會者一名，提早離場。」
+722	fem.json		female_variant	「B23 號座位：佔位一整晚，提早離場。」	|男主原句：「與會者一名，提前離場。」
+723	fem.json		female_variant,yue_only	第二天早上清潔阿姨經過，看到我還趴著，她說：「這個妹妹好用功。」第三天組員才發現不對勁——因為我沒在群組回「收到」。上大學以來，第一次沒回。	|男主原句：第二朝老細經過，見我仲趴住，佢話：「好！呢個肯搏。」第三日佢先發覺唔對路——因為我冇覆佢 ApaKhabar。入職以嚟，第一次冇覆。
+724	fem.json		female_variant	第二天早上清潔阿姨經過，看到我還趴著，她說：「這個妹妹好用功。」第三天組員才發現不對勁——因為我沒在群組回「收到」。上大學以來，第一次沒回。	|男主原句：第二天早上老闆經過，看到我還趴著，他說：「好！這個肯拼。」第三天他才發現不對勁——因為我沒有回他 ApaKhabar。入職以來，第一次沒回。
+725	fem.json		female_variant	讀緊大學一年級。	|男主原句：打工嘅。
+726	fem.json		female_variant	大學一年級。	|男主原句：打工的。
+727	fem.json		female_variant,yue_only	（馬上合上本子）大學一年級，還是考試週……那你不用審了。你在上面，已經熬過地獄了。	|男主原句：（即刻合埋本簿）咁你唔使審喇。你喺上面，已經捱過地獄。
+728	fem.json		female_variant	（馬上合上本子）大學一年級，還是考試週……那你不用審了。你在上面，已經熬過地獄了。	|男主原句：（馬上合上本子）那你不用審了。你在上面，已經熬過地獄了。
+729	fem.json		female_variant	知。我考試週每日得十分鐘食飯，仲要邊食邊背書。	|男主原句：知。我上世每日晏晝得十分鐘食飯。
+730	fem.json		female_variant	知道。我考試週每天只有十分鐘吃飯，還要邊吃邊背書。	|男主原句：知道。我上輩子每天中午只有十分鐘吃飯。
+731	fem.json		female_variant,yue_only	……這句話，聽起來好像有個真人在背後寫的。	|男主原句：……呢句說話，我好似喺邊度聽過。
+732	fem.json		female_variant	……這句話，聽起來好像有個真人在背後寫的。	|男主原句：……這句話，我好像在哪裡聽過。
+733	fem.json		female_variant,yue_only	阿福：媽媽給你燒了一個傭人。你以前總說要念書，沒時間吃飯、沒時間洗衣服，現在下面有人幫你了。乖，記得吃飯，看書別老是摘下眼鏡揉眼睛。——媽	|男主原句：阿福：媽燒咗個工人俾你。你以前成日話冇時間食飯、冇時間洗衫，而家下面有人幫你喇。乖，記得食飯。——媽
+734	fem.json		female_variant	阿福：媽媽給你燒了一個傭人。你以前總說要溫書，沒時間吃飯、沒時間洗衣服，下面有人幫你了。乖，記得吃飯，看書別老是摘眼鏡揉眼睛。——媽	|男主原句：阿福：媽媽給你燒了一個傭人。你以前總說沒時間吃飯、沒時間洗衣服，下面有人幫你了。乖，記得吃飯。——媽
+735	fem.json		female_variant,yue_only	阿福：媽媽給你燒了一部新手機，叫店家幫你裝好了 ApaKhabar。不過媽想了想，裡面不要裝你那些分組群組。——媽	|男主原句：阿福：媽燒咗部新手機俾你，叫舖頭幫你裝好 ApaKhabar。不過媽諗吓，入面唔好裝你老細。——媽
+736	fem.json		female_variant	阿福：媽媽給你燒了一部新手機，叫店家幫你裝好了 ApaKhabar。不過媽想了想，裡面不要裝你那些分組群組。——媽	|男主原句：阿福：媽媽給你燒了一部新手機，叫店家幫你裝好了 ApaKhabar。不過媽想了想，裡面不要裝你老闆。——媽
+737	fem.json		female_variant,yue_only	阿福：媽聽說下面的路不好走，給你燒了一台跑車。店家說是最新款，媽也看不懂。你還沒考駕照，下面應該沒人查。開車記得戴眼鏡，開慢點。生前你趕完一份作業又一份，死了就慢慢來。——媽	|男主原句：阿福：媽聽講下面啲路唔好行，燒咗架跑車俾你。舖頭話係最新款，媽都睇唔明。你記得揸慢啲，生前你咁趕，死咗就慢慢嚟。——媽
+738	fem.json		female_variant	阿福：媽聽說下面的路不好走，給你燒了一台跑車。店家說是最新款，媽也看不懂。你還沒考駕照，下面應該沒人查。開車記得戴眼鏡，開慢點。生前你趕完一份功課又一份，死了就慢慢來。——媽	|男主原句：阿福：媽聽說下面的路不好走，給你燒了一台跑車。店家說是最新款，媽也看不懂。你記得開慢點，生前你那麼急，死了就慢慢來。——媽
+739	fem.json		female_variant,yue_only	阿福：今年清明，媽想了很久，不知道燒什麼給你好。手機燒過，車燒過，傭人也燒過。媽就燒一張請假單給你吧。你生前一堂課都沒蹺過，放假也躲在自修室，現在媽讓你放假，放很久很久的假。不用回信，媽知道你忙。——媽	|男主原句：阿福：今年清明，媽諗咗好耐，唔知燒咩俾你好。手機燒過，車燒過，工人都燒過。媽就燒張假紙俾你啦。你生前一日假都冇請過，而家媽俾你放假，放好耐好耐嘅假。唔使覆信，媽
+740	fem.json		female_variant	阿福：今年清明，媽想了很久，不知道給你燒什麼好。手機燒過了，車也燒過了，傭人也燒過了。媽就給你燒一張假條吧。你生前一堂課都沒缺過，放假也躲在自修室，現在媽給你放假，放很久很久的假。不用回信，媽知道你忙。——媽	|男主原句：阿福：今年清明，媽想了很久，不知道給你燒什麼好。手機燒過了，車也燒過了，傭人也燒過了。媽就給你燒一張假條吧。你生前一天都沒請過假，現在媽給你放假，放很久很久的假
+741	fem.json		female_variant	她拿起筆，寫了生平第一封不是功課的東西：一封信。	|男主原句：他拿起筆，寫了生平第一封不是寫給老闆的信。
+742	fem.json		female_variant,yue_only	阿福：你以前念書念到忘了吃飯，食堂阿姨都認得你了。媽燒個飯盒給你，三層：一層飯、一層菜、一層湯。下面的老闆如果不讓你吃，你就說是媽說的。——媽	|男主原句：阿福：你以前嗰個老闆，成日唔俾你食飯。媽燒個飯盒俾你，三層：一層飯、一層餸、一層湯。下面嘅老闆如果唔俾你食，你就話係媽講嘅。——媽
+743	fem.json		female_variant	阿福：你以前溫書溫到忘了吃飯，連食堂阿姨都認得你。媽給你燒了個飯盒，三層：一層飯、一層菜、一層湯。下面的老闆要是不讓你吃，你就說是媽說的。——媽	|男主原句：阿福：你以前那個老闆，總是不讓你吃飯。媽給你燒了個飯盒，三層：一層飯、一層菜、一層湯。下面的老闆要是不讓你吃，你就說是媽說的。——媽
+744	fem.json		female_variant,yue_only	阿福：你以前在自修室一坐就是一整晚，回到家腰都直不起來。媽燒一雙拖鞋給你，軟底的。膏藥是隔壁陳太太給的，她說貼腰很有效。還有，看書要開大燈，別再多深兩百度了。——媽	|男主原句：阿福：你以前企到成晚，返到屋企對腳腫到著唔落鞋。媽燒對拖鞋俾你，軟底嘅。膏藥係隔籬陳太俾嘅，佢話貼腰有效。——媽
+745	fem.json		female_variant	阿福：你以前在自修室坐一整晚，回到家腰都直不起來。媽給你燒一雙拖鞋，軟底的。膏藥是隔壁陳太給的，她說貼腰有效。還有，看書要開大燈，別再加深兩百度了。——媽	|男主原句：阿福：你以前站一整晚，回到家腳腫得穿不下鞋。媽給你燒一雙拖鞋，軟底的。膏藥是隔壁陳太給的，她說貼腰有效。——媽
+746	fem.json		female_variant,yue_only	阿福：媽問過紙紮店，他們說可以燒病假單。媽燒了一年份給你。你以前發燒都照樣去考試，下面不准再這樣。——媽	|男主原句：阿福：媽問過紙紮舖，佢話可以燒病假紙。媽燒咗一年份俾你。你以前病咗都要返工，下面唔准再咁。——媽
+747	fem.json		female_variant	阿福：媽問過紙紮店，老闆說可以燒病假單。媽給你燒了一年份。你以前發燒也照樣去考試，下面不准再這樣。——媽	|男主原句：阿福：媽問過紙紮店，他說可以燒病假單。媽給你燒了一年份。你以前生病了都要上班，下面不准再這樣。——媽
+748	fem.json		female_variant,yue_only	歡迎收聽午夜怪談熱線。今晚第一通電話，來自落魄村的陳小姐。	|男主原句：歡迎收聽午夜怪談熱線。今晚第一通電話，嚟自落魄村嘅陳生。
+749	fem.json		female_variant	歡迎收聽午夜怪談熱線。今晚第一通電話，來自落魄村的陳小姐。	|男主原句：歡迎收聽午夜怪談熱線。今晚第一通電話，來自落魄村的陳先生。
+750	fem.json		female_variant	下一首歌送俾陳小姐。祝你好運。	|男主原句：下一首歌送俾陳生。祝你好運。
+751	fem.json		female_variant	下一首歌送給陳小姐。祝你好運。	|男主原句：下一首歌送給陳先生。祝你好運。
+752	fem.json		female_variant,yue_only	我是女生。	|男主原句：我唔係男人，我係鬼。
+753	fem.json		female_variant	我是女生。	|男主原句：我不是男人，我是鬼。
+754	fem.json		female_variant,yue_only	女生？……那我更要問：你有沒有說過「走不開」？	|男主原句：咁你哋啲男鬼，都一樣。
+755	fem.json		female_variant	女生？……那我更要問：你有沒有說過「走不開」？	|男主原句：那你們男鬼，也是一樣的。
+756	fem.json		female_variant,yue_only	你不出聲，就是說過。說「走不開」的人，不管男女，全都要付出代價！	|男主原句：你哋呢班講「公司走唔開」嘅男人，全部都要付出代價！
+757	fem.json		female_variant	你不說話，就是說過。說「走不開」的人，不管男女，全都要付出代價！	|男主原句：你們這些說「公司走不開」的男人，都要付出代價！
+758	fem.json		female_variant,yue_only	但我生前，也說過差不多的話。我對我媽說：「考完試再回去。」……我沒回去成。	|男主原句：但係我生前，都講過一模一樣嘅說話。同我媽講。
+759	fem.json		female_variant	可是我生前，也說過差不多的話。跟我媽說：「考完試再回去。」……我沒回成。	|男主原句：但我生前，也說過一樣的話。對我媽。
+760	fem.json		female_variant,yue_only	午夜怪談熱線，今晚第二通電話，又是落魄村的陳小姐。	|男主原句：午夜怪談熱線，今晚第二通電話，又係落魄村陳先生。
+761	fem.json		female_variant	午夜怪談熱線，今晚第二通電話，又是落魄村的陳小姐。	|男主原句：午夜怪談熱線，今晚第二通電話，又是落魄村的陳先生。
+762	fem.json		female_variant	下一首歌，送俾陳小姐。歌名叫《慢慢行》。	|男主原句：下一首歌，送俾陳先生。歌名叫《慢慢行》。
+763	fem.json		female_variant	下一首歌，送給陳小姐。歌名叫《慢慢走》。	|男主原句：下一首歌，送給陳先生。歌名叫《慢慢走》。
+764	fem.json		female_variant,yue_only	……好。陳小姐，你還在聽嗎？	|男主原句：……好。陳先生，你仲喺唔喺度聽？
+765	fem.json		female_variant	……好。陳小姐，你還在聽嗎？	|男主原句：……好。陳先生，你還在聽嗎？
+766	fem.json		female_variant,yue_only	你就是阿福？整個地府都在談你那個村。	|男主原句：阿福呀，好耐冇見。
+767	fem.json		female_variant	你就是阿福？整個地府都在談你那條村。	|男主原句：阿福啊，好久不見。
+768	fem.json		female_variant,yue_only	你就是 KPI 轉型顧問？你又是怎麼下來的——	|男主原句：黃總？！你點解都——
+769	fem.json		female_variant	你就是 KPI 轉型顧問？你又是怎麼下來的——	|男主原句：黃總？！你怎麼也——
+770	fem.json		female_variant	陳大福小姐您好。系統監測到落魄村近期出現以下違規行為：一、給員工發福利；二、不排夜班；三、讓小偷管倉庫；四、對系統說「閉嘴」。請於今夜子時，到地府集團總部頂樓，與本部 KPI 轉型顧問面談。	|男主原句：陳大福先生您好。系統監測到落魄村近期出現以下違規行為：一、給員工發福利；二、不排夜班；三、讓小偷管倉庫；四、對系統說「閉嘴」。請於今夜子時，到地府集團總部頂樓，
+771	fem.json		female_variant	關於陳大福小姐今晚到訪總部之安排	|男主原句：關於陳大福先生今晚到訪總部之安排
+772	fem.json		female_variant	陳小姐您好。總部歡迎您。請於停車場登記、於大門打卡、於值班室接受約談、於頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。	|男主原句：陳先生您好。總部歡迎您。請於停車場登記、於大門打卡、於值班室接受約談、於頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。
+773	fem.json		female_variant	陳小姐您好。總部歡迎您。請在停車場登記、在大門打卡、在值班室接受約談、在頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。	|男主原句：陳先生您好。總部歡迎您。請在停車場登記、在大門打卡、在值班室接受約談、在頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。
+774	fem.json		female_variant	事件：陳大福小姐於上週拒絕系統建議 47 次。系統建議：好好反省。	|男主原句：事件：陳大福先生於上週拒絕系統建議 47 次。系統建議：好好反省。
+775	fem.json		female_variant,yue_only	小姑娘，上樓之前，先喝碗湯吧。喝了，什麼都忘了，就不累了。	|男主原句：後生仔，上樓之前，飲碗湯先啦。飲咗，咩都唔記得，就唔攰喇。
+776	fem.json		female_variant	小姑娘，上樓之前，先喝碗湯吧。喝了，什麼都不記得，就不累了。	|男主原句：年輕人，上樓之前，喝碗湯吧。喝了，什麼都忘了，就不累了。
+777	fem.json		female_variant,yue_only	……你是哪位？	|男主原句：……Bryan。
+778	fem.json		female_variant,yue_only	我叫 Bryan！你一定很想知道我是怎麼下來的：上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，進了！	|男主原句：我有冇同你講過我點落嚟？上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，入咗！
+779	fem.json		female_variant	我叫 Bryan！你一定很想知道我怎麼下來的：上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，進了！	|男主原句：我有沒有跟你說過我怎麼下來的？上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，進了！
+780	fem.json		female_variant,yue_only	……恭喜。還有，我是女生。	|男主原句：……恭喜。
+781	fem.json		female_variant,yue_only	精神上是兄弟！我現在白天在集團做業務拓展，晚上兼任隔壁夜冷村村長。你剛打贏槐林邊那群遊魂？好樣的！我已經幫你報上去了。	|男主原句：我而家日頭喺集團做業務拓展，夜晚兼隔籬夜冷村村長。你啱啱打贏槐林邊嗰班遊魂？好嘢！我幫你報咗上去喇。
+782	fem.json		female_variant	精神上是兄弟！我現在白天在集團做業務拓展，晚上兼隔壁夜冷村村長。你剛打贏槐林邊那群遊魂？厲害！我幫你報上去了。	|男主原句：我現在白天在集團做業務拓展，晚上兼隔壁夜冷村村長。你剛打贏槐林邊那群遊魂？厲害！我幫你報上去了。
+783	fem.json		female_variant,yue_only	……你哪位？你認識我？	|男主原句：……Bryan？你點會喺度？
+784	fem.json		female_variant	……你誰啊？認識我嗎？	|男主原句：……Bryan？你怎麼會在這裡？
+785	fem.json		female_variant,yue_only	兄弟！我叫 Bryan！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。	|男主原句：兄弟！好耐冇見！上個月公司籃球賽，我入咗個 slam dunk，太興奮，就落咗嚟。
+786	fem.json		female_variant	兄弟！我叫 Bryan！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。	|男主原句：兄弟！好久不見！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。
+787	fem.json		female_variant,yue_only	現在我在地府集團做業務拓展。從今天起，我們就是同事了！	|男主原句：而家我喺地府集團做業務拓展。我哋又係同事喇！
+788	fem.json		female_variant	現在我在地府集團做業務拓展。從今天起，我們是同事了！	|男主原句：現在我在地府集團做業務拓展。我們又是同事了！
+789	fem.json		female_variant,yue_only	（小小聲）不認識他。是他自己封自己當我的護花使者。	|男主原句：（細細聲）生前佢坐我隔籬。我做嘅 report，佢 present。
+790	fem.json		female_variant	（小聲）不認識他。他自己封自己做我的護花使者。	|男主原句：（小小聲）他生前坐我隔壁。我做的 report，他 present。
+791	fem.json		female_variant,yue_only	（小小聲）認識他兩晚，他護了我兩次——兩次都是戰鬥結束後才到。	|男主原句：（細細聲）生前佢坐我隔籬。我做嘅 report，佢 present。死咗都冇變。
+792	fem.json		female_variant	（小聲）認識他兩晚，他護了我兩次——兩次都是戰鬥結束後才到。	|男主原句：（小聲）生前他坐我隔壁。我做的 report，他來 present。死了也沒變。
+793	fem.json		female_variant,yue_only	沒關係，我會記得你。我會跟人說：「那個阿福，我早就看好她。」	|男主原句：唔緊要，我會記得你。我會同人講：「嗰個阿福，我以前帶過佢。」
+794	fem.json		female_variant	沒關係，我會記得你。我會跟人說：「那個阿福，我早就看好她。」	|男主原句：沒關係，我會記得你。我會跟人說：「那個阿福，我以前帶過他。」
+795	fem.json		female_variant	阿福看著手機，手指在發抖。整個學期，她每晚都是這樣，一看到群組訊息就馬上回覆「收到」。	|男主原句：阿福看著手機，手指在發抖。三年來，他每晚都是這樣，馬上回覆「收到」。
+796	fem.json		female_variant	阿福一句「收到」，全村陪她加班。懲罰：全村工作速度 −15%（5 分鐘）。	|男主原句：阿福一句「收到」，全村陪他加班。懲罰：全村工作速度 −15%（5 分鐘）。
+797	fem.json		female_variant	落魄村阿福小姐？請坐。請拎籌。	|男主原句：落魄村阿福先生？請坐。請拎籌。
+798	fem.json		female_variant	落魄村的阿福小姐？請坐。請先取號。	|男主原句：落魄村的阿福先生？請坐。請先取號。
+799	fem.json		female_variant	小姐，關於呢架車，我作出幾點跟進。	|男主原句：先生，關於呢架車，我作出幾點跟進。
+800	fem.json		female_variant	小姐，關於這輛車，我做出幾點跟進。	|男主原句：先生，關於這輛車，我做出幾點跟進。
+801	fem.json		female_variant,yue_only	喂，小姑娘，不要抬頭看。	|男主原句：喂，後生仔，唔好岳高頭望。
+802	fem.json		female_variant	喂，小姑娘，不要抬頭看。	|男主原句：喂，年輕人，不要抬頭看。
+803	fem.json		female_variant,yue_only	小姑娘，你回來啦？上次那碗湯好不好喝？	|男主原句：後生仔，你返嚟喇？上次碗湯好唔好飲？
+804	fem.json		female_variant	小姑娘，你回來了？上次那碗湯好不好喝？	|男主原句：年輕人，你回來啦？上次那碗湯好不好喝？
+805	fem.json		female_variant,yue_only	小姑娘，老身今天開始在包子鋪幫忙。有什麼不懂的，問我。	|男主原句：後生仔，老身今日開始喺包子鋪幫手。有咩唔識，問我。
+806	fem.json		female_variant	小姑娘，老身今天開始在包子鋪幫忙。有什麼不懂，問我。	|男主原句：年輕人，老身今天開始在包子鋪幫忙。有什麼不懂，問我。
+807	fem.json		female_variant,yue_only	小姑娘，幫個忙。這座窯熄火三十年了，我燒不了磚，交不了貨。	|男主原句：後生仔，幫幫手。呢個窰熄咗火三十年，我燒唔到磚，冇得交貨。
+808	fem.json		female_variant	小姑娘，幫幫忙。這座窯熄火三十年了，我燒不了磚，交不了貨。	|男主原句：年輕人，幫幫忙。這座窯熄火三十年了，我燒不了磚，交不了貨。
+809	fem.json		female_variant,yue_only	小姑娘，買東西嗎？可以賒帳，記下來就行。	|男主原句：後生仔，買嘢呀？可以賒，寫低就得。
+810	fem.json		female_variant	小姑娘，買東西嗎？可以賒，寫下來就行。	|男主原句：年輕人，買東西嗎？可以賒帳，寫下來就行。
+811	fem.json		female_variant,yue_only	小姑娘，你有沒有見過我老公？瘦瘦的，常常在這裡幫我推鞦韆。	|男主原句：後生仔，你有冇見過我老公？瘦瘦地，成日喺度幫我推鞦韆。
+812	fem.json		female_variant	小姑娘，你有沒有見過我老公？瘦瘦的，總是在這裡幫我推鞦韆。	|男主原句：年輕人，你有沒有見過我老公？瘦瘦的，總是在這裡幫我推鞦韆。
+813	fem.json		female_variant	後生女，以前呢個灣，夜晚光到好似白天。	|男主原句：後生仔，以前呢個灣，夜晚光到好似白天。
+814	fem.json		female_variant	小姑娘，以前這個海灣，晚上亮得像白天。	|男主原句：年輕人，以前這個灣，晚上亮得像白天。
+815	fem.json		female_variant,yue_only	（拍拍身上的灰塵）唉，路途遙遠。小姑娘，有茶嗎？	|男主原句：（拍拍身上嘅塵）唉，路途遙遠。後生仔，有冇茶？
+816	fem.json		female_variant	（拍拍身上的灰）唉，路途遙遠。小姑娘，有茶嗎？	|男主原句：（拍拍身上的灰）唉，路途遙遠。年輕人，有茶嗎？
+817	fem.json		female_variant	……你叫我後生女？	|男主原句：……你叫我後生仔？
+818	fem.json		female_variant	……你叫我小姑娘？	|男主原句：……你叫我年輕人？
+819	fem.json		female_variant	細細隻，叫阿福「後生女」。	|男主原句：細細隻，叫阿福「後生仔」。
+820	fem.json		female_variant	個子小小，叫阿福「小姑娘」。	|男主原句：小小一隻，叫阿福「年輕人」。
+821	fem.json		female_variant	你好陳小姐，你生前張信用卡仲欠四千二	|男主原句：你好陳生，你生前張信用卡仲欠四千二
+822	fem.json		female_variant	你好陳小姐，你生前信用卡還欠四千二	|男主原句：你好陳先生，你生前信用卡還欠四千二
+823	fem.json		female_variant	陳小姐，聽說您走了，節哀。	|男主原句：陳先生，聽說您走了，節哀。
+824	fem.json		female_variant	陳小姐，系統顯示您已 3 年 2 個月未到店。	|男主原句：陳先生，系統顯示您已 3 年 2 個月未到店。
+825	fem.json		female_variant	陳小姐您好！人生無常，有沒有興趣看看我們的人壽保險？	|男主原句：陳先生您好！人生無常，有沒有興趣看看我們的人壽保險？
+826	fem.json		female_variant	Hi 陳小姐！您已經 3 年沒來了，現在 renew 打 8 折哦！	|男主原句：Hi 陳先生！您已經 3 年沒來了，現在 renew 打 8 折哦！
+827	fem.json		female_variant	陳小姐，您的體檢報告出來了，請盡快回來見醫生。	|男主原句：陳先生，您的體檢報告出來了，請盡快回來見醫生。
+828	fem.json		female_variant,yue_only	你們這些年輕人，個個都只回「哦」。	|男主原句：你哋男人，個個都回「哦」。
+829	fem.json		female_variant	你們這些年輕人，每個都回「哦」。	|男主原句：你們男人，每個都回「哦」。
+830	fem.json		female_variant,yue_only	你們年輕那一輩，回訊息只會回「哦」。	|男主原句：你哋男人，覆訊息淨係識「哦」。
+831	fem.json		female_variant	你們年輕一輩，回訊息只會「哦」。	|男主原句：你們男人，回訊息只會「哦」。
+832	fem.json		female_variant	我生前宿舍廚房嗰塊抹枱布。	|男主原句：我生前公司茶水間嗰塊抹枱布。
+833	fem.json		female_variant	我生前宿舍廚房那塊抹布。	|男主原句：我生前公司茶水間那塊抹布。
+834	fem.json		female_variant,yue_only	我叫陳大福。我生前做分組作業，每次都被組員出賣，我知道那是什麼感覺。	|男主原句：我叫陳大福。我生前畀人賣咗成世，我知道係咩感覺。
+835	fem.json		female_variant	我叫陳大福。我生前做分組報告，每次都被組員出賣，我知道那是什麼感覺。	|男主原句：我叫陳大福。我生前被人賣了一輩子，我知道那是什麼感覺。
+836	fem.json		female_variant,yue_only	少爺，我幫你把屋子收拾好了！你的筆記我分好類了：讀過的、正在讀的，還有你打算考試前一晚才看的。	|男主原句：少爺，我幫你執好屋喇！你啲 report 我分咗類：未做、做緊、同埋你諗住扮冇睇過嘅。
+837	fem.json		female_variant	少爺，我幫你整理好房間了！你的筆記我分了類：溫過的、在溫的、還有你打算考前一晚才看的。	|男主原句：少爺，我幫你整理好房間了！你的 report 我分了類：沒做的、做緊的、還有你打算假裝沒看到的。
+838	fem.json		female_variant,yue_only	少爺，我幫你把房間收拾好了。筆記分好類了：讀過的、正在讀的、假裝讀過的。	|男主原句：少爺，我幫你個房執好咗。啲 report 分咗類：未做、做緊、扮冇睇過。
+839	fem.json		female_variant	少爺，你的房間我整理好了。筆記分了類：溫過、在溫、假裝溫過。	|男主原句：少爺，你的房間我整理好了。report 分了類：沒做、做緊、假裝沒看過。
+840	fem.json		female_variant,yue_only	少爺，您的鞋已擦好。您的床已鋪好。您的筆記……我不敢碰，上面貼滿了螢光便利貼。	|男主原句：少爺，您嘅鞋已擦好。您嘅床已整好。您嘅 report……我唔敢掂。
+841	fem.json		female_variant	少爺，您的鞋已擦好。床已鋪好。您的筆記……我不敢碰，貼滿了螢光標籤。	|男主原句：少爺，您的鞋已擦好。床已鋪好。您的 report……我不敢碰。
+842	fem.json		female_variant,yue_only	原來熬通宵念書會死，迎新營沒教過。	|男主原句：原來加班會死，公司 training 冇教過。
+843	fem.json		female_variant	原來熬夜溫書會死，新生營沒教過。	|男主原句：原來加班會死，公司 training 沒教過。
+844	fem.json		female_variant	瑜伽班仲扣緊我錢。違約金，可以分期。	|男主原句：健身室仲扣緊我錢。違約金，可以分期。
+845	fem.json		female_variant	瑜伽班還在扣我的錢。違約金，可以分期。	|男主原句：健身房還在扣我的錢。違約金，可以分期。
+846	fem.json		female_variant,yue_only	當村長跟當分組組長一樣：出事找我，搞定了就是大家的功勞。	|男主原句：做村長同做 manager 一樣：出事搵我，搞掂就係大家功勞。
+847	fem.json		female_variant	當村長跟當分組組長一樣：出事找我，搞定是大家的功勞。	|男主原句：當村長跟當 manager 一樣：出事找我，搞定是大家的功勞。
+848	fem.json		female_variant	我死嗰日，份功課仲未 save。	|男主原句：我死嗰日，個 report 仲未 save。
+849	fem.json		female_variant	我死那天，那份功課還沒 save。	|男主原句：我死那天，那份 report 還沒 save。
+850	fem.json		female_variant,yue_only	陰間最大的福利：沒人叫我「學霸，幫個忙」。	|男主原句：陰間最大嘅福利：冇人叫我「Fu 哥，幫幫手」。
+851	fem.json		female_variant	陰間最大的福利：沒人叫我「學霸，幫個忙」。	|男主原句：陰間最大的福利：沒人叫我「Fu 哥，幫個忙」。
+852	fem.json		female_variant,yue_only	我現在終於知道自修室為什麼寫「二十四小時開放」——原來是叫你睡在這裡。	|男主原句：我而家知點解老闆成日話「當自己屋企」——原來係叫你瞓喺度。
+853	fem.json		female_variant	我現在懂為什麼自修室說「二十四小時開放」——原來是叫你睡在這裡。	|男主原句：我現在懂為什麼老闆總說「當自己家」——原來是叫你睡在這裡。
+854	fem.json		female_variant,yue_only	三點。我條件反射地打開了分組群組。	|男主原句：三點。我條件反射打開咗 email。
+855	fem.json		female_variant	三點。我條件反射打開了分組群組。	|男主原句：三點。我條件反射打開了 email。
+856	fem.json		female_variant,yue_only	打贏了。要是生前考試也能打到教授投降就好了。	|男主原句：打贏咗。如果生前打工都可以打贏老闆就好。
+857	fem.json		female_variant	打贏了。如果生前考試也能打到教授投降就好了。	|男主原句：打贏了。如果生前上班也能打贏老闆就好了。
+858	fem.json		female_variant,yue_only	輸了沒關係。我生前考第二名，也是這樣過來的。	|男主原句：輸咗唔緊要，我生前每個 appraisal 都係咁過。
+859	fem.json		female_variant	輸了沒關係。我生前考第二名，也是這樣過的。	|男主原句：輸了沒關係，我生前每次考核都是這樣過的。
+860	fem.json		female_variant,yue_only	龐總來過之後，我的眼皮跳了整整一小時。跟發考卷之前那種跳法一模一樣。	|男主原句：龐總嚟完，我隻眼皮跳咗成個鐘。生前留低嘅後遺症。
+861	fem.json		female_variant	龐總來過以後，我眼皮跳了一個鐘頭。跟發考卷前那種跳法一模一樣。	|男主原句：龐總來過以後，我眼皮跳了一個鐘頭。生前留下的後遺症。
+862	fem.json		female_variant,yue_only	Bryan 又說他功勞最大。我想起我分組作業的那群組員。	|男主原句：Bryan 又話佢功勞大。我諗起我上一份工個 team lead。
+863	fem.json		female_variant	Bryan 又說他功勞大。我想起分組報告那群組員。	|男主原句：Bryan 又說他功勞大。我想起上一份工的 team lead。
+864	fem.json		female_variant,yue_only	我剛剛幫一個試算表加了 pivot table。我又變回學霸了。	|男主原句：我頭先幫個試算表加咗個 pivot table。我又變返打工仔。
+865	fem.json		female_variant	我剛才幫試算表加了個 pivot table。我又變回學霸了。	|男主原句：我剛才幫試算表加了個 pivot table。我又變回打工仔了。
+866	fem.json		female_variant	原來熬夜溫書會死，這件事新生營沒教過。	|男主原句：原來加班會死，這件事公司培訓沒教過。
+867	fem.json		female_variant	東西壞了，是我。東西修好了，是組員。跟分組報告一模一樣。	|男主原句：東西壞了，是我。東西修好了，是技術員。跟在公司一模一樣。
+868	fem.json		female_variant	我上輩子抄筆記練出來的那隻手，終於派上用場了。	|男主原句：我上輩子打字練出來的那隻手，終於派上用場了。
+869	fem.json		female_variant	誇獎還有實物？比我那群組員大方。	|男主原句：誇獎還有實物？比黃總大方。
+870	fem.json		female_variant	我生前報了一年瑜伽班，一次都沒去過。	|男主原句：我生前 gym 會籍繳了三年，一次都沒去過。
+871	fem.json		female_variant	東西多到要擴倉。我生前住的宿舍，連鞋都要放床底。	|男主原句：東西多到要擴倉。我生前租的房間，連鞋都要放床底。
+872	fem.json		female_variant	團隊合作？這個我在分組報告聽過一萬次，第一次覺得有用。	|男主原句：團隊合作？這個我在會議室聽過一萬次，第一次覺得有用。
+873	fem.json		female_variant	這把斧頭，比親以前教授改卷的紅筆還鋒利。	|男主原句：這把斧頭，比親前公司的人事部還鋒利。
+874	fem.json		female_variant	過勞死學霸	|男主原句：過勞死打工仔
+875	fem.json		female_variant,yue_only	……就跟我生前做分組作業一樣。沒人記得我做過什麼，最後那份作業連我的名字都沒寫上。	|男主原句：……即係同我生前份工一樣。冇人記得我做過咩，最後連個位都冇埋。
+876	fem.json		female_variant	……就跟我生前做分組報告一樣。沒人記得我做過什麼，最後報告上連我的名字都沒有。	|男主原句：……就跟我生前那份工作一樣。沒人記得我做過什麼，最後連座位都沒了。
+877	fem.json		female_variant,yue_only	……跟我生前的學生證差不多。全班同學只認得我的眼鏡。	|男主原句：……生前張員工證都差唔多。
+878	fem.json		female_variant	……生前那張學生證也差不多。全班同學只認得我的眼鏡。	|男主原句：……生前那張員工證也差不多。
+879	fem.json		female_variant	……我終於明白，我以前做分組組長嗰陣，點解成日想喊。	|男主原句：……我終於明白我以前個組長點解成日喺後樓梯嘆氣。
+880	fem.json		female_variant	……我終於明白，我以前當分組組長的時候，為什麼總是想哭。	|男主原句：……我終於明白我以前的組長為什麼總在後樓梯嘆氣。
+881	fem.json		female_variant,yue_only	阿福在門口站著看了很久。她生前做了那麼多份分組作業，封面上從來沒有過她的名字。	|男主原句：阿福企喺門口望咗好耐。佢生前做咗八年，門口從來冇過佢個名。
+882	fem.json		female_variant	阿福站在門口看了很久。她生前做了那麼多份分組報告，封面上從來沒有過她的名字。	|男主原句：阿福站在門口看了很久。他生前做了八年，門上從來沒有過他的名字。
+883	fem.json		female_variant,yue_only	昨晚那個保安阿伯，對他女兒說：「今晚公司有點事。」……他不認識我，但他記得我。	|男主原句：昨晚嗰個保安阿伯，同佢女講：「今晚公司有啲嘢。」佢記得我。
+884	fem.json		female_variant	昨晚那個保安阿伯，跟他女兒說：「今晚公司有點怪。」……他不認識我，但他記得我。	|男主原句：昨晚那個保安阿伯，跟他女兒說：「今晚公司有點怪。」他記得我。
+885	fem.json		female_variant,yue_only	……原來是這樣。就像分組討論的時候，大家都在說話，沒人看我。	|男主原句：……原來係咁。好似開會嗰陣，大家講緊嘢，冇人望我。
+886	fem.json		female_variant	……原來是這樣。就像分組討論的時候，大家在講話，沒人看我。	|男主原句：……原來是這樣。就像開會的時候，大家在講話，沒人看我。
+887	fem.json		female_variant	阿福收到一封信，信封寫著「機密・限本人拆閱」。拆開之前，龐總已經飄在她身後。	|男主原句：阿福收到一封信，信封寫著「機密・限本人拆閱」。拆開之前，龐總已經飄在他身後。
+888	fem.json		female_variant	阿福低頭看自己的手。她看見了地面，透過自己的手看見的。	|男主原句：阿福低頭看自己的手。他看見了地面，透過自己的手看見的。
+889	fem.json		female_variant	【淡化危機】三天內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束，只是阿福會一直淡下去，直到有人記得她。	|男主原句：【淡化危機】三天內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束，只是阿福會一直淡下去，直到有人記得他。
+890	fem.json		female_variant,yue_only	……等一下。我死在大學自修室，也算進那三千二百八十四個裡面？	|男主原句：……等陣。我就係嗰三千二百八十四個其中一個。
+891	fem.json		female_variant	……等一下。我死在大學自修室，也算進那三千二百八十四個？	|男主原句：……等一下。我就是那三千二百八十四個其中一個。
+892	fem.json		female_variant,yue_only	你們跟陽間的辦公大樓，是不是有分成的？	|男主原句：你哋同我老細，係咪有分成㗎？
+893	fem.json		female_variant	你們跟陽間那些辦公室，是不是有分成的？	|男主原句：你們跟我老闆，是不是有分成的？
+894	fem.json		female_variant,yue_only	我那群組員，是兩點十三分開始 send 的。	|男主原句：我收到嗰個，係兩點十三分。
+895	fem.json		female_variant	我那群組員，是兩點十三分開始傳的。	|男主原句：我收到的那個，是兩點十三分。
+896	fem.json		female_variant	阿福生前是全組的電腦救火隊。要幫忙嗎？	|男主原句：阿福生前是公司的 IT 救火隊。要幫忙嗎？
+897	fem.json		female_variant	阿福，講件事你知。你嗰晚，生死簿上面有兩個名：陳大福，同埋陳家偉。	|男主原句：阿福，講件事你知。你嗰晚，生死簿上面有兩個名：陳大福，同埋陳大富。
+898	fem.json		female_variant	阿福，跟你說件事。你那晚，生死簿上面有兩個名字：陳大福，還有陳家偉。	|男主原句：阿福，跟你說件事。你那晚，生死簿上面有兩個名字：陳大福，還有陳大富。
+899	fem.json		female_variant,yue_only	陳家偉是誰？	|男主原句：陳大富係邊個？
+900	fem.json		female_variant	陳家偉是誰？	|男主原句：陳大富是誰？
+901	fem.json		female_variant,yue_only	少爺，他把水晶球擺在窗邊那個空位上。	|男主原句：少爺，佢將個水晶球擺咗喺你以前個位。
+902	fem.json		female_variant	少爺，他把水晶球擺在窗邊那個空位。	|男主原句：少爺，他把水晶球擺在你以前的位子。
+903	fem.json		female_variant,yue_only	……死過人的位子，能旺他？	|男主原句：……我個位旺佢？
+904	fem.json		female_variant	……死過人的位子，旺他？	|男主原句：……我的位子旺他？
+905	fem.json		female_variant,yue_only	少爺，他要的是別人的運，不是別人的椅子。	|男主原句：少爺，佢要你嘅運，唔要你張櫈。
+906	fem.json		female_variant	少爺，他要別人的運，不要別人的椅子。	|男主原句：少爺，他要你的運，不要你的椅子。
+907	fem.json		female_variant,yue_only	DJ，我死了以後終於不用考試，可是我睡不著。	|男主原句：DJ，我死咗之後終於唔使返工，但係我瞓唔著。
+908	fem.json		female_variant	DJ，我死了以後終於不用考試，可是我睡不著。	|男主原句：DJ，我死了以後終於不用上班，可是我睡不著。
+909	fem.json		female_variant,yue_only	我習慣了每晚兩點四十七分醒一下，看看分組群組有沒有人 tag 我。	|男主原句：我習慣咗每晚兩點四十七分醒一醒，睇吓老細有冇 ApaKhabar。
+910	fem.json		female_variant	我習慣了每晚兩點四十七分醒一下，看看分組群組有沒有人 tag 我。	|男主原句：我習慣了每晚兩點四十七分醒一下，看看老闆有沒有 ApaKhabar。
+911	fem.json		female_variant	……下一首歌，送俾陳小姐。祝你早日失憶。	|男主原句：……下一首歌，送俾陳先生。祝你早日失憶。
+912	fem.json		female_variant	……下一首歌，送給陳小姐。祝你早日失憶。	|男主原句：……下一首歌，送給陳先生。祝你早日失憶。
+913	fem.json		female_variant,yue_only	親愛的同事～好消息！陽間大學的點名系統跟我們對接了。你上個月：全勤。	|男主原句：親愛嘅同事～好消息！陽間公司嘅 HR 系統同我哋對接咗。你上個月：全勤。
+914	fem.json		female_variant	親愛的同事～好消息！陽間大學的點名系統跟我們對接了。你上個月：全勤。	|男主原句：親愛的同事～好消息！陽間公司的 HR 系統跟我們對接了。你上個月：全勤。
+915	fem.json		female_variant	課室部點名機每朝八點五十九分都認到你個樣，仲同你講「早晨」。	|男主原句：打卡機每朝八點五十九分都認到你個樣，仲同你講「早晨」。
+916	fem.json		female_variant	教室的點名機每天早上八點五十九分都認得你的臉，還跟你說「早安」。	|男主原句：打卡機每天早上八點五十九分都認得出你的臉，還跟你說「早安」。
+917	fem.json		female_variant,yue_only	可能我的樣子跟死之前沒分別：一樣白，一樣累，一樣戴著眼鏡。	|男主原句：可能我個樣同死之前冇分別：一樣白，一樣攰，一樣冇表情。
+918	fem.json		female_variant	可能我的臉跟死之前沒分別：一樣白，一樣累，一樣戴著眼鏡。	|男主原句：可能我的臉跟死之前沒分別：一樣白，一樣累，一樣沒表情。
+919	fem.json		female_variant,yue_only	學期末還有全勤獎。教授在台上說：「大家要向她學習。」台下同學全都低下了頭。	|男主原句：年底仲有全勤獎。老細喺台上講：「大家要向佢學習。」台下同事全部低晒頭。
+920	fem.json		female_variant	學期末還有全勤獎。教授在台上說：「大家要向她學習。」台下同學全部低下頭。	|男主原句：年底還有全勤獎。老闆在台上說：「大家要向他學習。」台下同事全部低下頭。
+921	fem.json		female_variant,yue_only	那獎學金呢？	|男主原句：咁人工呢？
+922	fem.json		female_variant	那獎學金呢？	|男主原句：那薪水呢？
+923	fem.json		female_variant,yue_only	你死後第二天就停了。整間大學，只有這個部門效率最高。	|男主原句：你死咗第二日已經停咗。成間公司，得呢個部門效率最高。
+924	fem.json		female_variant	你死的第二天就停了。整間大學，只有這個部門效率最高。	|男主原句：你死的第二天就停了。整間公司，只有這個部門效率最高。
+925	fem.json		female_variant,yue_only	系統還幫你打了這學期的評語：「符合期望」。	|男主原句：系統仲幫你打咗今年績效：「符合期望」。
+926	fem.json		female_variant	系統還幫你打了這學期的評語：「符合期望」。	|男主原句：系統還幫你打了今年的績效：「符合期望」。
+927	fem.json		female_variant,yue_only	我生前科科拿 A，評語是「有待改進」。	|男主原句：我生前拼死拼活，係「有待改進」。
+928	fem.json		female_variant	我生前每科都拿 A，評語是「有待改進」。	|男主原句：我活著拼死拼活，是「有待改進」。
+929	fem.json		female_variant,yue_only	所以你現在才是大學最理想的學生：準時出現，不出聲，不問問題。	|男主原句：所以你而家先係公司最理想嘅員工：準時出現，唔出聲，唔使出糧。
+930	fem.json		female_variant	所以你現在才是大學最理想的學生：準時出現，不講話，不問問題。	|男主原句：所以你現在才是公司最理想的員工：準時出現，不講話，不用發薪水。
+931	fem.json		female_variant,yue_only	……我喪禮那份 PPT，組員也是用這種模板。	|男主原句：……我喪禮嗰份 PPT，都係用呢個模板。
+932	fem.json		female_variant	……我喪禮那份 PPT，組員也是用這種模板。	|男主原句：……我喪禮那份 PPT，也是用這個模板。
+933	fem.json		female_variant,yue_only	第三頁有個圖表，是我每個學期熬通宵的次數，那條線一直往上，最後一個學期斷了。組員解釋：「這是她的成長曲線。」台下有人在抄筆記。	|男主原句：第三頁有個圖表，我每年 OT 時數，條線一路向上，最後一年斷咗。同事解釋：「呢條係佢嘅成長曲線。」台下有人抄筆記。
+934	fem.json		female_variant	第三頁有個圖表，我每學期的通宵次數，那條線一直往上，最後一個學期斷了。組員解釋：「這是她的成長曲線。」台下有人在抄筆記。	|男主原句：第三頁有個圖表，我每年的 OT 時數，那條線一直往上，最後一年斷了。同事解釋：「這是他的成長曲線。」台下有人在抄筆記。
+935	fem.json		female_variant,yue_only	從不遲到，從不拒絕幫人做 project，在自修室堅持到最後一刻。	|男主原句：從不遲到，從不拒絕加班，喺會議上堅持到最後一刻。
+936	fem.json		female_variant	從不遲到，從不拒絕幫人做 project，在自修室堅持到最後一刻。	|男主原句：從不遲到，從不拒絕加班，在會議上堅持到最後一刻。
+937	fem.json		female_variant,yue_only	上次留白：「這一頁，留給大家自己思考。」全場同學第一次真的在思考。	|男主原句：上次留空：「呢一頁，留俾大家自己諗。」全場同事第一次真係喺度諗。
+938	fem.json		female_variant	上次留白：「這一頁，留給大家自己思考。」全場同學第一次真的在思考。	|男主原句：上次留白：「這一頁，留給大家自己思考。」全場同事第一次真的在思考。
+939	fem.json		female_variant,yue_only	有。我表姐舉手：「她那台手提電腦現在誰在用？」	|男主原句：有。我表姐舉手：「佢架車而家邊個揸緊？」
+940	fem.json		female_variant	有。我表姐舉手：「她那台筆電現在誰在用？」	|男主原句：有。我表姐舉手：「他那輛車，現在誰在開？」
+941	fem.json		female_variant,yue_only	（認真地記下來）好問題。那台手提電腦現在誰在用？	|男主原句：（認真咁記低）好問題。架車而家邊個揸緊？
+942	fem.json		female_variant	（認真地記下）好問題。那台筆電現在誰在用？	|男主原句：（認真地記下來）好問題。那輛車現在誰在開？
+943	fem.json		female_variant	親的通宵時數，打敗了全校 99% 的同學！	|男主原句：親的加班時數，打敗了全公司 99% 的同事！
+944	fem.json		female_variant	是自修室的飲水機呢親。它也從沒關過機。	|男主原句：是老闆養的魚呢親。牠也從沒下過班。
+945	fem.json		female_variant	年度關鍵字：「好」。年度歌曲：翻書聲。年度最長相處對象：自修室的冷氣。	|男主原句：年度關鍵字：「好」。年度歌曲：鍵盤聲。年度最長相處對象：會議室的冷氣。
+946	fem.json		female_variant,yue_only	公司 IT 部收到投訴：二十三樓有台電腦，每晚三點自己開機，打開一個 Wurd 檔，標題是《分組報告・最終版》。	|男主原句：公司 IT 部收到投訴：二十三樓有部電腦，每晚三點自己開機，打一句「好的老闆，收到」。
+947	fem.json		female_variant	公司 IT 部收到投訴：二十三樓有一部電腦，每晚三點自己開機，打開一個 Wurd 檔，標題是《分組報告・最終版》。	|男主原句：公司 IT 部收到投訴：二十三樓有一部電腦，每晚三點自己開機，打一句「好的老闆，收到」。
+948	fem.json		female_variant,yue_only	我只是想把作業交了再走。	|男主原句：我淨係想交埋份報告先走。
+949	fem.json		female_variant	我只是想交完那份功課再走。	|男主原句：我只是想把報告交了再走。
+950	fem.json		female_variant,yue_only	那份作業沒人收。但整層樓都記住了她的名字。	|男主原句：份報告冇人收。但成間公司都記得咗佢個名。
+951	fem.json		female_variant	那份功課沒有人收。但整層樓都記住了她的名字。	|男主原句：那份報告沒有人收。但整間公司都記住了他的名字。
+952	fem.json		female_variant	半夜自己開機的電腦	|男主原句：半夜亮著燈的空工位
+953	fem.json		female_variant	寫字樓・二十三樓	|男主原句：舊公司・二十三樓
+954	fem.json		female_variant	福哥的舊訊息	|男主原句：阿福哥的舊訊息
+955	fem.json		female_variant	福哥的生日蛋糕（三個月前，辦公室）	|男主原句：阿福哥的生日蛋糕（三個月前，辦公室）
+956	fem.json		female_variant	桌布換成福哥的員工證	|男主原句：桌布換成阿福哥的員工證
+957	fem.json		female_variant,yue_only	……福哥的工作證，怎麼會在這裡？	|男主原句：……阿福哥張工作證，點解會喺度？
+958	fem.json		female_variant	……福哥的員工證，怎麼會在這裡？	|男主原句：……阿福哥的員工證，怎麼會在這裡？
+959	fem.json		female_variant	阿……福哥？你個號碼……仲用緊？	|男主原句：阿……阿福哥？你個號碼……仲用緊？
+960	fem.json		female_variant	阿……福哥？你的號碼……還在用？	|男主原句：阿……阿福哥？你的號碼……還在用？
+961	fem.json		female_variant	福哥，你都早點走。	|男主原句：阿福哥，你都早點走。
+962	fem.json		female_variant	密碼是 12345678。你連上了，看到分組群組在問：「阿福走了，她那份誰做？」……沒人回。	|男主原句：密碼是 12345678。你連上了，看到舊同事在群組問：「阿福走了，他的工作誰接？」……沒人回。
+963	fem.json		female_variant	「我媽在家等我」	|男主原句：「我老婆在等我」
+964	fem.json		female_variant	三隻鬼齊聲說：「聽媽媽話好，聽媽媽話會發達。」	|男主原句：三隻鬼齊聲說：「怕老婆好，怕老婆會發達。」
+965	fem.json		female_variant,yue_only	又 premium？上次 premium 是分組作業只有我一個人在做。	|男主原句：又 premium？上次 premium 係加班冇補水。
+966	fem.json		female_variant	同上堂一樣，要坐定定扮識。	|男主原句：同返工一樣，要坐定定扮忙。
+967	fem.json		female_variant,yue_only	我是死在大學自修室的，跟屋子沒關係。不過死了以後，我常常回家弄點動靜：開開燈、摔個碗，讓我媽知道我還想著她。結果她跟我爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有一點小故事。	|男主原句：我係死喺公司會議室嘅，唔關間屋事。不過死咗之後，我成日返屋企搞吓嘢：開吓燈、跌吓碗，等阿媽知我仲掛住佢。結果佢同阿爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎
+968	fem.json		female_variant	我是死在大學自修室的，跟屋子沒關係。不過死了以後，我常常回家弄點動靜：開開燈、摔個碗，讓我媽知道我還想著她。結果她跟我爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有點故事。	|男主原句：我是死在公司會議室的，跟屋子沒關係。不過死了以後，我常常回家弄點動靜：開開燈、摔個碗，讓我媽知道我還想著她。結果她跟我爸決定賣屋，放上網寫：雙層排屋，近學校，近
+969	fem.json		female_variant,yue_only	我在這間屋子長大十八年，死了都沒搬走，現在回家，第一次要看別人的屋規。我變成租客了。	|男主原句：我喺呢間屋大咗三十年，死咗三年都冇搬走，而家返屋企，第一次要睇人哋屋規。我變咗租客。
+970	fem.json		female_variant	我在這間屋子長大十八年，死了都沒搬走，現在回家，第一次要看別人的屋規。我變成租客了。	|男主原句：我在這間屋子長大三十年，死了三年都沒搬走，現在回家，第一次要看別人的屋規。我變成租客了。
+971	fem.json		female_variant	大家好，我是學霸。哦不對，以前是。現在是打工鬼。	|男主原句：大家好，我是打工人。哦不對，以前是。現在是打工鬼。
+972	fem.json		female_variant	同學叫我學霸，只有我媽叫我阿福。我死的那晚，兩點四十七分，在分組群組回了一個「好」字，就趴在筆記上走了。	|男主原句：公司的人叫我 Kelvin，只有我媽叫我阿福。我死的那晚，兩點四十七分，回了老闆一個「好」字，就趴在鍵盤上走了。
+973	fem.json		female_variant	第二天早上，清潔阿姨經過，看到我趴著，她說：「這個妹妹好勤力。」	|男主原句：第二天早上，老闆經過，看到我趴著，他說：「好！這個肯拼。」
+974	fem.json		female_variant	第三天組員才發現不對。因為我沒有在群組回「收到」。那是我上大學以來，第一次沒回。	|男主原句：第三天他才發現不對。因為我沒有回他的 ApaKhabar。那是我入職以來，第一次沒回。
+975	fem.json		female_variant	喪禮那天，組員很認真給我鞠躬，然後轉頭小聲講：「她那份還沒交，雲端的密碼我找誰要？」	|男主原句：喪禮那天，老闆很認真給我鞠了三個躬，然後轉頭小聲講：「這傢伙東西都沒交接，PPT 的密碼我找誰要？」
+976	fem.json		female_variant	到了下面，入職處的審核員翻開本子問我：「你生前做什麼的？」我說：「大學一年級，考試週。」他馬上把本子合起來：「那你不用審了。你已經在地獄待過了。」	|男主原句：到了下面，入職處的審核員翻開本子問我：「你生前做什麼的？」我說：「打工的。」他馬上把本子合起來：「那你不用審了。你已經在地獄待過了。」
+977	fem.json		female_variant	頭七那天我回家。我媽在哭，我爸在哭，我的手機在響。是組員：「明天九點 present，記得出席。」	|男主原句：頭七那天我回家。我媽在哭，我爸在哭，我的手機在響。是老闆：「明天九點的 meeting，記得出席。」
+978	fem.json		female_variant	我去了。第二天九點，課室的燈閃了一整個鐘頭。那是我做了那麼多份分組報告，第一次在 present 的時候，有存在感。	|男主原句：我去了。第二天九點，會議室的燈閃了一整個鐘頭。那是我打工十年，第一次在會議裡，有存在感。
+979	fem.json		female_variant	我弟問：「媽，這個麵粉不是給姐姐踩的嗎？」我媽說：「她只踩了一個腳印，其他的還很乾淨。浪費糧食，你姐在下面會難過。」	|男主原句：我弟問：「媽，這個麵粉不是給哥哥踩的嗎？」我媽說：「他只踩了一個腳印，其他的還很乾淨。浪費糧食，你哥在下面會難過。」
+980	fem.json		female_variant	我還在上學	|男主原句：我還在上班
+981	fem.json		female_variant	大家好。我死了，可是我們大學，到現在還不知道。	|男主原句：大家好。我死了，可是我們公司，到現在還不知道。
+982	fem.json		female_variant	不是沒人通知。系主任有來我的喪禮，還簽了名。可是學校的系統，沒有人通知它。	|男主原句：不是沒人通知。HR 有來我的喪禮，還簽了名。可是公司的系統，沒有人通知它。
+983	fem.json		female_variant	每天早上八點五十九分，課室的點名機自動認到我：「早安，陳同學。」可能是我的臉跟死之前沒什麼分別。一樣白，一樣累，一樣戴著眼鏡。	|男主原句：每天早上八點五十九分，打卡機的人臉辨識自動認到我：「早安，Kelvin。」可能是我的臉跟死之前沒什麼分別。一樣白，一樣累，一樣沒有表情。
+984	fem.json		female_variant	學期尾學校發全勤獎。全系只有一個人拿到：我。教授在台上講：「大家要向陳同學學習。」台下的同學，全部低頭。	|男主原句：年底公司發全勤獎。全公司只有一個人拿到：我。老闆在台上講：「大家要向 Kelvin 學習。」台下的同事，全部低頭。
+985	fem.json		female_variant	那獎學金呢？停了。我死的第二天就停了。整間大學，只有這個部門，效率最高。	|男主原句：那薪水呢？停了。我死的第二天就停了。整間公司，只有這個部門，效率最高。
+986	fem.json		female_variant	今個學期系統幫我打的評語是「符合期望」。我活著科科拿 A 的時候，評語是「有待改進」。	|男主原句：今年系統幫我打的績效是「符合期望」。我活著拼死拼活的時候，評語是「有待改進」。
+987	fem.json		female_variant	原來學校對我的期望，一直都是這樣：準時出現，不講話，不問問題。	|男主原句：原來公司對我的期望，一直都是這樣：準時出現，不講話，不拿薪水。
+988	fem.json		female_variant	（台下有鬼舉手問：你們大學還收人嗎？）	|男主原句：（台下有鬼舉手問：你們公司還請人嗎？）
+989	fem.json		female_variant	大家好。我的喪禮，是組員幫忙辦的。他們很用心，做了一個 PPT。	|男主原句：大家好。我的喪禮，是同事幫忙辦的。他很用心，做了一個 PPT。
+990	fem.json		female_variant	用分組報告的模板。第一頁，藍色背景，校徽，標題：「陳同學：回顧與展望」。展望。我都死了，還要展望。	|男主原句：用公司的模板。第一頁，藍色背景，公司 logo，標題：「Kelvin：回顧與展望」。展望。我都死了，還要展望。
+991	fem.json		female_variant	第三頁有一個圖表：我每個學期的通宵次數，一條線一直往上，往上，往上。到最後一個學期，線斷了。組員解釋：「這是陳同學的成長曲線。」台下有人在抄筆記。	|男主原句：第三頁有一個圖表：我每年的加班時數，一條線一直往上，往上，往上。到最後一年，線斷了。同事解釋：「這是 Kelvin 的成長曲線。」台下有人在抄筆記。
+992	fem.json		female_variant	第四頁「主要成就」：一，從不遲到。二，從不拒絕幫人做 project。三，在自修室，堅持到最後一刻。	|男主原句：第四頁「主要成就」：一，從不遲到。二，從不拒絕加班。三，在崗位上，堅持到最後一刻。
+993	fem.json		female_variant	第五頁「經驗教訓」，空白。組員說：「這一頁，留給大家自己思考。」全場同學，第一次，真的在思考。	|男主原句：第五頁「經驗教訓」，空白。同事說：「這一頁，留給大家自己思考。」全場同事，第一次，真的在思考。
+994	fem.json		female_variant	最後一頁「Q&A」。真的有人舉手。我表姐問：「她那台筆電，現在誰在用？」	|男主原句：最後一頁「Q&A」。真的有人舉手。我表姐問：「他那輛車，現在誰在開？」
+995	fem.json		female_variant	整場喪禮，我最滿意的，是那個 PPT 沒有超時。因為我這輩子開的分組會議，沒有一個是準時結束的。	|男主原句：整場喪禮，我最滿意的，是那個 PPT 沒有超時。因為我這輩子開的會，沒有一個是準時結束的。
+996	fem.json		female_variant	我媽很自然：「我女兒。她生前，最愛吃這個鹹魚。」那天晚上，鹹魚賣光了。	|男主原句：我媽很自然：「我兒子。他生前，最愛吃這個鹹魚。」那天晚上，鹹魚賣光了。
+997	fem.json		female_variant	第二天賣醬油：「我女兒生前最愛這個醬油。」第三天賣廁紙：「我女兒生前最愛這個廁紙。」我生前，從來沒有愛過廁紙。	|男主原句：第二天賣醬油：「我兒子生前最愛這個醬油。」第三天賣廁紙：「我兒子生前最愛這個廁紙。」我生前，從來沒有愛過廁紙。
+998	fem.json		female_variant	上個禮拜她賣到第三十樣。我爸小聲問：「你女兒到底愛多少樣東西？」我媽說：「她愛什麼，看庫存。」	|男主原句：上個禮拜她賣到第三十樣。我爸小聲問：「你兒子到底愛多少樣東西？」我媽說：「他愛什麼，看庫存。」
+999	fem.json		female_variant	我活著的時候，被組員白用。死了以後，被我媽白用。	|男主原句：我活著的時候，被公司白用。死了以後，被我媽白用。
+1000	fem.json		female_variant	寫系統的人也下來了	|男主原句：老闆也下來了
+1001	fem.json		female_variant	大家好。今天我要宣布一件大事：寫我們那套系統的人，也下來了。	|男主原句：大家好。今天我要宣布一件大事：我的老闆，也下來了。
+1002	fem.json		female_variant	他一下來看到我，第一句不是「你好」。是：「阿福，那份 PPT 做完了沒有？」我說：「黃總，我們第一次見面。」他說：「那就是遲交。」	|男主原句：他一下來看到我，第一句不是「好久不見」。是：「阿福，上次那份 PPT 做完了沒有？」我說：「黃總，我死了。」他說：「那就是遲交。」
+1003	fem.json		female_variant,yue_only	我剛死的時候也是這樣，還想著第二天早上要考試。	|男主原句：我啱死嗰陣都係咁，仲諗住第二朝要返工。
+1004	fem.json		female_variant	我剛死的時候也是這樣，還想著第二天要考試。	|男主原句：我剛死的時候也是這樣，還想著第二天要上班。
+1005	fem.json		female_variant,yue_only	小姐，關於拔營，我作出三點跟進。第一，過馬路要看三次。第二，開慢點。	|男主原句：先生，關於拔營，我作出三點跟進。第一，過馬路望三次。第二，揸慢啲。
+1006	fem.json		female_variant	小姐，關於拔營，我提出三點跟進。第一，過馬路看三次。第二，開慢一點。	|男主原句：先生，關於拔營，我提出三點跟進。第一，過馬路看三次。第二，開慢一點。
+1007	fem.json		female_variant	阿福把「營業中」的牌子翻過來，背面是她自己寫的：「東主有事，休息一晚。」	|男主原句：阿福把「營業中」的牌子翻過來，背面是他自己寫的：「東主有事，休息一晚。」
+1008	fem.json		female_variant,yue_only	人走了，樹照樣掉果子。就像我以前的書桌，人走了，作業通知照樣進來。	|男主原句：人走咗，樹照跌果。好似我以前張枱，人走咗，啲 email 照入。
+1009	fem.json		female_variant	人走了，樹照樣掉果子。就像我以前那張書桌，人走了，功課通知照樣進來。	|男主原句：人走了，樹照樣掉果子。就像我以前那張桌子，人走了，郵件照樣進來。
+1010	fem.json		female_variant	跳得最高嗰個做頭目。……同我以前學生會一樣。	|男主原句：跳得最高嗰個做頭目。……同我以前公司一樣。
+1011	fem.json		female_variant	跳得最高的那個當頭目。……跟我以前的學生會一樣。	|男主原句：跳得最高的那個當頭目。……跟我以前的公司一樣。
+1012	fem.json		female_variant,yue_only	落魄村陳小姐在線上。陳小姐，為什麼選在這裡開店？	|男主原句：落魄村陳生喺線上。陳生，點解揀喺呢度開檔？
+1013	fem.json		female_variant	落魄村的陳小姐在線上。陳小姐，為什麼選在這裡開攤？	|男主原句：落魄村的陳先生在線上。陳先生，為什麼選在這裡開攤？
+1014	fem.json		female_variant,yue_only	落魄村陳小姐點了一首歌，送給她媽媽。她要我念一句：「媽，我今晚準時睡覺，不再熬通宵。」	|男主原句：落魄村陳生點一首歌，送畀佢阿媽。佢叫我讀一句：「媽，我今晚準時收工。」
+1015	fem.json		female_variant	落魄村的陳小姐點了一首歌，送給她媽媽。她要我念一句：「媽，我今晚準時睡覺，不再熬通宵。」	|男主原句：落魄村的陳先生點了一首歌，送給他媽媽。他要我念一句：「媽，我今晚準時下班。」
+1016	fem.json		female_variant	陳小姐，聽講你又要拔營？	|男主原句：陳生，聽講你又要拔營？
+1017	fem.json		female_variant	陳小姐，聽說妳又要拔營了？	|男主原句：陳先生，聽說你又要拔營了？
+1018	fem.json		female_variant	後生女，返去食多兩碗飯先啦。	|男主原句：後生仔，返去食多兩碗飯先啦。
+1019	fem.json		female_variant,yue_only	小姑娘，做事要有耐性，像我這樣。	|男主原句：後生仔，做嘢要有耐性，好似我咁。
+1020	fem.json		female_variant,yue_only	你生前念書也是這麼慢的嗎？難怪。	|男主原句：你生前返工都係咁慢㗎？怪唔得。
+1021	fem.json		female_variant	你生前唸書也是這麼慢嗎？難怪。	|男主原句：你生前上班也是這麼慢嗎？難怪。
+1022	fem.json		female_variant	我搶包，快過你以前趕死線交功課。	|男主原句：我搶包，快過你以前返工打卡。
+1023	fem.json		female_variant	我搶包子，比你以前趕死線交作業還快。	|男主原句：我搶包子，比你以前上班打卡還快。
+1024	fem.json		female_variant,yue_only	你生前的零用錢，夠不夠我偷一晚？	|男主原句：你生前份人工，夠唔夠我偷一晚？
+1025	fem.json		female_variant	你生前的零用錢，夠我偷一個晚上嗎？	|男主原句：你生前的工資，夠我偷一個晚上嗎？
+1026	fem.json		female_variant,yue_only	別光會念書了，當老闆！當我的下線！	|男主原句：唔好做打工仔啦，做老闆！做我下線！
+1027	fem.json		female_variant	別光會唸書了，當老闆！當我下線！	|男主原句：別當打工族了，當老闆！當我下線！
+1028	fem.json		female_variant	你今晚又要匿埋通頂溫書？呵呵呵。	|男主原句：你今晚又要留低加班？呵呵呵。
+1029	fem.json		female_variant	今晚又要躲起來熬夜唸書了？呵呵呵。	|男主原句：今晚又要留下來加班了？呵呵呵。
+1030	fem.json		female_variant	你份成績表，得兩個字：過勞。	|男主原句：你份履歷，得兩個字：過勞。
+1031	fem.json		female_variant	你的成績單上，只有兩個字：過勞。	|男主原句：你的履歷上，只有兩個字：過勞。
+1032	fem.json		female_variant,yue_only	小姑娘，我幫你劈竹篾，不收錢。就當交租。	|男主原句：後生仔，我幫你破篾，唔收錢。當交租。
+1033	fem.json		female_variant,yue_only	小姑娘，你們是新搬來的？	|男主原句：後生仔，你哋係新搬嚟嘅？
+1034	fem.json		female_variant,yue_only	我生前讀書，也是這樣：抄完一份筆記，又抄第二份。	|男主原句：我生前份工，都係咁。
+1035	fem.json		female_variant	我生前唸書，也是這樣：抄完一份筆記，又抄另一份。	|男主原句：我生前的工作，也是這樣。
+1036	fem.json		female_variant,yue_only	認得。他是我實習公司的老闆，我見過他一次……一次就夠了。	|男主原句：認得。我以前每朝九點都見佢。
+1037	fem.json		female_variant	認得。他是我實習公司的老闆，我見過他一次……一次就夠了。	|男主原句：認得。我以前每天早上九點都見到他。
+1038	fem.json		female_variant,yue_only	同學！上次槐林邊一別，我天天都在擔心你——擔心沒有我在，你怎麼打得贏。	|男主原句：兄弟！上次槐林邊一別，我日日都掛住你——掛住你嘅功勞。
+1039	fem.json		female_variant	同學！上次槐林邊一別，我天天都擔心你——擔心沒有我在，你怎麼打得贏。	|男主原句：兄弟！上次槐林邊一別，我天天都想著你——想著你的功勞。
+1040	fem.json		female_variant,yue_only	大小姐，你生前最遠只去過圖書館頂樓。這次就當是交流團吧。	|男主原句：少爺，你生前一次都冇去過旅行。今次當係出差啦。
+1041	fem.json		female_variant	大小姐，你生前最遠只去過圖書館頂樓。這次就當交流團吧。	|男主原句：少爺，你生前一次都沒去過旅行。這次就當出差吧。
+1042	fem.json		female_variant,yue_only	交流團我懂。交流團就是換個地方寫報告。	|男主原句：出差我識。出差即係喺第二度加班。
+1043	fem.json		female_variant	交流團我懂。交流團就是換個地方寫報告。	|男主原句：出差我懂。出差就是換個地方加班。
+1044	fem.json		female_variant	考第一？	|男主原句：買樓？
+1045	fem.json		female_variant	考第一名？	|男主原句：買房子？
+1046	fem.json		female_variant,yue_only	習慣了。分組群組每次催人交東西，我都要加一句『不好意思』。	|男主原句：職業病。生前每封 email 都要加句『唔好意思打擾』。
+1047	fem.json		female_variant	習慣。分組群組每次催人交作業，我都要加一句『不好意思』。	|男主原句：職業病。生前每封 email 都要加一句『不好意思打擾』。
+1048	fem.json		female_variant,yue_only	陳大福，讀書讀到死，死了幾個月，回上面採購，會回來。	|男主原句：陳大福，過勞，死咗幾個月，返上去採購，會返嚟。
+1049	fem.json		female_variant	陳大福，讀書讀死，死了幾個月，回去採購，會回來。	|男主原句：陳大福，過勞，死了幾個月，回去採購，會回來。
+1050	fem.json		female_variant,yue_only	（看了她很久，沒有蓋章）讀書讀到死的鬼最危險。一上去看到自修室，就條件反射去佔位子念書，接著就忘了回來。去年有三個，現在還在大學圖書館準備 final。	|男主原句：（望咗佢好耐，冇蓋印）過勞嘅鬼最危險。一上去見到電腦，條件反射坐低開工，跟住就唔記得返嚟。上年有三個，而家仲喺陽間 OT 緊。
+1051	fem.json		female_variant	（看了她很久，沒蓋印）讀書讀死的鬼最危險。一上去看到自習室，條件反射佔位溫書，然後就忘了回來。去年有三個，現在還在大學圖書館準備期末考。	|男主原句：（看了他很久，沒蓋印）過勞的鬼最危險。一上去看到電腦，條件反射坐下開工，然後就忘了回來。去年有三個，現在還在陽間加班。
+1052	fem.json		female_variant,yue_only	這個答案連陽間都沒人信了。現在是手袋，還要拍得到 logo。最後一題：陽間人求鬼放過自己，通常會怎麼做？	|男主原句：舊答案。而家係手袋，仲要影到個 logo。最後一題：陽間人求鬼放過佢，通常點做？
+1053	fem.json		female_variant	這個答案連陽間都沒人信了。現在是手袋，還要拍到 logo。最後一題：陽間的人求鬼放過他，通常怎麼做？	|男主原句：過時的答案。現在是手袋，還要拍到 logo。最後一題：陽間的人求鬼放過他，通常怎麼做？
+1054	fem.json		female_variant	那碗東西沒有成分表。	|男主原句：那碗東西像茶水間的杯底。
+1055	fem.json		female_variant	根據過往數據，「發展空間」等於工作量乘以二。	|男主原句：我有不好的預感。
+1056	fem.json		female_variant	紙紮店老闆的情報網，比地府還快。	|男主原句：……媽連這個都知道。
+1057	fem.json		female_variant	又是你。上次你問老身要成分表。	|男主原句：又是你。上次你說老身這碗湯像茶水間的杯底。
+1058	fem.json		female_variant,yue_only	又是你。上次你還跟老身要成分表。	|男主原句：又係你。上次你話老身碗湯似茶水間個杯底。

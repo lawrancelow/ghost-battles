@@ -1,0 +1,357 @@
+702	story_v2.json.scenes.prologue_road.lines[0][1] [白無常]	陳大福，女，十八歲，死因：過勞。吉隆坡今季第三千二百八十四個。
+703	story_v2.json.zh.陳大福，男，三十三歲，死因：過勞。吉隆坡今季第三千二百八十四個。 []	陳大福，女，十八歲，死因：過勞。吉隆坡本季第三千二百八十四個。
+704	story_v2.json.scenes.prologue_road.lines[1][1] [黑無常]	又一個。你們陽間的大學，現在勾魂都比我們勤快。
+705	story_v2.json.zh.又一個。你哋陽間啲公司，勾魂仲勤力過我哋。 []	又一個。你們陽間的大學，現在勾魂都比我們勤快。
+706	story_v2.json.scenes.prologue_road.lines[2][1] [阿福]	等等……我死了？那份作業怎麼辦？九點還要考試——
+707	story_v2.json.zh.等等……我死咗？咁份 PPT 點算？黃總話九點要—— []	等等……我死了？那份功課怎麼辦？九點還要考試——
+708	story_v2.json.scenes.prologue_road.lines[3][1] [白無常]	你看，連死了都還在擔心考試。這種鬼，地府最喜歡。
+709	story_v2.json.zh.你睇，死咗都仲擔心份 PPT。呢種鬼，地府最鍾意。 []	你看，死了還在擔心考試。這種鬼，地府最喜歡。
+710	core.json.SCENES.prologue_narr.lines[0][1] [旁白]	凌晨兩點四十七分，吉隆坡某大學，二十四小時自修室。
+711	core.json.SCENES.prologue_narr.lines[1][1] [旁白]	陳大福，十八歲。在按下「傳送」的同時，她的心臟按下了「關機」。
+712	core.json.SCENES.prologue_narr.lines[2][1] [旁白]	她人生最後一個念頭是——那個「好」字後面，忘了加句號。
+713	core.json.SCENES.xo_origin.lines[2][1] [阿福]	陳大福。同學叫我學霸。
+714	lang_zh.json.陳大福。公司啲人叫我 Kelvin。 []	陳大福。同學都叫我學霸。
+715	core.json.SCENES.xo_origin.lines[4][1] [阿福]	過勞。死在大學的二十四小時自修室。考試週，我同時在複習三科、趕兩份作業，還幫全組同學補上他們沒做的部分。
+716	lang_zh.json.過勞。死喺會議室。個會題目叫《如何減少加班》，六點半開，已經係第三次開——專登討論點解頭兩次開到咁夜。 []	過勞。死在大學的二十四小時自修室。考試週，我同時在溫三科、趕兩份功課，還替整組同學收尾。
+717	core.json.SCENES.xo_origin.lines[5][1] [阿福]	兩點四十七分，我在分組群組回了一個「好」字，就趴在一疊筆記上，走了。
+718	lang_zh.json.開到兩點四十七分，我喺枱底覆咗老細一個「好」字，就趴喺手提電腦個鍵盤度，走咗。 []	兩點四十七分，我在分組群組回了一個「好」字，就趴在一疊筆記上，走了。
+719	core.json.SCENES.xo_origin.lines[6][1] [馬面]	出席紀錄點寫？
+720	lang_zh.json.會議紀錄點寫？ []	出席紀錄怎麼寫？
+721	core.json.SCENES.xo_origin.lines[7][1] [阿福]	「B23 號位：霸位一晚，提早離場。」
+722	lang_zh.json.「與會者一名，提早離場。」 []	「B23 號座位：佔位一整晚，提早離場。」
+723	core.json.SCENES.xo_origin.lines[8][1] [阿福]	第二天早上清潔阿姨經過，看到我還趴著，她說：「這個妹妹好用功。」第三天組員才發現不對勁——因為我沒在群組回「收到」。上大學以來，第一次沒回。
+724	lang_zh.json.第二朝老細經過，見我仲趴住，佢話：「好！呢個肯搏。」第三日佢先發覺唔對路——因為我冇覆佢 ApaKhabar。入職以嚟，第一次冇覆。 []	第二天早上清潔阿姨經過，看到我還趴著，她說：「這個妹妹好用功。」第三天組員才發現不對勁——因為我沒在群組回「收到」。上大學以來，第一次沒回。
+725	core.json.SCENES.xo_origin.lines[10][1] [阿福]	讀緊大學一年級。
+726	lang_zh.json.打工嘅。 []	大學一年級。
+727	core.json.SCENES.xo_origin.lines[11][1] [馬面]	（馬上合上本子）大學一年級，還是考試週……那你不用審了。你在上面，已經熬過地獄了。
+728	lang_zh.json.（即刻合埋本簿）咁你唔使審喇。你喺上面，已經捱過地獄。 []	（馬上合上本子）大學一年級，還是考試週……那你不用審了。你在上面，已經熬過地獄了。
+729	story_v2.json.scenes.ch1_boss.lines[1][1] [阿福]	知。我考試週每日得十分鐘食飯，仲要邊食邊背書。
+730	story_v2.json.zh.知。我上世每日晏晝得十分鐘食飯。 []	知道。我考試週每天只有十分鐘吃飯，還要邊吃邊背書。
+731	story_v2.json.scenes.ch3_intro2.lines[5][1] [阿福]	……這句話，聽起來好像有個真人在背後寫的。
+732	story_v2.json.zh.……呢句說話，我好似喺邊度聽過。 []	……這句話，聽起來好像有個真人在背後寫的。
+733	story_v2.json.scenes.gift_xiaozhi.lines[1][1] [媽]	阿福：媽媽給你燒了一個傭人。你以前總說要念書，沒時間吃飯、沒時間洗衣服，現在下面有人幫你了。乖，記得吃飯，看書別老是摘下眼鏡揉眼睛。——媽
+734	story_v2.json.zh.阿福：媽燒咗個工人俾你。你以前成日話冇時間食飯、冇時間洗衫，而家下面有人幫你喇。乖，記得食飯。——媽 []	阿福：媽媽給你燒了一個傭人。你以前總說要溫書，沒時間吃飯、沒時間洗衣服，下面有人幫你了。乖，記得吃飯，看書別老是摘眼鏡揉眼睛。——媽
+735	story_v2.json.scenes.gift_phone.lines[1][1] [媽]	阿福：媽媽給你燒了一部新手機，叫店家幫你裝好了 ApaKhabar。不過媽想了想，裡面不要裝你那些分組群組。——媽
+736	story_v2.json.zh.阿福：媽燒咗部新手機俾你，叫舖頭幫你裝好 ApaKhabar。不過媽諗吓，入面唔好裝你老細。——媽 []	阿福：媽媽給你燒了一部新手機，叫店家幫你裝好了 ApaKhabar。不過媽想了想，裡面不要裝你那些分組群組。——媽
+737	story_v2.json.scenes.gift_car.lines[1][1] [媽]	阿福：媽聽說下面的路不好走，給你燒了一台跑車。店家說是最新款，媽也看不懂。你還沒考駕照，下面應該沒人查。開車記得戴眼鏡，開慢點。生前你趕完一份作業又一份，死了就慢慢來。——媽
+738	story_v2.json.zh.阿福：媽聽講下面啲路唔好行，燒咗架跑車俾你。舖頭話係最新款，媽都睇唔明。你記得揸慢啲，生前你咁趕，死咗就慢慢嚟。——媽 []	阿福：媽聽說下面的路不好走，給你燒了一台跑車。店家說是最新款，媽也看不懂。你還沒考駕照，下面應該沒人查。開車記得戴眼鏡，開慢點。生前你趕完一份功課又一份，死了就慢慢來。——媽
+739	story_v2.json.scenes.epilogue.lines[1][1] []	阿福：今年清明，媽想了很久，不知道燒什麼給你好。手機燒過，車燒過，傭人也燒過。媽就燒一張請假單給你吧。你生前一堂課都沒蹺過，放假也躲在自修室，現在媽讓你放假，放很久很久的假。不用回信，媽知道你忙。——媽
+740	story_v2.json.zh.阿福：今年清明，媽諗咗好耐，唔知燒咩俾你好。手機燒過，車燒過，工人都燒過。媽就燒張假紙俾你啦。你生前一日假都冇請過，而家媽俾你放假，放好耐好耐嘅假。唔使覆信，媽知你忙。——媽 []	阿福：今年清明，媽想了很久，不知道給你燒什麼好。手機燒過了，車也燒過了，傭人也燒過了。媽就給你燒一張假條吧。你生前一堂課都沒缺過，放假也躲在自修室，現在媽給你放假，放很久很久的假。不用回信，媽知道你忙。——媽
+741	story_v2.json.scenes.epilogue.lines[3][1] [旁白]	她拿起筆，寫了生平第一封不是功課的東西：一封信。
+742	quests.json.beats[2].story.lines[1][1][0] []	阿福：你以前念書念到忘了吃飯，食堂阿姨都認得你了。媽燒個飯盒給你，三層：一層飯、一層菜、一層湯。下面的老闆如果不讓你吃，你就說是媽說的。——媽
+743	quests.json.beats[2].story.lines[1][1][1] [阿福：你以前嗰個老闆，成日唔俾你食飯。媽燒個飯盒俾你，三層：一層飯、一層餸、一層湯。下面嘅老闆如果唔俾你食，你就話係媽講嘅。——媽]	阿福：你以前溫書溫到忘了吃飯，連食堂阿姨都認得你。媽給你燒了個飯盒，三層：一層飯、一層菜、一層湯。下面的老闆要是不讓你吃，你就說是媽說的。——媽
+744	quests.json.beats[9].story.lines[1][1][0] []	阿福：你以前在自修室一坐就是一整晚，回到家腰都直不起來。媽燒一雙拖鞋給你，軟底的。膏藥是隔壁陳太太給的，她說貼腰很有效。還有，看書要開大燈，別再多深兩百度了。——媽
+745	quests.json.beats[9].story.lines[1][1][1] [阿福：你以前企到成晚，返到屋企對腳腫到著唔落鞋。媽燒對拖鞋俾你，軟底嘅。膏藥係隔籬陳太俾嘅，佢話貼腰有效。——媽]	阿福：你以前在自修室坐一整晚，回到家腰都直不起來。媽給你燒一雙拖鞋，軟底的。膏藥是隔壁陳太給的，她說貼腰有效。還有，看書要開大燈，別再加深兩百度了。——媽
+746	quests.json.beats[16].story.lines[1][1][0] []	阿福：媽問過紙紮店，他們說可以燒病假單。媽燒了一年份給你。你以前發燒都照樣去考試，下面不准再這樣。——媽
+747	quests.json.beats[16].story.lines[1][1][1] [阿福：媽問過紙紮舖，佢話可以燒病假紙。媽燒咗一年份俾你。你以前病咗都要返工，下面唔准再咁。——媽]	阿福：媽問過紙紮店，老闆說可以燒病假單。媽給你燒了一年份。你以前發燒也照樣去考試，下面不准再這樣。——媽
+748	story_v2.json.scenes.ch4_intro.lines[0][1] [DJ]	歡迎收聽午夜怪談熱線。今晚第一通電話，來自落魄村的陳小姐。
+749	story_v2.json.zh.歡迎收聽午夜怪談熱線。今晚第一通電話，嚟自落魄村嘅陳生。 []	歡迎收聽午夜怪談熱線。今晚第一通電話，來自落魄村的陳小姐。
+750	story_v2.json.scenes.ch4_intro.lines[5][1] [DJ]	下一首歌送俾陳小姐。祝你好運。
+751	story_v2.json.zh.下一首歌送俾陳生。祝你好運。 []	下一首歌送給陳小姐。祝你好運。
+752	story_v2.json.scenes.ch4_boss.lines[1][1] [阿福]	我是女生。
+753	story_v2.json.zh.我唔係男人，我係鬼。 []	我是女生。
+754	story_v2.json.scenes.ch4_boss.lines[2][1] [Pontianak]	女生？……那我更要問：你有沒有說過「走不開」？
+755	story_v2.json.zh.咁你哋啲男鬼，都一樣。 []	女生？……那我更要問：你有沒有說過「走不開」？
+756	story_v2.json.scenes.ch4_boss.lines[6][1] [Pontianak]	你不出聲，就是說過。說「走不開」的人，不管男女，全都要付出代價！
+757	story_v2.json.zh.你哋呢班講「公司走唔開」嘅男人，全部都要付出代價！ []	你不說話，就是說過。說「走不開」的人，不管男女，全都要付出代價！
+758	story_v2.json.scenes.ch4_end.lines[4][1] [阿福]	但我生前，也說過差不多的話。我對我媽說：「考完試再回去。」……我沒回去成。
+759	story_v2.json.zh.但係我生前，都講過一模一樣嘅說話。同我媽講。 []	可是我生前，也說過差不多的話。跟我媽說：「考完試再回去。」……我沒回成。
+760	quests.json.beats[10].story.lines[0][1][0] []	午夜怪談熱線，今晚第二通電話，又是落魄村的陳小姐。
+761	quests.json.beats[10].story.lines[0][1][1] [午夜怪談熱線，今晚第二通電話，又係落魄村陳先生。]	午夜怪談熱線，今晚第二通電話，又是落魄村的陳小姐。
+762	quests.json.beats[10].story.lines[6][1][0] []	下一首歌，送俾陳小姐。歌名叫《慢慢行》。
+763	quests.json.beats[10].story.lines[6][1][1] [下一首歌，送俾陳先生。歌名叫《慢慢行》。]	下一首歌，送給陳小姐。歌名叫《慢慢走》。
+764	quests.json.beats[11].story.lines[4][1][0] []	……好。陳小姐，你還在聽嗎？
+765	quests.json.beats[11].story.lines[4][1][1] [……好。陳先生，你仲喺唔喺度聽？]	……好。陳小姐，你還在聽嗎？
+766	story_v2.json.scenes.ch6_boss.lines[0][1] [黃總]	你就是阿福？整個地府都在談你那個村。
+767	story_v2.json.zh.阿福呀，好耐冇見。 []	你就是阿福？整個地府都在談你那條村。
+768	story_v2.json.scenes.ch6_boss.lines[1][1] [阿福]	你就是 KPI 轉型顧問？你又是怎麼下來的——
+769	story_v2.json.zh.黃總？！你點解都—— []	你就是 KPI 轉型顧問？你又是怎麼下來的——
+770	core.json.SCENES.ch6_intro.lines[2][1] []	陳大福小姐您好。系統監測到落魄村近期出現以下違規行為：一、給員工發福利；二、不排夜班；三、讓小偷管倉庫；四、對系統說「閉嘴」。請於今夜子時，到地府集團總部頂樓，與本部 KPI 轉型顧問面談。
+771	quests.json.beats[17].story.lines[1][1][0] [關於陳大福先生今晚到訪總部之安排]	關於陳大福小姐今晚到訪總部之安排
+772	quests.json.beats[17].story.lines[2][1][0] []	陳小姐您好。總部歡迎您。請於停車場登記、於大門打卡、於值班室接受約談、於頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。
+773	quests.json.beats[17].story.lines[2][1][1] [陳先生您好。總部歡迎您。請於停車場登記、於大門打卡、於值班室接受約談、於頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。]	陳小姐您好。總部歡迎您。請在停車場登記、在大門打卡、在值班室接受約談、在頂樓接受考核。各樓層均設有茶水間，請勿使用。祝工作愉快。
+774	quests.json.beats[14].story.lines[2][1][0] [事件：陳大福先生於上週拒絕系統建議 47 次。系統建議：好好反省。]	事件：陳大福小姐於上週拒絕系統建議 47 次。系統建議：好好反省。
+775	story_v2.json.scenes.ch6_mengpo.lines[0][1] [孟婆]	小姑娘，上樓之前，先喝碗湯吧。喝了，什麼都忘了，就不累了。
+776	story_v2.json.zh.後生仔，上樓之前，飲碗湯先啦。飲咗，咩都唔記得，就唔攰喇。 []	小姑娘，上樓之前，先喝碗湯吧。喝了，什麼都不記得，就不累了。
+777	quests.json.beats[1].story.lines[1][1][0] [……Bryan。]	……你是哪位？
+778	quests.json.beats[1].story.lines[2][1][0] []	我叫 Bryan！你一定很想知道我是怎麼下來的：上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，進了！
+779	quests.json.beats[1].story.lines[2][1][1] [我有冇同你講過我點落嚟？上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，入咗！]	我叫 Bryan！你一定很想知道我怎麼下來的：上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，進了！
+780	quests.json.beats[1].story.lines[3][1][0] [……恭喜。]	……恭喜。還有，我是女生。
+781	quests.json.beats[1].story.lines[4][1][0] []	精神上是兄弟！我現在白天在集團做業務拓展，晚上兼任隔壁夜冷村村長。你剛打贏槐林邊那群遊魂？好樣的！我已經幫你報上去了。
+782	quests.json.beats[1].story.lines[4][1][1] [我而家日頭喺集團做業務拓展，夜晚兼隔籬夜冷村村長。你啱啱打贏槐林邊嗰班遊魂？好嘢！我幫你報咗上去喇。]	精神上是兄弟！我現在白天在集團做業務拓展，晚上兼隔壁夜冷村村長。你剛打贏槐林邊那群遊魂？厲害！我幫你報上去了。
+783		……你哪位？你認識我？
+784	lang_zh.json.……Bryan？你點會喺度？ []	……你誰啊？認識我嗎？
+785		兄弟！我叫 Bryan！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。
+786	lang_zh.json.兄弟！好耐冇見！上個月公司籃球賽，我入咗個 slam dunk，太興奮，就落咗嚟。 []	兄弟！我叫 Bryan！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。
+787		現在我在地府集團做業務拓展。從今天起，我們就是同事了！
+788	lang_zh.json.而家我喺地府集團做業務拓展。我哋又係同事喇！ []	現在我在地府集團做業務拓展。從今天起，我們是同事了！
+789		（小小聲）不認識他。是他自己封自己當我的護花使者。
+790	lang_zh.json.（細細聲）生前佢坐我隔籬。我做嘅 report，佢 present。 []	（小聲）不認識他。他自己封自己做我的護花使者。
+791		（小小聲）認識他兩晚，他護了我兩次——兩次都是戰鬥結束後才到。
+792		（小聲）認識他兩晚，他護了我兩次——兩次都是戰鬥結束後才到。
+793	nat/presence_data.json.PRES_TXT.taunt[1][2][1] [Bryan]	沒關係，我會記得你。我會跟人說：「那個阿福，我早就看好她。」
+794	nat/presence_data.json.PRES_TXT.taunt[1][2][2] [Bryan]	沒關係，我會記得你。我會跟人說：「那個阿福，我早就看好她。」
+795		阿福看著手機，手指在發抖。整個學期，她每晚都是這樣，一看到群組訊息就馬上回覆「收到」。
+796		阿福一句「收到」，全村陪她加班。懲罰：全村工作速度 −15%（5 分鐘）。
+797	quests.json.beats[3].story.lines[1][1][0] []	落魄村阿福小姐？請坐。請拎籌。
+798	quests.json.beats[3].story.lines[1][1][1] [落魄村阿福先生？請坐。請拎籌。]	落魄村的阿福小姐？請坐。請先取號。
+799	core.json.SCENES.xo_ch5.lines[1][1] [車禍鬼]	小姐，關於呢架車，我作出幾點跟進。
+800	lang_zh.json.先生，關於呢架車，我作出幾點跟進。 []	小姐，關於這輛車，我做出幾點跟進。
+801	core.json.SCENES.xo_ch4.lines[1][1] [Hantu Galah]	喂，小姑娘，不要抬頭看。
+802	lang_zh.json.喂，後生仔，唔好岳高頭望。 []	喂，小姑娘，不要抬頭看。
+803	nat/presence_data.json.PRES_AMNESIA[3][0][1] [孟婆]	小姑娘，你回來啦？上次那碗湯好不好喝？
+804	nat/presence_data.json.PRES_AMNESIA[3][0][2] [孟婆]	小姑娘，你回來了？上次那碗湯好不好喝？
+805	nat/bonds_data.json.BOND_RECRUIT.mengpo.lines[0][1] [新]	小姑娘，老身今天開始在包子鋪幫忙。有什麼不懂的，問我。
+806	nat/bonds_data.json.BOND_RECRUIT.mengpo.lines[0][2] [新]	小姑娘，老身今天開始在包子鋪幫忙。有什麼不懂，問我。
+807	quests.json.side[1].start.lines[0][1][0] []	小姑娘，幫個忙。這座窯熄火三十年了，我燒不了磚，交不了貨。
+808	quests.json.side[1].start.lines[0][1][1] [後生仔，幫幫手。呢個窰熄咗火三十年，我燒唔到磚，冇得交貨。]	小姑娘，幫幫忙。這座窯熄火三十年了，我燒不了磚，交不了貨。
+809	quests.json.side[6].start.lines[0][1][0] []	小姑娘，買東西嗎？可以賒帳，記下來就行。
+810	quests.json.side[6].start.lines[0][1][1] [後生仔，買嘢呀？可以賒，寫低就得。]	小姑娘，買東西嗎？可以賒，寫下來就行。
+811	quests.json.side[7].start.lines[0][1][0] []	小姑娘，你有沒有見過我老公？瘦瘦的，常常在這裡幫我推鞦韆。
+812	quests.json.side[7].start.lines[0][1][1] [後生仔，你有冇見過我老公？瘦瘦地，成日喺度幫我推鞦韆。]	小姑娘，你有沒有見過我老公？瘦瘦的，總是在這裡幫我推鞦韆。
+813	quests.json.side[17].start.lines[0][1][0] []	後生女，以前呢個灣，夜晚光到好似白天。
+814	quests.json.side[17].start.lines[0][1][1] [後生仔，以前呢個灣，夜晚光到好似白天。]	小姑娘，以前這個海灣，晚上亮得像白天。
+815	nat/chatter_data.json.CHAT_DATA.enter.xiaogui[5].lines[0][1] [G]	（拍拍身上的灰塵）唉，路途遙遠。小姑娘，有茶嗎？
+816	nat/chatter_data.json.CHAT_DATA.enter.xiaogui[5].lines[0][2] [G]	（拍拍身上的灰）唉，路途遙遠。小姑娘，有茶嗎？
+817	nat/chatter_data.json.CHAT_DATA.enter.xiaogui[5].lines[1][1] [阿福]	……你叫我後生女？
+818	nat/chatter_data.json.CHAT_DATA.enter.xiaogui[5].lines[1][2] [阿福]	……你叫我小姑娘？
+819	nat/chatter_data.json.CHAT_DATA.enter.xiaogui[5].toast[0] []	細細隻，叫阿福「後生女」。
+820	nat/chatter_data.json.CHAT_DATA.enter.xiaogui[5].toast[1] [細細隻，叫阿福「後生仔」。]	個子小小，叫阿福「小姑娘」。
+821	nat/bonds_data.json.BOND_RECRUIT.n30_taozhai.lines[2][1] [討債鬼]	你好陳小姐，你生前張信用卡仲欠四千二
+822	nat/bonds_data.json.BOND_RECRUIT.n30_taozhai.lines[2][2] [討債鬼]	你好陳小姐，你生前信用卡還欠四千二
+823		陳小姐，聽說您走了，節哀。
+824		陳小姐，系統顯示您已 3 年 2 個月未到店。
+825	nat/phone.json.CHATS_PRE[3].msgs[0][2] [阿明]	陳小姐您好！人生無常，有沒有興趣看看我們的人壽保險？
+826	nat/phone.json.CHATS_PRE[6].prev [FitLife 健身中心]	Hi 陳小姐！您已經 3 年沒來了，現在 renew 打 8 折哦！
+827	nat/phone.json.CHATS_PRE[7].msgs[0][2] [康健診所]	陳小姐，您的體檢報告出來了，請盡快回來見醫生。
+828	quests.json.recruit.pg_ex[0][1][0] []	你們這些年輕人，個個都只回「哦」。
+829	quests.json.recruit.pg_ex[0][1][1] [你哋男人，個個都回「哦」。]	你們這些年輕人，每個都回「哦」。
+830	quests.json.side[16].start.lines[0][1][0] []	你們年輕那一輩，回訊息只會回「哦」。
+831	quests.json.side[16].start.lines[0][1][1] [你哋男人，覆訊息淨係識「哦」。]	你們年輕一輩，回訊息只會「哦」。
+832	quests.json.recruit.n30_vetala[3][1][0] []	我生前宿舍廚房嗰塊抹枱布。
+833	quests.json.recruit.n30_vetala[3][1][1] [我生前公司茶水間嗰塊抹枱布。]	我生前宿舍廚房那塊抹布。
+834	quests.json.recruit.pg_songding[3][1][0] []	我叫陳大福。我生前做分組作業，每次都被組員出賣，我知道那是什麼感覺。
+835	quests.json.recruit.pg_songding[3][1][1] [我叫陳大福。我生前畀人賣咗成世，我知道係咩感覺。]	我叫陳大福。我生前做分組報告，每次都被組員出賣，我知道那是什麼感覺。
+836	nat/bonds_data.json.BOND_RECRUIT.xiaozhi.lines[0][1] [新]	少爺，我幫你把屋子收拾好了！你的筆記我分好類了：讀過的、正在讀的，還有你打算考試前一晚才看的。
+837	nat/bonds_data.json.BOND_RECRUIT.xiaozhi.lines[0][2] [新]	少爺，我幫你整理好房間了！你的筆記我分了類：溫過的、在溫的、還有你打算考前一晚才看的。
+838	nat/chatter_data.json.CHAT_DATA.named.xiaozhi[6][0] []	少爺，我幫你把房間收拾好了。筆記分好類了：讀過的、正在讀的、假裝讀過的。
+839	nat/chatter_data.json.CHAT_DATA.named.xiaozhi[6][1] [少爺，我幫你個房執好咗。啲 report 分咗類：未做、做緊、扮冇睇過。]	少爺，你的房間我整理好了。筆記分了類：溫過、在溫、假裝溫過。
+840	nat/chatter_data.json.CHAT_DATA.arch.zhiren[5].lines[3][0] []	少爺，您的鞋已擦好。您的床已鋪好。您的筆記……我不敢碰，上面貼滿了螢光便利貼。
+841	nat/chatter_data.json.CHAT_DATA.arch.zhiren[5].lines[3][1] [少爺，您嘅鞋已擦好。您嘅床已整好。您嘅 report……我唔敢掂。]	少爺，您的鞋已擦好。床已鋪好。您的筆記……我不敢碰，貼滿了螢光標籤。
+842	nat/chatter_data.json.CHAT_DATA.named.afu[2][0] []	原來熬通宵念書會死，迎新營沒教過。
+843	nat/chatter_data.json.CHAT_DATA.named.afu[2][1] [原來加班會死，公司 training 冇教過。]	原來熬夜溫書會死，新生營沒教過。
+844	nat/chatter_data.json.CHAT_DATA.named.afu[3][0] []	瑜伽班仲扣緊我錢。違約金，可以分期。
+845	core.json.CHATTER.afu[7] [死了以後最大的好處：再也不用回覆「收到」。]	瑜伽班還在扣我的錢。違約金，可以分期。
+846	nat/chatter_data.json.CHAT_DATA.named.afu[5][0] []	當村長跟當分組組長一樣：出事找我，搞定了就是大家的功勞。
+847	nat/chatter_data.json.CHAT_DATA.named.afu[5][1] [做村長同做 manager 一樣：出事搵我，搞掂就係大家功勞。]	當村長跟當分組組長一樣：出事找我，搞定是大家的功勞。
+848	nat/chatter_data.json.CHAT_DATA.named.afu[6][0] []	我死嗰日，份功課仲未 save。
+849	nat/chatter_data.json.CHAT_DATA.named.afu[6][1] [我死嗰日，個 report 仲未 save。]	我死那天，那份功課還沒 save。
+850	nat/chatter_data.json.CHAT_DATA.named.afu[7][0] []	陰間最大的福利：沒人叫我「學霸，幫個忙」。
+851	nat/chatter_data.json.CHAT_DATA.named.afu[7][1] [陰間最大嘅福利：冇人叫我「Fu 哥，幫幫手」。]	陰間最大的福利：沒人叫我「學霸，幫個忙」。
+852	nat/chatter_data.json.CHAT_DATA.named.afu[8][0] []	我現在終於知道自修室為什麼寫「二十四小時開放」——原來是叫你睡在這裡。
+853	nat/chatter_data.json.CHAT_DATA.named.afu[8][1] [我而家知點解老闆成日話「當自己屋企」——原來係叫你瞓喺度。]	我現在懂為什麼自修室說「二十四小時開放」——原來是叫你睡在這裡。
+854	nat/chatter_data.json.CHAT_DATA.named.afu[9][0] []	三點。我條件反射地打開了分組群組。
+855	nat/chatter_data.json.CHAT_DATA.named.afu[9][1] [三點。我條件反射打開咗 email。]	三點。我條件反射打開了分組群組。
+856	nat/chatter_data.json.CHAT_DATA.named.afu[12][0] []	打贏了。要是生前考試也能打到教授投降就好了。
+857	nat/chatter_data.json.CHAT_DATA.named.afu[12][1] [打贏咗。如果生前打工都可以打贏老闆就好。]	打贏了。如果生前考試也能打到教授投降就好了。
+858	nat/chatter_data.json.CHAT_DATA.named.afu[13][0] []	輸了沒關係。我生前考第二名，也是這樣過來的。
+859	nat/chatter_data.json.CHAT_DATA.named.afu[13][1] [輸咗唔緊要，我生前每個 appraisal 都係咁過。]	輸了沒關係。我生前考第二名，也是這樣過的。
+860	nat/chatter_data.json.CHAT_DATA.named.afu[15][0] []	龐總來過之後，我的眼皮跳了整整一小時。跟發考卷之前那種跳法一模一樣。
+861	nat/chatter_data.json.CHAT_DATA.named.afu[15][1] [龐總嚟完，我隻眼皮跳咗成個鐘。生前留低嘅後遺症。]	龐總來過以後，我眼皮跳了一個鐘頭。跟發考卷前那種跳法一模一樣。
+862	nat/chatter_data.json.CHAT_DATA.named.afu[16][0] []	Bryan 又說他功勞最大。我想起我分組作業的那群組員。
+863	nat/chatter_data.json.CHAT_DATA.named.afu[16][1] [Bryan 又話佢功勞大。我諗起我上一份工個 team lead。]	Bryan 又說他功勞大。我想起分組報告那群組員。
+864	nat/chatter_data.json.CHAT_DATA.named.afu[20][0] []	我剛剛幫一個試算表加了 pivot table。我又變回學霸了。
+865	nat/chatter_data.json.CHAT_DATA.named.afu[20][1] [我頭先幫個試算表加咗個 pivot table。我又變返打工仔。]	我剛才幫試算表加了個 pivot table。我又變回學霸了。
+866	core.json.CHATTER.afu[3] []	原來熬夜溫書會死，這件事新生營沒教過。
+867	core.json.CHATTER.afu[6] []	東西壞了，是我。東西修好了，是組員。跟分組報告一模一樣。
+868	core.json.LEVEL_UNLOCKS.2.lines[1][1] [阿福]	我上輩子抄筆記練出來的那隻手，終於派上用場了。
+869	core.json.LEVEL_UNLOCKS.3.lines[1][1] [阿福]	誇獎還有實物？比我那群組員大方。
+870	core.json.LEVEL_UNLOCKS.5.lines[1][1] [阿福]	我生前報了一年瑜伽班，一次都沒去過。
+871	core.json.LEVEL_UNLOCKS.9.lines[1][1] [阿福]	東西多到要擴倉。我生前住的宿舍，連鞋都要放床底。
+872	core.json.LEVEL_UNLOCKS.17.lines[1][1] [阿福]	團隊合作？這個我在分組報告聽過一萬次，第一次覺得有用。
+873	core.json.PRAISE_CHOP[12] []	這把斧頭，比親以前教授改卷的紅筆還鋒利。
+874	core.json.GHOSTS.afu.title [阿福]	過勞死學霸
+875	nat/presence_data.json.PRES_TXT.issue[5][1] [阿福]	……就跟我生前做分組作業一樣。沒人記得我做過什麼，最後那份作業連我的名字都沒寫上。
+876	nat/presence_data.json.PRES_TXT.issue[5][2] [阿福]	……就跟我生前做分組報告一樣。沒人記得我做過什麼，最後報告上連我的名字都沒有。
+877	nat/presence_data.json.PRES_TXT.promote[1][4][1] [阿福]	……跟我生前的學生證差不多。全班同學只認得我的眼鏡。
+878	nat/presence_data.json.PRES_TXT.promote[1][4][2] [阿福]	……生前那張學生證也差不多。全班同學只認得我的眼鏡。
+879	nat/presence_data.json.PRES_TXT.promote[2][3][1] [阿福]	……我終於明白，我以前做分組組長嗰陣，點解成日想喊。
+880	nat/presence_data.json.PRES_TXT.promote[2][3][2] [阿福]	……我終於明白，我以前當分組組長的時候，為什麼總是想哭。
+881	nat/presence_data.json.PRES_TXT.promote[3][4][1] [旁白]	阿福在門口站著看了很久。她生前做了那麼多份分組作業，封面上從來沒有過她的名字。
+882	nat/presence_data.json.PRES_TXT.promote[3][4][2] [旁白]	阿福站在門口看了很久。她生前做了那麼多份分組報告，封面上從來沒有過她的名字。
+883	nat/presence_data.json.PRES_TXT.redeem[2][1] [阿福]	昨晚那個保安阿伯，對他女兒說：「今晚公司有點事。」……他不認識我，但他記得我。
+884	nat/presence_data.json.PRES_TXT.redeem[2][2] [阿福]	昨晚那個保安阿伯，跟他女兒說：「今晚公司有點怪。」……他不認識我，但他記得我。
+885	nat/presence_data.json.PRES_TXT.crisis[3][1] [阿福]	……原來是這樣。就像分組討論的時候，大家都在說話，沒人看我。
+886	nat/presence_data.json.PRES_TXT.crisis[3][2] [阿福]	……原來是這樣。就像分組討論的時候，大家在講話，沒人看我。
+887	nat/presence_data.json.PRES_TXT.issue[0][2] [旁白]	阿福收到一封信，信封寫著「機密・限本人拆閱」。拆開之前，龐總已經飄在她身後。
+888	nat/presence_data.json.PRES_TXT.crisis[2][2] [旁白]	阿福低頭看自己的手。她看見了地面，透過自己的手看見的。
+889	lang_zh.json.【淡化危機】三日內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束，只係阿福會一直淡下去，直到有人記得佢。 []	【淡化危機】三天內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束，只是阿福會一直淡下去，直到有人記得她。
+890	nat/skits.json.SKITS[0].lines[3][1] [阿福]	……等一下。我死在大學自修室，也算進那三千二百八十四個裡面？
+891	lang_zh.json.……等陣。我就係嗰三千二百八十四個其中一個。 []	……等一下。我死在大學自修室，也算進那三千二百八十四個？
+892	nat/skits.json.SKITS[0].lines[5][1] [阿福]	你們跟陽間的辦公大樓，是不是有分成的？
+893	lang_zh.json.你哋同我老細，係咪有分成㗎？ []	你們跟陽間那些辦公室，是不是有分成的？
+894	nat/skits.json.SKITS[0].lines[8][1] [阿福]	我那群組員，是兩點十三分開始 send 的。
+895	lang_zh.json.我收到嗰個，係兩點十三分。 []	我那群組員，是兩點十三分開始傳的。
+896	nat/skits.json.SKITS[3].choice.q []	阿福生前是全組的電腦救火隊。要幫忙嗎？
+897	nat/skits.json.SKITS[12].lines[0][1] [白無常]	阿福，講件事你知。你嗰晚，生死簿上面有兩個名：陳大福，同埋陳家偉。
+898	lang_zh.json.阿福，講件事你知。你嗰晚，生死簿上面有兩個名：陳大福，同埋陳大富。 []	阿福，跟你說件事。你那晚，生死簿上面有兩個名字：陳大福，還有陳家偉。
+899	nat/skits.json.SKITS[12].lines[1][1] [阿福]	陳家偉是誰？
+900	lang_zh.json.陳大富係邊個？ []	陳家偉是誰？
+901	nat/skits.json.SKITS[28].lines[3][1] [小紙]	少爺，他把水晶球擺在窗邊那個空位上。
+902	lang_zh.json.少爺，佢將個水晶球擺咗喺你以前個位。 []	少爺，他把水晶球擺在窗邊那個空位。
+903	nat/skits.json.SKITS[28].lines[5][1] [阿福]	……死過人的位子，能旺他？
+904	lang_zh.json.……我個位旺佢？ []	……死過人的位子，旺他？
+905	nat/skits.json.SKITS[28].lines[7][1] [小紙]	少爺，他要的是別人的運，不是別人的椅子。
+906	lang_zh.json.少爺，佢要你嘅運，唔要你張櫈。 []	少爺，他要別人的運，不要別人的椅子。
+907	nat/skits.json.SKITS[29].lines[7][1] [阿福]	DJ，我死了以後終於不用考試，可是我睡不著。
+908	lang_zh.json.DJ，我死咗之後終於唔使返工，但係我瞓唔著。 []	DJ，我死了以後終於不用考試，可是我睡不著。
+909	nat/skits.json.SKITS[29].lines[9][1] [阿福]	我習慣了每晚兩點四十七分醒一下，看看分組群組有沒有人 tag 我。
+910	lang_zh.json.我習慣咗每晚兩點四十七分醒一醒，睇吓老細有冇 ApaKhabar。 []	我習慣了每晚兩點四十七分醒一下，看看分組群組有沒有人 tag 我。
+911	nat/skits.json.SKITS[29].lines[10][1] [DJ]	……下一首歌，送俾陳小姐。祝你早日失憶。
+912	lang_zh.json.……下一首歌，送俾陳先生。祝你早日失憶。 []	……下一首歌，送給陳小姐。祝你早日失憶。
+913	nat/skits.json.SKITS[33].lines[0][1] [冼小姐]	親愛的同事～好消息！陽間大學的點名系統跟我們對接了。你上個月：全勤。
+914	lang_zh.json.親愛嘅同事～好消息！陽間公司嘅 HR 系統同我哋對接咗。你上個月：全勤。 []	親愛的同事～好消息！陽間大學的點名系統跟我們對接了。你上個月：全勤。
+915	nat/skits.json.SKITS[33].lines[2][1] [冼小姐]	課室部點名機每朝八點五十九分都認到你個樣，仲同你講「早晨」。
+916	lang_zh.json.打卡機每朝八點五十九分都認到你個樣，仲同你講「早晨」。 []	教室的點名機每天早上八點五十九分都認得你的臉，還跟你說「早安」。
+917	nat/skits.json.SKITS[33].lines[3][1] [阿福]	可能我的樣子跟死之前沒分別：一樣白，一樣累，一樣戴著眼鏡。
+918	lang_zh.json.可能我個樣同死之前冇分別：一樣白，一樣攰，一樣冇表情。 []	可能我的臉跟死之前沒分別：一樣白，一樣累，一樣戴著眼鏡。
+919	nat/skits.json.SKITS[33].lines[4][1] [冼小姐]	學期末還有全勤獎。教授在台上說：「大家要向她學習。」台下同學全都低下了頭。
+920	lang_zh.json.年底仲有全勤獎。老細喺台上講：「大家要向佢學習。」台下同事全部低晒頭。 []	學期末還有全勤獎。教授在台上說：「大家要向她學習。」台下同學全部低下頭。
+921	nat/skits.json.SKITS[33].lines[5][1] [阿福]	那獎學金呢？
+922	lang_zh.json.咁人工呢？ []	那獎學金呢？
+923	nat/skits.json.SKITS[33].lines[6][1] [冼小姐]	你死後第二天就停了。整間大學，只有這個部門效率最高。
+924	lang_zh.json.你死咗第二日已經停咗。成間公司，得呢個部門效率最高。 []	你死的第二天就停了。整間大學，只有這個部門效率最高。
+925	nat/skits.json.SKITS[33].lines[7][1] [冼小姐]	系統還幫你打了這學期的評語：「符合期望」。
+926	lang_zh.json.系統仲幫你打咗今年績效：「符合期望」。 []	系統還幫你打了這學期的評語：「符合期望」。
+927	nat/skits.json.SKITS[33].lines[8][1] [阿福]	我生前科科拿 A，評語是「有待改進」。
+928	lang_zh.json.我生前拼死拼活，係「有待改進」。 []	我生前每科都拿 A，評語是「有待改進」。
+929	nat/skits.json.SKITS[33].lines[9][1] [冼小姐]	所以你現在才是大學最理想的學生：準時出現，不出聲，不問問題。
+930	lang_zh.json.所以你而家先係公司最理想嘅員工：準時出現，唔出聲，唔使出糧。 []	所以你現在才是大學最理想的學生：準時出現，不講話，不問問題。
+931	nat/skits.json.SKITS[34].lines[1][1] [阿福]	……我喪禮那份 PPT，組員也是用這種模板。
+932	lang_zh.json.……我喪禮嗰份 PPT，都係用呢個模板。 []	……我喪禮那份 PPT，組員也是用這種模板。
+933	nat/skits.json.SKITS[34].lines[3][1] [阿福]	第三頁有個圖表，是我每個學期熬通宵的次數，那條線一直往上，最後一個學期斷了。組員解釋：「這是她的成長曲線。」台下有人在抄筆記。
+934	lang_zh.json.第三頁有個圖表，我每年 OT 時數，條線一路向上，最後一年斷咗。同事解釋：「呢條係佢嘅成長曲線。」台下有人抄筆記。 []	第三頁有個圖表，我每學期的通宵次數，那條線一直往上，最後一個學期斷了。組員解釋：「這是她的成長曲線。」台下有人在抄筆記。
+935	nat/skits.json.SKITS[34].lines[5][1] [阿福]	從不遲到，從不拒絕幫人做 project，在自修室堅持到最後一刻。
+936	lang_zh.json.從不遲到，從不拒絕加班，喺會議上堅持到最後一刻。 []	從不遲到，從不拒絕幫人做 project，在自修室堅持到最後一刻。
+937	nat/skits.json.SKITS[34].lines[7][1] [阿福]	上次留白：「這一頁，留給大家自己思考。」全場同學第一次真的在思考。
+938	lang_zh.json.上次留空：「呢一頁，留俾大家自己諗。」全場同事第一次真係喺度諗。 []	上次留白：「這一頁，留給大家自己思考。」全場同學第一次真的在思考。
+939	nat/skits.json.SKITS[34].lines[10][1] [阿福]	有。我表姐舉手：「她那台手提電腦現在誰在用？」
+940	lang_zh.json.有。我表姐舉手：「佢架車而家邊個揸緊？」 []	有。我表姐舉手：「她那台筆電現在誰在用？」
+941	nat/skits.json.SKITS[34].lines[11][1] [黃總]	（認真地記下來）好問題。那台手提電腦現在誰在用？
+942	lang_zh.json.（認真咁記低）好問題。架車而家邊個揸緊？ []	（認真地記下）好問題。那台筆電現在誰在用？
+943	nat/skits.json.SKITS[35].lines[3][1] [系統]	親的通宵時數，打敗了全校 99% 的同學！
+944	nat/skits.json.SKITS[35].lines[5][1] [系統]	是自修室的飲水機呢親。它也從沒關過機。
+945	nat/skits.json.SKITS[35].lines[6][1] [系統]	年度關鍵字：「好」。年度歌曲：翻書聲。年度最長相處對象：自修室的冷氣。
+946	nat/station.json.SKIT.afu[0][1] [旁白]	公司 IT 部收到投訴：二十三樓有台電腦，每晚三點自己開機，打開一個 Wurd 檔，標題是《分組報告・最終版》。
+947	core.json.LANG_ZH.公司 IT 部收到投訴：二十三樓有部電腦，每晚三點自己開機，打一句「好的老闆，收到」。 []	公司 IT 部收到投訴：二十三樓有一部電腦，每晚三點自己開機，打開一個 Wurd 檔，標題是《分組報告・最終版》。
+948	nat/station.json.SKIT.afu[1][1] [阿福]	我只是想把作業交了再走。
+949	core.json.LANG_ZH.我淨係想交埋份報告先走。 []	我只是想交完那份功課再走。
+950	nat/station.json.SKIT.afu[2][1] [旁白]	那份作業沒人收。但整層樓都記住了她的名字。
+951	core.json.LANG_ZH.份報告冇人收。但成間公司都記得咗佢個名。 []	那份功課沒有人收。但整層樓都記住了她的名字。
+952	nat/station.json.LEGEND.afu []	半夜自己開機的電腦
+953	nat/station.json.MAPS[0].name []	寫字樓・二十三樓
+954	nat/scare_ops.json.INTEL_NAME.afu []	福哥的舊訊息
+955	nat/scare_ops.json.OPS.ken.apps.photo[2] []	福哥的生日蛋糕（三個月前，辦公室）
+956	nat/scare_ops.json.OPS.ken.pc.ops[4].text []	桌布換成福哥的員工證
+957	nat/scare_ops.json.OPS.ken.pc.ops[4].say []	……福哥的工作證，怎麼會在這裡？
+958	core.json.LANG_ZH.……阿福哥張工作證，點解會喺度？ []	……福哥的員工證，怎麼會在這裡？
+959	nat/scare_ops.json.OPS.ken.msgs[3].say [阿福哥]	阿……福哥？你個號碼……仲用緊？
+960	core.json.LANG_ZH.阿……阿福哥？你個號碼……仲用緊？ []	阿……福哥？你的號碼……還在用？
+961	nat/scare_ops.json.OPS.ken.apps.msg[1].items[1][2] [阿Ken]	福哥，你都早點走。
+962		密碼是 12345678。你連上了，看到分組群組在問：「阿福走了，她那份誰做？」……沒人回。
+963		「我媽在家等我」
+964		三隻鬼齊聲說：「聽媽媽話好，聽媽媽話會發達。」
+965		又 premium？上次 premium 是分組作業只有我一個人在做。
+966		同上堂一樣，要坐定定扮識。
+967	nat/standup.json.SU_BITS[0].lines[1][0] []	我是死在大學自修室的，跟屋子沒關係。不過死了以後，我常常回家弄點動靜：開開燈、摔個碗，讓我媽知道我還想著她。結果她跟我爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有一點小故事。
+968	lang_zh.json.我係死喺公司會議室嘅，唔關間屋事。不過死咗之後，我成日返屋企搞吓嘢：開吓燈、跌吓碗，等阿媽知我仲掛住佢。結果佢同阿爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有少少故事。 []	我是死在大學自修室的，跟屋子沒關係。不過死了以後，我常常回家弄點動靜：開開燈、摔個碗，讓我媽知道我還想著她。結果她跟我爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有點故事。
+969	nat/standup.json.SU_BITS[0].lines[8][0] []	我在這間屋子長大十八年，死了都沒搬走，現在回家，第一次要看別人的屋規。我變成租客了。
+970	lang_zh.json.我喺呢間屋大咗三十年，死咗三年都冇搬走，而家返屋企，第一次要睇人哋屋規。我變咗租客。 []	我在這間屋子長大十八年，死了都沒搬走，現在回家，第一次要看別人的屋規。我變成租客了。
+971	core.json.STANDUP[0].lines[0][1] [阿福]	大家好，我是學霸。哦不對，以前是。現在是打工鬼。
+972	core.json.STANDUP[0].lines[1][1] [阿福]	同學叫我學霸，只有我媽叫我阿福。我死的那晚，兩點四十七分，在分組群組回了一個「好」字，就趴在筆記上走了。
+973	core.json.STANDUP[0].lines[2][1] [阿福]	第二天早上，清潔阿姨經過，看到我趴著，她說：「這個妹妹好勤力。」
+974	core.json.STANDUP[0].lines[3][1] [阿福]	第三天組員才發現不對。因為我沒有在群組回「收到」。那是我上大學以來，第一次沒回。
+975	core.json.STANDUP[0].lines[4][1] [阿福]	喪禮那天，組員很認真給我鞠躬，然後轉頭小聲講：「她那份還沒交，雲端的密碼我找誰要？」
+976	core.json.STANDUP[0].lines[5][1] [阿福]	到了下面，入職處的審核員翻開本子問我：「你生前做什麼的？」我說：「大學一年級，考試週。」他馬上把本子合起來：「那你不用審了。你已經在地獄待過了。」
+977	core.json.STANDUP[0].lines[6][1] [阿福]	頭七那天我回家。我媽在哭，我爸在哭，我的手機在響。是組員：「明天九點 present，記得出席。」
+978	core.json.STANDUP[0].lines[7][1] [阿福]	我去了。第二天九點，課室的燈閃了一整個鐘頭。那是我做了那麼多份分組報告，第一次在 present 的時候，有存在感。
+979	core.json.STANDUP[1].lines[5][1] [阿福]	我弟問：「媽，這個麵粉不是給姐姐踩的嗎？」我媽說：「她只踩了一個腳印，其他的還很乾淨。浪費糧食，你姐在下面會難過。」
+980	core.json.STANDUP[3].title [阿福]	我還在上學
+981	core.json.STANDUP[3].lines[0][1] [阿福]	大家好。我死了，可是我們大學，到現在還不知道。
+982	core.json.STANDUP[3].lines[1][1] [阿福]	不是沒人通知。系主任有來我的喪禮，還簽了名。可是學校的系統，沒有人通知它。
+983	core.json.STANDUP[3].lines[2][1] [阿福]	每天早上八點五十九分，課室的點名機自動認到我：「早安，陳同學。」可能是我的臉跟死之前沒什麼分別。一樣白，一樣累，一樣戴著眼鏡。
+984	core.json.STANDUP[3].lines[3][1] [阿福]	學期尾學校發全勤獎。全系只有一個人拿到：我。教授在台上講：「大家要向陳同學學習。」台下的同學，全部低頭。
+985	core.json.STANDUP[3].lines[4][1] [阿福]	那獎學金呢？停了。我死的第二天就停了。整間大學，只有這個部門，效率最高。
+986	core.json.STANDUP[3].lines[5][1] [阿福]	今個學期系統幫我打的評語是「符合期望」。我活著科科拿 A 的時候，評語是「有待改進」。
+987	core.json.STANDUP[3].lines[6][1] [阿福]	原來學校對我的期望，一直都是這樣：準時出現，不講話，不問問題。
+988	core.json.STANDUP[3].end [阿福]	（台下有鬼舉手問：你們大學還收人嗎？）
+989	core.json.STANDUP[5].lines[0][1] [阿福]	大家好。我的喪禮，是組員幫忙辦的。他們很用心，做了一個 PPT。
+990	core.json.STANDUP[5].lines[1][1] [阿福]	用分組報告的模板。第一頁，藍色背景，校徽，標題：「陳同學：回顧與展望」。展望。我都死了，還要展望。
+991	core.json.STANDUP[5].lines[2][1] [阿福]	第三頁有一個圖表：我每個學期的通宵次數，一條線一直往上，往上，往上。到最後一個學期，線斷了。組員解釋：「這是陳同學的成長曲線。」台下有人在抄筆記。
+992	core.json.STANDUP[5].lines[3][1] [阿福]	第四頁「主要成就」：一，從不遲到。二，從不拒絕幫人做 project。三，在自修室，堅持到最後一刻。
+993	core.json.STANDUP[5].lines[4][1] [阿福]	第五頁「經驗教訓」，空白。組員說：「這一頁，留給大家自己思考。」全場同學，第一次，真的在思考。
+994	core.json.STANDUP[5].lines[5][1] [阿福]	最後一頁「Q&A」。真的有人舉手。我表姐問：「她那台筆電，現在誰在用？」
+995	core.json.STANDUP[5].lines[6][1] [阿福]	整場喪禮，我最滿意的，是那個 PPT 沒有超時。因為我這輩子開的分組會議，沒有一個是準時結束的。
+996	core.json.STANDUP[6].lines[4][1] [阿福]	我媽很自然：「我女兒。她生前，最愛吃這個鹹魚。」那天晚上，鹹魚賣光了。
+997	core.json.STANDUP[6].lines[5][1] [阿福]	第二天賣醬油：「我女兒生前最愛這個醬油。」第三天賣廁紙：「我女兒生前最愛這個廁紙。」我生前，從來沒有愛過廁紙。
+998	core.json.STANDUP[6].lines[6][1] [阿福]	上個禮拜她賣到第三十樣。我爸小聲問：「你女兒到底愛多少樣東西？」我媽說：「她愛什麼，看庫存。」
+999	core.json.STANDUP[6].lines[7][1] [阿福]	我活著的時候，被組員白用。死了以後，被我媽白用。
+1000	core.json.STANDUP[9].title [阿福]	寫系統的人也下來了
+1001	core.json.STANDUP[9].lines[0][1] [阿福]	大家好。今天我要宣布一件大事：寫我們那套系統的人，也下來了。
+1002	core.json.STANDUP[9].lines[2][1] [阿福]	他一下來看到我，第一句不是「你好」。是：「阿福，那份 PPT 做完了沒有？」我說：「黃總，我們第一次見面。」他說：「那就是遲交。」
+1003	nat/mv_story.json.MAPS[4].beats[1].scene.lines[4][1] [阿福]	我剛死的時候也是這樣，還想著第二天早上要考試。
+1004	nat/mv_story.json.MAPS[4].beats[1].scene.lines[4][2] [阿福]	我剛死的時候也是這樣，還想著第二天要考試。
+1005	nat/mv_story.json.MAPS[4].beats[5].scene.lines[1][1] [車禍鬼]	小姐，關於拔營，我作出三點跟進。第一，過馬路要看三次。第二，開慢點。
+1006	nat/mv_story.json.MAPS[4].beats[5].scene.lines[1][2] [車禍鬼]	小姐，關於拔營，我提出三點跟進。第一，過馬路看三次。第二，開慢一點。
+1007	nat/mv_story.json.MAPS[5].beats[5].scene.lines[4][2] [旁白]	阿福把「營業中」的牌子翻過來，背面是她自己寫的：「東主有事，休息一晚。」
+1008	nat/mv_story.json.MAPS[1].beats[6].scene.lines[2][1] [阿福]	人走了，樹照樣掉果子。就像我以前的書桌，人走了，作業通知照樣進來。
+1009	nat/mv_story.json.MAPS[1].beats[6].scene.lines[2][2] [阿福]	人走了，樹照樣掉果子。就像我以前那張書桌，人走了，功課通知照樣進來。
+1010	nat/mv_story.json.MAPS[1].beats[18].scene.lines[3][1] [阿福]	跳得最高嗰個做頭目。……同我以前學生會一樣。
+1011	nat/mv_story.json.MAPS[1].beats[18].scene.lines[3][2] [阿福]	跳得最高的那個當頭目。……跟我以前的學生會一樣。
+1012	nat/mv_story.json.MAPS[3].beats[0].scene.lines[4][1] [DJ]	落魄村陳小姐在線上。陳小姐，為什麼選在這裡開店？
+1013	nat/mv_story.json.MAPS[3].beats[0].scene.lines[4][2] [DJ]	落魄村的陳小姐在線上。陳小姐，為什麼選在這裡開攤？
+1014	nat/mv_story.json.MAPS[3].beats[17].scene.lines[1][1] [DJ]	落魄村陳小姐點了一首歌，送給她媽媽。她要我念一句：「媽，我今晚準時睡覺，不再熬通宵。」
+1015	nat/mv_story.json.MAPS[3].beats[17].scene.lines[1][2] [DJ]	落魄村的陳小姐點了一首歌，送給她媽媽。她要我念一句：「媽，我今晚準時睡覺，不再熬通宵。」
+1016	nat/mv_story.json.MAPS[3].beats[23].scene.lines[2][1] [DJ]	陳小姐，聽講你又要拔營？
+1017	nat/mv_story.json.MAPS[3].beats[23].scene.lines[2][2] [DJ]	陳小姐，聽說妳又要拔營了？
+1018	nat/taunts.json.bosses.zb_keeper.lose[1][0] []	後生女，返去食多兩碗飯先啦。
+1019	nat/taunts.json.bosses.zb_keeper.idle[6][0] []	小姑娘，做事要有耐性，像我這樣。
+1020	nat/taunts.json.bosses.zb_keeper.idle[5][0] []	你生前念書也是這麼慢的嗎？難怪。
+1021	nat/taunts.json.bosses.zb_keeper.idle[5][1] [你生前返工都係咁慢㗎？怪唔得。]	你生前唸書也是這麼慢嗎？難怪。
+1022	nat/taunts.json.bosses.zb_egui.idle[4][0] []	我搶包，快過你以前趕死線交功課。
+1023	nat/taunts.json.bosses.zb_egui.idle[4][1] [我搶包，快過你以前返工打卡。]	我搶包子，比你以前趕死線交作業還快。
+1024	nat/taunts.json.bosses.zb_toyol.idle[8][0] []	你生前的零用錢，夠不夠我偷一晚？
+1025	nat/taunts.json.bosses.zb_toyol.idle[8][1] [你生前份人工，夠唔夠我偷一晚？]	你生前的零用錢，夠我偷一個晚上嗎？
+1026	nat/taunts.json.bosses.zb_changgui.idle[6][0] []	別光會念書了，當老闆！當我的下線！
+1027	nat/taunts.json.bosses.zb_changgui.idle[6][1] [唔好做打工仔啦，做老闆！做我下線！]	別光會唸書了，當老闆！當我下線！
+1028	nat/taunts.json.bosses.zb_pontianak.idle[3][0] []	你今晚又要匿埋通頂溫書？呵呵呵。
+1029	nat/taunts.json.bosses.zb_pontianak.idle[3][1] [你今晚又要留低加班？呵呵呵。]	今晚又要躲起來熬夜唸書了？呵呵呵。
+1030	nat/taunts.json.bosses.zb_shuiguiking.idle[8][0] []	你份成績表，得兩個字：過勞。
+1031	nat/taunts.json.bosses.zb_shuiguiking.idle[8][1] [你份履歷，得兩個字：過勞。]	你的成績單上，只有兩個字：過勞。
+1032	nat/mv_story.json.MAPS[4].beats[8].scene.lines[1][1] [遊魂]	小姑娘，我幫你劈竹篾，不收錢。就當交租。
+1033	nat/mv_story.json.MAPS[4].beats[13].scene.lines[0][1] [阿婆]	小姑娘，你們是新搬來的？
+1034	nat/mv_story.json.MAPS[5].beats[6].scene.lines[3][1] [阿福]	我生前讀書，也是這樣：抄完一份筆記，又抄第二份。
+1035	nat/mv_story.json.MAPS[5].beats[6].scene.lines[3][2] [阿福]	我生前唸書，也是這樣：抄完一份筆記，又抄另一份。
+1036	nat/mv_story.json.MAPS[5].beats[22].scene.lines[2][1] [阿福]	認得。他是我實習公司的老闆，我見過他一次……一次就夠了。
+1037	nat/mv_story.json.MAPS[5].beats[22].scene.lines[2][2] [阿福]	認得。他是我實習公司的老闆，我見過他一次……一次就夠了。
+1038		同學！上次槐林邊一別，我天天都在擔心你——擔心沒有我在，你怎麼打得贏。
+1039		同學！上次槐林邊一別，我天天都擔心你——擔心沒有我在，你怎麼打得贏。
+1040	quests.json.beats[21].story.lines[11][1][0] []	大小姐，你生前最遠只去過圖書館頂樓。這次就當是交流團吧。
+1041	quests.json.beats[21].story.lines[11][1][1] [少爺，你生前一次都冇去過旅行。今次當係出差啦。]	大小姐，你生前最遠只去過圖書館頂樓。這次就當交流團吧。
+1042	quests.json.beats[21].story.lines[12][1][0] []	交流團我懂。交流團就是換個地方寫報告。
+1043	quests.json.beats[21].story.lines[12][1][1] [出差我識。出差即係喺第二度加班。]	交流團我懂。交流團就是換個地方寫報告。
+1044	quests.json.side[30].steps[1].before.lines[6][1][0] []	考第一？
+1045	quests.json.side[30].steps[1].before.lines[6][1][1] [買樓？]	考第一名？
+1046	quests.json.side[30].end.lines[1][1][0] []	習慣了。分組群組每次催人交東西，我都要加一句『不好意思』。
+1047	quests.json.side[30].end.lines[1][1][1] [職業病。生前每封 email 都要加句『唔好意思打擾』。]	習慣。分組群組每次催人交作業，我都要加一句『不好意思』。
+1048	quests.json.side[30].start.lines[4][1][0] []	陳大福，讀書讀到死，死了幾個月，回上面採購，會回來。
+1049	quests.json.side[30].start.lines[4][1][1] [陳大福，過勞，死咗幾個月，返上去採購，會返嚟。]	陳大福，讀書讀死，死了幾個月，回去採購，會回來。
+1050	quests.json.side[30].start.lines[5][1][0] []	（看了她很久，沒有蓋章）讀書讀到死的鬼最危險。一上去看到自修室，就條件反射去佔位子念書，接著就忘了回來。去年有三個，現在還在大學圖書館準備 final。
+1051	quests.json.side[30].start.lines[5][1][1] [（望咗佢好耐，冇蓋印）過勞嘅鬼最危險。一上去見到電腦，條件反射坐低開工，跟住就唔記得返嚟。上年有三個，而家仲喺陽間 OT 緊。]	（看了她很久，沒蓋印）讀書讀死的鬼最危險。一上去看到自習室，條件反射佔位溫書，然後就忘了回來。去年有三個，現在還在大學圖書館準備期末考。
+1052	quests.json.side[30].steps[1].before.lines[7][1][0] []	這個答案連陽間都沒人信了。現在是手袋，還要拍得到 logo。最後一題：陽間人求鬼放過自己，通常會怎麼做？
+1053	quests.json.side[30].steps[1].before.lines[7][1][1] [舊答案。而家係手袋，仲要影到個 logo。最後一題：陽間人求鬼放過佢，通常點做？]	這個答案連陽間都沒人信了。現在是手袋，還要拍到 logo。最後一題：陽間的人求鬼放過他，通常怎麼做？
+1054	story_v2.json.scenes.tav_open.lines[2][1] [阿福]	那碗東西沒有成分表。
+1055	story_v2.json.scenes.stall_hook.lines[4][1] [阿福]	根據過往數據，「發展空間」等於工作量乘以二。
+1056	story_v2.json.scenes.joss_shift.lines[2][1] [阿福]	紙紮店老闆的情報網，比地府還快。
+1057	story_v2.json.zh.又係你。上次你話老身碗湯似茶水間個杯底。 []	又是你。上次你問老身要成分表。
+1058	story_v2.json.scenes.ch6_mengpo.lines[4][1] [孟婆]	又是你。上次你還跟老身要成分表。

@@ -1,0 +1,387 @@
+[
+ [
+  "D12 紙紮外賣",
+  "batch1/names_item.json",
+  "紙紮外賣",
+  "Paper Takeaway",
+  "Paper Takeout"
+ ],
+ [
+  "D12 紙紮外賣（引用）",
+  "batch2/quest.json",
+  "quest.a7a6e2d52d",
+  "The face is cut from a Paper Takeaway box, the hands whittled from bamboo strips. Every one is stopped at 3 p.m.—the moment Heatstroke Ghost finally reached the front of the line.",
+  "The face is cut from a Paper Takeout box, the hands whittled from bamboo strips. Every one is stopped at 3 p.m.—the moment Heatstroke Ghost finally reached the front of the line."
+ ],
+ [
+  "D13 冥街夜市",
+  "batch1/names_item.json",
+  "冥街夜市・暗巷",
+  "Night Market Back Alley",
+  "Ghost Street Night Market: Back Alley"
+ ],
+ [
+  "D5 長臂青檸",
+  "batch1/names_item.json",
+  "長臂凍檸茶",
+  "Long-Arm Iced Lemon Tea",
+  "Long-Arm Iced Lime Tea"
+ ],
+ [
+  "D6 細喉搶食照譯",
+  "batch1/names_item.json",
+  "細喉搶食",
+  "Ravenous Food Grab",
+  "Thin-Throat Food Grab"
+ ],
+ [
+  "D7 bonnet→hood",
+  "batch1/names_item.json",
+  "引擎蓋爆米花",
+  "Car-Bonnet Popcorn",
+  "Car-Hood Popcorn"
+ ],
+ [
+  "D7 loo→bathroom",
+  "batch1/names_item.json",
+  "廁所最後一程",
+  "Last Trip to the Loo",
+  "Last Trip to the Bathroom"
+ ],
+ [
+  "D7 set square→triangle ruler",
+  "batch1/names_item.json",
+  "三角尺",
+  "Set Square",
+  "Triangle Ruler"
+ ],
+ [
+  "D7 sweets→candy",
+  "batch1/names_item.json",
+  "半盒瓜子糖果盒",
+  "Half-Empty Box of Melon Seeds and Sweets",
+  "Half-Empty Box of Melon Seeds and Candy"
+ ],
+ [
+  "D7 rota→schedule",
+  "batch1/names_item.json",
+  "名鬼排班",
+  "Famous Ghost Rota",
+  "Famous Ghost Schedule"
+ ],
+ [
+  "D7 lost property→lost item",
+  "batch1/names_item.json",
+  "失物",
+  "Lost Property",
+  "Lost Item"
+ ],
+ [
+  "D7 plant room→machine room",
+  "batch1/names_item.json",
+  "天台機房",
+  "Rooftop Plant Room",
+  "Rooftop Machine Room"
+ ],
+ [
+  "D7 queue→line",
+  "batch1/names_item.json",
+  "Polong 鑽進隊伍",
+  "Polong Slips into the Queue",
+  "Polong Slips into the Line"
+ ],
+ [
+  "D7 queue→line",
+  "batch1/names_item.json",
+  "Tikbalang 長腿跨過隊伍",
+  "Tikbalang Steps over the Queue",
+  "Tikbalang Steps over the Line"
+ ],
+ [
+  "D7 queue→line",
+  "batch1/names_item.json",
+  "排到最後",
+  "Last in the Queue",
+  "Last in Line"
+ ],
+ [
+  "D7 queue→line",
+  "batch1/names_item.json",
+  "排隊",
+  "Queueing",
+  "Waiting in Line"
+ ],
+ [
+  "D7 rubbish→trash",
+  "batch1/names_item.json",
+  "垃圾槽",
+  "Rubbish Chute",
+  "Trash Chute"
+ ],
+ [
+  "D7 rubbish→trash",
+  "batch1/names_item.json",
+  "垃圾桶",
+  "Rubbish Bin",
+  "Trash Can"
+ ],
+ [
+  "D7 rubbish→trash",
+  "batch1/names_item.json",
+  "垃圾籠",
+  "Rubbish Cage",
+  "Trash Cage"
+ ],
+ [
+  "D7 rubbish→trash（bin 同類）",
+  "batch1/names_item.json",
+  "垃圾房外柱",
+  "Pillar Outside the Bin Room",
+  "Pillar Outside the Trash Room"
+ ],
+ [
+  "D7 rubbish→trash（bin 同類）",
+  "batch1/names_item.json",
+  "後樓梯・垃圾房",
+  "Back Stairs · Bin Room",
+  "Back Stairs · Trash Room"
+ ],
+ [
+  "D7 rubbish→trash（bin 同類）",
+  "batch1/names_item.json",
+  "垃圾箱前",
+  "In Front of the Bins",
+  "In Front of the Trash Cans"
+ ],
+ [
+  "D7 Hawker Center",
+  "batch1/names_item.json",
+  "熟食中心",
+  "Hawker Centre",
+  "Hawker Center"
+ ],
+ [
+  "D7 gray",
+  "batch1/names_item.json",
+  "南下古道（冷灰青石、山霧）",
+  "Old Southern Road (Cold Grey Stone, Mountain Mist)",
+  "Old Southern Road (Cold Gray Stone, Mountain Mist)"
+ ],
+ [
+  "D7/D12 延伸 takeaway→takeout",
+  "batch1/names_item.json",
+  "外賣大單",
+  "Big Takeaway Order",
+  "Big Takeout Order"
+ ],
+ [
+  "D7/D12 延伸 takeaway→takeout",
+  "batch1/names_item.json",
+  "Toyol 的外賣保溫袋",
+  "Toyol's Takeaway Thermal Bag",
+  "Toyol's Takeout Thermal Bag"
+ ],
+ [
+  "D7/D12 延伸 takeaway→takeout（兼採 b1 建議 #43 去歧義）",
+  "batch1/names_item.json",
+  "整層加班叫外賣",
+  "Whole Floor on Overtime Orders Takeaway",
+  "Overtime Floor Orders Takeout"
+ ],
+ [
+  "D7/D12 延伸 takeaway→takeout",
+  "batch1/names_item.json",
+  "隔夜外賣",
+  "Day-Old Takeaway",
+  "Day-Old Takeout"
+ ],
+ [
+  "D7 延伸：美式 trolley＝電車，會誤解",
+  "batch1/names_item.json",
+  "手推車旁",
+  "By the Trolley",
+  "By the Cart"
+ ],
+ [
+  "b2 建議：任務名句首大寫",
+  "batch2/quest.json",
+  "quest.c452368ded",
+  "Win Over Old Jiangshi",
+  "Win over Old Jiangshi"
+ ],
+ [
+  "b2 建議：任務名句首大寫",
+  "batch2/quest.json",
+  "quest.1aa0af64bc",
+  "Put the Nail Back in Pontianak",
+  "Put the nail back in Pontianak"
+ ],
+ [
+  "b2 建議：任務名句首大寫",
+  "batch2/quest.json",
+  "quest.eb6996427b",
+  "Untie Pocong's Knots",
+  "Untie Pocong's knots"
+ ],
+ [
+  "b2 建議：任務名句首大寫",
+  "batch2/quest.json",
+  "quest.ce49eb3cb9",
+  "Walk Penanggal Home",
+  "Walk Penanggal home"
+ ],
+ [
+  "b2 建議 #261",
+  "batch2/quest.json",
+  "quest.087ef9b4b2",
+  "Page 5\nPocong:\nAsked me to tie his knots.\nI'm very busy,\nI had basketball.",
+  "Page 5\nPocong:\nAsked me to tie his knots.\nI'm very busy.\nGot basketball."
+ ],
+ [
+  "b2 建議 #286",
+  "batch2/quest.json",
+  "quest.63fc9838ac",
+  "L-U-I-C-H-A-I-R. There's an extra i. Also, the stitching is four stitches per inch. The real thing has eight. I looked it up.",
+  "L-U-I-C-H-A-I-R. There's an extra i. Also, the stitching is only four stitches per inch. The real thing has eight. I looked it up."
+ ],
+ [
+  "b2 建議 #391",
+  "batch2/quest.json",
+  "quest.65eaf01dcb",
+  "...I'm only skin and bones because there was nothing to eat, actually. All right. Longevity buns.",
+  "...Honestly, I'm all bones because there was never anything to eat. All right. Longevity buns."
+ ],
+ [
+  "b2 建議 #444（改寫：直接講香蕉）",
+  "batch2/quest.json",
+  "quest.05d95b3412",
+  "Come back to the village. I'll pay you back a bunch.",
+  "Come back to the village. I'll make it up to you with a whole bunch of bananas."
+ ],
+ [
+  "b2 建議 #494",
+  "batch2/quest.json",
+  "quest.50e8ce006a",
+  "(the dish on its head instantly goes wet) You're good people! I'll water your crops!",
+  "(the dish on its head instantly fills with water) You're good people! I'll water your crops!"
+ ],
+ [
+  "b2 建議 #537",
+  "batch2/quest.json",
+  "quest.32183fec09",
+  "He says: then how do we celebrate the Winter Solstice?",
+  "He says: then what do we eat at Winter Solstice?"
+ ],
+ [
+  "b2 建議 #679",
+  "batch2/quest.json",
+  "quest.2e2ab38469",
+  "They'll only issue a ticket for one Hell Money Exchange plus one lifebuoy. Banshee cries the whole time she writes it, and her pen stops at the \"Return\" box.",
+  "It takes one Hell Money Exchange plus one lifebuoy before they'll issue a ticket. Banshee cries the whole time she writes it, and her pen stops at the \"Return\" box."
+ ],
+ [
+  "b2 建議 #707",
+  "batch2/quest.json",
+  "quest.7a4ba2d032",
+  "The coffin-maker ghost takes your measurements while he saws. Don't worry, it's an occupational habit.",
+  "The coffin-maker ghost takes your measurements while he saws. Don't worry, it's an occupational hazard."
+ ],
+ [
+  "b2 建議 #768",
+  "batch2/quest.json",
+  "quest.856cfd2323",
+  "A Burnkin burned down to you, still a little singed around the edges. Singed means it's the real deal.",
+  "A Burnkin, burned and sent down to you, still a little singed around the edges. Singed means it's the real deal."
+ ],
+ [
+  "裁定1 凍青檸茶（m_ningmengcha）",
+  "batch1/names_item.json",
+  "凍檸茶",
+  "Iced Lemon Tea",
+  "Iced Lime Tea"
+ ],
+ [
+  "裁定1 凍青檸茶（地圖事件 goods＝m_ningmengcha）",
+  "batch1/names_item.json",
+  "水鬼上岸喝凍檸茶",
+  "Water Ghost Comes Ashore for Iced Lemon Tea",
+  "Water Ghost Comes Ashore for Iced Lime Tea"
+ ],
+ [
+  "裁定1 凍青檸茶（救生圈配方 m_ningmengcha×2）",
+  "batch2/quest.json",
+  "quest.eea3b71517",
+  "One raw rubber sheet wrapped around bamboo paper blows up two rings. The one doing the blowing is underwater, and needs a glass of iced lemon tea per ring to have enough breath. All you hear is him saying, \"Relax, it won't sink.\"",
+  "One raw rubber sheet wrapped around bamboo paper blows up two rings. The one doing the blowing is underwater, and needs a glass of iced lime tea per ring to have enough breath. All you hear is him saying, \"Relax, it won't sink.\""
+ ],
+ [
+  "裁定2 哦＝\"k.\"",
+  "batch1/names_item.json",
+  "不准回「哦」",
+  "No Replying \"OK\"",
+  "No Replying \"k.\""
+ ],
+ [
+  "裁定2 哦＝\"k.\"",
+  "batch1/names_item.json",
+  "哦",
+  "OK",
+  "k."
+ ],
+ [
+  "裁定2 哦＝\"k.\"",
+  "batch1/names_ghost.json",
+  "拍拖七年，佢只係回「哦」",
+  "Seven Years Together, and She Only Got \"OK\"",
+  "Seven Years Together, and All He Sent Was \"k.\""
+ ],
+ [
+  "裁定3 冼小姐＝Ms. Sinn",
+  "batch1/names_item.json",
+  "請冼小姐開調解會",
+  "Ask Ms. Seen to Mediate",
+  "Ask Ms. Sinn to Mediate"
+ ],
+ [
+  "裁定3 冼小姐＝Ms. Sinn",
+  "batch1/names_item.json",
+  "冼小姐：蛋糕依職級分配",
+  "Ms. Seen: Cake by Pay Grade",
+  "Ms. Sinn: Cake by Pay Grade"
+ ],
+ [
+  "裁定3 冼小姐＝Ms. Sinn",
+  "batch1/names_item.json",
+  "冼小姐：第二課",
+  "Ms. Seen: Lesson Two",
+  "Ms. Sinn: Lesson Two"
+ ],
+ [
+  "裁定3 冼小姐＝Ms. Sinn",
+  "batch1/names_item.json",
+  "請冼小姐核對員工檔案",
+  "Ask Ms. Seen to Check the Staff Files",
+  "Ask Ms. Sinn to Check the Staff Files"
+ ],
+ [
+  "裁定3 冼小姐＝Ms. Sinn",
+  "batch1/names_item.json",
+  "冼小姐：合照要統一表情",
+  "Ms. Seen: Same Expression in Group Photos",
+  "Ms. Sinn: Same Expression in Group Photos"
+ ],
+ [
+  "裁定3 冼小姐＝Ms. Sinn",
+  "batch1/names_item.json",
+  "請冼小姐做工傷評估",
+  "Ask Ms. Seen for a Workplace Injury Review",
+  "Ask Ms. Sinn for a Workplace Injury Review"
+ ],
+ [
+  "裁定3 冼小姐＝Ms. Sinn",
+  "batch2/quest.json",
+  "quest.29bea1f08b",
+  "Ji is so faint that Ms. Seen marks him absent at every roll call.",
+  "Ji is so faint that Ms. Sinn marks him absent at every roll call."
+ ]
+]

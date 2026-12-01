@@ -3,3 +3,15 @@
 - 英文：「全部資源」按鈕譯 "All" 量寬（hui_meet #31、onboard/need.gd 同串）；彎引號、ō/é 缺字→英文一律 ASCII 或加英文後備字體；"A B." 字距檢查。
 - 韓文：Noto Sans KR、按詞斷行（word-break keep-all）；對白 >60 字靠自動換行要上機看；pilot 中 <br> 匯入轉 \n。
 - 日文：鬼宅 UI 簡稱「屋敷」上機確認；日文字體不能借 TC（字形不同）。
+
+## 12-02 第三批譯者回報（程序組）
+- kpi_ui.gd:32 替換值寫死繁體「少爺／大小姐」，簡中等模式會冒繁體，要按語言取值（譯文保留 {少爺} 佔位）。
+- dict_key 條（靈、煞、凡、趕屍匠等）同時用於圖鑑顯示，顯示時要另外映射成各語言。
+- ABIL.nw_kuaidi.act.tg.sel＝"mech:召喚" 係選擇器，extract.py 要補 internal 旗標。
+- 抽字底本過時：strings_story.json 係補丁 85 前抽的，之後改過的句（Mae Nak 青檸、Kapre 雪茄、聶小倩、鎌鼬、塗壁、垢嘗等）key 已變。合併前要重抽、對比，新 key 另開補譯（batch3b）。
+- play.json「水鬼上岸喝凍檸茶」中文要改「凍青檸茶」（飲嘅係 m_ningmengcha）。
+- 中文組：lore 開發備註要刪（#404 Orang Minyak、#408 出處待核對、#417 暫代圖，見 en/batch3/notes_p2.md）；塗壁台詞「敲我的腳」同 trait/lore「用棍掃牆腳」唔一致；塗壁 lore zh 欄有粵語「冇用」；story.f00bb76ce8「她們驗了一次」應為「他們」（糯婆＋馬面）；女主出場「陳大福，女，十八歲」核對係咪刻意；story.2c768c79c5 講者欄抽錯（＝台詞）。
+- 匯入：日文第一批 key「長臂凍檸茶」要映射到新字「長臂凍青檸茶」；所有語言同理（key 用繁中原文，原文改咗就要重映射）。
+- 日文女主版：quest_f.json 用 key@f，女主模式先查 key@f，冇就用原 key。pg_songding[1]、n30_chengsi[5] 嗰批要補女主版。
+- 酒館隨機名碎片（林、明）拼接要加空格（英文）；{少爺} 英文換 Young Master／Miss；交接便條疊圖字英文較長要睇位。
+- 美術：Kapre 造型而家係煙斗，中文已改雪茄（老闆定案），造型要唔要改屬美術組，記低。

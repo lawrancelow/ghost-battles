@@ -1,0 +1,209 @@
+850	Denied
+851	One slam of the big seal: anything summoned or reanimated is "DENIED." Anyone hiding is exposed on the spot.
+852	Take a Number
+853	Hands out numbers and calls them: allies heal. Enemies get called so many times they lose all patience, and their Fear drains away.
+854	Halt!
+855	Blows his whistle and intercepts: every nearby enemy has to register with him first. Anyone charging in goes weak at the knees.
+856	Latches onto the fiercest enemy with a sales pitch. For three seconds, they can't use a single skill.
+857	Roll Call
+858	Calls out the name of the strongest enemy and lashes them twice with the spine whip, breaking armor and finishing them off.
+859	Swallow the Sky
+860	Hand from Below
+861	Corpse Roar
+862	Night Owl Pounce
+863	Glow Sweep
+864	Pass the Buck
+865	Drunken Fist Frenzy
+866	I'll light your way. Wherever you walk, I burn.
+867	A thousand years of cultivation is no joke. That mask of yours? I saw through it at a glance.
+868	A bamboo tube's tighter than a subdivided flat. Let me out to work and I'll be the one thanking YOU.
+869	Teke-teke... You walk fast. I crawl faster.
+870	My fur's not white because I'm old. It's because I'm cold. Got a hot-water bottle?
+871	Won't burn, won't rot. My bones are harder than your boss is stubborn.
+872	Go on, keep walking. Ten more laps and you'll still end up right in front of me.
+873	The dead are on the road; the living, stand aside— There, done for the day. Who's walking with me?
+874	Which skin should I wear out today? Hmm. Yours would look good on me.
+875	Wherever I go, it rains. Remember your umbrella.
+876	Shed one skin and I'm brand new. You humans don't get that kind of perk.
+877	I took a bite out of the moon. Tonight you won't be able to see where I am.
+878	No problem. I'll take the fall for this one. You all go on ahead.
+879	If I can fly with winnowing baskets for wings, what's YOUR excuse for not working?
+880	Sit down, have a smoke first. No need to rush a fight.
+881	I've carried this lantern for centuries. If its light falls on you, consider yourself lucky.
+882	Three thousand years in bandages and the stitches still aren't out. Your hospital waiting lists are a joke.
+883	One bar of battery's enough to blow up your phone. Who hasn't replied to my messages yet?
+884	Paper or not, I obey the rules of the road. But tonight, I'm running my high beams.
+885	mech:召喚
+886	Once it's signed for, no returns. If I miss a delivery, that's on me.
+887	Three and a half stories plus a rooftop. Burned down with no mortgage. Pretty impressive, huh.
+888	One box filled in wrong and it goes back. Get back in line. No discussion.
+889	Take a number first. Eight million people ahead of you. Take your time.
+890	Are you registered? If not, stand right there at the gate.
+891	Sir, just one minute of your time: this burial plot package is buy one, get one free. Tonight only.
+892	The head in my hand just called your name. Watch yourself.
+893	Your village's buns? I'll finish them in one bite. I won't even leave you the steamer.
+894	You're building houses on top of my head. Did you ever ask me?
+895	Old Jiangshi is only seventh rank. I'm first rank. When you see me, you hop on your knees.
+896	The one under the banana tree is my junior. Everything she knows, she learned from me.
+897	That Penanggal of yours has to soak in vinegar? Not me. I glow all by myself.
+898	We're one big family here. So tonight, your whole family works overtime.
+899	Your village is famous for its buns? I only drink. I don't do buns.
+900	Scattered bones from a mass grave. Break them apart and they reassemble into a few smaller ones.
+901	A paper horse burned down with no one to ride it. The moment the fight starts, it charges the back row.
+902	A small mountain spirit that hops around on one leg. Terrified of firecrackers.
+903	A riverside water monster. Lunges up from the bottom and drags people under.
+904	A vengeful ghost dressed all in red. Stand near her and you can't even work up your Fear.
+905	An imp who runs errands for the boss. Call one, and he'll call a few coworkers over.
+906	Underworld Group frontline officer. The uniform is thicker than armor.
+907	A freshly dead ghost who still hasn't figured out what's going on. Doesn't know to be scared yet, so scaring him in the first few seconds does nothing.
+908	The Black and White Impermanence of folk belief: a pair of soul-catchers
+909	Black and White Impermanence both on the field: all enemies leap in fright, then slam down hard. Those slammed can't get back up.
+910	Chinese jiangshi and Malay Pocong only know how to hop
+911	Old Jiangshi and Pocong both on the field: they hop together, and every enemy goes weak at the knees.
+912	Naihe Bridge
+913	Underworld legend: the Impermanence escort souls across Naihe Bridge, where Meng Po serves her soup
+914	Meng Po + either Impermanence: Meng Po's healing +30%; each enemy escorted away heals the whole team 3%.
+915	Ox-Head and Horse-Face
+916	Ox-Head and Horse-Face, ghost runners of folk Underworld legend: a pair who escort the souls of the dead
+917	Ox-Head butts, Horse-Face stomps: the enemy front row leaps in fright, then goes weak at the knees.
+918	Waiting for Approval
+919	Underworld process: get approved, then join the reincarnation waiting list (STORY_BIBLE: the Underworld as a corporation)
+920	Approvals Officer + Waiting-List Clerk together: enemy summons have to wait in line, summon interval +50%; our healing +15%.
+921	Xiangxi Corpse Driving
+922	Xiangxi corpse driving: the corpse driver rings the bell, the jiangshi hop along behind
+923	The corpse driver rings the bell and Old Jiangshi hops along: three hops in a straight line, everything in the path leaps in fright, and reanimated enemies hopped over stay down.
+924	Jiangshi Ranks
+925	Folk jiangshi ranks: White-haired jiangshi -> Hanba. Old Jiangshi is a seventh-rank official jiangshi
+926	Any 2 jiangshi together: Unstoppable (immune to weak knees and fright knockback), damage taken -10%.
+927	Abandoned Familiars
+928	Familiar spirits of Malay folklore, kept, sent out and handed down by their masters (Skeat, Malay Magic, 1900)
+929	Any 2 familiars: summons and clones last +50%. Any 3: when an ally falls, familiars' attack +20% (no master anymore).
+930	The Flying Head Club
+931	The Malay Penanggal's head flies by night; Japan's Rokurokubi also has the "nukekubi," whose head detaches and flies off
+932	Both on the field: attack +20%, time spent knocked down halved.
+933	Lafcadio Hearn's Kwaidan
+934	Lafcadio Hearn's Kwaidan (1904) includes "Yuki-Onna," "Mujina" (Nopperabo) and "Rokuro-Kubi"
+935	Any 2 together: Fear gain +15%; daze duration +1 sec.
+936	Wet Hands, Live Socket
+937	Short-Circuit Ghost's cause of death (plugging something in with wet hands) x Kappa splashing water
+938	Kappa splashes, Short-Circuit Ghost discharges: chain lightning across the whole field; wet enemies take x2 damage.
+939	New Ghost, Old Ghost
+940	Two Six Dynasties tales of a newly dead ghost getting conned: "The Newly Dead Ghost" from Youminglu and "Song Dingbo Catches a Ghost" from Soushenji
+941	Both on the field: immune to charm; +20 Fear at the start of battle.
+942	Liaozhai
+943	Pu Songling's Strange Tales from a Chinese Studio: "The Painted Skin," "Zhang A-duan" (the Ji), and many fox-spirit tales
+944	Any 2 together: deal +25% to Stealth, Clone and Reanimating enemies.
+945	Bone Pile
+946	White Bone Demon and Gashadokuro are both made of white bones
+947	Both on the field: each time an enemy falls, both gain +3% max HP (up to 5 stacks).
+948	The Headless Club
+949	China's Headless Ghost and Ireland's headless rider both carry their own heads
+950	Two heads roll out together: pierces in a straight line, and everything hit is automatically named by the Dullahan (Vulnerable 25%).
+951	Death Omens
+952	Ireland's two great omens of death: the Banshee's wail and the Dullahan's roll call
+953	Both on the field: execute threshold +15% (counts once HP drops below 55%).
+954	Ghost Marriage
+955	The ghost marriage custom calls for burning a paper mansion as the newlyweds' home
+956	Ghost Bride throws the embroidered ball, the Paper Mansion opens its doors: a ring of enemies crosses the threshold and fights for us for 3 sec (no effect on bosses).
+957	Sent Down by Mom
+958	Hong Kong-style paper offerings; in this game, the maid, phone and sports car Mom burns down
+959	Any 2 paper offerings together: "Afraid of Lamps (Fire)" weakness halved; at the start of battle, the whole team gets a shield worth 8%.
+960	Philippine Forests
+961	Philippine forest spirits: the Tikbalang leads travelers astray, the Kapre lives in big trees
+962	Both on the field: whole team dodge +12%; the Lost and Weak-Knees effects we inflict last +1 sec.
+963	Going in Circles
+964	Folk "ghost walls" and the Philippine Tikbalang both make night travelers walk in circles
+965	The two pull a prank together: all enemies walk in circles for 2.5 sec (wandering, can't attack).
+966	Showa Urban Legends
+967	Japan's two great Showa-era urban legends: Kuchisake-onna (1979) and Teke Teke
+968	Both on the field: move speed +20%; for the first 5 sec of battle, enemy Fear doesn't rise.
+969	In folk belief, drowned ghosts and hanged ghosts must both "find a substitute" before they can be reborn (recorded often in Ji Yun's Notes from the Thatched Cottage of Close Observation)
+970	Both find substitutes together: drag the two rearmost enemies to the front and hang them up for 2 sec.
+971	Snow Country
+972	Frostbite Ghost's cause of death: went to Japan in slippers to see the snow, and ran into Yuki-onna
+973	Yuki-onna breathes, Frostbite Ghost sneezes: the whole field freezes for 1.5 sec; frozen enemies stop healing.
+974	Night Walk by Peony Lantern
+975	The lantern-carrying Hone-onna of "The Peony Lantern" and graveyard phosphor fire: night walkers both, getting by on a little ghost light
+976	Both on the field: every 6 sec, light up a 180 radius around them (reveals stealth); both gain +10% attack.
+977	Rain Brings Out the Umbrellas
+978	The Rain Woman painted by Toriyama Sekien, and the tsukumogami "Kasa-obake" (an old umbrella come to life)
+979	Ame-onna brings the rain, Kasa-obake hops out: a ring of enemies gets soaked and slowed, losing 30 Fear.
+980	One-Legged Fire Hazard
+981	Stands perfectly steady on one leg. Wherever it flies, someone has to call the fire department.
+982	The Classic of Mountains and Seas, "Western Mountains": on Mount Zhang'e "there is a bird shaped like a crane, with one foot, red markings on a blue-green body and a white beak, named Bifang. It cries its own name. Wherever it appears, strange fires break out in the town."
+983	I can stand steady on one leg. Can't say the same for your formation.
+984	Bites Whoever Makes the Most Sense
+985	Whoever's being reasonable, he pounces on. In an argument, never be the one who's right.
+986	The Classic of Mountains and Seas, "Western Mountains": on Mount Gui "there is a beast shaped like an ox, with hedgehog bristles, named Qiongqi." The Shenyijing, attributed to Dongfang Shuo: Qiongqi is "like a tiger, with wings, able to fly... when it hears people quarreling, it eats the one in the right; when it hears of someone loyal and true, it eats their nose."
+987	Who says they're right? Step forward. I'll bite you first.
+988	Works One Day a Year
+989	Sleeps at the bottom of the sea all year and only gets up for work on Lunar New Year's Eve. Terrified of firecrackers and red paper.
+990	Folk New Year legend: the "Nian" is a fierce one-horned beast that comes out every New Year's Eve to harm people and livestock. It fears the color red, firelight and the bang of firecrackers, hence the customs of hanging red couplets and setting off firecrackers to "pass the Nian." This is a popular modern version not found in ancient texts, and the game says so plainly.
+991	One day of work a year, and today's the day. Let's wrap these guys up fast.
+992	Breathes Out Buildings
+993	One breath and a whole row of buildings appears. Shame none of them ever gets an occupancy permit.
+994	Records of the Grand Historian, "Treatise on the Celestial Offices": "By the sea, the vapor of the shen takes the shape of towers and terraces; on the open plains, vapor forms palaces." The ancients believed mirages at sea were breathed out by the shen (a giant clam), hence the Chinese word for mirage: "sea market, clam tower."
+995	One breath from me and you've got a building to live in. Title deed not included.
+996	Graveyard Cleaning Department
+997	Specializes in cleaning up after battles, and eats what's left while he's at it. Never charges a cleaning fee.
+998	Guoyu, "Discourses of Lu II": "The monsters of wood and stone are called Kui and Wangliang." The Rites of Zhou, on the Fangxiang Shi: he enters the tomb pit to "drive out the fangliang," and Zheng Xuan's commentary says "fangliang is wangliang." Hence the folk belief that wangliang haunt graves. Later they were paired with chimei as "chimei wangliang," a byword for all manner of demons.
+999	When the fighting's done, I'll clean up. Everything on the floor, I've got it covered.
+1000	Her Bones Want to Go Home
+1001	Forced to do others' bidding for years. Her greatest wish is for someone to gather her bones and take them back to her hometown.
+1002	"Nie Xiaoqian," from Pu Songling's Qing-dynasty Strange Tales from a Chinese Studio: the ghost Nie Xiaoqian is coerced by a demon into harming people, until the scholar Ning Caichen helps rebury her remains and she is finally set free.
+1003	Take my bones home for me, and I'll bring your people back for you.
+1004	The Ride That Needs No Gas
+1005	Brand new the day it's burned down. No license fee, no gas. Its only fear is rain.
+1006	The folk funeral custom of "burning paper offerings": bamboo strips bound into a frame and pasted with colored paper to make carriages and horses, burned so ancestors can get around in the Underworld. Paper-offering shops in Guangdong and Hong Kong still make them today.
+1007	Burned down brand new. No license fee, no gas.
+1008	His Head Goes Out for Night Walks
+1009	At night his head goes out for a stroll on its own and only comes back in the morning. His worst fear: someone kindly pulling the blanket up over his neck.
+1010	Gan Bao's Eastern Jin Soushenji, Book 12: the Wu general Zhu Huan had a maid whose head flew off every night after she fell asleep, using her ears as wings, and flew back just before dawn. Once, a blanket covered her neck, the head couldn't get back on, and she nearly died. The book says there was a "head-dropping people" in the south.
+1011	My head's going out to walk around town. My body'll stay here and keep an eye on things for you.
+1012	Right in Front of You
+1013	You spent half an hour looking for your keys, and they were on the table the whole time—he was standing right behind you.
+1014	The Cantonese folk saying "gwai am ngaan," a ghost covering your eyes: when you can't see something right in front of you, people used to say a ghost had put its hands over your eyes.
+1015	You're looking right at me. So why can't you see me? Weird, huh?
+1016	Nobody Understands a Word He Says
+1017	Talked for a whole hour in a meeting and not a single person understood. Not even him.
+1018	The Cantonese saying "talking like a ghost eating mud": speech so mumbled that no one can make it out.
+1019	Mrrbl mrrbl... I said "thanks for having me." You didn't get that?
+1020	Loves Saying Hi at Night
+1021	Pats everyone on the shoulder. By the time you turn around, he's gone.
+1022	Folk belief: every person has a "yang fire" on top of the head and one on each shoulder (the "three lamps"). If someone pats your shoulder or calls your name at night and you turn around, the fire on that shoulder goes out, leaving you open to evil. That's why the old folks say never pat someone's shoulder at night.
+1023	Hey, bro. (Pat) ...Huh, your lamp went out.
+1024	Pays the Fare in Hell Money
+1025	Flags down a taxi in the middle of the night and only ever says "just up ahead." After he gets out, the driver finds he's been paid in joss money.
+1026	Hong Kong urban legend: a taxi driver takes a late-night fare out near a cemetery, and when he counts the takings the next day, the banknotes have turned into Hell Money. (No real car models, taxi company logos or license plates are drawn in this game.)
+1027	Driver, just up ahead. Keep the change.
+1028	Treats You to Chicken Drumsticks (Actually Grasshoppers)
+1029	Hospitable to a fault. Invites people into the hills for chicken drumsticks. Only afterward do they find out they were grasshoppers.
+1030	The "mosinna" of Taiwanese and Southern Min folklore: small spirits of the mountain forests who lure people into the hills until they're lost and feed them grasshoppers and cow dung. People who are found often say they ate "chicken drumsticks."
+1031	Come, my treat, chicken drumsticks. After that, I'll take you for a walk in the hills.
+1032	Three Brothers, One-Stop Service
+1033	One pushes, one slashes, one applies ointment. Clearer division of labor than most companies.
+1034	A legend from Koshinetsu and other regions of Japan: the "kamaitachi" travel the whirlwind in threes. One knocks you down, one slices your skin with sickle-like claws, and one applies medicine, so the wound is deep but neither hurts nor bleeds.
+1035	Us three brothers: push, slash, ointment. One-stop service.
+1036	Human Roadblock
+1037	Stands in the middle of the road and won't budge. If you want past, you have to know to tap his feet.
+1038	A legend from Kyushu (around Chikuzen and Buzen): walking at night, an invisible wall suddenly appears in front of you, impossible to go around left or right. Yanagita Kunio's Yokai Dangi records that knocking a stick at the foot of the wall makes it vanish.
+1039	No road ahead. If you want past, tap my feet. And it has to be the right spot.
+1040	Bathroom Cleaning Specialist
+1041	The dirtier it is, the happier he is. Most popular employee in the village, because he'll clean the toilets.
+1042	"Akaname," painted in Toriyama Sekien's Gazu Hyakki Yagyo (1776): a yokai that sneaks into bathrooms at night and licks the grime off tubs and floors.
+1043	The dirtier the better. Go ahead, make a mess.
+1044	You Wake Up at the Other End
+1045	Specializes in flipping people's pillows. Wake up with your head where your feet were? He's been on shift.
+1046	"Makura-gaeshi," the Pillow Flipper, painted in Toriyama Sekien's Gazu Hyakki Yagyo: a yokai that flips the pillow of a sleeping person at night or moves it to their feet. Old Japanese belief held that the soul leaves the body during sleep, and if the pillow is flipped, it can't find its way back.
+1047	Woke up and don't know where you are? Don't thank me. That was my doing.
+1048	The Many-Eyed Pickpocket
+1049	Over a hundred pairs of eyes on her arms. Whoever's hiding, she can see them. Shame she sees too much and can't sleep at night.
+1050	"Dodomeki," painted in Toriyama Sekien's Konjaku Gazu Zoku Hyakki (1779): a long-armed woman with a habit of stealing money. The more she stole, the more bird's eyes sprouted on her arms (in old Japan, copper coins were nicknamed "bird's eyes").
+1051	A hundred-odd pairs of eyes. Whoever's hiding, I can see them.
+1052	One Look Is All You'll Dare
+1053	An old bronze mirror that shows your true form. Nobody in the village will take a photo with him.
+1054	"Ungaikyo," painted in Toriyama Sekien's Hyakki Tsurezure Bukuro (1784): a tsukumogami born from an old mirror, said to reveal the true form of yokai.
+1055	Have a look first. After that, you'll know what you really are.
+1056	Leave Me Alone
+1057	The body of a mutt, the face of a middle-aged office worker. Look at him and he tells you to leave him alone.
+1058	"Jinmenken," the human-faced dog, a Japanese urban legend popular in 1989-1990: a dog with a human face that, when spotted in the street, says "Hottoite kure" (leave me alone).

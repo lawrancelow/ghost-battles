@@ -1,0 +1,159 @@
+900	Take it, then. ...When you're done, could you help me put my clothes back on?
+901	The Patched Paper Clothes stall has some! I'll pick out the nicest one.
+902	The Old Rope
+903	New rope! My old rope's been in use for three hundred years. It's snapped seven times, and every time I just tied a knot and kept going.
+904	Why didn't you replace it?
+905	Nobody approved it. The last Village Chief said: if it still works, keep using it.
+906	Replace it. Hang the old one in the storehouse, in his memory.
+907	The Mass Graves
+908	There are no headstones at the Mass Graves, only little mounds of earth. Between the mounds stand rows of paper figures, their faces all blank.
+909	Young Master, they're made of paper, like me. The difference is... someone painted my face.
+910	Get closer for a look. But not too close.
+911	Nobody Signed for Them
+912	Paper Doll Boss detected! A stack of paper offerings with no names, never signed for. Every night they lead a raid on the Overworked Ghost Market and tear up customers' paper clothes.
+913	They tear up other people's clothes... is it because nobody ever burned any clothes for them?
+914	Maybe. After the fight, let's help them find out where they were supposed to be delivered.
+915	Signed For
+916	The Paper Doll Boss falls, and half a receipt drops out of a seam in the paper. The address line is blurred by rain. Only one word is legible: "Village."
+917	Young Master, it says "Village"... We're a village too.
+918	Then let's say they were delivered here. Paige, give them a stamp: Signed For.
+919	Paige gently presses a fingertip to the chest of each paper figure.
+920	Three Hundred Years
+921	Halt! I've guarded every one of these mounds for three hundred years. Anyone who comes near is here to steal.
+922	We're not here to steal. We're here to visit.
+923	Nobody's come to visit in three hundred years. Anyone who comes to visit must be up to no good!
+924	Dear, every night he charges into the Overworked Ghost Market, accusing customers of "approaching the graves." Defeat him so the customers will dare to come.
+925	Guarding Until Qingming
+926	...I lost. Three hundred years of guarding, and it turns out there's nothing to guard. Nobody comes to steal, because nobody remembers.
+927	I remember. Every year at Qingming, I'll bring the whole village to sweep the graves.
+928	...Then I'll keep guard until Qingming.
+929	Guard until Qingming, and someone will come.
+930	Thunder from the Pit
+931	The Hungry Ghost Pit is bottomless. Every so often a low rumble rises from its depths, like thunder.
+932	Young Master, is that thunder?
+933	No. That's a stomach.
+934	The Top Disciple
+935	Hungry Ghost Boss detected! He's the top disciple of the one at the bottom of the pit. He never eats a bite of what he steals. He carries all of it down to the bottom.
+936	He's so hungry himself, his neck is as thin as a thread...
+937	Loyal to a fault. He forgot to feed himself. Defeat him, and make him eat first.
+938	The King Hasn't Eaten
+939	(holding the bun Ah Fook handed him, staring at it for a long time) The King hasn't eaten. I won't eat.
+940	Eat, so you'll have the strength to lead us down the pit to find him.
+941	...(bites off half in one go) It's good. The King will like it.
+942	Into the Pit
+943	The rumbling from the bottom of the pit stops. The whole Hungry Ghost Pit is so quiet you can hear drool dripping.
+944	Young Master, I carried two steamers of buns down here.
+945	Hold on to them. Tonight we're not here to deliver buns. We're here to negotiate.
+946	Filling the Pit
+947	Over a hundred Hungry Ghosts climb out of the pit in a line. With every ghost that climbs out, the pit gets a little shallower.
+948	There's no need to keep this pit anymore. Fill it in. Grow vegetables.
+949	What kind of vegetables?
+950	The fast-growing kind.
+951	Breaking news from Underworld News: all four bosses around Rockbottom Village have been defeated, and the ruined villages of the pagoda tree grove are declared liberated.
+952	I'm at the edge of the Hungry Ghost Pit. ...Yes, I got my microphone back. It was at the bottom of the pit the whole time. They were using it to bang on bowls.
+953	Sources say the Village Chief of Rockbottom Village plans to break camp next and take the entire village elsewhere to set up shop.
+954	A reminder to our viewers: once the Village Chief leaves, don't leave your buns on the windowsill in the pagoda tree grove. That's all for tonight.
+955	The Ones Who Won't Kneel
+956	The pit is filled in, and most of the Hungry Ghosts follow the Hungry Ghost King back to the village to work. But a small handful refuse to kneel, no matter what.
+957	I've fallen, so they've lost their boss, and they've lost the pit. Now the whole pack is circling nearby, looking for new turf.
+958	Young Master, they say... our village is in a pretty nice spot.
+959	The turf isn't up for grabs. The buns are—get in line.
+960	They don't do lines. If they did lines, they wouldn't be Hungry Ghosts.
+961	Ding! Detected: vicious ghosts will raid the village at random. If your ghost troops can hold, they'll drive them off automatically. If not, dear, you can step in yourself~
+962	I'm made of paper too, just like that one of yours. But on my paper, nobody wrote a name.
+963	Whoever burned me down here got the address wrong. I've stood in the pagoda grove for ten years. Nobody signed for me.
+964	Your steamer is sighing. We'll sigh along with it. Once we've sighed enough, we charge.
+965	You can tear me up, but you can't tear up all of us. We're a whole stack.
+966	It's so cold over by the pagoda trees... Is it warm inside your fence?
+967	I smell sticky rice... I remember Grandma steaming it just like this.
+968	Shh—the millstone's turning again. Every time it turns, we take one step closer.
+969	You can't see my face? Neither can I.
+970	This fence is made of pagoda wood? ...Pagoda wood is nice. It's our favorite.
+971	Every leaf in the pagoda tree grove has flipped over, pale side up.
+972	The dry wells are filling up with water on their own.
+973	Footsteps everywhere in the distance, yet not one of them crunches a fallen leaf.
+974	The Sighing Steamer suddenly goes quiet—even the lonely ghosts are holding their breath.
+975	(Coffin-Bearer Ghost changed the group location to: Kampung Night Road)
+976	We're here! Hauled the whole village over, houses, land, and all. My back won't straighten out till tomorrow.
+977	Young Master, it's so hot and humid here, my paper's gone soft. There's a river to the north. The Overworked Ghost Market is set up on the east side of the village.
+978	The coconut grove, the rubber estate, the bamboo grove—there's food in all of them... but they're all occupied by ghosts, and every one of them looks hungrier than me.
+979	Dear, intel for this stage: three resource zones are occupied by unwanted ghosts. From the Kampung Cemetery to the northeast and the Abandoned Rubber Factory to the southeast, ghosts charge into the Overworked Ghost Market every night to steal.
+980	And also... there are little footprints by the storehouse door. They lead all the way into the kampung and stop at the door of the Abandoned Rubber Factory.
+981	That rubber factory's been closed for ten years, but when I passed by just now, the rubber press inside was running by itself.
+982	Then we'll set up shop here. Whoever's stealing has to come down and eat sometime.
+983	Copy that! This stage's KPI: take the three resource zones and defeat the four bosses in the two wild zones, and the Kampung Night Road is liberated. Dear, every ghost needs a dream~
+984	Paige, Coffin-Bearer Ghost, Netherworld KPI System...
+985	Opening in the Kampung
+986	Coffin-Bearer Ghost stoops low and carries the Paper Mansion under a row of stilt houses. The kampung is quiet. The only sound is a swing, swaying by itself.
+987	Touchdown! ...Who left a slipper at our door? And only one.
+988	Young Master, the bamboo laundry poles here move by themselves at midnight. The sarongs hanging on them fly off, whole.
+989	Dear, the Kampung Night Road stall is open! Local specialties: coconut-shell charcoal, bamboo, and plenty of ghosts who "have masters."
+990	Have masters?
+991	A lot of ghosts here are kept by people. They do whatever their masters tell them, no salary required. Dear, they're the most textbook employees in the whole Underworld.
+992	...I used to be like that too.
+993	Young Master, there are lots of little footprints under the cash box.
+994	From tonight, the cash box gets locked.
+995	The Pole Bows Down
+996	On the first night the moving bamboo steamers are put to work, one goes missing.
+997	Young Master, I counted three times. There's really one missing. Where the steamer used to be, there's a stack of Hell Money, piled very neatly.
+998	Little footprints again?
+999	No. There are no footprints on the ground at all.
+1000	In the coconut grove, a bamboo laundry pole slowly bends down, almost to the ground, then slowly straightens up again.
+1001	Unidentified transaction detected! Dear, taking money from customers you can't see is not compliant.
+1002	If they paid, they're a customer. Tomorrow night, leave an extra one under the coconut trees.
+1003	For who?
+1004	For the customer we can't see.
+1005	Under the Tree
+1006	Let me tell you, getting killed by a coconut is the worst. Coconuts don't have spikes, so nobody believes it was a coconut that got you.
+1007	Getting killed by a durian is worse! Do you know how many people around me that night said, "Smells great"?
+1008	At least somebody said something. I was napping on the beach, and nobody found me till the next morning.
+1009	...I waited under the tree all night for the best one to fall. And in the end, it did.
+1010	Tonight, you two don't have to work under the trees. Go sit behind the counter.
+1011	Young Master, there aren't any trees behind the counter.
+1012	That's exactly why they're sitting there.
+1013	The two ghosts look at each other for a moment, then burst out laughing together. All night long, not a single fruit falls from the coconut and durian trees above their heads.
+1014	The Last Order
+1015	At midnight, the cash box opens a crack by itself, and the Hell Money inside stands up, coin by coin.
+1016	(disguised as a middle-aged man, standing in front of the counter) Master says... No, I misspoke. No master has said anything.
+1017	(disguised as a middle-aged man, standing in front of the counter) Master says... No, I misspoke. No master has said anything.
+1018	What are you trying to say?
+1019	Some familiars never find out their masters are gone. They keep following the last order, on and on.
+1020	Some familiars never find out their masters are gone. They keep following the last order, on and on.
+1021	Young Master, there are lots of little footprints over by the rice paddy, leading all the way to the storehouse.
+1022	Large Hell Money movement detected! Dear, catch him and this map's objective is complete.
+1023	What was the last order he received?
+1024	I don't know. All I know is that from that day on, he never stopped working.
+1025	I don't know. All I know is that from that day on, he never stopped working.
+1026	Shift Handover Log
+1027	Before they break camp, a little note appears beside the cash box, written in very, very tiny handwriting.
+1028	Young Master, it's a shift handover log from Toyol: "Cash box: not a single Hell Money missing. Touched it three times."
+1029	We agreed on one touch.
+1030	(poking his head out of the mansion's doorway) The second and third times... I was dusting it for you.
+1031	The swing under the stilt house stops. Nobody pushed it all night, but this is the first time it's come to such a steady stop.
+1032	I'll look after the Kampung Branch Village for you. This time no master told me to. I decided myself.
+1033	I'll look after the Kampung Branch Village for you. This time no master told me to. I decided myself.
+1034	Dear, "Kampung Branch Village" has been established. System notice: one of the stationed staff is invisible.
+1035	The ground of the coconut grove is covered in coconuts. Some have already sprouted into little palms. Nobody comes to collect them.
+1036	Young Master, there are coconuts all over the ground, and nobody's picking them up.
+1037	The people leave, and the trees keep dropping fruit. Like my old desk—I left, and the emails kept coming in.
+1038	At the tops of the coconut palms, several pairs of eyes watch them without blinking.
+1039	Guarding the Coconuts
+1040	The coconut grove is taken back. The eyes in the treetops climb down. They belong to a few Wandering Souls, each hugging a coconut.
+1041	We're guarding these coconuts until the owner comes back to collect them... He said he'd be back soon.
+1042	When did he say that?
+1043	The year of the big flood.
+1044	...We'll take the coconuts. Whatever they sell for, you get a share. That way, when he comes back, you'll have something to show him.
+1045	The Coconut-Grating Hut is up and running! Young Master, the freshly grated coconut smells amazing. Our nasi lemak doesn't have to be watered down anymore.
+1046	You have to straddle the coconut-grating stool like you're riding a horse. I sat on it for a while. Felt real good.
+1047	Dear, Coffin-Bearer Ghost is sitting down during working hours. Shall I log it as absence?
+1048	He carried the whole village here. He can sit as long as he likes.
+1049	Tapping Lamps
+1050	Every tree in the rubber estate has a slanted cut, with a cup hanging beneath it. The latex overflowed long ago and dried into long white streaks, like tears.
+1051	Young Master, there are lots of little lights moving through the trees... Tapping lamps! It's 3 a.m., and someone's started work.
+1052	This place has been abandoned for ten years. Who's still tapping?
+1053	...The ones wearing the lamps don't have heads. The lamps are hanging from their necks.
+1054	Clocking Out
+1055	The boss left ten years ago. We kept tapping. Knife in at 3 a.m., cups in at dawn. Not a single day off.
+1056	Clock out.
+1057	Clock... what?
+1058	Clock out. It means you put down the knife, sit down, and eat.

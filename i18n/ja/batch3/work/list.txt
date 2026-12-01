@@ -1,0 +1,1059 @@
+0	b75fdfd5c1	mv_story.json.MAPS[1].beats[10].scene.lines[4]	割膠鬼	（放下刀，盯著自己的手很久）原來手不握刀，是這麼輕的。
+1	6773bbab75	mv_story.json.MAPS[1].beats[11].scene.lines[0]	小紙	膠片房出貨了！一塊塊膠片像大手帕，剪下來就是拖鞋底。
+2	481ebf0c4f	mv_story.json.MAPS[1].beats[11].scene.lines[1]	抬棺鬼	我要兩雙。抬棺材的，最吃虧就是腳。
+3	ba03b75d3e	mv_story.json.MAPS[1].beats[11].scene.lines[2]	系統	親，割膠拖鞋廠原料到位，預計本季拖鞋產量上升三成！
+4	122d020e5d	mv_story.json.MAPS[1].beats[11].scene.lines[3]	阿福	第一批不賣。先發給膠園那群割膠鬼，他們赤腳走了十年。
+5	a85976eb16	mv_story.json.MAPS[1].beats[12].scene.title		晾衣竹
+6	e3a9790fb9	mv_story.json.MAPS[1].beats[12].scene.lines[0]	旁白	竹林底下橫七豎八躺著許多晾衣竹，竹身上還留著繩結，像是大水那年從各家各戶沖過來的。
+7	e79b2af037	mv_story.json.MAPS[1].beats[12].scene.lines[1]	小紙	少爺，你聽——竹子自己碰來碰去，好像有人一根根撿起來，又放下。
+8	e7fc998638	mv_story.json.MAPS[1].beats[12].scene.lines[2]	阿福	有人在撿，就別搶人家的東西。收回竹林以後，撿到的竹子留一半在這裡。
+9	9528e0273a	mv_story.json.MAPS[1].beats[13].scene.title		蝴蝶結
+10	373ca7a889	mv_story.json.MAPS[1].beats[13].scene.lines[0]	旁白	第二天一早，竹林口多了一捆捆晾衣竹，用藤綁得整整齊齊，最上面一捆還打了個蝴蝶結。
+11	cc555562a3	mv_story.json.MAPS[1].beats[13].scene.lines[1]	小紙	少爺，沒人看到是誰綁的。
+12	9c44776e8c	mv_story.json.MAPS[1].beats[13].scene.lines[2]	阿福	今晚收攤，在竹林口留一盤椰漿飯。
+13	0ec73ce13f	mv_story.json.MAPS[1].beats[13].scene.lines[3]	系統	親，送東西給看不見的供應商，本系統沒有這個會計科目。
+14	2437b223dd	mv_story.json.MAPS[1].beats[14].scene.lines[0]	小紙	破篾棚開工！竹篾編成新蒸籠，第一個就自己跳了兩下。
+15	a10763a18b	mv_story.json.MAPS[1].beats[14].scene.lines[1]	抬棺鬼	這裡的東西不動才怪。我們那座紙紮大屋都試過自己走開兩步。
+16	453e6c89c7	mv_story.json.MAPS[1].beats[14].scene.lines[2]	阿福	動就動吧。會走的蒸籠，客人自己會跟著走過來。
+17	116e9bc116	mv_story.json.MAPS[1].beats[15].scene.title		甘榜墳場
+18	13f44765b1	mv_story.json.MAPS[1].beats[15].scene.lines[0]	旁白	甘榜東北角是一片沒人打理的舊墳地，草長得比人還高。草叢裡傳出喀喀的聲音，像有人在數東西。
+19	6bc1132c2d	mv_story.json.MAPS[1].beats[15].scene.lines[1]	小紙	少爺，有些白色的東西在草裡跳……一下，一下，很有節奏。
+20	24f217c4cd	mv_story.json.MAPS[1].beats[15].scene.lines[2]	阿福	數東西的那個，跟跳的那個，聽起來都不是來光顧的。
+21	4eeffe9f20	mv_story.json.MAPS[1].beats[16].scene.title		補骨
+22	3c90e559b8	mv_story.json.MAPS[1].beats[16].scene.lines[0]	系統	偵測到 Hantu Jerangkung 頭目！馬來傳說的骷髏鬼，全身只剩骨頭。晚上他帶一群骷髏下來過勞鬼市集，見竹子就拿，見椰殼就拎。
+23	86f4ea7130	mv_story.json.MAPS[1].beats[16].scene.lines[1]	小紙	他拿竹子和椰殼做什麼？
+24	722b2cebe9	mv_story.json.MAPS[1].beats[16].scene.lines[2]	系統	根據觀察：補骨頭。竹子當腿骨，椰殼當頭殼。
+25	2b20eecf01	mv_story.json.MAPS[1].beats[16].scene.lines[3]	阿福	補得全身是竹竿，也不是他自己。先打倒他，再幫他數清楚。
+26	6d6cd7875e	mv_story.json.MAPS[1].beats[17].scene.title		多了一根
+27	15ef12d472	mv_story.json.MAPS[1].beats[17].scene.lines[0]	旁白	Hantu Jerangkung 散成一堆骨頭。小紙蹲在地上，一根一根幫他拼回去。
+28	6d5685c39d	mv_story.json.MAPS[1].beats[17].scene.lines[1]	小紙	少爺，拼好了……多了一根竹子。
+29	c62208d23f	mv_story.json.MAPS[1].beats[17].scene.lines[2][1]		那根留給我。我用了這麼久，它也算是我的骨頭了。	|Y:嗰條留返畀我。我用咗咁耐，佢都算係我嘅骨。
+30	239ad78555	mv_story.json.MAPS[1].beats[17].scene.lines[2][2]		那根留給我。我用了這麼久，它也算是我的骨頭了。
+31	a3578deab3	mv_story.json.MAPS[1].beats[17].scene.lines[3]	阿福	可以留。你還要什麼？
+32	e8529e077f	mv_story.json.MAPS[1].beats[17].scene.lines[4][1]		……一對拖鞋。骨頭行石仔路，好痛。
+33	77a2dde924	mv_story.json.MAPS[1].beats[17].scene.lines[4][2]		……一雙拖鞋。骨頭走石子路，很痛。
+34	8cdf865069	mv_story.json.MAPS[1].beats[18].scene.title		跳得最高
+35	de6d3569b8	mv_story.json.MAPS[1].beats[18].scene.lines[0]	旁白	墳場深處，一隊白布包著的身影排成一行，一下一下地跳。跳得最高的那個，站在最前面。
+36	d595b638cf	mv_story.json.MAPS[1].beats[18].scene.lines[1]	系統	偵測到 Pocong 頭目！他的手包在白布裡，打不到人，但撞圍欄撞得很準。昨晚過勞鬼市集的圍欄被撞爛三格。
+37	94adfb00b1	mv_story.json.MAPS[1].beats[18].scene.lines[2]	小紙	少爺，他連手都伸不出來，怎麼當頭目？
+38	88a463a2c8	mv_story.json.MAPS[1].beats[18].scene.lines[3]	阿福	跳得最高的那個當頭目。……跟我以前的公司一樣。
+39	82e2ac55ae	mv_story.json.MAPS[1].beats[19].scene.title		鞠躬
+40	bb0d0abc2a	mv_story.json.MAPS[1].beats[19].scene.lines[0]	旁白	Pocong 頭目被擊退，跳回墳場深處。跳進草叢之前，它停了一下，整個身子往前彎了彎。
+41	10674820a5	mv_story.json.MAPS[1].beats[19].scene.lines[1]	小紙	少爺，它……是不是在跟我們鞠躬？
+42	83858e45e6	mv_story.json.MAPS[1].beats[19].scene.lines[2]	阿福	是。手伸不出來的鬼，連揮手都要用整個身體。
+43	655d7f67c4	mv_story.json.MAPS[1].beats[19].scene.lines[3]	系統	親，圍欄維修費已經記到它帳上……不過它簽不了名。
+44	275ff5eca5	mv_story.json.MAPS[1].beats[20].scene.title		打卡鐘
+45	11a461c570	mv_story.json.MAPS[1].beats[20].scene.lines[0]	旁白	廢膠廠的鐵閘鏽死了，裡面卻亮著燈。打卡鐘每隔一陣就「咔」一聲，像有人準時上班。
+46	44c02c7cec	mv_story.json.MAPS[1].beats[20].scene.lines[1]	小紙	少爺，小腳印……就是在這裡不見的。
+47	4afe58a208	mv_story.json.MAPS[1].beats[20].scene.lines[2]	阿福	打卡鐘還在走，就是還有人在上班。
+48	8ea6e03b8b	mv_story.json.MAPS[1].beats[20].scene.lines[3]	旁白	二樓辦公室的窗後，一個很小的影子一閃，不見了。
+49	fc7834ea74	mv_story.json.MAPS[1].beats[21].scene.title		扮廠長
+50	51a13c5aa3	mv_story.json.MAPS[1].beats[21].scene.lines[0]	系統	偵測到 Hantu Raya！馬來傳說裡，他會變成主人的樣子，替主人做事。主人走了沒交代，他就自己一直做下去。
+51	52c07e423e	mv_story.json.MAPS[1].beats[21].scene.lines[1]	小紙	少爺，他扮成廠長，在廠門口巡夜。看到我們走近，就說我們偷膠。
+52	8b79223be9	mv_story.json.MAPS[1].beats[21].scene.lines[2]	阿福	他不是兇，是沒人跟他說過可以收工。
+53	6a09ba0b68	mv_story.json.MAPS[1].beats[21].scene.lines[3]	系統	親，那要不要跟他說？
+54	2209c6778e	mv_story.json.MAPS[1].beats[21].scene.lines[4]	阿福	講不聽的，先打。打完再說。
+55	c9e0359a79	mv_story.json.MAPS[1].beats[22].scene.title		自己的樣子
+56	1a4a095828	mv_story.json.MAPS[1].beats[22].scene.lines[0]	旁白	Hantu Raya 停了下來。廠長的臉從他身上慢慢褪去，露出一團又高又黑的影子。
+57	1088b4e4bc	mv_story.json.MAPS[1].beats[22].scene.lines[1][1]		原來我本來是這個樣子。扮了他二十年，連自己的樣子都忘了。	|Y:原來我本身係咁樣。扮咗佢廿年，連自己個樣都唔記得。
+58	0781117d74	mv_story.json.MAPS[1].beats[22].scene.lines[1][2]		原來我本來是這個樣子。扮了他二十年，連自己的樣子都忘了。
+59	bfac1599f6	mv_story.json.MAPS[1].beats[22].scene.lines[2]	阿福	樓上辦公室那個小的，是不是你在看著？
+60	ed4bccc6a2	mv_story.json.MAPS[1].beats[22].scene.lines[3][1]		我看著他，他看著電話。那部電話三年沒響過了。	|Y:我睇住佢，佢睇住個電話。個電話三年冇響過。
+61	0e34df5995	mv_story.json.MAPS[1].beats[22].scene.lines[3][2]		我看著他，他看著電話。那部電話三年沒響過了。
+62	44fd8a5e5f	mv_story.json.MAPS[1].beats[23].scene.title		一百萬
+63	871c93cbb2	mv_story.json.MAPS[1].beats[23].scene.lines[0]	旁白	二樓辦公室，一張舊辦公桌底下藏著一個奶粉罐，罐裡塞滿冥幣。罐身上用原子筆寫著「一百萬」，旁邊劃了好多條數。
+64	0f686bdf9a	mv_story.json.MAPS[1].beats[23].scene.lines[1]	小紙	少爺，倉庫不見的冥幣，全在這裡。
+65	665a89ac7a	mv_story.json.MAPS[1].beats[23].scene.lines[2]	系統	親，失物已尋回！建議立即逮捕嫌犯，追討利息。
+66	42aa96451b	mv_story.json.MAPS[1].beats[23].scene.lines[3]	阿福	不用抓。我上去跟他談，他要動手，就讓他打兩下。
+67	db16021863	mv_story.json.MAPS[1].beats[24].scene.title		換工作了
+68	28feb540aa	mv_story.json.MAPS[1].beats[24].scene.lines[0]	旁白	Toyol 抱著奶粉罐，跟在大家後面走出廢膠廠。走到門口，他回頭看了打卡鐘一眼。
+69	83a0673291	mv_story.json.MAPS[1].beats[24].scene.lines[1]	Toyol	我可以留一張紙在這裡嗎？如果主人回來，他會知道我去了哪裡。
+70	87a9166b26	mv_story.json.MAPS[1].beats[24].scene.lines[3]	Toyol	「換工作了。新老闆包吃。」
+71	c0a05597be	mv_story.json.MAPS[1].beats[25].scene.lines[0]	旁白	（陰司 KPI 系統 置頂了一則訊息）
+72	6c7ebe9375	mv_story.json.MAPS[1].beats[25].scene.lines[1]	系統	喜訊！甘榜墳場、廢膠廠四個王全部打倒，甘榜夜路正式解放！親，可以準備拔營了～
+73	720361923f	mv_story.json.MAPS[1].beats[25].scene.lines[2]	抬棺鬼	又要抬？……好，我先去買雙膠拖鞋。
+74	d8789dec8a	mv_story.json.MAPS[1].beats[25].scene.lines[3]	Toyol	我點過了！倉庫的冥幣，連利息都在！
+75	fb04027bf8	mv_story.json.MAPS[1].beats[25].scene.lines[4]	小紙	Toyol，冥幣沒有利息的。
+76	8f8b9abfb3	mv_story.json.MAPS[1].beats[25].scene.lines[5]	Toyol	我自己加的。算我付的房租。
+77	e03305f362	mv_story.json.MAPS[1].beats[25].scene.lines[6]	阿福	拿回去。你住這裡，不用交房租。
+78	049a79761a	mv_story.json.MAPS[1].FOE.head[0]		喀喀……你圍欄的木頭，跟我的脊骨一樣直。拆下來接上剛剛好。
+79	29b3630d4d	mv_story.json.MAPS[1].FOE.head[1]		我有根手指掉進你們圍欄裡了，進去撿回來而已，別這麼緊張。
+80	27fa87c3b3	mv_story.json.MAPS[1].FOE.head[2]		全身骨頭都數得清，就是數不出我是誰。
+81	4e7259849f	mv_story.json.MAPS[1].FOE.head[3]		身上的肉沒了很久了。你們賣的東西，有哪樣填得回來？
+82	af80c3dcd1	mv_story.json.MAPS[1].FOE.roam[0]		大水那晚，我也是站在這裡，等人來拉我一把。
+83	e12a0d31ff	mv_story.json.MAPS[1].FOE.roam[1]		膠園的膠汁在流……好像樹在哭。
+84	33fd4d9379	mv_story.json.MAPS[1].FOE.roam[2]		你們有拖鞋嗎？我那雙被水沖走了，只剩一隻。
+85	b61341c24a	mv_story.json.MAPS[1].FOE.roam[3]		鞦韆自己在搖……不是我推的。
+86	7ce62c03c6	mv_story.json.MAPS[1].FOE.roam[4]		稻田的水很暖喔，下來陪我泡一泡嘛。
+87	4464586718	mv_story.json.MAPS[1].FOE.wave[0]		稻田的水靜止不動，連青蛙都不叫了。
+88	92f68e54b6	mv_story.json.MAPS[1].FOE.wave[1]		膠園每棵樹的刀口，同一時間流出黑色的膠。
+89	fd114bdf7a	mv_story.json.MAPS[1].FOE.wave[2]		高腳屋底下的鞦韆，一起朝著圍欄搖。
+90	d01afc856d	mv_story.json.MAPS[1].FOE.wave[3]		椰樹頂的椰子一顆接一顆掉下來——全部掉在圍欄外面。
+91	8232a0fff2	mv_story.json.MAPS[2].beats[0].scene.title		驛站告示板
+92	638ef9b794	mv_story.json.MAPS[2].beats[0].scene.lines[0]	旁白	落魄村拔營南下，停在古道驛站的山腳。驛站門口的告示板貼滿了尋人啟事，最新的一張還沒乾。
+93	25b6805ddb	mv_story.json.MAPS[2].beats[0].scene.lines[1]	告示	尋路啟事：霧谷茶田、古道禾稈坡、驛站古井三處，現被過路遊魂佔用，行人無法取水、取茶。凡能收回者，本驛站以草鞋十雙相謝。——南下古道驛站
+94	3032af263d	mv_story.json.MAPS[2].beats[0].scene.lines[2]	告示	尋人啟事：義莊外林一帶，有屍隊入林後未再出來，領頭者頭戴官帽。如見其停下，請立即通知本隊，此事從未發生過。——湘西趕屍第七隊（代筆）
+95	4d89ccbbc3	mv_story.json.MAPS[2].beats[0].scene.lines[3]	告示	警告：亂石峽有山魈出沒，專搶過路人乾糧及單隻草鞋。過峽者請結伴，勿單腳行走。
+96	f87ec7f63a	mv_story.json.MAPS[2].beats[0].scene.lines[4]	小紙	少爺，這裡什麼都要找：找人、找路、找吃的。
+97	3344c113f6	mv_story.json.MAPS[2].beats[0].scene.lines[5]	阿福	那我們也貼一張。
+98	b08d5cac77	mv_story.json.MAPS[2].beats[0].scene.lines[6]	告示	尋人啟事：凡在古道上走到忘了自己要去哪裡的，請到山腳的過勞鬼市集坐下，先喝杯茶。——落魄村
+99	b8468bd876	mv_story.json.MAPS[2].beats[0].scene.lines[7]	系統	親，本關目標：收回三個資源區，打倒義莊外林和亂石峽的四個王。另外，貼告示是要申請的。
+100	dd29181969	mv_story.json.MAPS[2].beats[0].scene.lines[8]	阿福	申請表貼在哪？我貼在它旁邊。
+101	608f573c00	mv_story.json.MAPS[2].beats[1].scene.title		古道開檔
+102	7d3885b404	mv_story.json.MAPS[2].beats[1].scene.lines[0]	旁白	古道一路往南下，霧大到看不見自己的腳。紙紮大屋在驛站旁邊落地，一隊殭屍從門口跳過，沒有一隻看過來。
+103	a928a515dc	mv_story.json.MAPS[2].beats[1].scene.lines[1]	抬棺鬼	落地！這條路很斜，擺攤記得墊高一邊，不然貨會自己滾到南邊去。
+104	9df01f6853	mv_story.json.MAPS[2].beats[1].scene.lines[2]	系統	親，南下古道開攤！本區特產：草鞋、茶葉、舊棺材板，還有大量趕路的客人。
+105	3a66d85dac	mv_story.json.MAPS[2].beats[1].scene.lines[3]	小紙	少爺，驛站的柱子上貼著一張尋人啟事，紙已經黃了：「勿敲鑼、勿撒糯米、勿喊停。」
+106	88e24117e9	mv_story.json.MAPS[2].beats[1].scene.lines[4]	阿福	勿撒糯米……那我們的嘆氣蒸籠怎麼辦？
+107	4447b42144	mv_story.json.MAPS[2].beats[1].scene.lines[5]	小紙	少爺，蒸籠裡是壽包，不是撒的。
+108	ffecd3e8db	mv_story.json.MAPS[2].beats[1].scene.lines[6]	阿福	……還是放遠一點。
+109	8094fd8730	mv_story.json.MAPS[2].beats[2].scene.title		問路
+110	e033076fa8	mv_story.json.MAPS[2].beats[2].scene.lines[0]	旁白	霧谷茶寮沖了第一壺茶。一個揹著包袱的過路鬼喝完，放下杯子，問：
+111	82191b0101	mv_story.json.MAPS[2].beats[2].scene.lines[1]	過路鬼	老闆，往南邊去，還有多遠？
+112	23d54c1261	mv_story.json.MAPS[2].beats[2].scene.lines[2]	阿福	我也不知道，我們也是剛到。
+113	cf7248e29b	mv_story.json.MAPS[2].beats[2].scene.lines[3]	過路鬼	好，謝謝。（走了三步，又回過頭）老闆，往南邊去，還有多遠？
+114	ee9953c59c	mv_story.json.MAPS[2].beats[2].scene.lines[4]	小紙	少爺，他喝完茶，忘了自己問過。
+115	46fe1ba7db	mv_story.json.MAPS[2].beats[2].scene.lines[5]	系統	親，建議每問一次收一次諮詢費，這是可持續的商業模式。
+116	2dfe71de86	mv_story.json.MAPS[2].beats[2].scene.lines[6]	阿福	收什麼。（對過路鬼）快到了。
+117	7f396200d8	mv_story.json.MAPS[2].beats[2].scene.lines[7]	過路鬼	真的？（很開心地走了）
+118	fa1bf73631	mv_story.json.MAPS[2].beats[2].scene.lines[8]	旁白	第二晚，他又來，又問同一句。阿福又答「快到了」。後來茶寮的招牌上，多了一行小字：「問路，免費。」
+119	67c3690c8b	mv_story.json.MAPS[2].beats[3].scene.title		非賣品
+120	de52db16a7	mv_story.json.MAPS[2].beats[3].scene.lines[0]	被賣鬼	老闆，想問一下……你們攤位，收不收羊？
+121	85fb6ba9dc	mv_story.json.MAPS[2].beats[3].scene.lines[1]	阿福	我們不賣羊。
+122	bfba36a035	mv_story.json.MAPS[2].beats[3].scene.lines[2]	被賣鬼	我不是問你賣不賣，是問你收不收。……我怕有一天我又變回羊，有人把我牽到你這裡。
+123	a83028e4df	mv_story.json.MAPS[2].beats[3].scene.lines[3]	小紙	少爺，他是《宋定伯捉鬼》裡的那隻鬼。被人揹進市集，變成了羊，賣了一千五百錢。
+124	65fe494d14	mv_story.json.MAPS[2].beats[3].scene.lines[4]	被賣鬼	一千五百錢。我教他怎麼當鬼，他教我怎麼當羊。
+125	06e7009200	mv_story.json.MAPS[2].beats[3].scene.lines[5]	旁白	阿福拿了一塊貨品牌，寫了幾個字，掛在他脖子上。
+126	e603f33ae4	mv_story.json.MAPS[2].beats[3].scene.lines[6]	被賣鬼	……「非賣品」？
+127	b60bff5faf	mv_story.json.MAPS[2].beats[3].scene.lines[7]	阿福	我們攤位，這件不賣。
+128	76d1d60832	mv_story.json.MAPS[2].beats[3].scene.lines[8]	被賣鬼	（摸著那塊牌子，摸了很久）……第一次有人說我不能賣，我會這麼開心。
+129	0d29fb4030	mv_story.json.MAPS[2].beats[4].scene.title		七品
+130	23823c4254	mv_story.json.MAPS[2].beats[4].scene.lines[0]	旁白	半夜，古道傳來一下一下很整齊的跳聲，越來越近。
+131	b8477404a6	mv_story.json.MAPS[2].beats[4].scene.lines[1]	殭屍兵	（跳到圍欄前停不下來，撞了一下，又跳回去）
+132	c2a5e36296	mv_story.json.MAPS[2].beats[4].scene.lines[2]	小紙	少爺，屍隊前面多了一隻戴官帽的，跳得特別高。
+133	8049415108	mv_story.json.MAPS[2].beats[4].scene.lines[3]	系統	偵測到高級殭屍一名，品級：七品！親，打倒他，這張地圖的目標就完成了。
+134	addd2f5126	mv_story.json.MAPS[2].beats[4].scene.lines[4]	阿福	他跳了多久？
+135	9ee41dc151	mv_story.json.MAPS[2].beats[4].scene.lines[5]	殭屍兵	（用指甲在圍欄木頭上刻了兩個字：「二百」）
+136	5df94acc96	mv_story.json.MAPS[2].beats[4].scene.lines[6]	阿福	叫義莊的板子別賣光，留一塊最好睡的。
+137	eb71b9785a	mv_story.json.MAPS[2].beats[4].scene.lines[8]	阿福	給他。
+138	dfb073d886	mv_story.json.MAPS[2].beats[5].scene.title		一路貼
+139	e3d03b117d	mv_story.json.MAPS[2].beats[5].scene.lines[0]	旁白	拔營前一晚，驛站柱子上的那張尋人啟事，被霧打濕了一半。
+140	8ac1402946	mv_story.json.MAPS[2].beats[5].scene.lines[1]	小紙	少爺，趕屍匠還沒找到。
+141	8c5b4f75be	mv_story.json.MAPS[2].beats[5].scene.lines[2]	老殭	本官記得此人的相貌。他走在最前面，常常回頭點人數。
+142	82dbd5cdad	mv_story.json.MAPS[2].beats[5].scene.lines[3]	阿福	那我們一路走，一路貼。
+143	5645ecd394	mv_story.json.MAPS[2].beats[5].scene.lines[4]	老殭	準了。本官……跳慢一點，等他追得上。
+144	b1c3079c03	mv_story.json.MAPS[2].beats[5].scene.lines[5]	旁白	第二晚，揹包袱的過路鬼又來茶寮問路。回答他的，是一隻留下駐守的殭屍兵：牠跳了一下，指向南邊。
+145	207d4fef1e	mv_story.json.MAPS[2].beats[5].scene.lines[6]	系統	親，「古道分村」已經成立。茶寮招牌：「問路，免費」，系統已批准——這是本系統第一次批准免費。
+146	8c4072a5f4	mv_story.json.MAPS[2].beats[6].scene.lines[0]	旁白	霧谷的梯田上，有人彎著腰採茶。採滿一籮，倒回田裡，又從頭採起。
+147	2139ae8640	mv_story.json.MAPS[2].beats[6].scene.lines[1]	小紙	少爺，他們喝了霧谷茶，忘了自己採過。
+148	bc46471d03	mv_story.json.MAPS[2].beats[6].scene.lines[2]	系統	親，產量是零，但工時很長！這種精神，很有福報！
+149	ff77b0404c	mv_story.json.MAPS[2].beats[6].scene.lines[3]	阿福	這種精神，我上輩子全都有。
+150	ea6a9014d0	mv_story.json.MAPS[2].beats[7].scene.title		夠了
+151	a9d08537cb	mv_story.json.MAPS[2].beats[7].scene.lines[0]	採茶鬼	（正要把一籮茶倒回田裡，被阿福抓住了手）
+152	7056a95c71	mv_story.json.MAPS[2].beats[7].scene.lines[1]	阿福	夠了。今天採夠了。
+153	3036bf9eda	mv_story.json.MAPS[2].beats[7].scene.lines[2]	採茶鬼	夠了？……採了這麼多年，第一次有人跟我說夠了。
+154	c93da787a8	mv_story.json.MAPS[2].beats[7].scene.lines[3]	小紙	霧谷茶收進茶寮，喝的人照樣會忘了路——不過會有人告訴他，快到了。
+155	ca64dcf051	mv_story.json.MAPS[2].beats[8].scene.title		稻草窩
+156	f25ab92f25	mv_story.json.MAPS[2].beats[8].scene.lines[0]	旁白	禾稈坡上一堆堆乾稻草，每堆中間都壓出一個人形的窩。
+157	231d311982	mv_story.json.MAPS[2].beats[8].scene.lines[1]	小紙	少爺，是趕路的鬼睡出來的。他們走到這裡，睡一會兒，又起來走。
+158	7a699da9f2	mv_story.json.MAPS[2].beats[8].scene.lines[2]	阿福	睡稻草堆也比沒得睡好。
+159	8d87543b9f	mv_story.json.MAPS[2].beats[8].scene.lines[3]	旁白	其中一個窩，還是暖的。
+160	495870a067	mv_story.json.MAPS[2].beats[9].scene.title		留窩
+161	0c441657aa	mv_story.json.MAPS[2].beats[9].scene.lines[0]	小紙	少爺，禾稈坡收回來了。那些窩怎麼辦？
+162	a8050f7abb	mv_story.json.MAPS[2].beats[9].scene.lines[1]	阿福	別動。割稻草繞著它們割，把窩留給趕路的鬼睡。
+163	65ecd39056	mv_story.json.MAPS[2].beats[9].scene.lines[2]	系統	親，這樣產量會少百分之十二。
+164	3a018d1109	mv_story.json.MAPS[2].beats[9].scene.lines[3]	阿福	少就少。有得睡，他們走得遠一點。
+165	4c1f78ce2c	mv_story.json.MAPS[2].beats[10].scene.lines[0]	小紙	搓繩棚出貨了！稻草繩可以綁草鞋，也可以綁包袱。
+166	60b6a5f5d4	mv_story.json.MAPS[2].beats[10].scene.lines[1]	抬棺鬼	這裡的繩搓得結實，綁棺材都行。不過這次不綁棺材，綁草鞋。
+167	12395cf8d4	mv_story.json.MAPS[2].beats[10].scene.lines[2]	阿福	單腳草鞋攤要多少，就給多少。
+168	2e3f5183ff	mv_story.json.MAPS[2].beats[11].scene.title		慢半秒
+169	a2b9ff22b4	mv_story.json.MAPS[2].beats[11].scene.lines[0]	旁白	驛站古井的井水很清。小紙探頭往下看，井裡的小紙也探頭往上看。
+170	5bc016a354	mv_story.json.MAPS[2].beats[11].scene.lines[1]	小紙	少爺……井裡的那個我，揮手慢了半秒。
+171	d8c4444ec5	mv_story.json.MAPS[2].beats[11].scene.lines[2]	阿福	走遠一點。收回那口井之前，別再看了。
+172	06f64ac687	mv_story.json.MAPS[2].beats[12].scene.title		準時
+173	22c3dbab68	mv_story.json.MAPS[2].beats[12].scene.lines[0]	旁白	古井收了回來。再往井裡看，倒影跟小紙一模一樣，一點都不慢。
+174	0be64622f6	mv_story.json.MAPS[2].beats[12].scene.lines[1]	小紙	少爺，它準時了。
+175	1e8cd47c55	mv_story.json.MAPS[2].beats[12].scene.lines[2]	阿福	打水的時候，記得跟井裡那個說聲謝謝。
+176	c3607c9558	mv_story.json.MAPS[2].beats[13].scene.title		印啟事
+177	e6cf54443a	mv_story.json.MAPS[2].beats[13].scene.lines[0]	小紙	紙寮開工了！竹子從倉庫運上來，井水一沖，就是一張張新紙。
+178	68fc7545ef	mv_story.json.MAPS[2].beats[13].scene.lines[1]	阿福	第一批紙，用來印尋人啟事。
+179	9883b8bf0a	mv_story.json.MAPS[2].beats[13].scene.lines[2]	小紙	找誰？
+180	cd62cbb42e	mv_story.json.MAPS[2].beats[13].scene.lines[3]	阿福	找趕屍匠。他的隊伍還在這裡等他。
+181	8c306f71c3	mv_story.json.MAPS[2].beats[14].scene.title		義莊外林
+182	0cf66b3aa4	mv_story.json.MAPS[2].beats[14].scene.lines[0]	旁白	義莊外的樹林裡停著一排舊棺材，每口都貼著一張黃紙路引，寫著要回的地方。
+183	0bcb824d6a	mv_story.json.MAPS[2].beats[14].scene.lines[1]	小紙	少爺，他們在這裡等人送回老家。等到……路引上的字都褪色了。
+184	e1b86a6df4	mv_story.json.MAPS[2].beats[14].scene.lines[2]	旁白	林子深處傳來一陣整齊的跳躍聲。林口，有人在發卡片。
+185	aeebd0d5fa	mv_story.json.MAPS[2].beats[15].scene.title		分享會
+186	c9d5433a39	mv_story.json.MAPS[2].beats[15].scene.lines[0]	系統	偵測到倀鬼頭目！傳說被老虎吃掉的人，死後會替老虎帶路，找下一個。他在林口發卡片，叫過路鬼進林子。
+187	3f6aa3a154	mv_story.json.MAPS[2].beats[15].scene.lines[1]	小紙	卡片上寫著：「鑽石級分享會，進林當場加盟。」
+188	bb332cb76c	mv_story.json.MAPS[2].beats[15].scene.lines[2]	阿福	把客人帶進林子的，就是不讓客人下山吃飯。打。
+189	0313ab76cc	mv_story.json.MAPS[2].beats[16].scene.title		沒了上線
+190	1b941a16b6	mv_story.json.MAPS[2].beats[16].scene.lines[0]	倀鬼頭目	好啦好啦，我說實話：老虎早就沒了，林子裡一隻都沒有。
+191	9f18ab4c5b	mv_story.json.MAPS[2].beats[16].scene.lines[1]	阿福	那你帶人進去幹什麼？
+192	fc382180ce	mv_story.json.MAPS[2].beats[16].scene.lines[2]	倀鬼頭目	習慣了。沒了上線，我們照樣天天開會，天天招人。
+193	61eb170d47	mv_story.json.MAPS[2].beats[16].scene.lines[3]	小紙	……跟系統好像。
+194	a31abcae80	mv_story.json.MAPS[2].beats[16].scene.lines[4]	系統	本系統不一樣。本系統是有上線的，親。
+195	f7d8e43819	mv_story.json.MAPS[2].beats[17].scene.title		攔隊
+196	27a032f845	mv_story.json.MAPS[2].beats[17].scene.lines[0]	旁白	屍隊從林子深處跳出來，繞著樹轉了一圈又一圈。領頭那隻戴著官帽，跳得比誰都高。
+197	8ffc489d89	mv_story.json.MAPS[2].beats[17].scene.lines[1]	小紙	少爺，他們在林子裡繞了好多晚。趕屍匠不在，沒人叫停。
+198	7f2bf86a2b	mv_story.json.MAPS[2].beats[17].scene.lines[2]	阿福	那我們不叫。我們站在他前面，等他撞過來。
+199	745b4289fb	mv_story.json.MAPS[2].beats[17].scene.lines[3]	系統	親，對方品級很高，請注意職場禮儀——
+200	0399aa82ac	mv_story.json.MAPS[2].beats[18].scene.title		原地休息
+201	6e321212df	mv_story.json.MAPS[2].beats[18].scene.lines[0]	老殭	眾屍聽令：原地……休息。
+202	1d39b5e52e	mv_story.json.MAPS[2].beats[18].scene.lines[1]	旁白	屍隊停了一下，然後繼續在原地跳。
+203	a81e45163c	mv_story.json.MAPS[2].beats[18].scene.lines[2]	老殭	本官也是第一次下這個命令，他們還不會。
+204	be8034e188	mv_story.json.MAPS[2].beats[18].scene.lines[3]	阿福	不要緊，慢慢學。我也學了很久。
+205	14b07498be	mv_story.json.MAPS[2].beats[19].scene.title		亂石峽
+206	1dcac2d689	mv_story.json.MAPS[2].beats[19].scene.lines[0]	旁白	亂石峽兩邊是削直的石壁，風灌進峽谷，嗚嗚地響，聽起來像有人在喊：「等等我——」
+207	bce968ba45	mv_story.json.MAPS[2].beats[19].scene.lines[1]	小紙	少爺，地上有很多單隻草鞋，全都是右腳的。
+208	79bb3d8b34	mv_story.json.MAPS[2].beats[19].scene.lines[2]	阿福	就是有人只搶左腳的。
+209	d1a0d4ee66	mv_story.json.MAPS[2].beats[20].scene.title		沒有乾糧
+210	7ad9d4c743	mv_story.json.MAPS[2].beats[20].scene.lines[0]	系統	偵測到餓鬼頭目！生前是古道上餓死的過路人，帶著一群同路人守住峽口，把趕路包全搶光。
+211	65d396dcba	mv_story.json.MAPS[2].beats[20].scene.lines[1]	小紙	少爺，他們不是賊，是走到一半沒了乾糧。
+212	403d6249ff	mv_story.json.MAPS[2].beats[20].scene.lines[2]	阿福	我知道。可是搶了別人那份，別人又會餓死在下一段路。打倒他，再請他吃。
+213	0eaf6a866f	mv_story.json.MAPS[2].beats[21].scene.title		發包子
+214	861510b005	mv_story.json.MAPS[2].beats[21].scene.lines[0]	餓鬼頭目	（捧著趕路包，沒吃，聞了很久）……原來走到山腳，就有東西吃。
+215	99bba47158	mv_story.json.MAPS[2].beats[21].scene.lines[1]	阿福	以後你在峽口發包子。誰走到沒力氣，就發一個。
+216	0bd0f2e1e9	mv_story.json.MAPS[2].beats[21].scene.lines[2]	餓鬼頭目	發……不是搶？
+217	d9ce7a38ba	mv_story.json.MAPS[2].beats[21].scene.lines[3]	阿福	發。
+218	614c29bd41	mv_story.json.MAPS[2].beats[22].scene.title		怕爆竹
+219	652a814353	mv_story.json.MAPS[2].beats[22].scene.lines[0]	系統	偵測到山魈！古書記載：山中獨腳鬼，最怕爆竹聲。他在峽頂推石頭下來，路已經堵了三晚。
+220	f6b6346a4f	mv_story.json.MAPS[2].beats[22].scene.lines[1]	小紙	少爺，我們沒有爆竹。
+221	8989c57f26	mv_story.json.MAPS[2].beats[22].scene.lines[2]	系統	本系統可以提供提示音。叮！
+222	f84efbeebe	mv_story.json.MAPS[2].beats[22].scene.lines[3]	阿福	……還是打吧。
+223	7b4fc4d1f3	mv_story.json.MAPS[2].beats[23].scene.title		單隻賣
+224	29f77480dd	mv_story.json.MAPS[2].beats[23].scene.lines[0]	山魈	（單腳站在石頭上，抱著一堆搶來的草鞋）我只想要一隻左腳的。全世界都是成雙賣。
+225	1572593b5d	mv_story.json.MAPS[2].beats[23].scene.lines[1]	阿福	單腳草鞋攤，以後單隻也賣。
+226	f805ef317f	mv_story.json.MAPS[2].beats[23].scene.lines[2]	山魈	……單隻？不用成雙？
+227	4c94481f78	mv_story.json.MAPS[2].beats[23].scene.lines[3]	小紙	不用。一隻腳，一隻鞋，剛剛好。
+228	c1b23e2657	mv_story.json.MAPS[2].beats[24].scene.lines[0]	告示	尋路啟事（已尋回）：霧谷茶田、古道禾稈坡、驛站古井三處，已由落魄村收回，行人可照常取水、取茶。——南下古道驛站
+229	14ec4ef571	mv_story.json.MAPS[2].beats[24].scene.lines[1]	告示	通告：義莊外林、亂石峽四王已平，古道恢復通行。過峽者無須結伴，單腳者亦可。——南下古道驛站
+230	144241e6e2	mv_story.json.MAPS[2].beats[24].scene.lines[2]	小紙	少爺，驛站送了十雙草鞋來……全都是左腳的。
+231	269cc1f0e8	mv_story.json.MAPS[2].beats[24].scene.lines[3]	阿福	送去峽口。有隻鬼會很喜歡。
+232	12bfd737db	mv_story.json.MAPS[2].FOE.head[0]		我走了三個月，乾糧第一天就吃光了。之後兩百年，都在走。
+233	fe45c8a2f5	mv_story.json.MAPS[2].FOE.head[1]		古道上每一個餓死的，都是我的自己人。他們跟著我，不是因為我兇，是因為我走在最前面。
+234	47980bf9ff	mv_story.json.MAPS[2].FOE.head[2]		圍欄後面那股糯米香……好香，香到我記起自己還沒死的時候。
+235	05ebc12e97	mv_story.json.MAPS[2].FOE.head[3]		你們的趕路包，我聞到茶香。交出來，我就不衝……開玩笑的，我照衝。
+236	f674cf8cc5	mv_story.json.MAPS[2].FOE.roam[0]		老大！這邊有肉！……啊不對，有包子。
+237	2e86f3bb6e	mv_story.json.MAPS[2].FOE.roam[1]		我帶路很厲害的，以前帶老虎，現在帶他們。
+238	78f172b77b	mv_story.json.MAPS[2].FOE.roam[2]		霧這麼大，你們看不見我，我看得見你們。
+239	35c6feeb8a	mv_story.json.MAPS[2].FOE.roam[3]		草鞋……一隻也好，給我一隻。
+240	5f04cf9845	mv_story.json.MAPS[2].FOE.roam[4]		我在斷橋渡口等船，等到橋都斷了。
+241	c83d7d36de	mv_story.json.MAPS[2].FOE.wave[0]		霧谷的霧，逆著風飄過來。
+242	7f9281e4fc	mv_story.json.MAPS[2].FOE.wave[1]		驛站的尋人啟事，全都自己翻了過去。
+243	7ab0d2248c	mv_story.json.MAPS[2].FOE.wave[2]		古道兩旁的腳印，一排排轉了方向，朝著圍欄。
+244	ed002713f5	mv_story.json.MAPS[2].FOE.wave[3]		斷橋渡口那邊，傳來很多人一起肚子餓的聲音。
+245	7b8d390e3b	mv_story.json.MAPS[3].beats[0].scene.lines[0]	DJ	午夜怪談熱線，FM 4.44。現在是河口路況報告時間。
+246	8891809907	mv_story.json.MAPS[3].beats[0].scene.lines[1]	DJ	落魄村整條村搬到了河口中間的小島上，四面是水，進出要走木橋。司機朋友經過請慢行。
+247	871c1a3341	mv_story.json.MAPS[3].beats[0].scene.lines[2]	聽眾	我在對岸漁村打來的。蕉園、河口罾棚、河灘椰林，三個地方被鬼佔了，我們一整年沒收成。
+248	7865ffbc97	mv_story.json.MAPS[3].beats[0].scene.lines[3]	聽眾	還有紅樹林深處和沉船灘，半夜有東西上岸，一路走到碼頭搶東西。
+249	ae05920ae7	mv_story.json.MAPS[3].beats[0].scene.lines[4]	DJ	落魄村的陳先生在線上。陳先生，為什麼選在這裡開攤？
+250	775aacb8c0	mv_story.json.MAPS[3].beats[0].scene.lines[5]	阿福	對岸漁村有人沒收成，碼頭有鬼找不到吃的。我們開攤，兩邊都有生意做。
+251	aa038259bb	mv_story.json.MAPS[3].beats[0].scene.lines[6]	阿福	收回三個資源區，打倒四個王。之後過勞鬼市集（碼頭）開到雞啼，不做通宵。
+252	904114956a	mv_story.json.MAPS[3].beats[0].scene.lines[7]	DJ	好，播歌之前提醒各位：香蕉樹那邊有笑聲，不要應。
+253	e5cadda245	mv_story.json.MAPS[3].beats[1].scene.title		蕉園開檔
+254	78491254ac	mv_story.json.MAPS[3].beats[1].scene.lines[0]	旁白	紙紮大屋在河口蕉園落地。舊碼頭伸出水面，木板爛了一半；世界各地漂來的鬼，都在這裡上岸。
+255	f5778ee9c2	mv_story.json.MAPS[3].beats[1].scene.lines[1]	抬棺鬼	落地！……泥濕到淹過腳，是誰說要在河邊擺攤的？
+256	07004330bc	mv_story.json.MAPS[3].beats[1].scene.lines[2]	系統	親，河口蕉園開攤！本區特產：蕉葉、鹹魚、檸檬，還有很多從遠方漂來的客人。
+257	29cbe83eb8	mv_story.json.MAPS[3].beats[1].scene.lines[3]	小紙	少爺，香蕉樹那邊有個女人在笑。
+258	4d69da343c	mv_story.json.MAPS[3].beats[1].scene.lines[4]	阿福	遠還是近？
+259	e2b258b316	mv_story.json.MAPS[3].beats[1].scene.lines[5]	小紙	……很遠。
+260	dc60c104f8	mv_story.json.MAPS[3].beats[1].scene.lines[6]	阿福	（沒有回頭）那把蒸籠挪到我這邊來。
+261	a56c1ff2d8	mv_story.json.MAPS[3].beats[1].scene.lines[7]	系統	親，根據傳說——
+262	c3bd314695	mv_story.json.MAPS[3].beats[1].scene.lines[8]	阿福	先別說。開攤再說。
+263	aa6a93cb10	mv_story.json.MAPS[3].beats[2].scene.title		門口那杯
+264	0ad70ef7f2	mv_story.json.MAPS[3].beats[2].scene.lines[0]	旁白	長臂凍檸茶開攤。Mae Nak 每做好一杯，都會先放一杯在門口，然後才做第二杯來賣。
+265	7df840c7a3	mv_story.json.MAPS[3].beats[2].scene.lines[1]	小紙	少爺，門口那杯一直沒人喝，冰都溶了。
+266	ddd5a2fac5	mv_story.json.MAPS[3].beats[2].scene.lines[2]	Mae Nak	那杯是 Mak 的。他下班就回來。
+267	8ec595f6dd	mv_story.json.MAPS[3].beats[2].scene.lines[3]	阿福	他做什麼工作？
+268	3deedc71d9	mv_story.json.MAPS[3].beats[2].scene.lines[4]	Mae Nak	……很久以前，他說要出去做事，叫我在家等。
+269	411f3f97b6	mv_story.json.MAPS[3].beats[2].scene.lines[5]	系統	親，預留貨品屬於存貨損耗，建議——
+270	bf39e36a18	mv_story.json.MAPS[3].beats[2].scene.lines[6]	阿福	照留。每晚一杯，算我的。
+271	ddc7633389	mv_story.json.MAPS[3].beats[2].scene.lines[7]	旁白	一顆檸檬又掉到高腳屋底下。Mae Nak 把手伸長兩丈撿了上來；從頭到尾，她都沒看過客人，只望著那條路。
+272	a7aa73c6aa	mv_story.json.MAPS[3].beats[3].scene.title		回程那一格
+273	28f462bc5d	mv_story.json.MAPS[3].beats[3].scene.lines[0]	旁白	碼頭盡頭又有人在哭。她一哭，對岸漁村就熄了一盞燈。
+274	b2fc2841a4	mv_story.json.MAPS[3].beats[3].scene.lines[1]	黑無常	船票。兩張。
+275	48ce0c5c12	mv_story.json.MAPS[3].beats[3].scene.lines[2]	阿福	兩張？
+276	fd8bfb1002	mv_story.json.MAPS[3].beats[3].scene.lines[3]	黑無常	一張我的。一張押送的。
+277	11de4010e2	mv_story.json.MAPS[3].beats[3].scene.lines[4]	小紙	黑無常大人，碼頭盡頭在哭的那位……是你要押的嗎？
+278	cf37a1f41e	mv_story.json.MAPS[3].beats[3].scene.lines[5]	黑無常	不是。她不在我的名單上。
+279	c77f763813	mv_story.json.MAPS[3].beats[3].scene.lines[6]	黑無常	她不必走。她只是想回家，但已經沒有船回去了。
+280	437f4461ef	mv_story.json.MAPS[3].beats[3].scene.lines[7]	阿福	船票上……能不能寫「回程」？
+281	31c20eb0e7	mv_story.json.MAPS[3].beats[3].scene.lines[8]	黑無常	有那一格。從來沒人填過。
+282	e2ad254792	mv_story.json.MAPS[3].beats[4].scene.title		笑聲停了
+283	588516a557	mv_story.json.MAPS[3].beats[4].scene.lines[0]	旁白	半夜，蕉園的笑聲停了。整個河口安靜到聽得見蕉葉自己捲起來的聲音。
+284	05ad283121	mv_story.json.MAPS[3].beats[4].scene.lines[1]	小紙	少爺……笑聲停了，是不是代表她走開了？
+285	6a5933d1ab	mv_story.json.MAPS[3].beats[4].scene.lines[2]	阿福	不是。代表她就在旁邊。
+286	9099b19cc9	mv_story.json.MAPS[3].beats[4].scene.lines[3]	旁白	櫃檯上多了一張單子，字跡很秀氣：「凍檸茶，去糖。等人用。」
+287	4547577b7b	mv_story.json.MAPS[3].beats[4].scene.lines[4]	Mae Nak	那張不是我寫的。
+288	3d0ce10404	mv_story.json.MAPS[3].beats[4].scene.lines[5]	系統	偵測到高危女性靈體！親，打倒她，這張地圖的目標就完成了。順帶一提，倉庫的棺材板上有釘子。
+289	5e352f1024	mv_story.json.MAPS[3].beats[4].scene.lines[6]	阿福	……今晚櫃檯留一盞燈，那杯凍檸茶照做。
+290	e46a2e2594	mv_story.json.MAPS[3].beats[5].scene.title		待定
+291	757074b3ac	mv_story.json.MAPS[3].beats[5].scene.lines[0]	旁白	拔營前一晚，Pontianak 坐在香蕉樹下，頭髮梳得很直，後頸那根釘子還在。
+292	d4cdae03ae	mv_story.json.MAPS[3].beats[5].scene.lines[1]	Pontianak	這裡的香蕉樹，我幫你看著。以後不會再有人在這裡笑了。
+293	06f547d09b	mv_story.json.MAPS[3].beats[5].scene.lines[2]	小紙	少爺，碼頭盡頭今晚沒人哭。
+294	141ba69650	mv_story.json.MAPS[3].beats[5].scene.lines[3]	旁白	阿福拿起筆，在一張船票「回程」那一格，寫了兩個字：「待定」。
+295	d09b88909b	mv_story.json.MAPS[3].beats[5].scene.lines[4]	小紙	少爺，待定是什麼意思？
+296	8294a31d76	mv_story.json.MAPS[3].beats[5].scene.lines[5]	阿福	就是還沒有船，不代表回不去。
+297	db81cdb047	mv_story.json.MAPS[3].beats[5].scene.lines[6]	Mae Nak	門口那杯凍檸茶，今晚我自己喝了。……Mak 不會介意的。
+298	1113d2a669	mv_story.json.MAPS[3].beats[5].scene.lines[7]	系統	親，「蕉園分村」已經成立。系統提示：碼頭有一張船票還沒開出，已經留在櫃檯了。
+299	2e831b413e	mv_story.json.MAPS[3].beats[6].scene.title		香蕉樹下的凳子
+300	b9a6084655	mv_story.json.MAPS[3].beats[6].scene.lines[0]	旁白	蕉園裡每棵香蕉樹下都擺著一張矮凳，凳面磨得發亮，像有人在這裡坐著等了很多年。
+301	2c108ca1cd	mv_story.json.MAPS[3].beats[6].scene.lines[1]	小紙	少爺，凳子上有張小紙條：「在等，別坐。」
+302	a03e03110b	mv_story.json.MAPS[3].beats[6].scene.lines[2]	阿福	在等誰？
+303	f17428f42f	mv_story.json.MAPS[3].beats[6].scene.lines[3]	旁白	沒有人回答。只是很遠的地方，傳來一聲很輕的笑。
+304	954efb5c7a	mv_story.json.MAPS[3].beats[7].scene.title		不算閒
+305	b7adb984f9	mv_story.json.MAPS[3].beats[7].scene.lines[0]	小紙	少爺，蕉園收回來了。那些凳子要搬走嗎？
+306	703d2f0566	mv_story.json.MAPS[3].beats[7].scene.lines[1]	阿福	不搬。割蕉葉繞過凳子。人家在等，別拆人家的凳子。
+307	8299bb8be3	mv_story.json.MAPS[3].beats[7].scene.lines[2]	系統	親，凳子沒有產出，屬於閒置資產。
+308	4c8fae4302	mv_story.json.MAPS[3].beats[7].scene.lines[3]	阿福	等人，不算閒。
+309	162be009e5	mv_story.json.MAPS[3].beats[8].scene.title		還沒夠數
+310	5646592b3a	mv_story.json.MAPS[3].beats[8].scene.lines[0]	旁白	要去罾棚，得先走過一條長長的碼頭棧橋。棧橋盡頭，一張張大罾吊在半空，網裡空空的，滴著水。
+311	a238bdfdbe	mv_story.json.MAPS[3].beats[8].scene.lines[1]	小紙	少爺，罾棚的漁夫還在等著收網。
+312	a16471d800	mv_story.json.MAPS[3].beats[8].scene.lines[2]	阿福	他們等了多久？
+313	7a44fef881	mv_story.json.MAPS[3].beats[8].scene.lines[3]	小紙	他們說：老闆說魚還沒夠數，不准收工。
+314	c7683e8cd7	mv_story.json.MAPS[3].beats[9].scene.title		今晚夠數
+315	3c0d10be4e	mv_story.json.MAPS[3].beats[9].scene.lines[0]	罾棚漁夫	老闆說還沒夠數……你們是新老闆？
+316	3bd3cbb3c3	mv_story.json.MAPS[3].beats[9].scene.lines[1]	阿福	我不是老闆。今晚夠數了。
+317	1320909b85	mv_story.json.MAPS[3].beats[9].scene.lines[2]	罾棚漁夫	……還沒起網呢。
+318	2c6d1ed316	mv_story.json.MAPS[3].beats[9].scene.lines[3]	阿福	起不起網都夠數。收工，上岸吃飯。
+319	d97bac363b	mv_story.json.MAPS[3].beats[10].scene.title		漂來的椰子
+320	d41a37d6a0	mv_story.json.MAPS[3].beats[10].scene.lines[0]	旁白	河灘上堆著許多椰子，殼上長滿藤壺，是從很遠的海上漂來的。
+321	84276b0094	mv_story.json.MAPS[3].beats[10].scene.lines[1]	小紙	少爺，這些椰子漂了很遠才到，就像碼頭的客人一樣。
+322	6f664f8955	mv_story.json.MAPS[3].beats[10].scene.lines[2]	阿福	漂到岸上，就是這裡的椰子了。
+323	3e2dabf29c	mv_story.json.MAPS[3].beats[11].scene.title[0]		不用會說	|Y:唔使識講
+324	eb6e4538fc	mv_story.json.MAPS[3].beats[11].scene.title[1]		不用會說
+325	85f52661a5	mv_story.json.MAPS[3].beats[11].scene.lines[0]	旁白	椰林收了回來。樹下坐著幾隻剛上岸的鬼，抱著椰子，說著沒人聽得懂的話。
+326	15301f0221	mv_story.json.MAPS[3].beats[11].scene.lines[1]	小紙	少爺，他們在說什麼？
+327	4edb6daa1e	mv_story.json.MAPS[3].beats[11].scene.lines[2]	阿福	不知道。不過看表情，應該是在問：「有沒有吃的？」
+328	2252212de8	mv_story.json.MAPS[3].beats[11].scene.lines[3]	小紙	我帶他們去過勞鬼市集。吃飯不用會說話。
+329	1842715d11	mv_story.json.MAPS[3].beats[12].scene.title		撐船過來
+330	3b2a6b6c08	mv_story.json.MAPS[3].beats[12].scene.lines[0]	小紙	刨椰寮開工！椰漿加進蕉葉糯米卷，香到對岸都聞得到。
+331	41e8c681b3	mv_story.json.MAPS[3].beats[12].scene.lines[1]	旁白	那晚，對岸有人撐著小船過來，在碼頭邊排隊。
+332	81f029dd76	mv_story.json.MAPS[3].beats[12].scene.lines[2]	阿福	第一盤，送給從對岸撐船過來的那位。他撐了一整晚。
+333	485de48bf3	mv_story.json.MAPS[3].beats[13].scene.title		紅樹林
+334	28ff3449f3	mv_story.json.MAPS[3].beats[13].scene.lines[0]	旁白	紅樹林的根從泥裡拱出來，一根根彎著，像無數隻手撐在水面上。
+335	f75f7abb53	mv_story.json.MAPS[3].beats[13].scene.lines[1]	小紙	少爺，有一隻手……動了。
+336	af412f92da	mv_story.json.MAPS[3].beats[13].scene.lines[2]	阿福	是樹根。
+337	232895ad8d	mv_story.json.MAPS[3].beats[13].scene.lines[3]	小紙	樹根不會跟我揮手。
+338	7b07bf6798	mv_story.json.MAPS[3].beats[14].scene.title		找替身
+339	d5777c2239	mv_story.json.MAPS[3].beats[14].scene.lines[0]	系統	偵測到水鬼頭目！民間傳說，水鬼要找到替身才能離開。他每晚在碼頭邊把客人拉下水。
+340	19e78daed5	mv_story.json.MAPS[3].beats[14].scene.lines[1]	小紙	少爺，今晚已經有三個客人掉進河裡，幸好他們本來就是鬼。
+341	82561dfd57	mv_story.json.MAPS[3].beats[14].scene.lines[2]	阿福	拉錯人也照拉，代表他已經不知道自己想怎樣。打。
+342	3255aae1c5	mv_story.json.MAPS[3].beats[15].scene.title		捨不得
+343	6c1f57d6c2	mv_story.json.MAPS[3].beats[15].scene.lines[0]	水鬼頭目	我等替身等了四十年。其實有幾次，真的有人掉下來。
+344	2a1ba6601d	mv_story.json.MAPS[3].beats[15].scene.lines[1]	阿福	那為什麼你還在這裡？
+345	a1167bfcd0	mv_story.json.MAPS[3].beats[15].scene.lines[2]	水鬼頭目	……我把他們托上岸了。捨不得。
+346	51943e7818	mv_story.json.MAPS[3].beats[15].scene.lines[3]	小紙	少爺，水底吹救生圈那個攤，剛好缺人。
+347	b16fc8c13e	mv_story.json.MAPS[3].beats[16].scene.title		很遠很遠
+348	bf7644159f	mv_story.json.MAPS[3].beats[16].scene.lines[0]	旁白	紅樹林最深處，那陣笑聲聽起來很遠很遠。
+349	da6945d787	mv_story.json.MAPS[3].beats[16].scene.lines[1]	小紙	少爺，釘子帶了沒？
+350	d209df2840	mv_story.json.MAPS[3].beats[16].scene.lines[2]	阿福	帶了。
+351	18cffc324c	mv_story.json.MAPS[3].beats[16].scene.lines[3]	小紙	……少爺，你今晚好安靜。
+352	e09fa05e93	mv_story.json.MAPS[3].beats[16].scene.lines[4]	阿福	我在想我媽。
+353	762721895e	mv_story.json.MAPS[3].beats[17].scene.lines[0]	DJ	午夜怪談熱線，插播一首點唱。
+354	c9012c476c	mv_story.json.MAPS[3].beats[17].scene.lines[1]	DJ	落魄村的陳先生點了一首歌，送給他媽媽。他要我念一句：「媽，我今晚準時下班。」
+355	1ec74966a6	mv_story.json.MAPS[3].beats[17].scene.lines[2]	Pontianak	（在香蕉樹下聽著收音機，跟著哼了兩句）
+356	2f4ab55744	mv_story.json.MAPS[3].beats[17].scene.lines[3]	DJ	今晚河口沒有笑聲。祝各位，準時下班。
+357	1a17b7033f	mv_story.json.MAPS[3].beats[18].scene.title		沉船灘
+358	3b3e264a8a	mv_story.json.MAPS[3].beats[18].scene.lines[0]	旁白	沉船灘上擱著一艘斷成兩截的貨船。漲潮的時候，船艙裡會傳出點名的聲音。
+359	814d91ef82	mv_story.json.MAPS[3].beats[18].scene.lines[1]	小紙	少爺，他們在點名……點完一次，又從頭點起。
+360	edc0f63d1f	mv_story.json.MAPS[3].beats[18].scene.lines[2]	阿福	整船人都在等開工。
+361	ee7964a380	mv_story.json.MAPS[3].beats[19].scene.title		白天賣魚
+362	23dcda6e06	mv_story.json.MAPS[3].beats[19].scene.lines[0]	系統	偵測到 Aswang！菲律賓傳說的怪物，白天是普通人，入夜就變樣。他白天在漁村賣魚，晚上上來搶收銀箱。
+363	986575bc3b	mv_story.json.MAPS[3].beats[19].scene.lines[1]	小紙	少爺，我們的鹹魚……是不是都跟他進貨的？
+364	9686010354	mv_story.json.MAPS[3].beats[19].scene.lines[2]	阿福	……打完再對帳。
+365	0f8d6c2c19	mv_story.json.MAPS[3].beats[20].scene.title		八折
+366	8e9e87aa59	mv_story.json.MAPS[3].beats[20].scene.lines[0]	旁白	天快亮時，Aswang 縮回一個普通魚販的樣子，坐在沙灘上數零錢。
+367	83015b6b63	mv_story.json.MAPS[3].beats[20].scene.lines[1]	Aswang	明天照舊進貨？我給你打九折，當作賠你的圍欄。
+368	7b14ee0c50	mv_story.json.MAPS[3].beats[20].scene.lines[2]	阿福	八折。
+369	778a907c3f	mv_story.json.MAPS[3].beats[20].scene.lines[3]	Aswang	……成交。晚上那個我，別告訴他。
+370	c3ad845bc4	mv_story.json.MAPS[3].beats[21].scene.title		準時到貨
+371	7bf31d0726	mv_story.json.MAPS[3].beats[21].scene.lines[0]	旁白	貨船船頭站著一個穿制服的身影，濕透的衣服上還別著公司的徽章。
+372	2fc3c5262b	mv_story.json.MAPS[3].beats[21].scene.lines[1]	水鬼王	貨要準時到！公司說風浪再大都要開船！全體回崗位！
+373	2549c6d7de	mv_story.json.MAPS[3].beats[21].scene.lines[2]	小紙	少爺，他整船的船員……都在水底站崗。
+374	19b9d54978	mv_story.json.MAPS[3].beats[21].scene.lines[3]	阿福	他不下船，他的船員也不敢下。打倒他，讓整船人下班。
+375	dcd4dc9103	mv_story.json.MAPS[3].beats[22].scene.title[0]		執笠
+376	53c1a96db6	mv_story.json.MAPS[3].beats[22].scene.title[1]		倒閉
+377	fb191a3681	mv_story.json.MAPS[3].beats[22].scene.lines[0]	水鬼王	（摘下船長帽）……公司還在嗎？
+378	86ee3b71b7	mv_story.json.MAPS[3].beats[22].scene.lines[1]	系統	親，本系統查到：那家船公司已經倒閉四十年了。
+379	8de765dec8	mv_story.json.MAPS[3].beats[22].scene.lines[2]	水鬼王	……那我們在等什麼？
+380	bece9d1a60	mv_story.json.MAPS[3].beats[22].scene.lines[3]	阿福	不用等了。叫船員上岸，吃飯。
+381	ef17b9a422	mv_story.json.MAPS[3].beats[23].scene.lines[0]	DJ	午夜怪談熱線，河口路況更新：紅樹林深處、沉船灘的四個王全部被打倒，河口蕉園正式解放。
+382	f5e3101e4e	mv_story.json.MAPS[3].beats[23].scene.lines[1]	聽眾	又是我，對岸漁村。今晚我們第一次看到對岸的燈是一盞盞亮起來，不是熄掉。
+383	a547127c0a	mv_story.json.MAPS[3].beats[23].scene.lines[2]	DJ	陳先生，聽說你又要拔營了？
+384	c6f716224d	mv_story.json.MAPS[3].beats[23].scene.lines[3]	阿福	是。不過這次不趕，吃完宵夜再走。
+385	53134f5b2f	mv_story.json.MAPS[3].FOE.head[0]		白天我在漁村賣魚，跟你一樣做生意。入了夜，就輪到我來光顧。
+386	86da8374e7	mv_story.json.MAPS[3].FOE.head[1]		你的收銀箱真漂亮。我白天看過，記住了放在哪裡。
+387	e9f54bec4d	mv_story.json.MAPS[3].FOE.head[2]		我的舌頭很長，隔著圍欄都舔得到你的蕉葉卷。
+388	13a4cd77c7	mv_story.json.MAPS[3].FOE.head[3]		不用認出我。明天早上我再在碼頭跟你打招呼。
+389	6e66b1f5c6	mv_story.json.MAPS[3].FOE.roam[0]		河口的水一半鹹一半淡……我泡了這麼久，都不知道自己是哪一半。
+390	4c790938b3	mv_story.json.MAPS[3].FOE.roam[1]		碼頭的木板會動喔。你踩下去，底下有一隻手托著你。
+391	c19a4f8f00	mv_story.json.MAPS[3].FOE.roam[2]		我從很遠的地方漂過來，漂到忘了怎麼說自己的話。
+392	7eb823532b	mv_story.json.MAPS[3].FOE.roam[3]		蕉葉卷好香……扔一條到水裡嘛，我在下面接。
+393	b511fe5e05	mv_story.json.MAPS[3].FOE.roam[4]		你聽到了嗎？香蕉樹那邊有人在笑……不是我。
+394	3b90ddca8e	mv_story.json.MAPS[3].FOE.wave[0]		河口潮水倒流，水朝著蕉園走來。
+395	8b93de97e2	mv_story.json.MAPS[3].FOE.wave[1]		對岸漁村的燈，一盞接一盞熄滅。
+396	f1c05b7fa1	mv_story.json.MAPS[3].FOE.wave[2]		紅樹林的樹根，全都朝著圍欄伸過來。
+397	a326ce14f7	mv_story.json.MAPS[3].FOE.wave[3]		碼頭盡頭的哭聲停了——停了才最可怕。
+398	8f04b493f1	mv_story.json.MAPS[4].beats[0].scene.title		路口意外登記簿
+399	c2c506e314	mv_story.json.MAPS[4].beats[0].scene.lines[0]	旁白	落魄村拔營，落在一片新組屋區中間。甘榜推平了，舊墳場變成停車場，路口的紅綠燈只會閃黃燈。
+400	5b9fa0594b	mv_story.json.MAPS[4].beats[0].scene.lines[1]	登記 #0001	地點：舊墳場停車場。事主：一名自拍時退後一步的男子。狀態：仍在補拍。
+401	8a18b13dfa	mv_story.json.MAPS[4].beats[0].scene.lines[2]	登記 #0002	地點：舊戲院。事主：一名自助餐吃到最後一盤的女士。狀態：仍在排隊拿盤子。
+402	62ae4026bf	mv_story.json.MAPS[4].beats[0].scene.lines[3]	登記 #0003	地點：拆樓竹棚、橋底回收站、舊村古井。狀態：被不知道自己死了的客人佔著。
+403	7652a8fe7f	mv_story.json.MAPS[4].beats[0].scene.lines[4]	小紙	少爺，這本冊子寫到第九千多號，沒有一個寫「已處理」。
+404	51bcdf67d8	mv_story.json.MAPS[4].beats[0].scene.lines[5]	阿福	因為他們還不知道自己死了。我剛死的時候也是這樣。
+405	40f8072f28	mv_story.json.MAPS[4].beats[0].scene.lines[6]	系統	親，本關目標：收回三個資源區，打倒停車場和舊戲院的四個王。
+406	e1e828187b	mv_story.json.MAPS[4].beats[0].scene.lines[7]	阿福	還有一樣：每個客人坐下，我都跟他說一句「辛苦了」。
+407	217ec633dc	mv_story.json.MAPS[4].beats[1].scene.title		路口開檔
+408	d4177e043a	mv_story.json.MAPS[4].beats[1].scene.lines[0]	旁白	紙紮大屋在橫死路口落地。甘榜被推平蓋了組屋，舊墳場變成停車場；路口的紅綠燈一直閃黃燈，閃了十年。
+409	1548e10935	mv_story.json.MAPS[4].beats[1].scene.lines[1]	抬棺鬼	落地！這裡的車是不停的，擺攤記得擺到人行道上。
+410	9d42beaae8	mv_story.json.MAPS[4].beats[1].scene.lines[2]	系統	親，橫死路口開攤！本區特產：舊報紙、紙紮外賣、醋，還有大量死得很突然的客人。
+411	9b73886da9	mv_story.json.MAPS[4].beats[1].scene.lines[3]	小紙	少爺，他們每個都好像還不知道自己死了。
+412	61ce169649	mv_story.json.MAPS[4].beats[1].scene.lines[4]	阿福	我剛死的時候也是這樣，還想著第二天要上班。
+413	7abaff1bb1	mv_story.json.MAPS[4].beats[1].scene.lines[5]	系統	正確心態！親，死了也要準時。
+414	7f97bb5b1b	mv_story.json.MAPS[4].beats[1].scene.lines[6]	旁白	停車場那邊，有個白布包著的東西在跳，跳到圍欄門口，又跳了回去。
+415	99f8676527	mv_story.json.MAPS[4].beats[1].scene.lines[7]	小紙	少爺，他沒手開門。
+416	84062847ee	mv_story.json.MAPS[4].beats[1].scene.lines[8]	阿福	記住他。收攤之前，我出去看看。
+417	10c49d8f6f	mv_story.json.MAPS[4].beats[2].scene.title		兩點四十七分
+418	692083afaf	mv_story.json.MAPS[4].beats[2].scene.lines[0]	旁白	停擺錶攤開攤。錶一隻隻停在不同的時間，沒有一隻在走。
+419	e77f17802c	mv_story.json.MAPS[4].beats[2].scene.lines[1]	小紙	少爺，這隻停在下午三點，這隻凌晨四點，這隻……兩點四十七分。
+420	7f061dfcce	mv_story.json.MAPS[4].beats[2].scene.lines[3]	車禍鬼	我提出一點補充：每隻錶都屬於一位客人。戴著它，就不用再想那一刻是幾點。
+421	62a06eae9d	mv_story.json.MAPS[4].beats[2].scene.lines[4]	旁白	阿福拿起那隻兩點四十七分的錶，上了兩圈發條。秒針動了一下，又停住了。
+422	2dac79e253	mv_story.json.MAPS[4].beats[2].scene.lines[5]	系統	親，你已經不用再趕時間了。
+423	94e5d50a6a	mv_story.json.MAPS[4].beats[2].scene.lines[7]	小紙	（小聲）……少爺，這是系統說過最好聽的一句話。
+424	436f42635a	mv_story.json.MAPS[4].beats[3].scene.title		舊組屋電梯
+425	6c0378767f	mv_story.json.MAPS[4].beats[3].scene.av[0]		升
+426	ab0df05b8b	mv_story.json.MAPS[4].beats[3].scene.lines[0]	前女友鬼	23:01|你們攤位幾點收？
+427	d55bf74069	mv_story.json.MAPS[4].beats[3].scene.lines[1]	阿福	23:02|天亮才收。你想要什麼？
+428	d7565716b1	mv_story.json.MAPS[4].beats[3].scene.lines[2]	前女友鬼	23:02|沒有。
+429	0f765738cd	mv_story.json.MAPS[4].beats[3].scene.lines[3]	前女友鬼	23:05|我只是想看看，有沒有人會回超過一個字。
+430	57433ffa02	mv_story.json.MAPS[4].beats[3].scene.lines[4]	阿福	23:05|有。我還在。你今晚吃飯了沒？
+431	5da61cba62	mv_story.json.MAPS[4].beats[3].scene.lines[6]	前女友鬼	23:09|七年來，第一次有人問。
+432	21775ae983	mv_story.json.MAPS[4].beats[3].scene.lines[7]	旁白	那晚，舊組屋的電梯在一樓停了很久，沒有再上樓。
+433	5b69c4f289	mv_story.json.MAPS[4].beats[4].scene.title		醋味
+434	9faf6361bf	mv_story.json.MAPS[4].beats[4].scene.lines[0]	旁白	半夜，路口的醋味越來越濃。路燈下有一顆頭飛過，下方掛著……（畫面已打碼）
+435	7711a6ad05	mv_story.json.MAPS[4].beats[4].scene.lines[1]	小紙	少爺，收工醋缸少了半缸。
+436	ed48f626d9	mv_story.json.MAPS[4].beats[4].scene.lines[2]	系統	偵測到夜班員工一名，白天還有第二份工作！親，她是本系統的模範員工……我的意思是，打倒她，目標就完成了。
+437	a5a29e0911	mv_story.json.MAPS[4].beats[4].scene.lines[3]	阿福	她打兩份工？
+438	664113cc7a	mv_story.json.MAPS[4].beats[4].scene.lines[4]	系統	正確。白天一份，晚上一份。
+439	4a7da2663f	mv_story.json.MAPS[4].beats[4].scene.lines[5]	阿福	……醋缸不用鎖。她要用，就讓她用。
+440	fb5a56d0bd	mv_story.json.MAPS[4].beats[5].scene.title		轉綠燈
+441	c4e1346e63	mv_story.json.MAPS[4].beats[5].scene.lines[0]	旁白	拔營前一天，Penanggal 第一次在白天睡覺，鼾聲大到整條街都聽得見。
+442	4d37528c66	mv_story.json.MAPS[4].beats[5].scene.lines[1]	車禍鬼	先生，關於拔營，我提出三點跟進。第一，過馬路看三次。第二，開慢一點。
+443	58ea7d6265	mv_story.json.MAPS[4].beats[5].scene.lines[2]	阿福	第三呢？
+444	9424ac28c4	mv_story.json.MAPS[4].beats[5].scene.lines[3]	車禍鬼	……沒有第三。我之前沒試過說到第三點。
+445	efa1d3ae9d	mv_story.json.MAPS[4].beats[5].scene.lines[4]	旁白	路口的紅綠燈閃了十年黃燈，今晚第一次轉成綠燈。
+446	e8a258d4df	mv_story.json.MAPS[4].beats[5].scene.lines[5]	系統	親，「路口分村」已經成立。駐守員工已經學會：紅燈停、綠燈行、黃燈……問車禍鬼。
+447	f8e0353e62	mv_story.json.MAPS[4].beats[6].scene.title		拆樓竹棚
+448	d975612717	mv_story.json.MAPS[4].beats[6].scene.lines[0]	旁白	甘榜最後一間高腳屋拆剩一副竹棚。竹棚上掛著一個風鈴，夜風一吹，叮叮噹噹。
+449	0cc9d2b689	mv_story.json.MAPS[4].beats[6].scene.lines[1]	小紙	少爺，竹棚上面掛著一隻遊魂，不肯下來。
+450	1f69ee029f	mv_story.json.MAPS[4].beats[6].scene.lines[2]	遊魂	我家在這裡！我只是出去買包菸！
+451	aefb801428	mv_story.json.MAPS[4].beats[6].scene.lines[3]	阿福	……這間屋拆了二十年了，阿伯。
+452	1fa140f4e6	mv_story.json.MAPS[4].beats[7].scene.title		風鈴
+453	226460c5be	mv_story.json.MAPS[4].beats[7].scene.lines[0]	小紙	少爺，竹棚收回來了。竹子要拆嗎？
+454	3775c0554f	mv_story.json.MAPS[4].beats[7].scene.lines[1]	阿福	拆，破篾做紙紮。不過那個風鈴留著。
+455	3e5743d05c	mv_story.json.MAPS[4].beats[7].scene.lines[2]	遊魂	（坐在竹堆上面）……聽到風鈴，就知道回到家了。
+456	5169a41773	mv_story.json.MAPS[4].beats[8].scene.title		二十年前的價錢
+457	e27bb5a9ef	mv_story.json.MAPS[4].beats[8].scene.lines[0]	小紙	破篾棚開工！竹篾一條條，好像甘榜那些舊屋樑。
+458	f2b6e54af4	mv_story.json.MAPS[4].beats[8].scene.lines[1]	遊魂	年輕人，我幫你破篾，不收錢。當交租。
+459	f74be6dcc2	mv_story.json.MAPS[4].beats[8].scene.lines[2]	阿福	收。照二十年前的價錢，一小時兩塊。
+460	f4135cfae2	mv_story.json.MAPS[4].beats[9].scene.lines[0]	旁白	天橋底下堆滿舊報紙，一疊一疊用繩紮好，頭版全部是同一天。
+461	9ba19d208d	mv_story.json.MAPS[4].beats[9].scene.lines[1]	小紙	少爺，這裡每份報紙都是他們出事的那一天。
+462	d6d95144a2	mv_story.json.MAPS[4].beats[9].scene.lines[2]	阿福	他們每天看同一份，等第二天的報紙送來。
+463	2c97322d6f	mv_story.json.MAPS[4].beats[9].scene.lines[3]	小紙	……第二天不會來的。
+464	4e599ea4d4	mv_story.json.MAPS[4].beats[10].scene.title		今天的報紙
+465	a8d4e348a6	mv_story.json.MAPS[4].beats[10].scene.lines[0]	系統	親，橋底回收站已收回。舊報紙可以打成紙漿，循環再用，很有效益！
+466	896a6769b0	mv_story.json.MAPS[4].beats[10].scene.lines[1]	阿福	打之前，先讀一份給他們聽。
+467	06731fc8a8	mv_story.json.MAPS[4].beats[10].scene.lines[2]	小紙	讀哪份？
+468	bf875e9855	mv_story.json.MAPS[4].beats[10].scene.lines[3]	阿福	今天的。從我們過勞鬼市集頭版開始讀。
+469	d099355d91	mv_story.json.MAPS[4].beats[11].scene.title		頭版
+470	e9cd5678ee	mv_story.json.MAPS[4].beats[11].scene.lines[0]	小紙	紙漿池開工！舊報紙打碎，晾乾，又是一張白紙。
+471	7834cf9e7a	mv_story.json.MAPS[4].beats[11].scene.lines[1]	旁白	第一張新紙印好了。阿福用毛筆在上面寫了今天的日期，貼在天橋柱上。
+472	9f9b020423	mv_story.json.MAPS[4].beats[11].scene.lines[2]	阿福	從今天開始，這裡的報紙會換。
+473	596cb51ec9	mv_story.json.MAPS[4].beats[12].scene.title		甘榜剩下的井
+474	ccd35630ff	mv_story.json.MAPS[4].beats[12].scene.lines[0]	旁白	組屋區的停車位之間，留著一口用石圍住的老井。發展商量地時繞過了它，誰也不敢填。
+475	2329f876f8	mv_story.json.MAPS[4].beats[12].scene.lines[1]	小紙	少爺，井邊有個阿婆，天天打水澆花，那些花早就沒了。
+476	e2bd73228b	mv_story.json.MAPS[4].beats[12].scene.lines[2]	阿福	她澆的，是甘榜。
+477	fd471efda7	mv_story.json.MAPS[4].beats[13].scene.title		一桶水
+478	6df3f84a4a	mv_story.json.MAPS[4].beats[13].scene.lines[0]	阿婆	年輕人，你們是新搬來的？
+479	0ddff1ad8c	mv_story.json.MAPS[4].beats[13].scene.lines[1]	阿福	是的，阿婆。我們在旁邊開過勞鬼市集。
+480	671769a230	mv_story.json.MAPS[4].beats[13].scene.lines[2]	阿婆	那好，以前這裡也有夜市。我打桶水給你們洗碗。
+481	8989262219	mv_story.json.MAPS[4].beats[14].scene.title		寫回名字
+482	56729f25d5	mv_story.json.MAPS[4].beats[14].scene.lines[0]	小紙	紙寮開工！竹子從拆樓竹棚送過來，水從古井打。
+483	6bf53a87b5	mv_story.json.MAPS[4].beats[14].scene.lines[1]	阿婆	第一張紙，寫回村子的名字，貼在井口。
+484	16f6211bf3	mv_story.json.MAPS[4].beats[14].scene.lines[2]	阿福	好。寫大一點，讓車子都看得到。
+485	db1296ec16	mv_story.json.MAPS[4].beats[15].scene.title		停車場
+486	96dfa51035	mv_story.json.MAPS[4].beats[15].scene.lines[0]	旁白	舊墳場鋪成了露天停車場，柏油底下還鼓著一個個土包。白線畫得很整齊，像一排排墓位。
+487	585d2ffeca	mv_story.json.MAPS[4].beats[15].scene.lines[1]	小紙	少爺，這些車位……一格一個。
+488	708616d155	mv_story.json.MAPS[4].beats[15].scene.lines[2]	阿福	以前也是一格一個。
+489	a47b4201e0	mv_story.json.MAPS[4].beats[16].scene.title		補拍
+490	8a108a4cb3	mv_story.json.MAPS[4].beats[16].scene.lines[0]	系統	偵測到自拍跌死鬼頭目！他在停車場拉著客人拍照，拍到天亮都不滿意。
+491	d87029bda3	mv_story.json.MAPS[4].beats[16].scene.lines[1]	自拍跌死鬼	再一張！往後退一點……再退一點……
+492	37e919aa0d	mv_story.json.MAPS[4].beats[16].scene.lines[2]	阿福	別再退了。打。
+493	fdca955e78	mv_story.json.MAPS[4].beats[17].scene.title[0]		不用再拍	|Y:唔使再影
+494	33405faa27	mv_story.json.MAPS[4].beats[17].scene.title[1]		不用再拍
+495	ffb9f2cfcf	mv_story.json.MAPS[4].beats[17].scene.lines[0]	自拍跌死鬼	我拍了這麼多張，沒有一張有人看。
+496	99032790e1	mv_story.json.MAPS[4].beats[17].scene.lines[1]	阿福	我看。
+497	5ed5969ccb	mv_story.json.MAPS[4].beats[17].scene.lines[2]	旁白	阿福接過那部舊手機，一張一張看完。最後一張，是一塊香蕉皮。
+498	74fddde509	mv_story.json.MAPS[4].beats[17].scene.lines[3]	阿福	這張最好。不用再拍了。
+499	4189a67f84	mv_story.json.MAPS[4].beats[18].scene.title		跳過來
+500	ae63cc38a8	mv_story.json.MAPS[4].beats[18].scene.lines[0]	旁白	停車場最尾那一格，一個用白布裹著的身影在原地跳，跳到閘口，又跳回去。
+501	cf14731293	mv_story.json.MAPS[4].beats[18].scene.lines[1]	小紙	少爺，他沒有手開閘門。
+502	d3103f5a79	mv_story.json.MAPS[4].beats[18].scene.lines[2]	阿福	我知道。走，打完再說。
+503	cbb3b06180	mv_story.json.MAPS[4].beats[19].scene.title		一格
+504	13113d9876	mv_story.json.MAPS[4].beats[19].scene.lines[0]	Pocong	（跳到阿福身邊，站好）
+505	a61446b8de	mv_story.json.MAPS[4].beats[19].scene.lines[1]	小紙	少爺，他想要一格車位。
+506	e41b69689b	mv_story.json.MAPS[4].beats[19].scene.lines[2]	阿福	不用車位。回村有床。
+507	af62690b17	mv_story.json.MAPS[4].beats[20].scene.title		散場
+508	08cfe77b16	mv_story.json.MAPS[4].beats[20].scene.lines[0]	旁白	舊戲院的招牌熄了一半，剩下兩個字還亮著：「散場」。售票窗後面，有人一直在數爆谷。
+509	6e12697b6f	mv_story.json.MAPS[4].beats[20].scene.lines[1]	小紙	少爺，午夜場還在演，沒人肯走。
+510	357921f20e	mv_story.json.MAPS[4].beats[20].scene.lines[2]	阿福	戲演完了沒？
+511	a22f2b3c8c	mv_story.json.MAPS[4].beats[20].scene.lines[3]	小紙	演完幾十年了。
+512	59d6168016	mv_story.json.MAPS[4].beats[21].scene.title		吃夠本
+513	2f4a33f307	mv_story.json.MAPS[4].beats[21].scene.lines[0]	系統	偵測到撐死鬼頭目！他守在戲院小賣部，說自助餐要「吃夠本」才走。
+514	02a81b473f	mv_story.json.MAPS[4].beats[21].scene.lines[1]	撐死鬼	還有最後一盤！你們別跟我搶！
+515	c1a5c5152c	mv_story.json.MAPS[4].beats[21].scene.lines[2]	阿福	沒人跟你搶。打。
+516	f66cba9a71	mv_story.json.MAPS[4].beats[22].scene.title		夠本
+517	6621874e49	mv_story.json.MAPS[4].beats[22].scene.lines[0]	撐死鬼	我……我還沒吃夠本。
+518	0118d36289	mv_story.json.MAPS[4].beats[22].scene.lines[1]	阿福	我們過勞鬼市集，吃多少都是一碗。一碗就夠本。
+519	0ca4b42151	mv_story.json.MAPS[4].beats[22].scene.lines[2]	撐死鬼	……那我吃慢一點。
+520	3f5be5afdf	mv_story.json.MAPS[4].beats[23].scene.title		頭飛過
+521	3579637443	mv_story.json.MAPS[4].beats[23].scene.lines[0]	旁白	戲院銀幕後面傳來一陣醋味。一顆頭從放映室的窗口飛出來，在路燈底下轉了一圈。
+522	40d6d49f78	mv_story.json.MAPS[4].beats[23].scene.lines[1]	小紙	少爺，她看到我們……飛得更快了。
+523	be16781566	mv_story.json.MAPS[4].beats[23].scene.lines[2]	阿福	她趕時間。在她上班之前，打完。
+524	4767589766	mv_story.json.MAPS[4].beats[24].scene.lines[0]	登記 #9471	地點：舊戲院。事主：一名打兩份工的女士。狀態：已坐下。
+525	ff18598281	mv_story.json.MAPS[4].beats[24].scene.lines[1]	小紙	少爺，這本冊子第一次有人寫「已坐下」。
+526	f987bee0b8	mv_story.json.MAPS[4].beats[24].scene.lines[2]	阿福	多寫一行：「今晚沒人要趕。」
+527	8db006e153	mv_story.json.MAPS[4].beats[25].scene.lines[0]	登記 #9999	地點：橫死路口全區。四個王已坐下，三個資源區已收回。
+528	4d95e1100a	mv_story.json.MAPS[4].beats[25].scene.lines[1]	登記 #9999	狀態：路口紅綠燈今晚轉了綠燈。
+529	f3b0ef72c8	mv_story.json.MAPS[4].beats[25].scene.lines[2]	小紙	少爺，下一站是地府集團總部。
+530	d0f86fa00b	mv_story.json.MAPS[4].beats[25].scene.lines[3]	阿福	先收好碗。去見老闆，不用趕。
+531	7acc9fdcda	mv_story.json.MAPS[4].FOE.head[0]		我是這個路口所有沒人認領的那一個。別問我叫什麼，我也不知道。
+532	b41fcd8a4c	mv_story.json.MAPS[4].FOE.head[1]		停車場底下以前是墳場。你們停車，停在我們頭頂上。
+533	cd4985ea80	mv_story.json.MAPS[4].FOE.head[2]		紅綠燈閃黃燈閃了十年，我們就等了十年。
+534	b1c6ae43d7	mv_story.json.MAPS[4].FOE.head[3]		你們的外賣從來沒停過車。我們也沒有。
+535	1e7d1b3bb8	mv_story.json.MAPS[4].FOE.roam[0]		我漂亮嗎？……不要回答「還好」。
+536	644a4e9a8e	mv_story.json.MAPS[4].FOE.roam[1]		我的口罩今晚不摘，因為你們還沒回答我。
+537	3ffd524017	mv_story.json.MAPS[4].FOE.roam[2]		我在這裡等公車，等了好多班末班車。
+538	dc1012922f	mv_story.json.MAPS[4].FOE.roam[3]		那部電梯又停在我這層，裡面沒有人。
+539	f8e8725f82	mv_story.json.MAPS[4].FOE.roam[4]		舊報紙頭條還是我那件事……你們拿來包外賣？
+540	69083423c4	mv_story.json.MAPS[4].FOE.wave[0]		紅綠燈三個燈一起亮，又一起熄。
+541	404fa8f607	mv_story.json.MAPS[4].FOE.wave[1]		停車場的車子警報一起響，沒有一輛被人碰過。
+542	bf4eb4b03d	mv_story.json.MAPS[4].FOE.wave[2]		組屋所有電梯同時開門，每一部裡面都沒有人。
+543	e7184e12bb	mv_story.json.MAPS[4].FOE.wave[3]		路口的舊報紙自己翻頁，翻到同一天。
+544	05582b5c85	mv_story.json.MAPS[5].beats[0].scene.title		地府集團　內部通告
+545	ee0fdfe5de	mv_story.json.MAPS[5].beats[0].scene.lines[0]	旁白	落魄村拔營，停在冥街夜市盡頭。前面是一棟一千年沒熄過燈的大廈：地府集團總部。
+546	50b39e254d	mv_story.json.MAPS[5].beats[0].scene.lines[1]	寄件人	地府集團行政部（全體員工）
+547	45fc0d7970	mv_story.json.MAPS[5].beats[0].scene.lines[2]	主旨	關於總部外圍「流動攤販」之處理
+548	c131f41e75	mv_story.json.MAPS[5].beats[0].scene.lines[3]	內文	一、正門由牛頭保安主任把守；董事會走廊由馬面秘書長把守。未經預約，一律不准上樓。
+549	50cf6f3640	mv_story.json.MAPS[5].beats[0].scene.lines[4]	內文	二、地庫碳粉房、頂樓茶園、紙紮部禾稈倉三處，任何部門不得借出。
+550	a028c9b14b	mv_story.json.MAPS[5].beats[0].scene.lines[5]	內文	三、各員工請勿光顧外圍攤販。如有需要，請填寫用餐申請表（一式三份）。
+551	bd539db232	mv_story.json.MAPS[5].beats[0].scene.lines[6]	小紙	少爺，這封郵件發給了全體員工……連我們都收到了。
+552	bf291af7c0	mv_story.json.MAPS[5].beats[0].scene.lines[7]	阿福	回覆他：「已收到。今晚開攤，不用填表。」
+553	2626a7c701	mv_story.json.MAPS[5].beats[1].scene.title		總部開檔
+554	daced6d5e2	mv_story.json.MAPS[5].beats[1].scene.lines[0]	旁白	紙紮大屋在地府集團總部門口落地。總部在冥街夜市盡頭，整棟大樓一千年沒關過燈。
+555	18ddaf328f	mv_story.json.MAPS[5].beats[1].scene.lines[1]	抬棺鬼	落地！……保安說這裡不准擺攤，要擺就要先填表。
+556	8655adc8cc	mv_story.json.MAPS[5].beats[1].scene.lines[2]	系統	親，地府集團開攤！本區特產：影印紙、茶包，還有全地府最累的客人。
+557	b7d961f332	mv_story.json.MAPS[5].beats[1].scene.lines[3]	小紙	少爺，大堂的鬼個個穿同一套西裝，走路的步速都一樣。
+558	e6c89d19c0	mv_story.json.MAPS[5].beats[1].scene.lines[4]	系統	親，這裡是本系統的總部。歡迎回家。
+559	e4920b7504	mv_story.json.MAPS[5].beats[1].scene.lines[5]	阿福	我不是來打卡的。我是來開攤的。
+560	e7543a9b7e	mv_story.json.MAPS[5].beats[1].scene.lines[6]	系統	……收到，親。
+561	c349e40a73	mv_story.json.MAPS[5].beats[2].scene.lines[0]	旁白	結霜表格室開工。第一份印出來的，是「離職申請表」，一式三份。
+562	e847520ef9	mv_story.json.MAPS[5].beats[2].scene.lines[1]	小紙	少爺，這份表有一百二十格。最後一格寫著：「請先喝孟婆湯，以確保申請人冷靜。」
+563	5e5c6c6985	mv_story.json.MAPS[5].beats[2].scene.lines[2]	無臉鬼	我填了三百年。每次填到最後，喝完湯，就忘了自己想走。
+564	e8acea88bb	mv_story.json.MAPS[5].beats[2].scene.lines[3]	阿福	給我一支筆。
+565	c3bdfa2c81	mv_story.json.MAPS[5].beats[2].scene.lines[4]	旁白	阿福在表格背面畫了一個格子，寫著：「想休息？　是／否」
+566	d601ccea88	mv_story.json.MAPS[5].beats[2].scene.lines[5]	無臉鬼	……這樣就行？
+567	d898de7d4d	mv_story.json.MAPS[5].beats[2].scene.lines[6]	阿福	在我們的攤位，這樣就行。
+568	b1fd13e853	mv_story.json.MAPS[5].beats[2].scene.lines[7]	系統	親，此表格未經集團批准——
+569	6eec47762a	mv_story.json.MAPS[5].beats[2].scene.lines[8]	阿福	我批。
+570	e8d6ad18c3	mv_story.json.MAPS[5].beats[2].scene.lines[9]	旁白	無臉鬼那張沒有五官的臉，好像動了一下。像是在笑。
+571	b4ac3443a6	mv_story.json.MAPS[5].beats[3].scene.title		員工編號
+572	10e1795df3	mv_story.json.MAPS[5].beats[3].scene.lines[0]	旁白	地下室傳上來一陣嗡嗡聲，像很多台機器一起轉，又像很多個聲音一起哼。
+573	61806066de	mv_story.json.MAPS[5].beats[3].scene.lines[1]	聻	老闆，你聽到了嗎？下面很多東西在轉，沒人知道轉了多久。
+574	0bf33f1117	mv_story.json.MAPS[5].beats[3].scene.lines[2]	小紙	少爺，聻是「鬼死了之後的鬼」。《聊齋》說，鬼怕聻，就像人怕鬼一樣。
+575	ed9a00c3cd	mv_story.json.MAPS[5].beats[3].scene.lines[3]	聻	我越來越淡。再淡下去，連聻都當不成。
+576	41f42fa6b1	mv_story.json.MAPS[5].beats[3].scene.lines[4]	阿福	你叫什麼名字？
+577	81d36c4efc	mv_story.json.MAPS[5].beats[3].scene.lines[5]	聻	……忘了。工牌上只有一個員工編號。
+578	80069e471d	mv_story.json.MAPS[5].beats[3].scene.lines[6]	阿福	那把編號告訴我。
+579	edba1d2ffe	mv_story.json.MAPS[5].beats[3].scene.lines[7]	聻	〇〇四七一九。
+580	309af66bb6	mv_story.json.MAPS[5].beats[3].scene.lines[8]	阿福	（在收銀簿最上面一行寫下）〇〇四七一九，今晚買了一碗孟婆湯，去糖少冰。有人記得。
+581	b23341d3ac	mv_story.json.MAPS[5].beats[3].scene.lines[9]	旁白	聻沒有變得實在。不過他走的時候，第一次回頭看了一眼。
+582	f922314771	mv_story.json.MAPS[5].beats[4].scene.title		一千年的湯
+583	19d602b37e	mv_story.json.MAPS[5].beats[4].scene.lines[0]	旁白	半夜，茶水間的湯鍋自己滾了起來。整棟總部，每一層都飄著同一股湯味。
+584	b66cf6c515	mv_story.json.MAPS[5].beats[4].scene.lines[1]	小紙	少爺，客人喝完湯，個個忘了自己在排隊，排完又排。
+585	5f19718b28	mv_story.json.MAPS[5].beats[4].scene.lines[2]	馬面	頂樓有令：今晚全體加班，喝湯提神。
+586	7de32739f1	mv_story.json.MAPS[5].beats[4].scene.lines[3]	系統	偵測到總部最高級別熬湯人員！親，打倒她，這張地圖的目標就完成了。
+587	07d272a891	mv_story.json.MAPS[5].beats[4].scene.lines[4]	阿福	她熬了多久？
+588	4894883aeb	mv_story.json.MAPS[5].beats[4].scene.lines[5]	馬面	一千年。一天假都沒放過。
+589	cd88e28856	mv_story.json.MAPS[5].beats[4].scene.lines[6]	阿福	……打完，我想問她一句話。
+590	a23a3335c8	mv_story.json.MAPS[5].beats[4].scene.lines[8]	阿福	問她自己有沒有喝過。
+591	88b25516d9	mv_story.json.MAPS[5].beats[5].scene.title		東主有事
+592	7354014a05	mv_story.json.MAPS[5].beats[5].scene.lines[0]	旁白	地府集團這張地圖的目標全部完成。前面已經沒有下一張地圖，紙紮大屋第一次不用再抬了。
+593	b5de1e7765	mv_story.json.MAPS[5].beats[5].scene.lines[1]	孟婆	老身的湯鍋，就放在你的嘆氣蒸籠旁邊。以後只熬糖水，不熬湯。
+594	04ad720e0e	mv_story.json.MAPS[5].beats[5].scene.lines[2]	小紙	少爺，大樓頂樓的燈……還亮著。
+595	6ba973178c	mv_story.json.MAPS[5].beats[5].scene.lines[3]	阿福	隨它亮。我們這裡，收攤。
+596	73f557fff2	mv_story.json.MAPS[5].beats[5].scene.lines[4]	旁白	阿福把「營業中」的牌子翻過來，背面是他自己寫的：「東主有事，休息一晚。」
+597	bd3538d141	mv_story.json.MAPS[5].beats[5].scene.lines[5]	系統	親，偵測到全體員工準時下班。本系統……不知道該怎麼評分。
+598	2509963cfb	mv_story.json.MAPS[5].beats[5].scene.lines[6]	阿福	不用評。
+599	4e611ebb99	mv_story.json.MAPS[5].beats[5].scene.lines[7]	旁白	那晚，整條出殯巡遊・過勞鬼市集，第一次全部熄燈。
+600	61b5779688	mv_story.json.MAPS[5].beats[6].scene.title		地庫
+601	92ac081215	mv_story.json.MAPS[5].beats[6].scene.lines[0]	旁白	地庫的燈管一閃一閃。一排排影印機日夜不停，碳粉灑了一地，每一步都留下黑腳印。
+602	7af3369d27	mv_story.json.MAPS[5].beats[6].scene.lines[1]	小紙	少爺，那些鬼在這裡影印同一份表格，印完就放進碎紙機。
+603	4a5530e709	mv_story.json.MAPS[5].beats[6].scene.lines[2]	系統	親，這是本集團核心流程：先印，後碎，再印！
+604	a34ac58a63	mv_story.json.MAPS[5].beats[6].scene.lines[3]	阿福	我生前的工作，也是這樣。
+605	4a4db0581c	mv_story.json.MAPS[5].beats[7].scene.title		關機
+606	a5e19ae4d6	mv_story.json.MAPS[5].beats[7].scene.lines[0]	小紙	少爺，碳粉房收回來了。影印機要關嗎？
+607	eca09cca6b	mv_story.json.MAPS[5].beats[7].scene.lines[1]	阿福	關。一部都不留。
+608	548f74c8d0	mv_story.json.MAPS[5].beats[7].scene.lines[2]	旁白	最後一部影印機熄了。地庫第一次安靜下來，聽得見有鬼在打呵欠。
+609	206ad3e16d	mv_story.json.MAPS[5].beats[8].scene.title		寫信
+610	2e80ca8ad3	mv_story.json.MAPS[5].beats[8].scene.lines[0]	小紙	碳粉墨房開工！碳粉加水，磨成墨。
+611	26e4df9f2e	mv_story.json.MAPS[5].beats[8].scene.lines[1]	阿福	第一硯墨，給員工寫信回家。
+612	e9be92d982	mv_story.json.MAPS[5].beats[8].scene.lines[2]	小紙	寫什麼好？
+613	ac418e198b	mv_story.json.MAPS[5].beats[8].scene.lines[3]	阿福	寫「今晚準時下班」。
+614	0462b03622	mv_story.json.MAPS[5].beats[9].scene.title		頂樓茶園
+615	7d4292f802	mv_story.json.MAPS[5].beats[9].scene.lines[0]	旁白	大廈頂樓有一片茶園，一行行矮茶樹修得整整齊齊。採下來的茶葉，全部送去茶水間煲湯。
+616	38c750855f	mv_story.json.MAPS[5].beats[9].scene.lines[1]	小紙	少爺，這裡的茶是煲孟婆湯用的。
+617	836e2beadf	mv_story.json.MAPS[5].beats[9].scene.lines[2]	阿福	喝了會忘記事情的那種？
+618	e56f40ae85	mv_story.json.MAPS[5].beats[9].scene.lines[3]	小紙	對。採茶的那些鬼，自己也喝了很多年。
+619	e75e7d898b	mv_story.json.MAPS[5].beats[10].scene.title		只是茶
+620	1f07c4d58e	mv_story.json.MAPS[5].beats[10].scene.lines[0]	系統	親，頂樓茶園已收回。請注意：茶葉屬集團資產。
+621	27ce5b9c06	mv_story.json.MAPS[5].beats[10].scene.lines[1]	阿福	從今天起，這裡的茶只沖茶，不煲湯。
+622	a49720f2a2	mv_story.json.MAPS[5].beats[10].scene.lines[2]	小紙	那喝完會記得事情？
+623	07a48b7d92	mv_story.json.MAPS[5].beats[10].scene.lines[3]	阿福	會記得那杯茶好喝。
+624	85bc5806b6	mv_story.json.MAPS[5].beats[11].scene.title		紙紮部
+625	37bb0dc05e	mv_story.json.MAPS[5].beats[11].scene.lines[0]	旁白	紙紮部的倉庫堆滿禾稈，紮紙人用的。架上掛著一排排紮到一半的紙人，個個都沒有畫臉。
+626	6e82752523	mv_story.json.MAPS[5].beats[11].scene.lines[1]	小紙	少爺……他們跟我好像。
+627	f9e06cd753	mv_story.json.MAPS[5].beats[11].scene.lines[2]	阿福	你有臉，他們還沒有。
+628	9f3dac5ed5	mv_story.json.MAPS[5].beats[12].scene.title		畫張臉
+629	070c394225	mv_story.json.MAPS[5].beats[12].scene.lines[0]	小紙	少爺，稻草倉收回來了。那些紙人怎麼辦？
+630	01bb4185da	mv_story.json.MAPS[5].beats[12].scene.lines[1]	阿福	幫他們畫張臉。笑臉。
+631	e0d6f91344	mv_story.json.MAPS[5].beats[12].scene.lines[2]	小紙	（拿起筆，手有點抖）……第一個，我來。
+632	462ebc9f60	mv_story.json.MAPS[5].beats[13].scene.title		一條繩
+633	4aea988f05	mv_story.json.MAPS[5].beats[13].scene.lines[0]	小紙	搓繩棚開工！稻草搓成繩，夠紮整條村的紙紮。
+634	340c29d65b	mv_story.json.MAPS[5].beats[13].scene.lines[1]	阿福	第一條繩，綁回過勞鬼市集的招牌。它吊了一整晚，快掉了。
+635	c4090f2ac0	mv_story.json.MAPS[5].beats[14].scene.title		正門
+636	c51a046d91	mv_story.json.MAPS[5].beats[14].scene.lines[0]	旁白	總部正門前排著一條很長的隊，隊尾看不見。地上的排隊線磨得只剩一半。
+637	5ecded86a8	mv_story.json.MAPS[5].beats[14].scene.lines[1]	小紙	少爺，他們排了多久？
+638	315031243d	mv_story.json.MAPS[5].beats[14].scene.lines[2]	阿福	問前面那個。
+639	faa69c2f1a	mv_story.json.MAPS[5].beats[14].scene.lines[3]	小紙	……前面那個說，他也不知道自己在排什麼。
+640	177683f9b3	mv_story.json.MAPS[5].beats[15].scene.title		預約
+641	69a63ac8f4	mv_story.json.MAPS[5].beats[15].scene.lines[0]	系統	偵測到牛頭保安主任！他守著正門閘機，沒預約的一律不准進。
+642	9c02efd231	mv_story.json.MAPS[5].beats[15].scene.lines[1]	牛頭	預約編號？沒有？排隊。
+643	8ce7b07e7e	mv_story.json.MAPS[5].beats[15].scene.lines[2]	阿福	我不進去。我來叫排隊的下班。
+644	10382dd27c	mv_story.json.MAPS[5].beats[16].scene.title		閘機
+645	f5cc808b52	mv_story.json.MAPS[5].beats[16].scene.lines[0]	牛頭	我守了一千年閘門。從來沒人問過我，要不要進去。
+646	1d5acfafc5	mv_story.json.MAPS[5].beats[16].scene.lines[1]	阿福	那你想嗎？
+647	c139915a12	mv_story.json.MAPS[5].beats[16].scene.lines[2]	牛頭	……不想。我想出去吃碗麵。
+648	6d1d08a877	mv_story.json.MAPS[5].beats[16].scene.lines[3]	小紙	少爺，過勞鬼市集有麵。
+649	9bd87133ea	mv_story.json.MAPS[5].beats[17].scene.title		押送
+650	3aa1337c9f	mv_story.json.MAPS[5].beats[17].scene.lines[0]	旁白	閘機後面，一白一黑兩個高大的身影站在走廊盡頭，頭上的高帽寫著字。
+651	d3be734c4e	mv_story.json.MAPS[5].beats[17].scene.lines[1]	小紙	少爺，是押你下來的那兩位。
+652	6cc8a4c623	mv_story.json.MAPS[5].beats[17].scene.lines[2]	阿福	這次輪到我找他們。
+653	1b64758c57	mv_story.json.MAPS[5].beats[18].scene.title		調職
+654	d684e3c393	mv_story.json.MAPS[5].beats[18].scene.lines[0]	小紙	少爺，他們說……要調職。
+655	7045945c47	mv_story.json.MAPS[5].beats[18].scene.lines[1]	白無常	落魄村有員工宿舍嗎？
+656	5e2d4d4bb2	mv_story.json.MAPS[5].beats[18].scene.lines[2]	阿福	有。不過要自己鋪床。
+657	d5e69ea69a	mv_story.json.MAPS[5].beats[19].scene.title		走廊
+658	5cd5d84219	mv_story.json.MAPS[5].beats[19].scene.lines[0]	旁白	董事會走廊鋪著一條很長的紅地氈，兩邊的門全部關著。只有最盡頭那一扇，門縫透出光。
+659	79d8905781	mv_story.json.MAPS[5].beats[19].scene.lines[1]	小紙	少爺，主席在裡面？
+660	4c7e82ab4b	mv_story.json.MAPS[5].beats[19].scene.lines[2]	系統	親，主席從未出席任何會議。本系統也沒見過主席。
+661	6ad42be1e1	mv_story.json.MAPS[5].beats[19].scene.lines[3]	阿福	那一千年來，是誰在做主？
+662	70e26f1e72	mv_story.json.MAPS[5].beats[20].scene.title		議程
+663	c73a42fd0e	mv_story.json.MAPS[5].beats[20].scene.lines[0]	系統	偵測到馬面秘書長！他負責排董事會議程，排了一千年，沒開過一次會。
+664	4bc1b67fdd	mv_story.json.MAPS[5].beats[20].scene.lines[1]	馬面	你不在議程上。請回。
+665	1af04827ac	mv_story.json.MAPS[5].beats[20].scene.lines[2]	阿福	那加一項：「全體下班」。
+666	f98aabfddb	mv_story.json.MAPS[5].beats[21].scene.title		散會
+667	07dbb59d76	mv_story.json.MAPS[5].beats[21].scene.lines[0]	馬面	（在議程上劃了一條線）……第一項，通過。
+668	b26f323a37	mv_story.json.MAPS[5].beats[21].scene.lines[1]	馬面	其餘議程，延後。永遠延後。
+669	688eeac706	mv_story.json.MAPS[5].beats[21].scene.lines[2]	小紙	少爺，他說完就把領帶解了。
+670	1237c0d887	mv_story.json.MAPS[5].beats[22].scene.title		盡頭
+671	0fe9be8a66	mv_story.json.MAPS[5].beats[22].scene.lines[0]	旁白	走廊盡頭那扇門開了。裡面坐著的，不是主席，是一個很熟悉的背影。
+672	93e8d11e40	mv_story.json.MAPS[5].beats[22].scene.lines[1]	小紙	少爺……你認得他？
+673	45f8046ea9	mv_story.json.MAPS[5].beats[22].scene.lines[2]	阿福	認得。我以前每天早上九點都見到他。
+674	4c049cfd1b	mv_story.json.MAPS[5].beats[23].scene.lines[0]	寄件人	落魄村（全體員工）
+675	10d43a254f	mv_story.json.MAPS[5].beats[23].scene.lines[1]	主旨	今晚準時下班
+676	d912d87a58	mv_story.json.MAPS[5].beats[23].scene.lines[2]	內文	各位：今晚不用加班，過勞鬼市集有糖水。黃總請客。
+677	5eec7259b9	mv_story.json.MAPS[5].beats[23].scene.lines[3]	小紙	少爺，黃總真的說他請客？
+678	0624590d3a	mv_story.json.MAPS[5].beats[23].scene.lines[4]	阿福	他還沒說。不過他第一次沒回郵件。
+679	edfc3d428b	mv_story.json.MAPS[5].beats[24].scene.lines[0]	寄件人	地府集團行政部（代發：落魄村）
+680	fca6b4fc7c	mv_story.json.MAPS[5].beats[24].scene.lines[1]	主旨	總部關燈通知
+681	8082fbb807	mv_story.json.MAPS[5].beats[24].scene.lines[2]	內文	今晚子時起，總部大樓全層關燈。各員工請自行下班。
+682	ca618e91f9	mv_story.json.MAPS[5].beats[24].scene.lines[3]	內文	此通告無需回覆。
+683	f3d7740947	mv_story.json.MAPS[5].beats[24].scene.lines[4]	小紙	少爺，一千年來，第一次關燈。
+684	770928a097	mv_story.json.MAPS[5].beats[24].scene.lines[5]	阿福	關就關。我們開到天亮。
+685	946023e60c	mv_story.json.MAPS[5].FOE.head[0]		我們是影印出來的臨時工。一張原稿印了三千份，原稿在哪，沒人知道。
+686	1fe30f5a2d	mv_story.json.MAPS[5].FOE.head[1]		我沒有名字，只有一個影印編號。你叫錯也沒關係，反正都一樣。
+687	88fdfb8e9a	mv_story.json.MAPS[5].FOE.head[2]		集團說我們不用休息，因為紙不會累。……但是紙會皺。
+688	032f069efd	mv_story.json.MAPS[5].FOE.head[3]		撕掉我一張，影印機會再印一張出來。你撕得完嗎？
+689	dd7d98b360	mv_story.json.MAPS[5].FOE.roam[0]		為什麼他有新西裝，我沒有？！
+690	7e32d25e10	mv_story.json.MAPS[5].FOE.roam[1]		你們排隊有冷氣，我們在外面站了一千年。
+691	1b482bf2b6	mv_story.json.MAPS[5].FOE.roam[2]		我嫉妒你們下班。好嫉妒。嫉妒到角都長長了。
+692	5cdf0fcc32	mv_story.json.MAPS[5].FOE.roam[3]		影印機卡紙，我在裡面卡了三晚。
+693	ec1d64c0e5	mv_story.json.MAPS[5].FOE.roam[4]		頂樓在開會，開了一千年都還沒散。
+694	b826ceb816	mv_story.json.MAPS[5].FOE.wave[0]		整棟大樓的打卡鐘一起響。
+695	c7a7e8d3c5	mv_story.json.MAPS[5].FOE.wave[1]		影印機自己開機，一張接一張地印出空白紙人。
+696	207e79e6e6	mv_story.json.MAPS[5].FOE.wave[2]		電梯顯示屏一直跳：B18、B18、B18。
+697	eef4b08fd3	mv_story.json.MAPS[5].FOE.wave[3]		所有辦公室的燈閃了三下，集團廣播：「全體加班。」
+698	f5277eefbc	newghost.json.GHOSTS.nw_guihuo.title		夜班唯一照明
+699	9c5852b8b9	newghost.json.GHOSTS.nw_guihuo.trait		全村最省電：夜班沒人肯開燈，他自己就是燈。	|Y:全村最慳電：夜班冇人肯開燈，佢自己就係燈。
+700	3696345c7e	newghost.json.GHOSTS.nw_guihuo.lore		民間把墳地夜間飄浮的磷火叫「鬼火」；西晉張華《博物志》：「鬥戰死亡之處，其人馬血積年化為燐。」
+701	4990adde64	newghost.json.GHOSTS.nw_guihuo.say		我照住你行，你行到邊，我燒到邊。
+702	f469bb1054	newghost.json.GHOSTS.nw_huli.title		千年道行，專拆假面
+703	b9fcf300a2	newghost.json.GHOSTS.nw_huli.trait		一眼看穿誰在裝模作樣；開會時最怕她坐前排。	|Y:一眼睇穿邊個扮嘢；開會時最怕佢坐前排。
+704	afee4592ec	newghost.json.GHOSTS.nw_huli.lore		東晉郭璞《玄中記》：「狐五十歲，能變化為婦人；百歲為美女……千歲即與天通，為天狐。」清代蒲松齡《聊齋志異》亦多狐妖故事。
+705	ade4fe0b27	newghost.json.GHOSTS.nw_huli.say		千年道行不是鬧著玩的，你那張假面具，我一眼就看穿。	|Y:千年道行唔係玩嘢，你嗰塊假面，我一眼就睇穿。
+706	521b7dbd75	newghost.json.GHOSTS.nw_bajang.title		竹筒裡的外包	|Y:竹筒入面嘅外判
+707	ce1cd37ecb	newghost.json.GHOSTS.nw_bajang.trait		住慣了竹筒，派他去哪裡都嫌地方太大。	|Y:住慣竹筒，派佢去邊都嫌地方大。
+708	a77f3314fe	newghost.json.GHOSTS.nw_bajang.lore		馬來民間使魔 Bajang：多化成貓或鼬（musang）的樣子，養在竹筒（tabong）裏，由主人差遣去害人；Skeat《Malay Magic》（1900）有記。
+709	8d0da5dda1	newghost.json.GHOSTS.nw_bajang.say		竹筒比劏房還窄，放我出來做事，我還要謝謝你。	|Y:竹筒窄過劏房，放我出嚟做嘢，我仲要多謝你。
+710	7977ed0d33	newghost.json.GHOSTS.nw_teketeke.title		得半截都跑贏你
+711	89812db9b1	newghost.json.GHOSTS.nw_teketeke.trait		用手肘爬，比你走路還快；千萬別跟她比賽跑。	|Y:用手肘爬，比你行路仲快；冇得同佢比賽跑。
+712	22a64704d6	newghost.json.GHOSTS.nw_teketeke.lore		日本都市傳說「テケテケ」：被列車撞成兩截的女子，用手肘在地上爬行，發出「テケテケ」聲（1970–80 年代流傳）。本作畫成年女子、腰下以煙霧收口。
+713	d336c42486	newghost.json.GHOSTS.nw_teketeke.say		テケテケ……你行得快，我爬得仲快。
+714	18e09df09b	newghost.json.GHOSTS.nw_baimao.title		不是老，是冷到了	|Y:唔係老，係凍親
+715	9703d004b8	newghost.json.GHOSTS.nw_baimao.trait		全身白毛，冬天不用穿衣服；夏天得排隊吹冷氣。	|Y:全身白毛，冬天唔使著衫；夏天要排隊用冷氣。
+716	60a7644984	newghost.json.GHOSTS.nw_baimao.lore		民間殭屍傳說：屍體久停不葬，生出白毛便成「白殭」，再變綠毛、黑毛，越變越兇；港產殭屍片亦常見「白毛殭屍」。
+717	8886ffcd87	newghost.json.GHOSTS.nw_baimao.say		我的毛白了不是因為老，是冷到了。有沒有暖水袋？	|Y:我把毛白咗唔係因為老，係凍親。有冇暖水袋？
+718	439951fc58	newghost.json.GHOSTS.nw_buhuagu.title		燒不化、埋不爛	|Y:燒唔化、埋唔爛
+719	3f203c83c7	newghost.json.GHOSTS.nw_buhuagu.trait		骨頭比鐵還硬；跌打師傅見到他都要退錢。	|Y:骨頭硬過鐵；跌打師傅見到佢都退錢。
+720	8845261b84	newghost.json.GHOSTS.nw_buhuagu.lore		粵港民間傳說：人死後屍骨久久不化，叫「不化骨」，相傳年深日久會成精作祟，是民間最兇的屍怪之一。
+721	2658890802	newghost.json.GHOSTS.nw_buhuagu.say		燒不化、埋不爛，我的骨頭比你老闆的嘴還硬。	|Y:燒唔化、埋唔爛，我塊骨硬過你老細把口。
+722	656ac291ab	newghost.json.GHOSTS.nw_daqiang.title		怎麼走都回到這裡	|Y:行極都係呢度
+723	f9e7ccd4f7	newghost.json.GHOSTS.nw_daqiang.trait		上班走錯路三十年，一直以為是公司搬了。	|Y:上班行錯路三十年，一直以為係公司搬咗。
+724	bfad6b22f0	newghost.json.GHOSTS.nw_daqiang.lore		民間「鬼打牆」說法：夜行時迷失方向，原地兜圈怎樣都走不出去，舊時多說是精怪作弄行人。
+725	81fae22456	newghost.json.GHOSTS.nw_daqiang.say		走吧走吧，再走十圈，你還是會回到我面前。	|Y:行啦行啦，行多十個圈，你都係返到我面前。
+726	e77da73060	newghost.json.GHOSTS.nw_ganshi.title		把隊伍走丟了的領隊	|Y:走失咗條隊嘅帶隊
+727	bcd4660153	newghost.json.GHOSTS.nw_ganshi.trait		一路搖鈴一路數人頭；數極都少一個。
+728	243c43eafa	newghost.json.GHOSTS.nw_ganshi.lore		湘西趕屍傳說：趕屍匠夜裏搖銅鈴、撒紙錢，帶客死異鄉的屍體走山路返鄉，口喊「陰人上路，陽人迴避」；本作第 3 章「走失的趕屍匠」。
+729	4d0a7580b1	newghost.json.GHOSTS.nw_ganshi.say		陰人上路，陽人迴避——講完收工，邊位跟我行？
+730	256b458de2	newghost.json.GHOSTS.nw_huapi.title		換皮比換衫快
+731	1490aa0c9d	newghost.json.GHOSTS.nw_huapi.trait		衣櫃裡一件衣服都沒有，全是皮。	|Y:衣櫃入面一件衫都冇，全部係皮。
+732	d72cef89dd	newghost.json.GHOSTS.nw_huapi.lore		清代蒲松齡《聊齋志異·畫皮》：青面獠牙的厲鬼把人皮鋪在榻上，執彩筆描畫，披上便化作美女。本作造型與老闆的《畫皮》短劇刻意區分。
+733	5498c13acf	newghost.json.GHOSTS.nw_huapi.say		今日着邊塊皮出街好呢？你呢塊幾襯我。
+734	e6f03630ac	newghost.json.GHOSTS.nw_ameonna.title		一出門就落雨
+735	cdb983daa5	newghost.json.GHOSTS.nw_ameonna.trait		村裡要晾衣服，得先問她今天出不出門。	|Y:村入面晾衫要先問佢今日出唔出門。
+736	600748b384	newghost.json.GHOSTS.nw_ameonna.lore		鳥山石燕《今昔百鬼拾遺》「雨女」：隨雨而至的女妖，所到之處必然下雨。
+737	9b054329ab	newghost.json.GHOSTS.nw_ameonna.say		我行到邊度，邊度就落雨，出門記得帶遮。
+738	1903f779c5	newghost.json.GHOSTS.nw_shejing.title		脫一層皮又一條好漢
+739	88372dd955	newghost.json.GHOSTS.nw_shejing.trait		每年脫一次皮，脫完當自己新入職。
+740	ef48e1d658	newghost.json.GHOSTS.nw_shejing.lore		民間蛇妖傳說：蛇修煉成精能化人形，最廣為人知的是明代馮夢龍《警世通言·白娘子永鎮雷峰塔》。
+741	17152e255a	newghost.json.GHOSTS.nw_shejing.say		脫一層皮又是一條好漢，你們做人就沒有這種福利。	|Y:脫一層皮又係一條好漢，你哋做人就冇呢個福利。
+742	5ee42fc6fb	newghost.json.GHOSTS.nw_tiangou.title		食月光當宵夜
+743	222ed62c3a	newghost.json.GHOSTS.nw_tiangou.trait		一看到月亮就流口水；中秋節得把他鎖起來。	|Y:一見月光就流口水；中秋節要鎖住佢。
+744	4733840743	newghost.json.GHOSTS.nw_tiangou.lore		《山海經·西山經》：「有獸焉，其狀如狸而白首，名曰天狗，其音如榴榴，可以禦凶。」民間又有「天狗食月」之說。
+745	e13ff1a3e1	newghost.json.GHOSTS.nw_tiangou.say		月亮被我咬了一口，今晚你們看不清我在哪裡。	|Y:個月光俾我咬咗一啖，今晚你哋睇唔清我喺邊。
+746	6a1048681c	newghost.json.GHOSTS.nw_tisi.title		永遠是他背黑鍋	|Y:永遠係佢孭鑊
+747	f35c383fc7	newghost.json.GHOSTS.nw_tisi.trait		全身濕透，因為公司每件壞事都要他跳下水去頂。	|Y:全身濕晒，因為公司每單衰嘢都係佢落水頂。
+748	d49089bf44	newghost.json.GHOSTS.nw_tisi.lore		俗語「替死鬼」源自民間水鬼「找替身」傳說：溺死的鬼要拉一個人落水做替身才可投胎，清代紀昀《閱微草堂筆記》亦多記溺鬼求代。
+749	07c34a9e40	newghost.json.GHOSTS.nw_tisi.say		沒問題，這個黑鍋我背，你們先走。	|Y:冇問題，個鑊我孭，你哋行先。
+750	836e4c4ddc	newghost.json.GHOSTS.nw_krahang.title		用簸箕當翼
+751	a7d07e6a83	newghost.json.GHOSTS.nw_krahang.trait		簸箕當翅膀、舂米杵當尾巴，飛得不好看，但飛得到。	|Y:簸箕當翼、舂米杵當尾，飛得唔靚但係飛得到。
+752	63588fcdca	newghost.json.GHOSTS.nw_krahang.lore		泰國民間 Phi Krahang：男鬼，以兩個簸箕作翼、舂米杵作尾，夜裏飛行，常與 Krasue 並提。
+753	ac4c12d245	newghost.json.GHOSTS.nw_krahang.say		簸箕當翅膀都飛得起來，你還有什麼藉口不做事？	|Y:簸箕當翼都飛得起，你仲有咩藉口唔做嘢？
+754	248db7a755	newghost.json.GHOSTS.nw_kapre.title		樹頂食大煙
+755	0571069bcc	newghost.json.GHOSTS.nw_kapre.trait		整天坐在樹頂抽煙斗，叫他下來得等他抽完。	|Y:成日坐喺樹頂食煙斗，叫佢落嚟要等佢食完。
+756	8efa981d88	newghost.json.GHOSTS.nw_kapre.lore		菲律賓民間 Kapre：住在大樹上、渾身黑毛的高大巨怪，愛抽大煙（本作畫成煙斗冒煙，不畫任何品牌）。
+757	7a053c33f3	newghost.json.GHOSTS.nw_kapre.say		先坐下抽口煙，打架不用這麼趕。	|Y:坐低食口煙先，打交唔使咁趕。
+758	3b078a60dc	newghost.json.GHOSTS.nw_honeonna.title		提燈夜訪的白骨	|Y:提燈夜訪嘅白骨
+759	1e3725058b	newghost.json.GHOSTS.nw_honeonna.trait		夜晚提燈巡村，順手幫大家熄冷氣。
+760	f8e6434f7c	newghost.json.GHOSTS.nw_honeonna.lore		鳥山石燕《今昔畫圖續百鬼》「骨女」，取材自怪談《牡丹燈籠》：女子死後化成白骨，每夜提牡丹燈籠來訪舊情人。
+761	19de28ae90	newghost.json.GHOSTS.nw_honeonna.say		提著這盞燈走了幾百年，照到你，算你好運。	|Y:提住盞燈行咗幾百年，照到你，算你好彩。
+762	1da4846691	newghost.json.GHOSTS.nw_mummy.title		繃帶三千年未拆線
+763	3f23f88762	newghost.json.GHOSTS.nw_mummy.trait		老戲院怪獸片出身，走路一跛一跛，是因為繃帶綁太緊。	|Y:舊戲院怪獸片出身，行路一跛一跛，係因為繃帶太緊。
+764	41d385f04c	newghost.json.GHOSTS.nw_mummy.lore		古埃及以香料、麻布處理遺體的木乃伊；本作取舊戲院怪獸片裏「紮滿繃帶、一跛一跛」的形象。
+765	c38e4c1c6f	newghost.json.GHOSTS.nw_mummy.say		包了三千年繃帶都還沒拆線，你們醫院排期真的不行。	|Y:紮咗三千年繃帶都未拆線，你哋醫院排期真係唔得。
+766	e373bfb7eb	newghost.json.GHOSTS.nw_zzphone.title		得一格電都打得通
+767	73531c6345	newghost.json.GHOSTS.nw_zzphone.trait		清明燒下來的，沒月費、沒合約，就是訊號時有時無。	|Y:清明燒落嚟，冇月費、冇合約，就係訊號時有時冇。
+768	5ba27f4076	newghost.json.GHOSTS.nw_zzphone.lore		港式紙紮祭品：清明、掃墓時燒給先人的紙紮手機（本作不寫任何品牌）；第 2 章媽媽燒下來的，就是這一部。	|Y:港式紙紮祭品：清明、拜山時燒給先人的紙紮手機（本作不寫任何品牌）；第 2 章媽媽燒落嚟的，就是這一部。
+769	091c43200f	newghost.json.GHOSTS.nw_zzphone.say		一格電都夠我打爆你部機，邊個未覆訊息？
+770	bb58fcc9fa	newghost.json.GHOSTS.nw_zzcar.title		開大燈都要守交通規則
+771	66686b9475	newghost.json.GHOSTS.nw_zzcar.trait		紙紮的，沒車牌、沒油、沒保險，下坡時最快。	|Y:紙紮嘅，冇牌、冇油、冇保險，最快係落斜。
+772	23d8b58d96	newghost.json.GHOSTS.nw_zzcar.lore		港式紙紮祭品：燒給先人代步的紙紮車（本作不畫真實車款）；第 5 章媽媽燒下來的「紙紮跑車」。	|Y:港式紙紮祭品：燒給先人代步的紙紮車（本作不畫真實車款）；第 5 章媽媽燒落嚟的「紙紮跑車」。
+773	8505a9a210	newghost.json.GHOSTS.nw_zzcar.say		紙紮的也要守交通規則，不過今晚我開遠光燈。	|Y:紙紮嘅都要守交通規則，不過今晚我開大燈。
+774	5fb8e37fd0	newghost.json.GHOSTS.nw_kuaidi.title		簽收了就不退貨	|Y:簽收咗就唔退貨
+775	a149d08bb2	newghost.json.GHOSTS.nw_kuaidi.trait		陽間燒下來的東西全經他的手；包裹燒成灰也照樣派送。	|Y:陽間燒落嚟嘅嘢全部經佢手；包裹燒到變灰都照派。
+776	a46eddf93f	newghost.json.GHOSTS.nw_kuaidi.lore		本作原創（STORY_BIBLE 支線角色）：地府集團物流部，負責把陽間家屬燒下來的紙紮、衣物送到收件鬼手上。	|Y:本作原創（STORY_BIBLE 支線角色）：地府集團物流部，負責把陽間家屬燒落嚟的紙紮、衣物送到收件鬼手上。
+777	594c0c505c	newghost.json.GHOSTS.nw_kuaidi.say		簽收了就不退貨，漏派了我自己負責。	|Y:簽收咗就唔退貨，派漏咗我自己孭。
+778	8324b85e36	newghost.json.GHOSTS.nw_zzhouse.title		三層半連天台
+779	299fc037ee	newghost.json.GHOSTS.nw_zzhouse.trait		有樓收租就不用工作，可惜產權在陽間。	|Y:有樓收租都唔使做，可惜業權喺陽間。
+780	8ff41ec9eb	newghost.json.GHOSTS.nw_zzhouse.lore		港式紙紮祭品：燒給先人的紙紮大屋（洋樓、別墅），連傭人、汽車、家電一齊燒落去。
+781	3f7dcc9d1b	newghost.json.GHOSTS.nw_zzhouse.say		三層半加天台，燒下來沒有房貸，夠威風。	|Y:三層半連天台，燒落嚟冇按揭，夠晒威。
+782	1a8cccf81e	newghost.json.GHOSTS.nw_shenpi.title		填錯一格打回頭
+783	75587d2a8b	newghost.json.GHOSTS.nw_shenpi.trait		一支筆、一個印章，批不批全看他心情。	|Y:一枝筆、一個印，批唔批全睇佢心情。
+784	bf7e6f4a17	newghost.json.GHOSTS.nw_shenpi.lore		民間地府傳說裏掌簿冊、審案的文官；本作把地府寫成公司，這個位叫「集團審批部・陰司審批官」，只寫成公務員，不寫成神。
+785	ed26896339	newghost.json.GHOSTS.nw_shenpi.say		表格填錯一格，退回去重新排隊，沒得商量。	|Y:表格填錯一格，打回頭重新排隊，冇得傾。
+786	9c12a4ed37	newghost.json.GHOSTS.nw_toutai.title		前面仲有八百萬人
+787	a09bdbf64e	newghost.json.GHOSTS.nw_toutai.trait		發號碼牌、蓋章、叫號，一做三百年沒升過職。	|Y:派籌、蓋印、叫號，一做三百年冇升職。
+788	6f6640ccb2	newghost.json.GHOSTS.nw_toutai.lore		本作原創（STORY_BIBLE 支線角色）：地府「投胎辦事處」的櫃位職員，投胎要攞籌、填表、輪候。
+789	847cef1058	newghost.json.GHOSTS.nw_toutai.say		攞籌先，前面仲有八百萬人，你慢慢等。
+790	6fbd2200be	newghost.json.GHOSTS.nw_yeleng_guard.title		未登記一律企定
+791	628344e466	newghost.json.GHOSTS.nw_yeleng_guard.trait		夜冷村閘口一守就幾十年；連 Bryan 村長都要出示證件。
+792	11f67c0a15	newghost.json.GHOSTS.nw_yeleng_guard.lore		本作原創（STORY_BIBLE 夜冷村員工①）：隔壁夜冷村的閘口保安，最要緊的就是「登記」。	|Y:本作原創（STORY_BIBLE 夜冷村員工①）：隔籬夜冷村的閘口保安，最緊要係「登記」。
+793	bcba5d96b4	newghost.json.GHOSTS.nw_yeleng_guard.say		登記了沒有？沒登記的，一律在閘口站好。	|Y:登記咗未？未登記嘅，一律喺閘口企定定。
+794	6a78bab738	newghost.json.GHOSTS.nw_yeleng_sales.title		阻你一分鐘
+795	d36e8e964e	newghost.json.GHOSTS.nw_yeleng_sales.trait		一開口就停不下來；講到對手忘了自己想做什麼。	|Y:一開口就停唔到；講到對手唔記得自己想做乜。
+796	059dfb9447	newghost.json.GHOSTS.nw_yeleng_sales.lore		本作原創（STORY_BIBLE 夜冷村員工②）：夜冷村的推銷員，專向新鬼推銷墓地、紙紮套餐。
+797	42d63fd6a5	newghost.json.GHOSTS.nw_yeleng_sales.say		先生，阻你一分鐘：呢個墓地套餐買一送一，限今晚。
+798	bb69da8735	newghost.json.GHOSTS.nw_dullahan.title		手捧頭顱的快遞員	|Y:手捧頭嘅速遞員
+799	897fd1dd0f	newghost.json.GHOSTS.nw_dullahan.trait		頭拿在手上，視野最廣；想戴圍巾得另外買。	|Y:個頭喺手，視野最闊；戴頸巾要另外買。
+800	92e4c53584	newghost.json.GHOSTS.nw_dullahan.lore		愛爾蘭民間無頭騎士 Dullahan：手捧自己的頭、以人的脊骨作鞭；Thomas Crofton Croker《Fairy Legends and Traditions of the South of Ireland》（1828）有記。
+801	e75c36556b	newghost.json.GHOSTS.nw_dullahan.say		我手上的頭剛剛叫了你的名字，你自己小心。	|Y:我手上個頭啱啱叫咗你個名，你自己小心。
+802	4c88163f4a	newghost.json.GHOSTS.niutou.title		陰間入職處・攞籌組
+803	a844513afb	newghost.json.GHOSTS.niutou.trait		在地府大堂發號碼牌八百年，還沒找到隊伍的開頭；插隊的一律頂出去。	|Y:喺地府大堂派籌八百年，未搵到個開始；打尖嘅一律頂出去。
+804	f061aefc5b	newghost.json.GHOSTS.niutou.lore		民間地府傳說的鬼卒「牛頭」，與馬面合稱「牛頭馬面」，負責押解亡魂；本作寫成地府集團大堂職員。
+805	dd02af839d	newghost.json.GHOSTS.niutou.say		鬼差上班，沒預約一律排隊，插隊的我頂他出去。	|Y:鬼差開工，冇預約一律排隊，打尖嘅我頂佢出去。
+806	4632477557	newghost.json.GHOSTS.mamian.title		陰間入職處・審核組
+807	d3f0c04ed5	newghost.json.GHOSTS.mamian.trait		審新鬼審了八百年；一聽到「打工」兩個字就馬上合上簿子。	|Y:審新鬼審咗八百年；聽到「打工」兩個字就即刻合埋本簿。
+808	0dad87dad2	newghost.json.GHOSTS.mamian.lore		民間地府傳說的鬼卒「馬面」，與牛頭合稱「牛頭馬面」，負責押解亡魂；序章就是他審核阿福入職。
+809	85b46a2c41	newghost.json.GHOSTS.mamian.say		名單上有你的名字，跑多快都沒用，我有四隻蹄。	|Y:名單上有你個名，跑得幾快都冇用，我四隻蹄。
+810	f19d240867	newghost.json.SKILLS.nw_guihuo.name		三點鬼火
+811	b812afc4d0	newghost.json.SKILLS.nw_guihuo.desc		分出三顆追蹤鬼火，攻擊三個目標，連飛行的都打得中，還能照出躲起來的。	|Y:分出三粒追蹤鬼火，打三個目標，連飛嘅都打得中，仲照出匿埋嘅。
+812	647a214e09	newghost.json.SKILLS.nw_huli.name		狐火照妖
+813	b73325f77a	newghost.json.SKILLS.nw_huli.desc		狐火一照，分身、隱身全部現形，假的還要多挨一下。	|Y:狐火一照，分身、隱身全部現形，假嘅仲要多食一下。
+814	b3adb198e8	newghost.json.SKILLS.nw_bajang.name		出筒咬
+815	5c352372eb	newghost.json.SKILLS.nw_bajang.desc		從竹筒竄出，撲向施法的那個，咬到他忘了自己要放什麼。	|Y:由竹筒竄出，撲去施法嗰個，咬到佢唔記得自己想放乜。
+816	7a761c227c	newghost.json.SKILLS.nw_teketeke.desc		爬向血最少的那個，把他扯倒在地；夠殘血就直接斬殺。	|Y:爬衝血最少嗰個，扯佢落地；佢夠殘就即斬。
+817	bba2d6dbed	newghost.json.SKILLS.nw_baimao.name		白毛掃
+818	24d06ea4f9	newghost.json.SKILLS.nw_baimao.desc		雙爪連掃身邊一圈，順手扒甩對方層殼。
+819	2639e9f326	newghost.json.SKILLS.nw_buhuagu.name		硬骨頭
+820	a7e37828d3	newghost.json.SKILLS.nw_buhuagu.desc		站定吸收所有攻擊，身邊還沒死透的、召喚出來的，全部打散。	|Y:企定定吸晒啲攻擊，身邊未死透嘅、召喚出嚟嘅，全部打散。
+821	7d78006910	newghost.json.SKILLS.nw_daqiang.desc		範圍內的敵人繞圈撞牆，腳步變慢，地上的腳印會照出躲起來的。	|Y:範圍內嘅敵人兜圈撞牆，腳步慢落嚟，地上腳印照出匿埋嘅。
+822	651ba839b3	newghost.json.SKILLS.nw_ganshi.name		搖鈴收隊
+823	22e78c281a	newghost.json.SKILLS.nw_ganshi.desc		銅鈴一響，屍變的、召喚的全部定住，殘血的直接收隊。	|Y:銅鈴一響，屍變嘅、召喚嘅全部企定，殘嘅直接收隊。
+824	154fcf49d1	newghost.json.SKILLS.nw_huapi.name		換皮
+825	5bd461fdd5	newghost.json.SKILLS.nw_huapi.desc		撕下對手的皮：他的增益和偽裝打回原形，一時開不了口。	|Y:撕低對手塊皮：佢嘅增益同偽裝打回原形，一陣間開唔到口。
+826	875b99b974	newghost.json.SKILLS.nw_ameonna.name		冷雨
+827	115900203f	newghost.json.SKILLS.nw_ameonna.desc		在敵陣下一場冷雨，淋到的走得慢、嚇氣一直流失。	|Y:喺敵陣落一場冷雨，淋到嘅行慢、嚇氣一直漏。
+828	00b9a8dc8d	newghost.json.SKILLS.nw_shejing.name		蛇尾橫掃
+829	b5f5b305eb	newghost.json.SKILLS.nw_shejing.desc		尾巴一掃前方一大片，毒滲入傷口，再吸血補自己。	|Y:條尾一掃前面一大片，毒入傷口，吸返啲血補自己。
+830	538bfbca16	newghost.json.SKILLS.nw_tiangou.name		天狗食月
+831	6073ea649c	newghost.json.SKILLS.nw_tiangou.desc		撲去咬天上飛嗰隻，一口咬落地。
+832	73b755bc50	newghost.json.SKILLS.nw_tisi.name		搵替身
+833	2269596a1d	newghost.json.SKILLS.nw_tisi.desc		伸手從後排拉一個下來，夠殘血的馬上拉去當替身。	|Y:伸手由後排扯一個落嚟，夠殘嘅即刻拉佢做替身。
+834	fbea47b8f5	newghost.json.SKILLS.nw_krahang.name		簸箕翼
+835	914f19c928	newghost.json.SKILLS.nw_krahang.desc		升空撞向一群飛行敵人，撞中的全部摔到地上。	|Y:升空撞向一群飛行敵人，撞中嘅全部跌落地。
+836	a0920bbf5f	newghost.json.SKILLS.nw_kapre.name		大煙圈
+837	d69bbb808f	newghost.json.SKILLS.nw_kapre.desc		噴出一個大煙圈罩住隊友，圈裡的不怕迷魂；圈外的敵人吸煙吸到咳嗽。	|Y:噴一個大煙圈罩住隊友，入面嘅唔怕迷魂；外面嘅敵人食煙食到咳。
+838	5a4e099819	newghost.json.SKILLS.nw_honeonna.name		牡丹燈籠
+839	0bd27d3066	newghost.json.SKILLS.nw_honeonna.desc		燈籠一舉，照住後排一個來打，他之後多受兩成傷害。	|Y:燈籠一舉，照住後排一隻打，佢之後食多兩成傷害。
+840	2c5d675b72	newghost.json.SKILLS.nw_mummy.name		繃帶纏
+841	3a0cf1a72d	newghost.json.SKILLS.nw_mummy.desc		甩出繃帶綁住身邊一圈，綁到動彈不得，殘血的順手打包帶走。	|Y:甩出繃帶紮住身邊一圈，紮到郁唔到，殘嘅順手打包收走。
+842	6dcaf22007	newghost.json.SKILLS.nw_zzphone.name		奪命 call
+843	e1a9c9c6d3	newghost.json.SKILLS.nw_zzphone.desc		接連打好幾通電話過去，接到的整個呆住，放不出技能。	|Y:一連打幾個電話過去，接到嘅成個呆咗，技能放唔出。
+844	6cbe0c4082	newghost.json.SKILLS.nw_zzcar.name		大燈衝
+845	80818de2ab	newghost.json.SKILLS.nw_zzcar.desc		開遠光燈直線衝過敵陣，撞兩下，躲起來的全被照出來。	|Y:開大燈直線衝過敵陣，撞兩下、照晒匿埋嘅。
+846	28dc019c42	newghost.json.SKILLS.nw_kuaidi.name		準時派件
+847	f6c020fc83	newghost.json.SKILLS.nw_kuaidi.desc		隔空丟一個包裹到後排，對手夠殘血就一擊送他上路。	|Y:隔空掟件包裹去後排，對手夠殘就一擊送佢上路。
+848	2c0c236230	newghost.json.SKILLS.nw_zzhouse.name		加建
+849	579d638442	newghost.json.SKILLS.nw_zzhouse.desc		就地加建一層：身邊敵人俾磚頭掟三下兼拆殼，隊友有瓦遮頭。
+850	f029b9f650	newghost.json.SKILLS.nw_shenpi.name		不批	|Y:唔批
+851	810fcf5b11	newghost.json.SKILLS.nw_shenpi.desc		大印一蓋：召喚出來的、屍變復活的，一律「不批」；躲起來的馬上現形。	|Y:大印一蓋：召喚出嚟嘅、屍變返生嘅，一律「唔批」；匿埋嘅即刻現形。
+852	ff0444a804	newghost.json.SKILLS.nw_toutai.name		攞籌
+853	17ad7f42c7	newghost.json.SKILLS.nw_toutai.desc		發號叫號：隊友回血；對面的嚇氣被他叫號叫到耐性全無。	|Y:派籌叫號：隊友回血；對面嚇氣俾佢叫到冇晒耐性。
+854	a265fd1729	newghost.json.SKILLS.nw_yeleng_guard.name		截停
+855	9ff2e69b65	newghost.json.SKILLS.nw_yeleng_guard.desc		吹哨攔截：身邊敵人全都要跟他登記，衝過來的馬上腳軟。	|Y:吹雞截停：身邊敵人全部要佢登記，衝埋嚟嘅即刻腳軟。
+856	e39413dbe2	newghost.json.SKILLS.nw_yeleng_sales.desc		纏住最兇的那個推銷，他三秒內什麼技能都放不出來。	|Y:纏住最惡嗰個推銷，佢三秒內乜技能都放唔出。
+857	7027b7e295	newghost.json.SKILLS.nw_dullahan.name		點名
+858	50f876fccc	newghost.json.SKILLS.nw_dullahan.desc		喊出最強那個的名字，脊骨鞭連抽兩下，破甲兼斬殺。	|Y:叫出最強嗰個嘅名，脊骨鞭連抽兩下，破甲兼斬殺。
+859	adf91f71fe	newghost.json.SKILLS.bm_taotie.name		吞天
+860	abb6064e99	newghost.json.SKILLS.bm_jembalang.name		地底伸手
+861	5e654e223f	newghost.json.SKILLS.bm_hou.name		屍吼
+862	e982fe9339	newghost.json.SKILLS.bm_langsuir.name		夜梟撲
+863	e26667bbad	newghost.json.SKILLS.bm_krasue.name		夜光掃
+864	3641c557c6	newghost.json.SKILLS.bm_pang.name		甩鍋
+865	612a5a1920	newghost.json.SKILLS.bm_shuten.name		醉拳亂打
+866	d3aba4455c	newghost.json.ABIL.nw_guihuo.say		我幫你照著路，你走到哪裡，我燒到哪裡。
+867	0822189cda	newghost.json.ABIL.nw_huli.say		千年道行不是鬧著玩的，你那張假面具，我一眼就看穿。
+868	06f99b9d58	newghost.json.ABIL.nw_bajang.say		竹筒比劏房還窄，放我出來做事，我還要謝謝你。
+869	0dad3755ee	newghost.json.ABIL.nw_teketeke.say		テケテケ……你走得快，我爬得更快。
+870	37daef4c13	newghost.json.ABIL.nw_baimao.say		我的毛白了不是因為老，是冷到了。有沒有暖水袋？
+871	dbb592ba1d	newghost.json.ABIL.nw_buhuagu.say		燒不化、埋不爛，我的骨頭比你老闆的嘴還硬。
+872	49418a256a	newghost.json.ABIL.nw_daqiang.say		走吧走吧，再走十圈，你還是會回到我面前。
+873	96112ecbf8	newghost.json.ABIL.nw_ganshi.say		陰人上路，陽人迴避——說完收工，哪位跟我走？
+874	511546cf2c	newghost.json.ABIL.nw_huapi.say		今天穿哪張皮出門好呢？你這張挺適合我。
+875	97966a7414	newghost.json.ABIL.nw_ameonna.say		我走到哪裡，哪裡就下雨，出門記得帶傘。
+876	00ebf6a0e8	newghost.json.ABIL.nw_shejing.say		脫一層皮又是一條好漢，你們做人就沒有這種福利。
+877	99a7698e11	newghost.json.ABIL.nw_tiangou.say		月亮被我咬了一口，今晚你們看不清我在哪裡。
+878	065a763722	newghost.json.ABIL.nw_tisi.say		沒問題，這個黑鍋我背，你們先走。
+879	f07186c252	newghost.json.ABIL.nw_krahang.say		簸箕當翅膀都飛得起來，你還有什麼藉口不做事？
+880	7df0ac71ae	newghost.json.ABIL.nw_kapre.say		先坐下抽口煙，打架不用這麼趕。
+881	3fa5b72b03	newghost.json.ABIL.nw_honeonna.say		提著這盞燈走了幾百年，照到你，算你好運。
+882	89dd69e52c	newghost.json.ABIL.nw_mummy.say		包了三千年繃帶都還沒拆線，你們醫院排期真的不行。
+883	eb902bf9f5	newghost.json.ABIL.nw_zzphone.say		一格電就夠我打爆你的手機，誰還沒回訊息？
+884	0af2b96ecb	newghost.json.ABIL.nw_zzcar.say		紙紮的也要守交通規則，不過今晚我開遠光燈。
+885	56defea6d0	newghost.json.ABIL.nw_kuaidi.act.tg.sel		mech:召喚
+886	9404e9f7ae	newghost.json.ABIL.nw_kuaidi.say		簽收了就不退貨，漏派了我自己負責。
+887	d03b647e9c	newghost.json.ABIL.nw_zzhouse.say		三層半加天台，燒下來沒有房貸，夠威風。
+888	0ec6e52563	newghost.json.ABIL.nw_shenpi.say		表格填錯一格，退回去重新排隊，沒得商量。
+889	2eac5b9c12	newghost.json.ABIL.nw_toutai.say		先拿號碼牌，前面還有八百萬人，你慢慢等。
+890	5323bcd30c	newghost.json.ABIL.nw_yeleng_guard.say		登記了沒有？沒登記的，一律在閘口站好。
+891	5a1bf115cc	newghost.json.ABIL.nw_yeleng_sales.say		先生，耽誤你一分鐘：這個墓地套餐買一送一，限今晚。
+892	7f16a87c2d	newghost.json.ABIL.nw_dullahan.say		我手上的頭剛剛叫了你的名字，你自己小心。
+893	036c94454a	newghost.json.ABIL.bm_taotie.say		你們村的包子，我一口就吃光；連蒸籠都不留給你。
+894	dab2d5716b	newghost.json.ABIL.bm_jembalang.say		你在我頭頂上蓋房子，有沒有問過我？
+895	f20943efbe	newghost.json.ABIL.bm_hou.say		老殭只是七品，我是一品；見到我，要跪著跳。
+896	da6b756fd0	newghost.json.ABIL.bm_langsuir.say		香蕉樹下那個是我晚輩；她學東西，都是從我這裡學。
+897	0c125114a7	newghost.json.ABIL.bm_krasue.say		你們那個 Penanggal 要泡醋？我不用，我自己會發光。
+898	b952262715	newghost.json.ABIL.bm_pang.say		我們是一個大家庭；所以今晚，你們全家一起加班。
+899	d6fc98040f	newghost.json.ABIL.bm_shuten.say		你們村最出名的是包子？我只喝酒，不吃包子。
+900	e550f48b3e	newghost.json.FOD.zd_bone.desc		亂葬崗的散骨，打散後會再拼出幾個小的。	|Y:亂葬崗嘅散骨頭，打散咗會再砌返幾隻細嘅。
+901	0afe67068d	newghost.json.FOD.zd_zhima.desc		燒下來沒人騎的紙馬，一開打就衝向後排。	|Y:燒落嚟冇人騎嘅紙馬，一開打就衝去後排。
+902	80ffc24691	newghost.json.FOD.zd_shanjing.desc		山林細精怪，獨腳跳來跳去；最怕爆竹聲。
+903	83832c33df	newghost.json.FOD.zd_shuihou.desc		河邊的水怪，從水底撲出來把人拖下水。	|Y:河邊嘅水怪，由水底撲出嚟扯人落水。
+904	609cefbb59	newghost.json.FOD.zd_hongyi.desc		一身紅衣的厲鬼，站在她附近連嚇氣都提不起來。	|Y:一身紅衫嘅厲鬼，企近佢連嚇氣都提唔起。
+905	5a9dd20103	newghost.json.FOD.zd_paotui.desc		幫老闆跑腿的小鬼，一叫就會再叫幾個同事來。	|Y:幫老細跑腿嘅細鬼，一叫就再叫多幾個同事嚟。
+906	fe558bf4a0	newghost.json.FOD.zd_yinchai.desc		地府集團前線差人，制服厚過盔甲。
+907	fc38c10347	newghost.json.FOD.zd_hengsi.desc		剛死、還搞不清楚狀況的新鬼；還不懂得怕，頭幾秒嚇他沒用。	|Y:啱啱死、未搞清楚狀況嘅新鬼；未識驚，嚇佢頭幾秒冇用。
+908	41d4c05a0a	newghost.json.LINK[0].lore		民間黑白無常一對勾魂
+909	28dfdefc8e	newghost.json.LINK[0].desc		黑白無常同時在場：全場嚇彈起後重重摔下；被摔的不能再起身。	|Y:黑白無常同時在場：全場嚇彈起後重重摔下；被摔嘅唔可以再起身。
+910	f3829fcc20	newghost.json.LINK[1].lore		中國殭屍與馬來 Pocong 都只識跳
+911	6386927713	newghost.json.LINK[1].desc		老殭與 Pocong 同時在場：一齊跳，全場腳軟。
+912	6c252eae66	newghost.json.LINK[2].name		奈何橋
+913	2f9ccefbde	newghost.json.LINK[2].lore		地府傳說：無常押魂過奈何橋，孟婆奉湯
+914	2108686840	newghost.json.LINK[2].desc		孟婆＋任一無常：孟婆治療 +30%；每押走一隻敵人，全隊回 3% 血。
+915	0eefb34b1d	newghost.json.LINK[3].name		牛頭馬面
+916	4bb99ef310	newghost.json.LINK[3].lore		民間地府鬼卒「牛頭馬面」一對押解亡魂
+917	6066611cf8	newghost.json.LINK[3].desc		牛頭頂、馬面踏：前排一行敵人嚇彈起再腳軟。
+918	615ca2633a	newghost.json.LINK[4].name		排隊審批
+919	ebe97c0a07	newghost.json.LINK[4].lore		地府流程：審批完先到投胎輪候（STORY_BIBLE 地府公司化）
+920	fe8f313454	newghost.json.LINK[4].desc		審批官＋輪候職員同場：敵人召喚出來的要排隊，召喚間隔 +50%；我方回血 +15%。	|Y:審批官＋輪候職員同場：敵人召喚出嚟嘅要排隊，召喚間隔 +50%；我方回血 +15%。
+921	9f7755f73f	newghost.json.LINK[5].name		湘西趕屍
+922	9fa97f8a74	newghost.json.LINK[5].lore		湘西趕屍：趕屍匠搖鈴，殭屍跟住跳
+923	75d6453070	newghost.json.LINK[5].desc		趕屍匠搖鈴、老殭跟著跳：直線連跳三下，路上全部嚇彈起，被跳過的屍變不再起身。	|Y:趕屍匠搖鈴、老殭跟住跳：直線連跳三下，路上全部嚇彈起，跳過嘅屍變唔再起身。
+924	4902581491	newghost.json.LINK[6].name		殭屍分級
+925	80b6dabc1e	newghost.json.LINK[6].lore		民間殭屍分級：白毛殭屍→旱魃，老殭是七品官殭	|Y:民間殭屍分級：白毛殭屍→旱魃，老殭係七品官殭
+926	718c9b4ee2	newghost.json.LINK[6].desc		任 2 隻殭屍同場：霸體加身（腳軟、嚇退無效），受傷 −10%。
+927	b10ba70f64	newghost.json.LINK[7].name		被遺棄的使魔
+928	645f457331	newghost.json.LINK[7].lore		馬來民間被主人供養、派遣、轉讓的使魔（Skeat《Malay Magic》1900）
+929	b3fd6aca21	newghost.json.LINK[7].desc		任 2 隻使魔：召喚物、分身時間 +50%；任 3 隻：有隊友倒下時，使魔攻擊 +20%（主人沒了）。	|Y:任 2 隻使魔：召喚物、分身時間 +50%；任 3 隻：有隊友倒下，使魔攻擊 +20%（主人冇咗）。
+930	07b2017fbe	newghost.json.LINK[8].name		飛頭會
+931	2157295e18	newghost.json.LINK[8].lore		馬來 Penanggal 夜間飛頭；日本轆轤首亦有頭離身飛出的「拔首」
+932	f339a0a230	newghost.json.LINK[8].desc		兩隻同場：攻擊 +20%，被打落地時間減半。
+933	54328283ab	newghost.json.LINK[9].name		小泉八雲怪談
+934	d40da1bddb	newghost.json.LINK[9].lore		小泉八雲《怪談》（1904）收錄〈雪女〉〈貉〉（無臉鬼）〈轆轤首〉
+935	9e3ff268a5	newghost.json.LINK[9].desc		任 2 隻同場：嚇氣增長 +15%；失神時間 +1 秒。
+936	1801852229	newghost.json.LINK[10].name		濕手插插蘇
+937	148044a39b	newghost.json.LINK[10].lore		電死鬼死因（濕手插插蘇）×河童潑水
+938	785536db67	newghost.json.LINK[10].desc		河童潑濕、電死鬼放電：全場連鎖電擊，濕了的傷害 ×2。	|Y:河童潑濕、電死鬼放電：全場連鎖電擊，濕咗嘅傷害 ×2。
+939	3787cb5624	newghost.json.LINK[11].name		新鬼舊鬼
+940	3b7581f784	newghost.json.LINK[11].lore		六朝志怪兩個「新死鬼被呃」故事：《幽明錄·新死鬼》、《搜神記·宋定伯捉鬼》
+941	9e1742052a	newghost.json.LINK[11].desc		兩隻同場：免疫迷魂；開戰嚇氣 +20。
+942	ee5a6f5fd9	newghost.json.LINK[12].name		聊齋
+943	f62fcae8de	newghost.json.LINK[12].lore		蒲松齡《聊齋志異》：〈畫皮〉、〈章阿端〉（聻）、多篇狐妖故事
+944	97880b9ecd	newghost.json.LINK[12].desc		任 2 隻同場：對「隱」「分身」「屍變」敵人傷害 +25%。
+945	0573071556	newghost.json.LINK[13].name		白骨堆
+946	b58fb1fb72	newghost.json.LINK[13].lore		白骨精與餓者髑髏都由白骨化成
+947	c0fa6f82fb	newghost.json.LINK[13].desc		兩隻同場：每有一隻敵人倒下，兩隻最大血 +3%（最多 5 層）。
+948	d319a8458d	newghost.json.LINK[14].name		無頭會
+949	0d8dd4af6c	newghost.json.LINK[14].lore		中國無頭鬼、愛爾蘭無頭騎士都手捧自己的頭
+950	7262932e9c	newghost.json.LINK[14].desc		兩個頭一起滾出去：直線打穿，打中的自動被 Dullahan 點名（易傷 25%）。	|Y:兩個頭一齊滾出去：直線打穿，打中嘅自動被 Dullahan 點名（易傷 25%）。
+951	19cd8b1f56	newghost.json.LINK[15].name		報喪
+952	8e385c6567	newghost.json.LINK[15].lore		愛爾蘭兩大報死預兆：Banshee 的哭聲與 Dullahan 的點名
+953	0d40d7cc77	newghost.json.LINK[15].desc		兩隻同場：斬殺線 +15%（血少過 55% 就算數）。
+954	d13eb18380	newghost.json.LINK[16].name		冥婚
+955	518df1a4a6	newghost.json.LINK[16].lore		冥婚習俗要燒紙紮大屋做新房
+956	d6c73cc72b	newghost.json.LINK[16].desc		鬼新娘拋繡球、紙紮大屋開門：一圈敵人過門做我方 3 秒（王無效）。
+957	2001b3e7c5	newghost.json.LINK[17].name		媽媽燒下來的	|Y:媽媽燒落嚟
+958	3ba9bd54d1	newghost.json.LINK[17].lore		港式紙紮祭品；本作中媽媽燒下來的傭人、手機、跑車	|Y:港式紙紮祭品；本作媽媽燒落嚟嘅傭人、手機、跑車
+959	7a7fbd4706	newghost.json.LINK[17].desc		任 2 件紙紮同場：「怕燈（火）」弱點減半；開戰全隊護盾 8%。
+960	0a1ef41117	newghost.json.LINK[18].name		菲律賓山林
+961	149057e346	newghost.json.LINK[18].lore		菲律賓山林精怪：Tikbalang 令旅人迷路，Kapre 住大樹
+962	0f837a3bda	newghost.json.LINK[18].desc		兩隻同場：全隊閃避 +12%；我方迷路、腳軟效果 +1 秒。
+963	fd1ab919ec	newghost.json.LINK[19].name		兜圈迷路
+964	69a1b8e51b	newghost.json.LINK[19].lore		民間鬼打牆、菲律賓 Tikbalang 都令夜行人原地兜圈
+965	1b2857c8ce	newghost.json.LINK[19].desc		兩隻一起惡作劇：全場敵人繞圈 2.5 秒（亂走不出手）。	|Y:兩隻一齊整蠱：全場敵人兜圈 2.5 秒（亂行唔出手）。
+966	54c867aced	newghost.json.LINK[20].name		昭和都市傳說
+967	a81bc67501	newghost.json.LINK[20].lore		日本昭和年代兩大都市傳說：口裂け女（1979）與テケテケ
+968	4f9d0ee705	newghost.json.LINK[20].desc		兩隻同場：移速 +20%；開戰頭 5 秒，敵人嚇氣不會漲。	|Y:兩隻同場：移速 +20%；開戰頭 5 秒，敵人嚇氣唔會漲。
+969	458dd84823	newghost.json.LINK[21].lore		民間溺鬼、縊鬼都要「找替身」才得投胎（紀昀《閱微草堂筆記》多記）
+970	faf5f13a59	newghost.json.LINK[21].desc		兩隻一齊搵替身：扯最後排兩隻落前面，吊起 2 秒。
+971	aa1686ceb2	newghost.json.LINK[22].name		雪國
+972	7cb5800971	newghost.json.LINK[22].lore		凍死鬼死因：穿拖鞋去日本看雪，遇上了雪女	|Y:凍死鬼死因：去日本睇雪著拖鞋，遇着雪女
+973	ce90630ad9	newghost.json.LINK[22].desc		雪女呵氣、凍死鬼打噴嚏：全場凍住 1.5 秒，凍住的停止回血。	|Y:雪女呵氣、凍死鬼打乞嗤：全場凍住 1.5 秒，凍住嘅停止回血。
+974	71266a87ce	newghost.json.LINK[23].name		牡丹燈夜行
+975	117d5691c8	newghost.json.LINK[23].lore		《牡丹燈籠》提燈骨女與墳地燐火：夜行都靠一點鬼光
+976	dc6cba728c	newghost.json.LINK[23].desc		兩隻同場：每 6 秒照亮身邊 180 範圍（隱身現形）；兩隻攻擊 +10%。
+977	a28042f060	newghost.json.LINK[24].name		落雨收遮
+978	9656108997	newghost.json.LINK[24].lore		鳥山石燕畫中的雨女，與付喪神「唐傘お化け」（舊雨遮成精）
+979	3a937ce152	newghost.json.LINK[24].desc		雨女下雨、唐傘妖跳出來：一圈敵人淋濕變慢，嚇氣流失 30。	|Y:雨女落雨、唐傘妖跳出嚟：一圈敵人淋濕行慢，嚇氣漏走 30。
+980	0c3f3baeab	newghost2.json.GHOSTS.nw_bifang.title		單腳站的消防隱患	|Y:一隻腳嘅消防隱患
+981	2d59704df0	newghost2.json.GHOSTS.nw_bifang.trait		企一隻腳都企得穩；飛到邊度，邊度就要搵消防。
+982	bff8e2dd8d	newghost2.json.GHOSTS.nw_bifang.lore		《山海經·西山經》：章莪之山「有鳥焉，其狀如鶴，一足，赤文青質而白喙，名曰畢方，其鳴自叫也，見則其邑有譌火」。
+983	cacdb88f97	newghost2.json.GHOSTS.nw_bifang.say		我單腳站都站得穩，你們的陣型就不一定了。	|Y:我企一隻腳都企得穩，你啲陣型就未必。
+984	e09570b1a0	newghost2.json.GHOSTS.nw_qiongqi.title		專咬講道理嗰個
+985	a4ef8dad11	newghost2.json.GHOSTS.nw_qiongqi.trait		誰在講道理，他就撲誰；吵架時千萬別當最有理的那個。	|Y:邊個喺度講道理，佢就撲邊個；吵交嗰陣千祈唔好做最啱嗰個。
+986	466bf38b1e	newghost2.json.GHOSTS.nw_qiongqi.lore		《山海經·西山經》邽山「有獸焉，其狀如牛，蝟毛，名曰窮奇」；舊題東方朔《神異經·西北荒經》：窮奇「似虎，有翼能飛……聞人鬥，輒食直者；聞人忠信，輒食其鼻」。
+987	3af0c8c439	newghost2.json.GHOSTS.nw_qiongqi.say		誰說自己對？站出來，我先咬他。	|Y:邊個話自己啱？企出嚟，我先咬佢。
+988	85f6c0f42d	newghost2.json.GHOSTS.nw_nian.title		一年只返一日工
+989	3af96e84b5	newghost2.json.GHOSTS.nw_nian.trait		一整年睡在海底，除夕才起床上班；最怕人家放鞭炮、貼紅紙。	|Y:成年瞓喺海底，除夕先起身返工；最怕人哋燒炮仗、貼紅紙。
+990	3cc0cd0229	newghost2.json.GHOSTS.nw_nian.lore		民間過年傳說：「年」是頭生獨角的猛獸，每到除夕出來害人畜，怕紅色、火光和爆竹聲，於是有貼揮春、燒爆竹「過年」的習俗。此說屬近代流行版本，古籍未見，本作如實註明。
+991	e638292e0e	newghost2.json.GHOSTS.nw_nian.say		一年只上一天班，今天就是那天，快點搞定他們。	|Y:一年返一日工，今日就係嗰日，快啲搞掂佢。
+992	3ff033ca6b	newghost2.json.GHOSTS.nw_shen.title		吐一啖氣就有樓
+993	5a70d4c87b	newghost2.json.GHOSTS.nw_shen.trait		吐一口氣就變出一整排樓，可惜沒一間拿得到入伙准證。	|Y:吐一啖氣就變出成排樓，可惜冇一間攞得到入伙紙。
+994	6709240000	newghost2.json.GHOSTS.nw_shen.lore		《史記·天官書》：「海旁蜄氣象樓臺，廣野氣成宮闕然。」古人以為海上幻景是大蜃（大蛤）吐氣而成，故稱「海市蜃樓」。
+995	ba034b18df	newghost2.json.GHOSTS.nw_shen.say		我吐口氣你就有樓住，不過不包產權。	|Y:我吐啖氣你就有樓住，不過唔包業權。
+996	c5554e4474	newghost2.json.GHOSTS.nw_wangliang.title		墳場清潔部
+997	2fa81cc42b	newghost2.json.GHOSTS.nw_wangliang.trait		專門收拾戰場殘局，收拾完還順便吃掉；清潔費從來不收。	|Y:專執戰場手尾，執完仲要食埋；清潔費從來唔收。
+998	aa4a0eccda	newghost2.json.GHOSTS.nw_wangliang.lore		《國語·魯語下》：「木石之怪曰夔、蝄蜽。」《周禮·夏官·方相氏》記方相氏入墓壙「毆方良」，鄭玄注「方良，罔兩也」，故民間說魍魎專在墳墓間作怪；後世與魑魅並稱「魑魅魍魎」。
+999	bd12189134	newghost2.json.GHOSTS.nw_wangliang.say		打完我來收拾殘局，地上那些我全包了。	|Y:打完我嚟執手尾，地下嗰啲我包晒。
+1000	d42730337e	newghost2.json.GHOSTS.nw_niexiaoqian.title		骨灰想返鄉
+1001	630ee7c507	newghost2.json.GHOSTS.nw_niexiaoqian.trait		被人逼著做事做了很多年，最大心願是有人幫她撿骨送回家鄉。	|Y:被人逼住做嘢做咗好多年，最大心願係有人幫手執骨返鄉。
+1002	e02d9e75a5	newghost2.json.GHOSTS.nw_niexiaoqian.lore		清代蒲松齡《聊齋志異·聶小倩》：女鬼聶小倩被妖物脅迫害人，得書生寧采臣相助，把她的骸骨遷葬，終得脫身。
+1003	ebcf0d4422	newghost2.json.GHOSTS.nw_niexiaoqian.say		幫我把骨頭送回家鄉，我就幫你把人找回來。	|Y:幫我搵返啲骨頭歸鄉，我就幫你搵返啲人返嚟。
+1004	79354d933f	newghost2.json.GHOSTS.nw_zhizhama.title		不用油錢的坐騎	|Y:冇油費嘅坐騎
+1005	a4b03e0136	newghost2.json.GHOSTS.nw_zhizhama.trait		燒下來那天就是新車，不用牌照費也不用加油，最怕下雨。	|Y:燒落嚟嗰日就係新車，唔使牌費唔使入油，最怕落雨。
+1006	4c692de2c8	newghost2.json.GHOSTS.nw_zhizhama.lore		民間喪葬「燒紙紮」習俗：以竹篾紮骨、糊上彩紙做成車馬，焚化給先人在陰間代步；粵港一帶至今仍有紙紮舖製作。
+1007	bedbd05a31	newghost2.json.GHOSTS.nw_zhizhama.say		燒下來就是新車，不用牌照費，不用加油。	|Y:燒得落嚟就係新車，唔使牌費，唔使入油。
+1008	e3e468a606	newghost2.json.GHOSTS.nw_luotoumin.title		個頭夜晚自己去散步
+1009	6ca70bb4d4	newghost2.json.GHOSTS.nw_luotoumin.trait		晚上頭自己出去逛街，早上才回來；最怕有人好心幫他把被子蓋過脖子。	|Y:夜晚個頭自己出去行街，朝早先返嚟；最怕有人好心幫佢冚被冚過頸。
+1010	4435a779d0	newghost2.json.GHOSTS.nw_luotoumin.lore		東晉干寶《搜神記》卷十二：吳將朱桓有一婢，每夜睡後頭便飛去，以耳為翼，天將亮時飛回；一次被子蓋住頸項，頭回不了身，幾乎氣絕。書中稱南方有「落頭民」。
+1011	b9c2427c2d	newghost2.json.GHOSTS.nw_luotoumin.say		我的頭出去逛逛街，身體留下來幫你看著。	|Y:我個頭出去行吓街，身體留低幫你睇住。
+1012	733a525441	newghost2.json.GHOSTS.nw_guiamngaan.title		明明就在你面前	|Y:明明喺你面前
+1013	3eabcf9b7d	newghost2.json.GHOSTS.nw_guiamngaan.trait		你找鑰匙找了整整半小時，其實就在桌上——那時候他就站在你身後。	|Y:你搵鎖匙搵足半個鐘、其實就喺枱面——嗰陣佢就企喺你後面。
+1014	fcfc83a949	newghost2.json.GHOSTS.nw_guiamngaan.lore		粵語民間說法「鬼揞眼」：明明就在眼前的東西卻看不見，舊時人說是有鬼用手掩住了眼睛。
+1015	90eb0db7a7	newghost2.json.GHOSTS.nw_guiamngaan.say		你明明看著我，為什麼會看不到？是不是很奇怪？	|Y:你明明望住我，點解會睇唔到？係咪好奇怪？
+1016	807acbd116	newghost2.json.GHOSTS.nw_guisihknai.title		說什麼都沒人聽得懂	|Y:講咩都冇人聽得明
+1017	6f103a47fd	newghost2.json.GHOSTS.nw_guisihknai.trait		開會講了整整一小時，沒一個人聽得懂；連他自己都不懂。	|Y:開會講足一個鐘，冇一個人聽得明；佢自己都唔明。
+1018	311e7c3012	newghost2.json.GHOSTS.nw_guisihknai.lore		粵語俗語「講嘢好似鬼食泥」：形容說話含糊不清、令人聽不明白。	|Y:
+1019	c6a98561a0	newghost2.json.GHOSTS.nw_guisihknai.say		嗚嚕嗚嚕……我說「謝謝收留」啊，你聽不懂嗎？	|Y:嗚嚕嗚嚕……我話「多謝收留」呀，你聽唔明咩？
+1020	6ee9a84a05	newghost2.json.GHOSTS.nw_paakbok.title		夜晚最鍾意同你打招呼
+1021	e8b145d1c8	newghost2.json.GHOSTS.nw_paakbok.trait		見人就拍肩膀；拍完你一回頭，他已經不在了。	|Y:見人就拍膊頭；拍完你一回頭，佢已經唔喺度。
+1022	7866c18fbd	newghost2.json.GHOSTS.nw_paakbok.lore		民間說法：人頭頂和兩肩各有一盞「陽火」（俗稱「三盞燈」），夜行時被人拍肩或叫名而回頭，肩上的火就會熄，容易撞邪；所以老人家教人晚上不要隨便拍別人的肩膀。	|Y:民間說法：人頭頂和兩肩各有一盞「陽火」（俗稱「三盞燈」），夜行時被人拍肩或叫名而回頭，肩上的火就會熄，容易撞邪；所以老人家教夜晚唔好隨便拍人膊頭。
+1023	058f76cca6	newghost2.json.GHOSTS.nw_paakbok.say		喂，兄弟。（拍）……咦，你的燈滅了喔。	|Y:喂，兄弟。（拍）……咦，你盞燈熄咗喎。
+1024	49acdb9faf	newghost2.json.GHOSTS.nw_dikseigwai.title		車資用冥鏹找
+1025	d9d6ef8e34	newghost2.json.GHOSTS.nw_dikseigwai.trait		半夜攔車，上車只說「前面那裡」；下車後司機才發現收到的是冥紙。	|Y:半夜截車，上車只講「前面嗰度」；落車之後司機先發現收咗冥鏹。
+1026	c18e8d3add	newghost2.json.GHOSTS.nw_dikseigwai.lore		香港都市傳說：的士司機深夜載客往墳場一帶，翌日點算車資，才發現收到的鈔票變成了冥鏹。（本作不畫任何真實車款、車行標誌或車牌。）
+1027	076828060b	newghost2.json.GHOSTS.nw_dikseigwai.say		師傅，去前面那裡，不用找錢。	|Y:師傅，去前面嗰度，唔使找。
+1028	17105fec9e	newghost2.json.GHOSTS.nw_mosinna.title		請你吃雞腿（其實是蚱蜢）	|Y:請你食雞髀（其實係草蜢）
+1029	4065b899f1	newghost2.json.GHOSTS.nw_mosinna.trait		好客到極點，請人進山吃雞腿；吃完才知道是蚱蜢。	|Y:好客到極，請人入山食雞髀；食完先知係草蜢。
+1030	688ce581ae	newghost2.json.GHOSTS.nw_mosinna.lore		台灣、閩南民間的「魔神仔」：山林裏矮小的精怪，會引人入山迷路，餵人吃草蜢、牛糞，被尋回的人常說自己吃過「雞腿」。
+1031	e9ffd28f84	newghost2.json.GHOSTS.nw_mosinna.say		來，請你吃雞腿，吃完我帶你進山走走。	|Y:嚟，請你食雞髀，食完我帶你入山行吓。
+1032	bbf7092592	newghost2.json.GHOSTS.nw_kamaitachi.title		三兄弟一條龍服務
+1033	aba331a48f	newghost2.json.GHOSTS.nw_kamaitachi.trait		一隻推、一隻斬、一隻搽藥，分工清楚過好多公司。
+1034	d598f748f8	newghost2.json.GHOSTS.nw_kamaitachi.lore		日本甲信越等地傳說：旋風中的「鎌鼬」三隻一組，一隻推倒人、一隻用鐮刀般的爪割開皮肉、一隻敷藥，所以傷口很深卻不痛也不流血。
+1035	aacdc55de0	newghost2.json.GHOSTS.nw_kamaitachi.say		我們三兄弟，推、砍、擦藥，一條龍服務。	|Y:我哋三兄弟，推、斬、搽藥，一條龍。
+1036	ab253ac085	newghost2.json.GHOSTS.nw_nurikabe.title		人形路障
+1037	5cd31548ab	newghost2.json.GHOSTS.nw_nurikabe.trait		站在路中間不動；你要過，就得懂得敲他的腳。	|Y:企喺路中間唔郁；你要過，就要識敲佢隻腳。
+1038	b80f36fc72	newghost2.json.GHOSTS.nw_nurikabe.lore		日本九州（筑前、豐前一帶）傳說：夜行時前面忽然出現一道看不見的牆，左右都繞不過；柳田國男《妖怪談義》記載，用棍子敲牆腳，牆就會消失。
+1039	d9749538fb	newghost2.json.GHOSTS.nw_nurikabe.say		前面沒路了，要過就敲一下我的腳，敲對位置才行。	|Y:前面冇路喇，要過就敲吓我隻腳，敲啱位先得。
+1040	4e674c88d8	newghost2.json.GHOSTS.nw_akaname.title		浴室清潔專家
+1041	8c23827fb9	newghost2.json.GHOSTS.nw_akaname.trait		越髒越開心；全村最受歡迎的員工，因為他肯洗廁所。	|Y:越污糟越開心；全村最受歡迎嘅員工，因為佢肯洗廁所。
+1042	133fc37744	newghost2.json.GHOSTS.nw_akaname.lore		鳥山石燕《畫圖百鬼夜行》（1776）所繪的「垢嘗」：夜裏潛入浴室，舔食浴桶和地上污垢的妖怪。
+1043	e29ab81ac1	newghost2.json.GHOSTS.nw_akaname.say		越髒我越開心，你們盡情把它弄亂。	|Y:越污糟我越開心，你哋盡情搞亂佢。
+1044	96b14bd8e8	newghost2.json.GHOSTS.nw_makuragaeshi.title		睡醒你在另一頭	|Y:瞓醒你喺另一邊
+1045	df53440d1a	newghost2.json.GHOSTS.nw_makuragaeshi.trait		專門幫人把枕頭翻過來；你睡醒發現頭腳顛倒，就是他來上過班了。	|Y:專幫人反轉個枕頭；你瞓醒發覺頭腳掉轉，就係佢返過工。
+1046	6bc7c0d783	newghost2.json.GHOSTS.nw_makuragaeshi.lore		鳥山石燕《畫圖百鬼夜行》所繪的「枕返」：夜裏把睡着的人的枕頭翻轉或移到腳邊的妖怪；日本舊俗認為睡時魂魄離身，枕頭被翻轉，魂魄便回不了身。
+1047	270b101f27	newghost2.json.GHOSTS.nw_makuragaeshi.say		睡醒不知道自己在哪？不用謝，是我弄的。	|Y:瞓醒唔知自己喺邊？唔使多謝，係我搞嘅。
+1048	0cb6e5e65f	newghost2.json.GHOSTS.nw_dodomeki.title		手臂長滿眼睛的扒手	|Y:手臂長滿眼嘅扒手
+1049	ac08e4f4a6	newghost2.json.GHOSTS.nw_dodomeki.trait		手臂上一百多對眼睛，誰躲起來她都看得到；可惜看得太多，每晚都睡不著。	|Y:手臂上百幾對眼，邊個匿埋佢都睇到；可惜睇得太多，晚晚瞓唔着。
+1050	16752872de	newghost2.json.GHOSTS.nw_dodomeki.lore		鳥山石燕《今昔畫圖續百鬼》（1779）所繪的「百々目鬼」：一名手長的女子慣偷錢財，偷得多了，手臂上長出無數鳥目（舊時銅錢俗稱「鳥目」）。
+1051	6551ce92b3	newghost2.json.GHOSTS.nw_dodomeki.say		我這一百多對眼睛，誰躲起來我都看得到。	|Y:我呢百幾對眼，邊個匿埋我都睇到。
+1052	adb9958c7f	newghost2.json.GHOSTS.nw_ungaikyo.title		照過一次就不敢再照	|Y:照完你唔敢再照
+1053	64f8f6443f	newghost2.json.GHOSTS.nw_ungaikyo.trait		一面舊銅鏡，照得出你的真身；全村沒人肯跟他合照。	|Y:一面舊銅鏡，照得出你真身；全村冇人肯同佢影相。
+1054	1473eba2b6	newghost2.json.GHOSTS.nw_ungaikyo.lore		鳥山石燕《百器徒然袋》（1784）所繪的「雲外鏡」：舊鏡子化成的付喪神，據說能照出妖怪的真身。
+1055	98b8dc4174	newghost2.json.GHOSTS.nw_ungaikyo.say		先照一下吧，照完你就知道自己是什麼東西。	|Y:照吓先啦，照完你就知自己係乜嘢嚟。
+1056	576a63ad68	newghost2.json.GHOSTS.nw_jinmenken.title		別管我	|Y:唔好理我
+1057	1dd88a214c	newghost2.json.GHOSTS.nw_jinmenken.trait		土狗的身體、中年上班族的臉；你看他，他叫你別管他。	|Y:唐狗身、中年打工仔塊面；你望佢，佢叫你唔好理佢。
+1058	900a19af7a	newghost2.json.GHOSTS.nw_jinmenken.lore		1989–1990 年日本流行的都市傳說「人面犬」：長着人臉的狗，在街上被人看見時會說「放っておいてくれ」（別管我）。

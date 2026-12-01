@@ -1,0 +1,150 @@
+750	Taste tester, how many have you tested?
+751	(mouth full) ...O-one.
+752	(looking at his bulging cheeks) Two. By the rules, a taste tester caught sneaking food must be punished.
+753	Punished how?
+754	You have to help me inspect them again.
+755	They inspect once, then again, then again. It's not until the thirty-seventh bun that Granny Sticky wipes her mouth.
+756	...Insufficient sample size. Bring me fifty more. We'll redo the inspection next round.
+757	(staring at the empty steamer) My buns...
+758	(taking notes) "This zone's actual KPI: feed the Inspector."
+759	(patting her belly) Target met, target met. Your village's buns are even better than back home.
+760	Where's home?
+761	Penang. When I was alive, I sold lo mai gai—sticky rice chicken—at the market for sixty years.
+762	Then come eat here often!
+763	I will. (to Ox-Head and Horse-Face) From now on, count me in on the Rockbottom Village inspections.
+764	Congratulations, dear! All three resource zones are now open~ The next Inspector is... (the System's audio glitches) ...dear, Boss Pong is coming in person.
+765	This time, Ox-Head and Horse-Face are back in their black Underworld Group uniforms, standing ramrod straight. Behind them, Boss Pong drifts slowly into the village.
+766	Ah Fook. It's been a while. We are one big family, so I've come to see you myself.
+767	Boss Pong, the village can run on its own now.
+768	Boss Pong, here's the village's monthly report. Twelve pages, charts attached.
+769	Very good. The final inspection has only one KPI: can this village sustain itself?
+770	(reading the checklist) Pagoda wood, sticky rice, bamboo, well water, straw—output stable. Famous Ghost schedule in place, late-night snacks on time. Houses fully occupied.
+771	Mm. (runs a finger along a pillar) And the dust?
+772	(jumping out from behind the pillar) Already wiped!
+773	Boss Pong, this is the best steamer of buns in our village.
+774	(accepting it) Thank you. This is a gesture from family. It's not a bribe.
+775	Then the inspection—
+776	(takes out a tablet and types) "During the inspection, the Village Chief presented one steamer of buns. Proactive attitude." Entered into his integrity file.
+777	Is that a good thing or a bad thing?
+778	Depends on what it's used for later.
+779	(quietly) Nobody's ever seen how Boss Pong's integrity files end.
+780	(walks a full lap and stops in front of the empty lot by the village gate) ...Ah Fook. You've built this village well.
+781	Boss Pong rarely says "well." The stamp falls out of Ox-Head's hand.
+782	Horse-Face accepts the luxury watch, puts it on, and raises his wrist to check the time. Then he takes out a paper phone.
+783	(click) For the record.
+784	Why are you taking my picture?
+785	By the rules, when you accept a gift, you keep a copy. At the next zone's inspection, I'll remember you.
+786	Notice: next zone's KPI goes up ten percent, dear~
+787	The inspection deadline has arrived. From the village gate comes the steady thump, thump of a basketball.
+788	Well, well, new Village Chief, KPI still not done?
+789	No worries, I handed it in for you. Looks better with my name on the report.
+790	On his way out, he hauls off a big crate from the storehouse, then hangs a banner over the village gate: "EMPLOYEE OF THE MONTH: BRYAN."
+791	That's mine.
+792	(taking notes) "Bryan: stole credit once, removed supplies from the storehouse. To be recovered."
+793	Hit your target, then come get it—three-pointer!
+794	The moment the inspection target is met, the "EMPLOYEE OF THE MONTH: BRYAN" banner at the village gate flaps and rattles in a gust of ghostly wind.
+795	(rips down the banner) Give me back my credit. And half the stuff, too.
+796	(from far away) Half? I already ate half!
+797	Half the supplies Bryan stole have been recovered!
+798	I hear you're very good at... building relationships. Very good. We are one big family.
+799	On his tablet, he quietly adds one more line.
+800	Estuary Banana Grove
+801	Village Gate
+802	The bolt on the village gate slides open for the first time. A row of Wandering Souls is crouched outside. The moment they see the gate open, they burst into tears loud enough for the whole street to hear.
+803	Boo hoo... Where did this village come from? Last night this was an empty lot. This morning the sky cracked open, and the whole village just dropped down!
+804	Technically, it was burned down.
+805	Don't trust him! It was the same last time. Overnight, a "Management Office" appeared, and the next day they started charging protection money. Even the graves had to pay rent.
+806	The next street over had it worse. They woke up and the whole block was gone. When they went to complain, the district office said: "There's no such street. Nothing to complain about."
+807	...But it smells so good by their door. It smells like buns. If they're good people, could they help us hold off the Hungry Ghosts?
+808	Dear, potential customers detected! Also potential trouble. Both count toward KPIs.
+809	We're open for business. Whether you trust us is up to you.
+810	Fine! Tonight we'll keep watch outside your gate. If you've got the guts, come out, and we'll see if you're just like that other lot.
+811	Opening in the Pagoda Grove
+812	The Paper Mansion touches down in the ruined village of the pagoda tree grove. There's not a soul in the whole village, but every stove is still warm, as if someone had just finished cooking and stepped out.
+813	We've landed! The soil here is nice and loose, perfect for setting up stalls... There's a lot buried under it. Don't ask.
+814	Young Master, this village is so quiet... so quiet I can hear my own paper rustling.
+815	Dear, the Overworked Ghost Market is open for business! Local specialties: pagoda wood, sticky rice, and lots of hungry ghosts.
+816	Hungry ghosts? The ones who keep stealing longevity buns?
+817	Correct! So business here is guaranteed: if they're not here to steal, they're here to buy.
+818	Young Master... the millstone in the back alley is turning by itself. And we haven't even started work yet.
+819	...Leave it. Fire up the steamers first.
+820	Is It Good?
+821	The Self-Turning Millstone gets to work. As the first mochi rolls out, a very small voice in the back alley asks:
+822	...Is it good?
+823	Young Master, who's asking?
+824	(takes a bite) ...It's good.
+825	The millstone stops for a moment, as if someone is frozen in place, unsure how to react.
+826	...As long as it's good.
+827	Young Master, the millstone handle is worn so smooth. Like a pair of hands held it for years and years.
+828	Save one for him tomorrow.
+829	Save one for who?
+830	The one who turns the millstone.
+831	An IOU
+832	Stall owner, audit time. This IOU has this village's name on it.
+833	I just got here. I don't owe anyone anything.
+834	Not you. The last Village Chief.
+835	The IOU has just one line: "Village Chief of Rockbottom Village, owes himself: three thousand and one good nights' sleep."
+836	Young Master, Lord White Impermanence said the Village Chief burned out from overwork last month too... and scattered.
+837	He scattered. The debt didn't. I chased him for twenty years. He never paid back a single night.
+838	I won't pay this debt for him. I'll write it off for him. Tonight, after we close the stall, every employee sleeps a full night. On the Village Chief.
+839	Dear, "a full night's sleep" is not in the System's—
+840	(strikes a line through it with a pencil) ...All these years collecting debts, and this is the first time someone didn't pay one off for somebody. They wrote it off.
+841	The Rice Bows Down
+842	At midnight, the Wandering Souls outside the fence suddenly part to either side, as if making way for something.
+843	(from behind the fence, his thin neck stretching longer and longer) The King says... tonight, he's coming to eat in person.
+844	Young Master, the rice in the paddies... it's all bending toward us.
+845	Large-scale hunger response detected! Dear, defeat him and this map's objective is complete.
+846	How long has he been hungry?
+847	Five hundred years.
+848	...Steam two more batches. After the fight, he eats too.
+849	One Hundred and Seven Names
+850	The night before they break camp, the Hungry Ghost King sits beside the steamers, counting his followers one by one.
+851	They'll stay behind and mind the stalls here for you. ...But they don't have names. If you call them, they won't answer.
+852	Then we'll name them. (picks up a pen and writes a name on each steamer lid) Ah Yat, Ah Yi, Ah Sam...
+853	Young Master, there are over a hundred of them.
+854	If it takes till dawn, it takes till dawn.
+855	At the hundred and seventh name, dawn breaks. A Hungry Ghost holds his steamer lid and quietly says his own name three times.
+856	(adds a line at the very bottom of the IOU) "Pagoda Grove Branch Village: one hundred and seven names, received."
+857	Dear, "Pagoda Grove Branch Village" has been established. One hundred and seven staff stationed, every one of them with a name.
+858	Good evening from Underworld News. Tonight's top story: Chan Tai Fook officially takes office as the new Village Chief of Rockbottom Village, the village's second chief in recent years.
+859	I'm at the village gate now. Last night a crowd of Wandering Souls kept watch here all night. After one fight... they're now lining up to buy buns.
+860	Rockbottom Village is surrounded by the ruined villages of the pagoda tree grove, with failed harvests for years. Statistics show each ghost in the area eats an average of zero point three buns a day.
+861	Back-Hill Bamboo, Dry-Well Lane, and the Barren Field Straw Yard are all occupied by Wandering Souls and Hungry Ghosts. Villagers have to line up just to grab a stick of bamboo.
+862	To the north, at the Mass Graves, there's a stack of paper figures with no names written on them. Next door at the Hungry Ghost Pit, word is there's a very big one living at the bottom. Every night, both sides come down to steal.
+863	Chief Chan, what's your plan?
+864	Take back the three resource zones and open stalls at the village gate. The ghosts are hungry, so we sell them something to eat.
+865	Then defeat the bosses of the Mass Graves and the Hungry Ghost Pit. Only then can the village sleep soundly.
+866	Thank you, Chief Chan. One final story: one of our reporters went missing while on assignment at the edge of the Hungry Ghost Pit. Only a microphone was recovered at the scene. That's all for tonight.
+867	Young Master, the bamboo on the back hill is so thin. About as thin as a Hungry Ghost's neck.
+868	Deep in the bamboo grove, a row of Wandering Souls squats on the ground, slowly gnawing on bamboo shoot husks.
+869	If they're gnawing on husks, there's really nothing left to eat.
+870	Bamboo Husks
+871	You've taken the bamboo grove... Will you still leave the husks for us?
+872	The husks stay with the grove. You come to the Overworked Ghost Market and eat buns.
+873	Eat... buns? Is there a line?
+874	There is. But when it's your turn, there'll be one for you.
+875	Mending the Steamer
+876	The Bamboo-Splitting Shed is up and running! Bamboo strips can mend steamers. We can finally patch the holes in the Sighing Steamer.
+877	Once it's patched, the steamer lets out another sigh. This one sounds much more relaxed.
+878	Dear, steamer sighs are down forty percent, and employee morale is up. The System does not understand why.
+879	Echoes from the Wells
+880	Young Master, none of the three wells on Dry-Well Lane has any water. But every one of them echoes.
+881	Echoes what?
+882	"Is there anything to eat?" ...Three wells, the same line.
+883	One for Each Well
+884	The well lane is taken back. Ah Fook drops a bun into the first well. After a long while, a voice floats up from the bottom: "Thank you."
+885	Young Master, the second and third wells are waiting too.
+886	One for each well. Starting tomorrow, we deliver every night.
+887	After that night, water slowly starts to return to the wells.
+888	Young Master... is the Paper Hut like a... hospital for us paper folk?
+889	It's where we're born.
+890	(touching her own face) So I was born in a place like this too? ...I want to go in and see.
+891	Dear, the Paper Hut is hot and humid inside. Paper employees enter at their own risk.
+892	Scarecrow
+893	All that's left in the barren field is dry straw, piled into little hills. In the middle of the field stands a scarecrow. The wind has torn his clothes down to a single sleeve.
+894	Young Master, that scarecrow... just turned its head to look at us.
+895	There's no rice here and no sparrows. After guarding it all these years, maybe it just wants someone to look at it.
+896	Dressed Again
+897	Dressed Again
+898	(his throat rasping like dry straw) Are you... sparrows?
+899	No. We're here to collect straw.
