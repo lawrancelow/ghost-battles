@@ -329,3 +329,8 @@
 - 驗收：男女新存檔流程 0 錯誤；自檢 34 + full 通過；回歸 bgm 13/13、market 144/144、bq 32/32、joss 76/76。
 - 補丁大小 101,125,952 bytes（上限 104,857,600），下一個大補丁要考慮新底包。
 - 注意：/tmp/run88.sh 用 sed 87→88 會把測試檔名改壞（p88bgm_test.gd 不存在），以後複製 run 腳本要只改輸出檔名。
+
+## 2026-12-02 05:50 翻譯（老闆：專注翻譯；皮膚做好直接上架；摳圖翻篇）
+- 第二批 7 項拍板全照建議 → DECISIONS 11–17。清單已清空。
+- 跨批同步 en/ja/ko 三個 agent（BRIEF_SYNC.md；日文含女主版招募對白 quest_f.json）。
+- 第三批＝劇情 story 3878＋女主版 fem 357＝4235 條、8.6 萬字；分 4 part（batch3/in_1..4.json）；en/ja/ko/zh_hans 各 4 個譯者 agent（BRIEF_TR.md）。譯完逐份派另一個 agent 審（BRIEF_REVIEW.md）。
