@@ -121,7 +121,7 @@
 289	Every 16s, chains the strongest enemy: rooted for 2s and takes +20% damage for 5s.
 290	Every 14s, charges straight ahead: 1.0x damage in a line, then +25% attack speed for 4s.
 291	Every 18s, serves a bowl of soup: allies cleanse all debuffs and heal 12% HP; nearby enemies forget how much energy they've stored (-40).
-292	Every 16s, headbutts: nearby enemies take 0.8x damage + get knocked up in fright, then taunted for 3s.
+292	Every 16s, headbutts: nearby enemies take 0.8x damage and leap in fright, then are taunted for 3s.
 293	Every 16s, taps the golden club: nearby allies +12% attack and +15% attack speed for 6s, heal 8% HP.
 294	Every 14s, calls out the lowest-HP enemy: they take +20% damage; below 40% HP, they're executed instantly for 2.5x damage.
 295	Every 18s, strips all buffs from the strongest enemy and silences them for 3s; self +20% attack for 6s.

@@ -3,7 +3,8 @@ sys.path.insert(0,'.')
 from ov1 import OV as A
 from ov2 import OV as B
 from ov3 import OV as C
-OV={**A,**B,**C}
+from ov4 import OV as D
+OV={**A,**B,**C,**D}
 d=json.load(open('/home/claude/ghost-battles/i18n/batch5/in_2.json'))
 dr=json.load(open('draft.json'))
 def auto(s):

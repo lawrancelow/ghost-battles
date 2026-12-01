@@ -1,0 +1,3158 @@
+#0 data.4dd43f2d73 sp= fl=[] @legion.json:.UNIT.lg_egs_boss.role;legion.json:.UNIT.lg_egs_boss2.role
+  ZH:頭目
+  JA:頭目
+#1 data.3d295c94fa sp= fl=[] @legion.json:.UNIT.lg_egs_king.role;legion.json:.UNIT.lg_sgj_king.role
+  ZH:軍團王
+  JA:軍団王
+#2 data.8d7e062013 sp= fl=[] @legion.json:.UNIT.lg_egs_tank.role;legion.json:.UNIT.lg_sgj_tank.role
+  ZH:肉盾
+  JA:壁役
+#3 data.0bffcd5cf3 sp= fl=[] @legion.json:.WISH.lg_dpl_bing[1];legion.json:.WISH.lg_dpl_shoot[1]
+  ZH:規矩是這樣：先交錢，再入會。
+  YU:規矩係咁：先交數，後入會。
+  JA:決まりはこうだ。まず金を納めて、それから入団。
+#4 data.b7273fee41 sp= fl=[] @legion.json:.WISH.lg_dpl_bing[2];legion.json:.WISH.lg_dpl_shoot[2]
+  ZH:規矩是這樣：先交錢，後入會。
+  JA:決まりはこうだ。まず金を納めて、それから入団。
+#5 data.f633ecaaa8 sp= fl=[] @legion.json:.WISH.lg_egs_bing[1];legion.json:.WISH.lg_egs_shoot[1]
+  ZH:有壽包就行，吃飽再說。
+  YU:有壽包就得，飽咗先講其他。
+  JA:桃まんがあればいい。話は腹がふくれてからだ。
+#6 data.1e2b7fb2f5 sp= fl=[] @legion.json:.WISH.lg_egs_bing[2];legion.json:.WISH.lg_egs_shoot[2]
+  ZH:有壽包就好，吃飽了再說。
+  JA:桃まんがあればいい。話は腹がふくれてからだ。
+#7 data.7b19358166 sp= fl=[] @legion.json:.WISH.lg_jsj_yayi[1];legion.json:.WISH.lg_jsj_guan[1]
+  ZH:有糯米最好，不然我跳不穩。
+  YU:有糯米就最好，唔係我跳唔穩。
+  JA:もち米があればいちばんだ。ないと、うまく跳べん。
+#8 data.d43198971d sp= fl=[] @legion.json:.WISH.lg_jsj_yayi[2];legion.json:.WISH.lg_jsj_guan[2]
+  ZH:有糯米就最好，不然我跳不穩。
+  JA:もち米があればいちばんだ。ないと、うまく跳べん。
+#9 data.9edefb621c sp= fl=[] @legion.json:.WISH.lg_klj_bing[1];legion.json:.WISH.lg_klj_shoot[1]
+  ZH:棺材板啱啱好做藤牌。
+  JA:棺桶板なら、盾にするのにちょうどいい。
+#10 data.0e7dc19c74 sp= fl=[] @legion.json:.WISH.lg_klj_bing[2];legion.json:.WISH.lg_klj_shoot[2]
+  ZH:棺材板剛好做藤牌。
+  JA:棺桶板なら、盾にするのにちょうどいい。
+#11 data.d7d3eb0c1a sp= fl=[] @legion.json:.WISH.lg_sgj_bing[1];legion.json:.WISH.lg_sgj_shoot[1]
+  ZH:畀幾塊棺材板我浮吓。
+  JA:棺桶板を何枚かくれ。つかまって浮くから。
+#12 data.934d3e0f64 sp= fl=[] @legion.json:.WISH.lg_sgj_bing[2];legion.json:.WISH.lg_sgj_shoot[2]
+  ZH:給我幾塊棺材板浮一浮。
+  JA:棺桶板を何枚かくれ。つかまって浮くから。
+#13 data.b4d1dfbc7f sp= fl=[] @legion.json:.WISH.lg_ssg_bing[1];legion.json:.WISH.lg_ssg_bing[2]
+  ZH:壽包也行，不用骨頭。
+  YU:壽包都得，唔使骨頭。
+  JA:桃まんでもいい。骨はいらない。
+#14 data.b55145d4aa sp= fl=[] @legion.json:.WISH.lg_wkj_bing[1];legion.json:.WISH.lg_wkj_shoot[1]
+  ZH:給我一些木頭補我的船。
+  YU:畀啲木頭我補返隻船。
+  JA:木材を少しくれ。舟を直したい。
+#15 data.6051aae739 sp= fl=[] @legion.json:.WISH.lg_wkj_bing[2];legion.json:.WISH.lg_wkj_shoot[2]
+  ZH:給我些木頭補回我的船。
+  JA:木材を少しくれ。舟を直したい。
+#16 data.20156d1033 sp= fl=[] @legion.json:.WISH.lg_zzj_bing[1];legion.json:.WISH.lg_zzj_shoot[1]
+  ZH:多燒一疊冥幣下來，紙紮的也要養車。
+  YU:燒多疊冥幣落嚟，紙紮都要供車。
+  JA:冥銭をもう一束燃やしてくれ。紙細工にだって車のローンがあるんだ。
+#17 data.bba746d99a sp= fl=[] @legion.json:.WISH.lg_zzj_bing[2];legion.json:.WISH.lg_zzj_shoot[2]
+  ZH:多燒一疊冥幣下來，紙紮也要供車。
+  JA:冥銭をもう一束燃やしてくれ。紙細工にだって車のローンがあるんだ。
+#18 data.aa3d2658b3 sp= fl=[] @maps.json:.MAPS[0].ch
+  ZH:一・餓鬼搶包
+  JA:一・餓鬼の中華まん強奪
+#19 data.5d69ca0081 sp= fl=[] @maps.json:.MAPS[0].env
+  ZH:槐樹林、老磚窰、包子鋪後巷、枯井
+  JA:槐の林、古いレンガ窯、中華まん屋の裏路地、涸れ井戸
+#20 data.c219340342 sp= fl=[] @maps.json:.MAPS[0].he.hint
+  ZH:後巷的石磨、隔夜包子籠，和廢蒸籠倉有關……
+  YU:後巷盤石磨同隔夜包子籠，同廢蒸籠倉有關……
+  JA:裏路地の石臼、一晩たった中華まんのせいろ、それに廃せいろ倉庫が関係している……
+#21 data.6e8d0f54b8 sp= fl=[] @maps.json:.MAPS[0].he.story[0][1]
+  ZH:石磨的木柄脫落了，被磨得光滑，是一千多年前那雙手的形狀。
+  YU:石磨支木柄甩咗出嚟，磨到滑晒，係一千幾年嗰對手嘅形狀。
+  JA:石臼の木の柄が外れていた。すり減ってつるつるになり、千年以上前のあの両手の形をしている。
+#22 data.55d6136852 sp= fl=[] @maps.json:.MAPS[0].he.story[0][2]
+  ZH:石磨的木柄脫了出來，磨得滑溜溜，是一千多年那雙手的形狀。
+  JA:石臼の木の柄が外れていた。すり減ってつるつるになり、千年以上前のあの両手の形をしている。
+#23 data.742d71bb2d sp= fl=[] @maps.json:.MAPS[0].hg.hint
+  ZH:亂葬崗北的地頭王，和一盤斷頭石磨……
+  YU:亂葬崗北個地頭王，同一盤斷頭石磨……
+  JA:乱葬墓地の北の縄張りの主と、柄の取れた石臼……
+#24 data.b231d00347 sp= fl=[] @maps.json:.MAPS[0].hg.story[0][1]
+  ZH:斷頭石磨又轉起來了。推磨鬼停下手，第一次有人對他說「辛苦了」。
+  YU:斷頭石磨又轉起嚟。推磨鬼停低手，第一次有人同佢講「辛苦晒」。
+  JA:柄の取れた石臼が、また回り出した。臼回し霊は手を止めた。生まれて初めて、誰かに「お疲れさま」と言われたのだ。
+#25 data.a3aadd0674 sp= fl=[] @maps.json:.MAPS[0].hg.story[0][2]
+  ZH:斷頭石磨又轉起來。推磨鬼停下手，第一次有人跟他說「辛苦了」。
+  JA:柄の取れた石臼が、また回り出した。臼回し霊は手を止めた。生まれて初めて、誰かに「お疲れさま」と言われたのだ。
+#26 data.1a5c9f1b6e sp= fl=[] @maps.json:.MAPS[0].hg.story[1][1]
+  ZH:……一千多年了，第一次有人看到是我在推。
+  YU:……一千幾年，第一次有人睇到係我推嘅。
+  JA:……千年あまり、わしが回しておると気づいてくれたのは、あんたが初めてだ。
+#27 data.b15adb8a75 sp= fl=[] @maps.json:.MAPS[0].hg.story[1][2]
+  ZH:……一千多年，第一次有人看到是我推的。
+  JA:……千年あまり、わしが回しておると気づいてくれたのは、あんたが初めてだ。
+#28 data.aad059a7c0 sp= fl=[] @maps.json:.MAPS[0].intro
+  ZH:槐樹林裡有間包子鋪，後巷那盤石磨每晚自己轉。餓鬼王守在這一帶搶包，整條村沒人敢跟他爭。
+  YU:槐樹林入面有間包子鋪，後巷盤石磨每晚自己轉。餓鬼王守住呢頭搶包，成條村冇人夠膽同佢爭。
+  JA:槐の林に中華まん屋が一軒。裏路地の石臼は、毎晩ひとりでに回る。このあたりは餓鬼王が陣取って中華まんを奪っており、村じゅう誰も逆らえない。
+#29 data.b355584b44 sp= fl=[] @maps.json:.MAPS[1].ch
+  ZH:二・小鬼當家
+  JA:二・小鬼の留守番
+#30 data.0ccb05148d sp= fl=[] @maps.json:.MAPS[1].env
+  ZH:高腳屋、椰林、膠園、稻田
+  JA:高床式の家、椰子林、ゴム園、田んぼ
+#31 data.50afeafe3e sp= fl=[] @maps.json:.MAPS[1].he.hint
+  ZH:晾紗籠的竹竿、舊抽水機，和水稻田邊……
+  YU:晾紗籠嘅竹竿、舊抽水機，同水稻田邊……
+  JA:サロンを干す竹ざお、古い揚水ポンプ、それに田んぼのほとり……
+#32 data.af51c8617f sp= fl=[] @maps.json:.MAPS[1].he.story[0][1]
+  ZH:被大水沖走的竹竿卡在稻田邊。你拿回來，竹竿很長，長到碰得到天花板。
+  YU:大水沖走嘅竹竿卡咗喺稻田邊。你拎返嚟，竹竿好長，長到撩得到天花板。
+  JA:大水に流された竹ざおが、田んぼのほとりに引っかかっていた。拾って帰ると、竹ざおはとても長い。天井に届くほどに。
+#33 data.6a2e08aaff sp= fl=[] @maps.json:.MAPS[1].he.story[0][2]
+  ZH:大水沖走的竹竿卡在稻田邊。你撿了回來，竹竿很長，長到碰得到天花板。
+  JA:大水に流された竹ざおが、田んぼのほとりに引っかかっていた。拾って帰ると、竹ざおはとても長い。天井に届くほどに。
+#34 data.c8ab76bc40 sp= fl=[] @maps.json:.MAPS[1].hg.hint
+  ZH:把整條甘榜走遍，才看得見她……
+  YU:成條甘榜行勻晒，先見到佢……
+  JA:カンポンをくまなく歩いて、ようやく彼女が見える……
+#35 data.5cda65b001 sp= fl=[] @maps.json:.MAPS[1].hg.story[0][1]
+  ZH:整座甘榜你都走遍了。椰林裡的竹竿停了下來，有人站在那裡。
+  YU:成條甘榜你行勻晒。椰林入面啲竹竿停咗郁，有人企喺度。
+  JA:カンポンを隅々まで歩き尽くした。椰子林の竹ざおが動きを止め、そこに誰かが立っていた。
+#36 data.33a8f83934 sp= fl=[] @maps.json:.MAPS[1].hg.story[0][2]
+  ZH:整條甘榜你都走遍了。椰林裡的竹竿停了下來，有人站在那裡。
+  JA:カンポンを隅々まで歩き尽くした。椰子林の竹ざおが動きを止め、そこに誰かが立っていた。
+#37 data.2e07928c48 sp= fl=[] @maps.json:.MAPS[1].hg.story[1][1]
+  ZH:你看不到我，但我一直都在。……今晚你看到了。
+  YU:你睇唔到我，但我一直喺度。……今晚你睇到喇。
+  JA:あなたには見えないけれど、私はずっとここにいました。……今夜、やっと見えましたね。
+#38 data.14d5aad787 sp= fl=[] @maps.json:.MAPS[1].hg.story[1][2]
+  ZH:你看不見我，但我一直在這裡。……今晚你看見了。
+  JA:あなたには見えないけれど、私はずっとここにいました。……今夜、やっと見えましたね。
+#39 data.ba676db284 sp= fl=[] @maps.json:.MAPS[1].intro
+  ZH:甘榜的夜路很靜，高腳屋底下的鞦韆自己在搖。Toyol 在這裡偷錢偷到整條村都知道，椰林裡晾紗籠的竹竿又會自己動。
+  YU:甘榜嘅夜路好靜，高腳屋底有鞦韆自己搖。Toyol 喺度偷錢偷到成條村都知，椰林入面晾紗籠嘅竹竿又會自己郁。
+  JA:カンポンの夜道は静かで、高床式の家の下ではブランコがひとりでに揺れている。トヨルはここで盗みを重ねて村じゅうに知れ渡り、椰子林ではサロンを干す竹ざおがまた勝手に動き出す。
+#40 data.7886d001a9 sp= fl=[] @maps.json:.MAPS[1].spec[2]
+  ZH:竹
+  JA:竹
+#41 data.99b2d21102 sp= fl=[] @maps.json:.MAPS[2].ch
+  ZH:三・湘西來的乘客
+  JA:三・湘西から来た乗客
+#42 data.f6abaa97e7 sp= fl=[] @maps.json:.MAPS[2].env
+  ZH:驛站、斷橋渡口、荒廢客棧、義莊、霧谷
+  JA:宿場、壊れた橋の渡し場、荒れ果てた宿屋、義荘、霧谷
+#43 data.c4b2feda24 sp= fl=[] @maps.json:.MAPS[2].he.hint
+  ZH:一排腳印、停棺長廊，和義莊後院……
+  YU:一排腳印、停棺長廊，同義莊後院……
+  JA:一列の足あと、棺置きの長廊下、それに義荘の裏庭……
+#44 data.4bc51f1823 sp= fl=[] @maps.json:.MAPS[2].he.story[0][1]
+  ZH:義莊後院掛著一面銅鑼。以前趕屍的人一邊走一邊敲，叫夜行的路人避一避。
+  YU:義莊後院掛住一面銅鑼。以前趕屍嘅人一路行一路敲，叫夜行嘅路人避一避。
+  JA:義荘の裏庭に銅鑼が掛かっている。昔、キョンシー使いは歩きながらこれを鳴らし、夜道を行く人に道をよけさせた。
+#45 data.6c31a2bcbf sp= fl=[] @maps.json:.MAPS[2].he.story[0][2]
+  ZH:義莊後院掛著一面銅鑼。以前趕屍的人一路走一路敲，叫夜裡趕路的人避一避。
+  JA:義荘の裏庭に銅鑼が掛かっている。昔、キョンシー使いは歩きながらこれを鳴らし、夜道を行く人に道をよけさせた。
+#46 data.c53454b273 sp= fl=[] @maps.json:.MAPS[2].hg.hint
+  ZH:荒廢客棧的地頭王，和二樓那扇破窗……
+  YU:荒廢客棧個地頭王，同二樓扇爛窗……
+  JA:荒れ果てた宿屋の縄張りの主と、二階の破れた窓……
+#47 data.aab22bde51 sp= fl=[] @maps.json:.MAPS[2].hg.story[0][1]
+  ZH:荒廢客棧的二樓，穿紅嫁衣的新娘還在窗邊等著。屍隊跳過，沒有一隻停下來。
+  YU:荒廢客棧二樓，著紅嫁衣嘅新娘仲喺窗邊等。屍隊跳過，冇一隻停低。
+  JA:荒れ果てた宿屋の二階。赤い花嫁衣装の花嫁が、今も窓辺で待っている。キョンシー隊は跳ねて通り過ぎ、一体も足を止めない。
+#48 data.c3da031bf3 sp= fl=[] @maps.json:.MAPS[2].hg.story[0][2]
+  ZH:荒廢客棧二樓，穿紅嫁衣的新娘還在窗邊等。屍隊跳過，沒有一隻停下來。
+  JA:荒れ果てた宿屋の二階。赤い花嫁衣装の花嫁が、今も窓辺で待っている。キョンシー隊は跳ねて通り過ぎ、一体も足を止めない。
+#49 data.96c16c967d sp= fl=[] @maps.json:.MAPS[2].hg.story[1][1];maps.json:.MAPS[2].hg.story[1][2]
+  ZH:大家停一停。……她在等人。
+  YU:大家停一停。……佢等緊人。
+  JA:みんな、ちょっと止まれ。……あの人は、誰かを待っている。
+#50 data.21f2737df0 sp= fl=[] @maps.json:.MAPS[2].hg.story[2][1]
+  ZH:良辰吉時已經過了很久了。不過既然有人肯停下來，我就陪你走一程。
+  YU:良辰吉時過咗好耐喇。不過有人肯停，我就跟你行一程。
+  JA:吉日の良い刻は、とうに過ぎてしまいました。でも、足を止めてくれる人がいるなら、少しの道のり、ご一緒します。
+#51 data.b6e9395247 sp= fl=[] @maps.json:.MAPS[2].hg.story[2][2]
+  ZH:良辰吉時早就過了。不過有人肯停下來，我就跟你走一程。
+  JA:吉日の良い刻は、とうに過ぎてしまいました。でも、足を止めてくれる人がいるなら、少しの道のり、ご一緒します。
+#52 data.a9b252b35b sp= fl=[] @maps.json:.MAPS[2].intro
+  ZH:一條從北方下來的古道，屍隊一路跳一路越過國境線。荒廢客棧二樓那扇破窗後面，好像有人每晚都在等。
+  YU:一條由北面落嚟嘅古道，屍隊一路跳一路過國境線。荒廢客棧二樓扇爛窗後面，好似有人每晚都喺度等。
+  JA:北から下ってくる一本の古道。キョンシー隊は跳ねながら国境を越えていく。荒れ果てた宿屋の二階、破れた窓の向こうで、毎晩誰かが待っているらしい。
+#53 data.0e382142fa sp= fl=[] @maps.json:.MAPS[2].spec[1]
+  ZH:茶葉
+  JA:茶葉
+#54 data.e6e90d45f2 sp= fl=[] @maps.json:.MAPS[3].ch
+  ZH:四・香蕉樹下
+  JA:四・バナナの木の下で
+#55 data.251d5a0b8e sp= fl=[] @maps.json:.MAPS[3].env
+  ZH:漁村、紅樹林、香蕉園、舊水閘、舊碼頭
+  JA:漁村、マングローブ、バナナ園、古い水門、古い桟橋
+#56 data.59c06047f4 sp= fl=[] @maps.json:.MAPS[3].he.hint
+  ZH:斷掉的碼頭，和河邊那塊洗衣石……
+  YU:斷咗嘅碼頭，同河邊塊洗衫石……
+  JA:折れた桟橋と、川辺の洗濯石……
+#57 data.cf6aa3d9b3 sp= fl=[] @maps.json:.MAPS[3].he.story[0][1];maps.json:.MAPS[3].he.story[0][2]
+  ZH:洗衣石上有一把梳子。愛爾蘭人說：路邊看到梳子，千萬不要撿。你撿了。
+  YU:洗衫石上面有把梳。愛爾蘭人話：路邊見到梳，千祈唔好執。你執咗。
+  JA:洗濯石の上に櫛が一本。アイルランドではこう言う。道端で櫛を見つけても、決して拾ってはいけない。あなたは拾った。
+#58 data.7fea58da0e sp= fl=[] @maps.json:.MAPS[3].hg.hint
+  ZH:拿著她的梳子，去舊碼頭……
+  YU:攞住佢把梳，去舊碼頭……
+  JA:彼女の櫛を持って、古い桟橋へ……
+#59 data.833d5a1a73 sp= fl=[] @maps.json:.MAPS[3].hg.story[0][1]
+  ZH:舊碼頭盡頭有人在哭喊。你拿著那把梳子走過去，哭喊聲停了。
+  YU:舊碼頭盡頭有人喊。你攞住把梳行過去，喊聲停咗。
+  JA:古い桟橋の果てで、誰かが泣き叫んでいる。あの櫛を持って近づくと、泣き声がやんだ。
+#60 data.eacbc6dcb6 sp= fl=[] @maps.json:.MAPS[3].hg.story[0][2]
+  ZH:舊碼頭盡頭有人在哭。你拿著那把梳子走過去，哭聲停了。
+  JA:古い桟橋の果てで、誰かが泣き叫んでいる。あの櫛を持って近づくと、泣き声がやんだ。
+#61 data.60acaee047 sp= fl=[] @maps.json:.MAPS[3].hg.story[1][1]
+  ZH:啊——！……不好意思，習慣了。那把梳子是我的。沒有船回家，我先跟你回村吧。
+  YU:啊——！……唔好意思，習慣咗。把梳係我嘅。冇船返屋企，我跟你返村先。
+  JA:ああ——！……ごめんなさい、癖なの。その櫛は私のもの。家へ帰る船もないし、ひとまずあなたの村へ行くわ。
+#62 data.151218ea89 sp= fl=[] @maps.json:.MAPS[3].hg.story[1][2]
+  ZH:啊——！……不好意思，習慣了。那把梳子是我的。沒有船回家，我先跟你回村。
+  JA:ああ——！……ごめんなさい、癖なの。その櫛は私のもの。家へ帰る船もないし、ひとまずあなたの村へ行くわ。
+#63 data.82d96fe8cf sp= fl=[] @maps.json:.MAPS[3].intro
+  ZH:河口以前是南洋貨船靠岸的地方，各地漂來的鬼都在這裡上岸。香蕉園最大那棵樹下有一雙紅鞋，碼頭盡頭夜夜有人在哭。
+  YU:河口以前係南洋貨船埋岸嘅地方，各處漂嚟嘅鬼都喺度上岸。香蕉園最大嗰棵樹下有對紅鞋，碼頭盡頭夜夜有人喊。
+  JA:河口は、かつて南洋の貨物船が着いた場所。各地から流れ着いた幽霊たちが、ここで上陸する。バナナ園でいちばん大きな木の下には赤い靴が一足。桟橋の果てでは、毎晩誰かが泣いている。
+#64 data.33c8cfc6ad sp= fl=[] @maps.json:.MAPS[4].ch
+  ZH:五・飛頭與裹屍布
+  JA:五・飛ぶ首と死に装束
+#65 data.940433b598 sp= fl=[] @maps.json:.MAPS[4].env
+  ZH:巴士站、十字路口、舊組屋、高架橋底、夜市後巷、舊戲院
+  JA:バス停、交差点、古い公団住宅、高架下、夜市の裏路地、古い映画館
+#66 data.de18880a17 sp= fl=[] @maps.json:.MAPS[4].he.hint
+  ZH:高架橋底的地頭王，和一條斑馬線……
+  YU:高架橋底個地頭王，同一條斑馬線……
+  JA:高架下の縄張りの主と、一本の横断歩道……
+#67 data.7e0530f130 sp= fl=[] @maps.json:.MAPS[4].he.story[0][1]
+  ZH:斑馬線旁有一頂裂開的安全帽。車禍鬼看了一眼：「安全帽是保住了。」
+  YU:斑馬線旁邊有頂裂開嘅安全帽。車禍鬼望咗一眼：「安全帽係保住咗嘅。」
+  JA:横断歩道のそばに、ひび割れたヘルメットが一つ。交通事故霊がちらりと見て言った。「ヘルメットのほうは無事でしたね。」
+#68 data.9d1b561fc0 sp= fl=[] @maps.json:.MAPS[4].he.story[0][2]
+  ZH:斑馬線旁邊有一頂裂開的安全帽。車禍鬼看了一眼：「安全帽倒是保住了。」
+  JA:横断歩道のそばに、ひび割れたヘルメットが一つ。交通事故霊がちらりと見て言った。「ヘルメットのほうは無事でしたね。」
+#69 data.6397687036 sp= fl=[] @maps.json:.MAPS[4].hg.hint
+  ZH:河口舊水閘的地頭王，和一部停住的電梯……
+  YU:河口舊水閘個地頭王，同一部停咗嘅升降機……
+  JA:河口の古い水門の縄張りの主と、止まったままのエレベーター……
+#70 data.3d9e0d22c5 sp= fl=[] @maps.json:.MAPS[4].hg.story[0][1]
+  ZH:舊組屋的電梯每層都停。門一開，前女友鬼站在裡面。
+  YU:舊組屋部升降機每層都停。門一開，前女友鬼企喺入面。
+  JA:古い公団住宅のエレベーターは、どの階にも止まる。扉が開くと、中に元カノ霊が立っていた。
+#71 data.88ba26b19c sp= fl=[] @maps.json:.MAPS[4].hg.story[0][2]
+  ZH:舊組屋那部電梯每層都停。門一開，前女友鬼站在裡面。
+  JA:古い公団住宅のエレベーターは、どの階にも止まる。扉が開くと、中に元カノ霊が立っていた。
+#72 data.3b10933fe2 sp= fl=[] @maps.json:.MAPS[4].hg.story[1][1]
+  ZH:你今晚說什麼都好，就是別只回一個「哦」。
+  YU:你今晚講咩都好，唔好得個「哦」。
+  JA:今夜は何を言ってもいい。ただ、「ふーん」だけで返すのはやめて。
+#73 data.286fe9fda8 sp= fl=[] @maps.json:.MAPS[4].hg.story[1][2]
+  ZH:你今晚說什麼都好，別只回一個「哦」。
+  JA:今夜は何を言ってもいい。ただ、「ふーん」だけで返すのはやめて。
+#74 data.108311d198 sp= fl=[] @maps.json:.MAPS[4].hg.story[2][1];maps.json:.MAPS[4].hg.story[2][2]
+  ZH:辛苦你等了這麼久。
+  YU:辛苦你等咗咁耐。
+  JA:こんなに長く待たせて、ごめん。
+#75 data.2f89316e8f sp= fl=[] @maps.json:.MAPS[4].intro
+  ZH:甘榜被推平蓋了組屋，舊墳場變成停車場。Pocong 找不回自己的墳，在組屋門口跳來跳去；舊組屋那部電梯每層都停。
+  YU:甘榜推平咗起組屋，舊墳場變咗停車場。Pocong 搵唔返自己個墳，喺組屋門口跳嚟跳去；舊組屋部升降機每層都停。
+  JA:カンポンは更地にされて公団住宅が建ち、古い墓地は駐車場になった。ポチョンは自分の墓を見つけられず、公団住宅の入口で跳ね回っている。古い公団住宅のエレベーターは、どの階にも止まる。
+#76 data.26625bd1a8 sp= fl=[] @maps.json:.MAPS[4].spec[2]
+  ZH:醋
+  JA:酢
+#77 data.c9b7ab6e2a sp= fl=[] @maps.json:.MAPS[5].ch
+  ZH:六・地府集團
+  JA:六・冥府ホールディングス
+#78 data.74156fb013 sp= fl=[] @maps.json:.MAPS[5].env
+  ZH:停車場、檔案室、值班室、董事會走廊、頂樓、地庫機房
+  JA:駐車場、資料室、当直室、取締役会の廊下、最上階、地下サーバー室
+#79 data.7a66d07c6c sp= fl=[] @maps.json:.MAPS[5].he.hint
+  ZH:打完頂樓之後，看看黃總的辦公桌和那面落地窗……
+  YU:打完頂樓之後，睇吓黃總張辦公枱同塊落地玻璃……
+  JA:最上階を攻略したら、黄会長のデスクと、あの全面ガラスの窓を調べてみよう……
+#80 data.0742f5655a sp= fl=[] @maps.json:.MAPS[5].he.story[0][1]
+  ZH:黃總張辦公枱底有支一號木桿，貼住張便條：「唞吓先」。
+  JA:黄会長のデスクの下に1番ウッドが一本。メモが貼ってある。『まずはひと休み』。
+#81 data.07e08edee0 sp= fl=[] @maps.json:.MAPS[5].he.story[0][2]
+  ZH:黃總辦公桌底下有一支一號木桿，貼著一張便條：「先休息一下」。
+  JA:黄会長のデスクの下に1番ウッドが一本。メモが貼ってある。『まずはひと休み』。
+#82 data.47d0e631e3 sp= fl=[] @maps.json:.MAPS[5].hg.hint
+  ZH:地庫機房，和那部嗡嗡響的伺服器……
+  YU:地庫機房，同嗰部嗡嗡響嘅伺服器……
+  JA:地下サーバー室と、うなり続けるあのサーバー……
+#83 data.e5cef2fdaa sp= fl=[] @maps.json:.MAPS[5].hg.story[0][1]
+  ZH:地下室機房的最深處，一副巨大的骷髏縮在伺服器後面。骨頭上掛著一張張職員證。
+  YU:地庫機房最入面，一副巨大嘅骷髏縮埋喺伺服器後面。骨頭上面掛住一張張職員證。
+  JA:地下サーバー室のいちばん奥。巨大な骸骨が、サーバーの陰にうずくまっている。骨には社員証が何枚も何枚もぶら下がっていた。
+#84 data.4085976f98 sp= fl=[] @maps.json:.MAPS[5].hg.story[0][2]
+  ZH:地庫機房最裡面，一副巨大的骷髏縮在伺服器後面。骨頭上掛著一張張員工證。
+  JA:地下サーバー室のいちばん奥。巨大な骸骨が、サーバーの陰にうずくまっている。骨には社員証が何枚も何枚もぶら下がっていた。
+#85 data.45410d158b sp= fl=[] @maps.json:.MAPS[5].hg.story[1][1]
+  ZH:（拿起一張張職員證，一個個名字念出來）……
+  YU:（一張張職員證，逐個名讀出嚟）……
+  JA:（社員証を一枚ずつ手に取り、名前を一つずつ読み上げる）……
+#86 data.54e58b7df5 sp= fl=[] @maps.json:.MAPS[5].hg.story[1][2]
+  ZH:（一張一張員工證，逐個名字讀出來）……
+  JA:（社員証を一枚ずつ手に取り、名前を一つずつ読み上げる）……
+#87 data.8c082aa7d0 sp= fl=[] @maps.json:.MAPS[5].hg.story[2][1]
+  ZH:每念一個名字，骷髏就散掉一塊骨頭。剩下的那副，跟著你走。
+  YU:每讀一個名，骷髏就散咗一塊骨。剩低嗰副，跟住你行。
+  JA:名前を一つ読み上げるたびに、骸骨から骨が一本崩れ落ちる。最後に残ったひと揃いの骨が、あなたについてくる。
+#88 data.40a926eda4 sp= fl=[] @maps.json:.MAPS[5].hg.story[2][2]
+  ZH:每讀一個名字，骷髏就散掉一塊骨頭。剩下的那副，跟著你走。
+  JA:名前を一つ読み上げるたびに、骸骨から骨が一本崩れ落ちる。最後に残ったひと揃いの骨が、あなたについてくる。
+#89 data.fe2a60b462 sp= fl=[] @maps.json:.MAPS[5].hg.story[3][1]
+  ZH:餓……好餓……原來我餓的，是有人再叫一次我的名字。
+  YU:餓……好餓……原來我餓嘅，係有人叫返我個名。
+  JA:腹が……減った……そうか。我らが飢えていたのは、もう一度、名を呼んでもらうことだったのか。
+#90 data.46b2531df7 sp= fl=[] @maps.json:.MAPS[5].hg.story[3][2]
+  ZH:餓……好餓……原來我餓的，是有人叫回我的名字。
+  JA:腹が……減った……そうか。我らが飢えていたのは、もう一度、名を呼んでもらうことだったのか。
+#91 data.e3d328f52a sp= fl=[] @maps.json:.MAPS[5].intro
+  ZH:冥街盡頭那棟總部大廈，一千年沒換過燈。頂樓是黃總，地庫機房最裡面有東西在嗡嗡響，沒人記得是什麼。
+  YU:冥街盡頭嗰棟總部大廈，一千年冇換過燈。頂樓係黃總，地庫機房最入面有啲嘢嗡嗡聲，冇人記得係乜。
+  JA:冥界横丁の果てに立つ本社ビルは、千年、電球を替えていない。最上階には黄会長。地下サーバー室のいちばん奥で何かがうなり続けているが、それが何なのか、誰も覚えていない。
+#92 data.629fd9abbb sp= fl=[] @maps.json:.MAPS[5].spec[1]
+  ZH:影印紙
+  JA:コピー用紙
+#93 data.53a74839dc sp= fl=[] @outpost.json:.CUSTOMERS[0].lines[0];outpost.json:.CUSTOMERS[0].say.q[0]
+  ZH:排隊也要追債：前面那位，你上個月欠我半個壽包。
+  YU:排隊都要追數：前面嗰位，你上個月欠我半個壽包。
+  JA:並んでても取り立てはやる。前のあんた、先月の桃まん半分、まだ返してもらってないぞ。
+#94 data.e48b08e856 sp= fl=[] @outpost.json:.CUSTOMERS[0].lines[1];outpost.json:.CUSTOMERS[0].say.q[1]
+  ZH:我的欠單上有你的名字，別怕，是寫錯了而已……暫時。
+  YU:我張欠單有你個名，唔使驚，係寫錯咗啫……暫時。
+  JA:俺の借用書に、お前の名前がある。安心しろ、書き間違いだ……今のところはな。
+#95 data.55a620d9d4 sp= fl=[] @outpost.json:.CUSTOMERS[0].lines[2];outpost.json:.CUSTOMERS[0].say.q[2]
+  ZH:單子上還有很多空位。有些名字，還沒死。
+  YU:張單仲有好多空位。有啲名，仲未死。
+  JA:借用書にはまだ空欄がたくさんある。まだ死んでない名前もあるからな。
+#96 data.599b7f7f20 sp= fl=[] @outpost.json:.CUSTOMERS[0].lines[3];outpost.json:.CUSTOMERS[0].say.buy[0]
+  ZH:收貨。你的名字我暫時劃掉——用鉛筆。
+  YU:收貨。你個名我暫時劃走——用鉛筆。
+  JA:受け取った。お前の名前はひとまず消しておく——鉛筆でな。
+#97 data.0fb2376c5a sp= fl=[] @outpost.json:.CUSTOMERS[0].say.vol[0]
+  ZH:幫你看場可以。打跑一隻，記你一筆。
+  YU:幫你睇場可以。打走一隻，記你一筆。
+  JA:用心棒ならやってやる。一体追い払うごとに、お前の貸しに一つ付けとく。
+#98 data.18568961db sp= fl=[] @outpost.json:.CUSTOMERS[0].say.wait[0]
+  ZH:等了這麼久？好，我記下：攤位欠我半個鐘頭。
+  YU:等咗咁耐？好，我記低：檔口欠我半個鐘。
+  JA:こんなに待たせたか？よし、記録しとく。この屋台は俺に三十分の借りだ。
+#99 data.ee21e00df3 sp= fl=[] @outpost.json:.CUSTOMERS[10].lines[0];outpost.json:.CUSTOMERS[10].say.q[0]
+  ZH:燈籠能不能亮一點？我不是怕黑，我是……怕黑。
+  YU:個燈籠可唔可以光啲？我唔係怕黑，我係……怕黑。
+  JA:提灯、もうちょっと明るくできない？暗いのが怖いんじゃないよ、ぼくは……暗いのが怖いんだ。
+#100 data.afa158aa9f sp= fl=[] @outpost.json:.CUSTOMERS[10].lines[1];outpost.json:.CUSTOMERS[10].say.q[1]
+  ZH:跟著豆花擔走就不會迷路——他也走不出去，那我就不用出去。
+  YU:跟住豆花擔行就唔會蕩失路——佢都行唔出去，咁我就唔使出去。
+  JA:豆花売りについていけば迷わない——あの人も村から出られないから、ぼくも出なくて済む。
+#101 data.0523bc335e sp= fl=[] @outpost.json:.CUSTOMERS[10].lines[2][0];outpost.json:.CUSTOMERS[10].say.buy[0][0]
+  ZH:亮、亮了！……不要關啊，它一關我也跟著熄。
+  YU:光、光咗！……唔好熄呀，佢熄我都熄。
+  JA:つ、ついた！……消さないでね。それが消えたら、ぼくも消えちゃう。
+#102 data.0a291ede7d sp= fl=[] @outpost.json:.CUSTOMERS[10].lines[2][1];outpost.json:.CUSTOMERS[10].say.buy[0][1]
+  ZH:亮、亮了！……別熄啊，它熄了我也會熄。
+  JA:つ、ついた！……消さないでね。それが消えたら、ぼくも消えちゃう。
+#103 data.ecc07fd2cf sp= fl=[] @outpost.json:.CUSTOMERS[10].say.vol[0]
+  ZH:守、守圍欄？我……我站在燈籠後面守，行不行？
+  YU:守、守圍欄？我……我企喺燈籠後面守，得唔得？
+  JA:さ、柵の見張り？ぼ、ぼく……提灯の後ろから見張るんじゃ、だめ？
+#104 data.0f5b2a88aa sp= fl=[] @outpost.json:.CUSTOMERS[10].say.wait[0]
+  ZH:排這麼久，後面好像多了一個……別告訴我是不是人。
+  YU:排咁耐，後面好似多咗一個……唔好話我知係咪人。
+  JA:ずっと並んでたら、後ろに一人増えてる気がする……人間かどうかは、言わないで。
+#105 data.8f5d7c0fbf sp= fl=[] @outpost.json:.CUSTOMERS[11].lines[0];outpost.json:.CUSTOMERS[11].say.q[0]
+  ZH:唧唧！唧唧唧！（意思是：多加一顆蛋）
+  YU:唧唧！唧唧唧！（意思係：加多隻蛋）
+  JA:リリ！リリリッ！（意味：卵を一個追加で）
+#106 data.ea627cee4e sp= fl=[] @outpost.json:.CUSTOMERS[11].lines[1];outpost.json:.CUSTOMERS[11].say.q[1]
+  ZH:唧——唧——（牠在你耳邊叫，叫到你以為自己耳鳴）
+  YU:唧——唧——（佢喺你耳仔隔籬叫，叫到你以為自己耳鳴）
+  JA:リ——リ——（耳元で鳴き続けるので、自分が耳鳴りなのかと思えてくる）
+#107 data.b20bad1cf0 sp= fl=[] @outpost.json:.CUSTOMERS[11].lines[2];outpost.json:.CUSTOMERS[11].say.buy[0]
+  ZH:唧！（意思是：好香，下次帶 Polong 一起來）
+  YU:唧！（意思係：好香，下次帶 Polong 一齊嚟）
+  JA:リッ！（意味：いい匂い。今度はポロンも連れてくる）
+#108 data.b8c33add82 sp= fl=[] @outpost.json:.CUSTOMERS[11].say.vol[0]
+  ZH:唧唧唧唧！（意思是：我叫一整晚，他們一隻都睡不著）
+  YU:唧唧唧唧！（意思係：我叫足成晚，佢哋一隻都瞓唔著）
+  JA:リリリリッ！（意味：ぼくが一晩じゅう鳴いたら、あいつら一体も眠れない）
+#109 data.b2e5a02303 sp= fl=[] @outpost.json:.CUSTOMERS[11].say.wait[0]
+  ZH:唧……（排了很久，聲音都變小了）
+  YU:唧……（排咗好耐，聲都細咗）
+  JA:リ……（長く並びすぎて、声まで小さくなった）
+#110 data.609e78b76e sp= fl=[] @outpost.json:.CUSTOMERS[12].lines[0];outpost.json:.CUSTOMERS[12].say.q[0]
+  ZH:把瓶子捧穩啊，我在裡面排隊呢。
+  YU:捧穩個樽呀，我喺入面排緊隊㗎。
+  JA:瓶、しっかり持っててよ。ぼく、中で並んでるんだから。
+#111 data.f8d2477f43 sp= fl=[] @outpost.json:.CUSTOMERS[12].lines[1];outpost.json:.CUSTOMERS[12].say.q[1]
+  ZH:竹蒸籠放得進瓶子嗎？不行？那我先出來。
+  YU:竹蒸籠放唔放得落樽？唔得？咁我出嚟先。
+  JA:竹せいろって瓶に入る？入らない？じゃあ、ぼくが先に出るね。
+#112 data.ecb36a1dd7 sp= fl=[] @outpost.json:.CUSTOMERS[12].lines[2];outpost.json:.CUSTOMERS[12].say.buy[0]
+  ZH:收到了。麻煩幫我塞回瓶塞，裡面風好大。
+  YU:收到。麻煩幫我塞返個樽塞，入面好大風。
+  JA:受け取ったよ。栓、もとに戻してくれる？中、風がすごいの。
+#113 data.efdee4f80c sp= fl=[] @outpost.json:.CUSTOMERS[12].say.vol[0]
+  ZH:抓著我的瓶子扔過去，我一出來就是大的那一隻。
+  YU:揸住我個樽掟過去，我一出嚟就係大隻嗰個。
+  JA:ぼくの瓶をつかんで投げてよ。出てきたときには、ぼく、大きいほうになってるから。
+#114 data.6e9e38f6fd sp= fl=[] @outpost.json:.CUSTOMERS[12].say.wait[0]
+  ZH:等到瓶子都起霧了……別擦，我在裡面寫字。
+  YU:等到個樽都起霧……唔好抹，我喺入面寫緊字。
+  JA:待ってたら瓶が曇ってきちゃった……拭かないで、中で字を書いてるの。
+#115 data.a4cfd2bf6a sp= fl=[] @outpost.json:.CUSTOMERS[13].lines[0];outpost.json:.CUSTOMERS[13].say.q[0]
+  ZH:要一隻拖鞋，我的頭髮老拖在地上，想墊點東西。
+  YU:要隻拖鞋，我啲頭髮成日拖地，想有樣嘢墊住。
+  JA:サンダルを一つちょうだい。髪がいつも地面を引きずるの。何か敷きたくて。
+#116 data.cbb089cf6d sp= fl=[] @outpost.json:.CUSTOMERS[13].lines[1];outpost.json:.CUSTOMERS[13].say.q[1]
+  ZH:嘶……後面那位，你踩到我頭髮了。
+  YU:嘶……排後面嗰位，你踩住我啲頭髮。
+  JA:シャーッ……後ろの人、わたしの髪、踏んでる。
+#117 data.8c2a740981 sp= fl=[] @outpost.json:.CUSTOMERS[13].lines[2];outpost.json:.CUSTOMERS[13].say.buy[0]
+  ZH:墊好了，沒人踩了……咦，為什麼那隻拖鞋自己走了兩步？
+  YU:墊住咗，冇人踩喇……咦，點解隻拖鞋自己行咗兩步？
+  JA:敷けた。もう踏まれない……あら、どうしてサンダルが勝手に二歩歩いたの？
+#118 data.90a052d3ad sp= fl=[] @outpost.json:.CUSTOMERS[13].say.vol[0]
+  ZH:我的頭髮纏住他們的腳，你們負責打。
+  YU:我啲頭髮纏住佢哋對腳，你哋負責打。
+  JA:わたしの髪であいつらの足を縛る。殴るのはあなたたちの役目。
+#119 data.12a3091c69 sp= fl=[] @outpost.json:.CUSTOMERS[13].say.wait[0]
+  ZH:等到我的頭髮又長了一截，已經拖到隔壁攤了。
+  YU:等到我啲頭髮又長咗一截，已經拖咗去隔籬檔。
+  JA:待ってるうちに髪がまた伸びた。もう隣の屋台まで届いてる。
+#120 data.32c19b3ebb sp= fl=[] @outpost.json:.CUSTOMERS[14].lines[0];outpost.json:.CUSTOMERS[14].say.q[0]
+  ZH:主人叫我來買，主人叫我排隊，主人叫我說這句。
+  YU:主人叫我嚟買，主人叫我排隊，主人叫我講呢句。
+  JA:ご主人が買ってこいと言った。ご主人が並べと言った。ご主人がこう言えと言った。
+#121 data.e8abd426ab sp= fl=[] @outpost.json:.CUSTOMERS[14].lines[1];outpost.json:.CUSTOMERS[14].say.q[1]
+  ZH:我扮成主人來買也行，不過他沒我那麼高。
+  YU:我扮主人嚟買都得，不過佢冇我咁高。
+  JA:ご主人に化けて買いに来てもいい。ただ、ご主人は俺ほど背が高くない。
+#122 data.66064aa4fc sp= fl=[] @outpost.json:.CUSTOMERS[14].lines[2];outpost.json:.CUSTOMERS[14].say.buy[0]
+  ZH:主人說謝謝。主人說好吃。主人……其實還沒吃過。
+  YU:主人話多謝。主人話好食。主人……其實未食過。
+  JA:ご主人がありがとうと言っている。ご主人がうまいと言っている。ご主人は……実はまだ食べていない。
+#123 data.4b0c98d051 sp= fl=[] @outpost.json:.CUSTOMERS[14].say.vol[0]
+  ZH:主人沒叫我去打。不過主人不在，我自己叫自己去。
+  YU:主人冇叫我去打。不過主人唔喺度，我自己叫自己去。
+  JA:ご主人に戦えとは言われていない。だが、ご主人がいないから、自分で自分に行けと言う。
+#124 data.e5e328e3bc sp= fl=[] @outpost.json:.CUSTOMERS[14].say.wait[0]
+  ZH:主人叫我等，我就等。上一次等，等了二十年。
+  YU:主人叫我等，我就等。上一次等，等咗廿年。
+  JA:ご主人が待てと言えば、俺は待つ。前に待ったときは、二十年待った。
+#125 data.52f00203d7 sp= fl=[] @outpost.json:.CUSTOMERS[15].lines[0];outpost.json:.CUSTOMERS[15].say.q[0]
+  ZH:不用遞過來，我在隊尾伸手就拿得到。
+  YU:唔使遞過嚟，我喺隊尾伸手攞得到。
+  JA:手渡さなくていい。列の最後尾から手を伸ばせば届く。
+#126 data.e82d96fce0 sp= fl=[] @outpost.json:.CUSTOMERS[15].lines[1];outpost.json:.CUSTOMERS[15].say.q[1]
+  ZH:你看什麼？往上看，我的頭在椰樹頂。
+  YU:你望咩呀？望上啲，我個頭喺椰樹頂。
+  JA:どこ見てる？上だ。俺の頭はヤシの木のてっぺんにある。
+#127 data.10dd05f922 sp= fl=[] @outpost.json:.CUSTOMERS[15].lines[2];outpost.json:.CUSTOMERS[15].say.buy[0]
+  ZH:謝謝。別盯著我吃，你一看我又長高一截。
+  YU:多謝。唔好望住我食，你一望我又高多截。
+  JA:ありがとう。食べてるところをじろじろ見るな。見られるたびに背が伸びるんだ。
+#128 data.3a5027ab9e sp= fl=[] @outpost.json:.CUSTOMERS[15].say.vol[0]
+  ZH:我站在圍欄後面，把手伸長過去，一巴掌全部打完。
+  YU:我企喺圍欄後面，伸長隻手過去，一巴摑晒佢哋。
+  JA:柵の内側から腕を伸ばして、平手一発で全部片づける。
+#129 data.5af4f5371d sp= fl=[] @outpost.json:.CUSTOMERS[15].say.wait[0]
+  ZH:等太久，我都快比椰樹高了……你們是不是每個都在看我？
+  YU:等得耐，我就快高過椰樹……你哋係咪個個都望住我？
+  JA:待ちすぎて、もうすぐヤシの木より高くなる……お前ら、みんな俺を見てないか？
+#130 data.1dd2238431 sp= fl=[] @outpost.json:.CUSTOMERS[16].lines[0];outpost.json:.CUSTOMERS[16].say.q[0]
+  ZH:我是飄過來的，不用拖鞋……可是別人有，我也想要。
+  YU:我飄過嚟㗎，唔使拖鞋……不過人哋有，我又想要。
+  JA:ふわふわ飛んで来たから、サンダルはいらない……でも、みんな持ってるから、ほしくなる。
+#131 data.0ed96f2bc5 sp= fl=[] @outpost.json:.CUSTOMERS[16].lines[1];outpost.json:.CUSTOMERS[16].say.q[1]
+  ZH:我排在哪？我連自己在哪都不確定。
+  YU:我隊排喺邊？我連自己喺邊都唔肯定。
+  JA:自分がどこに並んでるかって？自分がどこにいるのかも怪しいのに。
+#132 data.17b4def9b6 sp= fl=[] @outpost.json:.CUSTOMERS[16].lines[2];outpost.json:.CUSTOMERS[16].say.buy[0]
+  ZH:拿到了……手裡握著東西，好像比較實在。
+  YU:拎到喇……手度揸住樣嘢，好似實在啲。
+  JA:受け取った……手に何か握ってると、少しは自分がここにいる気がする。
+#133 data.81e183dc51 sp= fl=[] @outpost.json:.CUSTOMERS[16].say.vol[0]
+  ZH:我沒什麼形體，他們打不中我，所以我站最前面。
+  YU:我冇乜形，佢哋打我唔中，所以我企最前。
+  JA:形がほとんどないから、向こうの攻撃は当たらない。だから一番前に立つ。
+#134 data.914d442432 sp= fl=[] @outpost.json:.CUSTOMERS[16].say.wait[0]
+  ZH:等久了，我開始看到自己的手穿過櫃檯。
+  YU:等耐咗，我開始見到自己隻手穿過個櫃台。
+  JA:待ってるうちに、自分の手がカウンターを突き抜けるのが見えてきた。
+#135 data.c2d3c86882 sp= fl=[] @outpost.json:.CUSTOMERS[17].lines[0];outpost.json:.CUSTOMERS[17].say.q[0]
+  ZH:（一疊冥幣自己飄到櫃檯，一個聲音說：）你看不見我，但我排第一。
+  YU:（一疊冥幣自己飄到櫃台，一把聲講：）你睇唔到我，但我排咗頭位。
+  JA:（冥銭の束がひとりでにカウンターへ漂ってきて、声がした：）あなたには見えないでしょうけど、私が一番乗りです。
+#136 data.c67fae2ec4 sp= fl=[] @outpost.json:.CUSTOMERS[17].lines[1];outpost.json:.CUSTOMERS[17].say.q[1]
+  ZH:你不用找我。我站在你後面，一直都是。
+  YU:你唔使搵我。我企喺你後面，一直都係。
+  JA:探さなくていいですよ。私はあなたの後ろに立っています。ずっと前から。
+#137 data.75888294fa sp= fl=[] @outpost.json:.CUSTOMERS[17].lines[2];outpost.json:.CUSTOMERS[17].say.buy[0]
+  ZH:包好，放在椰樹下，我自然會拿。
+  YU:包好佢，放喺椰樹下，我自然會攞。
+  JA:包んで、ヤシの木の下に置いておいてください。ちゃんと取りに行きますから。
+#138 data.8877927d5f sp= fl=[] @outpost.json:.CUSTOMERS[17].say.vol[0]
+  ZH:我們不打架。不過今晚，圍欄外面那些東西會迷路。
+  YU:我哋唔打交。不過今晚，圍欄外面啲嘢會蕩失路。
+  JA:私たちは戦いません。でも今夜、柵の外のものたちは、道に迷うことになるでしょう。
+#139 data.8b1e94cbab sp= fl=[] @outpost.json:.CUSTOMERS[17].say.wait[0]
+  ZH:你以為你在等我？不是，是我等了你很久。我早就排在這裡了。
+  YU:你以為你等緊我？唔係，係我等咗你好耐。我一早排咗喺度。
+  JA:私を待っていたつもりですか？いいえ、あなたを長く待っていたのは私のほう。とっくにここに並んでいましたから。
+#140 data.9cb096b0bc sp= fl=[] @outpost.json:.CUSTOMERS[18].lines[0];outpost.json:.CUSTOMERS[18].say.q[0]
+  ZH:麻煩讓讓，我的頭在手上，看不到隊伍在哪。
+  YU:唔該借借，我個頭喺手度，睇唔到條隊喺邊。
+  JA:ちょっと通してくれ。頭を手に持ってるから、列がどこだか見えないんだ。
+#141 data.45515d2847 sp= fl=[] @outpost.json:.CUSTOMERS[18].lines[1];outpost.json:.CUSTOMERS[18].say.q[1]
+  ZH:草鞋要兩隻……啊，只有一隻？那我跳著回去。
+  YU:草鞋要兩隻……啊，得一隻？咁我跳住返去。
+  JA:わらじは二つ……あ、片方しかない？じゃあ片足で跳んで帰る。
+#142 data.5a0a437138 sp= fl=[] @outpost.json:.CUSTOMERS[18].lines[2];outpost.json:.CUSTOMERS[18].say.buy[0]
+  ZH:謝謝。能幫我放在頭旁邊嗎？我的手捧著頭，沒手拿。
+  YU:多謝。幫我擺喺個頭隔籬得唔得？我隻手揸住個頭，冇手拎。
+  JA:ありがとう。頭の横に置いてもらえるか？両手で頭を抱えてて、持つ手がないんだ。
+#143 data.7eac58324e sp= fl=[] @outpost.json:.CUSTOMERS[18].say.vol[0]
+  ZH:我的頭放在圍欄頂上看著，身體下去打。
+  YU:我個頭擺喺圍欄頂睇住，個身落去打。
+  JA:頭は柵のてっぺんに置いて見張らせる。体は下りて戦う。
+#144 data.07b32ecf47 sp= fl=[] @outpost.json:.CUSTOMERS[18].say.wait[0]
+  ZH:等到我的頭都睡著了。它一睡，我就看不見路。
+  YU:等到我個頭都瞓著咗。佢一瞓，我就睇唔到路。
+  JA:待ってるうちに頭が寝ちまった。こいつが寝ると、俺は道が見えなくなる。
+#145 data.3a9b89f3cb sp= fl=[] @outpost.json:.CUSTOMERS[19].lines[0];outpost.json:.CUSTOMERS[19].say.q[0]
+  ZH:人家只是想坐頂花轎去照照鏡子嘛。
+  YU:人哋只係想坐頂花轎去照吓鏡啫。
+  JA:あたしはただ、花嫁駕籠に乗って、鏡をのぞきに行きたいだけなのよぉ。
+#146 data.6b3f5b982f sp= fl=[] @outpost.json:.CUSTOMERS[19].lines[1];outpost.json:.CUSTOMERS[19].say.q[1]
+  ZH:霧谷茶能養顏嗎？我的骨頭很乾。
+  YU:霧谷茶有冇得養顏？我啲骨好乾。
+  JA:霧谷茶って美容にいい？あたし、骨がカサカサなの。
+#147 data.3fe73d2e4a sp= fl=[] @outpost.json:.CUSTOMERS[19].lines[2];outpost.json:.CUSTOMERS[19].say.buy[0]
+  ZH:好漂亮……紮得這麼精細，人家要坐在裡面照一整晚鏡子。
+  YU:好靚……紮得咁幼細，人哋要坐喺入面照足一晚鏡。
+  JA:きれい……こんなに細かく作ってあるなんて。あたし、中に座って一晩じゅう鏡を見てるわ。
+#148 data.5a2001a3a2 sp= fl=[] @outpost.json:.CUSTOMERS[19].say.vol[0]
+  ZH:人家不打架的……（一變成三個，三個一起走向圍欄）
+  YU:人哋唔打交㗎……（一變三，三個一齊行咗去圍欄）
+  JA:あたし、喧嘩はしないのよ……（一人が三人に分かれ、三人そろって柵へ歩いていく）
+#149 data.e376bbcf19 sp= fl=[] @outpost.json:.CUSTOMERS[19].say.wait[0]
+  ZH:等太久了，人家的骨頭都結滿了白霜。
+  YU:等太耐喇，人哋啲骨都起晒白霜。
+  JA:待たせすぎよ。あたしの骨、霜で真っ白になっちゃった。
+#150 data.3570233bac sp= fl=[] @outpost.json:.CUSTOMERS[1].lines[0];outpost.json:.CUSTOMERS[1].say.q[0]
+  ZH:豆花一碗多少？兩碗能不能算一碗半？
+  YU:豆腐花一碗幾錢？兩碗可唔可以當一碗半計？
+  JA:豆花は一杯いくらかね？二杯で一杯半ってことにはならんか？
+#151 data.024f75145a sp= fl=[] @outpost.json:.CUSTOMERS[1].lines[1];outpost.json:.CUSTOMERS[1].say.q[1]
+  ZH:我死的時候把錢一起帶了下來，到現在都沒拆過封。
+  YU:我死嗰陣將啲錢袋埋落嚟，到而家都未拆過封。
+  JA:わしは死ぬとき金を一緒に持ってきてな、いまだに封を切っとらん。
+#152 data.acf1f0f82d sp= fl=[] @outpost.json:.CUSTOMERS[1].lines[2];outpost.json:.CUSTOMERS[1].say.buy[0]
+  ZH:糖水另外放，謝謝，我自己帶了糖。
+  YU:啲糖水另上，唔該，我自己帶咗糖。
+  JA:シロップは別にしてくれ。砂糖は自分で持ってきとる。
+#153 data.6d4400bae0 sp= fl=[] @outpost.json:.CUSTOMERS[1].lines[3];outpost.json:.CUSTOMERS[1].say.buy[1]
+  ZH:找的錢我要先咬一口驗驗。
+  YU:找錢我要咬一啖驗吓先。
+  JA:釣り銭は、まずひとかじりして本物か確かめさせてもらう。
+#154 data.8da6432078 sp= fl=[] @outpost.json:.CUSTOMERS[1].say.vol[0]
+  ZH:打孤魂不收錢？……那我打一點點就好。
+  YU:打孤魂唔收錢？……咁我打少少就算。
+  JA:身寄りのない魂を叩くのはタダ働きかね？……なら、ちょっとだけにしとこう。
+#155 data.a030c6a714 sp= fl=[] @outpost.json:.CUSTOMERS[1].say.wait[0]
+  ZH:等到那碗豆花都涼了——涼了應該便宜一點吧。
+  YU:等到碗豆腐花都凍埋——凍咗應該平啲㗎喎。
+  JA:待っとるうちに豆花が冷めてしまった——冷めたなら、少しは安くなるんだろうな。
+#156 data.e94a189ff5 sp= fl=[] @outpost.json:.CUSTOMERS[20].lines[0];outpost.json:.CUSTOMERS[20].say.q[0]
+  ZH:要一雙草鞋，絕緣的那種。
+  YU:要對草鞋，絕緣嗰種。
+  JA:わらじを一足。絶縁のやつで。
+#157 data.c724cb911f sp= fl=[] @outpost.json:.CUSTOMERS[20].lines[1];outpost.json:.CUSTOMERS[20].say.q[1]
+  ZH:打雷的時候你最好別排我旁邊。
+  YU:行雷嗰陣你最好唔好排我隔籬。
+  JA:雷が鳴ってるときは、俺の隣に並ばないほうがいい。
+#158 data.c8f010ae73 sp= fl=[] @outpost.json:.CUSTOMERS[20].lines[2];outpost.json:.CUSTOMERS[20].say.buy[0]
+  ZH:（交貨那一下，你的手麻了一下）不好意思，靜電。
+  YU:（交貨嗰下，你隻手麻咗一麻）唔好意思，靜電。
+  JA:（品物を渡した瞬間、手がビリッとしびれた）悪いな、静電気だ。
+#159 data.e195502967 sp= fl=[] @outpost.json:.CUSTOMERS[20].say.vol[0]
+  ZH:去圍欄？好，我把手舉高，等雷劈下來。
+  YU:去圍欄？好，我舉高隻手，等佢劈落嚟。
+  JA:柵へ？よし、手を高く上げて、雷が落ちてくるのを待つ。
+#160 data.0ff99b8353 sp= fl=[] @outpost.json:.CUSTOMERS[20].say.wait[0]
+  ZH:等這麼久，天上又開始聚烏雲……你們最好走遠一點。
+  YU:等咁耐，天又開始聚黑雲……你哋最好行開啲。
+  JA:こんなに待ってたら、空にまた黒雲が集まってきた……離れといたほうがいいぞ。
+#161 data.3c926f6f37 sp= fl=[] @outpost.json:.CUSTOMERS[21].lines[0];outpost.json:.CUSTOMERS[21].say.q[0]
+  ZH:哎喲！不是你，是那條蛇又咬我。
+  YU:哎喲！唔係你，係條蛇又咬我。
+  JA:いてっ！あんたじゃない、またヘビに噛まれたんだ。
+#162 data.f868d94c0e sp= fl=[] @outpost.json:.CUSTOMERS[21].lines[1];outpost.json:.CUSTOMERS[21].say.q[1]
+  ZH:我想貼張尋人啟事，找回那條近路。
+  YU:我想貼張尋人啟事，搵返條近路。
+  JA:尋ね人の張り紙を貼りたい。あの近道を探してるんだ。
+#163 data.0a99d07c0f sp= fl=[] @outpost.json:.CUSTOMERS[21].lines[2];outpost.json:.CUSTOMERS[21].say.buy[0]
+  ZH:收到了。那條蛇說謝謝——牠沒咬你，是給你面子。
+  YU:收到。條蛇話多謝——佢冇咬你，係畀面你。
+  JA:受け取った。ヘビがありがとうってさ——あんたを噛まなかったのは、顔を立ててやったんだと。
+#164 data.9b51f8445e sp= fl=[] @outpost.json:.CUSTOMERS[21].say.vol[0]
+  ZH:我去圍欄，那條蛇去咬他們。我們是一隊的。
+  YU:我去圍欄，條蛇去咬佢哋。我哋係一隊嘅。
+  JA:俺は柵へ、ヘビはあいつらを噛みに。俺たちはチームだ。
+#165 data.9232477edf sp= fl=[] @outpost.json:.CUSTOMERS[21].say.wait[0]
+  ZH:排這麼久，那條蛇睡著了，終於沒咬我……別叫醒牠。
+  YU:排咁耐，條蛇瞓著咗，終於冇咬我……唔好叫醒佢。
+  JA:並びすぎて、ヘビが寝ちまった。やっと噛まれずに済む……起こすなよ。
+#166 data.57a6dea5c5 sp= fl=[] @outpost.json:.CUSTOMERS[22].lines[0];outpost.json:.CUSTOMERS[22].say.q[0]
+  ZH:上次有個年輕人揹我去市集，一落地就把我賣了……現在我自己走。
+  YU:上次有個後生揹我入墟，一落地就將我賣咗……依家我自己行。
+  JA:前に若い男に背負われて市場へ行ったら、着いたとたんに売られちまった……だから今は自分の足で歩く。
+#167 data.dcdc62c535 sp= fl=[] @outpost.json:.CUSTOMERS[22].lines[1];outpost.json:.CUSTOMERS[22].say.q[1]
+  ZH:你們攤位收羊嗎？我怕又變回一隻羊。
+  YU:你哋檔口收唔收羊？我驚又變返隻羊。
+  JA:お宅の屋台、羊の買い取りはやってるか？また羊に戻っちまいそうで怖くてな。
+#168 data.4ffcac84f5 sp= fl=[] @outpost.json:.CUSTOMERS[22].lines[2];outpost.json:.CUSTOMERS[22].say.buy[0]
+  ZH:謝謝。你沒多收我錢……你是好人。好人最危險。
+  YU:多謝。你冇收多我錢……你係好人。好人最危險。
+  JA:ありがとう。余計に取らなかったな……あんたはいい人だ。いい人がいちばん危ない。
+#169 data.9f87103391 sp= fl=[] @outpost.json:.CUSTOMERS[22].say.vol[0]
+  ZH:這次輪到我揹人：圍欄外面那些，我一隻隻揹走。
+  YU:今次輪到我揹人：圍欄外面嗰啲，我一隻隻揹走。
+  JA:今度は俺が背負う番だ。柵の外のやつら、一体ずつ背負って運び出してやる。
+#170 data.8446b70e7a sp= fl=[] @outpost.json:.CUSTOMERS[22].say.wait[0]
+  ZH:排太久，我怕有人以為我是排隊的羊。
+  YU:排太耐，我驚有人以為我係排緊隊嘅羊。
+  JA:並びすぎて、列に並んでる羊だと思われないか心配だ。
+#171 data.de44b8e1c2 sp= fl=[] @outpost.json:.CUSTOMERS[23].lines[0];outpost.json:.CUSTOMERS[23].say.q[0]
+  ZH:（跳）（跳）（跳到櫃檯前停不下來）
+  YU:（跳）（跳）（跳到櫃台前面停唔到）
+  JA:（ピョン）（ピョン）（カウンターの前まで跳ねてきて、止まれない）
+#172 data.abdcc06be7 sp= fl=[] @outpost.json:.CUSTOMERS[23].lines[1];outpost.json:.CUSTOMERS[23].say.q[1]
+  ZH:（在隊尾原地跳，一下都沒停過，地上跳出兩個洞）
+  YU:（喺隊尾原地跳，一下都冇停過，地下跳出兩個窿）
+  JA:（最後尾でその場跳び。一度も止まらず、地面に穴が二つあいた）
+#173 data.6a613fbf44 sp= fl=[] @outpost.json:.CUSTOMERS[23].lines[2];outpost.json:.CUSTOMERS[23].say.buy[0]
+  ZH:本隊收工，木板夠躺就好，不用漂亮。
+  YU:本隊收工，塊板夠瞓就得，唔使靚。
+  JA:本隊、これにて退勤。板は横になれれば足りる。見栄えは問わぬ。
+#174 data.67b07929d8 sp= fl=[] @outpost.json:.CUSTOMERS[23].say.vol[0]
+  ZH:（抓著二手棺材板盾，朝圍欄直直跳過去——跳過頭了）
+  YU:（揸住二手棺材板盾，向住圍欄直跳過去——跳過咗頭）
+  JA:（中古の棺桶板の盾をつかみ、柵めがけてまっすぐ跳んでいく——跳びすぎた）
+#175 data.7c59c95e09 sp= fl=[] @outpost.json:.CUSTOMERS[23].say.wait[0]
+  ZH:（等太久，他對著尋人啟事跳了三十下，好像在認人）
+  YU:（等太耐，佢對住張尋人啟事跳咗三十下，好似喺度認人）
+  JA:（待ちくたびれて、尋ね人の張り紙に向かって三十回跳ねた。誰かを見分けようとしているらしい）
+#176 data.827a5c05c2 sp= fl=[] @outpost.json:.CUSTOMERS[24].lines[0];outpost.json:.CUSTOMERS[24].say.q[0]
+  ZH:保安部巡查，屍隊每隻都要有張尋人啟事，沒有就不准過境。
+  YU:保安部巡查，屍隊每隻都要有張尋人啟事，冇就唔准過境。
+  JA:警備部の巡回だ。キョンシー隊は一体ずつ尋ね人の張り紙が必要だ。なければ越境は認めん。
+#177 data.f2380272ae sp= fl=[] @outpost.json:.CUSTOMERS[24].lines[1];outpost.json:.CUSTOMERS[24].say.q[1]
+  ZH:我的角不是拿來插隊的，是它自己長出來的。
+  YU:我隻角唔係用嚟插隊，係佢自己長出嚟。
+  JA:この角は割り込むためのもんじゃない。勝手に生えてきたんだ。
+#178 data.267e9f7ebe sp= fl=[] @outpost.json:.CUSTOMERS[24].lines[2];outpost.json:.CUSTOMERS[24].say.buy[0]
+  ZH:收妥。入境紀錄寫：屍隊一隊，數目不詳，跳得很整齊。
+  YU:收妥。入境紀錄寫：屍隊一隊，數目不詳，跳得好齊。
+  JA:受領した。入境記録にはこう書く。キョンシー隊一隊、数は不明、跳び方はよくそろっていた。
+#179 data.194f152709 sp= fl=[] @outpost.json:.CUSTOMERS[24].say.vol[0]
+  ZH:保安部不參加民間組織。不過圍欄那邊沒有入境證的，我照抓。
+  YU:保安部唔參加民間組織。不過圍欄嗰邊冇入境證嘅，我照拉。
+  JA:警備部は民間の組織には加わらん。だが柵の向こうで入境証のないやつは、いつもどおり捕まえる。
+#180 data.f2a4b098f5 sp= fl=[] @outpost.json:.CUSTOMERS[24].say.wait[0]
+  ZH:排隊要抽號碼，抽號碼要排隊。你這裡也是？好，我習慣了。
+  YU:排隊要攞籌，攞籌要排隊。你呢度都係？好，我習慣。
+  JA:並ぶには整理券が要る、整理券をもらうには並ぶ。ここもそうか？いいさ、慣れてる。
+#181 data.b5ee012402 sp= fl=[] @outpost.json:.CUSTOMERS[25].lines[0];outpost.json:.CUSTOMERS[25].say.q[0]
+  ZH:一雙草鞋？我只有一隻腳，賣我半個趕路包行不行？
+  YU:一對草鞋？我得一隻腳，你賣半個趕路包畀我得唔得？
+  JA:わらじ一足？こちとら脚は一本しかねえ。旅支度袋を半分だけ売ってくれねえか？
+#182 data.ce6ef18e2b sp= fl=[] @outpost.json:.CUSTOMERS[25].lines[1];outpost.json:.CUSTOMERS[25].say.q[1]
+  ZH:前面還有多遠？……你也不知道？好，那我放心了。
+  YU:前面仲有幾遠？……你都唔知？好，咁我放心喇。
+  JA:この先、あとどのくらいだ？……あんたも知らねえ？よし、なら安心だ。
+#183 data.6126c70067 sp= fl=[] @outpost.json:.CUSTOMERS[25].lines[2];outpost.json:.CUSTOMERS[25].say.buy[0]
+  ZH:兩隻都是左腳？剛好，我只有左腳。
+  YU:兩隻都係左腳？啱晒，我淨係得左腳。
+  JA:両方とも左足用？ちょうどいい、俺には左足しかねえ。
+#184 data.a1253ab38f sp= fl=[] @outpost.json:.CUSTOMERS[25].say.vol[0]
+  ZH:只有一隻腳也能踢人！圍欄外面那些，排好隊讓我踢。
+  YU:得一隻腳都踢得人！圍欄外面嗰啲，排好隊畀我踢。
+  JA:脚が一本でも蹴りはできるぜ！柵の外のやつら、きちんと並べ。順番に蹴ってやる。
+#185 data.9b922d1bda sp= fl=[] @outpost.json:.CUSTOMERS[25].say.wait[0]
+  ZH:排這麼久……千萬別有人放鞭炮啊，我會馬上跳到樹上。
+  YU:排咁耐……千祈唔好有人燒爆竹呀，我會即刻跳上樹。
+  JA:こんなに並んで……頼むから誰も爆竹鳴らすなよ。すぐ木の上に跳んで逃げちまう。
+#186 data.9652073301 sp= fl=[] @outpost.json:.CUSTOMERS[26].lines[0];outpost.json:.CUSTOMERS[26].say.q[0]
+  ZH:排隊好累，借你肩膀坐一下行不行？
+  YU:排隊好攰，借你個膊頭坐吓得唔得？
+  JA:並ぶの疲れた。ちょっとあなたの肩に座らせてくれない？
+#187 data.173c8476e0 sp= fl=[] @outpost.json:.CUSTOMERS[26].lines[1];outpost.json:.CUSTOMERS[26].say.q[1]
+  ZH:凍青檸茶喝完我就睡，睡在哪再說。
+  YU:凍青檸茶飲完我就瞓，瞓喺邊再算。
+  JA:アイスライムティーを飲んだら寝るわ。どこで寝るかは、それから考える。
+#188 data.7e04fcbe1c sp= fl=[] @outpost.json:.CUSTOMERS[26].lines[2];outpost.json:.CUSTOMERS[26].say.buy[0]
+  ZH:謝謝。今晚我不坐人了，坐著這杯凍青檸茶睡。
+  YU:多謝。今晚我唔坐人喇，坐住呢杯凍青檸茶瞓。
+  JA:ありがとう。今夜は人の上には座らない。このアイスライムティーに座って寝るわ。
+#189 data.8b7d296d06 sp= fl=[] @outpost.json:.CUSTOMERS[26].say.vol[0]
+  ZH:我坐在他們身上，他們就動不了。你們慢慢打。
+  YU:我坐喺佢哋身上，佢哋就郁唔到。你哋慢慢打。
+  JA:わたしがあいつらの上に座れば、もう動けない。あなたたちはゆっくり殴って。
+#190 data.7b2aac6b3b sp= fl=[] @outpost.json:.CUSTOMERS[26].say.wait[0]
+  ZH:等這麼久，我已經坐在你肩膀上睡了一覺……你沒感覺？
+  YU:等咁耐，我已經坐喺你膊頭瞓咗一覺……你冇感覺？
+  JA:こんなに待ったから、もうあなたの肩の上でひと眠りしちゃった……気づかなかった？
+#191 data.f44759c9e5 sp= fl=[] @outpost.json:.CUSTOMERS[27].lines[0];outpost.json:.CUSTOMERS[27].say.q[0]
+  ZH:我排在隊尾喔，雖然我的腳指著出口。
+  YU:我排緊隊尾㗎，雖然我對腳指住出口。
+  JA:私、ちゃんと最後尾に並んでるわよ。足は出口のほうを向いてるけど。
+#192 data.3e81b5a148 sp= fl=[] @outpost.json:.CUSTOMERS[27].lines[1];outpost.json:.CUSTOMERS[27].say.q[1]
+  ZH:救生圈要兩個，我永遠走反方向，掉進水的機會比較大。
+  YU:救生圈要兩個，我永遠行反方向，跌落水機會大啲。
+  JA:浮き輪を二つちょうだい。私はいつも反対方向に歩くから、水に落ちる確率が高いの。
+#193 data.d94aa22bd2 sp= fl=[] @outpost.json:.CUSTOMERS[27].lines[2];outpost.json:.CUSTOMERS[27].say.buy[0]
+  ZH:收到了。我走出去……也就是走進來，你懂嗎？
+  YU:收到。我行返出去……即係行返入嚟，你明唔明？
+  JA:受け取ったわ。じゃあ出ていく……つまり入ってくるってこと。わかる？
+#194 data.4b7385424b sp= fl=[] @outpost.json:.CUSTOMERS[27].say.vol[0]
+  ZH:跟著我的腳印追他們？你們會追到反方向，正好包抄。
+  YU:跟住我啲腳印追佢哋？你哋會追去反方向，啱好包抄。
+  JA:私の足あとをたどってあいつらを追う？反対方向に行くことになるから、ちょうど挟み撃ちね。
+#195 data.6475128dfa sp= fl=[] @outpost.json:.CUSTOMERS[27].say.wait[0]
+  ZH:我越等越往後走，再等下去就排到隊頭了——對不起，我的腳是反的。
+  YU:我越等越行後，再等落去就排咗去隊頭——對唔住，我對腳係反嘅。
+  JA:待てば待つほど後ろへ歩いちゃう。このままだと列の先頭に着いちゃうわ——ごめんなさい、足が逆向きなの。
+#196 data.0047de36f1 sp= fl=[] @outpost.json:.CUSTOMERS[28].lines[0];outpost.json:.CUSTOMERS[28].say.q[0]
+  ZH:我帶你回去？別怕，走到雞啼一定到。
+  YU:我帶你返去？唔使驚，行到雞啼實到。
+  JA:俺が送ってやろうか？心配するな、鶏が鳴くまでには必ず着く。
+#197 data.46ca2d0efe sp= fl=[] @outpost.json:.CUSTOMERS[28].lines[1];outpost.json:.CUSTOMERS[28].say.q[1]
+  ZH:鹹魚包好一點，我的路很長，你懂的。
+  YU:鹹魚包好啲，我條路好長，你知㗎。
+  JA:塩漬け魚はしっかり包んでくれ。俺の道は長いんだ、わかるだろ。
+#198 data.eabda208a5 sp= fl=[] @outpost.json:.CUSTOMERS[28].lines[2];outpost.json:.CUSTOMERS[28].say.buy[0]
+  ZH:謝謝。路我熟，你照我說的反方向走就對了。
+  YU:多謝。條路我識，你照住我講嘅反方向行就啱。
+  JA:ありがとう。道なら詳しい。俺の言うのと反対に行けば間違いない。
+#199 data.7b713ab035 sp= fl=[] @outpost.json:.CUSTOMERS[28].say.vol[0]
+  ZH:我帶他們走，走到天亮都回不來。
+  YU:我帶佢哋行，行到天光都返唔到嚟。
+  JA:あいつらは俺が連れていく。夜が明けても戻ってこられないところまでな。
+#200 data.1a2e25e159 sp= fl=[] @outpost.json:.CUSTOMERS[28].say.wait[0]
+  ZH:等了這麼久……我開始懷疑是不是我把你們帶到另一條隊伍了。
+  YU:等咗咁耐……我開始懷疑係咪我帶錯你哋去第二條隊。
+  JA:こんなに待って……俺がお前らを別の列に連れてきちまったんじゃないかと思えてきた。
+#201 data.eadbf7d417 sp= fl=[] @outpost.json:.CUSTOMERS[29].lines[0];outpost.json:.CUSTOMERS[29].say.q[0]
+  ZH:等一下，凍青檸茶先拍照再喝。
+  YU:等等，杯凍青檸茶影咗相先飲。
+  JA:待って、アイスライムティーは写真を撮ってから飲むの。
+#202 data.927590d8b1 sp= fl=[] @outpost.json:.CUSTOMERS[29].lines[1];outpost.json:.CUSTOMERS[29].say.q[1]
+  ZH:你們地上有香蕉皮嗎？……沒有？好，我退後一步拍全景。
+  YU:你哋地下有冇蕉皮？……冇？好，我退後一步影全景。
+  JA:ここの床、バナナの皮落ちてない？……ない？よし、一歩下がって全体を撮るね。
+#203 data.ec0063679e sp= fl=[] @outpost.json:.CUSTOMERS[29].lines[2];outpost.json:.CUSTOMERS[29].say.buy[0]
+  ZH:先拍它！……好，這張不刪。
+  YU:影埋佢先！……好，呢張唔刪。
+  JA:まずこの子を撮る！……うん、これは消さない。
+#204 data.3e6701953d sp= fl=[] @outpost.json:.CUSTOMERS[29].say.vol[0]
+  ZH:我去前線直播！記得別站在我後面，我會往後退。
+  YU:我去前線直播！記住唔好企喺我後面，我會退後。
+  JA:最前線から生配信してくる！わたしの後ろには立たないでね、下がるから。
+#205 data.0018953993 sp= fl=[] @outpost.json:.CUSTOMERS[29].say.wait[0]
+  ZH:等了這麼久，我拍了三百張排隊照，每張後面都多了一個人。
+  YU:等咗咁耐，我影咗三百張排隊相，張張後面都多咗一個人。
+  JA:待ってる間に行列の写真を三百枚撮ったけど、どの写真も後ろに一人増えてるの。
+#206 data.20682227f9 sp= fl=[] @outpost.json:.CUSTOMERS[2].lines[0];outpost.json:.CUSTOMERS[2].say.q[0]
+  ZH:先買件紙衣，短褲都已經輸掉了。
+  YU:買件紙衫先，條短褲已經輸埋落去。
+  JA:先に紙の服を一着くれ。半ズボンまでスッちまった。
+#207 data.6afbf732dc sp= fl=[] @outpost.json:.CUSTOMERS[2].lines[1];outpost.json:.CUSTOMERS[2].say.q[1]
+  ZH:老闆，那張床能不能擲硬幣定價錢？
+  YU:老闆，張床可唔可以擲公字定價錢？
+  JA:店主、あのベッド、コイン投げで値段を決めないか？
+#208 data.0547f561f6 sp= fl=[] @outpost.json:.CUSTOMERS[2].lines[2];outpost.json:.CUSTOMERS[2].say.q[2]
+  ZH:上次我連自己的命都押上了，開出來的結果……就是你現在看到的。
+  YU:上次我連自己條命都押埋，開出嚟嘅結果……就係你而家見到嘅。
+  JA:前回は自分の命まで賭けた。出た結果は……今あんたが見てるとおりだ。
+#209 data.5e67b97b3b sp= fl=[] @outpost.json:.CUSTOMERS[2].lines[3];outpost.json:.CUSTOMERS[2].say.buy[0]
+  ZH:買到了！這件紙衣一定旺我，今晚翻本。
+  YU:買中！呢件紙衫實旺我，今晚翻本。
+  JA:買えた！この紙の服は絶対ツキを呼ぶ。今夜こそ取り返す。
+#210 data.029ac18057 sp= fl=[] @outpost.json:.CUSTOMERS[2].say.vol[0]
+  ZH:打孤魂？賠率多少？……不管了，押大！
+  YU:打孤魂？賠率幾多？……唔理喇，買大！
+  JA:霊退治？オッズはいくらだ？……ええい、大に張る！
+#211 data.eabe22a858 sp= fl=[] @outpost.json:.CUSTOMERS[2].say.wait[0]
+  ZH:還沒輪到我？我賭下一個也不是我。
+  YU:仲未到我？我賭下一個都唔係我。
+  JA:まだ俺の番じゃない？次も俺じゃないほうに賭ける。
+#212 data.e495fdd6b3 sp= fl=[] @outpost.json:.CUSTOMERS[30].lines[0];outpost.json:.CUSTOMERS[30].say.q[0]
+  ZH:不用開門，我從門縫進來換錢。
+  YU:唔使開門，我喺門罅入嚟換錢。
+  JA:戸は開けなくていい。ドアの隙間から入って両替する。
+#213 data.78aa69f22c sp= fl=[] @outpost.json:.CUSTOMERS[30].lines[1];outpost.json:.CUSTOMERS[30].say.q[1]
+  ZH:蕉葉糯米卷扁扁的，跟我差不多厚，我吃剛剛好。
+  YU:蕉葉糯米卷扁扁哋，同我差唔多厚，我食啱啱好。
+  JA:バナナの葉のもち米巻きは平べったくて、俺と同じくらいの厚さだ。食べるのにちょうどいい。
+#214 data.2ed8b827c8 sp= fl=[] @outpost.json:.CUSTOMERS[30].lines[2];outpost.json:.CUSTOMERS[30].say.buy[0]
+  ZH:包好一點，把我一起捲進去也行，我很薄。
+  YU:包好啲，連我一齊捲埋都得，我好薄。
+  JA:しっかり包んでくれ。なんなら俺ごと巻いてもいい。薄いからな。
+#215 data.9346f7d9cc sp= fl=[] @outpost.json:.CUSTOMERS[30].say.vol[0]
+  ZH:我從圍欄的縫鑽出去，他們以為我是一片落葉。
+  YU:我由圍欄條罅鑽出去，佢哋以為我係塊落葉。
+  JA:柵の隙間からすり抜ける。あいつら、俺を落ち葉だと思うぞ。
+#216 data.730112f13f sp= fl=[] @outpost.json:.CUSTOMERS[30].say.wait[0]
+  ZH:排太久，一陣風把我整片掀起來，差點飛到碼頭去。
+  YU:排得耐，陣風吹到我成塊揭起，差啲飛咗去碼頭。
+  JA:並びすぎて、風で体ごとめくれ上がった。もう少しで桟橋まで飛ばされるところだった。
+#217 data.8cb51953df sp= fl=[] @outpost.json:.CUSTOMERS[31].lines[0];outpost.json:.CUSTOMERS[31].say.q[0]
+  ZH:我是紙做的，下水很危險，所以要個救生圈……也是紙做的？
+  YU:我紙造㗎，落水好危險，所以要個救生圈……都係紙造㗎？
+  JA:紙でできているので、水に入るのは危ないんです。だから浮き輪を……これも紙ですか？
+#218 data.e4f9eb6be6 sp= fl=[] @outpost.json:.CUSTOMERS[31].lines[1];outpost.json:.CUSTOMERS[31].say.q[1]
+  ZH:麻煩換錢，我的冥幣濕了，晾乾還能用嗎？
+  YU:換錢唔該，我啲冥幣濕咗，晾乾仲用唔用得？
+  JA:両替をお願いします。冥銭が濡れてしまって……乾かせばまだ使えますか？
+#219 data.e2034db5dc sp= fl=[] @outpost.json:.CUSTOMERS[31].lines[2];outpost.json:.CUSTOMERS[31].say.buy[0]
+  ZH:謝謝。有了它，下雨我的臉也不會溶掉了。
+  YU:多謝。有咗佢，落雨我塊面都唔會溶喇。
+  JA:ありがとうございます。これがあれば、雨が降っても顔が溶けません。
+#220 data.a694cc7111 sp= fl=[] @outpost.json:.CUSTOMERS[31].say.vol[0]
+  ZH:紙紮人守圍欄，最怕火和水……這裡兩樣都有。我照樣去。
+  YU:紙紮人守圍欄，最驚火同水……呢度兩樣都有。我照去。
+  JA:紙人形が柵を守るなら、いちばん怖いのは火と水……ここには両方あります。それでも行きます。
+#221 data.0e15fad648 sp= fl=[] @outpost.json:.CUSTOMERS[31].say.wait[0]
+  ZH:等這麼久，河口的濕氣讓我的腰都軟了。
+  YU:等咁耐，河口啲濕氣令到我條腰都軟晒。
+  JA:待っているうちに、河口の湿気で腰がふにゃふにゃになりました。
+#222 data.52f664849f sp= fl=[] @outpost.json:.CUSTOMERS[32].lines[0];outpost.json:.CUSTOMERS[32].say.q[0]
+  ZH:押送。船票，兩張。
+  YU:押送。船飛，兩張。
+  JA:護送だ。船の切符、二枚。
+#223 data.1efa8425ba sp= fl=[] @outpost.json:.CUSTOMERS[32].lines[1];outpost.json:.CUSTOMERS[32].say.q[1]
+  ZH:又一個。不用找。
+  YU:又一個。唔使找。
+  JA:また一人。釣りはいらん。
+#224 data.9107b61d53 sp= fl=[] @outpost.json:.CUSTOMERS[32].lines[2];outpost.json:.CUSTOMERS[32].say.buy[0]
+  ZH:天下太平。收下。
+  YU:天下太平。收。
+  JA:天下太平。受け取っておく。
+#225 data.7268ee9e48 sp= fl=[] @outpost.json:.CUSTOMERS[32].say.vol[0]
+  ZH:我不加入。我只負責押他們走。
+  YU:我唔加入。我只係押佢哋走。
+  JA:俺は加わらん。こいつらを連れていくだけだ。
+#226 data.6514185711 sp= fl=[] @outpost.json:.CUSTOMERS[32].say.wait[0]
+  ZH:我不趕。他們趕。
+  YU:我唔趕。佢哋趕。
+  JA:俺は急がん。急ぐのは、こいつらだ。
+#227 data.496ff78184 sp= fl=[] @outpost.json:.CUSTOMERS[33].lines[0];outpost.json:.CUSTOMERS[33].say.q[0]
+  ZH:外賣要新鮮的，拜託……我知道我沒資格說這句。
+  YU:外賣要新鮮嗰啲，唔該……我知我無資格講呢句。
+  JA:デリバリーは新鮮なのでお願いします……ぼくに言う資格がないのは、わかってます。
+#228 data.7024a0a656 sp= fl=[] @outpost.json:.CUSTOMERS[33].lines[1];outpost.json:.CUSTOMERS[33].say.q[1]
+  ZH:買完馬上走，廁所在哪你快點告訴我。
+  YU:買完即刻走，廁所喺邊你快啲話我知。
+  JA:買ったらすぐ帰ります。トイレどこですか、早く教えてください。
+#229 data.23068dc5e8 sp= fl=[] @outpost.json:.CUSTOMERS[33].lines[2];outpost.json:.CUSTOMERS[33].say.buy[0]
+  ZH:謝謝……是新鮮的吧？（聞了三次才肯收下）
+  YU:多謝……新鮮㗎嘛？（聞咗三次先肯收）
+  JA:ありがとうございます……新鮮、ですよね？（三回においをかいでから、やっと受け取る）
+#230 data.d1550f1d6c sp= fl=[] @outpost.json:.CUSTOMERS[33].say.vol[0]
+  ZH:我去圍欄。他們一靠近，聞到那股味道就會自己走。
+  YU:我去圍欄。佢哋一埋身，聞到陣味就會自己走。
+  JA:柵に行きます。あいつら、近づいたら、あのにおいで勝手に逃げていきますから。
+#231 data.a5734dc8eb sp= fl=[] @outpost.json:.CUSTOMERS[33].say.wait[0]
+  ZH:等這麼久，我的肚子已經開始倒數了。
+  YU:等咁耐，我個肚已經開始倒數。
+  JA:こんなに待ったので、お腹がもうカウントダウンを始めてます。
+#232 data.0f1837cb82 sp= fl=[] @outpost.json:.CUSTOMERS[34].lines[0];outpost.json:.CUSTOMERS[34].say.q[0]
+  ZH:哈哈哈……午夜場是單口喜劇嗎？不是？哈哈哈，那更好笑。
+  YU:哈哈哈……午夜場係咪棟篤笑？唔係？哈哈哈，咁更好笑。
+  JA:ハハハ……レイトショーってスタンダップコメディ？違う？ハハハ、余計おかしい。
+#233 data.962d0e564e sp= fl=[] @outpost.json:.CUSTOMERS[34].lines[1];outpost.json:.CUSTOMERS[34].say.q[1]
+  ZH:那隻錶停在三點？哈……不好意思，我停不下來。
+  YU:隻錶停咗喺三點？哈……唔好意思，我停唔到。
+  JA:あの時計、3時で止まってる？ハ……ごめん、俺は止まらないんだ。
+#234 data.0cb1ce3a88 sp= fl=[] @outpost.json:.CUSTOMERS[34].lines[2];outpost.json:.CUSTOMERS[34].say.buy[0]
+  ZH:哈哈……收到了，謝謝……哈哈哈，為什麼我在哭？
+  YU:哈哈……收到喇，多謝……哈哈哈，點解我會喊嘅？
+  JA:ハハ……受け取った、ありがとう……ハハハ、なんで俺、泣いてるんだ？
+#235 data.8889f771c9 sp= fl=[] @outpost.json:.CUSTOMERS[34].say.vol[0]
+  ZH:我一笑，他們也跟著笑，笑到沒力氣打。
+  YU:我一笑，佢哋都跟住笑，笑到冇力打。
+  JA:俺が笑うと、あいつらもつられて笑う。笑いすぎて戦う力もなくなる。
+#236 data.22f58f5c26 sp= fl=[] @outpost.json:.CUSTOMERS[34].say.wait[0]
+  ZH:等這麼久……哈哈……其實一點都不好笑，但我停不下來。
+  YU:等咁耐……哈哈……其實一啲都唔好笑，但我停唔到。
+  JA:こんなに待って……ハハ……ほんとは全然おかしくないのに、止まらないんだ。
+#237 data.97b2ad0052 sp= fl=[] @outpost.json:.CUSTOMERS[35].lines[0];outpost.json:.CUSTOMERS[35].say.q[0]
+  ZH:哇！！……咦，原來是你的櫃檯。
+  YU:哇！！……咦，原來係你個櫃台。
+  JA:うわっ！！……あれ、ここのカウンターか。
+#238 data.ed905dae21 sp= fl=[] @outpost.json:.CUSTOMERS[35].lines[1];outpost.json:.CUSTOMERS[35].say.q[1]
+  ZH:電影票要靠門口那排，嚇到也跑得快一點。
+  YU:戲飛要近門口嗰行，嚇親都走得快啲。
+  JA:映画の切符は出口に近い列で。びっくりしても早く逃げられるから。
+#239 data.451be60709 sp= fl=[] @outpost.json:.CUSTOMERS[35].lines[2];outpost.json:.CUSTOMERS[35].say.buy[0]
+  ZH:（拿到貨那一下自己嚇了一跳）哇！……是我的東西，是我的東西。
+  YU:（攞到貨嗰下自己嚇親）哇！……係我啲嘢，係我啲嘢。
+  JA:（品物を受け取った瞬間、自分でびくっとする）うわっ！……僕のだ、僕の買ったやつだ。
+#240 data.0412ded777 sp= fl=[] @outpost.json:.CUSTOMERS[35].say.vol[0]
+  ZH:去、去圍欄？好……我負責尖叫，他們負責害怕。
+  YU:去、去圍欄？好……我負責尖叫，佢哋負責驚。
+  JA:さ、柵へ？わかった……僕が悲鳴を上げる係、あいつらが怖がる係で。
+#241 data.a079f736e8 sp= fl=[] @outpost.json:.CUSTOMERS[35].say.wait[0]
+  ZH:排這麼久，我已經被自己的影子嚇了四次。
+  YU:排咁耐，我已經畀自己個影嚇咗四次。
+  JA:並んでる間に、もう自分の影に四回びっくりした。
+#242 data.d444ceb18c sp= fl=[] @outpost.json:.CUSTOMERS[36].lines[0];outpost.json:.CUSTOMERS[36].say.q[0]
+  ZH:那輛跑車隔三間，後座租給兩個學生，月底收租。
+  YU:架跑車劏三格，後座租畀兩個學生，月尾收數。
+  JA:あのスポーツカー、三部屋に仕切って、後部座席は学生二人に貸すの。家賃は月末に回収。
+#243 data.ffbc62ff77 sp= fl=[] @outpost.json:.CUSTOMERS[36].lines[1];outpost.json:.CUSTOMERS[36].say.q[1]
+  ZH:那隻錶停了？好，交租日永遠都是今天。
+  YU:隻錶停咗？好，交租日永遠都係今日。
+  JA:あの時計、止まってる？いいわね。家賃の支払日は永遠に今日。
+#244 data.7feea9960b sp= fl=[] @outpost.json:.CUSTOMERS[36].lines[2];outpost.json:.CUSTOMERS[36].say.buy[0]
+  ZH:收據寫「雜費」。下個月起，雜費漲價。
+  YU:收據寫「雜費」。下個月起，雜費加價。
+  JA:領収書は『雑費』で。来月から雑費は値上げね。
+#245 data.dd9faedfd6 sp= fl=[] @outpost.json:.CUSTOMERS[36].say.vol[0]
+  ZH:圍欄外面那塊地，我隔成十格，一格放一個義勇軍。
+  YU:圍欄外面嗰塊地，我劏開十格，一格擺一個義勇軍。
+  JA:柵の外の土地、十区画に仕切ったわ。一区画に義勇兵一人ずつ。
+#246 data.3c1d830386 sp= fl=[] @outpost.json:.CUSTOMERS[36].say.wait[0]
+  ZH:等這麼久？好，以後排隊的位置也要收租。我說第二次！
+  YU:等咁耐？好，以後排隊位都要收租。我講第二次！
+  JA:こんなに待たせるの？いいわ、これからは行列の場所にも家賃を取る。二度は言わないよ！
+#247 data.ca2207984d sp= fl=[] @outpost.json:.CUSTOMERS[37].lines[0];outpost.json:.CUSTOMERS[37].say.q[0]
+  ZH:那支 iFon 有 Wi-Fi 嗎？沒 Wi-Fi 我不要。
+  YU:部 iFon 有冇 Wi-Fi？冇 Wi-Fi 我唔要。
+  JA:そのiFon、Wi-Fiある？Wi-Fiなしならいらない。
+#248 data.3bdffecf41 sp= fl=[] @outpost.json:.CUSTOMERS[37].lines[1];outpost.json:.CUSTOMERS[37].say.q[1]
+  ZH:排隊好無聊，能不能組隊排？
+  YU:排隊好悶，有冇得組隊排？
+  JA:並ぶの退屈。パーティー組んで並べない？
+#249 data.b910673ada sp= fl=[] @outpost.json:.CUSTOMERS[37].lines[2];outpost.json:.CUSTOMERS[37].say.buy[0]
+  ZH:GG，成功入手！先存檔。
+  YU:GG，成功入手！存檔先。
+  JA:GG、入手成功！まずセーブ。
+#250 data.5045477fb0 sp= fl=[] @outpost.json:.CUSTOMERS[37].say.vol[0]
+  ZH:組隊！我扛著，你們輸出。這次一定要看到最後一關。
+  YU:組隊！我頂住，你哋輸出。今次一定見到最後一關。
+  JA:パーティー組むぞ！俺がタンク、お前らはアタッカー。今度こそラスボスまで見る。
+#251 data.193d57fe66 sp= fl=[] @outpost.json:.CUSTOMERS[37].say.wait[0]
+  ZH:卡了……整條隊伍卡住了！
+  YU:Lag 咗……成條隊 lag 咗！
+  JA:ラグってる……列ごとラグってる！
+#252 data.19e940fb31 sp= fl=[] @outpost.json:.CUSTOMERS[38].lines[0];outpost.json:.CUSTOMERS[38].say.q[0]
+  ZH:我要一輛跑車，跟我一樣是紙做的，聊得來。
+  YU:我要架跑車，同我一樣係紙，傾到偈。
+  JA:スポーツカーを一台。わたしと同じ紙製なので、話が合いそうです。
+#253 data.0408b0bd8a sp= fl=[] @outpost.json:.CUSTOMERS[38].lines[1];outpost.json:.CUSTOMERS[38].say.q[1]
+  ZH:我媽……不是，我主人燒我下來時沒有手機，今晚補上。
+  YU:我媽……唔係，我主人燒我落嚟嗰陣冇手機，今晚補返。
+  JA:お母さ……いえ、ご主人がわたしを燃やして送ってくれたとき、スマホがなかったんです。今夜、それを補います。
+#254 data.2e9d110480 sp= fl=[] @outpost.json:.CUSTOMERS[38].lines[2];outpost.json:.CUSTOMERS[38].say.buy[0]
+  ZH:那輛車跟我一樣輕，我們走得很快。
+  YU:架車同我一樣輕，我哋行得好快。
+  JA:この車、わたしと同じくらい軽いんです。一緒に速く走れます。
+#255 data.9b893cc123 sp= fl=[] @outpost.json:.CUSTOMERS[38].say.vol[0]
+  ZH:開紙紮跑車衝下去！……開慢一點，有人教過我。
+  YU:揸紙紮跑車衝落去！……揸慢啲，有人教過我。
+  JA:紙細工のスポーツカーで突っ込みます！……ゆっくり運転しなさいって、教わったんでした。
+#256 data.4c9440c622 sp= fl=[] @outpost.json:.CUSTOMERS[38].say.wait[0]
+  ZH:等太久，一陣風吹過，我和那輛車都飛了半條街。
+  YU:等太耐，一陣風吹過，我同架車都飛咗半條街。
+  JA:待ちすぎて、ひと吹きの風で、わたしも車も通りの半分まで飛ばされました。
+#257 data.c949680693 sp= fl=[] @outpost.json:.CUSTOMERS[39].lines[0];outpost.json:.CUSTOMERS[39].say.q[0]
+  ZH:手機不用好，會回訊息就行。不要只回「哦」。
+  YU:部手機唔使好，識覆字就得。唔好淨係覆「哦」。
+  JA:スマホはいいのじゃなくていい。返信ができればいいの。「ふーん」だけはやめて。
+#258 data.f7f09c56af sp= fl=[] @outpost.json:.CUSTOMERS[39].lines[1];outpost.json:.CUSTOMERS[39].say.q[1]
+  ZH:電影票兩張……一張吧。習慣了。
+  YU:戲飛兩張……一張啦。習慣咗。
+  JA:映画の切符、二枚……やっぱり一枚。慣れてるから。
+#259 data.b9a612b53d sp= fl=[] @outpost.json:.CUSTOMERS[39].lines[2];outpost.json:.CUSTOMERS[39].say.q[2]
+  ZH:電梯每層都停，因為我想有人進來。
+  YU:升降機每層都停，因為我想有人入嚟。
+  JA:エレベーターがどの階にも止まるのは、誰かに乗ってきてほしいから。
+#260 data.3dfa220c69 sp= fl=[] @outpost.json:.CUSTOMERS[39].lines[3];outpost.json:.CUSTOMERS[39].say.buy[0]
+  ZH:你說了「非常感謝」？……你是今晚第一個說超過一個字的。
+  YU:你講咗「多謝晒」？……你係今晚第一個講多過一個字嘅。
+  JA:「どうもありがとう」って言った？……今夜、ひと言より長くしゃべってくれたの、あなたが初めて。
+#261 data.3ad6ce5274 sp= fl=[] @outpost.json:.CUSTOMERS[39].say.vol[0]
+  ZH:我不打架。不過他們走進電梯，我會每層都停。
+  YU:我唔打交。不過佢哋行入升降機，我會每層都停。
+  JA:わたしは戦わない。でも、あいつらがエレベーターに乗ったら、全部の階に止めてやる。
+#262 data.0b2e1045fa sp= fl=[] @outpost.json:.CUSTOMERS[39].say.wait[0]
+  ZH:等這麼久，我已經打了七段字，全部刪掉了。
+  YU:等咁耐，我已經打咗七段字，全部刪晒。
+  JA:待ってる間に、メッセージを七通打って、全部消した。
+#263 data.1815a78a3e sp= fl=[] @outpost.json:.CUSTOMERS[3].lines[0][0];outpost.json:.CUSTOMERS[3].say.q[0][0]
+  ZH:不好意思！我踩到你的影子……你是不是沒有影子？
+  YU:唔好意思！我踩親你條影……你係咪冇影㗎？
+  JA:すみません！影を踏んじゃいました……あれ、影がないんですか？
+#264 data.24d7a63c81 sp= fl=[] @outpost.json:.CUSTOMERS[3].lines[0][1];outpost.json:.CUSTOMERS[3].say.q[0][1]
+  ZH:對不起！我踩到你的影子……咦，你是不是沒有影子？
+  JA:すみません！影を踏んじゃいました……あれ、影がないんですか？
+#265 data.0955b5b53c sp= fl=[] @outpost.json:.CUSTOMERS[3].lines[1];outpost.json:.CUSTOMERS[3].say.q[1]
+  ZH:這次我一定拿得穩，上次摔了三碗不算。
+  YU:今次我一定拎得穩，上次跌咗三碗唔計。
+  JA:今度こそしっかり持ちます。前回三杯落としたのはノーカウントで。
+#266 data.9932c9802c sp= fl=[] @outpost.json:.CUSTOMERS[3].lines[2];outpost.json:.CUSTOMERS[3].say.buy[0]
+  ZH:拿到了！……別看，是它自己掉到地上的。
+  YU:拎到喇！……唔好望，佢自己跌落地㗎。
+  JA:受け取りました！……見ないでください、勝手に落ちたんです。
+#267 data.20215ea6c5 sp= fl=[] @outpost.json:.CUSTOMERS[3].say.vol[0]
+  ZH:我去守圍欄！放心，我摔倒也會往孤魂那邊摔。
+  YU:我去守圍欄！放心，我跌都會跌向孤魂嗰邊。
+  JA:柵の見張り、行きます！大丈夫、転ぶときは身寄りのない魂のほうに転びますから。
+#268 data.22c3b832f1 sp= fl=[] @outpost.json:.CUSTOMERS[3].say.wait[0]
+  ZH:我站好等著……哎，我站到隔壁攤去了。
+  YU:我企定定等……哎，我企咗去隔籬檔。
+  JA:ちゃんと立って待ってます……あっ、隣の屋台の前に立ってました。
+#269 data.916f502862 sp= fl=[] @outpost.json:.CUSTOMERS[40].lines[0];outpost.json:.CUSTOMERS[40].say.q[0]
+  ZH:爆米花要醋溜？那我看電影哭的時候，可以說是酸到哭。
+  YU:爆谷要醋溜？咁我睇戲喊嗰陣，可以話係酸到喊。
+  JA:ポップコーンに酢がらめ？では、映画を観て泣いても、酸っぱくて泣いたと言えますね。
+#270 data.0b6ad4fb4b sp= fl=[] @outpost.json:.CUSTOMERS[40].lines[1];outpost.json:.CUSTOMERS[40].say.q[1]
+  ZH:一張午夜場、一桶爆米花——我上次也是這麼說，之後就沒再走出來。
+  YU:一張午夜場、一桶爆谷——我上次都係咁講，之後就冇再行出嚟。
+  JA:レイトショーを一枚、ポップコーンをひとつ——前回もそう言って、それきり出てこられませんでした。
+#271 data.6c0045913d sp= fl=[] @outpost.json:.CUSTOMERS[40].lines[2];outpost.json:.CUSTOMERS[40].say.buy[0]
+  ZH:跟進事項：爆米花已收，安全帽已戴。謝謝。
+  YU:跟進事項：爆谷已收，頭盔已戴。多謝。
+  JA:確認事項：ポップコーン受領済み、ヘルメット着用済み。ありがとうございます。
+#272 data.8ec820f5c9 sp= fl=[] @outpost.json:.CUSTOMERS[40].say.vol[0]
+  ZH:我去圍欄開路！叭叭！借過！
+  YU:我去圍欄開路！叭叭！借借！
+  JA:柵まで道を開けます！プップー！どいてどいて！
+#273 data.b9d81c8a0b sp= fl=[] @outpost.json:.CUSTOMERS[40].say.wait[0]
+  ZH:我提出一點跟進：我已經等了三個綠燈。
+  YU:我作出一點跟進：我已經等咗三個綠燈。
+  JA:一点、確認させてください。私はすでに青信号を三回待ちました。
+#274 data.79f9cd5ae7 sp= fl=[] @outpost.json:.CUSTOMERS[41].lines[0];outpost.json:.CUSTOMERS[41].say.q[0]
+  ZH:我的樣子是不是很普通？……不用回答，穿套西裝就沒人注意。
+  YU:我個樣係咪好普通？……唔使答，著套西裝就冇人留意。
+  JA:私の顔、ごく普通ですよね？……お答えは結構です。スーツさえ着れば、誰も気にしませんから。
+#275 data.3e1e4dd251 sp= fl=[] @outpost.json:.CUSTOMERS[41].lines[1];outpost.json:.CUSTOMERS[41].say.q[1]
+  ZH:表格「相片」那一格，我能不能留空？
+  YU:表格『相片』嗰格，我可唔可以留空？
+  JA:書類の『写真』欄、空欄でもよろしいでしょうか？
+#276 data.2809797063 sp= fl=[] @outpost.json:.CUSTOMERS[41].lines[2];outpost.json:.CUSTOMERS[41].say.buy[0]
+  ZH:謝謝。穿上之後，終於像個人了——也就是，像其他人。
+  YU:多謝。著上身，終於似個人——即係，似其他人。
+  JA:ありがとうございます。着てみたら、やっと人並みになれました——つまり、他のみなさんと同じに。
+#277 data.1953856e8b sp= fl=[] @outpost.json:.CUSTOMERS[41].say.vol[0]
+  ZH:他們看著我這張什麼都沒有的臉，會看見自己。我去嚇他們。
+  YU:佢哋望住我塊冇嘢嘅面，會見到自己。我去嚇佢哋。
+  JA:何もない私の顔を見ると、あいつらは自分自身が見えるんです。脅かしてきます。
+#278 data.eeae93fb94 sp= fl=[] @outpost.json:.CUSTOMERS[41].say.wait[0]
+  ZH:等這麼久，我的臉開始長出一個表情……是無聊。
+  YU:等咁耐，我塊面開始生出一個表情……係悶。
+  JA:待っているうちに、顔に表情が一つ生えてきました……退屈、です。
+#279 data.f33c611e67 sp= fl=[] @outpost.json:.CUSTOMERS[42].lines[0];outpost.json:.CUSTOMERS[42].say.q[0]
+  ZH:不好意思，我的脖子先排到了，身體還在電梯口。
+  YU:唔好意思，我條頸先排到，個身仲喺電梯口。
+  JA:ごめんなさい、首が先に並んじゃって。体はまだエレベーターの前なの。
+#280 data.e14c1256ec sp= fl=[] @outpost.json:.CUSTOMERS[42].lines[1];outpost.json:.CUSTOMERS[42].say.q[1]
+  ZH:我伸過去看看隔壁格子在做什麼，馬上回來。
+  YU:我伸過去睇吓隔離格做緊乜，就返嚟。
+  JA:ちょっと隣のブースが何してるか見てくるわね。すぐ戻るから。
+#281 data.b881a285a0 sp= fl=[] @outpost.json:.CUSTOMERS[42].lines[2];outpost.json:.CUSTOMERS[42].say.buy[0]
+  ZH:收到了。我的脖子會帶它回去，身體晚點才到。
+  YU:收到。我條頸會帶佢返去，個身遲啲先到。
+  JA:受け取ったわ。首が先に持って帰るから、体はあとから着くの。
+#282 data.ffc6cdedbe sp= fl=[] @outpost.json:.CUSTOMERS[42].say.vol[0]
+  ZH:我的脖子繞圍欄一圈，誰靠近就纏住誰。
+  YU:我條頸繞圍欄一圈，邊個埋嚟就纏住邊個。
+  JA:わたしの首で柵をぐるりと一周巻いて、近づいたやつから絡め取るわ。
+#283 data.1c101ffe3b sp= fl=[] @outpost.json:.CUSTOMERS[42].say.wait[0]
+  ZH:排這麼久，我的脖子已經伸到頂樓去看人家開會了。
+  YU:排咁耐，我條頸已經伸咗上頂樓睇人哋開會。
+  JA:並んでる間に、首が最上階まで伸びて、よその会議をのぞいてきちゃった。
+#284 data.356b0dc9a0 sp= fl=[] @outpost.json:.CUSTOMERS[43].lines[0];outpost.json:.CUSTOMERS[43].say.q[0]
+  ZH:你……叫得出我的名字嗎？……叫不出也沒關係，湯一碗，謝謝。
+  YU:你……叫得出我個名？……叫唔到都唔緊要，碗湯唔該。
+  JA:僕の名前……呼べますか？……呼べなくても構いません。スープを一杯、お願いします。
+#285 data.75df6fd9f8 sp= fl=[] @outpost.json:.CUSTOMERS[43].lines[1];outpost.json:.CUSTOMERS[43].say.q[1]
+  ZH:我越來越淡，表格記得用深色筆寫。
+  YU:我越嚟越淡，張表記得用深色筆。
+  JA:僕、どんどん薄くなってるので、書類は濃いペンで書いてくださいね。
+#286 data.c80fa8a024 sp= fl=[] @outpost.json:.CUSTOMERS[43].lines[2];outpost.json:.CUSTOMERS[43].say.buy[0]
+  ZH:謝謝……我捧著這碗湯，湯好像比我還實在。
+  YU:多謝……我揸住碗湯，碗湯好似實過我。
+  JA:ありがとうございます……このスープを抱えてると、スープのほうが僕よりよっぽど確かにここにある気がします。
+#287 data.7778f5166f sp= fl=[] @outpost.json:.CUSTOMERS[43].say.vol[0]
+  ZH:鬼也怕聻。我站在圍欄邊，他們就不敢靠近。
+  YU:鬼都驚聻。我企喺圍欄，佢哋就唔敢埋嚟。
+  JA:幽霊も聻を怖がるんです。僕が柵のそばに立てば、あいつらは近寄れません。
+#288 data.e7a04c78d2 sp= fl=[] @outpost.json:.CUSTOMERS[43].say.wait[0]
+  ZH:等這麼久，我淡到客人直接穿過我排隊。
+  YU:等咁耐，我淡到啲客直接穿過我排隊。
+  JA:待ちすぎて薄くなって、お客さんが僕をすり抜けて並んでいきます。
+#289 data.f754f64c95 sp= fl=[] @outpost.json:.CUSTOMERS[44].lines[0];outpost.json:.CUSTOMERS[44].say.q[0]
+  ZH:這個加班頭燈要插電嗎？插座在哪？
+  YU:個加班頭燈插唔插電㗎？插蘇喺邊？
+  JA:この残業ヘッドライト、コンセントいるのか？コンセントはどこだ？
+#290 data.ac7513316b sp= fl=[] @outpost.json:.CUSTOMERS[44].lines[1];outpost.json:.CUSTOMERS[44].say.q[1]
+  ZH:那張躺椅有沒有鐵框？有就別讓我坐。
+  YU:張躺椅有冇鐵框？有就唔好俾我坐。
+  JA:あのデッキチェア、鉄のフレームか？それなら俺を座らせるな。
+#291 data.302b49136f sp= fl=[] @outpost.json:.CUSTOMERS[44].lines[2];outpost.json:.CUSTOMERS[44].say.buy[0]
+  ZH:收到了！（頭髮又豎高了一點）
+  YU:收到！（啲頭髮又企高咗少少）
+  JA:受け取った！（髪がまた少し逆立った）
+#292 data.9dc0673f09 sp= fl=[] @outpost.json:.CUSTOMERS[44].say.vol[0]
+  ZH:我去圍欄當電網。有什麼事，千萬別碰我。
+  YU:我去圍欄做電網。有咩事，千祈唔好掂我。
+  JA:柵で電気柵になってやる。何があっても、絶対に俺に触るなよ。
+#293 data.8d40bc97ff sp= fl=[] @outpost.json:.CUSTOMERS[44].say.wait[0]
+  ZH:等這麼久，我已經幫整條街的燈充滿電了。
+  YU:等咁耐，我已經幫成條街啲燈叉滿電。
+  JA:こんなに待ったから、通りじゅうの明かりをフル充電しといた。
+#294 data.c3bda2217a sp= fl=[] @outpost.json:.CUSTOMERS[45].lines[0];outpost.json:.CUSTOMERS[45].say.q[0]
+  ZH:孟婆湯去冰，謝謝，我自己就是冰。
+  YU:孟婆湯走冰，唔該，我自己已經係冰。
+  JA:孟婆スープ、氷抜きで。俺自身が氷だから。
+#295 data.c1e9fd2b4e sp= fl=[] @outpost.json:.CUSTOMERS[45].lines[1];outpost.json:.CUSTOMERS[45].say.q[1]
+  ZH:褲子長一點，上次穿短褲去看雪，你知道結果。
+  YU:條褲長啲，上次著短褲去睇雪，你知結果。
+  JA:ズボンは長めで。前に半ズボンで雪を見に行って、どうなったかはわかるだろ。
+#296 data.32f145757d sp= fl=[] @outpost.json:.CUSTOMERS[45].lines[2];outpost.json:.CUSTOMERS[45].say.buy[0]
+  ZH:哈啾……謝謝，褲子夠長，今年冬天不用怕了。
+  YU:哈啾……多謝，條褲夠長，今年冬天唔使驚。
+  JA:ハックション……ありがとう。このズボンなら丈は十分。今年の冬は怖くない。
+#297 data.587d077f70 sp= fl=[] @outpost.json:.CUSTOMERS[45].say.vol[0]
+  ZH:我呵一口氣，他們整排凍住。
+  YU:我呵一啖氣，佢哋成排凍住。
+  JA:はあっと息を吐けば、あいつら一列まるごと凍りつく。
+#298 data.c72244eb4f sp= fl=[] @outpost.json:.CUSTOMERS[45].say.wait[0]
+  ZH:等這麼久，我在你的櫃檯上結了一層霜。
+  YU:等咁耐，我喺你個櫃台結咗層霜。
+  JA:待ってる間に、あんたのカウンターに霜が一枚張っちまった。
+#299 data.08683f38db sp= fl=[] @outpost.json:.CUSTOMERS[46].lines[0];outpost.json:.CUSTOMERS[46].say.q[0]
+  ZH:今晚第一天上班，西裝要最便宜那套。
+  YU:今晚第一日返工，套西裝要最便宜嗰套。
+  JA:今夜が初出勤なんです。スーツはいちばん安いのを。
+#300 data.c21f131e58 sp= fl=[] @outpost.json:.CUSTOMERS[46].lines[1];outpost.json:.CUSTOMERS[46].say.q[1]
+  ZH:湯喝完會不會忘了自己為什麼要上班？那我要大碗。
+  YU:湯飲完會唔會唔記得自己點解要返工？咁我要大碗。
+  JA:スープを飲んだら、なんで出勤してるのか忘れちゃうんですか？じゃあ大盛りで。
+#301 data.c9200bacb5 sp= fl=[] @outpost.json:.CUSTOMERS[46].lines[2];outpost.json:.CUSTOMERS[46].say.buy[0]
+  ZH:謝謝。穿著這套西裝，進了大堂沒人會發現我是新來的。
+  YU:多謝。著住套西裝，入到大堂冇人會發覺我係新嚟。
+  JA:ありがとうございます。このスーツを着ていけば、ロビーに入っても新人だってばれませんね。
+#302 data.71a786c768 sp= fl=[] @outpost.json:.CUSTOMERS[46].say.vol[0]
+  ZH:上班第一天就去守圍欄？……好，至少不用開會。
+  YU:返工第一日就去守圍欄？……好，最少唔使開會。
+  JA:初日から柵の見張りですか？……まあ、少なくとも会議には出なくて済みますね。
+#303 data.f65f16db46 sp= fl=[] @outpost.json:.CUSTOMERS[46].say.wait[0]
+  ZH:排到報到時間都過了……那我是不是第一天就遲到？
+  YU:排到入職時間都過咗……咁我係咪第一日就遲到？
+  JA:並んでるうちに出社時刻を過ぎちゃった……ってことは、初日から遅刻ですか？
+#304 data.8cdc6fb5a5 sp= fl=[] @outpost.json:.CUSTOMERS[47].lines[0];outpost.json:.CUSTOMERS[47].say.q[0]
+  ZH:集團保安，頂樓那張躺椅是主席的位子，搬上去前要填表。
+  YU:集團保安，頂樓張躺椅係主席位，搬上去之前要填表。
+  JA:本社警備だ。最上階のあのデッキチェアは総帥の席だ。運び上げる前に申請書を出せ。
+#305 data.b5025fc60a sp= fl=[] @outpost.json:.CUSTOMERS[47].lines[1];outpost.json:.CUSTOMERS[47].say.q[1]
+  ZH:主席開會中，開了一千年，椅子也該換了。
+  YU:主席開會中，開咗一千年，張椅都要換喇。
+  JA:総帥は会議中だ。もう千年続いている。椅子もそろそろ替え時だろう。
+#306 data.9a9fb13d9f sp= fl=[] @outpost.json:.CUSTOMERS[47].lines[2];outpost.json:.CUSTOMERS[47].say.buy[0]
+  ZH:收妥。請簽名、蓋章、填日期，一式三份。
+  YU:收妥。請簽名、蓋印、填日期，一式三份。
+  JA:受領した。署名、押印、日付を記入。三部複写でな。
+#307 data.644c474bfe sp= fl=[] @outpost.json:.CUSTOMERS[47].say.vol[0]
+  ZH:保安不參加義勇軍。不過今晚，我看不見你們。
+  YU:保安唔參加義勇軍。不過今晚，我睇唔到你哋。
+  JA:警備は義勇兵には加わらん。だが今夜、お前たちのことは見なかったことにする。
+#308 data.839f794da3 sp= fl=[] @outpost.json:.CUSTOMERS[47].say.wait[0]
+  ZH:排隊時間已經記錄，會計入你攤位的年度考核。
+  YU:排隊時間已經記錄，會計入你檔口嘅年度考核。
+  JA:行列の時間は記録済みだ。お前の屋台の年次査定に反映される。
+#309 data.97ca345b6f sp= fl=[] @outpost.json:.CUSTOMERS[48].lines[0];outpost.json:.CUSTOMERS[48].say.q[0]
+  ZH:這張卡能不能分期打？我這個月只打得起半張。
+  YU:張卡可唔可以分期打？我今個月淨係打得起半張。
+  JA:このタイムカード、分割で打刻できないか？今月は半分しか払えないんだ。
+#310 data.6c7b17701b sp= fl=[] @outpost.json:.CUSTOMERS[48].lines[1];outpost.json:.CUSTOMERS[48].say.q[1]
+  ZH:打完卡說我遲到五分鐘？我死了三十年，都沒準時過。
+  YU:打完卡話我遲到五分鐘？我死咗三十年，都未試過準時。
+  JA:打刻したら五分遅刻だと？死んで三十年、一度も時間どおりに来たことはない。
+#311 data.8e79f7111e sp= fl=[] @outpost.json:.CUSTOMERS[48].lines[2];outpost.json:.CUSTOMERS[48].say.buy[0]
+  ZH:謝謝……能不能先收著？我領了冥幣馬上還——應該。
+  YU:多謝……可唔可以收住先？我出咗冥幣即刻還——應該。
+  JA:ありがとう……ツケにしといてくれないか？冥銭が入ったらすぐ返す——たぶん。
+#312 data.5db21d91b2 sp= fl=[] @outpost.json:.CUSTOMERS[48].say.vol[0]
+  ZH:我沒什麼可以輸，所以我最不怕。
+  YU:我冇嘢可以輸，所以我最唔驚。
+  JA:俺には失うものが何もない。だから一番怖いもの知らずだ。
+#313 data.09914963e6 sp= fl=[] @outpost.json:.CUSTOMERS[48].say.wait[0]
+  ZH:等這麼久，我口袋裡那兩枚銅錢都等到生鏽了。
+  YU:等咁耐，我袋入面嗰兩個銅錢都等到生鏽。
+  JA:待ってるうちに、ポケットの銅銭二枚までさびついた。
+#314 data.dca746c8a0 sp= fl=[] @outpost.json:.CUSTOMERS[49].lines[0];outpost.json:.CUSTOMERS[49].say.q[0]
+  ZH:惡鬼天天收我保護費，今天我要買件傢伙自己保護自己。
+  YU:惡鬼成日收我保護費，今日我要買返件嘢自己保護自己。
+  JA:悪霊に毎日みかじめ料を取られてる。今日は自分の身を守る得物を買うんだ。
+#315 data.1e1038069d sp= fl=[] @outpost.json:.CUSTOMERS[49].lines[1]
+  ZH:買完不走了，我直接去報名。
+  YU:買完唔走喇，我直接去報名。
+  JA:買ったら帰らない。そのまま志願しに行く。
+#316 data.245176acde sp= fl=[] @outpost.json:.CUSTOMERS[49].say.buy[0]
+  ZH:收貨！我去兵營報名，下次見我就是遊魂兵。
+  YU:收貨！我去兵營報名，下次見我就係遊魂兵。
+  JA:受け取った！兵舎で入隊手続きしてくる。今度会うときは、さまよう魂の兵士だ。
+#317 data.8e9a8d0a6a sp= fl=[] @outpost.json:.CUSTOMERS[49].say.q[1]
+  ZH:死了三百年都被欺負，今晚不忍了。
+  YU:死咗三百年都被人蝦，今晚唔忍喇。
+  JA:死んで三百年、いじめられっぱなしだ。今夜はもう我慢しない。
+#318 data.a950933f4e sp= fl=[] @outpost.json:.CUSTOMERS[49].say.vol[0]
+  ZH:我不看場，我出去打。
+  YU:我唔睇場，我出去打。
+  JA:用心棒はやらない。打って出る。
+#319 data.79b621e1f4 sp= fl=[] @outpost.json:.CUSTOMERS[49].say.wait[0]
+  ZH:等這麼久？惡鬼都沒這樣欺負過我。
+  YU:等咁耐？惡鬼都未試過咁蝦我。
+  JA:こんなに待たせるのか？悪霊にだって、ここまでの仕打ちはされたことがない。
+#320 data.dc58e841f2 sp= fl=[] @outpost.json:.CUSTOMERS[4].lines[0];outpost.json:.CUSTOMERS[4].say.q[0]
+  ZH:咳咳……蒸籠的氣真不錯，跟我抽的那口差不多。
+  YU:咳咳……蒸籠啲氣好正，同我食緊嗰口差唔多。
+  JA:ゴホッゴホッ……せいろの湯気、なかなかいいな。俺がいつも吸ってる一服とそう変わらん。
+#321 data.8139a0c4cc sp= fl=[] @outpost.json:.CUSTOMERS[4].lines[1];outpost.json:.CUSTOMERS[4].say.q[1]
+  ZH:排完這條隊我就戒，真的，最後一條。
+  YU:排完呢條隊我就戒，真㗎，最後一條。
+  JA:この列に並び終わったらやめる。本当だ、最後の一本……じゃない、最後の一列だ。
+#322 data.9a1c3e8184 sp= fl=[] @outpost.json:.CUSTOMERS[4].lines[2];outpost.json:.CUSTOMERS[4].say.buy[0]
+  ZH:謝謝。你的蒸氣我吸了一口，不收錢吧？
+  YU:多謝。你啲蒸氣我索咗一啖，唔收錢啩？
+  JA:ありがとう。あんたのとこの湯気をひと口吸ったが、タダだよな？
+#323 data.51816c37e0 sp= fl=[] @outpost.json:.CUSTOMERS[4].say.vol[0]
+  ZH:去圍欄？好，我吐兩口煙，他們就看不見路。
+  YU:去圍欄？好，我噴兩啖煙，佢哋見唔到路。
+  JA:柵へ？いいぞ。煙を二、三回吐けば、あいつらは道が見えなくなる。
+#324 data.609ced9a39 sp= fl=[] @outpost.json:.CUSTOMERS[4].say.wait[0]
+  ZH:咳……等到我的肺都咳出來了……不用撿，我自己收回去。
+  YU:咳……等到我個肺都咳咗出嚟……唔使執，我自己袋返。
+  JA:ゴホッ……待ってるうちに肺まで咳き出しちまった……拾わなくていい、自分でしまう。
+#325 data.41606afce9 sp= fl=[] @outpost.json:.CUSTOMERS[5].lines[0];outpost.json:.CUSTOMERS[5].say.q[0]
+  ZH:嗝～豆花能不能摻一點米酒？
+  YU:嗝～豆腐花可唔可以溝少少米酒？
+  JA:ヒック～豆花に米酒をちょっと混ぜてくれないか？
+#326 data.6356ee461a sp= fl=[] @outpost.json:.CUSTOMERS[5].lines[1];outpost.json:.CUSTOMERS[5].say.q[1]
+  ZH:我沒醉，我只是站得比較有個性。
+  YU:我冇醉，我只係企得比較有個性。
+  JA:酔ってない。立ち方がちょっと個性的なだけだ。
+#327 data.173d678f49 sp= fl=[] @outpost.json:.CUSTOMERS[5].lines[2];outpost.json:.CUSTOMERS[5].say.buy[0]
+  ZH:喝……不對，吃！今晚第一樣不是酒的東西。
+  YU:飲……唔係，食！今晚第一樣唔係酒嘅嘢。
+  JA:飲む……じゃない、食う！今夜初めての、酒じゃないものだ。
+#328 data.9a6fa08876 sp= fl=[] @outpost.json:.CUSTOMERS[5].say.vol[0]
+  ZH:我打架很厲害的：我看到兩隻，隨便打一隻都會中。
+  YU:我打交好勁㗎：我睇到有兩隻，隨便打一隻都中。
+  JA:俺の喧嘩は強いぞ。敵が二体に見えるから、どっちを殴っても当たる。
+#329 data.605816e938 sp= fl=[] @outpost.json:.CUSTOMERS[5].say.wait[0]
+  ZH:隊伍好像會動……還是我在動？
+  YU:條隊好似識郁……定係我識郁？
+  JA:列が動いてる気がする……それとも動いてるのは俺か？
+#330 data.7c4d0b2e5a sp= fl=[] @outpost.json:.CUSTOMERS[6].lines[0];outpost.json:.CUSTOMERS[6].say.q[0]
+  ZH:壽包有沒有吃到飽？我可以吃回本的。
+  YU:壽包有冇任食？我可以食夠本嘅。
+  JA:桃まんって食べ放題か？元は取ってみせるぞ。
+#331 data.4eec33aeed sp= fl=[] @outpost.json:.CUSTOMERS[6].lines[1];outpost.json:.CUSTOMERS[6].say.q[1]
+  ZH:我死的時候也在排隊拿甜點，好熟悉的感覺。
+  YU:我死嗰陣都係排緊隊攞甜品，好熟悉嘅感覺。
+  JA:死んだときも、デザートの列に並んでた。懐かしい感覚だ。
+#332 data.125903de69 sp= fl=[] @outpost.json:.CUSTOMERS[6].lines[2];outpost.json:.CUSTOMERS[6].say.buy[0]
+  ZH:再來一個……別管我肚子發出什麼聲音。
+  YU:再嚟一個……唔好理我個肚發出咩聲。
+  JA:もう一個……腹がどんな音を立てても気にするな。
+#333 data.7d558f31c1 sp= fl=[] @outpost.json:.CUSTOMERS[6].say.vol[0]
+  ZH:守圍欄有宵夜嗎？有的話我站最前面。
+  YU:守圍欄有冇宵夜？有嘅話我企最前。
+  JA:柵の見張りに夜食は出るか？出るなら一番前に立つ。
+#334 data.d934bdc0e1 sp= fl=[] @outpost.json:.CUSTOMERS[6].say.wait[0]
+  ZH:等太久，我的肚子已經把前面那位客人也消化了。
+  YU:等得耐，我個肚已經消化埋前面嗰位客。
+  JA:待ちすぎて、腹が前の客まで消化しちまった。
+#335 data.f6cd234d67 sp= fl=[] @outpost.json:.CUSTOMERS[7].lines[0];outpost.json:.CUSTOMERS[7].say.q[0]
+  ZH:嗯……（指著糯米糍，又指著自己喉嚨，猛搖頭，又指回糯米糍）
+  YU:唔……（指住糯米糍，再指住自己喉嚨，猛咁搖頭，再指住糯米糍）
+  JA:んん……（もち米の団子を指さし、自分の喉を指さし、激しく首を振り、また団子を指さす）
+#336 data.6e21b25d52 sp= fl=[] @outpost.json:.CUSTOMERS[7].lines[1][0];outpost.json:.CUSTOMERS[7].say.q[1][0]
+  ZH:小顆一點，麻煩了。真的要小顆一點。
+  YU:細粒啲，唔該。真係細粒啲。
+  JA:小さめにお願いします。本当に、小さめで。
+#337 data.7d393cbf1e sp= fl=[] @outpost.json:.CUSTOMERS[7].lines[1][1];outpost.json:.CUSTOMERS[7].say.q[1][1]
+  ZH:小顆一點，拜託。真的要小顆一點。
+  JA:小さめにお願いします。本当に、小さめで。
+#338 data.74bf4de116 sp= fl=[] @outpost.json:.CUSTOMERS[7].lines[2];outpost.json:.CUSTOMERS[7].say.q[2]
+  ZH:冬至那晚，全家人催我吃快一點……今晚，我想慢慢來。
+  YU:冬至嗰晚，成家人催我食快啲……今晚，我想慢慢嚟。
+  JA:冬至の夜、家族みんなに早く食べろってせかされて……今夜は、ゆっくり食べたいんです。
+#339 data.8adbe3e836 sp= fl=[] @outpost.json:.CUSTOMERS[7].lines[3];outpost.json:.CUSTOMERS[7].say.buy[0]
+  ZH:（小口小口地咬，嚼了二十下才吞，對你豎起大拇指）
+  YU:（細細啖咬，咬咗廿下先吞，向你豎起手指公）
+  JA:（少しずつかじり、二十回噛んでから飲み込むと、あなたに親指を立てる）
+#340 data.cd45f261d6 sp= fl=[] @outpost.json:.CUSTOMERS[7].say.vol[0]
+  ZH:（拍拍胸口，指著圍欄外面：他去。反正已經沒什麼能再噎住他了）
+  YU:（拍拍心口，指住圍欄外面：佢去。反正已經冇嘢可以再噎住佢）
+  JA:（胸をたたき、柵の外を指さす：自分が行く。どうせもう、喉に詰まるものなんてない）
+#341 data.8c0216c274 sp= fl=[] @outpost.json:.CUSTOMERS[7].say.wait[0]
+  ZH:（排太久，他偷偷練習吞口水，練到眼睛都紅了）
+  YU:（排太耐，佢偷偷練習吞口水，練到對眼都紅埋）
+  JA:（並びすぎて、こっそり唾を飲み込む練習をしている。目が真っ赤になるまで）
+#342 data.68107de209 sp= fl=[] @outpost.json:.CUSTOMERS[8].lines[0];outpost.json:.CUSTOMERS[8].say.q[0]
+  ZH:包！包！我脖子很細，但我肚子很大！
+  YU:包！包！我條頸好幼，但我個肚好大！
+  JA:中華まん！中華まん！俺の首は細いが、腹はでかいぞ！
+#343 data.1ff8cac894 sp= fl=[] @outpost.json:.CUSTOMERS[8].lines[1];outpost.json:.CUSTOMERS[8].say.q[1]
+  ZH:一個就夠……開玩笑的，十個。
+  YU:一個就夠……講笑，十個。
+  JA:一個で足りる……冗談だ、十個。
+#344 data.7bbd46fb73 sp= fl=[] @outpost.json:.CUSTOMERS[8].lines[2];outpost.json:.CUSTOMERS[8].say.buy[0]
+  ZH:包……（整個塞進細脖子裡，脖子立刻變成了包子的形狀）
+  YU:包……（成個塞落條幼頸度，條頸即刻變咗個包形）
+  JA:中華まん……（丸ごと細い首に押し込むと、首がたちまち中華まんの形になった）
+#345 data.48a809a97c sp= fl=[] @outpost.json:.CUSTOMERS[8].say.vol[0]
+  ZH:幫你守圍欄，條件是：打完分我一個包。
+  YU:幫你守圍欄，條件係：打完分我一個包。
+  JA:柵は守ってやる。条件は、終わったら中華まんを一個分けることだ。
+#346 data.7adbc8a913 sp= fl=[] @outpost.json:.CUSTOMERS[8].say.wait[0]
+  ZH:沒包子？……那我盯著蒸籠，盯到它不好意思為止。
+  YU:冇包？……咁我望住個蒸籠，望到佢怕醜為止。
+  JA:中華まんがない？……じゃあ、せいろが恥ずかしがるまで見つめててやる。
+#347 data.9c5cd6ac1c sp= fl=[] @outpost.json:.CUSTOMERS[9].lines[0];outpost.json:.CUSTOMERS[9].say.q[0]
+  ZH:出差勾魂，本月第三千零二個。床記得開收據，公帳報銷。
+  YU:出差勾魂，本月第三千零二個。張床記得開單，公數報銷。
+  JA:出張で魂のお迎えです。今月三千二件目。ベッドの領収書をお願いします、経費で落とすので。
+#348 data.f0ad2e1a26 sp= fl=[] @outpost.json:.CUSTOMERS[9].lines[1];outpost.json:.CUSTOMERS[9].say.q[1]
+  ZH:一見生財：看見我，你今晚生意就好。這是規定。
+  YU:一見生財：見到我，你今晚生意就好。規定嚟㗎。
+  JA:一見生財——僕を見かけたら、今夜の商売は繁盛します。そういう規定なんです。
+#349 data.6a5d15d5fb sp= fl=[] @outpost.json:.CUSTOMERS[9].lines[2];outpost.json:.CUSTOMERS[9].say.buy[0]
+  ZH:收據抬頭寫「地府集團」，事由寫「出差睡覺」。
+  YU:收據抬頭寫『地府集團』，事由寫『出差瞓覺』。
+  JA:領収書の宛名は『冥府ホールディングス』、但し書きは『出張中の睡眠』で。
+#350 data.ed4d0157ce sp= fl=[] @outpost.json:.CUSTOMERS[9].say.vol[0]
+  ZH:公務員不當義勇軍。不過圍欄外那些名字，我順手記下。
+  YU:公務員唔做義勇軍。不過圍欄外面嗰啲名，我順手記低。
+  JA:公務員は義勇兵にはなれません。でも柵の外の名前は、ついでに控えておきますね。
+#351 data.115a9022b2 sp= fl=[] @outpost.json:.CUSTOMERS[9].say.wait[0]
+  ZH:排隊也算工時。我晚了去勾魂，是你的責任。
+  YU:排隊都計工時㗎。我遲咗去勾魂，係你嘅責任。
+  JA:並んでいる時間も勤務時間です。お迎えに遅れたら、あなたの責任ですよ。
+#352 data.6a944545fb sp= fl=[] @outpost.json:.FOE_LINES[0]
+  ZH:你們開店也不叫上我？
+  YU:你哋開檔都唔叫埋我？
+  JA:店開きするのに、こっちには声もかけないのか？
+#353 data.86ed5ad0d1 sp= fl=[] @outpost.json:.FOE_LINES[10]
+  ZH:喂，這圍欄是紙紮的嗎？我吹一吹……
+  YU:喂，條圍欄係紙紮㗎？我吹一吹……
+  JA:おい、この柵って紙細工か？ふーっと吹いてみるか……
+#354 data.83e6d9314a sp= fl=[] @outpost.json:.FOE_LINES[11]
+  ZH:打得好痛……不過好久沒人碰過我了。
+  YU:打得好痛……不過好耐冇人掂過我喇。
+  JA:殴られると痛い……でも、誰かに触れてもらうのは久しぶりだ。
+#355 data.df8955095b sp= fl=[] @outpost.json:.FOE_LINES[12]
+  ZH:今晚不行，明晚再來，我很閒。
+  YU:今晚唔得，聽晚再嚟，我好得閒。
+  JA:今夜はだめか。じゃあ明日の夜また来る。暇だからな。
+#356 data.ccda5fb624 sp= fl=[] @outpost.json:.FOE_LINES[13]
+  ZH:你們收不收員工？我搶東西手腳很快的。
+  YU:你哋收唔收夥計？我搶嘢好快手㗎。
+  JA:ここ、従業員募集してない？奪うのは手が速いぞ。
+#357 data.239e635131 sp= fl=[] @outpost.json:.FOE_LINES[14]
+  ZH:我聞到壽包味，順著味道就來了。
+  YU:我聞到壽包味，跟住味道就嚟到。
+  JA:桃まんの匂いがしたから、たどってきた。
+#358 data.33782d5148 sp= fl=[] @outpost.json:.FOE_LINES[15]
+  ZH:圍欄後面的客人個個有人燒東西，只有我沒有。
+  YU:圍欄後面啲客個個有人燒嘢，淨係我冇。
+  JA:柵の向こうの客は、みんな誰かに燃やしてもらってる。俺だけ、誰もいない。
+#359 data.48738ce972 sp= fl=[] @outpost.json:.FOE_LINES[1]
+  ZH:一個包，就一個，很久沒人記得我了……
+  YU:一個包，就一個，冇人記得我好耐喇……
+  JA:中華まんを一個、一個だけでいい。もう長いこと、誰にも覚えてもらってないんだ……
+#360 data.0f90d88663 sp= fl=[] @outpost.json:.FOE_LINES[2]
+  ZH:圍欄這麼矮，跳一下就過來了。
+  YU:圍欄咁矮，跳一跳就過到嚟。
+  JA:柵、低いな。ひと跳びで越えられる。
+#361 data.02f5dfa693 sp= fl=[] @outpost.json:.FOE_LINES[3]
+  ZH:我不是搶，我是……提前拿。
+  YU:我唔係搶，我係……提早攞。
+  JA:奪うんじゃない。……先にもらうだけだ。
+#362 data.a54ca95b8b sp= fl=[] @outpost.json:.FOE_LINES[4]
+  ZH:隔壁攤都沒這麼長的人龍，你們在賣什麼？
+  YU:隔籬檔都冇咁長人龍，你哋賣乜嘢？
+  JA:隣の屋台でもこんな行列はないぞ。何を売ってるんだ？
+#363 data.472448a704 sp= fl=[] @outpost.json:.FOE_LINES[5]
+  ZH:我沒冥幣，能不能用故事付帳？
+  YU:我冇冥幣，可唔可以用故仔找數？
+  JA:冥銭がない。話で払うってのはどうだ？
+#364 data.3f0ebd13cb sp= fl=[] @outpost.json:.FOE_LINES[6]
+  ZH:守衛大哥，別打，我自己走開……走開一點點。
+  YU:守衛大佬，唔好打，我自己行開……行開少少。
+  JA:警備の兄さん、殴らないでくれ。自分でどくから……ちょっとだけ。
+#365 data.2f4c675cb0 sp= fl=[] @outpost.json:.FOE_LINES[7]
+  ZH:你記得我的名字嗎？不記得？那我多搶一件。
+  YU:你記唔記得我個名？唔記得？咁我搶多件。
+  JA:俺の名前、覚えてるか？覚えてない？じゃあもう一個いただく。
+#366 data.da0475c80a sp= fl=[] @outpost.json:.FOE_LINES[8]
+  ZH:那個蒸籠嘆氣嘆得好大聲，我以為在叫我。
+  YU:個蒸籠嘆氣嘆得好大聲，我以為係叫我。
+  JA:あのせいろ、でっかいため息ついてたから、俺が呼ばれたのかと思った。
+#367 data.d339389e68 sp= fl=[] @outpost.json:.FOE_LINES[9]
+  ZH:排隊？我排了一百年，都沒人叫過號。
+  YU:排隊？我排咗一百年，都未有人叫過號。
+  JA:並ぶ？百年並んでるが、番号を呼ばれたことなんか一度もない。
+#368 data.cdffca8890 sp= fl=[] @outpost.json:.MAPS[0].goals[0].txt
+  ZH:「嘆氣蒸籠」升到 5 級
+  JA:「ため息せいろ」をLv5にする
+#369 data.e628b57131 sp= fl=[] @outpost.json:.MAPS[0].goals[1].txt
+  ZH:售出 30 件紙衣
+  YU:賣出 30 件紙衫
+  JA:紙の服を30着売る
+#370 data.5538ebb610 sp= fl=[] @outpost.json:.MAPS[0].goals[2].txt
+  ZH:「補丁紙衫攤」升到 10 級
+  YU:「補丁紙衫檔」升到 10 級
+  JA:「つぎはぎ紙シャツの屋台」をLv10にする
+#371 data.e8068a257d sp= fl=[] @outpost.json:.MAPS[0].goals[3].txt
+  ZH:解鎖「自轉石磨」
+  YU:開「自轉石磨」檔
+  JA:「勝手に回る石臼」を解放
+#372 data.766834df09 sp= fl=[] @outpost.json:.MAPS[0].goals[4].txt
+  ZH:「嘆氣蒸籠」僱滿 2 名員工
+  YU:「嘆氣蒸籠」請夠 2 個夥計
+  JA:「ため息せいろ」の従業員を2人雇う
+#373 data.4db26b0459 sp= fl=[] @outpost.json:.MAPS[0].goals[5].txt
+  ZH:「枯井豆花」升到 15 級
+  YU:「枯井豆腐花」升到 15 級
+  JA:「涸れ井戸の豆花」をLv15にする
+#374 data.4439175310 sp= fl=[] @outpost.json:.MAPS[0].goals[6].txt
+  ZH:解鎖「磚窯棺材板床」
+  YU:開「磚窰棺材板床」檔
+  JA:「レンガ窯の棺桶板ベッド」を解放
+#375 data.1c6a05092b sp= fl=[] @outpost.json:.MAPS[0].goals[7].txt
+  ZH:售出 150 件棺材板床
+  YU:賣出 150 件棺材板床
+  JA:棺桶板ベッドを150台売る
+#376 data.edd42547db sp= fl=[] @outpost.json:.MAPS[0].goals[8].txt
+  ZH:「自轉石磨」升到 40 級
+  JA:「勝手に回る石臼」をLv40にする
+#377 data.eb08b26ece sp= fl=[] @outpost.json:.MAPS[0].goals[9].txt
+  ZH:擊敗主線 Boss：餓鬼王
+  YU:打低 餓鬼王
+  JA:メインボス撃破：餓鬼王
+#378 data.bba589e12e sp= fl=[] @outpost.json:.MAPS[0].move_line[0]
+  ZH:拔營了！壽包蒸籠收起來，嘆氣的那群孤魂說他們會留下來看守。
+  YU:拔營喇！壽包蒸籠摺埋，嘆氣嗰班孤魂話佢哋會留低守住。
+  JA:野営撤収！桃まんのせいろを片づけた。ため息をつく身寄りのない魂たちは、ここに残って見張ると言っている。
+#379 data.5b76bc7855 sp= fl=[] @outpost.json:.MAPS[0].move_line[1]
+  ZH:抬棺鬼：「起——！」……「屋子又變重了，誰偷吃了壽包？」
+  YU:抬棺鬼：「起——！」……「間屋又重咗，邊個偷食壽包？」
+  JA:棺担ぎ霊：「せーの——！」……「屋敷がまた重くなってるぞ。誰だ、桃まんをつまみ食いしたのは？」
+#380 data.f5e518698c sp= fl=[] @outpost.json:.MAPS[0].move_line[2]
+  ZH:石磨還在轉。它不跟我們走，但它說會記得。
+  YU:石磨仲喺度轉。佢唔跟我哋走，但佢話會記得。
+  JA:石臼はまだ回っている。一緒には来ないけれど、忘れないと言っていた。
+#381 data.e7b33e36a4 sp= fl=[] @outpost.json:.MAPS[1].goals[0].txt
+  ZH:「椰殼炭爐」升到 5 級
+  JA:「椰子殻の炭火コンロ」をLv5にする
+#382 data.f7b5929ca0 sp= fl=[] @outpost.json:.MAPS[1].goals[1].txt
+  ZH:解鎖「割膠拖鞋廠」
+  YU:開「割膠拖鞋廠」檔
+  JA:「ゴム採りサンダル工場」を解放
+#383 data.a5b182c222 sp= fl=[] @outpost.json:.MAPS[1].goals[2].txt
+  ZH:售出 400 件椰殼炭
+  YU:賣出 400 件椰殼炭
+  JA:椰子殻の炭を400個売る
+#384 data.51d1ec56df sp= fl=[] @outpost.json:.MAPS[1].goals[3].txt
+  ZH:解鎖「會動的竹蒸籠」
+  YU:開「郁動竹蒸籠」檔
+  JA:「動く竹せいろ」を解放
+#385 data.a356c2ce02 sp= fl=[] @outpost.json:.MAPS[1].goals[4].txt
+  ZH:「割膠拖鞋廠」僱滿 2 名員工
+  YU:「割膠拖鞋廠」請夠 2 個夥計
+  JA:「ゴム採りサンダル工場」の従業員を2人雇う
+#386 data.eab90405e1 sp= fl=[] @outpost.json:.MAPS[1].goals[5].txt
+  ZH:解鎖「樹下等榴槤」
+  YU:開「樹下等榴槤」檔
+  JA:「木の下でドリアン待ち」を解放
+#387 data.35351d615f sp= fl=[] @outpost.json:.MAPS[1].goals[6].txt
+  ZH:「會動的竹蒸籠」升到 25 級
+  YU:「郁動竹蒸籠」升到 25 級
+  JA:「動く竹せいろ」をLv25にする
+#388 data.e6c497b8e4 sp= fl=[] @outpost.json:.MAPS[1].goals[7].txt
+  ZH:解鎖「稻田邊椰漿飯」
+  YU:開「稻田邊椰漿飯」檔
+  JA:「田んぼのそばのナシレマ」を解放
+#389 data.c06f87b64f sp= fl=[] @outpost.json:.MAPS[1].goals[8].txt
+  ZH:「稻田邊椰漿飯」升到 25 級
+  JA:「田んぼのそばのナシレマ」をLv25にする
+#390 data.4e7b8ba39d sp= fl=[] @outpost.json:.MAPS[1].goals[9].txt[0]
+  ZH:打低 Toyol
+  JA:トヨルを倒す
+#391 data.564f4f0a2c sp= fl=[] @outpost.json:.MAPS[1].goals[9].txt[1]
+  ZH:擊敗主線 Boss：Toyol
+  JA:メインボス撃破：トヨル
+#392 data.4a88e73605 sp= fl=[] @outpost.json:.MAPS[1].move_line[0]
+  ZH:椰林的竹竿動了兩下，好像在跟我們揮手。
+  YU:椰林啲竹竿郁咗兩下，好似同我哋揮手。
+  JA:椰子林の竹ざおが二度揺れた。手を振ってくれているみたいだ。
+#393 data.6431c10f6a sp= fl=[] @outpost.json:.MAPS[1].move_line[1]
+  ZH:抬棺鬼：「路好窄，高腳屋底下過得去嗎？」「過得去，彎下身。」
+  YU:抬棺鬼：「條路好窄，高腳屋底過唔過到？」「過到，彎低身。」
+  JA:棺担ぎ霊：「道が狭いな。高床の家の下、通れるか？」「通れる。かがめ。」
+#394 data.a118e7e427 sp= fl=[] @outpost.json:.MAPS[2].goals[0].txt
+  ZH:「單腳草鞋攤」升到 5 級
+  YU:「單腳草鞋檔」升到 5 級
+  JA:「片足わらじの屋台」をLv5にする
+#395 data.ec05c5c587 sp= fl=[] @outpost.json:.MAPS[2].goals[1].txt
+  ZH:解鎖「霧谷茶寮」
+  YU:開「霧谷茶寮」檔
+  JA:「霧谷の茶屋」を解放
+#396 data.ea8f58459a sp= fl=[] @outpost.json:.MAPS[2].goals[2].txt
+  ZH:解鎖「義莊二手板」
+  YU:開「義莊二手板」檔
+  JA:「義荘の中古板」を解放
+#397 data.d1c7dadd01 sp= fl=[] @outpost.json:.MAPS[2].goals[3].txt
+  ZH:售出 150 件二手棺材板盾
+  YU:賣出 150 件二手棺材板盾
+  JA:中古の棺桶板の盾を150枚売る
+#398 data.7283b9a8d6 sp= fl=[] @outpost.json:.MAPS[2].goals[4].txt
+  ZH:「義莊二手板」僱滿 2 名員工
+  YU:「義莊二手板」請夠 2 個夥計
+  JA:「義荘の中古板」の従業員を2人雇う
+#399 data.8239622c5e sp= fl=[] @outpost.json:.MAPS[2].goals[5].txt
+  ZH:解鎖「二樓紙紮花轎」
+  YU:開「二樓紙紮花轎」檔
+  JA:「二階の紙細工の花嫁駕籠」を解放
+#400 data.8cc4f170e0 sp= fl=[] @outpost.json:.MAPS[2].goals[6].txt
+  ZH:「霧谷茶寮」升到 25 級
+  JA:「霧谷の茶屋」をLv25にする
+#401 data.ce07121785 sp= fl=[] @outpost.json:.MAPS[2].goals[7].txt
+  ZH:解鎖「驛站尋人啟事」
+  YU:開「驛站尋人啟事」檔
+  JA:「宿場の尋ね人の張り紙」を解放
+#402 data.8d9291eeee sp= fl=[] @outpost.json:.MAPS[2].goals[8].txt
+  ZH:「驛站尋人啟事」升到 25 級
+  JA:「宿場の尋ね人の張り紙」をLv25にする
+#403 data.79629a42e2 sp= fl=[] @outpost.json:.MAPS[2].goals[9].txt
+  ZH:擊敗主線 Boss：老殭
+  YU:打低 老殭
+  JA:メインボス撃破：老キョンシー
+#404 data.c71dba68d8 sp= fl=[] @outpost.json:.MAPS[2].move_line[0]
+  ZH:屍隊停了一停，看著我們走。整條古道，他們第一次停下來。
+  YU:屍隊停咗一停，望住我哋走。成條古道，佢哋第一次停。
+  JA:キョンシー隊がふと足を止め、こちらを見送った。古道を行く彼らが立ち止まったのは、これが初めてだ。
+#405 data.40d3be28d6 sp= fl=[] @outpost.json:.MAPS[2].move_line[1]
+  ZH:抬棺鬼：「霧這麼大，跟著草鞋腳印走。」「只有一隻腳印耶。」
+  YU:抬棺鬼：「霧咁大，跟住草鞋腳印行。」「得一隻腳印喎。」
+  JA:棺担ぎ霊：「霧が濃いな。わらじの足あとをたどれ。」「足あと、片方しかないぞ。」
+#406 data.afdc4fadb6 sp= fl=[] @outpost.json:.MAPS[3].goals[0].txt
+  ZH:「夜捲蕉葉」升到 5 級
+  JA:「夜に巻くバナナの葉包み」をLv5にする
+#407 data.0e454c63c8 sp= fl=[] @outpost.json:.MAPS[3].goals[1].txt
+  ZH:解鎖「碟頂鹹魚」
+  YU:開「碟頂鹹魚」檔
+  JA:「皿の上の塩漬け魚」を解放
+#408 data.23319f2bb0 sp= fl=[] @outpost.json:.MAPS[3].goals[2].txt
+  ZH:解鎖「長臂凍青檸茶」
+  YU:開「長臂凍青檸茶」檔
+  JA:「長い腕のアイスライムティー」を解放
+#409 data.388c958312 sp= fl=[] @outpost.json:.MAPS[3].goals[3].txt
+  ZH:「夜捲蕉葉」僱滿 2 名員工
+  YU:「夜捲蕉葉」請夠 2 個夥計
+  JA:「夜に巻くバナナの葉包み」の従業員を2人雇う
+#410 data.dae837bb20 sp= fl=[] @outpost.json:.MAPS[3].goals[4].txt
+  ZH:解鎖「倒吊冥鏹匯兌」
+  YU:開「倒吊冥鏹匯兌」檔
+  JA:「逆さ吊りの冥銭両替」を解放
+#411 data.23cf72233c sp= fl=[] @outpost.json:.MAPS[3].goals[5].txt
+  ZH:「長臂凍青檸茶」升到 25 級
+  JA:「長い腕のアイスライムティー」をLv25にする
+#412 data.f4f60c8279 sp= fl=[] @outpost.json:.MAPS[3].goals[6].txt
+  ZH:解鎖「水底吹救生圈」
+  YU:開「水底吹救生圈」檔
+  JA:「水底で浮き輪をふくらませる」を解放
+#413 data.f0c23eb330 sp= fl=[] @outpost.json:.MAPS[3].goals[7].txt
+  ZH:解鎖「碼頭盡頭船票」
+  YU:開「碼頭盡頭船飛」檔
+  JA:「桟橋の果ての船の切符」を解放
+#414 data.488b722e31 sp= fl=[] @outpost.json:.MAPS[3].goals[8].txt
+  ZH:「碼頭盡頭船票」升到 25 級
+  YU:「碼頭盡頭船飛」升到 25 級
+  JA:「桟橋の果ての船の切符」をLv25にする
+#415 data.8db8495660 sp= fl=[] @outpost.json:.MAPS[3].goals[9].txt[0]
+  ZH:打低 Pontianak
+  JA:ポンティアナックを倒す
+#416 data.ad8b995f1c sp= fl=[] @outpost.json:.MAPS[3].goals[9].txt[1]
+  ZH:擊敗主線 Boss：Pontianak
+  JA:メインボス撃破：ポンティアナック
+#417 data.1901701695 sp= fl=[] @outpost.json:.MAPS[3].move_line[0]
+  ZH:碼頭盡頭沒人哭了。船票上「回程」那一格，終於有人填了。
+  YU:碼頭盡頭冇人喊喇。船飛嗰格「回程」，終於有人填咗。
+  JA:桟橋の果てで、もう誰も泣いていない。船の切符の『帰り』の欄に、ようやく書き込みがあった。
+#418 data.b895b3361f sp= fl=[] @outpost.json:.MAPS[3].move_line[1]
+  ZH:抬棺鬼：「鹹魚味跟著整間屋，下一張圖的客人會不會投訴？」
+  YU:抬棺鬼：「鹹魚味跟住成間屋，下張圖啲客會唔會投訴？」
+  JA:棺担ぎ霊：「塩漬け魚のにおいが屋敷じゅうについてくる。次のマップの客、苦情言わねえかな？」
+#419 data.67ee95f416 sp= fl=[] @outpost.json:.MAPS[4].goals[0].txt
+  ZH:「從不停車的外賣」升到 5 級
+  YU:「冇停過外賣」升到 5 級
+  JA:「絶対に止まらないデリバリー」をLv5にする
+#420 data.cd13e62257 sp= fl=[] @outpost.json:.MAPS[4].goals[1].txt
+  ZH:解鎖「紙紮電器檯」
+  YU:開「紙紮電器檯」檔
+  JA:「紙細工の家電売り場」を解放
+#421 data.c772eb0ae4 sp= fl=[] @outpost.json:.MAPS[4].goals[2].txt
+  ZH:解鎖「停擺錶攤」
+  YU:開「停咗錶檔」檔
+  JA:「止まった時計の屋台」を解放
+#422 data.9030059ce9 sp= fl=[] @outpost.json:.MAPS[4].goals[3].txt
+  ZH:售出 200 件紙紮手機 iFon
+  YU:賣出 200 件紙紮手機 iFon
+  JA:紙細工のスマホ iFonを200台売る
+#423 data.be32fb9e66 sp= fl=[] @outpost.json:.MAPS[4].goals[4].txt
+  ZH:解鎖「橋底紙紮車房」
+  YU:開「橋底紙紮車房」檔
+  JA:「橋の下の紙細工ガレージ」を解放
+#424 data.e535fb4f09 sp= fl=[] @outpost.json:.MAPS[4].goals[5].txt
+  ZH:「橋底紙紮車房」僱滿 2 名員工
+  YU:「橋底紙紮車房」請夠 2 個夥計
+  JA:「橋の下の紙細工ガレージ」の従業員を2人雇う
+#425 data.898a7caef4 sp= fl=[] @outpost.json:.MAPS[4].goals[6].txt
+  ZH:解鎖「收工醋缸」
+  YU:開「收工醋缸」檔
+  JA:「仕事上がりの酢がめ」を解放
+#426 data.6e46c18434 sp= fl=[] @outpost.json:.MAPS[4].goals[7].txt
+  ZH:解鎖「舊戲院午夜場」
+  YU:開「舊戲院午夜場」檔
+  JA:「古い映画館のレイトショー」を解放
+#427 data.85854920c2 sp= fl=[] @outpost.json:.MAPS[4].goals[8].txt
+  ZH:「舊戲院午夜場」升到 25 級
+  JA:「古い映画館のレイトショー」をLv25にする
+#428 data.0069079adb sp= fl=[] @outpost.json:.MAPS[4].goals[9].txt[0]
+  ZH:打低 Penanggal
+  JA:ペナンガランを倒す
+#429 data.6a2e472b5b sp= fl=[] @outpost.json:.MAPS[4].goals[9].txt[1]
+  ZH:擊敗主線 Boss：Penanggal
+  JA:メインボス撃破：ペナンガラン
+#430 data.d521e97c9b sp= fl=[] @outpost.json:.MAPS[4].move_line[0]
+  ZH:電梯停在一樓，門開著，好像在送我們出門。
+  YU:升降機停咗喺地下，門開住，好似送我哋出門口。
+  JA:エレベーターが1階で止まり、扉を開けたまま。見送ってくれているみたいだ。
+#431 data.76813dd139 sp= fl=[] @outpost.json:.MAPS[4].move_line[1]
+  ZH:抬棺鬼：「過馬路看三次，車禍鬼教的。」
+  YU:抬棺鬼：「過馬路望三次，車禍鬼教嘅。」
+  JA:棺担ぎ霊：「道を渡るときは三回確認。交通事故霊に教わった。」
+#432 data.442cb38b79 sp= fl=[] @outpost.json:.MAPS[4].move_line[2]
+  ZH:舊戲院的招牌熄了，寫著「散場」。
+  YU:舊戲院塊招牌熄咗，寫住「散場」。
+  JA:古い映画館の看板の明かりが消えた。『終映』と書いてある。
+#433 data.014d6995d2 sp= fl=[] @outpost.json:.MAPS[5].goals[0].txt
+  ZH:「茶水間孟婆湯」升到 5 級
+  JA:「給湯室の孟婆スープ」をLv5にする
+#434 data.4f45d4046e sp= fl=[] @outpost.json:.MAPS[5].goals[1].txt
+  ZH:解鎖「影印紙西裝」
+  YU:開「影印紙西裝」檔
+  JA:「コピー用紙のスーツ」を解放
+#435 data.cc2e255701 sp= fl=[] @outpost.json:.MAPS[5].goals[2].txt
+  ZH:解鎖「單褲管紙褲」
+  YU:開「單褲管紙褲」檔
+  JA:「片脚だけの紙ズボン」を解放
+#436 data.d61cc2a5c0 sp= fl=[] @outpost.json:.MAPS[5].goals[3].txt
+  ZH:「影印紙西裝」僱滿 2 名員工
+  YU:「影印紙西裝」請夠 2 個夥計
+  JA:「コピー用紙のスーツ」の従業員を2人雇う
+#437 data.34fd57da48 sp= fl=[] @outpost.json:.MAPS[5].goals[4].txt
+  ZH:解鎖「結霜表格室」
+  YU:開「結霜表格室」檔
+  JA:「霜の降りた書類室」を解放
+#438 data.e72fd75e79 sp= fl=[] @outpost.json:.MAPS[5].goals[5].txt
+  ZH:「結霜表格室」升到 25 級
+  JA:「霜の降りた書類室」をLv25にする
+#439 data.152e5d87cf sp= fl=[] @outpost.json:.MAPS[5].goals[6].txt
+  ZH:解鎖「值班室加班燈」
+  YU:開「值班室加班燈」檔
+  JA:「当直室の残業ランプ」を解放
+#440 data.eb2ec297f2 sp= fl=[] @outpost.json:.MAPS[5].goals[7].txt
+  ZH:解鎖「頂樓棺材板躺椅」
+  YU:開「頂樓棺材板躺椅」檔
+  JA:「屋上の棺桶板デッキチェア」を解放
+#441 data.36a4d9222c sp= fl=[] @outpost.json:.MAPS[5].goals[8].txt
+  ZH:「頂樓棺材板躺椅」升到 25 級
+  JA:「屋上の棺桶板デッキチェア」をLv25にする
+#442 data.5cff8a9254 sp= fl=[] @outpost.json:.MAPS[5].goals[9].txt
+  ZH:擊敗主線 Boss：孟婆
+  YU:打低 孟婆
+  JA:メインボス撃破：孟婆
+#443 data.b328b0d72c sp= fl=[] @outpost.json:.MAPS[5].move_line[0]
+  ZH:總部大樓第一次關燈。原來一千年，也是可以下班的。
+  YU:總部大廈第一次熄燈。原來一千年，係可以收工嘅。
+  JA:本社ビルの明かりが、初めて消えた。千年働いても、退勤はできるものらしい。
+#444 data.863cc7fc6a sp= fl=[] @outpost.json:.MAPS[5].move_line[1]
+  ZH:抬棺鬼：「下一站去哪？」阿福：「……放假。」
+  YU:抬棺鬼：「下一站去邊？」阿福：「……放假。」
+  JA:棺担ぎ霊：「次はどこへ？」阿福：「……休暇。」
+#445 data.5e1f4b9309 sp= fl=[] @outpost.json:.STRINGS.boost_left
+  ZH:加速剩餘
+  YU:加速剩返
+  JA:ブースト残り
+#446 data.ef93eed77b sp= fl=[] @outpost.json:.STRINGS.boost_x2
+  ZH:收益 ×2
+  JA:収益 ×2
+#447 data.26d15f4d6a sp= fl=[] @outpost.json:.STRINGS.boss_go[0]
+  ZH:去打 Boss
+  JA:ボスへ
+#448 data.38f7ac3377 sp= fl=[] @outpost.json:.STRINGS.boss_go[1]
+  ZH:前往挑戰 Boss
+  JA:ボスに挑む
+#449 data.a3951e3153 sp= fl=[] @outpost.json:.STRINGS.branch_left
+  ZH:留下成為分村
+  YU:留低做分村
+  JA:分村として残す
+#450 data.708a7aad5a sp= fl=[] @outpost.json:.STRINGS.cash_till
+  ZH:收銀箱
+  JA:レジ
+#451 data.ffb5655a74 sp= fl=[] @outpost.json:.STRINGS.collect
+  ZH:收取
+  YU:收數
+  JA:回収
+#452 data.4092565908 sp= fl=[] @outpost.json:.STRINGS.fence
+  ZH:圍欄
+  JA:柵
+#453 data.4a488fb5be sp= fl=[] @outpost.json:.STRINGS.fence_alert
+  ZH:圍欄外有孤魂野鬼搗亂！
+  YU:圍欄外有孤魂野鬼搞事！
+  JA:柵の外で、身寄りのない魂たちが暴れています！
+#454 data.01839d074d sp= fl=[] @outpost.json:.STRINGS.goal_bar
+  ZH:目標
+  JA:目標
+#455 data.817abcbb87 sp= fl=[] @outpost.json:.STRINGS.goal_claim[1]
+  ZH:領取獎勵
+  JA:報酬を受け取る
+#456 data.f670b014b9 sp= fl=[] @outpost.json:.STRINGS.goal_done[0]
+  ZH:搞掂！
+  JA:完了！
+#457 data.2eef7b39d0 sp= fl=[] @outpost.json:.STRINGS.goal_next
+  ZH:下一個目標
+  JA:次の目標
+#458 data.feac0f4442 sp= fl=[] @outpost.json:.STRINGS.goal_reward
+  ZH:獎勵
+  JA:報酬
+#459 data.d915e35173 sp= fl=[] @outpost.json:.STRINGS.guard
+  ZH:守衛
+  JA:見張り
+#460 data.bc5259d4b9 sp= fl=[] @outpost.json:.STRINGS.hire[0]
+  ZH:請人
+  JA:雇う
+#461 data.2bc54ed6bc sp= fl=[] @outpost.json:.STRINGS.hire[1]
+  ZH:僱用
+  JA:雇う
+#462 data.79f5dcba1b sp= fl=[] @outpost.json:.STRINGS.hire_full
+  ZH:員工已滿
+  YU:夥計已經請滿
+  JA:従業員は満員です
+#463 data.f6f9b27902 sp= fl=[] @outpost.json:.STRINGS.level
+  ZH:級
+  JA:Lv
+#464 data.aa6f41a1c6 sp= fl=[] @outpost.json:.STRINGS.map_done[0]
+  ZH:呢張圖搞掂晒
+  JA:このマップは完了！
+#465 data.25b911934f sp= fl=[] @outpost.json:.STRINGS.map_done[1]
+  ZH:本地圖全部完成
+  JA:このマップはすべて完了
+#466 data.603eb7df9b sp= fl=[] @outpost.json:.STRINGS.map_progress
+  ZH:地圖進度
+  JA:マップ進行度
+#467 data.df63f3eccd sp= fl=[] @outpost.json:.STRINGS.milestone
+  ZH:里程碑：收入 ×2
+  JA:マイルストーン：収入 ×2
+#468 data.98421314a1 sp= fl=[] @outpost.json:.STRINGS.move_btn
+  ZH:拔營
+  JA:野営撤収
+#469 data.8349b542be sp= fl=[] @outpost.json:.STRINGS.move_confirm
+  ZH:拔營後這裡會變成分村，可派鬼駐守。確定嗎？
+  YU:拔營之後，呢度會變分村，派鬼駐守。確定？
+  JA:野営を撤収すると、ここは分村になり、幽霊を駐在させられます。よろしいですか？
+#470 data.cd272786ac sp= fl=[] @outpost.json:.STRINGS.move_go[0]
+  ZH:起——！
+  JA:せーの——！
+#471 data.9ad4314a93 sp= fl=[] @outpost.json:.STRINGS.move_go[1]
+  ZH:出發！
+  JA:出発！
+#472 data.0b7af1699d sp= fl=[] @outpost.json:.STRINGS.move_locked
+  ZH:還有目標未完成，暫時不能拔營
+  YU:仲未做齊目標，未拔得營
+  JA:未達成の目標があるため、まだ野営を撤収できません
+#473 data.e3274ed435 sp= fl=[] @outpost.json:.STRINGS.move_ready
+  ZH:目標全部完成，可以拔營前往下一張地圖
+  YU:目標做齊，可以拔營去下一張圖
+  JA:目標をすべて達成しました。野営を撤収して次のマップへ進めます
+#474 data.3bbc7ddb3e sp= fl=[] @outpost.json:.STRINGS.multiplier
+  ZH:收益倍數
+  JA:収益倍率
+#475 data.d0d7431c25 sp= fl=[] @outpost.json:.STRINGS.next_milestone
+  ZH:下一個里程碑
+  YU:下個里程碑
+  JA:次のマイルストーン
+#476 data.5127ca0a19 sp= fl=[] @outpost.json:.STRINGS.not_enough
+  ZH:冥幣不足
+  YU:冥幣唔夠
+  JA:冥銭が足りません
+#477 data.6aa6644de0 sp= fl=[] @outpost.json:.STRINGS.offline_body
+  ZH:員工照常營業，替你收到：
+  YU:夥計照開檔，幫你收咗：
+  JA:従業員が営業を続け、代わりに回収しました：
+#478 data.035c9e384d sp= fl=[] @outpost.json:.STRINGS.offline_title[1]
+  ZH:離線期間
+  JA:留守中
+#479 data.b51ae0e3b2 sp= fl=[] @outpost.json:.STRINGS.out_of_stock
+  ZH:缺貨了，稍等
+  YU:冇貨喇，等等
+  JA:品切れです。少々お待ちを
+#480 data.30f919571f sp= fl=[] @outpost.json:.STRINGS.per_sec
+  ZH:每秒
+  JA:毎秒
+#481 data.480225211f sp= fl=[] @outpost.json:.STRINGS.queue_full[0]
+  ZH:排滿人喇
+  JA:行列がいっぱい！
+#482 data.b2d1b72310 sp= fl=[] @outpost.json:.STRINGS.queue_full[1]
+  ZH:隊伍已滿
+  JA:行列が満員です
+#483 data.e8a35cf2f3 sp= fl=[] @outpost.json:.STRINGS.station_how[0]
+  ZH:點整
+  JA:作り方
+#484 data.ce3e735732 sp= fl=[] @outpost.json:.STRINGS.station_how[1]
+  ZH:做法
+  JA:作り方
+#485 data.b623e201fa sp= fl=[] @outpost.json:.STRINGS.unlock[0]
+  ZH:開檔
+  JA:開店
+#486 data.b7fa8d05fe sp= fl=[] @outpost.json:.STRINGS.unlock[1]
+  ZH:解鎖
+  JA:解放
+#487 data.90c4ff6258 sp= fl=[] @outpost.json:.STRINGS.unlock_cost
+  ZH:解鎖需要
+  YU:開檔要
+  JA:解放に必要
+#488 data.ed4b516a4f sp= fl=[] @outpost.json:.STRINGS.upgrade_max
+  ZH:升到最高
+  YU:升到盡
+  JA:最大Lvまで
+#489 data.8f4383b4aa sp= fl=[] @outpost.json:.STRINGS.upgrade_x10
+  ZH:升 10 級
+  JA:Lv+10
+#490 data.8dbcefee74 sp= fl=[] @outpost.json:.STRINGS.vip
+  ZH:貴賓
+  YU:貴客
+  JA:VIP
+#491 data.ee0ea0baca sp= fl=[] @patrol.json:.FAC.chan.d
+  ZH:吸血、越打越勇
+  JA:吸血・戦うほど強くなる
+#492 data.be46e7a802 sp= fl=[] @patrol.json:.FAC.chan.mat
+  ZH:饞念
+  JA:食い意地
+#493 data.07894bb745 sp= fl=[] @patrol.json:.FAC.lan.d
+  ZH:肉厚、拖慢敵人
+  JA:打たれ強い・敵を減速
+#494 data.597c279114 sp= fl=[] @patrol.json:.FAC.lan.mat
+  ZH:懶念
+  JA:怠け心
+#495 data.4ea896739b sp= fl=[] @patrol.json:.FAC.yuan.d
+  ZH:高輸出、脆
+  JA:高火力・打たれ弱い
+#496 data.fdd9ebf4aa sp= fl=[] @patrol.json:.FAC.yuan.mat
+  ZH:怨念
+  JA:怨念
+#497 data.47b21f6aaa sp= fl=[] @patrol.json:.GEAR.NAMES.acc[0][0]
+  ZH:實習生證
+  JA:インターン証
+#498 data.dbdd90dc71 sp= fl=[] @patrol.json:.GEAR.NAMES.acc[1][0]
+  ZH:正式員工證
+  JA:正社員証
+#499 data.74ab8512d9 sp= fl=[] @patrol.json:.GEAR.NAMES.acc[2][0]
+  ZH:組長證
+  JA:班長証
+#500 data.8962ef18f3 sp= fl=[] @patrol.json:.GEAR.NAMES.acc[3][0]
+  ZH:主任證
+  JA:主任証
+#501 data.7797b0ec4b sp= fl=[] @patrol.json:.GEAR.NAMES.acc[4][0]
+  ZH:經理證
+  JA:マネージャー証
+#502 data.102e30fc9f sp= fl=[] @patrol.json:.GEAR.NAMES.acc[5][0]
+  ZH:總監證
+  JA:統括証
+#503 data.a114d24d96 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[0][0]
+  ZH:舊恤衫
+  JA:古いシャツ
+#504 data.dcb7224dbb sp= fl=[] @patrol.json:.GEAR.NAMES.arm[0][1]
+  ZH:油漬圍裙
+  JA:油じみたエプロン
+#505 data.38cc215212 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[0][2]
+  ZH:珊瑚絨睡衣
+  JA:もこもこパジャマ
+#506 data.368c693a5e sp= fl=[] @patrol.json:.GEAR.NAMES.arm[1][0]
+  ZH:保安制服
+  JA:警備員の制服
+#507 data.7c4503bba0 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[1][1]
+  ZH:外賣制服
+  JA:配達員の制服
+#508 data.dc57983c9a sp= fl=[] @patrol.json:.GEAR.NAMES.arm[1][2]
+  ZH:酒店浴袍
+  JA:ホテルのバスローブ
+#509 data.db878023ef sp= fl=[] @patrol.json:.GEAR.NAMES.arm[2][0]
+  ZH:二手西裝
+  JA:中古のスーツ
+#510 data.496488b33b sp= fl=[] @patrol.json:.GEAR.NAMES.arm[2][1]
+  ZH:廚師服
+  JA:コックコート
+#511 data.9ec2044583 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[2][2]
+  ZH:毛毯斗篷
+  JA:毛布のマント
+#512 data.d4279d7d9c sp= fl=[] @patrol.json:.GEAR.NAMES.arm[3][0]
+  ZH:即棄雨衣
+  JA:使い捨てレインコート
+#513 data.7fb0600666 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[3][1]
+  ZH:大胃王戰衣
+  JA:大食い王の戦闘服
+#514 data.253f399560 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[3][2]
+  ZH:懶人睡袋
+  JA:ぐうたら寝袋
+#515 data.f8087dfe5d sp= fl=[] @patrol.json:.GEAR.NAMES.arm[4][0]
+  ZH:公司風褸
+  JA:会社のウインドブレーカー
+#516 data.933c534e63 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[4][1]
+  ZH:食評家背心
+  JA:グルメ評論家のベスト
+#517 data.98dccac3a6 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[4][2]
+  ZH:連身睡衣
+  JA:着ぐるみパジャマ
+#518 data.38df2c0d64 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[5][0]
+  ZH:總監西裝
+  JA:統括のスーツ
+#519 data.a6711fa907 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[5][1]
+  ZH:星級廚袍
+  JA:一流シェフのコート
+#520 data.9879f4fa73 sp= fl=[] @patrol.json:.GEAR.NAMES.arm[5][2]
+  ZH:五星浴袍
+  JA:五つ星ホテルのバスローブ
+#521 data.b627bf2282 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[0][0]
+  ZH:尖嘴釘書機
+  JA:先細ホッチキス
+#522 data.d019abe684 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[0][1]
+  ZH:三層鐵飯盒
+  JA:三段重ねの鉄の弁当箱
+#523 data.7baf9d008a sp= fl=[] @patrol.json:.GEAR.NAMES.wea[0][2]
+  ZH:午睡抱枕
+  JA:昼寝用抱き枕
+#524 data.324de29fec sp= fl=[] @patrol.json:.GEAR.NAMES.wea[1][0]
+  ZH:雷射筆
+  JA:レーザーポインター
+#525 data.d8a48d41f6 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[1][1]
+  ZH:外賣保溫袋
+  JA:デリバリー保温バッグ
+#526 data.9aa3623423 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[1][2]
+  ZH:人體工學辦公椅
+  JA:エルゴノミクスチェア
+#527 data.b2eece4c1f sp= fl=[] @patrol.json:.GEAR.NAMES.wea[2][0]
+  ZH:機械鍵盤
+  JA:メカニカルキーボード
+#528 data.eca57e0464 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[2][1]
+  ZH:保溫咖啡壺
+  JA:保温コーヒーポット
+#529 data.731152d608 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[2][2]
+  ZH:熱水袋
+  JA:湯たんぽ
+#530 data.35f1dc2671 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[3][0]
+  ZH:碎紙機
+  JA:シュレッダー
+#531 data.c5664637a9 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[3][1]
+  ZH:自助餐夾
+  JA:ビュッフェ用トング
+#532 data.a5a9f27a0a sp= fl=[] @patrol.json:.GEAR.NAMES.wea[3][2]
+  ZH:按摩槌
+  JA:マッサージハンマー
+#533 data.7292a10f66 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[4][0]
+  ZH:投影遙控器
+  JA:プレゼン用リモコン
+#534 data.8c660da957 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[4][1]
+  ZH:火鍋長筷
+  JA:鍋用の長箸
+#535 data.3e645c29e3 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[4][2]
+  ZH:U 型頸枕
+  JA:U字型ネックピロー
+#536 data.ce3ebe2a71 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[5][0]
+  ZH:總裁鋼筆
+  JA:総帥の万年筆
+#537 data.d276dbce53 sp= fl=[] @patrol.json:.GEAR.NAMES.wea[5][1]
+  ZH:金飯碗
+  JA:金の茶碗
+#538 data.7e3f21569a sp= fl=[] @patrol.json:.GEAR.NAMES.wea[5][2]
+  ZH:躺平床墊
+  JA:寝そべりマットレス
+#539 data.910a0dbf3e sp= fl=[] @patrol.json:.GEAR.SLOTS.acc
+  ZH:掛繩
+  JA:ストラップ
+#540 data.6f0f16e0c0 sp= fl=[] @patrol.json:.GEAR.SLOTS.wea
+  ZH:武器
+  JA:武器
+#541 data.f6ec758012 sp= fl=[] @patrol.json:.GEAR.STY.beam.d
+  ZH:一條直線射穿，線上全部中。
+  JA:一直線に貫き、線上の敵すべてに命中。
+#542 data.a0855ec24b sp= fl=[] @patrol.json:.GEAR.STY.combo.d
+  ZH:快手連打三下，最後一下打飛。
+  JA:素早く3連打。最後の一撃で吹き飛ばす。
+#543 data.48670c2398 sp= fl=[] @patrol.json:.GEAR.STY.drain.d
+  ZH:砸中會吸返血。
+  JA:命中すると体力を吸収する。
+#544 data.e6cbc91842 sp= fl=[] @patrol.json:.GEAR.STY.flail.d
+  ZH:甩住大圈轉，範圍最大。
+  JA:大きな円を描いて振り回す。範囲は最大。
+#545 data.fe37e9c40a sp= fl=[] @patrol.json:.GEAR.STY.poke.d
+  ZH:一路刺過去，穿兩隻。
+  JA:まっすぐ突き進み、2体を貫通。
+#546 data.a29d1644d0 sp= fl=[] @patrol.json:.GEAR.STY.pull.d
+  ZH:遠處夾住敵人拉到面前再打。
+  JA:離れた敵をはさんで手前に引き寄せてから攻撃。
+#547 data.52d32c27b4 sp= fl=[] @patrol.json:.GEAR.STY.shoot.d
+  ZH:遠距離連發三粒釘，射完退半步。
+  JA:遠距離から針を3連射し、撃ち終えたら半歩下がる。
+#548 data.d1dc6ab3e1 sp= fl=[] @patrol.json:.GEAR.STY.slam.d
+  ZH:成張床墊壓落去，大範圍，壓暈。
+  JA:マットレスごと押しつぶす。広範囲、気絶させる。
+#549 data.8ffeda0bb4 sp= fl=[] @patrol.json:.GEAR.STY.smash.d
+  ZH:衝前一下砸落地，震開身邊一圈。
+  JA:前に踏み込んで地面に叩きつけ、周囲の敵を吹き飛ばす。
+#550 data.cd74583cbd sp= fl=[] @patrol.json:.GEAR.STY.spin.d
+  ZH:原地轉一圈，掃中身邊所有敵人。
+  JA:その場で一回転し、周囲の敵すべてをなぎ払う。
+#551 data.04d40a40e8 sp= fl=[] @patrol.json:.GEAR.STY.splash.d
+  ZH:拋過去潑一地，範圍傷害兼減慢。
+  JA:投げつけて辺りにぶちまける。範囲ダメージ＋減速。
+#552 data.0679eb055c sp= fl=[] @patrol.json:.GEAR.UNIQUE.m0_eq.d
+  ZH:餓鬼王刻了名的飯盒。三層，沒有一層裝滿過。
+  YU:餓鬼王刻咗名嘅飯盒。三層，一層都未裝滿過。
+  JA:餓鬼王の名が刻まれた弁当箱。三段あるが、一段も満たされたことがない。
+#553 data.c66d1006fb sp= fl=[] @patrol.json:.GEAR.UNIQUE.m0_he.d
+  ZH:《幽明錄》裡新死的鬼推了一整晚磨，功勞被人當成老天爺的。
+  YU:《幽明錄》新死鬼推咗成晚磨，功勞俾人當咗係老天爺。
+  JA:『幽明録』では、死んだばかりの霊が一晩じゅう臼を回したのに、手柄は天のおかげにされてしまった。
+#554 data.fd9840fc51 sp= fl=[] @patrol.json:.GEAR.UNIQUE.m1_eq.d
+  ZH:Toyol 刻了名的保溫袋，用來裝偷回來的東西。
+  YU:Toyol 刻咗名嘅保溫袋，用嚟裝偷返嚟啲嘢。
+  JA:トヨルの名が刻まれた保温バッグ。盗んだものを入れるのに使う。
+#555 data.3f42618a33 sp= fl=[] @patrol.json:.GEAR.UNIQUE.m1_he.d
+  ZH:老人家說：不要在晾著的衣褲底下走過。
+  YU:老人家話：唔好喺晾住嘅衫褲底下行過。
+  JA:年寄りいわく、干してある衣類の下をくぐってはいけない。
+#556 data.5c1d64f83e sp= fl=[] @patrol.json:.GEAR.UNIQUE.m2_eq.d
+  ZH:老殭刻了名的熱水袋。跳了這麼遠的路，先暖暖手。
+  YU:老殭刻咗名嘅熱水袋。跳咗咁遠嘅路，暖吓手先。
+  JA:老キョンシーの名が刻まれた湯たんぽ。こんなに遠くまで跳んできたのだから、まずは手を温めて。
+#557 data.bef27b5998 sp= fl=[] @patrol.json:.GEAR.UNIQUE.m2_he.d
+  ZH:湘西趕屍，前面敲鑼，叫夜裡趕路的人迴避。
+  YU:湘西趕屍，前面敲鑼，叫夜行路人迴避。
+  JA:湘西のキョンシー運びは、先頭で銅鑼を鳴らし、夜道を行く人に道をよけさせた。
+#558 data.b1ca72a716 sp= fl=[] @patrol.json:.GEAR.UNIQUE.m3_eq.d
+  ZH:Pontianak 刻了名的碎紙機，碎得很細。
+  YU:Pontianak 刻咗名嘅碎紙機，碎得好細。
+  JA:ポンティアナックの名が刻まれたシュレッダー。とても細かく刻む。
+#559 data.6e7b871bd3 sp= fl=[] @patrol.json:.GEAR.UNIQUE.m3_he.d
+  ZH:愛爾蘭民間說：路邊看到梳子不要撿，那是 Banshee 的。
+  YU:愛爾蘭民間話：路邊見到梳唔好執，嗰把係 Banshee 嘅。
+  JA:アイルランドの言い伝え：道端の櫛は拾うな。それはバンシーのものだ。
+#560 data.48b7ef67e7 sp= fl=[] @patrol.json:.GEAR.UNIQUE.m4_eq.d
+  ZH:跳得多，脖子也要保養。
+  YU:跳得多，條頸都要保養。
+  JA:跳ねてばかりだと、首の手入れも欠かせない。
+#561 data.da1a67dea3 sp= fl=[] @patrol.json:.GEAR.UNIQUE.m4_he.d
+  ZH:車禍鬼說：安全帽倒是保住了。
+  YU:車禍鬼話：安全帽係保住咗嘅。
+  JA:交通事故霊いわく「ヘルメットのほうは無事でしたね。」
+#562 data.cff0436cfe sp= fl=[] @patrol.json:.GEAR.UNIQUE.m5_eq.d
+  ZH:高帽寫著「一見生財」，這個碗是公司發的。
+  YU:高帽寫住「一見生財」，個碗係公司發嘅。
+  JA:高帽子には『一見生財』の文字。この茶碗は会社の支給品。
+#563 data.7991fd9449 sp= fl=[] @patrol.json:.GEAR.UNIQUE.m5_he.d
+  ZH:黃總留下的球桿，貼著一張便條：「先休息一下」。
+  YU:黃總留低嘅球桿，貼住張便條：「唞吓先」。
+  JA:黄会長が残したゴルフクラブ。メモが貼ってある：『まずはひと休み』。
+#564 data.6878ce794a sp= fl=[] @patrol.json:.LMNAME[0][0]
+  ZH:斷頭石磨
+  JA:柄の取れた石臼
+#565 data.8b03d1b367 sp= fl=[] @patrol.json:.LMNAME[0][10]
+  ZH:後巷垃圾站
+  JA:裏路地のゴミ置き場
+#566 data.f3c6a703a9 sp= fl=[] @patrol.json:.LMNAME[0][13]
+  ZH:狗吠坡
+  JA:犬の吠える坂
+#567 data.d30e3bfc2b sp= fl=[] @patrol.json:.LMNAME[0][14]
+  ZH:大宅後廚
+  JA:お屋敷の厨房
+#568 data.7ef105a2a9 sp= fl=[] @patrol.json:.LMNAME[0][15]
+  ZH:空米缸房
+  JA:空っぽの米びつ部屋
+#569 data.73a0321653 sp= fl=[] @patrol.json:.LMNAME[0][16]
+  ZH:井底舊水桶
+  JA:井戸の底の古いバケツ
+#570 data.31a679ef14 sp= fl=[] @patrol.json:.LMNAME[0][17]
+  ZH:疊到天花板的蒸籠
+  YU:疊到天花嘅蒸籠
+  JA:天井まで積まれたせいろ
+#571 data.768a465734 sp= fl=[] @patrol.json:.LMNAME[0][18]
+  ZH:倒地紙紮屋
+  JA:倒れた紙細工の家
+#572 data.0e9898f202 sp= fl=[] @patrol.json:.LMNAME[0][19]
+  ZH:長草土堆
+  JA:草ぼうぼうの土まんじゅう
+#573 data.b7a842810a sp= fl=[] @patrol.json:.LMNAME[0][1]
+  ZH:歪脖子槐樹
+  JA:首の曲がった槐の木
+#574 data.ee58a92b63 sp= fl=[] @patrol.json:.LMNAME[0][2]
+  ZH:吊燈籠小徑
+  JA:提灯の下がる小道
+#575 data.e49dadcd95 sp= fl=[] @patrol.json:.LMNAME[0][3]
+  ZH:掉牙石獅
+  JA:歯の欠けた石獅子
+#576 data.f5cc5675d6 sp= fl=[] @patrol.json:.LMNAME[0][4]
+  ZH:半塌牛棚
+  JA:半壊の牛小屋
+#577 data.15cf223d7b sp= fl=[] @patrol.json:.LMNAME[0][5]
+  ZH:熄火窰口
+  JA:火の消えた窯口
+#578 data.dcb22d18bc sp= fl=[] @patrol.json:.LMNAME[0][6]
+  ZH:燒焦磚堆
+  JA:焼け焦げたレンガの山
+#579 data.d6fe6da853 sp= fl=[] @patrol.json:.LMNAME[0][7]
+  ZH:窰工宿舍
+  JA:窯職人の宿舎
+#580 data.1b8dc7b7c8 sp= fl=[] @patrol.json:.LMNAME[0][8]
+  ZH:煙囪殘骸
+  JA:煙突の残骸
+#581 data.37469a31a4 sp= fl=[] @patrol.json:.LMNAME[1][0]
+  ZH:生鏽腳車棚
+  JA:さびた自転車置き場
+#582 data.0b36669a0b sp= fl=[] @patrol.json:.LMNAME[1][10]
+  ZH:舊米缸
+  JA:古い米びつ
+#583 data.151e5bea1a sp= fl=[] @patrol.json:.LMNAME[1][11]
+  ZH:屋底舊沙發
+  JA:床下の古いソファ
+#584 data.0f84a83684 sp= fl=[] @patrol.json:.LMNAME[1][12]
+  ZH:割膠刀架
+  JA:ゴム採りナイフの棚
+#585 data.5be0b9d3b2 sp= fl=[] @patrol.json:.LMNAME[1][13]
+  ZH:一排膠汁杯
+  JA:並んだゴム液カップ
+#586 data.c8fc8252db sp= fl=[] @patrol.json:.LMNAME[1][14]
+  ZH:玩具山
+  JA:おもちゃの山
+#587 data.ffbccb0796 sp= fl=[] @patrol.json:.LMNAME[1][15]
+  ZH:偷來的存錢筒
+  YU:偷返嚟嘅錢罌
+  JA:盗んだ貯金箱
+#588 data.8952ad8a93 sp= fl=[] @patrol.json:.LMNAME[1][18]
+  ZH:果園工寮
+  JA:果樹園の作業小屋
+#589 data.b48c3c524f sp= fl=[] @patrol.json:.LMNAME[1][19]
+  ZH:打翻的果籃
+  YU:倒瀉嘅果籃
+  JA:ひっくり返った果物かご
+#590 data.7b3a5515ff sp= fl=[] @patrol.json:.LMNAME[1][2]
+  ZH:晾紗籠竹竿
+  JA:サロンを干す竹ざお
+#591 data.07444aad99 sp= fl=[] @patrol.json:.LMNAME[1][3]
+  ZH:斷掉的木橋
+  YU:斷咗嘅木橋
+  JA:折れた木の橋
+#592 data.c1c02caf33 sp= fl=[] @patrol.json:.LMNAME[1][4]
+  ZH:雞寮
+  JA:鶏小屋
+#593 data.241dfc2bb3 sp= fl=[] @patrol.json:.LMNAME[1][5]
+  ZH:倒椰樹
+  JA:倒れたヤシの木
+#594 data.96b73ef2d3 sp= fl=[] @patrol.json:.LMNAME[1][6]
+  ZH:椰殼山
+  JA:椰子殻の山
+#595 data.30262dc3d8 sp= fl=[] @patrol.json:.LMNAME[1][7]
+  ZH:舊抽水機
+  JA:古い揚水ポンプ
+#596 data.f6a9955706 sp= fl=[] @patrol.json:.LMNAME[1][8]
+  ZH:樹頂樹屋
+  JA:木のてっぺんのツリーハウス
+#597 data.d9c2a78913 sp= fl=[] @patrol.json:.LMNAME[2][0]
+  ZH:驛站馬槽
+  JA:宿場の飼い葉桶
+#598 data.0cfa57cf77 sp= fl=[] @patrol.json:.LMNAME[2][10]
+  ZH:生鏽邊境閘
+  JA:さびた国境ゲート
+#599 data.a8b7068400 sp= fl=[] @patrol.json:.LMNAME[2][11]
+  ZH:換錢攤
+  JA:両替屋台
+#600 data.87856adc1d sp= fl=[] @patrol.json:.LMNAME[2][12]
+  ZH:客棧馬房
+  JA:宿屋の馬小屋
+#601 data.a89ce80b03 sp= fl=[] @patrol.json:.LMNAME[2][13]
+  ZH:二樓爛窗
+  JA:二階の破れた窓
+#602 data.d291fd4e1e sp= fl=[] @patrol.json:.LMNAME[2][14]
+  ZH:棺材山
+  JA:棺桶の山
+#603 data.3fad4b7c4a sp= fl=[] @patrol.json:.LMNAME[2][15]
+  ZH:鋸木枱
+  JA:製材台
+#604 data.029ad71473 sp= fl=[] @patrol.json:.LMNAME[2][16]
+  ZH:停棺長廊
+  JA:棺置きの長廊下
+#605 data.d9d35f3ea5 sp= fl=[] @patrol.json:.LMNAME[2][17]
+  ZH:霧中石凳
+  JA:霧の中の石の腰掛け
+#606 data.e1a7c53739 sp= fl=[] @patrol.json:.LMNAME[2][18]
+  ZH:洞口草藥架
+  JA:洞窟の入口の薬草棚
+#607 data.ca2b0fe7dd sp= fl=[] @patrol.json:.LMNAME[2][19]
+  ZH:熄滅的火堆
+  YU:熄咗嘅火堆
+  JA:消えた焚き火
+#608 data.0459e0b0a9 sp= fl=[] @patrol.json:.LMNAME[2][2]
+  ZH:一排腳印
+  JA:一列の足あと
+#609 data.4267bdc01d sp= fl=[] @patrol.json:.LMNAME[2][3]
+  ZH:掉落的草鞋
+  YU:掉低嘅草鞋
+  JA:落ちたわらじ
+#610 data.0d20f9c082 sp= fl=[] @patrol.json:.LMNAME[2][4]
+  ZH:竹竿擔架
+  JA:竹ざおの担架
+#611 data.facf41bf97 sp= fl=[] @patrol.json:.LMNAME[2][5]
+  ZH:斷橋橋墩
+  JA:壊れた橋の橋脚
+#612 data.02143b086b sp= fl=[] @patrol.json:.LMNAME[2][6]
+  ZH:擺渡竹筏
+  JA:渡し舟の竹いかだ
+#613 data.7a48fffb26 sp= fl=[] @patrol.json:.LMNAME[2][7]
+  ZH:渡口茶寮
+  JA:渡し場の茶屋
+#614 data.eabf313dde sp= fl=[] @patrol.json:.LMNAME[2][8]
+  ZH:纜繩樁
+  JA:もやい杭
+#615 data.f3dc9ef268 sp= fl=[] @patrol.json:.LMNAME[2][9]
+  ZH:界碑
+  JA:境界石
+#616 data.7aa9d72b15 sp= fl=[] @patrol.json:.LMNAME[3][0]
+  ZH:河口漁排
+  JA:河口のいけす筏
+#617 data.8e908c41d8 sp= fl=[] @patrol.json:.LMNAME[3][10]
+  ZH:劈開的香蕉樹
+  YU:斬開嘅蕉樹
+  JA:割れたバナナの木
+#618 data.8e7ad6a36a sp= fl=[] @patrol.json:.LMNAME[3][11]
+  ZH:蕉葉堆
+  JA:バナナの葉の山
+#619 data.c8e53a6a85 sp= fl=[] @patrol.json:.LMNAME[3][12]
+  ZH:生鏽閘門
+  JA:さびた水門
+#620 data.c5919f6118 sp= fl=[] @patrol.json:.LMNAME[3][13]
+  ZH:水位尺
+  JA:水位計
+#621 data.aeaf133c69 sp= fl=[] @patrol.json:.LMNAME[3][14]
+  ZH:最大嗰棵蕉樹
+  JA:いちばん大きなバナナの木
+#622 data.e035fe6f0c sp= fl=[] @patrol.json:.LMNAME[3][16]
+  ZH:吊網屋
+  JA:網干し小屋
+#623 data.1d78e5b27a sp= fl=[] @patrol.json:.LMNAME[3][17]
+  ZH:鱷魚曬太陽石
+  JA:ワニの日なたぼっこ岩
+#624 data.16aa35784b sp= fl=[] @patrol.json:.LMNAME[3][18]
+  ZH:斷掉的碼頭
+  YU:斷咗嘅碼頭
+  JA:折れた桟橋
+#625 data.64e40834db sp= fl=[] @patrol.json:.LMNAME[3][19]
+  ZH:貨箱山
+  JA:コンテナの山
+#626 data.c675e9b372 sp= fl=[] @patrol.json:.LMNAME[3][1]
+  ZH:翻轉小艇
+  JA:ひっくり返った小舟
+#627 data.d0400c54fe sp= fl=[] @patrol.json:.LMNAME[3][2]
+  ZH:洗衫石
+  JA:洗濯石
+#628 data.65e98ac333 sp= fl=[] @patrol.json:.LMNAME[3][3]
+  ZH:河邊高腳亭
+  JA:川辺の高床のあずまや
+#629 data.0d10be4203 sp= fl=[] @patrol.json:.LMNAME[3][4]
+  ZH:釣魚凳
+  JA:釣り用の腰掛け
+#630 data.fdb1b09d77 sp= fl=[] @patrol.json:.LMNAME[3][5]
+  ZH:紅樹根迷宮
+  JA:マングローブの根の迷路
+#631 data.558b8b53c3 sp= fl=[] @patrol.json:.LMNAME[3][7]
+  ZH:泥灘蟹洞
+  JA:干潟のカニの穴
+#632 data.3d3ee31616 sp= fl=[] @patrol.json:.LMNAME[3][8]
+  ZH:擱淺木船
+  JA:座礁した木の舟
+#633 data.6b0fab1729 sp= fl=[] @patrol.json:.LMNAME[3][9]
+  ZH:香蕉寮
+  JA:バナナ小屋
+#634 data.906420aafe sp= fl=[] @patrol.json:.LMNAME[4][0]
+  ZH:沒有巴士的站牌
+  YU:冇巴士嘅站牌
+  JA:バスの来ないバス停
+#635 data.51e5a522d4 sp= fl=[] @patrol.json:.LMNAME[4][10]
+  ZH:走廊鞋架
+  JA:廊下の靴棚
+#636 data.26c09e62af sp= fl=[] @patrol.json:.LMNAME[4][11]
+  ZH:天台水缸
+  JA:屋上の貯水タンク
+#637 data.b4c770b49a sp= fl=[] @patrol.json:.LMNAME[4][12]
+  ZH:橋底塗鴉牆
+  JA:高架下の落書きの壁
+#638 data.292aee4301 sp= fl=[] @patrol.json:.LMNAME[4][13]
+  ZH:紙皮屋
+  JA:段ボールハウス
+#639 data.9e433d8ab2 sp= fl=[] @patrol.json:.LMNAME[4][14]
+  ZH:屋頂天線
+  JA:屋根のアンテナ
+#640 data.54686cfd4f sp= fl=[] @patrol.json:.LMNAME[4][15]
+  ZH:晾腸架
+  JA:腸詰めの干し棚
+#641 data.640a4511d2 sp= fl=[] @patrol.json:.LMNAME[4][16]
+  ZH:沒有車的車位
+  YU:冇車嘅車位
+  JA:車のない駐車スペース
+#642 data.a017e80c3a sp= fl=[] @patrol.json:.LMNAME[4][17]
+  ZH:收攤的推車
+  YU:收咗檔嘅推車
+  JA:店じまいした屋台車
+#643 data.1222fb7c8c sp= fl=[] @patrol.json:.LMNAME[4][18]
+  ZH:售票窗
+  JA:切符売り場
+#644 data.e669c0dfe0 sp= fl=[] @patrol.json:.LMNAME[4][19]
+  ZH:爛海報牆
+  JA:ボロボロのポスターの壁
+#645 data.01fbd2f4e6 sp= fl=[] @patrol.json:.LMNAME[4][1]
+  ZH:爛候車椅
+  JA:壊れた待合ベンチ
+#646 data.0eb082a1d8 sp= fl=[] @patrol.json:.LMNAME[4][2]
+  ZH:掛著白布的籬笆
+  YU:掛住白布嘅籬笆
+  JA:白い布の掛かった垣根
+#647 data.55314a377c sp= fl=[] @patrol.json:.LMNAME[4][3]
+  ZH:晾衫場
+  JA:物干し場
+#648 data.6d23faedf8 sp= fl=[] @patrol.json:.LMNAME[4][4]
+  ZH:跳著走的腳印
+  YU:跳住走嘅腳印
+  JA:跳ねて歩いた足あと
+#649 data.d5da63c28b sp= fl=[] @patrol.json:.LMNAME[4][5]
+  ZH:壞掉的紅綠燈
+  YU:壞咗嘅紅綠燈
+  JA:壊れた信号機
+#650 data.30b0d87487 sp= fl=[] @patrol.json:.LMNAME[4][6]
+  ZH:路口宵夜檔
+  JA:交差点の夜食屋台
+#651 data.bcdc229e62 sp= fl=[] @patrol.json:.LMNAME[4][7]
+  ZH:倒地路牌
+  JA:倒れた道路標識
+#652 data.9871a2f75a sp= fl=[] @patrol.json:.LMNAME[4][8]
+  ZH:斑馬線
+  JA:横断歩道
+#653 data.8f30f865f5 sp= fl=[] @patrol.json:.LMNAME[4][9]
+  ZH:停擺的電梯
+  YU:停咗嘅升降機
+  JA:止まったエレベーター
+#654 data.24726c541e sp= fl=[] @patrol.json:.LMNAME[5][0]
+  ZH:總裁專用車位
+  JA:総帥専用駐車スペース
+#655 data.12b46720fe sp= fl=[] @patrol.json:.LMNAME[5][10]
+  ZH:值班床
+  JA:当直用ベッド
+#656 data.c5c306ad39 sp= fl=[] @patrol.json:.LMNAME[5][11]
+  ZH:茶包山
+  JA:ティーバッグの山
+#657 data.d885326754 sp= fl=[] @patrol.json:.LMNAME[5][12]
+  ZH:歷任董事油畫
+  JA:歴代取締役の油絵
+#658 data.653abed813 sp= fl=[] @patrol.json:.LMNAME[5][13]
+  ZH:KPI 大螢幕
+  JA:KPI大型スクリーン
+#659 data.6278c20d55 sp= fl=[] @patrol.json:.LMNAME[5][14]
+  ZH:黃總辦公枱
+  JA:黄会長のデスク
+#660 data.2424c1c6b0 sp= fl=[] @patrol.json:.LMNAME[5][15]
+  ZH:落地玻璃窗
+  JA:全面ガラスの窓
+#661 data.09ebea0ed9 sp= fl=[] @patrol.json:.LMNAME[5][16]
+  ZH:煙頭花盆
+  JA:吸い殻の植木鉢
+#662 data.23caa05748 sp= fl=[] @patrol.json:.LMNAME[5][18]
+  ZH:睡袋堆
+  JA:寝袋の山
+#663 data.0f1678e7d8 sp= fl=[] @patrol.json:.LMNAME[5][19]
+  ZH:沒了插頭的咖啡機
+  YU:冇咗插頭嘅咖啡機
+  JA:プラグのないコーヒーメーカー
+#664 data.9ddb3f9250 sp= fl=[] @patrol.json:.LMNAME[5][1]
+  ZH:收費閘
+  JA:料金ゲート
+#665 data.178810a809 sp= fl=[] @patrol.json:.LMNAME[5][2]
+  ZH:打卡機
+  JA:タイムレコーダー
+#666 data.c2dc6bc930 sp= fl=[] @patrol.json:.LMNAME[5][3];tower_data.json:.LEVELS.flat.units[1][6]
+  ZH:保安亭
+  JA:守衛所
+#667 data.10cc24d3bd sp= fl=[] @patrol.json:.LMNAME[5][4]
+  ZH:旋轉門
+  JA:回転ドア
+#668 data.a00a8a1171 sp= fl=[] @patrol.json:.LMNAME[5][5]
+  ZH:碎紙機牆
+  JA:シュレッダーの壁
+#669 data.bd10e82c37 sp= fl=[] @patrol.json:.LMNAME[5][6]
+  ZH:檔案山
+  JA:書類の山
+#670 data.13d2a56616 sp= fl=[] @patrol.json:.LMNAME[5][7]
+  ZH:影印機房
+  JA:コピー室
+#671 data.2ec8b45d83 sp= fl=[] @patrol.json:.LMNAME[5][8]
+  ZH:遺失物箱
+  JA:忘れ物ボックス
+#672 data.c98b207fa0 sp= fl=[] @patrol.json:.LMNAME[5][9]
+  ZH:交更白板
+  JA:引き継ぎ用ホワイトボード
+#673 data.d5c70ff116 sp= fl=[] @patrol.json:.MEET[0]
+  ZH:龐總：「阿福，臨時開會。你部門今晚的表現，我們一張張投影片來談。」
+  YU:龐總：「阿福，臨時開會。你部門今晚嘅表現，我哋逐張 slide 傾。」
+  JA:膨社長：「阿福、臨時会議だ。今夜の君の部署の働きぶりを、スライド一枚ずつ検討しよう。」
+#674 data.58c9f5f097 sp= fl=[] @patrol.json:.MEET[10]
+  ZH:龐總：「我欣賞你的衝勁。下次衝之前，先看一下地圖。」
+  YU:龐總：「我欣賞你嘅衝勁。下次衝之前，先睇下地圖。」
+  JA:膨社長：「君の勢いは評価している。次に突っ込む前に、まず地図を見たまえ。」
+#675 data.87bf3f92c6 sp= fl=[] @patrol.json:.MEET[11]
+  ZH:龐總：「阿福，你的 KPI 跟你的心跳一樣，平了。」
+  YU:龐總：「阿福，你嘅 KPI 好似你嘅心跳，平咗。」
+  JA:膨社長：「阿福、君のKPIは君の心拍と同じだ。フラットになった。」
+#676 data.7f340f4a5b sp= fl=[] @patrol.json:.MEET[12]
+  ZH:冼小姐：「依公司規定，巡邏倒下不算工傷，算自願加班。」
+  YU:冼小姐：「依公司規定，巡邏倒低唔計工傷，計自願加班。」
+  JA:冼さん：「会社の規定により、パトロール中に倒れても労災にはなりません。自主的な残業として扱います。」
+#677 data.569af41b35 sp= fl=[] @patrol.json:.MEET[13]
+  ZH:龐總：「你不用怕，我不會開除你。死了的人開除不了。」
+  YU:龐總：「你唔使驚，我唔會炒你。死咗嘅人炒唔到。」
+  JA:膨社長：「心配いらない、君をクビにはしないよ。死んだ人間はクビにできないからね。」
+#678 data.516d84f0f6 sp= fl=[] @patrol.json:.MEET[14]
+  ZH:龐總：「我年輕的時候巡夜，一個人打一條街。」（他沒巡過）
+  YU:龐總：「我年輕嗰陣巡夜，一個人打一條街。」（佢冇巡過）
+  JA:膨社長：「私も若い頃は夜回りをしてね、一人で通り一本を片づけたものだ。」（彼は夜回りをしたことがない）
+#679 data.f31980da77 sp= fl=[] @patrol.json:.MEET[15]
+  ZH:龐總：「失敗是成功之母。你媽燒了那麼多東西下來，你也要爭口氣。」
+  YU:龐總：「失敗係成功之母。你個媽燒咗咁多嘢落嚟，你都要爭啖氣。」
+  JA:膨社長：「失敗は成功の母だ。お母さんがあれだけ燃やして送ってくれたんだ、君も意地を見せたまえ。」
+#680 data.74372305b2 sp= fl=[] @patrol.json:.MEET[16]
+  ZH:龐總：「下次帶多點人。人不夠？自己想辦法，這叫 ownership。」
+  YU:龐總：「下次帶多啲人。唔夠人？自己諗辦法，呢個叫 ownership。」
+  JA:膨社長：「次はもっと人を連れていきたまえ。人手が足りない？自分で何とかするんだ。それがオーナーシップだよ。」
+#681 data.c1e346d1be sp= fl=[] @patrol.json:.MEET[17]
+  ZH:冼小姐：「部門士氣調查：你的部門 0 分。不對，是負分。」
+  YU:冼小姐：「部門士氣調查：你個部門 0 分。唔係，係負分。」
+  JA:冼さん：「部署の士気調査です。あなたの部署は0点。いえ、マイナスでした。」
+#682 data.ec5754a574 sp= fl=[] @patrol.json:.MEET[18]
+  ZH:龐總：「今晚就當交學費。學費誰付？你。」
+  YU:龐總：「今晚當交學費。學費邊個俾？你。」
+  JA:膨社長：「今夜は授業料だと思えばいい。授業料は誰が払うか？君だ。」
+#683 data.3f5101a43b sp= fl=[] @patrol.json:.MEET[19]
+  ZH:龐總：「散會。阿福留下，我們私下再談談你的前途。」
+  YU:龐總：「散會。阿福留低，我哋私下再傾下你嘅前途。」
+  JA:膨社長：「解散。阿福は残りたまえ。君の将来について、個人的に話そう。」
+#684 data.409687fbb2 sp= fl=[] @patrol.json:.MEET[1]
+  ZH:龐總：「倒下不要緊，最要緊是寫下原因，明早交檢討報告。」
+  YU:龐總：「倒低唔緊要，最緊要寫低原因，聽朝交檢討報告。」
+  JA:膨社長：「倒れるのは構わない。大事なのは原因を書き残すことだ。明朝までに反省レポートを提出したまえ。」
+#685 data.07b4a3971c sp= fl=[] @patrol.json:.MEET[2]
+  ZH:龐總：「我不是說你不努力，我是說你努力得不夠有效率。」
+  YU:龐總：「我唔係話你唔努力，我係話你努力得唔夠有效率。」
+  JA:膨社長：「君が努力していないとは言っていない。努力の効率が足りないと言っているんだ。」
+#686 data.d35393ff33 sp= fl=[] @patrol.json:.MEET[3]
+  ZH:龐總：「你知不知道你倒下的時候，Bryan 在打卡？」
+  YU:龐總：「你知唔知你倒低嗰陣，Bryan 喺度打緊卡？」
+  JA:膨社長：「君が倒れたとき、ブライアンは打刻していた。知っているかね？」
+#687 data.c3750ac1ef sp= fl=[] @patrol.json:.MEET[4]
+  ZH:龐總：「下次記得，倒下之前先 cc 我。」
+  YU:龐總：「下次記得，倒低之前先 cc 埋我。」
+  JA:膨社長：「次からは、倒れる前に私をCCに入れておくように。」
+#688 data.bbb3825786 sp= fl=[] @patrol.json:.MEET[5]
+  ZH:龐總：「部門不是你一個人的，是公司的。回去休息，明天再來。」
+  YU:龐總：「部門唔係你一個人嘅，係公司嘅。返去休息，聽日再嚟。」
+  JA:膨社長：「部署は君一人のものじゃない、会社のものだ。帰って休みたまえ。また明日。」
+#689 data.c71d54383b sp= fl=[] @patrol.json:.MEET[6]
+  ZH:龐總：「這個會很短，十五分鐘。」（開了兩小時）
+  YU:龐總：「呢個會好短，十五分鐘。」（開咗兩個鐘）
+  JA:膨社長：「この会議はすぐ終わる。十五分だ。」（二時間続いた）
+#690 data.06b2392088 sp= fl=[] @patrol.json:.MEET[7]
+  ZH:龐總：「你今晚收了幾隻？沒關係，數字不會騙人，我會。」
+  YU:龐總：「你今晚收咗幾多隻？唔緊要，數字唔會呃人，我會。」
+  JA:膨社長：「今夜は何体スカウトした？まあいい。数字は嘘をつかない。私はつくがね。」
+#691 data.3acd1169ca sp= fl=[] @patrol.json:.MEET[8]
+  ZH:冼小姐：「阿福，你的病假單要在陰司系統裡補上，謝謝。」
+  YU:冼小姐：「阿福，你嘅病假紙要喺陰司系統度補返，唔該。」
+  JA:冼さん：「阿福さん、診断書は冥界のシステムで後から登録しておいてくださいね。よろしくお願いします。」
+#692 data.f3b10e91a3 sp= fl=[] @patrol.json:.MEET[9]
+  ZH:龐總：「我們是一個大家庭。家庭成員倒下了，就要扣錢。」
+  YU:龐總：「我哋係一個大家庭。家庭成員倒低咗，就要扣錢。」
+  JA:膨社長：「我々はひとつの大家族だ。家族の一員が倒れたら、給料から差し引く。」
+#693 data.1e95cb51ff sp= fl=[] @patrol.json:.PH.off.d
+  ZH:遊魂變少變慢・收編 +10%
+  JA:さまよう魂が減って動きも鈍る・スカウト +10%
+#694 data.0713db457f sp= fl=[] @patrol.json:.PH.ot.d
+  ZH:遊魂正常巡邏
+  JA:さまよう魂が通常どおりパトロール
+#695 data.1dcb3a3ae3 sp= fl=[] @patrol.json:.PH.work.d
+  ZH:遊魂在摸魚，不惹牠就不動
+  JA:さまよう魂はサボり中。手を出さなければ動かない
+#696 data.a5f4f721cf sp= fl=[] @patrol.json:.PH.zi.d
+  ZH:凶鬼出沒・掉落×2・收編 -10%
+  JA:凶悪な霊が出没・ドロップ×2・スカウト −10%
+#697 data.5e5411f1c9 sp= fl=[] @patrol.json:.TNAME[0][0]
+  ZH:村口槐樹頭
+  JA:村の入口の槐の木
+#698 data.4e2075dec4 sp= fl=[] @patrol.json:.TNAME[0][2]
+  ZH:老磚窰
+  JA:古いレンガ窯
+#699 data.a740f89512 sp= fl=[] @patrol.json:.TNAME[0][4]
+  ZH:亂葬崗北
+  JA:乱葬墓地の北
+#700 data.5df7bbd69c sp= fl=[] @patrol.json:.TNAME[0][5]
+  ZH:餓鬼王大宅
+  JA:餓鬼王のお屋敷
+#701 data.a8c0c8d9f9 sp= fl=[] @patrol.json:.TNAME[0][6]
+  ZH:枯井底
+  JA:涸れ井戸の底
+#702 data.fff8b98ddf sp= fl=[] @patrol.json:.TNAME[0][7]
+  ZH:廢蒸籠倉
+  JA:廃せいろ倉庫
+#703 data.e9aee4a9df sp= fl=[] @patrol.json:.TNAME[0][8]
+  ZH:無主孤墳
+  JA:無縁墓
+#704 data.6fa96adb67 sp= fl=[] @patrol.json:.TNAME[1][0]
+  ZH:甘榜入口
+  JA:カンポンの入口
+#705 data.217a64490b sp= fl=[] @patrol.json:.TNAME[1][2]
+  ZH:椰林深處
+  JA:椰子林の奥地
+#706 data.2d936141ea sp= fl=[] @patrol.json:.TNAME[1][4]
+  ZH:舊膠園
+  JA:古いゴム園
+#707 data.eea98d086e sp= fl=[] @patrol.json:.TNAME[1][5]
+  ZH:Toyol 老窩
+  JA:トヨルのねぐら
+#708 data.307cd40f1b sp= fl=[] @patrol.json:.TNAME[1][6]
+  ZH:老榴槤園
+  JA:古いドリアン園
+#709 data.7c332295a8 sp= fl=[] @patrol.json:.TNAME[1][7]
+  ZH:水稻田邊
+  JA:田んぼのほとり
+#710 data.efeeb6d9e3 sp= fl=[] @patrol.json:.TNAME[1][8]
+  ZH:紅毛丹果園
+  JA:ランブータン園
+#711 data.fd1e4d1d75 sp= fl=[] @patrol.json:.TNAME[2][0]
+  ZH:古道驛站
+  JA:古道の宿場
+#712 data.cd6adb8303 sp= fl=[] @patrol.json:.TNAME[2][2]
+  ZH:斷橋渡口
+  JA:壊れた橋の渡し場
+#713 data.dac1045ac6 sp= fl=[] @patrol.json:.TNAME[2][4]
+  ZH:荒廢客棧
+  JA:荒れ果てた宿屋
+#714 data.fafa06c337 sp= fl=[] @patrol.json:.TNAME[2][5]
+  ZH:老殭棺材鋪
+  JA:老キョンシーの棺桶屋
+#715 data.bd82da06e3 sp= fl=[] @patrol.json:.TNAME[2][6]
+  ZH:義莊後院
+  JA:義荘の裏庭
+#716 data.1738f00bd1 sp= fl=[] @patrol.json:.TNAME[2][7]
+  ZH:霧谷
+  JA:霧谷
+#717 data.909b23a25e sp= fl=[] @patrol.json:.TNAME[2][8]
+  ZH:採藥人山洞
+  JA:薬草採りの洞窟
+#718 data.f46005d2f5 sp= fl=[] @patrol.json:.TNAME[3][0]
+  ZH:河口
+  JA:河口
+#719 data.61dec3f81f sp= fl=[] @patrol.json:.TNAME[3][4]
+  ZH:舊水閘
+  JA:古い水門
+#720 data.de936e9537 sp= fl=[] @patrol.json:.TNAME[3][5]
+  ZH:Pontianak 香蕉樹
+  JA:ポンティアナックのバナナの木
+#721 data.9012e6235a sp= fl=[] @patrol.json:.TNAME[3][6]
+  ZH:漁村廢屋
+  JA:漁村の廃屋
+#722 data.b1fd52e0ea sp= fl=[] @patrol.json:.TNAME[3][7]
+  ZH:鱷魚灘
+  JA:ワニの浜
+#723 data.47e3040260 sp= fl=[] @patrol.json:.TNAME[3][8]
+  ZH:舊碼頭
+  JA:古い桟橋
+#724 data.6c93cec463 sp= fl=[] @patrol.json:.TNAME[4][2]
+  ZH:十字路口
+  JA:交差点
+#725 data.7a7a7addc6 sp= fl=[] @patrol.json:.TNAME[4][3]
+  ZH:舊組屋
+  JA:古い公団住宅
+#726 data.5b92a0ba52 sp= fl=[] @patrol.json:.TNAME[4][4]
+  ZH:高架橋底
+  JA:高架下
+#727 data.3a96d0a5b0 sp= fl=[] @patrol.json:.TNAME[4][5]
+  ZH:Penanggal 屋頂
+  JA:ペナンガランの屋根
+#728 data.660cba1fb8 sp= fl=[] @patrol.json:.TNAME[4][6]
+  ZH:廢停車場
+  JA:廃駐車場
+#729 data.b6feac4f6e sp= fl=[] @patrol.json:.TNAME[4][7]
+  ZH:夜市後巷
+  JA:夜市の裏路地
+#730 data.db20faad66 sp= fl=[] @patrol.json:.TNAME[4][8]
+  ZH:舊戲院
+  JA:古い映画館
+#731 data.a088102745 sp= fl=[] @patrol.json:.TNAME[5][0]
+  ZH:集團停車場
+  JA:本社駐車場
+#732 data.2559283f47 sp= fl=[] @patrol.json:.TNAME[5][3]
+  ZH:黑白無常值班室
+  JA:白黒無常の当直室
+#733 data.9a31752a9c sp= fl=[] @patrol.json:.TNAME[5][4]
+  ZH:董事會走廊
+  JA:取締役会の廊下
+#734 data.47fe9fa5ae sp= fl=[] @patrol.json:.TNAME[5][6]
+  ZH:員工天台
+  JA:社員用の屋上
+#735 data.e34b40c552 sp= fl=[] @patrol.json:.TNAME[5][7]
+  ZH:地庫機房
+  JA:地下サーバー室
+#736 data.ce63020206 sp= fl=[] @patrol.json:.TNAME[5][8]
+  ZH:員工休息室
+  JA:社員休憩室
+#737 data.2576e1bd29 sp= fl=[] @patrol_ghosts.json:.ZH.國家銀行每開一次會我就高一次，一連高咗三十五年。
+  ZH:國家銀行每開一次會我就高一次，連續高了三十五年。
+  JA:国家銀行が会議を開くたびに、俺は一段高くなる。もう三十五年連続だ。
+#738 data.9bcf396985 sp= fl=[] @play.json:.BOND_LINES.bad
+  ZH:不對位 −30%
+  YU:唔啱位 −30%
+  JA:不向き −30%
+#739 data.d8541488d4 sp= fl=[] @play.json:.BOND_LINES.clash[0]
+  ZH:嗌交 −25%
+  JA:口げんか −25%
+#740 data.bc57d74f4f sp= fl=[] @play.json:.BOND_LINES.clash[1]
+  ZH:吵架 −25%
+  JA:口げんか −25%
+#741 data.9350797256 sp= fl=[] @play.json:.BOND_LINES.fit
+  ZH:上手！+20%
+  YU:啱手！+20%
+  JA:適任！+20%
+#742 data.412659f6f2 sp= fl=[] @play.json:.BOND_LINES.night
+  ZH:不上夜班 −50%
+  YU:唔上夜班 −50%
+  JA:夜勤NG −50%
+#743 data.4a97136f4e sp= fl=[] @play.json:.BOND_LINES.pair
+  ZH:合拍 +15%
+  JA:息ぴったり +15%
+#744 data.02bf2ed11b sp= fl=[] @play.json:.CLASH[0].line
+  ZH:搶食！你多吃了一口！
+  YU:搶食！你食多咗一啖！
+  JA:横取りだ！お前、ひと口多く食ったろ！
+#745 data.a32c320d52 sp= fl=[] @play.json:.CLASH[1].line
+  ZH:老大，那個包是我的！
+  YU:大佬，嗰個包係我嘅！
+  JA:親分、その中華まんは俺のです！
+#746 data.83f8bfdb25 sp= fl=[] @play.json:.CLASH[2].line
+  ZH:搶工資：他要包，我要錢，錢箱怎麼分？
+  YU:搶工資：佢要包，我要錢，個錢箱點分？
+  JA:給料の取り合い：あいつは中華まん、俺は金。金庫はどう分ける？
+#747 data.d6de797cda sp= fl=[] @play.json:.CLASH[3].line
+  ZH:你的水滴到我身上了！
+  YU:你啲水滴到我身上呀！
+  JA:お前の水がこっちに垂れてる！
+#748 data.0653288f67 sp= fl=[] @play.json:.EVENTS.doze.tap
+  ZH:拍醒他
+  YU:拍醒佢
+  JA:叩いて起こす
+#749 data.09f31091de sp= fl=[] @play.json:.EVENTS.fake.tap
+  ZH:點擊現形
+  YU:撳佢現形
+  JA:タップで正体を暴く
+#750 data.8bbcfb2311 sp= fl=[] @play.json:.EVENTS.parcel.tap
+  ZH:收件
+  JA:受け取る
+#751 data.cd779560d8 sp= fl=[] @play.json:.EVENTS.rain.tap
+  ZH:快撿
+  YU:快啲執
+  JA:急いで拾う
+#752 data.78a1a7c664 sp= fl=[] @play.json:.EVENTS.rate_down.tap
+  ZH:先囤著
+  YU:囤住先
+  JA:ひとまず溜める
+#753 data.75481dd17a sp= fl=[] @play.json:.EVENTS.rate_up.tap
+  ZH:趁機加價
+  JA:この隙に値上げ
+#754 data.d846a095e0 sp= fl=[] @play.json:.EVENTS.self.tap
+  ZH:點擊收貨
+  YU:撳佢收貨
+  JA:タップで受け取る
+#755 data.c57fbb7e92 sp= fl=[] @play.json:.MAPS[0].lines.dash[0]
+  ZH:我去村口拿錢，馬上回來
+  YU:我去村口攞錢，即刻返
+  JA:村の入口まで金を取ってくる。すぐ戻る
+#756 data.a804c26702 sp= fl=[] @play.json:.MAPS[0].lines.haggle[0]
+  ZH:我在槐樹上吊了三十年，給個街坊價吧
+  YU:我喺槐樹吊咗三十年，畀個街坊價啦
+  JA:槐の木で三十年ぶら下がってたんだ、ご近所価格にしてくれよ
+#757 data.49b495cb03 sp= fl=[] @play.json:.MAPS[0].lines.haggle[1]
+  ZH:整條村都沒人，你賣給誰？便宜點吧
+  YU:條村都冇人，你賣畀邊個？平啲啦
+  JA:村には誰もいないのに、誰に売るんだ？安くしてくれよ
+#758 data.2d71c06da9 sp= fl=[] @play.json:.MAPS[0].lines.picky[0]
+  ZH:井水豆花要夠滑，不滑我跳回井裡
+  YU:井水豆腐花要夠滑，唔滑我跳返落井
+  JA:井戸水の豆花はなめらかじゃなきゃ。なめらかじゃなかったら井戸に飛び込んで帰る
+#759 data.a359e8a38f sp= fl=[] @play.json:.MAPS[0].sign.weak
+  ZH:餓鬼王聞到宵夜香，打到一半會分心
+  YU:餓鬼王聞到宵夜味，打到一半會分心
+  JA:餓鬼王は夜食の匂いがすると、戦いの途中でも気が散る
+#760 data.68fe111869 sp= fl=[] @play.json:.MAPS[0].special.line
+  ZH:睡了上百年，床都爛了……有新的賣嗎？
+  YU:瞓咗成百年，張床都爛晒……有冇新嘅賣？
+  JA:百年以上寝てたら、ベッドがボロボロに……新しいのは売ってる？
+#761 data.3bac1bc71f sp= fl=[] @play.json:.MAPS[0].special.tap
+  ZH:做他生意
+  YU:做佢生意
+  JA:売ってあげる
+#762 data.40afeb5bc4 sp= fl=[] @play.json:.MAPS[1].lines.cut[0]
+  ZH:我小小一個，站前一點沒人看到的
+  YU:我細細粒，企前少少冇人見㗎
+  JA:ぼく、ちっちゃいから、ちょっと前に入っても誰にも見えないよ
+#763 data.754d44f539 sp= fl=[] @play.json:.MAPS[1].lines.dash[0]
+  ZH:我去樹下拿錢，你等一下
+  YU:我去樹頭攞錢，你等陣
+  JA:木の根もとで金を取ってくる。ちょっと待ってて
+#764 data.4c11b24fb7 sp= fl=[] @play.json:.MAPS[1].lines.haggle[0]
+  ZH:老闆，便宜點吧，大家都是甘榜人
+  YU:Boss，平啲啦，大家甘榜仔
+  JA:社長、安くしてよ。同じカンポン育ちじゃないか
+#765 data.3f40bc6cf6 sp= fl=[] @play.json:.MAPS[1].lines.haggle[1]
+  ZH:榴槤都要講價，何況是你的東西
+  YU:榴槤都要講價啦，何況係你啲嘢
+  JA:ドリアンだって値切るんだ。あんたの品ならなおさらだ
+#766 data.2ea288089a sp= fl=[] @play.json:.MAPS[1].lines.picky[0]
+  ZH:椰漿飯不夠香，我奶奶都會哭著回來
+  YU:椰漿飯唔夠香，我阿嫲都會喊返轉頭
+  JA:このナシレマ、香りが足りない。うちのばあちゃんが泣いて化けて出るぞ
+#767 data.364d185a93 sp= fl=[] @play.json:.MAPS[1].sign.weak
+  ZH:Toyol 看到椰漿飯會停手數錢
+  YU:Toyol 見到椰漿飯會停手數錢
+  JA:トヨルはナシレマを見ると、手を止めて金を数え出す
+#768 data.a11b2f146a sp= fl=[] @play.json:.MAPS[1].special.line
+  ZH:謝謝你撿回瓶子！我叫家人來光顧！
+  YU:多謝你執返個樽！我叫埋屋企人嚟幫襯！
+  JA:瓶を拾ってくれてありがとう！家族を連れて買いに来るね！
+#769 data.ed07e08d76 sp= fl=[] @play.json:.MAPS[1].special.tap[0]
+  ZH:執返個樽
+  JA:瓶を拾う
+#770 data.d3e85e4af3 sp= fl=[] @play.json:.MAPS[1].special.tap[1]
+  ZH:撿回瓶子
+  JA:瓶を拾う
+#771 data.bb357fca4a sp= fl=[] @play.json:.MAPS[2].lines.cut[0]
+  ZH:我們殭屍跳得快，排前一點很合理
+  YU:我哋殭屍跳得快，排前少少好合理
+  JA:我らキョンシーは跳ぶのが速い。少し前に並ぶのは道理だ
+#772 data.6f5f3843f4 sp= fl=[] @play.json:.MAPS[2].lines.dash[0]
+  ZH:趕路！趕路！（跳走）
+  JA:先を急ぐ！先を急ぐ！（跳ねていく）
+#773 data.afd3d77709 sp= fl=[] @play.json:.MAPS[2].lines.haggle[0]
+  ZH:走了整條古道，腳都沒了，便宜點吧
+  YU:行咗成條古道，對腳都冇晒，平啲啦
+  JA:古道を歩き通して足がなくなった。安くしてくれ
+#774 data.1c77653d3a sp= fl=[] @play.json:.MAPS[2].lines.picky[0]
+  ZH:茶要霧谷頭那棵，不是我喝得出來
+  YU:茶要霧谷頭嗰棵，唔係我飲得出
+  JA:茶は霧谷の奥のあの木のでなきゃ。違ったら、飲めばわかる
+#775 data.90fde07cd7 sp= fl=[] @play.json:.MAPS[2].sign.weak
+  ZH:老殭看到尋人啟事會站著認人
+  YU:老殭睇到尋人啟事會企定認人
+  JA:老キョンシーは尋ね人の張り紙を見ると、立ち止まって顔を確かめる
+#776 data.3caa396ff0 sp= fl=[] @play.json:.MAPS[2].special.line
+  ZH:（跳）一人……一雙……草鞋……（跳）
+  YU:（跳）一人……一對……草鞋……（跳）
+  JA:（ピョン）一人……一足……わらじ……（ピョン）
+#777 data.c203fae93c sp= fl=[] @play.json:.MAPS[2].special.tap[0]
+  ZH:叫他們停下
+  YU:叫停佢哋
+  JA:呼び止める
+#778 data.16ad9796ce sp= fl=[] @play.json:.MAPS[2].special.tap[1]
+  ZH:叫住他們
+  JA:呼び止める
+#779 data.4fe0db80bc sp= fl=[] @play.json:.MAPS[3].lines.dash[0]
+  ZH:我下水拿錢……（沒再上來）
+  YU:我落水攞錢……（冇再上嚟）
+  JA:水に潜って金を取ってくる……（それきり浮かんでこなかった）
+#780 data.3782254647 sp= fl=[] @play.json:.MAPS[3].lines.haggle[0]
+  ZH:我在河底撈了整晚才撈到幾個錢，便宜點吧
+  YU:我喺河底撈咗成晚先撈到幾個錢，平啲啦
+  JA:川底で一晩じゅうさらって、やっと小銭が少し。安くしてくれ
+#781 data.e41b49686f sp= fl=[] @play.json:.MAPS[3].lines.picky[0]
+  ZH:鹹魚要夠鹹，不夠鹹我自己再泡一會
+  YU:鹹魚要夠鹹，唔夠鹹我自己泡多陣
+  JA:塩漬け魚はしっかり塩辛くないと。足りなきゃ自分でもう少し浸かってくる
+#782 data.5e0b1e6897 sp= fl=[] @play.json:.MAPS[3].sign.weak
+  ZH:Pontianak 聞到鹹魚味會掩鼻
+  JA:ポンティアナックは塩漬け魚のにおいで鼻を押さえる
+#783 data.44b493dfec sp= fl=[] @play.json:.MAPS[3].special.line
+  ZH:岸上熱死了……我已經死了，還是熱
+  YU:岸上熱到死……我已經死咗，咁都熱
+  JA:陸の上は暑くて死にそう……もう死んでるけど、それでも暑い
+#784 data.79cb69bdde sp= fl=[] @play.json:.MAPS[3].special.tap
+  ZH:請他喝一杯
+  YU:請佢飲杯
+  JA:一杯おごる
+#785 data.671471623f sp= fl=[] @play.json:.MAPS[4].lines.cut[0]
+  ZH:不好意思，我趕回撞車那裡報到
+  YU:唔好意思，我趕返去撞車嗰度報到
+  JA:すみません、事故現場に戻って出頭しないといけないので
+#786 data.37ef0f5457 sp= fl=[] @play.json:.MAPS[4].lines.dash[0]
+  ZH:我趕著送下一單！
+  YU:我趕住送下一單！
+  JA:次の配達で急いでるんだ！
+#787 data.4d7a84a9b7 sp= fl=[] @play.json:.MAPS[4].lines.haggle[0]
+  ZH:這裡是橫死路口，大家都死得不走運，便宜點吧
+  YU:呢度係橫死路口，大家都死得唔好彩，平啲啦
+  JA:ここは非業の死の交差点、みんな運悪く死んだ仲間だろ。安くしてくれよ
+#788 data.7f2e3a7da2 sp= fl=[] @play.json:.MAPS[4].lines.haggle[1]
+  ZH:我送外賣的，懂算數的
+  YU:我外賣仔嚟，識計數㗎
+  JA:配達員なんでね、計算はできるんだ
+#789 data.4c8e098b3e sp= fl=[] @play.json:.MAPS[4].lines.picky[0]
+  ZH:戲票要中間位，不然我不看
+  YU:戲飛要中間位，唔係我唔睇
+  JA:映画の切符は真ん中の席で。じゃなきゃ観ない
+#790 data.1cb6717c96 sp= fl=[] @play.json:.MAPS[4].sign.weak
+  ZH:Penanggal 看戲看得入神
+  YU:Penanggal 睇戲睇到入神
+  JA:ペナンガランは映画に夢中になる
+#791 data.d4aa9a461d sp= fl=[] @play.json:.MAPS[4].special.line
+  ZH:那部戲好嚇人，要吃點東西壓壓驚
+  YU:套戲好驚，要食啲嘢壓吓驚
+  JA:あの映画、怖すぎる。何か食べて落ち着かないと
+#792 data.7124e54089 sp= fl=[] @play.json:.MAPS[4].special.tap
+  ZH:招呼他們
+  YU:招呼佢哋
+  JA:接客する
+#793 data.1cd83ada5b sp= fl=[] @play.json:.MAPS[5].lines.cut[0]
+  ZH:我趕著開會，讓一讓
+  YU:我趕住開會，讓一讓
+  JA:会議に急いでるんです、通してください
+#794 data.e756d52b52 sp= fl=[] @play.json:.MAPS[5].lines.dash[0]
+  ZH:我回公司拿錢……下個財政年度
+  YU:我返公司攞錢……下個財政年度
+  JA:会社に金を取りに戻ります……次の会計年度に
+#795 data.3c52c47357 sp= fl=[] @play.json:.MAPS[5].lines.haggle[0]
+  ZH:公司報銷有上限，可以開張大一點的單嗎？
+  YU:公司報銷有上限，可唔可以開張大啲嘅單？
+  JA:会社の経費には上限がありまして。領収書、もう少し大きい額で切ってもらえます？
+#796 data.312a2eeab3 sp= fl=[] @play.json:.MAPS[5].lines.haggle[1]
+  ZH:我做了三百年都沒升職，便宜點吧
+  YU:我做咗三百年都未升職，平啲啦
+  JA:三百年働いて一度も昇進してないんです。安くしてください
+#797 data.4d8d0b2655 sp= fl=[] @play.json:.MAPS[5].lines.picky[0]
+  ZH:表格要一式三份，少一份我不收
+  YU:表格要一式三份，少一份我唔收
+  JA:書類は三部複写で。一部でも欠けたら受け付けません
+#798 data.3bb6702e5a sp= fl=[] @play.json:.MAPS[5].sign.weak
+  ZH:孟婆收到表格要先蓋章
+  YU:孟婆收到表格要先蓋印
+  JA:孟婆は書類を受け取ると、まず判を押さずにはいられない
+#799 data.c995895ac9 sp= fl=[] @play.json:.MAPS[5].special.line
+  ZH:今晚又要通宵，孟婆湯十碗，去糖少冰
+  YU:今晚又要通頂，孟婆湯十碗，走甜少冰
+  JA:今夜も徹夜だ。孟婆スープ十杯、砂糖抜き・氷少なめで
+#800 data.48a89291b0 sp= fl=[] @play.json:.MAPS[5].special.tap
+  ZH:接單
+  JA:注文を受ける
+#801 data.3ea9026375 sp= fl=[] @play.json:.PAIRS[0].line
+  ZH:黑白配，一個說一個做
+  YU:黑白配，一個講一個做
+  JA:白黒コンビ、一人が言って一人がやる
+#802 data.318f263577 sp= fl=[] @play.json:.PAIRS[1].line
+  ZH:紙紮雙寶，摺得特別快
+  YU:紙紮孖寶，摺得特別快
+  JA:紙細工コンビ、折るのが特に速い
+#803 data.d7e6bc3bc5 sp= fl=[] @play.json:.PAIRS[2].line;play.json:.PAIRS[3].line
+  ZH:跳跳組，同一個節奏
+  JA:ピョンピョン組、リズムがぴったり
+#804 data.8f8a6effa8 sp= fl=[] @play.json:.PAIRS[4].line
+  ZH:師徒同攤，手藝有傳承
+  YU:師徒同檔，手勢有傳承
+  JA:師弟で同じ屋台、腕が受け継がれる
+#805 data.13e5c85783 sp= fl=[] @play.json:.PAIRS[5].line
+  ZH:南洋姊妹，有話聊
+  YU:南洋姊妹，有偈傾
+  JA:南洋の姉妹、話が弾む
+#806 data.0c1b1e4245 sp= fl=[] @play.json:.STATIONS.st_denglong.bad[0][1]
+  ZH:怕火，碰到燈芯就縮手
+  YU:怕火，掂到燈芯就縮手
+  JA:火が苦手。灯芯に触れると手を引っ込める
+#807 data.e1fb32ab47 sp= fl=[] @play.json:.STATIONS.st_jiabandeng.bad[0][1]
+  ZH:不上夜班，看到加班燈就頭痛
+  YU:唔上夜班，見到加班燈就頭痛
+  JA:夜勤NG。残業ランプを見ると頭が痛くなる
+#808 data.b5a24105ae sp= fl=[] @play.json:.STATIONS.st_jiaoye.bad[0][1]
+  ZH:怕糯米，蕉葉包著也怕
+  YU:怕糯米，蕉葉包住都怕
+  JA:もち米が苦手。バナナの葉に包んであってもダメ
+#809 data.a19e0b7c4b sp= fl=[] @play.json:.STATIONS.st_nuomici.bad[0][1]
+  ZH:怕糯米，一上崗就腿軟
+  YU:怕糯米，一埋位就腳軟
+  JA:もち米が苦手。持ち場につくなり腰砕け
+#810 data.386dc09a96 sp= fl=[] @play.json:.STATIONS.st_yejiangfan.bad[0][1]
+  ZH:怕糯米，椰漿飯也不敢碰
+  YU:怕糯米，椰漿飯都唔敢掂
+  JA:もち米が苦手。ナシレマにも手を出せない
+#811 data.3b3c9336fa sp= fl=[] @play.json:.STATIONS.st_yeketan.bad[0][1]
+  ZH:怕火，炭爐一熱就想跑
+  YU:怕火，炭爐一熱就想走
+  JA:火が苦手。炭火コンロが熱くなると逃げたくなる
+#812 data.de1d8246ab sp= fl=[] @play.json:.TEMPERS.caught[0]
+  ZH:我……我是來給錢的！
+  YU:我……我嚟俾錢㗎咋！
+  JA:い、今払おうとしてたんだって！
+#813 data.770c472ae7 sp= fl=[] @play.json:.TEMPERS.caught[1][0]
+  ZH:別報警！我給、我給！
+  YU:唔好報串！我俾、我俾！
+  JA:通報しないで！払う、払うから！
+#814 data.8eedf42818 sp= fl=[] @play.json:.TEMPERS.caught[1][1]
+  ZH:別囂張！我給、我給！
+  JA:そう威張るなって！払う、払うから！
+#815 data.5ab8a744d1 sp= fl=[] @play.json:.TEMPERS.cut.lines[0]
+  ZH:借過借過，我趕著投胎！
+  YU:唔該借借，我趕住投胎！
+  JA:通して通して、転生に急いでるんだ！
+#816 data.6f175320c9 sp= fl=[] @play.json:.TEMPERS.cut.lines[1][0]
+  ZH:我只是問問而已嘛（停下腳步）
+  YU:我淨係問嘢㗎咋（企咗落嚟）
+  JA:ちょっと聞いてみただけだよ（足を止める）
+#817 data.07bb6aa4ca sp= fl=[] @play.json:.TEMPERS.cut.lines[1][1]
+  ZH:我只是問問而已（站了下來）
+  JA:ちょっと聞いてみただけだよ（足を止める）
+#818 data.f9217823f7 sp= fl=[] @play.json:.TEMPERS.dash.lines[2]
+  ZH:我出去拿錢……
+  YU:我出去攞錢……
+  JA:ちょっと金を取ってくる……
+#819 data.8552147a00 sp= fl=[] @play.json:.TEMPERS.haggle.lines[0]
+  ZH:兩碗當一碗半算行不行？
+  YU:兩碗當一碗半計得唔得？
+  JA:二杯で一杯半ってことにならない？
+#820 data.685308ad93 sp= fl=[] @play.json:.TEMPERS.haggle.lines[1]
+  ZH:我死了好多年，早就沒錢了
+  YU:我死咗好多年，一早冇錢㗎喇
+  JA:死んで何年もたつんだ、金なんてとっくにない
+#821 data.fec374092d sp= fl=[] @play.json:.TEMPERS.haggle.lines[2][0]
+  ZH:算便宜點啦，下輩子再來光顧你
+  YU:平啲啦，下世幫襯你
+  JA:安くしてよ。来世でまたひいきにするから
+#822 data.29b4fbbbf0 sp= fl=[] @play.json:.TEMPERS.haggle.lines[2][1]
+  ZH:便宜點吧，下輩子再光顧
+  JA:安くしてよ。来世でまたひいきにするから
+#823 data.44621a81e5 sp= fl=[] @play.json:.TEMPERS.picky.lines[0]
+  ZH:這件貨色……這種手藝？
+  YU:呢件貨色……咁嘅手勢？
+  JA:この品物……この腕前で？
+#824 data.edee54a6ad sp= fl=[] @play.json:.TEMPERS.picky.lines[1]
+  ZH:我生前吃慣好東西的
+  YU:我生前食開好嘢㗎
+  JA:生きてた頃は、うまいものばかり食ってたんでね
+#825 data.a7c4c49935 sp= fl=[] @play.json:.TEMPERS.picky.ok[0]
+  ZH:識貨！這才是手藝！
+  YU:識貨！呢個先係手勢！
+  JA:わかってるねえ！これぞ職人技！
+#826 data.8d3982c06e sp= fl=[] @play.json:.TEMPERS.picky.ok[1]
+  ZH:不錯，下次再來
+  YU:唔錯，下次再嚟
+  JA:悪くない。また来る
+#827 data.fb6256832c sp= fl=[] @play.json:.TEMPERS.reg.lines[1]
+  ZH:我帶朋友來了！
+  YU:我帶埋朋友嚟呀！
+  JA:友だちを連れてきたよ！
+#828 data.3769d5d8f3 sp= fl=[] @roles.json:.EXTRA.laojiang[0].pname;roles.json:.EXTRA.nw_baimao[0].pname
+  ZH:屍毒
+  JA:屍毒
+#829 data.f077d26665 sp= fl=[] @roles.json:.EXTRA.n30_yangui[0].pname;scare_squad.json:.SIG.n30_yangui[3]
+  ZH:二手煙
+  JA:副流煙
+#830 data.0ab852e15d sp= fl=[] @roles.json:.SUB.baiwu;roles.json:.SUB.n30_taozhai
+  ZH:控場
+  JA:妨害
+#831 data.0e4f83b0fa sp= fl=[] @roles.json:.SUB.nw_huapi;roles.json:.SUB.nw_ungaikyo
+  ZH:破法
+  JA:術破り
+#832 data.a4b654cdff sp= fl=[] @scare_ops.json:.INTEL_NAME.afu
+  ZH:阿福哥的舊訊息
+  JA:阿福先輩の昔のメッセージ
+#833 data.9c5e68ecbb sp= fl=[] @scare_ops.json:.INTEL_NAME.boba
+  ZH:珍奶店訂單
+  JA:タピオカ屋の注文
+#834 data.81411f3902 sp= fl=[] @scare_ops.json:.INTEL_NAME.boss
+  ZH:陳總的訊息
+  JA:陳社長のメッセージ
+#835 data.4ec4f401f4 sp= fl=[] @scare_ops.json:.INTEL_NAME.gossip
+  ZH:八卦群的傳聞
+  JA:うわさグループの噂
+#836 data.31f32cb78e sp= fl=[] @scare_ops.json:.INTEL_NAME.master
+  ZH:Master Lee 的叮囑
+  JA:Master Leeの忠告
+#837 data.4b09aae458 sp= fl=[] @scare_ops.json:.INTEL_NAME.mom
+  ZH:媽媽的湯
+  JA:お母さんのスープ
+#838 data.f07c1b7f77 sp= fl=[] @scare_ops.json:.INTEL_NAME.quit
+  ZH:他想辭職
+  JA:彼は辞めたがっている
+#839 data.3aa3e03963 sp= fl=[] @scare_ops.json:.INTEL_NAME.selfie
+  ZH:自拍裡的模糊人影
+  JA:自撮りに写ったぼやけた人影
+#840 data.99cee26506 sp= fl=[] @scare_ops.json:.INTEL_NAME.son
+  ZH:兒子的雞飯
+  JA:息子のチキンライス
+#841 data.3b8f79a789 sp= fl=[] @scare_ops.json:.OPS.auntie.apps.msg[0].items[0][2]
+  ZH:媽，又做到幾點？
+  JA:母さん、今日も何時まで仕事？
+#842 data.9c1c7a38c8 sp= fl=[] @scare_ops.json:.OPS.auntie.apps.msg[0].items[1][2]
+  ZH:做完就回。你先吃，不用等。
+  JA:終わったら帰るよ。先に食べてて、待たなくていいから。
+#843 data.4c892d79cb sp= fl=[] @scare_ops.json:.OPS.auntie.apps.msg[0].items[2][2]
+  ZH:我買了你最愛的雞飯，放在桌上。
+  JA:母さんの好きなチキンライス、買ってテーブルに置いといたよ。
+#844 data.78b4ff9bf2 sp= fl=[] @scare_ops.json:.OPS.auntie.apps.msg[1].items[0][2]
+  ZH:安娣，今晚地板要拖三次，陳總說要亮。
+  JA:アンティ、今夜は床を三回モップがけしてください。陳社長がピカピカにしろって。
+#845 data.e5a4a8af35 sp= fl=[] @scare_ops.json:.OPS.auntie.apps.photo[0]
+  ZH:孫子的生日（去年）
+  JA:孫の誕生日（去年）
+#846 data.0e8cd759bc sp= fl=[] @scare_ops.json:.OPS.auntie.apps.photo[1]
+  ZH:地板（拖完，很亮）
+  JA:床（モップがけ後、ピカピカ）
+#847 data.28d1f72b33 sp= fl=[] @scare_ops.json:.OPS.auntie.apps.search[0][0]
+  ZH:雞飯 外賣
+  JA:チキンライス デリバリー
+#848 data.96c9d3c916 sp= fl=[] @scare_ops.json:.OPS.auntie.apps.search[1][0]
+  ZH:膝蓋 痛 拖地
+  JA:ひざ 痛い モップがけ
+#849 data.8553e47433 sp= fl=[] @scare_ops.json:.OPS.auntie.msgs[0].say;scare_ops.json:.ZH.邊個踩我啲地？！
+  ZH:誰踩我的地？！
+  YU:邊個踩我啲地？！
+  JA:誰だい、あたしの床を踏んだのは？！
+#850 data.7cd74c16ef sp= fl=[] @scare_ops.json:.OPS.auntie.msgs[0].text
+  ZH:剛拖完的地，又有腳印了。
+  JA:モップをかけたばかりの床に、また足あと。
+#851 data.204bfcb378 sp= fl=[] @scare_ops.json:.OPS.auntie.msgs[1].say;scare_ops.json:.ZH.（望住手機笑咗一笑）……好，拖埋呢間就走。
+  ZH:（看著手機笑了笑）……好，拖完這間就走。
+  YU:（望住手機笑咗一笑）……好，拖埋呢間就走。
+  JA:（スマホを見て、ふっと笑う）……はいはい、この部屋を拭いたら帰るよ。
+#852 data.0345f1a76d sp= fl=[] @scare_ops.json:.OPS.auntie.msgs[1].text
+  ZH:媽，早點回來，雞飯凍了。
+  JA:母さん、早く帰ってきて。チキンライスが冷めちゃう。
+#853 data.c54927b4ff sp= fl=[] @scare_ops.json:.OPS.auntie.msgs[1].why
+  ZH:她沒有被嚇到，但今晚會早點回家
+  JA:驚きはしなかったけれど、今夜は早めに帰るようだ
+#854 data.e44e06a258 sp= fl=[] @scare_ops.json:.OPS.boss.apps.msg[0].items[0][2]
+  ZH:陳總，你這層樓陰氣很重，水晶球記得對著窗口。
+  JA:陳社長、このフロアは陰の気が強いです。水晶玉は必ず窓に向けておいてください。
+#855 data.e6864d96f8 sp= fl=[] @scare_ops.json:.OPS.boss.apps.msg[0].items[1][2]
+  ZH:還有，千萬不要讓影印機半夜自己開。
+  JA:それと、コピー機が夜中に勝手に動き出すことのないよう、くれぐれもご注意を。
+#856 data.df8937ab90 sp= fl=[] @scare_ops.json:.OPS.boss.apps.msg[0].items[2][2]
+  ZH:收到大師！轉帳了。
+  JA:承知しました、先生！振り込んでおきました。
+#857 data.4d27b593bf sp= fl=[] @scare_ops.json:.OPS.boss.apps.msg[2].items[0][0];scare_ops.json:.OPS.boss.msgs[3].who
+  ZH:董事會秘書
+  JA:取締役会秘書
+#858 data.b790c38191 sp= fl=[] @scare_ops.json:.OPS.boss.apps.msg[2].items[0][2]
+  ZH:提醒：明早九點董事會，請準備本季業績。
+  JA:リマインド：明朝9時に取締役会。今期の業績をご準備ください。
+#859 data.c1bbf95b90 sp= fl=[] @scare_ops.json:.OPS.boss.apps.msg[2].items[1][2]
+  ZH:沒問題，業績很好。
+  JA:問題ない。業績は好調だ。
+#860 data.4a4068af12 sp= fl=[] @scare_ops.json:.OPS.boss.apps.photo[0]
+  ZH:水晶球（對著窗口）
+  JA:水晶玉（窓に向けて）
+#861 data.11289ece55 sp= fl=[] @scare_ops.json:.OPS.boss.apps.photo[1]
+  ZH:高爾夫一桿進洞（其實是別人的）
+  JA:ホールインワン（実は他人の）
+#862 data.d47ff9864b sp= fl=[] @scare_ops.json:.OPS.boss.apps.photo[2]
+  ZH:本季虧損報表（截圖，標題：不要給董事會看）
+  JA:今期の赤字報告書（スクショ。タイトル：取締役会には見せるな）
+#863 data.e1d510e630 sp= fl=[] @scare_ops.json:.OPS.boss.apps.search[0][0]
+  ZH:水晶球 擺放 位置 辦公室
+  JA:水晶玉 置き場所 オフィス
+#864 data.4782cc8aff sp= fl=[] @scare_ops.json:.OPS.boss.apps.search[1][0]
+  ZH:虧損 怎樣 不讓董事會知道
+  JA:赤字 取締役会 バレない方法
+#865 data.a34a7fe213 sp= fl=[] @scare_ops.json:.OPS.boss.apps.search[2][0]
+  ZH:Master Lee 電話
+  JA:Master Lee 電話番号
+#866 data.8ebdda3cea sp= fl=[] @scare_ops.json:.OPS.boss.msgs[0].text
+  ZH:陳總，你後面有人。
+  JA:陳社長、後ろに誰かいますよ。
+#867 data.36b00f4053 sp= fl=[] @scare_ops.json:.OPS.boss.msgs[1].say;scare_ops.json:.ZH.大師！你點睇到㗎？！你喺邊呀？！
+  ZH:大師！你怎麼看得到？！你在哪裡？！
+  YU:大師！你點睇到㗎？！你喺邊呀？！
+  JA:先生！どうして見えるんです？！どこにいるんですか？！
+#868 data.5655f6a4b9 sp= fl=[] @scare_ops.json:.OPS.boss.msgs[1].text
+  ZH:陳總，我看到你房裡有個黑影站在水晶球後面。
+  JA:陳社長、あなたの部屋の水晶玉の後ろに、黒い影が立っているのが見えます。
+#869 data.c9599eded2 sp= fl=[] @scare_ops.json:.OPS.boss.msgs[2].say;scare_ops.json:.ZH.（望住影印機）……佢未開。佢未開，係咪？
+  ZH:（盯著影印機）……它沒開。它沒開，對吧？
+  YU:（望住影印機）……佢未開。佢未開，係咪？
+  JA:（コピー機を見つめて）……動いてない。動いてないよな？
+#870 data.84b5e3038a sp= fl=[] @scare_ops.json:.OPS.boss.msgs[2].text
+  ZH:影印機開了沒有？開了就快走。
+  JA:コピー機は動き出しましたか？動いたら、すぐ逃げてください。
+#871 data.6ac3b1a21c sp= fl=[] @scare_ops.json:.OPS.boss.msgs[3].say;scare_ops.json:.ZH.今晚？！我份數未整靚呀！
+  ZH:今晚？！我的數字還沒整理好！
+  YU:今晚？！我份數未整靚呀！
+  JA:今夜？！まだ数字のお化粧が済んでないんだぞ！
+#872 data.dd977b4edf sp= fl=[] @scare_ops.json:.OPS.boss.msgs[3].text
+  ZH:通知：董事會改為今晚三點，地點：二十三樓，陳總的房。
+  JA:通知：取締役会は今夜3時に変更。場所：23階、陳社長の部屋。
+#873 data.ea0f73c924 sp= fl=[] @scare_ops.json:.OPS.boss.pc.lines[0]
+  ZH:（背景開著：本季虧損報表.xlsx）
+  JA:（バックグラウンドで開いたまま：今期赤字報告書.xlsx）
+#874 data.f98553c2b6 sp= fl=[] @scare_ops.json:.OPS.boss.pc.lines[1]
+  ZH:（另一個分頁：Master Lee 開運水晶網購）
+  JA:（別のタブ：Master Lee 開運水晶通販）
+#875 data.4a22d72b35 sp= fl=[] @scare_ops.json:.OPS.boss.pc.ops[0].say;scare_ops.json:.ZH.邊個開咗呢份嘢出嚟？！
+  ZH:誰把這份東西打開了？！
+  YU:邊個開咗呢份嘢出嚟？！
+  JA:誰だ、これを開いたのは？！
+#876 data.5aa28def18 sp= fl=[] @scare_ops.json:.OPS.boss.pc.ops[0].text
+  ZH:把虧損報表切到全螢幕
+  JA:赤字報告書を全画面表示にする
+#877 data.d56ea46f96 sp= fl=[] @scare_ops.json:.OPS.boss.pc.ops[1].say;scare_ops.json:.ZH.唔好寄！唔好寄呀！！
+  ZH:不要寄！不要寄啊！！
+  YU:唔好寄！唔好寄呀！！
+  JA:送るな！送るなああ！！
+#878 data.d9435f2bad sp= fl=[] @scare_ops.json:.OPS.boss.pc.ops[1].text
+  ZH:自動把虧損報表寄給董事會
+  JA:赤字報告書を取締役会に自動送信する
