@@ -1,0 +1,7230 @@
+[
+{
+"key": "story.b57dbf1fc4",
+"cat": "story",
+"yue": "怕黑影：以為聻嚟咗（鬼之畏聻）",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.youhun.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.egui.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.eguiking.why[1]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.8d403c5b6d",
+"cat": "story",
+"yue": "唔怕吹氣：飄慣咗",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.youhun.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.egui.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.eguiking.why[2]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.f6b71982e3",
+"cat": "story",
+"yue": "怕紙：主人嘅契約字條",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.xiaogui.why[0]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.toyol.why[0]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_changgui.why[0]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.527d05fe03",
+"cat": "story",
+"yue": "怕黑影：以為主人返嚟",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.xiaogui.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.toyol.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_taozhai.why[0]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.bedcafb096",
+"cat": "story",
+"yue": "唔怕鬼臉：自己最愛扮鬼臉",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.xiaogui.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.toyol.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_taozhai.why[1]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.36005f06cd",
+"cat": "story",
+"yue": "唔怕凍：屍體本來就凍",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.zombie.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.laojiang.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.pocong.why[2]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.fe736efd33",
+"cat": "story",
+"yue": "怕鬼臉：扮佢死相",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.shuigui.why[0]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_zipai.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_xiaosi.why[1]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.4d5f7cb5c4",
+"cat": "story",
+"yue": "唔怕電話：自己就係因為電話死",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.shuigui.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_wutou.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_zipai.why[2]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a3300e7fa4",
+"cat": "story",
+"yue": "唔怕凍：自己識玩嘅把戲唔怕",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.shuigui.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_kappa.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.nw_shejing.why[2]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a6f11fbed3",
+"cat": "story",
+"yue": "唔怕紙：自己就係紙",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.zhiren.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_kasaobake.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_chochin.why[1]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1100f4839a",
+"cat": "story",
+"yue": "唔怕燈：24 小時開燈返工",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.niutou.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.mamian.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.baiwu.why[1]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.d7a12b949f",
+"cat": "story",
+"yue": "怕電話：「公司走唔開」嗰通電話",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.pontianak.why[0]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.penanggal.why[0]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_diaosi.why[0]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1c3a6a5498",
+"cat": "story",
+"yue": "怕鬼臉：笑佢樣衰",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.pontianak.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_guixinniang.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_churel.why[1]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.f21eb7b581",
+"cat": "story",
+"yue": "唔怕怪聲：尖叫係佢哋專利",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.pontianak.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.penanggal.why[1]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_diaosi.why[1]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5698df74a9",
+"cat": "story",
+"yue": "唔怕鬼臉：自己識玩嘅把戲唔怕",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.penanggal.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_diaosi.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_wutou.why[2]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.294ebf546f",
+"cat": "story",
+"yue": "唔怕紙：自己識玩嘅把戲唔怕",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.baiwu.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_taozhai.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.nw_shenpi.why[2]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3131328f3d",
+"cat": "story",
+"yue": "唔怕黑影：山林夜色係主場",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.n30_baigujing.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_shanxiao.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.n30_bunian.why[2]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.f22a6c204e",
+"cat": "story",
+"yue": "唔怕燈：自己識玩嘅把戲唔怕",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ENEMY.n30_chochin.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.nw_guihuo.why[2]",
+"ctx": "key=why"
+},
+{
+"at": "data/abil.json:.ENEMY.nw_zzcar.why[2]",
+"ctx": "key=why"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.890d45baf1",
+"cat": "story",
+"yue": "20:04|媽，我係死咗，唔係去咗萬字公司做經理",
+"speaker": "阿福",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch2.lines[4]",
+"ctx": "講者：阿福"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch2.lines[4]",
+"ctx": "講者：阿福"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.62680fdef1",
+"cat": "story",
+"yue": "20:04|你喺下面識人多嘛",
+"speaker": "媽",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch2.lines[5]",
+"ctx": "講者：媽"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch2.lines[5]",
+"ctx": "講者：媽"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.10131320e5",
+"cat": "story",
+"yue": "20:05|唔中唔怪你",
+"speaker": "媽",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch2.lines[9]",
+"ctx": "講者：媽"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch2.lines[9]",
+"ctx": "講者：媽"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9133cb5c64",
+"cat": "story",
+"yue": "21:10|中咗！！！0247！！！",
+"speaker": "媽",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch3b.lines[1]",
+"ctx": "講者：媽"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch3b.lines[1]",
+"ctx": "講者：媽"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7f433b7c19",
+"cat": "story",
+"yue": "21:12|……真係中？",
+"speaker": "阿福",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch3b.lines[2]",
+"ctx": "講者：阿福"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch3b.lines[2]",
+"ctx": "講者：阿福"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.540c373659",
+"cat": "story",
+"yue": "21:12|你阿爸話，以後一個禮拜上山睇你三次",
+"speaker": "媽",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch3b.lines[3]",
+"ctx": "講者：媽"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch3b.lines[3]",
+"ctx": "講者：媽"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.8a94b026f8",
+"cat": "story",
+"yue": "21:13|我生前佢一個月都唔打一次電話俾我",
+"speaker": "阿福",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch3b.lines[4]",
+"ctx": "講者：阿福"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch3b.lines[4]",
+"ctx": "講者：阿福"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e57c2ae8e4",
+"cat": "story",
+"yue": "21:13|佢而家好掛住你㗎",
+"speaker": "媽",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch3b.lines[5]",
+"ctx": "講者：媽"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch3b.lines[5]",
+"ctx": "講者：媽"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.d23dd1f6ab",
+"cat": "story",
+"yue": "21:14|佢叫你下期再報",
+"speaker": "媽",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch3b.lines[6]",
+"ctx": "講者：媽"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch3b.lines[6]",
+"ctx": "講者：媽"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e524d44c48",
+"cat": "story",
+"yue": "21:15|仲有，你封 學債 信寄咗返屋企，我燒埋落去俾你喇",
+"speaker": "媽",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch3b.lines[7]",
+"ctx": "講者：媽"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.c3ffacb658",
+"cat": "story",
+"yue": "21:15|媽，唔使咁孝順",
+"speaker": "阿福",
+"refs": [
+{
+"at": "data/core.json:.SCENES.xo_ch3b.lines[8]",
+"ctx": "講者：阿福"
+},
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch3b.lines[8]",
+"ctx": "講者：阿福"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e764f3909c",
+"cat": "story",
+"yue": "群組裡，在她那個「好」之後，有人多傳了一句：「學霸順手 format 埋，唔該晒！」",
+"speaker": "旁白",
+"refs": [
+{
+"at": "data/story_v2.json:.scenes.opf_wake.lines[2]",
+"ctx": "講者：旁白"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a3d99efa12",
+"cat": "story",
+"yue": "食極都唔飽",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_taotie.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_taotie.trait",
+"ctx": "key=trait"
+},
+{
+"at": "data/nat/newghost.json:.SKILLS.bm_taotie.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1f203a9451",
+"cat": "story",
+"yue": "《左傳·文公十八年》：「縉雲氏有不才子，貪于飲食，冒于貨賄……天下之民以比三凶，謂之饕餮。」第 1 章「餓」的盡頭：餓鬼王都係被佢餓壞的員工。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_taotie.lore",
+"ctx": "key=lore"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_taotie.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.88b0a92ecc",
+"cat": "story",
+"yue": "你哋村啲包，我一啖就食晒；連個蒸籠都唔留畀你。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_taotie.say",
+"ctx": "key=say"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_taotie.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b14b8dd771",
+"cat": "story",
+"yue": "甘榜地底嘅大佬",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_jembalang.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_jembalang.trait",
+"ctx": "key=trait"
+},
+{
+"at": "data/nat/newghost.json:.SKILLS.bm_jembalang.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a94b387163",
+"cat": "story",
+"yue": "你喺我頭頂起樓，有冇問過我？",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_jembalang.say",
+"ctx": "key=say"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_jembalang.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e403056593",
+"cat": "story",
+"yue": "殭屍分級嘅頂",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_hou.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_hou.trait",
+"ctx": "key=trait"
+},
+{
+"at": "data/nat/newghost.json:.SKILLS.bm_hou.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.630737544f",
+"cat": "story",
+"yue": "老殭得七品，我係一品；見到我，要跪低跳。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_hou.say",
+"ctx": "key=say"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_hou.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.69ac37083b",
+"cat": "story",
+"yue": "香蕉樹下嗰個係我後輩；佢學嘢，都係由我度學。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_langsuir.say",
+"ctx": "key=say"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_langsuir.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.8044eae7ed",
+"cat": "story",
+"yue": "會飛嘅夜光頭",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_krasue.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_krasue.trait",
+"ctx": "key=trait"
+},
+{
+"at": "data/nat/newghost.json:.SKILLS.bm_krasue.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9f7f2d58c9",
+"cat": "story",
+"yue": "你哋嗰個 Penanggal 要浸醋？我唔使，我自己發光。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_krasue.say",
+"ctx": "key=say"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_krasue.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1d1b4b5596",
+"cat": "story",
+"yue": "本作原創（STORY_BIBLE 人物卡）：地府集團區域經理、阿福直屬上司；口頭禪「我哋係一個大家庭」，絕對唔會認錯，所以永遠唔會投降。立繪用老闆原有圖（未定之前用暫代圖）。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_pang.lore",
+"ctx": "key=lore"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_pang.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.13cb91e70c",
+"cat": "story",
+"yue": "我哋係一個大家庭；所以今晚，你哋全家一齊 OT。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_pang.say",
+"ctx": "key=say"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_pang.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b09a34f8cb",
+"cat": "story",
+"yue": "飲完酒就嚟鬧事",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_shuten.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_shuten.trait",
+"ctx": "key=trait"
+},
+{
+"at": "data/nat/newghost.json:.SKILLS.bm_shuten.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.fe9716a7d2",
+"cat": "story",
+"yue": "日本大江山「酒吞童子」傳說（《御伽草子》等）：嗜酒的鬼王，被源賴光一行灌醉後討伐。六隻章魔王全部打低之後，佢會喺第 1 關魔王據點出現。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_shuten.lore",
+"ctx": "key=lore"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_shuten.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1bdd09dacd",
+"cat": "story",
+"yue": "你哋村最出名係包？我淨係飲酒，唔食包。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bm_recruit.json:.GHOSTS.bm_shuten.say",
+"ctx": "key=say"
+},
+{
+"at": "data/nat/newghost.json:.BOSS.bm_shuten.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.fdda0f1fb2",
+"cat": "story",
+"yue": "少爺，紙紮嘅都要開工，你話打邊個，我就打邊個。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.xiaozhi",
+"ctx": "key=xiaozhi"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.xiaozhi",
+"ctx": "key=xiaozhi"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7da4b04b9c",
+"cat": "story",
+"yue": "包！有包就跟你！冇包……都照跟住先！",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.eguiking",
+"ctx": "key=eguiking"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.eguiking",
+"ctx": "key=eguiking"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.92f918bbe9",
+"cat": "story",
+"yue": "老闆，摸一下，就摸一下咋，村入面啲嘢我保證唔郁。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.toyol",
+"ctx": "key=toyol"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.toyol",
+"ctx": "key=toyol"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a69e445a21",
+"cat": "story",
+"yue": "本官跳咗兩百年，今日准你跟住本官一齊跳。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.laojiang",
+"ctx": "key=laojiang"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.laojiang",
+"ctx": "key=laojiang"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a9a318e6a1",
+"cat": "story",
+"yue": "呵呵呵……公司走唔開？咁我過嚟搵你囉。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.pontianak",
+"ctx": "key=pontianak"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.pontianak",
+"ctx": "key=pontianak"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ac3b1fa224",
+"cat": "story",
+"yue": "有冇請人呀？我跳得好快㗎，唔信你望住！",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.pocong",
+"ctx": "key=pocong"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.pocong",
+"ctx": "key=pocong"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.6fb3be8b85",
+"cat": "story",
+"yue": "快啲快啲，咬完呢啖我仲要返去浸醋！",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.penanggal",
+"ctx": "key=penanggal"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.penanggal",
+"ctx": "key=penanggal"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.912dc0b0cc",
+"cat": "story",
+"yue": "後生仔，打完先至飲，飲完就唔記得痛㗎喇。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.mengpo",
+"ctx": "key=mengpo"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.mengpo",
+"ctx": "key=mengpo"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ec284e3d19",
+"cat": "story",
+"yue": "哎喲……我條腰呀，你哋企開少少，我要落嚟喇。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/codex.json:.SAY_FB.tianhua",
+"ctx": "key=tianhua"
+},
+{
+"at": "data/nat/newghost.json:.SAY_FB.tianhua",
+"ctx": "key=tianhua"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.bca9aabe73",
+"cat": "story",
+"yue": "（扮成一個中年人嘅樣，企喺櫃台前面）主人話……唔係，我講錯。冇主人講過嘢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[1].beats[4].scene.lines[1][1]",
+"ctx": "key=lines"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ce64e7d68f",
+"cat": "story",
+"yue": "有啲使魔，主人走咗都唔知。佢哋會照住最後嗰句命令，一直做落去。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[1].beats[4].scene.lines[3][1]",
+"ctx": "key=lines"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.18c64adcc1",
+"cat": "story",
+"yue": "我唔知。我只知佢由嗰日開始，未停過手。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[1].beats[4].scene.lines[7][1]",
+"ctx": "key=lines"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9b1e6c864f",
+"cat": "story",
+"yue": "甘榜分村，我幫你睇。今次唔係主人叫，係我自己話嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[1].beats[5].scene.lines[5][1]",
+"ctx": "key=lines"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.c62208d23f",
+"cat": "story",
+"yue": "嗰條留返畀我。我用咗咁耐，佢都算係我嘅骨。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[1].beats[17].scene.lines[2][1]",
+"ctx": "key=lines"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1088b4e4bc",
+"cat": "story",
+"yue": "原來我本身係咁樣。扮咗佢廿年，連自己個樣都唔記得。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[1].beats[22].scene.lines[1][1]",
+"ctx": "key=lines"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ed4bccc6a2",
+"cat": "story",
+"yue": "我睇住佢，佢睇住個電話。個電話三年冇響過。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[1].beats[22].scene.lines[3][1]",
+"ctx": "key=lines"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3e2dabf29c",
+"cat": "story",
+"yue": "唔使識講",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[3].beats[11].scene.title[0]",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.fdca955e78",
+"cat": "story",
+"yue": "唔使再影",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/mv_story.json:.MAPS[4].beats[17].scene.title[0]",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9c5852b8b9",
+"cat": "story",
+"yue": "全村最慳電：夜班冇人肯開燈，佢自己就係燈。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_guihuo.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b9fcf300a2",
+"cat": "story",
+"yue": "一眼睇穿邊個扮嘢；開會時最怕佢坐前排。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_huli.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ade4fe0b27",
+"cat": "story",
+"yue": "千年道行唔係玩嘢，你嗰塊假面，我一眼就睇穿。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_huli.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.521b7dbd75",
+"cat": "story",
+"yue": "竹筒入面嘅外判",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_bajang.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ce1cd37ecb",
+"cat": "story",
+"yue": "住慣竹筒，派佢去邊都嫌地方大。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_bajang.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.8d0da5dda1",
+"cat": "story",
+"yue": "竹筒窄過劏房，放我出嚟做嘢，我仲要多謝你。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_bajang.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.89812db9b1",
+"cat": "story",
+"yue": "用手肘爬，比你行路仲快；冇得同佢比賽跑。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_teketeke.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.18e09df09b",
+"cat": "story",
+"yue": "唔係老，係凍親",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_baimao.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9703d004b8",
+"cat": "story",
+"yue": "全身白毛，冬天唔使著衫；夏天要排隊用冷氣。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_baimao.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.8886ffcd87",
+"cat": "story",
+"yue": "我把毛白咗唔係因為老，係凍親。有冇暖水袋？",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_baimao.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.439951fc58",
+"cat": "story",
+"yue": "燒唔化、埋唔爛",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_buhuagu.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3f203c83c7",
+"cat": "story",
+"yue": "骨頭硬過鐵；跌打師傅見到佢都退錢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_buhuagu.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.2658890802",
+"cat": "story",
+"yue": "燒唔化、埋唔爛，我塊骨硬過你老細把口。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_buhuagu.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.656ac291ab",
+"cat": "story",
+"yue": "行極都係呢度",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_daqiang.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_daqiang.name",
+"ctx": "key=name"
+},
+{
+"at": "data/nat/newghost.json:.ABIL.nw_daqiang.act.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.f9e7ccd4f7",
+"cat": "story",
+"yue": "上班行錯路三十年，一直以為係公司搬咗。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_daqiang.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.81fae22456",
+"cat": "story",
+"yue": "行啦行啦，行多十個圈，你都係返到我面前。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_daqiang.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e77da73060",
+"cat": "story",
+"yue": "走失咗條隊嘅帶隊",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_ganshi.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1490aa0c9d",
+"cat": "story",
+"yue": "衣櫃入面一件衫都冇，全部係皮。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_huapi.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.cdb983daa5",
+"cat": "story",
+"yue": "村入面晾衫要先問佢今日出唔出門。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_ameonna.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.17152e255a",
+"cat": "story",
+"yue": "脫一層皮又係一條好漢，你哋做人就冇呢個福利。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_shejing.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.222ed62c3a",
+"cat": "story",
+"yue": "一見月光就流口水；中秋節要鎖住佢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_tiangou.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e13ff1a3e1",
+"cat": "story",
+"yue": "個月光俾我咬咗一啖，今晚你哋睇唔清我喺邊。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_tiangou.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.6a1048681c",
+"cat": "story",
+"yue": "永遠係佢孭鑊",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_tisi.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.f35c383fc7",
+"cat": "story",
+"yue": "全身濕晒，因為公司每單衰嘢都係佢落水頂。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_tisi.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.07c34a9e40",
+"cat": "story",
+"yue": "冇問題，個鑊我孭，你哋行先。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_tisi.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a7d07e6a83",
+"cat": "story",
+"yue": "簸箕當翼、舂米杵當尾，飛得唔靚但係飛得到。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_krahang.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ac4c12d245",
+"cat": "story",
+"yue": "簸箕當翼都飛得起，你仲有咩藉口唔做嘢？",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_krahang.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.0571069bcc",
+"cat": "story",
+"yue": "成日坐喺樹頂食煙斗，叫佢落嚟要等佢食完。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_kapre.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7a053c33f3",
+"cat": "story",
+"yue": "坐低食口煙先，打交唔使咁趕。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_kapre.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3b078a60dc",
+"cat": "story",
+"yue": "提燈夜訪嘅白骨",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_honeonna.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.19de28ae90",
+"cat": "story",
+"yue": "提住盞燈行咗幾百年，照到你，算你好彩。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_honeonna.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3f23f88762",
+"cat": "story",
+"yue": "舊戲院怪獸片出身，行路一跛一跛，係因為繃帶太緊。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_mummy.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.c38e4c1c6f",
+"cat": "story",
+"yue": "紮咗三千年繃帶都未拆線，你哋醫院排期真係唔得。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_mummy.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.73531c6345",
+"cat": "story",
+"yue": "清明燒落嚟，冇月費、冇合約，就係訊號時有時冇。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_zzphone.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5ba27f4076",
+"cat": "story",
+"yue": "港式紙紮祭品：清明、拜山時燒給先人的紙紮手機（本作不寫任何品牌）；第 2 章媽媽燒落嚟的，就是這一部。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_zzphone.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.66686b9475",
+"cat": "story",
+"yue": "紙紮嘅，冇牌、冇油、冇保險，最快係落斜。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_zzcar.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.23d8b58d96",
+"cat": "story",
+"yue": "港式紙紮祭品：燒給先人代步的紙紮車（本作不畫真實車款）；第 5 章媽媽燒落嚟的「紙紮跑車」。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_zzcar.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.8505a9a210",
+"cat": "story",
+"yue": "紙紮嘅都要守交通規則，不過今晚我開大燈。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_zzcar.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5fb8e37fd0",
+"cat": "story",
+"yue": "簽收咗就唔退貨",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_kuaidi.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a149d08bb2",
+"cat": "story",
+"yue": "陽間燒落嚟嘅嘢全部經佢手；包裹燒到變灰都照派。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_kuaidi.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a46eddf93f",
+"cat": "story",
+"yue": "本作原創（STORY_BIBLE 支線角色）：地府集團物流部，負責把陽間家屬燒落嚟的紙紮、衣物送到收件鬼手上。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_kuaidi.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.594c0c505c",
+"cat": "story",
+"yue": "簽收咗就唔退貨，派漏咗我自己孭。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_kuaidi.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.299fc037ee",
+"cat": "story",
+"yue": "有樓收租都唔使做，可惜業權喺陽間。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_zzhouse.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3f7dcc9d1b",
+"cat": "story",
+"yue": "三層半連天台，燒落嚟冇按揭，夠晒威。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_zzhouse.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.75587d2a8b",
+"cat": "story",
+"yue": "一枝筆、一個印，批唔批全睇佢心情。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_shenpi.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ed26896339",
+"cat": "story",
+"yue": "表格填錯一格，打回頭重新排隊，冇得傾。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_shenpi.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a09bdbf64e",
+"cat": "story",
+"yue": "派籌、蓋印、叫號，一做三百年冇升職。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_toutai.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.11f67c0a15",
+"cat": "story",
+"yue": "本作原創（STORY_BIBLE 夜冷村員工①）：隔籬夜冷村的閘口保安，最緊要係「登記」。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_yeleng_guard.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.bcba5d96b4",
+"cat": "story",
+"yue": "登記咗未？未登記嘅，一律喺閘口企定定。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_yeleng_guard.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.d36e8e964e",
+"cat": "story",
+"yue": "一開口就停唔到；講到對手唔記得自己想做乜。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_yeleng_sales.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.bb69da8735",
+"cat": "story",
+"yue": "手捧頭嘅速遞員",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_dullahan.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.897fd1dd0f",
+"cat": "story",
+"yue": "個頭喺手，視野最闊；戴頸巾要另外買。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_dullahan.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e75c36556b",
+"cat": "story",
+"yue": "我手上個頭啱啱叫咗你個名，你自己小心。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.nw_dullahan.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a844513afb",
+"cat": "story",
+"yue": "喺地府大堂派籌八百年，未搵到個開始；打尖嘅一律頂出去。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.niutou.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.dd02af839d",
+"cat": "story",
+"yue": "鬼差開工，冇預約一律排隊，打尖嘅我頂佢出去。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.niutou.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.d3f0c04ed5",
+"cat": "story",
+"yue": "審新鬼審咗八百年；聽到「打工」兩個字就即刻合埋本簿。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.mamian.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.85b46a2c41",
+"cat": "story",
+"yue": "名單上有你個名，跑得幾快都冇用，我四隻蹄。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.GHOSTS.mamian.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b812afc4d0",
+"cat": "story",
+"yue": "分出三粒追蹤鬼火，打三個目標，連飛嘅都打得中，仲照出匿埋嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_guihuo.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b73325f77a",
+"cat": "story",
+"yue": "狐火一照，分身、隱身全部現形，假嘅仲要多食一下。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_huli.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5c352372eb",
+"cat": "story",
+"yue": "由竹筒竄出，撲去施法嗰個，咬到佢唔記得自己想放乜。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_bajang.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7a761c227c",
+"cat": "story",
+"yue": "爬衝血最少嗰個，扯佢落地；佢夠殘就即斬。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_teketeke.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a7e37828d3",
+"cat": "story",
+"yue": "企定定吸晒啲攻擊，身邊未死透嘅、召喚出嚟嘅，全部打散。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_buhuagu.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7d78006910",
+"cat": "story",
+"yue": "範圍內嘅敵人兜圈撞牆，腳步慢落嚟，地上腳印照出匿埋嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_daqiang.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.22e78c281a",
+"cat": "story",
+"yue": "銅鈴一響，屍變嘅、召喚嘅全部企定，殘嘅直接收隊。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_ganshi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5bd461fdd5",
+"cat": "story",
+"yue": "撕低對手塊皮：佢嘅增益同偽裝打回原形，一陣間開唔到口。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_huapi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.115900203f",
+"cat": "story",
+"yue": "喺敵陣落一場冷雨，淋到嘅行慢、嚇氣一直漏。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_ameonna.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b5f5b305eb",
+"cat": "story",
+"yue": "條尾一掃前面一大片，毒入傷口，吸返啲血補自己。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_shejing.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.2269596a1d",
+"cat": "story",
+"yue": "伸手由後排扯一個落嚟，夠殘嘅即刻拉佢做替身。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_tisi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.914f19c928",
+"cat": "story",
+"yue": "升空撞向一群飛行敵人，撞中嘅全部跌落地。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_krahang.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.d69bbb808f",
+"cat": "story",
+"yue": "噴一個大煙圈罩住隊友，入面嘅唔怕迷魂；外面嘅敵人食煙食到咳。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_kapre.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.0bd27d3066",
+"cat": "story",
+"yue": "燈籠一舉，照住後排一隻打，佢之後食多兩成傷害。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_honeonna.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3a0cf1a72d",
+"cat": "story",
+"yue": "甩出繃帶紮住身邊一圈，紮到郁唔到，殘嘅順手打包收走。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_mummy.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e1a9c9c6d3",
+"cat": "story",
+"yue": "一連打幾個電話過去，接到嘅成個呆咗，技能放唔出。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_zzphone.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.80818de2ab",
+"cat": "story",
+"yue": "開大燈直線衝過敵陣，撞兩下、照晒匿埋嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_zzcar.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.f6c020fc83",
+"cat": "story",
+"yue": "隔空掟件包裹去後排，對手夠殘就一擊送佢上路。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_kuaidi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.f029b9f650",
+"cat": "story",
+"yue": "唔批",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_shenpi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/nat/newghost.json:.ABIL.nw_shenpi.act.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.810fcf5b11",
+"cat": "story",
+"yue": "大印一蓋：召喚出嚟嘅、屍變返生嘅，一律「唔批」；匿埋嘅即刻現形。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_shenpi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.17ad7f42c7",
+"cat": "story",
+"yue": "派籌叫號：隊友回血；對面嚇氣俾佢叫到冇晒耐性。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_toutai.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9ff2e69b65",
+"cat": "story",
+"yue": "吹雞截停：身邊敵人全部要佢登記，衝埋嚟嘅即刻腳軟。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_yeleng_guard.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e39413dbe2",
+"cat": "story",
+"yue": "纏住最惡嗰個推銷，佢三秒內乜技能都放唔出。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_yeleng_sales.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.50f876fccc",
+"cat": "story",
+"yue": "叫出最強嗰個嘅名，脊骨鞭連抽兩下，破甲兼斬殺。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.SKILLS.nw_dullahan.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e550f48b3e",
+"cat": "story",
+"yue": "亂葬崗嘅散骨頭，打散咗會再砌返幾隻細嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.FOD.zd_bone.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.0afe67068d",
+"cat": "story",
+"yue": "燒落嚟冇人騎嘅紙馬，一開打就衝去後排。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.FOD.zd_zhima.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.83832c33df",
+"cat": "story",
+"yue": "河邊嘅水怪，由水底撲出嚟扯人落水。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.FOD.zd_shuihou.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.609cefbb59",
+"cat": "story",
+"yue": "一身紅衫嘅厲鬼，企近佢連嚇氣都提唔起。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.FOD.zd_hongyi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5a9dd20103",
+"cat": "story",
+"yue": "幫老細跑腿嘅細鬼，一叫就再叫多幾個同事嚟。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.FOD.zd_paotui.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.fc38c10347",
+"cat": "story",
+"yue": "啱啱死、未搞清楚狀況嘅新鬼；未識驚，嚇佢頭幾秒冇用。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.FOD.zd_hengsi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.28dfdefc8e",
+"cat": "story",
+"yue": "黑白無常同時在場：全場嚇彈起後重重摔下；被摔嘅唔可以再起身。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[0].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.fe8f313454",
+"cat": "story",
+"yue": "審批官＋輪候職員同場：敵人召喚出嚟嘅要排隊，召喚間隔 +50%；我方回血 +15%。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[4].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.75d6453070",
+"cat": "story",
+"yue": "趕屍匠搖鈴、老殭跟住跳：直線連跳三下，路上全部嚇彈起，跳過嘅屍變唔再起身。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[5].desc",
+"ctx": "key=desc"
+},
+{
+"at": "data/nat/newghost.json:.COMBOS_OLD[1].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.80b6dabc1e",
+"cat": "story",
+"yue": "民間殭屍分級：白毛殭屍→旱魃，老殭係七品官殭",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[6].lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b3fd6aca21",
+"cat": "story",
+"yue": "任 2 隻使魔：召喚物、分身時間 +50%；任 3 隻：有隊友倒下，使魔攻擊 +20%（主人冇咗）。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[7].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.785536db67",
+"cat": "story",
+"yue": "河童潑濕、電死鬼放電：全場連鎖電擊，濕咗嘅傷害 ×2。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[10].desc",
+"ctx": "key=desc"
+},
+{
+"at": "data/nat/newghost.json:.COMBOS_OLD[2].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7262932e9c",
+"cat": "story",
+"yue": "兩個頭一齊滾出去：直線打穿，打中嘅自動被 Dullahan 點名（易傷 25%）。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[14].desc",
+"ctx": "key=desc"
+},
+{
+"at": "data/nat/newghost.json:.COMBOS_OLD[3].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.2001b3e7c5",
+"cat": "story",
+"yue": "媽媽燒落嚟",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[17].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3ba9bd54d1",
+"cat": "story",
+"yue": "港式紙紮祭品；本作媽媽燒落嚟嘅傭人、手機、跑車",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[17].lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1b2857c8ce",
+"cat": "story",
+"yue": "兩隻一齊整蠱：全場敵人兜圈 2.5 秒（亂行唔出手）。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[19].desc",
+"ctx": "key=desc"
+},
+{
+"at": "data/nat/newghost.json:.COMBOS_OLD[5].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.4f9d0ee705",
+"cat": "story",
+"yue": "兩隻同場：移速 +20%；開戰頭 5 秒，敵人嚇氣唔會漲。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[20].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7cb5800971",
+"cat": "story",
+"yue": "凍死鬼死因：去日本睇雪著拖鞋，遇着雪女",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[22].lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ce90630ad9",
+"cat": "story",
+"yue": "雪女呵氣、凍死鬼打乞嗤：全場凍住 1.5 秒，凍住嘅停止回血。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[22].desc",
+"ctx": "key=desc"
+},
+{
+"at": "data/nat/newghost.json:.COMBOS_OLD[7].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3a937ce152",
+"cat": "story",
+"yue": "雨女落雨、唐傘妖跳出嚟：一圈敵人淋濕行慢，嚇氣漏走 30。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost.json:.LINK[24].desc",
+"ctx": "key=desc"
+},
+{
+"at": "data/nat/newghost.json:.COMBOS_OLD[8].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.0c3f3baeab",
+"cat": "story",
+"yue": "一隻腳嘅消防隱患",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_bifang.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.cacdb88f97",
+"cat": "story",
+"yue": "我企一隻腳都企得穩，你啲陣型就未必。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_bifang.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a4ef8dad11",
+"cat": "story",
+"yue": "邊個喺度講道理，佢就撲邊個；吵交嗰陣千祈唔好做最啱嗰個。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_qiongqi.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3af0c8c439",
+"cat": "story",
+"yue": "邊個話自己啱？企出嚟，我先咬佢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_qiongqi.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3af96e84b5",
+"cat": "story",
+"yue": "成年瞓喺海底，除夕先起身返工；最怕人哋燒炮仗、貼紅紙。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nian.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e638292e0e",
+"cat": "story",
+"yue": "一年返一日工，今日就係嗰日，快啲搞掂佢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nian.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5a70d4c87b",
+"cat": "story",
+"yue": "吐一啖氣就變出成排樓，可惜冇一間攞得到入伙紙。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_shen.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ba034b18df",
+"cat": "story",
+"yue": "我吐啖氣你就有樓住，不過唔包業權。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_shen.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.2fa81cc42b",
+"cat": "story",
+"yue": "專執戰場手尾，執完仲要食埋；清潔費從來唔收。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_wangliang.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.bd12189134",
+"cat": "story",
+"yue": "打完我嚟執手尾，地下嗰啲我包晒。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_wangliang.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.630ee7c507",
+"cat": "story",
+"yue": "被人逼住做嘢做咗好多年，最大心願係有人幫手執骨返鄉。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_niexiaoqian.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ebcf0d4422",
+"cat": "story",
+"yue": "幫我搵返啲骨頭歸鄉，我就幫你搵返啲人返嚟。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_niexiaoqian.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.79354d933f",
+"cat": "story",
+"yue": "冇油費嘅坐騎",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_zhizhama.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a4b03e0136",
+"cat": "story",
+"yue": "燒落嚟嗰日就係新車，唔使牌費唔使入油，最怕落雨。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_zhizhama.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.bedbd05a31",
+"cat": "story",
+"yue": "燒得落嚟就係新車，唔使牌費，唔使入油。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_zhizhama.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.6ca70bb4d4",
+"cat": "story",
+"yue": "夜晚個頭自己出去行街，朝早先返嚟；最怕有人好心幫佢冚被冚過頸。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_luotoumin.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b9c2427c2d",
+"cat": "story",
+"yue": "我個頭出去行吓街，身體留低幫你睇住。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_luotoumin.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.733a525441",
+"cat": "story",
+"yue": "明明喺你面前",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_guiamngaan.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3eabcf9b7d",
+"cat": "story",
+"yue": "你搵鎖匙搵足半個鐘、其實就喺枱面——嗰陣佢就企喺你後面。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_guiamngaan.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.90eb0db7a7",
+"cat": "story",
+"yue": "你明明望住我，點解會睇唔到？係咪好奇怪？",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_guiamngaan.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.807acbd116",
+"cat": "story",
+"yue": "講咩都冇人聽得明",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_guisihknai.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.6f103a47fd",
+"cat": "story",
+"yue": "開會講足一個鐘，冇一個人聽得明；佢自己都唔明。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_guisihknai.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.311e7c3012",
+"cat": "story",
+"yue": "粵語俗語「講嘢好似鬼食泥」：形容說話含糊不清、令人聽不明白。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_guisihknai.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.c6a98561a0",
+"cat": "story",
+"yue": "嗚嚕嗚嚕……我話「多謝收留」呀，你聽唔明咩？",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_guisihknai.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e8b145d1c8",
+"cat": "story",
+"yue": "見人就拍膊頭；拍完你一回頭，佢已經唔喺度。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_paakbok.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7866c18fbd",
+"cat": "story",
+"yue": "民間說法：人頭頂和兩肩各有一盞「陽火」（俗稱「三盞燈」），夜行時被人拍肩或叫名而回頭，肩上的火就會熄，容易撞邪；所以老人家教夜晚唔好隨便拍人膊頭。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_paakbok.lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.058f76cca6",
+"cat": "story",
+"yue": "喂，兄弟。（拍）……咦，你盞燈熄咗喎。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_paakbok.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.d9d6ef8e34",
+"cat": "story",
+"yue": "半夜截車，上車只講「前面嗰度」；落車之後司機先發現收咗冥鏹。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_dikseigwai.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.076828060b",
+"cat": "story",
+"yue": "師傅，去前面嗰度，唔使找。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_dikseigwai.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.17105fec9e",
+"cat": "story",
+"yue": "請你食雞髀（其實係草蜢）",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_mosinna.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.4065b899f1",
+"cat": "story",
+"yue": "好客到極，請人入山食雞髀；食完先知係草蜢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_mosinna.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e9ffd28f84",
+"cat": "story",
+"yue": "嚟，請你食雞髀，食完我帶你入山行吓。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_mosinna.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.aacdc55de0",
+"cat": "story",
+"yue": "我哋三兄弟，推、斬、搽藥，一條龍。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_kamaitachi.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5cd31548ab",
+"cat": "story",
+"yue": "企喺路中間唔郁；你要過，就要識敲佢隻腳。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nurikabe.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.d9749538fb",
+"cat": "story",
+"yue": "前面冇路喇，要過就敲吓我隻腳，敲啱位先得。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nurikabe.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.8c23827fb9",
+"cat": "story",
+"yue": "越污糟越開心；全村最受歡迎嘅員工，因為佢肯洗廁所。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_akaname.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e29ab81ac1",
+"cat": "story",
+"yue": "越污糟我越開心，你哋盡情搞亂佢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_akaname.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.96b14bd8e8",
+"cat": "story",
+"yue": "瞓醒你喺另一邊",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_makuragaeshi.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.df53440d1a",
+"cat": "story",
+"yue": "專幫人反轉個枕頭；你瞓醒發覺頭腳掉轉，就係佢返過工。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_makuragaeshi.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.270b101f27",
+"cat": "story",
+"yue": "瞓醒唔知自己喺邊？唔使多謝，係我搞嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_makuragaeshi.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.0cb6e5e65f",
+"cat": "story",
+"yue": "手臂長滿眼嘅扒手",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_dodomeki.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ac08e4f4a6",
+"cat": "story",
+"yue": "手臂上百幾對眼，邊個匿埋佢都睇到；可惜睇得太多，晚晚瞓唔着。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_dodomeki.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.6551ce92b3",
+"cat": "story",
+"yue": "我呢百幾對眼，邊個匿埋我都睇到。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_dodomeki.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.adb9958c7f",
+"cat": "story",
+"yue": "照完你唔敢再照",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_ungaikyo.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.64f8f6443f",
+"cat": "story",
+"yue": "一面舊銅鏡，照得出你真身；全村冇人肯同佢影相。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_ungaikyo.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.98b8dc4174",
+"cat": "story",
+"yue": "照吓先啦，照完你就知自己係乜嘢嚟。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_ungaikyo.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.576a63ad68",
+"cat": "story",
+"yue": "唔好理我",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_jinmenken.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_jinmenken.name",
+"ctx": "key=name"
+},
+{
+"at": "data/nat/newghost2.json:.ABIL.nw_jinmenken.act.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1dd88a214c",
+"cat": "story",
+"yue": "唐狗身、中年打工仔塊面；你望佢，佢叫你唔好理佢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_jinmenken.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.942a77a27e",
+"cat": "story",
+"yue": "唔好理我，我自己識搵位企。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_jinmenken.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.c14745c991",
+"cat": "story",
+"yue": "牛頭係我，蜘蛛腳都係我，唔好問我點揀褲。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_ushioni.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.804a9131f9",
+"cat": "story",
+"yue": "老貓唔死就分叉",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nekomata.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.18e87c9528",
+"cat": "story",
+"yue": "養到好老嘅貓，條尾開咗叉；叫佢做嘢佢照瞓，叫啲倒咗地嘅做嘢就得。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nekomata.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.11d64c6396",
+"cat": "story",
+"yue": "喵。倒低嘅，我叫佢哋起身再做多轉。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nekomata.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.df60176c2b",
+"cat": "story",
+"yue": "日頭係普通打工仔，一到收工時間就變老虎；老細從來唔敢叫佢 OT。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_harimau.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.958806768b",
+"cat": "story",
+"yue": "收工時間一到，我就唔係人，係老虎。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_harimau.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5ee4f87751",
+"cat": "story",
+"yue": "倒立行嘅火球",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_banaspati.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.97b8bcd4f0",
+"cat": "story",
+"yue": "用雙手倒立行路，對腳朝天；行過嘅地方個個以為係放煙花。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_banaspati.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e495b6f1d7",
+"cat": "story",
+"yue": "我倒住行唔係扮型，係我隻腳真係喺上面。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_banaspati.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ad037e4e79",
+"cat": "story",
+"yue": "搭順風車唔畀錢",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_bonceng.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.2fea333288",
+"cat": "story",
+"yue": "深夜專坐人電單車後座；你覺得架車突然重咗，即係佢上咗車。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_bonceng.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.2b7abc1a19",
+"cat": "story",
+"yue": "車我啦，順路之嘛，我好輕㗎……真㗎。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_bonceng.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.af0bf04b7c",
+"cat": "story",
+"yue": "住喺野生香蕉樹，肚餓嘅就嚟樹下坐；不過千祈唔好斬佢棵樹。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nangtani.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.2b05b6f10e",
+"cat": "story",
+"yue": "肚餓就嚟樹下坐，香蕉有排都食唔晒。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nangtani.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.4bf79801cc",
+"cat": "story",
+"yue": "上半身返夜更、下半身留喺屋企睇門口；放工要準時返去駁返。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_manananggal.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.edf7126d9f",
+"cat": "story",
+"yue": "下半身留喺度睇位，上半身去做嘢，分工合作。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_manananggal.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7a7ea96d23",
+"cat": "story",
+"yue": "住喺蟻丘嘅小老人；你行過唔講句借借，佢就記住你。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nuno.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.1d91d4d4f2",
+"cat": "story",
+"yue": "Tabi tabi po？好，有禮貌，行啦。唔講嗰個，企住。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_nuno.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.dec22c6673",
+"cat": "story",
+"yue": "揸住支如意棒，一敲就變嘢出嚟；最鍾意搵人摔跤，輸咗唔認數。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_dokkaebi.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.7e08a81ce2",
+"cat": "story",
+"yue": "搬屋唔使請人",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_poltergeist.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.234af54de6",
+"cat": "story",
+"yue": "碗碟椅子自己飛，佢就喺隔籬攤開雙手扮無辜。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_poltergeist.trait",
+"ctx": "key=trait"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.b02ec5159a",
+"cat": "story",
+"yue": "唔係我掟㗎，係啲嘢自己飛過去。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.GHOSTS.nw_poltergeist.say",
+"ctx": "key=say"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5210c148e7",
+"cat": "story",
+"yue": "喺敵陣點起怪火，企喺火入面嘅慢慢燒；紙紮嘅燒得特別快。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_bifang.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.cc97ef4050",
+"cat": "story",
+"yue": "撲去最勁嗰個，咬穿佢層盾，順便補返自己。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_qiongqi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.20d7615c0a",
+"cat": "story",
+"yue": "除夕一到全場睇住佢：嘲諷身邊敵人，自己加層厚皮。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_nian.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.8cf7b84a2a",
+"cat": "story",
+"yue": "吐出一片幻景：敵人睇到樓就行錯路，嚇氣都散咗。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_shen.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5a489d3caf",
+"cat": "story",
+"yue": "撲去最殘嗰個，殘到一定程度直接收走，仲補返自己啲血。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_wangliang.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5361712f75",
+"cat": "story",
+"yue": "幫最傷嗰個隊友補血，仲幫佢預留一次返魂。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_niexiaoqian.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.f135812abc",
+"cat": "story",
+"yue": "兩匹紙馬直線衝過敵陣，撞到嘅全部腳軟。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_zhizhama.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9d87323019",
+"cat": "story",
+"yue": "個頭飛去咬最遠嗰個，身體留喺原地引開敵人。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_luotoumin.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.ae1e4c5eb1",
+"cat": "story",
+"yue": "揞住最勁嗰個對手對眼：亂咁行、出手斷咗，仲跌一跤。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_guiamngaan.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.2f4d8f2170",
+"cat": "story",
+"yue": "一啖泥噴過去，身邊敵人一陣間講唔出技能名。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_guisihknai.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.cc2bdf8f3c",
+"cat": "story",
+"yue": "拍熄對手膊頭盞燈：增益、護盾一齊冇咗，殘嘅直接收走。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_paakbok.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.52ee149dc7",
+"cat": "story",
+"yue": "截架車直飛去敵人後排，打斷佢出手，車資照收。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_dikseigwai.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9ddc5cae43",
+"cat": "story",
+"yue": "塞隻「雞髀」入敵人口：佢企定食，食完腳軟，嚇氣都冇埋。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_mosinna.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.0c07418bec",
+"cat": "story",
+"yue": "立起一幅牆：衝埋嚟嗰個撞到跌低，身邊敵人全部要對住佢。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_nurikabe.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.64b89ddf07",
+"cat": "story",
+"yue": "將後排一個敵人「反」過嚟前面，佢瞓醒唔知身在何方；殘嘅魂都返唔到身。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_makuragaeshi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.cd49cb3d9b",
+"cat": "story",
+"yue": "百幾對眼一齊打開：全場匿埋嘅即刻現形，自己友打得準啲。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_dodomeki.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.e4b6e851aa",
+"cat": "story",
+"yue": "鏡面一照：最勁嗰個敵人現形、增益打回原形，身邊匿埋嘅都照埋出嚟。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_ungaikyo.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.157445123d",
+"cat": "story",
+"yue": "衝去後排咬一啖，對方即刻無語，講唔出技能。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_jinmenken.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.63d2da17ab",
+"cat": "story",
+"yue": "牛角一頂再噴毒：對方甲殼鬆咗，自己補返啖血。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_ushioni.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.df75fccddf",
+"cat": "story",
+"yue": "殘嘅敵人收走，再叫具骷髏起身幫手打。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_nekomata.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.d008bfe9c5",
+"cat": "story",
+"yue": "縮做一個火球滾過敵陣，一路燒過去，紙紮嘅燒得特別快。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_banaspati.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.405e9457a0",
+"cat": "story",
+"yue": "跳上最勁嗰個背脊坐住：佢行得慢、易受傷、回唔到血。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_bonceng.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.a645fecd04",
+"cat": "story",
+"yue": "種棵香蕉樹：樹蔭下嘅隊友慢慢回血，仲有層護盾。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_nangtani.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.4d3cdd706d",
+"cat": "story",
+"yue": "立起蟻丘：行近嘅敵人要同佢計數，行慢、出手軟、慢慢扣血。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_nuno.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.45763b7975",
+"cat": "story",
+"yue": "一棍敲落地：全隊回血、打得狠啲，仲跌出啲冥幣。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_dokkaebi.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.753e81a4d7",
+"cat": "story",
+"yue": "碗碟椅子一路飛過去，彈中五個敵人，中嘅退後兩步。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.SKILLS.nw_poltergeist.desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.9b4eac1516",
+"cat": "story",
+"yue": "倀鬼引路、人虎撲出：直線撲穿敵陣，撞到嘅腳軟兼流血。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.LINK[1].desc",
+"ctx": "key=desc"
+},
+{
+"at": "data/nat/newghost2.json:.COMBOS_OLD[0].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.921e45fed6",
+"cat": "story",
+"yue": "兩隻同場：香蕉樹蔭回血 +30%；Pontianak 喺樹蔭入面匿埋（開戰隱身 3 秒）。",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.LINK[2].desc",
+"ctx": "key=desc"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.6d099fafc4",
+"cat": "story",
+"yue": "四句廣東話民間說法：鬼揞眼、講嘢好似鬼食泥、拍膊頭熄燈、替死鬼",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/newghost2.json:.LINK[4].lore",
+"ctx": "key=lore"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.3888ca9041",
+"cat": "story",
+"yue": "07:02|風油買一送一，要嘅 PM 我",
+"speaker": "天花姐",
+"refs": [
+{
+"at": "data/nat/skits.json:.SKITS[9].lines[2]",
+"ctx": "講者：天花姐"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.0492f7c9ef",
+"cat": "story",
+"yue": "07:16|溫馨提示：本群只講村務，唔該大家唔好再 send 早晨圖，多謝合作",
+"speaker": "小紙",
+"refs": [
+{
+"at": "data/nat/skits.json:.SKITS[9].lines[4]",
+"ctx": "講者：小紙"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.5de9cb1d54",
+"cat": "story",
+"yue": "07:31|孟婆，你今朝 send 咗三次早晨",
+"speaker": "阿福",
+"refs": [
+{
+"at": "data/nat/skits.json:.SKITS[9].lines[6]",
+"ctx": "講者：阿福"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.c24bc48110",
+"cat": "story",
+"yue": "07:33|咁你覆咗未？",
+"speaker": "孟婆",
+"refs": [
+{
+"at": "data/nat/skits.json:.SKITS[9].lines[7]",
+"ctx": "講者：孟婆"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "story.441bcbb88e",
+"cat": "story",
+"yue": "21:15|仲有，你封學債信寄咗返屋企，我燒埋落去俾你喇",
+"speaker": "媽",
+"refs": [
+{
+"at": "data/nat/standup.json:.XO_SCENES.xo_ch3b.lines[7]",
+"ctx": "講者：媽"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "fem.6e42a57b7b",
+"cat": "fem",
+"yue": "又一個。你哋陽間啲大學，而家勾魂都勤力過我哋。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：又一個。你哋陽間啲公司，勾魂仲勤力過我哋。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.4d1d44484d",
+"cat": "fem",
+"yue": "等等……我死咗？咁份功課點算？九點仲要考試——",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：等等……我死咗？咁份 PPT 點算？黃總話九點要——"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.5f91abe018",
+"cat": "fem",
+"yue": "你睇，死咗都仲擔心考試。呢種鬼，地府最鍾意。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：你睇，死咗都仲擔心份 PPT。呢種鬼，地府最鍾意。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.b59d9dcf3e",
+"cat": "fem",
+"yue": "過勞。死喺大學二十四小時自修室。考試週，我同時溫緊三科、趕緊兩份功課，仲幫成組同學包底。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：過勞。死喺會議室。個會題目叫《如何減少加班》，六點半開，已經係第三次開——專登討論點解頭兩次開到咁夜。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.4b7b50e0d6",
+"cat": "fem",
+"yue": "兩點四十七分，我喺分組群組覆咗一個「好」字，就趴喺一疊筆記上面，走咗。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：開到兩點四十七分，我喺枱底覆咗老細一個「好」字，就趴喺手提電腦個鍵盤度，走咗。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.a557b3c861",
+"cat": "fem",
+"yue": "第二朝清潔阿姨經過，見我仲趴住，佢話：「呢個妹妹好勤力。」第三日組員先發覺唔對路——因為我冇喺群組覆「收到」。入大學以嚟，第一次冇覆。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：第二朝老細經過，見我仲趴住，佢話：「好！呢個肯搏。」第三日佢先發覺唔對路——因為我冇覆佢 ApaKhabar。入職以嚟，第一次冇覆。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.9567a95a14",
+"cat": "fem",
+"yue": "（即刻合埋本簿）大學一年級，仲要考試週……咁你唔使審喇。你喺上面，已經捱過地獄。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：（即刻合埋本簿）咁你唔使審喇。你喺上面，已經捱過地獄。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.98c6c022b9",
+"cat": "fem",
+"yue": "……呢句說話，聽落好似有個真人喺背後寫。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……呢句說話，我好似喺邊度聽過。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.ae56503e15",
+"cat": "fem",
+"yue": "阿福：媽燒咗個工人俾你。你以前成日話要溫書，冇時間食飯、冇時間洗衫，而家下面有人幫你喇。乖，記得食飯，睇書唔好成日除眼鏡揉眼。——媽",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福：媽燒咗個工人俾你。你以前成日話冇時間食飯、冇時間洗衫，而家下面有人幫你喇。乖，記得食飯。——媽"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.ee3fa945e1",
+"cat": "fem",
+"yue": "阿福：媽燒咗部新手機俾你，叫舖頭幫你裝好 ApaKhabar。不過媽諗吓，入面唔好裝你啲分組群組。——媽",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福：媽燒咗部新手機俾你，叫舖頭幫你裝好 ApaKhabar。不過媽諗吓，入面唔好裝你老細。——媽"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.658aa1d018",
+"cat": "fem",
+"yue": "阿福：媽聽講下面啲路唔好行，燒咗架跑車俾你。舖頭話係最新款，媽都睇唔明。你仲未考車牌，下面應該冇人查。揸車記得戴眼鏡，揸慢啲。生前你趕完一份功課又一份，死咗就慢慢嚟。——媽",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福：媽聽講下面啲路唔好行，燒咗架跑車俾你。舖頭話係最新款，媽都睇唔明。你記得揸慢啲，生前你咁趕，死咗就慢慢嚟。——媽"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.cf9448b778",
+"cat": "fem",
+"yue": "阿福：今年清明，媽諗咗好耐，唔知燒咩俾你好。手機燒過，車燒過，工人都燒過。媽就燒張假紙俾你啦。你生前一堂都冇走過，放假都匿喺自修室，而家媽俾你放假，放好耐好耐嘅假。唔使覆信，媽知你忙。——媽",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福：今年清明，媽諗咗好耐，唔知燒咩俾你好。手機燒過，車燒過，工人都燒過。媽就燒張假紙俾你啦。你生前一日假都冇請過，而家媽俾你放假，放好耐好耐嘅假。唔使覆信，媽"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.94dbc51489",
+"cat": "fem",
+"yue": "阿福：你以前溫書溫到唔記得食飯，飯堂阿姨都識晒你。媽燒個飯盒俾你，三層：一層飯、一層餸、一層湯。下面嘅老闆如果唔俾你食，你就話係媽講嘅。——媽",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福：你以前嗰個老闆，成日唔俾你食飯。媽燒個飯盒俾你，三層：一層飯、一層餸、一層湯。下面嘅老闆如果唔俾你食，你就話係媽講嘅。——媽"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.e48eade7fd",
+"cat": "fem",
+"yue": "阿福：你以前喺自修室坐到成晚，返到屋企條腰都直唔返。媽燒對拖鞋俾你，軟底嘅。膏藥係隔籬陳太俾嘅，佢話貼腰有效。仲有，睇書要開大燈，唔好再深多二百度。——媽",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福：你以前企到成晚，返到屋企對腳腫到著唔落鞋。媽燒對拖鞋俾你，軟底嘅。膏藥係隔籬陳太俾嘅，佢話貼腰有效。——媽"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.2fda892d81",
+"cat": "fem",
+"yue": "阿福：媽問過紙紮舖，佢話可以燒病假紙。媽燒咗一年份俾你。你以前發燒都照去考試，下面唔准再咁。——媽",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福：媽問過紙紮舖，佢話可以燒病假紙。媽燒咗一年份俾你。你以前病咗都要返工，下面唔准再咁。——媽"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.094ca4546d",
+"cat": "fem",
+"yue": "歡迎收聽午夜怪談熱線。今晚第一通電話，嚟自落魄村嘅陳小姐。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：歡迎收聽午夜怪談熱線。今晚第一通電話，嚟自落魄村嘅陳生。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.c5607a7f59",
+"cat": "fem",
+"yue": "我係女仔。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我唔係男人，我係鬼。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.5b65e6a096",
+"cat": "fem",
+"yue": "女仔？……咁我更加要問：你有冇講過「走唔開」？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：咁你哋啲男鬼，都一樣。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.02a9bb3fd2",
+"cat": "fem",
+"yue": "你唔出聲，即係講過。講「走唔開」嘅人，唔理男定女，全部都要付出代價！",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：你哋呢班講「公司走唔開」嘅男人，全部都要付出代價！"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.fd075f839e",
+"cat": "fem",
+"yue": "但係我生前，都講過差唔多嘅說話。同我媽講：「考完試先返嚟。」……我冇返到。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：但係我生前，都講過一模一樣嘅說話。同我媽講。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.9d20da2b45",
+"cat": "fem",
+"yue": "午夜怪談熱線，今晚第二通電話，又係落魄村陳小姐。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：午夜怪談熱線，今晚第二通電話，又係落魄村陳先生。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.ff77bf631d",
+"cat": "fem",
+"yue": "……好。陳小姐，你仲喺唔喺度聽？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……好。陳先生，你仲喺唔喺度聽？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.bd27c4ac29",
+"cat": "fem",
+"yue": "你就係阿福？成個地府都講緊你條村。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福呀，好耐冇見。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.6aa86f6cad",
+"cat": "fem",
+"yue": "你就係 KPI 轉型顧問？你又係點落嚟㗎——",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：黃總？！你點解都——"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.4712b84158",
+"cat": "fem",
+"yue": "後生女，上樓之前，飲碗湯先啦。飲咗，咩都唔記得，就唔攰喇。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，上樓之前，飲碗湯先啦。飲咗，咩都唔記得，就唔攰喇。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.287d0fd970",
+"cat": "fem",
+"yue": "……你係邊位？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……Bryan。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.1989def51d",
+"cat": "fem",
+"yue": "我叫 Bryan！你一定好想知我點落嚟：上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，入咗！",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我有冇同你講過我點落嚟？上個月公司籃球賽，最後一球，slam dunk，太興奮，心口一痛——人生最後一球，入咗！"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.5fdd17f7f6",
+"cat": "fem",
+"yue": "……恭喜。仲有，我係女仔。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……恭喜。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.3850f735a2",
+"cat": "fem",
+"yue": "精神上係兄弟！我而家日頭喺集團做業務拓展，夜晚兼隔籬夜冷村村長。你啱啱打贏槐林邊嗰班遊魂？好嘢！我幫你報咗上去喇。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我而家日頭喺集團做業務拓展，夜晚兼隔籬夜冷村村長。你啱啱打贏槐林邊嗰班遊魂？好嘢！我幫你報咗上去喇。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.ead2ce5dde",
+"cat": "fem",
+"yue": "……你邊位？識我㗎？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……Bryan？你點會喺度？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.bcc59b3b3b",
+"cat": "fem",
+"yue": "兄弟！我叫 Bryan！上個月公司籃球賽，我入咗個 slam dunk，太興奮，就落咗嚟。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：兄弟！好耐冇見！上個月公司籃球賽，我入咗個 slam dunk，太興奮，就落咗嚟。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.44be5516a6",
+"cat": "fem",
+"yue": "而家我喺地府集團做業務拓展。由今日起，我哋係同事喇！",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：而家我喺地府集團做業務拓展。我哋又係同事喇！"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.a735cd93bd",
+"cat": "fem",
+"yue": "（細細聲）唔識佢。佢自己封咗自己做我嘅護花使者。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：（細細聲）生前佢坐我隔籬。我做嘅 report，佢 present。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.e3e9322eb0",
+"cat": "fem",
+"yue": "（細細聲）識咗佢兩晚，佢護咗我兩次——兩次都係戰鬥結束之後先到。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：（細細聲）生前佢坐我隔籬。我做嘅 report，佢 present。死咗都冇變。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.bb3c58ccd2",
+"cat": "fem",
+"yue": "唔緊要，我會記得你。我會同人講：「嗰個阿福，我一早睇好佢。」",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：唔緊要，我會記得你。我會同人講：「嗰個阿福，我以前帶過佢。」"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.477f687133",
+"cat": "fem",
+"yue": "喂，後生女，唔好岳高頭望。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：喂，後生仔，唔好岳高頭望。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.1968c869fd",
+"cat": "fem",
+"yue": "後生女，你返嚟喇？上次碗湯好唔好飲？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，你返嚟喇？上次碗湯好唔好飲？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.8c26fafc33",
+"cat": "fem",
+"yue": "後生女，老身今日開始喺包子鋪幫手。有咩唔識，問我。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，老身今日開始喺包子鋪幫手。有咩唔識，問我。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.e5635857c1",
+"cat": "fem",
+"yue": "後生女，幫幫手。呢個窰熄咗火三十年，我燒唔到磚，冇得交貨。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，幫幫手。呢個窰熄咗火三十年，我燒唔到磚，冇得交貨。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.6a81a617a0",
+"cat": "fem",
+"yue": "後生女，買嘢呀？可以賒，寫低就得。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，買嘢呀？可以賒，寫低就得。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.c758533117",
+"cat": "fem",
+"yue": "後生女，你有冇見過我老公？瘦瘦地，成日喺度幫我推鞦韆。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，你有冇見過我老公？瘦瘦地，成日喺度幫我推鞦韆。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.0ee19bf004",
+"cat": "fem",
+"yue": "（拍拍身上嘅塵）唉，路途遙遠。後生女，有冇茶？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：（拍拍身上嘅塵）唉，路途遙遠。後生仔，有冇茶？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.990a98eab1",
+"cat": "fem",
+"yue": "你哋呢啲後生，個個都回「哦」。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：你哋男人，個個都回「哦」。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.279013b21b",
+"cat": "fem",
+"yue": "你哋後生嗰班，覆訊息淨係識「哦」。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：你哋男人，覆訊息淨係識「哦」。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.d77cc6cf22",
+"cat": "fem",
+"yue": "我叫陳大福。我生前做分組功課，次次都俾組員賣咗，我知道係咩感覺。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我叫陳大福。我生前畀人賣咗成世，我知道係咩感覺。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.d5d7ccc714",
+"cat": "fem",
+"yue": "少爺，我幫你執好屋喇！你啲筆記我分咗類：溫咗、溫緊、同埋你諗住考試前一晚先睇嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：少爺，我幫你執好屋喇！你啲 report 我分咗類：未做、做緊、同埋你諗住扮冇睇過嘅。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.87a0859c4b",
+"cat": "fem",
+"yue": "少爺，我幫你個房執好咗。啲筆記分咗類：溫咗、溫緊、扮溫咗。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：少爺，我幫你個房執好咗。啲 report 分咗類：未做、做緊、扮冇睇過。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.71f1de2047",
+"cat": "fem",
+"yue": "少爺，您嘅鞋已擦好。您嘅床已整好。您嘅筆記……我唔敢掂，貼滿晒螢光貼紙。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：少爺，您嘅鞋已擦好。您嘅床已整好。您嘅 report……我唔敢掂。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.cf8fa8c0eb",
+"cat": "fem",
+"yue": "原來通頂溫書會死，迎新營冇教過。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：原來加班會死，公司 training 冇教過。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.fa10560b64",
+"cat": "fem",
+"yue": "做村長同做分組組長一樣：出事搵我，搞掂就係大家功勞。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：做村長同做 manager 一樣：出事搵我，搞掂就係大家功勞。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.c5cfab4697",
+"cat": "fem",
+"yue": "陰間最大嘅福利：冇人叫我「學霸，幫幫手」。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：陰間最大嘅福利：冇人叫我「Fu 哥，幫幫手」。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.1fd4fea820",
+"cat": "fem",
+"yue": "我而家知點解自修室話「二十四小時開放」——原來係叫你瞓喺度。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我而家知點解老闆成日話「當自己屋企」——原來係叫你瞓喺度。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.618d083889",
+"cat": "fem",
+"yue": "三點。我條件反射打開咗分組群組。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：三點。我條件反射打開咗 email。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.fd164d013f",
+"cat": "fem",
+"yue": "打贏咗。如果生前考試都可以打到教授投降就好。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：打贏咗。如果生前打工都可以打贏老闆就好。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.b1429879d1",
+"cat": "fem",
+"yue": "輸咗唔緊要。我生前考第二，都係咁過。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：輸咗唔緊要，我生前每個 appraisal 都係咁過。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.7750fdcdc8",
+"cat": "fem",
+"yue": "龐總嚟完，我隻眼皮跳咗成個鐘。同派試卷之前嗰種跳法一模一樣。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：龐總嚟完，我隻眼皮跳咗成個鐘。生前留低嘅後遺症。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.bf386ae7fd",
+"cat": "fem",
+"yue": "Bryan 又話佢功勞大。我諗起我分組功課嗰班組員。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：Bryan 又話佢功勞大。我諗起我上一份工個 team lead。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.e04f0dc0b1",
+"cat": "fem",
+"yue": "我頭先幫個試算表加咗個 pivot table。我又變返學霸。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我頭先幫個試算表加咗個 pivot table。我又變返打工仔。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.cf57e2d9e5",
+"cat": "fem",
+"yue": "……即係同我生前做分組功課一樣。冇人記得我做過咩，最後份功課連我個名都冇埋。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……即係同我生前份工一樣。冇人記得我做過咩，最後連個位都冇埋。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.14c7818449",
+"cat": "fem",
+"yue": "……生前張學生證都差唔多。成班同學淨係認得我副眼鏡。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……生前張員工證都差唔多。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.cb07c5ca45",
+"cat": "fem",
+"yue": "阿福企喺門口望咗好耐。佢生前做咗咁多份分組功課，封面從來冇過佢個名。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：阿福企喺門口望咗好耐。佢生前做咗八年，門口從來冇過佢個名。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.c3915a0482",
+"cat": "fem",
+"yue": "昨晚嗰個保安阿伯，同佢女講：「今晚公司有啲嘢。」……佢唔識我，但係佢記得我。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：昨晚嗰個保安阿伯，同佢女講：「今晚公司有啲嘢。」佢記得我。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.cabeaaf530",
+"cat": "fem",
+"yue": "……原來係咁。好似分組討論嗰陣，大家講緊嘢，冇人望我。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……原來係咁。好似開會嗰陣，大家講緊嘢，冇人望我。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.0d01f7feda",
+"cat": "fem",
+"yue": "……等陣。我死喺大學自修室，都計埋落嗰三千二百八十四個？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……等陣。我就係嗰三千二百八十四個其中一個。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.299e4e418e",
+"cat": "fem",
+"yue": "你哋同陽間啲寫字樓，係咪有分成㗎？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：你哋同我老細，係咪有分成㗎？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.221bf7c3a1",
+"cat": "fem",
+"yue": "我嗰班組員，係兩點十三分開始 send 嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我收到嗰個，係兩點十三分。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.be051078c5",
+"cat": "fem",
+"yue": "陳家偉係邊個？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：陳大富係邊個？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.de53c36c50",
+"cat": "fem",
+"yue": "少爺，佢將個水晶球擺咗喺窗口嗰個空位。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：少爺，佢將個水晶球擺咗喺你以前個位。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.78ab08340f",
+"cat": "fem",
+"yue": "……死過人嘅位，旺佢？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……我個位旺佢？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.927fae1aaa",
+"cat": "fem",
+"yue": "少爺，佢要人哋嘅運，唔要人哋張櫈。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：少爺，佢要你嘅運，唔要你張櫈。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.87d650b387",
+"cat": "fem",
+"yue": "DJ，我死咗之後終於唔使考試，但係我瞓唔著。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：DJ，我死咗之後終於唔使返工，但係我瞓唔著。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.d2c4528a1d",
+"cat": "fem",
+"yue": "我習慣咗每晚兩點四十七分醒一醒，睇吓分組群組有冇人 tag 我。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我習慣咗每晚兩點四十七分醒一醒，睇吓老細有冇 ApaKhabar。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.f6e957019c",
+"cat": "fem",
+"yue": "親愛嘅同事～好消息！陽間大學嘅點名系統同我哋對接咗。你上個月：全勤。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：親愛嘅同事～好消息！陽間公司嘅 HR 系統同我哋對接咗。你上個月：全勤。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.9ebf474ee7",
+"cat": "fem",
+"yue": "可能我個樣同死之前冇分別：一樣白，一樣攰，一樣戴住眼鏡。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：可能我個樣同死之前冇分別：一樣白，一樣攰，一樣冇表情。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.e0379a3ed8",
+"cat": "fem",
+"yue": "學期尾仲有全勤獎。教授喺台上講：「大家要向佢學習。」台下同學全部低晒頭。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：年底仲有全勤獎。老細喺台上講：「大家要向佢學習。」台下同事全部低晒頭。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.988a0d7749",
+"cat": "fem",
+"yue": "咁獎學金呢？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：咁人工呢？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.4b55099277",
+"cat": "fem",
+"yue": "你死咗第二日已經停咗。成間大學，得呢個部門效率最高。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：你死咗第二日已經停咗。成間公司，得呢個部門效率最高。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.a836b79a78",
+"cat": "fem",
+"yue": "系統仲幫你打咗今個學期評語：「符合期望」。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：系統仲幫你打咗今年績效：「符合期望」。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.20bf71bdf0",
+"cat": "fem",
+"yue": "我生前科科攞 A，評語係「有待改進」。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我生前拼死拼活，係「有待改進」。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.c782e4d69e",
+"cat": "fem",
+"yue": "所以你而家先係大學最理想嘅學生：準時出現，唔出聲，唔問問題。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：所以你而家先係公司最理想嘅員工：準時出現，唔出聲，唔使出糧。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.83c6240c8c",
+"cat": "fem",
+"yue": "……我喪禮嗰份 PPT，組員都係用呢種模板。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……我喪禮嗰份 PPT，都係用呢個模板。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.5c9ac50d6c",
+"cat": "fem",
+"yue": "第三頁有個圖表，我每個學期通頂次數，條線一路向上，最後一個學期斷咗。組員解釋：「呢條係佢嘅成長曲線。」台下有人抄筆記。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：第三頁有個圖表，我每年 OT 時數，條線一路向上，最後一年斷咗。同事解釋：「呢條係佢嘅成長曲線。」台下有人抄筆記。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.40dd041d5c",
+"cat": "fem",
+"yue": "從不遲到，從不拒絕幫人做 project，喺自修室堅持到最後一刻。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：從不遲到，從不拒絕加班，喺會議上堅持到最後一刻。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.af965b3754",
+"cat": "fem",
+"yue": "上次留空：「呢一頁，留俾大家自己諗。」全場同學第一次真係喺度諗。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：上次留空：「呢一頁，留俾大家自己諗。」全場同事第一次真係喺度諗。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.1916d9509a",
+"cat": "fem",
+"yue": "有。我表姐舉手：「佢部手提電腦而家邊個用緊？」",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：有。我表姐舉手：「佢架車而家邊個揸緊？」"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.26cbccd7fe",
+"cat": "fem",
+"yue": "（認真咁記低）好問題。部手提而家邊個用緊？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：（認真咁記低）好問題。架車而家邊個揸緊？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.b0f898b502",
+"cat": "fem",
+"yue": "公司 IT 部收到投訴：二十三樓有部電腦，每晚三點自己開機，開咗個 Wurd 檔，標題係《分組報告・最終版》。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：公司 IT 部收到投訴：二十三樓有部電腦，每晚三點自己開機，打一句「好的老闆，收到」。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.edafd0aa68",
+"cat": "fem",
+"yue": "我淨係想交埋份功課先走。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我淨係想交埋份報告先走。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.2017f77e3d",
+"cat": "fem",
+"yue": "份功課冇人收。但成層樓都記得咗佢個名。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：份報告冇人收。但成間公司都記得咗佢個名。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.7f903a2f7c",
+"cat": "fem",
+"yue": "……福哥張工作證，點解會喺度？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：……阿福哥張工作證，點解會喺度？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.add308b0d9",
+"cat": "fem",
+"yue": "又 premium？上次 premium 係分組功課得我一個做。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：又 premium？上次 premium 係加班冇補水。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.1d655663ab",
+"cat": "fem",
+"yue": "我係死喺大學自修室嘅，唔關間屋事。不過死咗之後，我成日返屋企搞吓嘢：開吓燈、跌吓碗，等阿媽知我仲掛住佢。結果佢同阿爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎，有少少故事。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我係死喺公司會議室嘅，唔關間屋事。不過死咗之後，我成日返屋企搞吓嘢：開吓燈、跌吓碗，等阿媽知我仲掛住佢。結果佢同阿爸決定賣屋，放上網寫：雙層排屋，近學校，近巴剎"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.755e9a289a",
+"cat": "fem",
+"yue": "我喺呢間屋大咗十八年，死咗都冇搬走，而家返屋企，第一次要睇人哋屋規。我變咗租客。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我喺呢間屋大咗三十年，死咗三年都冇搬走，而家返屋企，第一次要睇人哋屋規。我變咗租客。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.7d3c3371ed",
+"cat": "fem",
+"yue": "我啱死嗰陣都係咁，仲諗住第二朝要考試。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我啱死嗰陣都係咁，仲諗住第二朝要返工。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.e66e6add96",
+"cat": "fem",
+"yue": "小姐，關於拔營，我作出三點跟進。第一，過馬路望三次。第二，揸慢啲。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：先生，關於拔營，我作出三點跟進。第一，過馬路望三次。第二，揸慢啲。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.81d7d7044d",
+"cat": "fem",
+"yue": "人走咗，樹照跌果。好似我以前張書枱，人走咗，啲功課通知照入。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：人走咗，樹照跌果。好似我以前張枱，人走咗，啲 email 照入。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.b8b4f52524",
+"cat": "fem",
+"yue": "落魄村陳小姐喺線上。陳小姐，點解揀喺呢度開檔？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：落魄村陳生喺線上。陳生，點解揀喺呢度開檔？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.90ef67abff",
+"cat": "fem",
+"yue": "落魄村陳小姐點一首歌，送畀佢阿媽。佢叫我讀一句：「媽，我今晚準時瞓覺，唔再通頂。」",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：落魄村陳生點一首歌，送畀佢阿媽。佢叫我讀一句：「媽，我今晚準時收工。」"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.c25195006e",
+"cat": "fem",
+"yue": "後生女，做嘢要有耐性，好似我咁。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，做嘢要有耐性，好似我咁。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.2dda3a4d82",
+"cat": "fem",
+"yue": "你生前溫書都係咁慢㗎？怪唔得。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：你生前返工都係咁慢㗎？怪唔得。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.6998f1e217",
+"cat": "fem",
+"yue": "你生前啲零用錢，夠唔夠我偷一晚？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：你生前份人工，夠唔夠我偷一晚？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.898dd682a9",
+"cat": "fem",
+"yue": "唔好淨係識讀書啦，做老闆！做我下線！",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：唔好做打工仔啦，做老闆！做我下線！"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.3ece398b51",
+"cat": "fem",
+"yue": "後生女，我幫你破篾，唔收錢。當交租。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，我幫你破篾，唔收錢。當交租。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.dc72f343b2",
+"cat": "fem",
+"yue": "後生女，你哋係新搬嚟嘅？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：後生仔，你哋係新搬嚟嘅？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.4f24aa174b",
+"cat": "fem",
+"yue": "我生前讀書，都係咁：抄完一份筆記，又抄過第二份。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：我生前份工，都係咁。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.3c5bf04ae2",
+"cat": "fem",
+"yue": "認得。佢係我實習公司老細，我見過佢一次……一次就夠。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：認得。我以前每朝九點都見佢。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.c36a5138b7",
+"cat": "fem",
+"yue": "同學！上次槐林邊一別，我日日都擔心你——擔心冇我喺度，你點打得贏。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：兄弟！上次槐林邊一別，我日日都掛住你——掛住你嘅功勞。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.9be8de8d42",
+"cat": "fem",
+"yue": "大小姐，你生前最遠只去過圖書館頂樓。今次當係交流團啦。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：少爺，你生前一次都冇去過旅行。今次當係出差啦。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.fcaac6ef1c",
+"cat": "fem",
+"yue": "交流團我識。交流團即係去第二度寫報告。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：出差我識。出差即係喺第二度加班。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.3d4d21b7d2",
+"cat": "fem",
+"yue": "習慣。分組群組每次催人交嘢，我都要加句『唔好意思』。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：職業病。生前每封 email 都要加句『唔好意思打擾』。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.22c2ebd747",
+"cat": "fem",
+"yue": "陳大福，讀書讀死，死咗幾個月，返上去採購，會返嚟。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：陳大福，過勞，死咗幾個月，返上去採購，會返嚟。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.678090b818",
+"cat": "fem",
+"yue": "（望咗佢好耐，冇蓋印）讀書讀死嘅鬼最危險。一上去見到自修室，條件反射霸位溫書，跟住就唔記得返嚟。上年有三個，而家仲喺大學圖書館溫緊 final。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：（望咗佢好耐，冇蓋印）過勞嘅鬼最危險。一上去見到電腦，條件反射坐低開工，跟住就唔記得返嚟。上年有三個，而家仲喺陽間 OT 緊。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.271adeae34",
+"cat": "fem",
+"yue": "呢個答案連陽間都冇人信。而家係手袋，仲要影到個 logo。最後一題：陽間人求鬼放過佢，通常點做？",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：舊答案。而家係手袋，仲要影到個 logo。最後一題：陽間人求鬼放過佢，通常點做？"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "fem.893533f2af",
+"cat": "fem",
+"yue": "又係你。上次你問老身要成分表。",
+"speaker": "",
+"refs": [
+{
+"at": "data/fem.json",
+"ctx": "男主原句：又係你。上次你話老身碗湯似茶水間個杯底。"
+}
+],
+"flags": [
+"female_variant",
+"yue_only"
+]
+},
+{
+"key": "quest.7c072a330e",
+"cat": "quest",
+"yue": "我唔使排。間舖係我嘅。",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[1][1][0]",
+"ctx": "key=lines_f"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.15297932b1",
+"cat": "quest",
+"yue": "……即係我唔使俾錢？",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[2][1][0]",
+"ctx": "key=n30_guhangui"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.5c5450262b",
+"cat": "quest",
+"yue": "唔使。",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[3][1][0]",
+"ctx": "key=n30_guhangui"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.a14c82b1a5",
+"cat": "quest",
+"yue": "見到。佢喺度望住我。",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_wutou[1][1][0]",
+"ctx": "key=n30_wutou"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.6bdf1388a1",
+"cat": "quest",
+"yue": "唔緊要，返村慢慢諗。",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_changgui[5][1][0]",
+"ctx": "key=n30_changgui"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.50dda76ede",
+"cat": "quest",
+"yue": "咁有乜嘢食？",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_baigujing[2][1][0]",
+"ctx": "key=n30_baigujing"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.4d24905356",
+"cat": "quest",
+"yue": "……（諗咗好耐）……你點解唔早啲講？",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_churel[4][1][0]",
+"ctx": "key=n30_churel"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.1cc0a3d99e",
+"cat": "quest",
+"yue": "佢收咗工好耐。",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maenak[1][1][0]",
+"ctx": "key=n30_maenak"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.73f2ee0922",
+"cat": "quest",
+"yue": "咁佢點解唔返嚟？",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maenak[2][1][0]",
+"ctx": "key=n30_maenak"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.bf2f5a697c",
+"cat": "quest",
+"yue": "你係咪俾人唔要咗？",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kasaobake[1][1][0]",
+"ctx": "key=n30_kasaobake"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.6af74018de",
+"cat": "quest",
+"yue": "咁我啱晒。我照住你哋返屋企。",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chochin[4][1][0]",
+"ctx": "key=n30_chochin"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.fdf9fda02a",
+"cat": "quest",
+"yue": "咁你仲影？",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zipai[3][1][0]",
+"ctx": "key=n30_zipai"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.9e1f5dd8c3",
+"cat": "quest",
+"yue": "每做 n 件 out 扣一次 in；台每轉出 out(lv) 件，扣 in × out(lv) ÷ n；唔夠一轉就等料",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/chain.json:.RULES.recipe",
+"ctx": "key=recipe"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "quest.69cef998dd",
+"cat": "quest",
+"yue": "ci：移動村去到第幾張圖（0 起）先起得；cost：起建築要嘅材料",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/chain.json:.RULES.unlock",
+"ctx": "key=unlock"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.0a89e8164a",
+"cat": "names_ghost",
+"yue": "鬼死咗之後嘅鬼",
+"speaker": "",
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.pg_ji.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/patrol_ghosts.json:.GHOSTS.pg_ji.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.04852d52f7",
+"cat": "names_ghost",
+"yue": "拍拖七年，佢只係回「哦」",
+"speaker": "",
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.pg_ex.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/patrol_ghosts.json:.GHOSTS.pg_ex.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.fc0bc64159",
+"cat": "names_ghost",
+"yue": "排咗三十年隊",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.GHOSTS.lg_egs_bing.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.9f90bf0d7b",
+"cat": "names_ghost",
+"yue": "個肚就係飯鑊",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.GHOSTS.lg_egs_tank.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.1339865ac6",
+"cat": "names_ghost",
+"yue": "包子未出籠已經冇咗",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.GHOSTS.lg_egs_elite.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.7d14359625",
+"cat": "names_ghost",
+"yue": "下身係個漩渦",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.GHOSTS.lg_sgj_king.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.d4924c9f25",
+"cat": "names_ghost",
+"yue": "冇頭唔怕嚇",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.GHOSTS.lg_jsj_wutou.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.30cb1096be",
+"cat": "names_ghost",
+"yue": "賬簿算盤一齊嚟",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.GHOSTS.lg_dpl_elite.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.100c7aea71",
+"cat": "names_ghost",
+"yue": "睇場鬼",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.GHOSTS.lg_dpl_boss2.name",
+"ctx": "key=name"
+},
+{
+"at": "data/nat/legion.json:.ENEMY_T.lg_dpl_boss2[2]",
+"ctx": "key=lg_dpl_boss2"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.80b3660afa",
+"cat": "names_ghost",
+"yue": "對講機唔離手",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.GHOSTS.lg_dpl_boss2.title",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_ghost.61bed6b53c",
+"cat": "names_ghost",
+"yue": "企埋嚟",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/legion.json:.SKILLS.lg_dpl_tank.name",
+"ctx": "key=name"
+},
+{
+"at": "data/nat/legion.json:.ABIL.lg_dpl_tank.act.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.3662002101",
+"cat": "names_item",
+"yue": "再嚟一碟",
+"speaker": "",
+"refs": [
+{
+"at": "data/abil.json:.ABIL.n30_chengsi.act.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.54c765ed75",
+"cat": "names_item",
+"yue": "攞高啲睇",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.side[11].title[0]",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.34ade7cba5",
+"cat": "names_item",
+"yue": "企住都瞓得嘅床",
+"speaker": "",
+"refs": [
+{
+"at": "data/quests.json:.side[14].title[0]",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.b068a0793f",
+"cat": "names_item",
+"yue": "冇頭同冇面",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/bonds_data.json:.BOND_FEUDS[10].title[0]",
+"ctx": "key=title"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.bdbd075402",
+"cat": "names_item",
+"yue": "夾過嚟",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/patrol.json:.GEAR.STY.pull.n",
+"ctx": "key=n"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.199a94741a",
+"cat": "names_item",
+"yue": "Polong 個樽碌咗出嚟",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/play.json:.MAPS[1].special.n[0]",
+"ctx": "key=n"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.3adcfcba43",
+"cat": "names_item",
+"yue": "頭都唔要",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.SUB.n30_wutou.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.5bcf5f37e6",
+"cat": "names_item",
+"yue": "你係咪呢個樣",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.SUB.n30_nopperabo.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.89c4d54205",
+"cat": "names_item",
+"yue": "我靚唔靚",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.SUB.n30_kuchisake.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.d9a688744b",
+"cat": "names_item",
+"yue": "笑到停唔到",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.SUB.n30_xiaosi.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.48dbd35df1",
+"cat": "names_item",
+"yue": "估下我係邊個",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.SUB.nw_guiamngaan.name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.59838cf892",
+"cat": "names_item",
+"yue": "通宵唔使瞓",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.afu[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.32fbb787d8",
+"cat": "names_item",
+"yue": "驚到郁唔到",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_danxiao[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.1f368bf3b7",
+"cat": "names_item",
+"yue": "冇頭冇腦",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_wutou[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.3874ec128e",
+"cat": "names_item",
+"yue": "三打唔死",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_baigujing[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.142f17196a",
+"cat": "names_item",
+"yue": "唔怕爆竹",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_shanxiao[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.3f32ae1a79",
+"cat": "names_item",
+"yue": "唔好抬頭",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_hantugalah[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.724e331962",
+"cat": "names_item",
+"yue": "凡人睇唔到",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_bunian[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.61ba1b3eac",
+"cat": "names_item",
+"yue": "壓到透唔到氣",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_phiam[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.be2e1a05ce",
+"cat": "names_item",
+"yue": "夜夜嚟坐",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_phiam[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.23a0932419",
+"cat": "names_item",
+"yue": "等你返嚟",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_maenak[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.bc0e960b45",
+"cat": "names_item",
+"yue": "答唔到就驚",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_vetala[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.ab5e24831d",
+"cat": "names_item",
+"yue": "碟唔乾就唔停",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_kappa[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.9733adcfdd",
+"cat": "names_item",
+"yue": "冇面見人",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_nopperabo[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.5af819adcb",
+"cat": "names_item",
+"yue": "嚇死人唔使本",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.n30_xiasi[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.a69cc0b124",
+"cat": "names_item",
+"yue": "等你嚟換",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_tisi[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.4ed7ad4805",
+"cat": "names_item",
+"yue": "冇訊號",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_zzphone[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.6d1edd2fc2",
+"cat": "names_item",
+"yue": "燒落嚟嘅",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_zzcar[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.ebdf93b007",
+"cat": "names_item",
+"yue": "唔批就唔批",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_shenpi[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.9c9c551ab7",
+"cat": "names_item",
+"yue": "食極唔飽",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.bm_taotie[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.10b6508352",
+"cat": "names_item",
+"yue": "唔怕紅",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_nian[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.4313228e10",
+"cat": "names_item",
+"yue": "天光返嚟",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_luotoumin[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.096559369e",
+"cat": "names_item",
+"yue": "唔好回頭",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_paakbok[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.857fd90893",
+"cat": "names_item",
+"yue": "落咗車",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_dikseigwai[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.a9a9f95432",
+"cat": "names_item",
+"yue": "行唔過",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_nurikabe[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.23d5969a19",
+"cat": "names_item",
+"yue": "垢都冇",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_akaname[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.eeb8387ddc",
+"cat": "names_item",
+"yue": "醒嚟換咗位",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_makuragaeshi[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.1001cc6265",
+"cat": "names_item",
+"yue": "偷嘢偷到出眼",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_dodomeki[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.81c74b3600",
+"cat": "names_item",
+"yue": "成屋嘢郁",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_poltergeist[0].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.523ddb83e3",
+"cat": "names_item",
+"yue": "搞到冇覺瞓",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/skills2.json:.PERK.nw_poltergeist[1].name",
+"ctx": "key=name"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.dea90dde2b",
+"cat": "names_item",
+"yue": "收咗嘅檔",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/street.json:.DATA4.rooms.alley.posts[2].n",
+"ctx": "key=n"
+}
+],
+"flags": [
+"yue_only"
+]
+},
+{
+"key": "names_item.66e06bcfe3",
+"cat": "names_item",
+"yue": "細腳印・床底搶嘢",
+"speaker": "",
+"refs": [
+{
+"at": "data/nat/tower_data.json:.MV.toyol.n",
+"ctx": "key=n"
+}
+],
+"flags": [
+"yue_only"
+]
+}
+]
