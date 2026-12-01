@@ -303,3 +303,5 @@
 - 11-30 20:0x [p81] 上線 ✓ live ver 81 md5 fe6749fad8a1c68fc6862c7dd92f54e7（main 7f24ef96，hotfix60＝p78 ab2a1ced）：竹篙鬼換 KS08 紗籠版（ChatGPT 生成：竹腳見腳／伏筆／加入片段，紗籠全身＋頭像），插曲背景換夜晚竹林 bg_bamboo；之前 p80（褲版，main 64b2d3c1，md5 249e9e5e…）已被 81 取代；打包版 selftest 34/34 SE 0；開發版 p78galah 15/0；截圖 docs/shots/p81/，對比圖 meeting/art_pending/galah_ks08/compare_galah_ks08.png
 - 2026-11-30 20:25 p82 上線：竹篙鬼正常高度≈阿福1.45倍、長腳等比例（大髀唔再拉瘦）、伏筆腳加粗；md5 8676ac4a990e6b42578a2959530946a8；main 0904efc4；p78=hotfix60=1c5d6a7f
 - 2026-11-30 20:42 p83 上線：竹篙鬼紗籠圖／竹腳圖由原圖重新去底，再按老闆塗色標記清走頭髮縫灰塊、右手臂與衫之間白縫；冇跑測試（老闆指示）；md5 9bfc4af960457b9d273809535ff1f91d；main 3cad9eeb；p78=hotfix60=911647d1
+- 12-01 [p84] 上線 ✓ live ver 84 md5 947d240985f700be90ef12cd48aa6816（main 5c3d554，hotfix60＝p78＝629275c）：加入片段 119 隻（冇骨架立繪整身演出）＋名鬼插曲 27 隻；打包版 selftest 34/34、full SE 0、一條龍男女 8/0；回歸 p76 21/0、p78galah 男女 15/0、joss 76/0
+- 12-01 [p85] 開發：市集 4–6 章 26 台、派遣掣、zh_fill 2706 句、全部資源改版（A＋C）；market_test 144/0、p85mk 截圖 45/0、p85store 6/0、p74 6/0；第一次驗收被環境重啟打斷，重跑中（9e2e2fd）
