@@ -15,3 +15,4 @@
 - 日文女主版：quest_f.json 用 key@f，女主模式先查 key@f，冇就用原 key。pg_songding[1]、n30_chengsi[5] 嗰批要補女主版。
 - 酒館隨機名碎片（林、明）拼接要加空格（英文）；{少爺} 英文換 Young Master／Miss；交接便條疊圖字英文較長要睇位。
 - 美術：Kapre 造型而家係煙斗，中文已改雪茄（老闆定案），造型要唔要改屬美術組，記低。
+- 第五批：codex LIST[].reg（韓他泰馬歐日意）係 REG 查表鍵，extract 補 dict_key；樓層名（BLD.levels 港式 vs LEVELS.fln）各語言要按位置生成；yinbing look／gear_slot、zones look.name 係美術規格，確認唔顯示就唔抽；STRINGS.level「級」英日要放數字前（Lv N）；收益×2 掣截頭兩字問題；表姐女主版物品（螢光筆）缺 key；「好」「關」一 key 多用要拆。

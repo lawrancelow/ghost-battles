@@ -1,0 +1,879 @@
+0	頭目	@legion.json:.UNIT.lg_egs_boss.role;legion.json:.UNIT.lg_egs_boss2.role
+1	軍團王	@legion.json:.UNIT.lg_egs_king.role;legion.json:.UNIT.lg_sgj_king.role
+2	肉盾	@legion.json:.UNIT.lg_egs_tank.role;legion.json:.UNIT.lg_sgj_tank.role
+3	規矩是這樣：先交錢，再入會。	[粵]規矩係咁：先交數，後入會。	@legion.json:.WISH.lg_dpl_bing[1];legion.json:.WISH.lg_dpl_shoot[1]
+4	規矩是這樣：先交錢，後入會。	@legion.json:.WISH.lg_dpl_bing[2];legion.json:.WISH.lg_dpl_shoot[2]
+5	有壽包就行，吃飽再說。	[粵]有壽包就得，飽咗先講其他。	@legion.json:.WISH.lg_egs_bing[1];legion.json:.WISH.lg_egs_shoot[1]
+6	有壽包就好，吃飽了再說。	@legion.json:.WISH.lg_egs_bing[2];legion.json:.WISH.lg_egs_shoot[2]
+7	有糯米最好，不然我跳不穩。	[粵]有糯米就最好，唔係我跳唔穩。	@legion.json:.WISH.lg_jsj_yayi[1];legion.json:.WISH.lg_jsj_guan[1]
+8	有糯米就最好，不然我跳不穩。	@legion.json:.WISH.lg_jsj_yayi[2];legion.json:.WISH.lg_jsj_guan[2]
+9	棺材板啱啱好做藤牌。	@legion.json:.WISH.lg_klj_bing[1];legion.json:.WISH.lg_klj_shoot[1]
+10	棺材板剛好做藤牌。	@legion.json:.WISH.lg_klj_bing[2];legion.json:.WISH.lg_klj_shoot[2]
+11	畀幾塊棺材板我浮吓。	@legion.json:.WISH.lg_sgj_bing[1];legion.json:.WISH.lg_sgj_shoot[1]
+12	給我幾塊棺材板浮一浮。	@legion.json:.WISH.lg_sgj_bing[2];legion.json:.WISH.lg_sgj_shoot[2]
+13	壽包也行，不用骨頭。	[粵]壽包都得，唔使骨頭。	@legion.json:.WISH.lg_ssg_bing[1];legion.json:.WISH.lg_ssg_bing[2]
+14	給我一些木頭補我的船。	[粵]畀啲木頭我補返隻船。	@legion.json:.WISH.lg_wkj_bing[1];legion.json:.WISH.lg_wkj_shoot[1]
+15	給我些木頭補回我的船。	@legion.json:.WISH.lg_wkj_bing[2];legion.json:.WISH.lg_wkj_shoot[2]
+16	多燒一疊冥幣下來，紙紮的也要養車。	[粵]燒多疊冥幣落嚟，紙紮都要供車。	@legion.json:.WISH.lg_zzj_bing[1];legion.json:.WISH.lg_zzj_shoot[1]
+17	多燒一疊冥幣下來，紙紮也要供車。	@legion.json:.WISH.lg_zzj_bing[2];legion.json:.WISH.lg_zzj_shoot[2]
+18	一・餓鬼搶包	@maps.json:.MAPS[0].ch
+19	槐樹林、老磚窰、包子鋪後巷、枯井	@maps.json:.MAPS[0].env
+20	後巷的石磨、隔夜包子籠，和廢蒸籠倉有關……	[粵]後巷盤石磨同隔夜包子籠，同廢蒸籠倉有關……	@maps.json:.MAPS[0].he.hint
+21	石磨的木柄脫落了，被磨得光滑，是一千多年前那雙手的形狀。	[粵]石磨支木柄甩咗出嚟，磨到滑晒，係一千幾年嗰對手嘅形狀。	@maps.json:.MAPS[0].he.story[0][1]
+22	石磨的木柄脫了出來，磨得滑溜溜，是一千多年那雙手的形狀。	@maps.json:.MAPS[0].he.story[0][2]
+23	亂葬崗北的地頭王，和一盤斷頭石磨……	[粵]亂葬崗北個地頭王，同一盤斷頭石磨……	@maps.json:.MAPS[0].hg.hint
+24	斷頭石磨又轉起來了。推磨鬼停下手，第一次有人對他說「辛苦了」。	[粵]斷頭石磨又轉起嚟。推磨鬼停低手，第一次有人同佢講「辛苦晒」。	@maps.json:.MAPS[0].hg.story[0][1]
+25	斷頭石磨又轉起來。推磨鬼停下手，第一次有人跟他說「辛苦了」。	@maps.json:.MAPS[0].hg.story[0][2]
+26	……一千多年了，第一次有人看到是我在推。	[粵]……一千幾年，第一次有人睇到係我推嘅。	@maps.json:.MAPS[0].hg.story[1][1]
+27	……一千多年，第一次有人看到是我推的。	@maps.json:.MAPS[0].hg.story[1][2]
+28	槐樹林裡有間包子鋪，後巷那盤石磨每晚自己轉。餓鬼王守在這一帶搶包，整條村沒人敢跟他爭。	[粵]槐樹林入面有間包子鋪，後巷盤石磨每晚自己轉。餓鬼王守住呢頭搶包，成條村冇人夠膽同佢爭。	@maps.json:.MAPS[0].intro
+29	二・小鬼當家	@maps.json:.MAPS[1].ch
+30	高腳屋、椰林、膠園、稻田	@maps.json:.MAPS[1].env
+31	晾紗籠的竹竿、舊抽水機，和水稻田邊……	[粵]晾紗籠嘅竹竿、舊抽水機，同水稻田邊……	@maps.json:.MAPS[1].he.hint
+32	被大水沖走的竹竿卡在稻田邊。你拿回來，竹竿很長，長到碰得到天花板。	[粵]大水沖走嘅竹竿卡咗喺稻田邊。你拎返嚟，竹竿好長，長到撩得到天花板。	@maps.json:.MAPS[1].he.story[0][1]
+33	大水沖走的竹竿卡在稻田邊。你撿了回來，竹竿很長，長到碰得到天花板。	@maps.json:.MAPS[1].he.story[0][2]
+34	把整條甘榜走遍，才看得見她……	[粵]成條甘榜行勻晒，先見到佢……	@maps.json:.MAPS[1].hg.hint
+35	整座甘榜你都走遍了。椰林裡的竹竿停了下來，有人站在那裡。	[粵]成條甘榜你行勻晒。椰林入面啲竹竿停咗郁，有人企喺度。	@maps.json:.MAPS[1].hg.story[0][1]
+36	整條甘榜你都走遍了。椰林裡的竹竿停了下來，有人站在那裡。	@maps.json:.MAPS[1].hg.story[0][2]
+37	你看不到我，但我一直都在。……今晚你看到了。	[粵]你睇唔到我，但我一直喺度。……今晚你睇到喇。	@maps.json:.MAPS[1].hg.story[1][1]
+38	你看不見我，但我一直在這裡。……今晚你看見了。	@maps.json:.MAPS[1].hg.story[1][2]
+39	甘榜的夜路很靜，高腳屋底下的鞦韆自己在搖。Toyol 在這裡偷錢偷到整條村都知道，椰林裡晾紗籠的竹竿又會自己動。	[粵]甘榜嘅夜路好靜，高腳屋底有鞦韆自己搖。Toyol 喺度偷錢偷到成條村都知，椰林入面晾紗籠嘅竹竿又會自己郁。	@maps.json:.MAPS[1].intro
+40	竹	@maps.json:.MAPS[1].spec[2]
+41	三・湘西來的乘客	@maps.json:.MAPS[2].ch
+42	驛站、斷橋渡口、荒廢客棧、義莊、霧谷	@maps.json:.MAPS[2].env
+43	一排腳印、停棺長廊，和義莊後院……	[粵]一排腳印、停棺長廊，同義莊後院……	@maps.json:.MAPS[2].he.hint
+44	義莊後院掛著一面銅鑼。以前趕屍的人一邊走一邊敲，叫夜行的路人避一避。	[粵]義莊後院掛住一面銅鑼。以前趕屍嘅人一路行一路敲，叫夜行嘅路人避一避。	@maps.json:.MAPS[2].he.story[0][1]
+45	義莊後院掛著一面銅鑼。以前趕屍的人一路走一路敲，叫夜裡趕路的人避一避。	@maps.json:.MAPS[2].he.story[0][2]
+46	荒廢客棧的地頭王，和二樓那扇破窗……	[粵]荒廢客棧個地頭王，同二樓扇爛窗……	@maps.json:.MAPS[2].hg.hint
+47	荒廢客棧的二樓，穿紅嫁衣的新娘還在窗邊等著。屍隊跳過，沒有一隻停下來。	[粵]荒廢客棧二樓，著紅嫁衣嘅新娘仲喺窗邊等。屍隊跳過，冇一隻停低。	@maps.json:.MAPS[2].hg.story[0][1]
+48	荒廢客棧二樓，穿紅嫁衣的新娘還在窗邊等。屍隊跳過，沒有一隻停下來。	@maps.json:.MAPS[2].hg.story[0][2]
+49	大家停一停。……她在等人。	[粵]大家停一停。……佢等緊人。	@maps.json:.MAPS[2].hg.story[1][1];maps.json:.MAPS[2].hg.story[1][2]
+50	良辰吉時已經過了很久了。不過既然有人肯停下來，我就陪你走一程。	[粵]良辰吉時過咗好耐喇。不過有人肯停，我就跟你行一程。	@maps.json:.MAPS[2].hg.story[2][1]
+51	良辰吉時早就過了。不過有人肯停下來，我就跟你走一程。	@maps.json:.MAPS[2].hg.story[2][2]
+52	一條從北方下來的古道，屍隊一路跳一路越過國境線。荒廢客棧二樓那扇破窗後面，好像有人每晚都在等。	[粵]一條由北面落嚟嘅古道，屍隊一路跳一路過國境線。荒廢客棧二樓扇爛窗後面，好似有人每晚都喺度等。	@maps.json:.MAPS[2].intro
+53	茶葉	@maps.json:.MAPS[2].spec[1]
+54	四・香蕉樹下	@maps.json:.MAPS[3].ch
+55	漁村、紅樹林、香蕉園、舊水閘、舊碼頭	@maps.json:.MAPS[3].env
+56	斷掉的碼頭，和河邊那塊洗衣石……	[粵]斷咗嘅碼頭，同河邊塊洗衫石……	@maps.json:.MAPS[3].he.hint
+57	洗衣石上有一把梳子。愛爾蘭人說：路邊看到梳子，千萬不要撿。你撿了。	[粵]洗衫石上面有把梳。愛爾蘭人話：路邊見到梳，千祈唔好執。你執咗。	@maps.json:.MAPS[3].he.story[0][1];maps.json:.MAPS[3].he.story[0][2]
+58	拿著她的梳子，去舊碼頭……	[粵]攞住佢把梳，去舊碼頭……	@maps.json:.MAPS[3].hg.hint
+59	舊碼頭盡頭有人在哭喊。你拿著那把梳子走過去，哭喊聲停了。	[粵]舊碼頭盡頭有人喊。你攞住把梳行過去，喊聲停咗。	@maps.json:.MAPS[3].hg.story[0][1]
+60	舊碼頭盡頭有人在哭。你拿著那把梳子走過去，哭聲停了。	@maps.json:.MAPS[3].hg.story[0][2]
+61	啊——！……不好意思，習慣了。那把梳子是我的。沒有船回家，我先跟你回村吧。	[粵]啊——！……唔好意思，習慣咗。把梳係我嘅。冇船返屋企，我跟你返村先。	@maps.json:.MAPS[3].hg.story[1][1]
+62	啊——！……不好意思，習慣了。那把梳子是我的。沒有船回家，我先跟你回村。	@maps.json:.MAPS[3].hg.story[1][2]
+63	河口以前是南洋貨船靠岸的地方，各地漂來的鬼都在這裡上岸。香蕉園最大那棵樹下有一雙紅鞋，碼頭盡頭夜夜有人在哭。	[粵]河口以前係南洋貨船埋岸嘅地方，各處漂嚟嘅鬼都喺度上岸。香蕉園最大嗰棵樹下有對紅鞋，碼頭盡頭夜夜有人喊。	@maps.json:.MAPS[3].intro
+64	五・飛頭與裹屍布	@maps.json:.MAPS[4].ch
+65	巴士站、十字路口、舊組屋、高架橋底、夜市後巷、舊戲院	@maps.json:.MAPS[4].env
+66	高架橋底的地頭王，和一條斑馬線……	[粵]高架橋底個地頭王，同一條斑馬線……	@maps.json:.MAPS[4].he.hint
+67	斑馬線旁有一頂裂開的安全帽。車禍鬼看了一眼：「安全帽是保住了。」	[粵]斑馬線旁邊有頂裂開嘅安全帽。車禍鬼望咗一眼：「安全帽係保住咗嘅。」	@maps.json:.MAPS[4].he.story[0][1]
+68	斑馬線旁邊有一頂裂開的安全帽。車禍鬼看了一眼：「安全帽倒是保住了。」	@maps.json:.MAPS[4].he.story[0][2]
+69	河口舊水閘的地頭王，和一部停住的電梯……	[粵]河口舊水閘個地頭王，同一部停咗嘅升降機……	@maps.json:.MAPS[4].hg.hint
+70	舊組屋的電梯每層都停。門一開，前女友鬼站在裡面。	[粵]舊組屋部升降機每層都停。門一開，前女友鬼企喺入面。	@maps.json:.MAPS[4].hg.story[0][1]
+71	舊組屋那部電梯每層都停。門一開，前女友鬼站在裡面。	@maps.json:.MAPS[4].hg.story[0][2]
+72	你今晚說什麼都好，就是別只回一個「哦」。	[粵]你今晚講咩都好，唔好得個「哦」。	@maps.json:.MAPS[4].hg.story[1][1]
+73	你今晚說什麼都好，別只回一個「哦」。	@maps.json:.MAPS[4].hg.story[1][2]
+74	辛苦你等了這麼久。	[粵]辛苦你等咗咁耐。	@maps.json:.MAPS[4].hg.story[2][1];maps.json:.MAPS[4].hg.story[2][2]
+75	甘榜被推平蓋了組屋，舊墳場變成停車場。Pocong 找不回自己的墳，在組屋門口跳來跳去；舊組屋那部電梯每層都停。	[粵]甘榜推平咗起組屋，舊墳場變咗停車場。Pocong 搵唔返自己個墳，喺組屋門口跳嚟跳去；舊組屋部升降機每層都停。	@maps.json:.MAPS[4].intro
+76	醋	@maps.json:.MAPS[4].spec[2]
+77	六・地府集團	@maps.json:.MAPS[5].ch
+78	停車場、檔案室、值班室、董事會走廊、頂樓、地庫機房	@maps.json:.MAPS[5].env
+79	打完頂樓之後，看看黃總的辦公桌和那面落地窗……	[粵]打完頂樓之後，睇吓黃總張辦公枱同塊落地玻璃……	@maps.json:.MAPS[5].he.hint
+80	黃總張辦公枱底有支一號木桿，貼住張便條：「唞吓先」。	@maps.json:.MAPS[5].he.story[0][1]
+81	黃總辦公桌底下有一支一號木桿，貼著一張便條：「先休息一下」。	@maps.json:.MAPS[5].he.story[0][2]
+82	地庫機房，和那部嗡嗡響的伺服器……	[粵]地庫機房，同嗰部嗡嗡響嘅伺服器……	@maps.json:.MAPS[5].hg.hint
+83	地下室機房的最深處，一副巨大的骷髏縮在伺服器後面。骨頭上掛著一張張職員證。	[粵]地庫機房最入面，一副巨大嘅骷髏縮埋喺伺服器後面。骨頭上面掛住一張張職員證。	@maps.json:.MAPS[5].hg.story[0][1]
+84	地庫機房最裡面，一副巨大的骷髏縮在伺服器後面。骨頭上掛著一張張員工證。	@maps.json:.MAPS[5].hg.story[0][2]
+85	（拿起一張張職員證，一個個名字念出來）……	[粵]（一張張職員證，逐個名讀出嚟）……	@maps.json:.MAPS[5].hg.story[1][1]
+86	（一張一張員工證，逐個名字讀出來）……	@maps.json:.MAPS[5].hg.story[1][2]
+87	每念一個名字，骷髏就散掉一塊骨頭。剩下的那副，跟著你走。	[粵]每讀一個名，骷髏就散咗一塊骨。剩低嗰副，跟住你行。	@maps.json:.MAPS[5].hg.story[2][1]
+88	每讀一個名字，骷髏就散掉一塊骨頭。剩下的那副，跟著你走。	@maps.json:.MAPS[5].hg.story[2][2]
+89	餓……好餓……原來我餓的，是有人再叫一次我的名字。	[粵]餓……好餓……原來我餓嘅，係有人叫返我個名。	@maps.json:.MAPS[5].hg.story[3][1]
+90	餓……好餓……原來我餓的，是有人叫回我的名字。	@maps.json:.MAPS[5].hg.story[3][2]
+91	冥街盡頭那棟總部大廈，一千年沒換過燈。頂樓是黃總，地庫機房最裡面有東西在嗡嗡響，沒人記得是什麼。	[粵]冥街盡頭嗰棟總部大廈，一千年冇換過燈。頂樓係黃總，地庫機房最入面有啲嘢嗡嗡聲，冇人記得係乜。	@maps.json:.MAPS[5].intro
+92	影印紙	@maps.json:.MAPS[5].spec[1]
+93	排隊也要追債：前面那位，你上個月欠我半個壽包。	[粵]排隊都要追數：前面嗰位，你上個月欠我半個壽包。	@outpost.json:.CUSTOMERS[0].lines[0];outpost.json:.CUSTOMERS[0].say.q[0]
+94	我的欠單上有你的名字，別怕，是寫錯了而已……暫時。	[粵]我張欠單有你個名，唔使驚，係寫錯咗啫……暫時。	@outpost.json:.CUSTOMERS[0].lines[1];outpost.json:.CUSTOMERS[0].say.q[1]
+95	單子上還有很多空位。有些名字，還沒死。	[粵]張單仲有好多空位。有啲名，仲未死。	@outpost.json:.CUSTOMERS[0].lines[2];outpost.json:.CUSTOMERS[0].say.q[2]
+96	收貨。你的名字我暫時劃掉——用鉛筆。	[粵]收貨。你個名我暫時劃走——用鉛筆。	@outpost.json:.CUSTOMERS[0].lines[3];outpost.json:.CUSTOMERS[0].say.buy[0]
+97	幫你看場可以。打跑一隻，記你一筆。	[粵]幫你睇場可以。打走一隻，記你一筆。	@outpost.json:.CUSTOMERS[0].say.vol[0]
+98	等了這麼久？好，我記下：攤位欠我半個鐘頭。	[粵]等咗咁耐？好，我記低：檔口欠我半個鐘。	@outpost.json:.CUSTOMERS[0].say.wait[0]
+99	燈籠能不能亮一點？我不是怕黑，我是……怕黑。	[粵]個燈籠可唔可以光啲？我唔係怕黑，我係……怕黑。	@outpost.json:.CUSTOMERS[10].lines[0];outpost.json:.CUSTOMERS[10].say.q[0]
+100	跟著豆花擔走就不會迷路——他也走不出去，那我就不用出去。	[粵]跟住豆花擔行就唔會蕩失路——佢都行唔出去，咁我就唔使出去。	@outpost.json:.CUSTOMERS[10].lines[1];outpost.json:.CUSTOMERS[10].say.q[1]
+101	亮、亮了！……不要關啊，它一關我也跟著熄。	[粵]光、光咗！……唔好熄呀，佢熄我都熄。	@outpost.json:.CUSTOMERS[10].lines[2][0];outpost.json:.CUSTOMERS[10].say.buy[0][0]
+102	亮、亮了！……別熄啊，它熄了我也會熄。	@outpost.json:.CUSTOMERS[10].lines[2][1];outpost.json:.CUSTOMERS[10].say.buy[0][1]
+103	守、守圍欄？我……我站在燈籠後面守，行不行？	[粵]守、守圍欄？我……我企喺燈籠後面守，得唔得？	@outpost.json:.CUSTOMERS[10].say.vol[0]
+104	排這麼久，後面好像多了一個……別告訴我是不是人。	[粵]排咁耐，後面好似多咗一個……唔好話我知係咪人。	@outpost.json:.CUSTOMERS[10].say.wait[0]
+105	唧唧！唧唧唧！（意思是：多加一顆蛋）	[粵]唧唧！唧唧唧！（意思係：加多隻蛋）	@outpost.json:.CUSTOMERS[11].lines[0];outpost.json:.CUSTOMERS[11].say.q[0]
+106	唧——唧——（牠在你耳邊叫，叫到你以為自己耳鳴）	[粵]唧——唧——（佢喺你耳仔隔籬叫，叫到你以為自己耳鳴）	@outpost.json:.CUSTOMERS[11].lines[1];outpost.json:.CUSTOMERS[11].say.q[1]
+107	唧！（意思是：好香，下次帶 Polong 一起來）	[粵]唧！（意思係：好香，下次帶 Polong 一齊嚟）	@outpost.json:.CUSTOMERS[11].lines[2];outpost.json:.CUSTOMERS[11].say.buy[0]
+108	唧唧唧唧！（意思是：我叫一整晚，他們一隻都睡不著）	[粵]唧唧唧唧！（意思係：我叫足成晚，佢哋一隻都瞓唔著）	@outpost.json:.CUSTOMERS[11].say.vol[0]
+109	唧……（排了很久，聲音都變小了）	[粵]唧……（排咗好耐，聲都細咗）	@outpost.json:.CUSTOMERS[11].say.wait[0]
+110	把瓶子捧穩啊，我在裡面排隊呢。	[粵]捧穩個樽呀，我喺入面排緊隊㗎。	@outpost.json:.CUSTOMERS[12].lines[0];outpost.json:.CUSTOMERS[12].say.q[0]
+111	竹蒸籠放得進瓶子嗎？不行？那我先出來。	[粵]竹蒸籠放唔放得落樽？唔得？咁我出嚟先。	@outpost.json:.CUSTOMERS[12].lines[1];outpost.json:.CUSTOMERS[12].say.q[1]
+112	收到了。麻煩幫我塞回瓶塞，裡面風好大。	[粵]收到。麻煩幫我塞返個樽塞，入面好大風。	@outpost.json:.CUSTOMERS[12].lines[2];outpost.json:.CUSTOMERS[12].say.buy[0]
+113	抓著我的瓶子扔過去，我一出來就是大的那一隻。	[粵]揸住我個樽掟過去，我一出嚟就係大隻嗰個。	@outpost.json:.CUSTOMERS[12].say.vol[0]
+114	等到瓶子都起霧了……別擦，我在裡面寫字。	[粵]等到個樽都起霧……唔好抹，我喺入面寫緊字。	@outpost.json:.CUSTOMERS[12].say.wait[0]
+115	要一隻拖鞋，我的頭髮老拖在地上，想墊點東西。	[粵]要隻拖鞋，我啲頭髮成日拖地，想有樣嘢墊住。	@outpost.json:.CUSTOMERS[13].lines[0];outpost.json:.CUSTOMERS[13].say.q[0]
+116	嘶……後面那位，你踩到我頭髮了。	[粵]嘶……排後面嗰位，你踩住我啲頭髮。	@outpost.json:.CUSTOMERS[13].lines[1];outpost.json:.CUSTOMERS[13].say.q[1]
+117	墊好了，沒人踩了……咦，為什麼那隻拖鞋自己走了兩步？	[粵]墊住咗，冇人踩喇……咦，點解隻拖鞋自己行咗兩步？	@outpost.json:.CUSTOMERS[13].lines[2];outpost.json:.CUSTOMERS[13].say.buy[0]
+118	我的頭髮纏住他們的腳，你們負責打。	[粵]我啲頭髮纏住佢哋對腳，你哋負責打。	@outpost.json:.CUSTOMERS[13].say.vol[0]
+119	等到我的頭髮又長了一截，已經拖到隔壁攤了。	[粵]等到我啲頭髮又長咗一截，已經拖咗去隔籬檔。	@outpost.json:.CUSTOMERS[13].say.wait[0]
+120	主人叫我來買，主人叫我排隊，主人叫我說這句。	[粵]主人叫我嚟買，主人叫我排隊，主人叫我講呢句。	@outpost.json:.CUSTOMERS[14].lines[0];outpost.json:.CUSTOMERS[14].say.q[0]
+121	我扮成主人來買也行，不過他沒我那麼高。	[粵]我扮主人嚟買都得，不過佢冇我咁高。	@outpost.json:.CUSTOMERS[14].lines[1];outpost.json:.CUSTOMERS[14].say.q[1]
+122	主人說謝謝。主人說好吃。主人……其實還沒吃過。	[粵]主人話多謝。主人話好食。主人……其實未食過。	@outpost.json:.CUSTOMERS[14].lines[2];outpost.json:.CUSTOMERS[14].say.buy[0]
+123	主人沒叫我去打。不過主人不在，我自己叫自己去。	[粵]主人冇叫我去打。不過主人唔喺度，我自己叫自己去。	@outpost.json:.CUSTOMERS[14].say.vol[0]
+124	主人叫我等，我就等。上一次等，等了二十年。	[粵]主人叫我等，我就等。上一次等，等咗廿年。	@outpost.json:.CUSTOMERS[14].say.wait[0]
+125	不用遞過來，我在隊尾伸手就拿得到。	[粵]唔使遞過嚟，我喺隊尾伸手攞得到。	@outpost.json:.CUSTOMERS[15].lines[0];outpost.json:.CUSTOMERS[15].say.q[0]
+126	你看什麼？往上看，我的頭在椰樹頂。	[粵]你望咩呀？望上啲，我個頭喺椰樹頂。	@outpost.json:.CUSTOMERS[15].lines[1];outpost.json:.CUSTOMERS[15].say.q[1]
+127	謝謝。別盯著我吃，你一看我又長高一截。	[粵]多謝。唔好望住我食，你一望我又高多截。	@outpost.json:.CUSTOMERS[15].lines[2];outpost.json:.CUSTOMERS[15].say.buy[0]
+128	我站在圍欄後面，把手伸長過去，一巴掌全部打完。	[粵]我企喺圍欄後面，伸長隻手過去，一巴摑晒佢哋。	@outpost.json:.CUSTOMERS[15].say.vol[0]
+129	等太久，我都快比椰樹高了……你們是不是每個都在看我？	[粵]等得耐，我就快高過椰樹……你哋係咪個個都望住我？	@outpost.json:.CUSTOMERS[15].say.wait[0]
+130	我是飄過來的，不用拖鞋……可是別人有，我也想要。	[粵]我飄過嚟㗎，唔使拖鞋……不過人哋有，我又想要。	@outpost.json:.CUSTOMERS[16].lines[0];outpost.json:.CUSTOMERS[16].say.q[0]
+131	我排在哪？我連自己在哪都不確定。	[粵]我隊排喺邊？我連自己喺邊都唔肯定。	@outpost.json:.CUSTOMERS[16].lines[1];outpost.json:.CUSTOMERS[16].say.q[1]
+132	拿到了……手裡握著東西，好像比較實在。	[粵]拎到喇……手度揸住樣嘢，好似實在啲。	@outpost.json:.CUSTOMERS[16].lines[2];outpost.json:.CUSTOMERS[16].say.buy[0]
+133	我沒什麼形體，他們打不中我，所以我站最前面。	[粵]我冇乜形，佢哋打我唔中，所以我企最前。	@outpost.json:.CUSTOMERS[16].say.vol[0]
+134	等久了，我開始看到自己的手穿過櫃檯。	[粵]等耐咗，我開始見到自己隻手穿過個櫃台。	@outpost.json:.CUSTOMERS[16].say.wait[0]
+135	（一疊冥幣自己飄到櫃檯，一個聲音說：）你看不見我，但我排第一。	[粵]（一疊冥幣自己飄到櫃台，一把聲講：）你睇唔到我，但我排咗頭位。	@outpost.json:.CUSTOMERS[17].lines[0];outpost.json:.CUSTOMERS[17].say.q[0]
+136	你不用找我。我站在你後面，一直都是。	[粵]你唔使搵我。我企喺你後面，一直都係。	@outpost.json:.CUSTOMERS[17].lines[1];outpost.json:.CUSTOMERS[17].say.q[1]
+137	包好，放在椰樹下，我自然會拿。	[粵]包好佢，放喺椰樹下，我自然會攞。	@outpost.json:.CUSTOMERS[17].lines[2];outpost.json:.CUSTOMERS[17].say.buy[0]
+138	我們不打架。不過今晚，圍欄外面那些東西會迷路。	[粵]我哋唔打交。不過今晚，圍欄外面啲嘢會蕩失路。	@outpost.json:.CUSTOMERS[17].say.vol[0]
+139	你以為你在等我？不是，是我等了你很久。我早就排在這裡了。	[粵]你以為你等緊我？唔係，係我等咗你好耐。我一早排咗喺度。	@outpost.json:.CUSTOMERS[17].say.wait[0]
+140	麻煩讓讓，我的頭在手上，看不到隊伍在哪。	[粵]唔該借借，我個頭喺手度，睇唔到條隊喺邊。	@outpost.json:.CUSTOMERS[18].lines[0];outpost.json:.CUSTOMERS[18].say.q[0]
+141	草鞋要兩隻……啊，只有一隻？那我跳著回去。	[粵]草鞋要兩隻……啊，得一隻？咁我跳住返去。	@outpost.json:.CUSTOMERS[18].lines[1];outpost.json:.CUSTOMERS[18].say.q[1]
+142	謝謝。能幫我放在頭旁邊嗎？我的手捧著頭，沒手拿。	[粵]多謝。幫我擺喺個頭隔籬得唔得？我隻手揸住個頭，冇手拎。	@outpost.json:.CUSTOMERS[18].lines[2];outpost.json:.CUSTOMERS[18].say.buy[0]
+143	我的頭放在圍欄頂上看著，身體下去打。	[粵]我個頭擺喺圍欄頂睇住，個身落去打。	@outpost.json:.CUSTOMERS[18].say.vol[0]
+144	等到我的頭都睡著了。它一睡，我就看不見路。	[粵]等到我個頭都瞓著咗。佢一瞓，我就睇唔到路。	@outpost.json:.CUSTOMERS[18].say.wait[0]
+145	人家只是想坐頂花轎去照照鏡子嘛。	[粵]人哋只係想坐頂花轎去照吓鏡啫。	@outpost.json:.CUSTOMERS[19].lines[0];outpost.json:.CUSTOMERS[19].say.q[0]
+146	霧谷茶能養顏嗎？我的骨頭很乾。	[粵]霧谷茶有冇得養顏？我啲骨好乾。	@outpost.json:.CUSTOMERS[19].lines[1];outpost.json:.CUSTOMERS[19].say.q[1]
+147	好漂亮……紮得這麼精細，人家要坐在裡面照一整晚鏡子。	[粵]好靚……紮得咁幼細，人哋要坐喺入面照足一晚鏡。	@outpost.json:.CUSTOMERS[19].lines[2];outpost.json:.CUSTOMERS[19].say.buy[0]
+148	人家不打架的……（一變成三個，三個一起走向圍欄）	[粵]人哋唔打交㗎……（一變三，三個一齊行咗去圍欄）	@outpost.json:.CUSTOMERS[19].say.vol[0]
+149	等太久了，人家的骨頭都結滿了白霜。	[粵]等太耐喇，人哋啲骨都起晒白霜。	@outpost.json:.CUSTOMERS[19].say.wait[0]
+150	豆花一碗多少？兩碗能不能算一碗半？	[粵]豆腐花一碗幾錢？兩碗可唔可以當一碗半計？	@outpost.json:.CUSTOMERS[1].lines[0];outpost.json:.CUSTOMERS[1].say.q[0]
+151	我死的時候把錢一起帶了下來，到現在都沒拆過封。	[粵]我死嗰陣將啲錢袋埋落嚟，到而家都未拆過封。	@outpost.json:.CUSTOMERS[1].lines[1];outpost.json:.CUSTOMERS[1].say.q[1]
+152	糖水另外放，謝謝，我自己帶了糖。	[粵]啲糖水另上，唔該，我自己帶咗糖。	@outpost.json:.CUSTOMERS[1].lines[2];outpost.json:.CUSTOMERS[1].say.buy[0]
+153	找的錢我要先咬一口驗驗。	[粵]找錢我要咬一啖驗吓先。	@outpost.json:.CUSTOMERS[1].lines[3];outpost.json:.CUSTOMERS[1].say.buy[1]
+154	打孤魂不收錢？……那我打一點點就好。	[粵]打孤魂唔收錢？……咁我打少少就算。	@outpost.json:.CUSTOMERS[1].say.vol[0]
+155	等到那碗豆花都涼了——涼了應該便宜一點吧。	[粵]等到碗豆腐花都凍埋——凍咗應該平啲㗎喎。	@outpost.json:.CUSTOMERS[1].say.wait[0]
+156	要一雙草鞋，絕緣的那種。	[粵]要對草鞋，絕緣嗰種。	@outpost.json:.CUSTOMERS[20].lines[0];outpost.json:.CUSTOMERS[20].say.q[0]
+157	打雷的時候你最好別排我旁邊。	[粵]行雷嗰陣你最好唔好排我隔籬。	@outpost.json:.CUSTOMERS[20].lines[1];outpost.json:.CUSTOMERS[20].say.q[1]
+158	（交貨那一下，你的手麻了一下）不好意思，靜電。	[粵]（交貨嗰下，你隻手麻咗一麻）唔好意思，靜電。	@outpost.json:.CUSTOMERS[20].lines[2];outpost.json:.CUSTOMERS[20].say.buy[0]
+159	去圍欄？好，我把手舉高，等雷劈下來。	[粵]去圍欄？好，我舉高隻手，等佢劈落嚟。	@outpost.json:.CUSTOMERS[20].say.vol[0]
+160	等這麼久，天上又開始聚烏雲……你們最好走遠一點。	[粵]等咁耐，天又開始聚黑雲……你哋最好行開啲。	@outpost.json:.CUSTOMERS[20].say.wait[0]
+161	哎喲！不是你，是那條蛇又咬我。	[粵]哎喲！唔係你，係條蛇又咬我。	@outpost.json:.CUSTOMERS[21].lines[0];outpost.json:.CUSTOMERS[21].say.q[0]
+162	我想貼張尋人啟事，找回那條近路。	[粵]我想貼張尋人啟事，搵返條近路。	@outpost.json:.CUSTOMERS[21].lines[1];outpost.json:.CUSTOMERS[21].say.q[1]
+163	收到了。那條蛇說謝謝——牠沒咬你，是給你面子。	[粵]收到。條蛇話多謝——佢冇咬你，係畀面你。	@outpost.json:.CUSTOMERS[21].lines[2];outpost.json:.CUSTOMERS[21].say.buy[0]
+164	我去圍欄，那條蛇去咬他們。我們是一隊的。	[粵]我去圍欄，條蛇去咬佢哋。我哋係一隊嘅。	@outpost.json:.CUSTOMERS[21].say.vol[0]
+165	排這麼久，那條蛇睡著了，終於沒咬我……別叫醒牠。	[粵]排咁耐，條蛇瞓著咗，終於冇咬我……唔好叫醒佢。	@outpost.json:.CUSTOMERS[21].say.wait[0]
+166	上次有個年輕人揹我去市集，一落地就把我賣了……現在我自己走。	[粵]上次有個後生揹我入墟，一落地就將我賣咗……依家我自己行。	@outpost.json:.CUSTOMERS[22].lines[0];outpost.json:.CUSTOMERS[22].say.q[0]
+167	你們攤位收羊嗎？我怕又變回一隻羊。	[粵]你哋檔口收唔收羊？我驚又變返隻羊。	@outpost.json:.CUSTOMERS[22].lines[1];outpost.json:.CUSTOMERS[22].say.q[1]
+168	謝謝。你沒多收我錢……你是好人。好人最危險。	[粵]多謝。你冇收多我錢……你係好人。好人最危險。	@outpost.json:.CUSTOMERS[22].lines[2];outpost.json:.CUSTOMERS[22].say.buy[0]
+169	這次輪到我揹人：圍欄外面那些，我一隻隻揹走。	[粵]今次輪到我揹人：圍欄外面嗰啲，我一隻隻揹走。	@outpost.json:.CUSTOMERS[22].say.vol[0]
+170	排太久，我怕有人以為我是排隊的羊。	[粵]排太耐，我驚有人以為我係排緊隊嘅羊。	@outpost.json:.CUSTOMERS[22].say.wait[0]
+171	（跳）（跳）（跳到櫃檯前停不下來）	[粵]（跳）（跳）（跳到櫃台前面停唔到）	@outpost.json:.CUSTOMERS[23].lines[0];outpost.json:.CUSTOMERS[23].say.q[0]
+172	（在隊尾原地跳，一下都沒停過，地上跳出兩個洞）	[粵]（喺隊尾原地跳，一下都冇停過，地下跳出兩個窿）	@outpost.json:.CUSTOMERS[23].lines[1];outpost.json:.CUSTOMERS[23].say.q[1]
+173	本隊收工，木板夠躺就好，不用漂亮。	[粵]本隊收工，塊板夠瞓就得，唔使靚。	@outpost.json:.CUSTOMERS[23].lines[2];outpost.json:.CUSTOMERS[23].say.buy[0]
+174	（抓著二手棺材板盾，朝圍欄直直跳過去——跳過頭了）	[粵]（揸住二手棺材板盾，向住圍欄直跳過去——跳過咗頭）	@outpost.json:.CUSTOMERS[23].say.vol[0]
+175	（等太久，他對著尋人啟事跳了三十下，好像在認人）	[粵]（等太耐，佢對住張尋人啟事跳咗三十下，好似喺度認人）	@outpost.json:.CUSTOMERS[23].say.wait[0]
+176	保安部巡查，屍隊每隻都要有張尋人啟事，沒有就不准過境。	[粵]保安部巡查，屍隊每隻都要有張尋人啟事，冇就唔准過境。	@outpost.json:.CUSTOMERS[24].lines[0];outpost.json:.CUSTOMERS[24].say.q[0]
+177	我的角不是拿來插隊的，是它自己長出來的。	[粵]我隻角唔係用嚟插隊，係佢自己長出嚟。	@outpost.json:.CUSTOMERS[24].lines[1];outpost.json:.CUSTOMERS[24].say.q[1]
+178	收妥。入境紀錄寫：屍隊一隊，數目不詳，跳得很整齊。	[粵]收妥。入境紀錄寫：屍隊一隊，數目不詳，跳得好齊。	@outpost.json:.CUSTOMERS[24].lines[2];outpost.json:.CUSTOMERS[24].say.buy[0]
+179	保安部不參加民間組織。不過圍欄那邊沒有入境證的，我照抓。	[粵]保安部唔參加民間組織。不過圍欄嗰邊冇入境證嘅，我照拉。	@outpost.json:.CUSTOMERS[24].say.vol[0]
+180	排隊要抽號碼，抽號碼要排隊。你這裡也是？好，我習慣了。	[粵]排隊要攞籌，攞籌要排隊。你呢度都係？好，我習慣。	@outpost.json:.CUSTOMERS[24].say.wait[0]
+181	一雙草鞋？我只有一隻腳，賣我半個趕路包行不行？	[粵]一對草鞋？我得一隻腳，你賣半個趕路包畀我得唔得？	@outpost.json:.CUSTOMERS[25].lines[0];outpost.json:.CUSTOMERS[25].say.q[0]
+182	前面還有多遠？……你也不知道？好，那我放心了。	[粵]前面仲有幾遠？……你都唔知？好，咁我放心喇。	@outpost.json:.CUSTOMERS[25].lines[1];outpost.json:.CUSTOMERS[25].say.q[1]
+183	兩隻都是左腳？剛好，我只有左腳。	[粵]兩隻都係左腳？啱晒，我淨係得左腳。	@outpost.json:.CUSTOMERS[25].lines[2];outpost.json:.CUSTOMERS[25].say.buy[0]
+184	只有一隻腳也能踢人！圍欄外面那些，排好隊讓我踢。	[粵]得一隻腳都踢得人！圍欄外面嗰啲，排好隊畀我踢。	@outpost.json:.CUSTOMERS[25].say.vol[0]
+185	排這麼久……千萬別有人放鞭炮啊，我會馬上跳到樹上。	[粵]排咁耐……千祈唔好有人燒爆竹呀，我會即刻跳上樹。	@outpost.json:.CUSTOMERS[25].say.wait[0]
+186	排隊好累，借你肩膀坐一下行不行？	[粵]排隊好攰，借你個膊頭坐吓得唔得？	@outpost.json:.CUSTOMERS[26].lines[0];outpost.json:.CUSTOMERS[26].say.q[0]
+187	凍青檸茶喝完我就睡，睡在哪再說。	[粵]凍青檸茶飲完我就瞓，瞓喺邊再算。	@outpost.json:.CUSTOMERS[26].lines[1];outpost.json:.CUSTOMERS[26].say.q[1]
+188	謝謝。今晚我不坐人了，坐著這杯凍青檸茶睡。	[粵]多謝。今晚我唔坐人喇，坐住呢杯凍青檸茶瞓。	@outpost.json:.CUSTOMERS[26].lines[2];outpost.json:.CUSTOMERS[26].say.buy[0]
+189	我坐在他們身上，他們就動不了。你們慢慢打。	[粵]我坐喺佢哋身上，佢哋就郁唔到。你哋慢慢打。	@outpost.json:.CUSTOMERS[26].say.vol[0]
+190	等這麼久，我已經坐在你肩膀上睡了一覺……你沒感覺？	[粵]等咁耐，我已經坐喺你膊頭瞓咗一覺……你冇感覺？	@outpost.json:.CUSTOMERS[26].say.wait[0]
+191	我排在隊尾喔，雖然我的腳指著出口。	[粵]我排緊隊尾㗎，雖然我對腳指住出口。	@outpost.json:.CUSTOMERS[27].lines[0];outpost.json:.CUSTOMERS[27].say.q[0]
+192	救生圈要兩個，我永遠走反方向，掉進水的機會比較大。	[粵]救生圈要兩個，我永遠行反方向，跌落水機會大啲。	@outpost.json:.CUSTOMERS[27].lines[1];outpost.json:.CUSTOMERS[27].say.q[1]
+193	收到了。我走出去……也就是走進來，你懂嗎？	[粵]收到。我行返出去……即係行返入嚟，你明唔明？	@outpost.json:.CUSTOMERS[27].lines[2];outpost.json:.CUSTOMERS[27].say.buy[0]
+194	跟著我的腳印追他們？你們會追到反方向，正好包抄。	[粵]跟住我啲腳印追佢哋？你哋會追去反方向，啱好包抄。	@outpost.json:.CUSTOMERS[27].say.vol[0]
+195	我越等越往後走，再等下去就排到隊頭了——對不起，我的腳是反的。	[粵]我越等越行後，再等落去就排咗去隊頭——對唔住，我對腳係反嘅。	@outpost.json:.CUSTOMERS[27].say.wait[0]
+196	我帶你回去？別怕，走到雞啼一定到。	[粵]我帶你返去？唔使驚，行到雞啼實到。	@outpost.json:.CUSTOMERS[28].lines[0];outpost.json:.CUSTOMERS[28].say.q[0]
+197	鹹魚包好一點，我的路很長，你懂的。	[粵]鹹魚包好啲，我條路好長，你知㗎。	@outpost.json:.CUSTOMERS[28].lines[1];outpost.json:.CUSTOMERS[28].say.q[1]
+198	謝謝。路我熟，你照我說的反方向走就對了。	[粵]多謝。條路我識，你照住我講嘅反方向行就啱。	@outpost.json:.CUSTOMERS[28].lines[2];outpost.json:.CUSTOMERS[28].say.buy[0]
+199	我帶他們走，走到天亮都回不來。	[粵]我帶佢哋行，行到天光都返唔到嚟。	@outpost.json:.CUSTOMERS[28].say.vol[0]
+200	等了這麼久……我開始懷疑是不是我把你們帶到另一條隊伍了。	[粵]等咗咁耐……我開始懷疑係咪我帶錯你哋去第二條隊。	@outpost.json:.CUSTOMERS[28].say.wait[0]
+201	等一下，凍青檸茶先拍照再喝。	[粵]等等，杯凍青檸茶影咗相先飲。	@outpost.json:.CUSTOMERS[29].lines[0];outpost.json:.CUSTOMERS[29].say.q[0]
+202	你們地上有香蕉皮嗎？……沒有？好，我退後一步拍全景。	[粵]你哋地下有冇蕉皮？……冇？好，我退後一步影全景。	@outpost.json:.CUSTOMERS[29].lines[1];outpost.json:.CUSTOMERS[29].say.q[1]
+203	先拍它！……好，這張不刪。	[粵]影埋佢先！……好，呢張唔刪。	@outpost.json:.CUSTOMERS[29].lines[2];outpost.json:.CUSTOMERS[29].say.buy[0]
+204	我去前線直播！記得別站在我後面，我會往後退。	[粵]我去前線直播！記住唔好企喺我後面，我會退後。	@outpost.json:.CUSTOMERS[29].say.vol[0]
+205	等了這麼久，我拍了三百張排隊照，每張後面都多了一個人。	[粵]等咗咁耐，我影咗三百張排隊相，張張後面都多咗一個人。	@outpost.json:.CUSTOMERS[29].say.wait[0]
+206	先買件紙衣，短褲都已經輸掉了。	[粵]買件紙衫先，條短褲已經輸埋落去。	@outpost.json:.CUSTOMERS[2].lines[0];outpost.json:.CUSTOMERS[2].say.q[0]
+207	老闆，那張床能不能擲硬幣定價錢？	[粵]老闆，張床可唔可以擲公字定價錢？	@outpost.json:.CUSTOMERS[2].lines[1];outpost.json:.CUSTOMERS[2].say.q[1]
+208	上次我連自己的命都押上了，開出來的結果……就是你現在看到的。	[粵]上次我連自己條命都押埋，開出嚟嘅結果……就係你而家見到嘅。	@outpost.json:.CUSTOMERS[2].lines[2];outpost.json:.CUSTOMERS[2].say.q[2]
+209	買到了！這件紙衣一定旺我，今晚翻本。	[粵]買中！呢件紙衫實旺我，今晚翻本。	@outpost.json:.CUSTOMERS[2].lines[3];outpost.json:.CUSTOMERS[2].say.buy[0]
+210	打孤魂？賠率多少？……不管了，押大！	[粵]打孤魂？賠率幾多？……唔理喇，買大！	@outpost.json:.CUSTOMERS[2].say.vol[0]
+211	還沒輪到我？我賭下一個也不是我。	[粵]仲未到我？我賭下一個都唔係我。	@outpost.json:.CUSTOMERS[2].say.wait[0]
+212	不用開門，我從門縫進來換錢。	[粵]唔使開門，我喺門罅入嚟換錢。	@outpost.json:.CUSTOMERS[30].lines[0];outpost.json:.CUSTOMERS[30].say.q[0]
+213	蕉葉糯米卷扁扁的，跟我差不多厚，我吃剛剛好。	[粵]蕉葉糯米卷扁扁哋，同我差唔多厚，我食啱啱好。	@outpost.json:.CUSTOMERS[30].lines[1];outpost.json:.CUSTOMERS[30].say.q[1]
+214	包好一點，把我一起捲進去也行，我很薄。	[粵]包好啲，連我一齊捲埋都得，我好薄。	@outpost.json:.CUSTOMERS[30].lines[2];outpost.json:.CUSTOMERS[30].say.buy[0]
+215	我從圍欄的縫鑽出去，他們以為我是一片落葉。	[粵]我由圍欄條罅鑽出去，佢哋以為我係塊落葉。	@outpost.json:.CUSTOMERS[30].say.vol[0]
+216	排太久，一陣風把我整片掀起來，差點飛到碼頭去。	[粵]排得耐，陣風吹到我成塊揭起，差啲飛咗去碼頭。	@outpost.json:.CUSTOMERS[30].say.wait[0]
+217	我是紙做的，下水很危險，所以要個救生圈……也是紙做的？	[粵]我紙造㗎，落水好危險，所以要個救生圈……都係紙造㗎？	@outpost.json:.CUSTOMERS[31].lines[0];outpost.json:.CUSTOMERS[31].say.q[0]
+218	麻煩換錢，我的冥幣濕了，晾乾還能用嗎？	[粵]換錢唔該，我啲冥幣濕咗，晾乾仲用唔用得？	@outpost.json:.CUSTOMERS[31].lines[1];outpost.json:.CUSTOMERS[31].say.q[1]
+219	謝謝。有了它，下雨我的臉也不會溶掉了。	[粵]多謝。有咗佢，落雨我塊面都唔會溶喇。	@outpost.json:.CUSTOMERS[31].lines[2];outpost.json:.CUSTOMERS[31].say.buy[0]
+220	紙紮人守圍欄，最怕火和水……這裡兩樣都有。我照樣去。	[粵]紙紮人守圍欄，最驚火同水……呢度兩樣都有。我照去。	@outpost.json:.CUSTOMERS[31].say.vol[0]
+221	等這麼久，河口的濕氣讓我的腰都軟了。	[粵]等咁耐，河口啲濕氣令到我條腰都軟晒。	@outpost.json:.CUSTOMERS[31].say.wait[0]
+222	押送。船票，兩張。	[粵]押送。船飛，兩張。	@outpost.json:.CUSTOMERS[32].lines[0];outpost.json:.CUSTOMERS[32].say.q[0]
+223	又一個。不用找。	[粵]又一個。唔使找。	@outpost.json:.CUSTOMERS[32].lines[1];outpost.json:.CUSTOMERS[32].say.q[1]
+224	天下太平。收下。	[粵]天下太平。收。	@outpost.json:.CUSTOMERS[32].lines[2];outpost.json:.CUSTOMERS[32].say.buy[0]
+225	我不加入。我只負責押他們走。	[粵]我唔加入。我只係押佢哋走。	@outpost.json:.CUSTOMERS[32].say.vol[0]
+226	我不趕。他們趕。	[粵]我唔趕。佢哋趕。	@outpost.json:.CUSTOMERS[32].say.wait[0]
+227	外賣要新鮮的，拜託……我知道我沒資格說這句。	[粵]外賣要新鮮嗰啲，唔該……我知我無資格講呢句。	@outpost.json:.CUSTOMERS[33].lines[0];outpost.json:.CUSTOMERS[33].say.q[0]
+228	買完馬上走，廁所在哪你快點告訴我。	[粵]買完即刻走，廁所喺邊你快啲話我知。	@outpost.json:.CUSTOMERS[33].lines[1];outpost.json:.CUSTOMERS[33].say.q[1]
+229	謝謝……是新鮮的吧？（聞了三次才肯收下）	[粵]多謝……新鮮㗎嘛？（聞咗三次先肯收）	@outpost.json:.CUSTOMERS[33].lines[2];outpost.json:.CUSTOMERS[33].say.buy[0]
+230	我去圍欄。他們一靠近，聞到那股味道就會自己走。	[粵]我去圍欄。佢哋一埋身，聞到陣味就會自己走。	@outpost.json:.CUSTOMERS[33].say.vol[0]
+231	等這麼久，我的肚子已經開始倒數了。	[粵]等咁耐，我個肚已經開始倒數。	@outpost.json:.CUSTOMERS[33].say.wait[0]
+232	哈哈哈……午夜場是單口喜劇嗎？不是？哈哈哈，那更好笑。	[粵]哈哈哈……午夜場係咪棟篤笑？唔係？哈哈哈，咁更好笑。	@outpost.json:.CUSTOMERS[34].lines[0];outpost.json:.CUSTOMERS[34].say.q[0]
+233	那隻錶停在三點？哈……不好意思，我停不下來。	[粵]隻錶停咗喺三點？哈……唔好意思，我停唔到。	@outpost.json:.CUSTOMERS[34].lines[1];outpost.json:.CUSTOMERS[34].say.q[1]
+234	哈哈……收到了，謝謝……哈哈哈，為什麼我在哭？	[粵]哈哈……收到喇，多謝……哈哈哈，點解我會喊嘅？	@outpost.json:.CUSTOMERS[34].lines[2];outpost.json:.CUSTOMERS[34].say.buy[0]
+235	我一笑，他們也跟著笑，笑到沒力氣打。	[粵]我一笑，佢哋都跟住笑，笑到冇力打。	@outpost.json:.CUSTOMERS[34].say.vol[0]
+236	等這麼久……哈哈……其實一點都不好笑，但我停不下來。	[粵]等咁耐……哈哈……其實一啲都唔好笑，但我停唔到。	@outpost.json:.CUSTOMERS[34].say.wait[0]
+237	哇！！……咦，原來是你的櫃檯。	[粵]哇！！……咦，原來係你個櫃台。	@outpost.json:.CUSTOMERS[35].lines[0];outpost.json:.CUSTOMERS[35].say.q[0]
+238	電影票要靠門口那排，嚇到也跑得快一點。	[粵]戲飛要近門口嗰行，嚇親都走得快啲。	@outpost.json:.CUSTOMERS[35].lines[1];outpost.json:.CUSTOMERS[35].say.q[1]
+239	（拿到貨那一下自己嚇了一跳）哇！……是我的東西，是我的東西。	[粵]（攞到貨嗰下自己嚇親）哇！……係我啲嘢，係我啲嘢。	@outpost.json:.CUSTOMERS[35].lines[2];outpost.json:.CUSTOMERS[35].say.buy[0]
+240	去、去圍欄？好……我負責尖叫，他們負責害怕。	[粵]去、去圍欄？好……我負責尖叫，佢哋負責驚。	@outpost.json:.CUSTOMERS[35].say.vol[0]
+241	排這麼久，我已經被自己的影子嚇了四次。	[粵]排咁耐，我已經畀自己個影嚇咗四次。	@outpost.json:.CUSTOMERS[35].say.wait[0]
+242	那輛跑車隔三間，後座租給兩個學生，月底收租。	[粵]架跑車劏三格，後座租畀兩個學生，月尾收數。	@outpost.json:.CUSTOMERS[36].lines[0];outpost.json:.CUSTOMERS[36].say.q[0]
+243	那隻錶停了？好，交租日永遠都是今天。	[粵]隻錶停咗？好，交租日永遠都係今日。	@outpost.json:.CUSTOMERS[36].lines[1];outpost.json:.CUSTOMERS[36].say.q[1]
+244	收據寫「雜費」。下個月起，雜費漲價。	[粵]收據寫「雜費」。下個月起，雜費加價。	@outpost.json:.CUSTOMERS[36].lines[2];outpost.json:.CUSTOMERS[36].say.buy[0]
+245	圍欄外面那塊地，我隔成十格，一格放一個義勇軍。	[粵]圍欄外面嗰塊地，我劏開十格，一格擺一個義勇軍。	@outpost.json:.CUSTOMERS[36].say.vol[0]
+246	等這麼久？好，以後排隊的位置也要收租。我說第二次！	[粵]等咁耐？好，以後排隊位都要收租。我講第二次！	@outpost.json:.CUSTOMERS[36].say.wait[0]
+247	那支 iFon 有 Wi-Fi 嗎？沒 Wi-Fi 我不要。	[粵]部 iFon 有冇 Wi-Fi？冇 Wi-Fi 我唔要。	@outpost.json:.CUSTOMERS[37].lines[0];outpost.json:.CUSTOMERS[37].say.q[0]
+248	排隊好無聊，能不能組隊排？	[粵]排隊好悶，有冇得組隊排？	@outpost.json:.CUSTOMERS[37].lines[1];outpost.json:.CUSTOMERS[37].say.q[1]
+249	GG，成功入手！先存檔。	[粵]GG，成功入手！存檔先。	@outpost.json:.CUSTOMERS[37].lines[2];outpost.json:.CUSTOMERS[37].say.buy[0]
+250	組隊！我扛著，你們輸出。這次一定要看到最後一關。	[粵]組隊！我頂住，你哋輸出。今次一定見到最後一關。	@outpost.json:.CUSTOMERS[37].say.vol[0]
+251	卡了……整條隊伍卡住了！	[粵]Lag 咗……成條隊 lag 咗！	@outpost.json:.CUSTOMERS[37].say.wait[0]
+252	我要一輛跑車，跟我一樣是紙做的，聊得來。	[粵]我要架跑車，同我一樣係紙，傾到偈。	@outpost.json:.CUSTOMERS[38].lines[0];outpost.json:.CUSTOMERS[38].say.q[0]
+253	我媽……不是，我主人燒我下來時沒有手機，今晚補上。	[粵]我媽……唔係，我主人燒我落嚟嗰陣冇手機，今晚補返。	@outpost.json:.CUSTOMERS[38].lines[1];outpost.json:.CUSTOMERS[38].say.q[1]
+254	那輛車跟我一樣輕，我們走得很快。	[粵]架車同我一樣輕，我哋行得好快。	@outpost.json:.CUSTOMERS[38].lines[2];outpost.json:.CUSTOMERS[38].say.buy[0]
+255	開紙紮跑車衝下去！……開慢一點，有人教過我。	[粵]揸紙紮跑車衝落去！……揸慢啲，有人教過我。	@outpost.json:.CUSTOMERS[38].say.vol[0]
+256	等太久，一陣風吹過，我和那輛車都飛了半條街。	[粵]等太耐，一陣風吹過，我同架車都飛咗半條街。	@outpost.json:.CUSTOMERS[38].say.wait[0]
+257	手機不用好，會回訊息就行。不要只回「哦」。	[粵]部手機唔使好，識覆字就得。唔好淨係覆「哦」。	@outpost.json:.CUSTOMERS[39].lines[0];outpost.json:.CUSTOMERS[39].say.q[0]
+258	電影票兩張……一張吧。習慣了。	[粵]戲飛兩張……一張啦。習慣咗。	@outpost.json:.CUSTOMERS[39].lines[1];outpost.json:.CUSTOMERS[39].say.q[1]
+259	電梯每層都停，因為我想有人進來。	[粵]升降機每層都停，因為我想有人入嚟。	@outpost.json:.CUSTOMERS[39].lines[2];outpost.json:.CUSTOMERS[39].say.q[2]
+260	你說了「非常感謝」？……你是今晚第一個說超過一個字的。	[粵]你講咗「多謝晒」？……你係今晚第一個講多過一個字嘅。	@outpost.json:.CUSTOMERS[39].lines[3];outpost.json:.CUSTOMERS[39].say.buy[0]
+261	我不打架。不過他們走進電梯，我會每層都停。	[粵]我唔打交。不過佢哋行入升降機，我會每層都停。	@outpost.json:.CUSTOMERS[39].say.vol[0]
+262	等這麼久，我已經打了七段字，全部刪掉了。	[粵]等咁耐，我已經打咗七段字，全部刪晒。	@outpost.json:.CUSTOMERS[39].say.wait[0]
+263	不好意思！我踩到你的影子……你是不是沒有影子？	[粵]唔好意思！我踩親你條影……你係咪冇影㗎？	@outpost.json:.CUSTOMERS[3].lines[0][0];outpost.json:.CUSTOMERS[3].say.q[0][0]
+264	對不起！我踩到你的影子……咦，你是不是沒有影子？	@outpost.json:.CUSTOMERS[3].lines[0][1];outpost.json:.CUSTOMERS[3].say.q[0][1]
+265	這次我一定拿得穩，上次摔了三碗不算。	[粵]今次我一定拎得穩，上次跌咗三碗唔計。	@outpost.json:.CUSTOMERS[3].lines[1];outpost.json:.CUSTOMERS[3].say.q[1]
+266	拿到了！……別看，是它自己掉到地上的。	[粵]拎到喇！……唔好望，佢自己跌落地㗎。	@outpost.json:.CUSTOMERS[3].lines[2];outpost.json:.CUSTOMERS[3].say.buy[0]
+267	我去守圍欄！放心，我摔倒也會往孤魂那邊摔。	[粵]我去守圍欄！放心，我跌都會跌向孤魂嗰邊。	@outpost.json:.CUSTOMERS[3].say.vol[0]
+268	我站好等著……哎，我站到隔壁攤去了。	[粵]我企定定等……哎，我企咗去隔籬檔。	@outpost.json:.CUSTOMERS[3].say.wait[0]
+269	爆米花要醋溜？那我看電影哭的時候，可以說是酸到哭。	[粵]爆谷要醋溜？咁我睇戲喊嗰陣，可以話係酸到喊。	@outpost.json:.CUSTOMERS[40].lines[0];outpost.json:.CUSTOMERS[40].say.q[0]
+270	一張午夜場、一桶爆米花——我上次也是這麼說，之後就沒再走出來。	[粵]一張午夜場、一桶爆谷——我上次都係咁講，之後就冇再行出嚟。	@outpost.json:.CUSTOMERS[40].lines[1];outpost.json:.CUSTOMERS[40].say.q[1]
+271	跟進事項：爆米花已收，安全帽已戴。謝謝。	[粵]跟進事項：爆谷已收，頭盔已戴。多謝。	@outpost.json:.CUSTOMERS[40].lines[2];outpost.json:.CUSTOMERS[40].say.buy[0]
+272	我去圍欄開路！叭叭！借過！	[粵]我去圍欄開路！叭叭！借借！	@outpost.json:.CUSTOMERS[40].say.vol[0]
+273	我提出一點跟進：我已經等了三個綠燈。	[粵]我作出一點跟進：我已經等咗三個綠燈。	@outpost.json:.CUSTOMERS[40].say.wait[0]
+274	我的樣子是不是很普通？……不用回答，穿套西裝就沒人注意。	[粵]我個樣係咪好普通？……唔使答，著套西裝就冇人留意。	@outpost.json:.CUSTOMERS[41].lines[0];outpost.json:.CUSTOMERS[41].say.q[0]
+275	表格「相片」那一格，我能不能留空？	[粵]表格『相片』嗰格，我可唔可以留空？	@outpost.json:.CUSTOMERS[41].lines[1];outpost.json:.CUSTOMERS[41].say.q[1]
+276	謝謝。穿上之後，終於像個人了——也就是，像其他人。	[粵]多謝。著上身，終於似個人——即係，似其他人。	@outpost.json:.CUSTOMERS[41].lines[2];outpost.json:.CUSTOMERS[41].say.buy[0]
+277	他們看著我這張什麼都沒有的臉，會看見自己。我去嚇他們。	[粵]佢哋望住我塊冇嘢嘅面，會見到自己。我去嚇佢哋。	@outpost.json:.CUSTOMERS[41].say.vol[0]
+278	等這麼久，我的臉開始長出一個表情……是無聊。	[粵]等咁耐，我塊面開始生出一個表情……係悶。	@outpost.json:.CUSTOMERS[41].say.wait[0]
+279	不好意思，我的脖子先排到了，身體還在電梯口。	[粵]唔好意思，我條頸先排到，個身仲喺電梯口。	@outpost.json:.CUSTOMERS[42].lines[0];outpost.json:.CUSTOMERS[42].say.q[0]
+280	我伸過去看看隔壁格子在做什麼，馬上回來。	[粵]我伸過去睇吓隔離格做緊乜，就返嚟。	@outpost.json:.CUSTOMERS[42].lines[1];outpost.json:.CUSTOMERS[42].say.q[1]
+281	收到了。我的脖子會帶它回去，身體晚點才到。	[粵]收到。我條頸會帶佢返去，個身遲啲先到。	@outpost.json:.CUSTOMERS[42].lines[2];outpost.json:.CUSTOMERS[42].say.buy[0]
+282	我的脖子繞圍欄一圈，誰靠近就纏住誰。	[粵]我條頸繞圍欄一圈，邊個埋嚟就纏住邊個。	@outpost.json:.CUSTOMERS[42].say.vol[0]
+283	排這麼久，我的脖子已經伸到頂樓去看人家開會了。	[粵]排咁耐，我條頸已經伸咗上頂樓睇人哋開會。	@outpost.json:.CUSTOMERS[42].say.wait[0]
+284	你……叫得出我的名字嗎？……叫不出也沒關係，湯一碗，謝謝。	[粵]你……叫得出我個名？……叫唔到都唔緊要，碗湯唔該。	@outpost.json:.CUSTOMERS[43].lines[0];outpost.json:.CUSTOMERS[43].say.q[0]
+285	我越來越淡，表格記得用深色筆寫。	[粵]我越嚟越淡，張表記得用深色筆。	@outpost.json:.CUSTOMERS[43].lines[1];outpost.json:.CUSTOMERS[43].say.q[1]
+286	謝謝……我捧著這碗湯，湯好像比我還實在。	[粵]多謝……我揸住碗湯，碗湯好似實過我。	@outpost.json:.CUSTOMERS[43].lines[2];outpost.json:.CUSTOMERS[43].say.buy[0]
+287	鬼也怕聻。我站在圍欄邊，他們就不敢靠近。	[粵]鬼都驚聻。我企喺圍欄，佢哋就唔敢埋嚟。	@outpost.json:.CUSTOMERS[43].say.vol[0]
+288	等這麼久，我淡到客人直接穿過我排隊。	[粵]等咁耐，我淡到啲客直接穿過我排隊。	@outpost.json:.CUSTOMERS[43].say.wait[0]
+289	這個加班頭燈要插電嗎？插座在哪？	[粵]個加班頭燈插唔插電㗎？插蘇喺邊？	@outpost.json:.CUSTOMERS[44].lines[0];outpost.json:.CUSTOMERS[44].say.q[0]
+290	那張躺椅有沒有鐵框？有就別讓我坐。	[粵]張躺椅有冇鐵框？有就唔好俾我坐。	@outpost.json:.CUSTOMERS[44].lines[1];outpost.json:.CUSTOMERS[44].say.q[1]
+291	收到了！（頭髮又豎高了一點）	[粵]收到！（啲頭髮又企高咗少少）	@outpost.json:.CUSTOMERS[44].lines[2];outpost.json:.CUSTOMERS[44].say.buy[0]
+292	我去圍欄當電網。有什麼事，千萬別碰我。	[粵]我去圍欄做電網。有咩事，千祈唔好掂我。	@outpost.json:.CUSTOMERS[44].say.vol[0]
+293	等這麼久，我已經幫整條街的燈充滿電了。	[粵]等咁耐，我已經幫成條街啲燈叉滿電。	@outpost.json:.CUSTOMERS[44].say.wait[0]
+294	孟婆湯去冰，謝謝，我自己就是冰。	[粵]孟婆湯走冰，唔該，我自己已經係冰。	@outpost.json:.CUSTOMERS[45].lines[0];outpost.json:.CUSTOMERS[45].say.q[0]
+295	褲子長一點，上次穿短褲去看雪，你知道結果。	[粵]條褲長啲，上次著短褲去睇雪，你知結果。	@outpost.json:.CUSTOMERS[45].lines[1];outpost.json:.CUSTOMERS[45].say.q[1]
+296	哈啾……謝謝，褲子夠長，今年冬天不用怕了。	[粵]哈啾……多謝，條褲夠長，今年冬天唔使驚。	@outpost.json:.CUSTOMERS[45].lines[2];outpost.json:.CUSTOMERS[45].say.buy[0]
+297	我呵一口氣，他們整排凍住。	[粵]我呵一啖氣，佢哋成排凍住。	@outpost.json:.CUSTOMERS[45].say.vol[0]
+298	等這麼久，我在你的櫃檯上結了一層霜。	[粵]等咁耐，我喺你個櫃台結咗層霜。	@outpost.json:.CUSTOMERS[45].say.wait[0]
+299	今晚第一天上班，西裝要最便宜那套。	[粵]今晚第一日返工，套西裝要最便宜嗰套。	@outpost.json:.CUSTOMERS[46].lines[0];outpost.json:.CUSTOMERS[46].say.q[0]
+300	湯喝完會不會忘了自己為什麼要上班？那我要大碗。	[粵]湯飲完會唔會唔記得自己點解要返工？咁我要大碗。	@outpost.json:.CUSTOMERS[46].lines[1];outpost.json:.CUSTOMERS[46].say.q[1]
+301	謝謝。穿著這套西裝，進了大堂沒人會發現我是新來的。	[粵]多謝。著住套西裝，入到大堂冇人會發覺我係新嚟。	@outpost.json:.CUSTOMERS[46].lines[2];outpost.json:.CUSTOMERS[46].say.buy[0]
+302	上班第一天就去守圍欄？……好，至少不用開會。	[粵]返工第一日就去守圍欄？……好，最少唔使開會。	@outpost.json:.CUSTOMERS[46].say.vol[0]
+303	排到報到時間都過了……那我是不是第一天就遲到？	[粵]排到入職時間都過咗……咁我係咪第一日就遲到？	@outpost.json:.CUSTOMERS[46].say.wait[0]
+304	集團保安，頂樓那張躺椅是主席的位子，搬上去前要填表。	[粵]集團保安，頂樓張躺椅係主席位，搬上去之前要填表。	@outpost.json:.CUSTOMERS[47].lines[0];outpost.json:.CUSTOMERS[47].say.q[0]
+305	主席開會中，開了一千年，椅子也該換了。	[粵]主席開會中，開咗一千年，張椅都要換喇。	@outpost.json:.CUSTOMERS[47].lines[1];outpost.json:.CUSTOMERS[47].say.q[1]
+306	收妥。請簽名、蓋章、填日期，一式三份。	[粵]收妥。請簽名、蓋印、填日期，一式三份。	@outpost.json:.CUSTOMERS[47].lines[2];outpost.json:.CUSTOMERS[47].say.buy[0]
+307	保安不參加義勇軍。不過今晚，我看不見你們。	[粵]保安唔參加義勇軍。不過今晚，我睇唔到你哋。	@outpost.json:.CUSTOMERS[47].say.vol[0]
+308	排隊時間已經記錄，會計入你攤位的年度考核。	[粵]排隊時間已經記錄，會計入你檔口嘅年度考核。	@outpost.json:.CUSTOMERS[47].say.wait[0]
+309	這張卡能不能分期打？我這個月只打得起半張。	[粵]張卡可唔可以分期打？我今個月淨係打得起半張。	@outpost.json:.CUSTOMERS[48].lines[0];outpost.json:.CUSTOMERS[48].say.q[0]
+310	打完卡說我遲到五分鐘？我死了三十年，都沒準時過。	[粵]打完卡話我遲到五分鐘？我死咗三十年，都未試過準時。	@outpost.json:.CUSTOMERS[48].lines[1];outpost.json:.CUSTOMERS[48].say.q[1]
+311	謝謝……能不能先收著？我領了冥幣馬上還——應該。	[粵]多謝……可唔可以收住先？我出咗冥幣即刻還——應該。	@outpost.json:.CUSTOMERS[48].lines[2];outpost.json:.CUSTOMERS[48].say.buy[0]
+312	我沒什麼可以輸，所以我最不怕。	[粵]我冇嘢可以輸，所以我最唔驚。	@outpost.json:.CUSTOMERS[48].say.vol[0]
+313	等這麼久，我口袋裡那兩枚銅錢都等到生鏽了。	[粵]等咁耐，我袋入面嗰兩個銅錢都等到生鏽。	@outpost.json:.CUSTOMERS[48].say.wait[0]
+314	惡鬼天天收我保護費，今天我要買件傢伙自己保護自己。	[粵]惡鬼成日收我保護費，今日我要買返件嘢自己保護自己。	@outpost.json:.CUSTOMERS[49].lines[0];outpost.json:.CUSTOMERS[49].say.q[0]
+315	買完不走了，我直接去報名。	[粵]買完唔走喇，我直接去報名。	@outpost.json:.CUSTOMERS[49].lines[1]
+316	收貨！我去兵營報名，下次見我就是遊魂兵。	[粵]收貨！我去兵營報名，下次見我就係遊魂兵。	@outpost.json:.CUSTOMERS[49].say.buy[0]
+317	死了三百年都被欺負，今晚不忍了。	[粵]死咗三百年都被人蝦，今晚唔忍喇。	@outpost.json:.CUSTOMERS[49].say.q[1]
+318	我不看場，我出去打。	[粵]我唔睇場，我出去打。	@outpost.json:.CUSTOMERS[49].say.vol[0]
+319	等這麼久？惡鬼都沒這樣欺負過我。	[粵]等咁耐？惡鬼都未試過咁蝦我。	@outpost.json:.CUSTOMERS[49].say.wait[0]
+320	咳咳……蒸籠的氣真不錯，跟我抽的那口差不多。	[粵]咳咳……蒸籠啲氣好正，同我食緊嗰口差唔多。	@outpost.json:.CUSTOMERS[4].lines[0];outpost.json:.CUSTOMERS[4].say.q[0]
+321	排完這條隊我就戒，真的，最後一條。	[粵]排完呢條隊我就戒，真㗎，最後一條。	@outpost.json:.CUSTOMERS[4].lines[1];outpost.json:.CUSTOMERS[4].say.q[1]
+322	謝謝。你的蒸氣我吸了一口，不收錢吧？	[粵]多謝。你啲蒸氣我索咗一啖，唔收錢啩？	@outpost.json:.CUSTOMERS[4].lines[2];outpost.json:.CUSTOMERS[4].say.buy[0]
+323	去圍欄？好，我吐兩口煙，他們就看不見路。	[粵]去圍欄？好，我噴兩啖煙，佢哋見唔到路。	@outpost.json:.CUSTOMERS[4].say.vol[0]
+324	咳……等到我的肺都咳出來了……不用撿，我自己收回去。	[粵]咳……等到我個肺都咳咗出嚟……唔使執，我自己袋返。	@outpost.json:.CUSTOMERS[4].say.wait[0]
+325	嗝～豆花能不能摻一點米酒？	[粵]嗝～豆腐花可唔可以溝少少米酒？	@outpost.json:.CUSTOMERS[5].lines[0];outpost.json:.CUSTOMERS[5].say.q[0]
+326	我沒醉，我只是站得比較有個性。	[粵]我冇醉，我只係企得比較有個性。	@outpost.json:.CUSTOMERS[5].lines[1];outpost.json:.CUSTOMERS[5].say.q[1]
+327	喝……不對，吃！今晚第一樣不是酒的東西。	[粵]飲……唔係，食！今晚第一樣唔係酒嘅嘢。	@outpost.json:.CUSTOMERS[5].lines[2];outpost.json:.CUSTOMERS[5].say.buy[0]
+328	我打架很厲害的：我看到兩隻，隨便打一隻都會中。	[粵]我打交好勁㗎：我睇到有兩隻，隨便打一隻都中。	@outpost.json:.CUSTOMERS[5].say.vol[0]
+329	隊伍好像會動……還是我在動？	[粵]條隊好似識郁……定係我識郁？	@outpost.json:.CUSTOMERS[5].say.wait[0]
+330	壽包有沒有吃到飽？我可以吃回本的。	[粵]壽包有冇任食？我可以食夠本嘅。	@outpost.json:.CUSTOMERS[6].lines[0];outpost.json:.CUSTOMERS[6].say.q[0]
+331	我死的時候也在排隊拿甜點，好熟悉的感覺。	[粵]我死嗰陣都係排緊隊攞甜品，好熟悉嘅感覺。	@outpost.json:.CUSTOMERS[6].lines[1];outpost.json:.CUSTOMERS[6].say.q[1]
+332	再來一個……別管我肚子發出什麼聲音。	[粵]再嚟一個……唔好理我個肚發出咩聲。	@outpost.json:.CUSTOMERS[6].lines[2];outpost.json:.CUSTOMERS[6].say.buy[0]
+333	守圍欄有宵夜嗎？有的話我站最前面。	[粵]守圍欄有冇宵夜？有嘅話我企最前。	@outpost.json:.CUSTOMERS[6].say.vol[0]
+334	等太久，我的肚子已經把前面那位客人也消化了。	[粵]等得耐，我個肚已經消化埋前面嗰位客。	@outpost.json:.CUSTOMERS[6].say.wait[0]
+335	嗯……（指著糯米糍，又指著自己喉嚨，猛搖頭，又指回糯米糍）	[粵]唔……（指住糯米糍，再指住自己喉嚨，猛咁搖頭，再指住糯米糍）	@outpost.json:.CUSTOMERS[7].lines[0];outpost.json:.CUSTOMERS[7].say.q[0]
+336	小顆一點，麻煩了。真的要小顆一點。	[粵]細粒啲，唔該。真係細粒啲。	@outpost.json:.CUSTOMERS[7].lines[1][0];outpost.json:.CUSTOMERS[7].say.q[1][0]
+337	小顆一點，拜託。真的要小顆一點。	@outpost.json:.CUSTOMERS[7].lines[1][1];outpost.json:.CUSTOMERS[7].say.q[1][1]
+338	冬至那晚，全家人催我吃快一點……今晚，我想慢慢來。	[粵]冬至嗰晚，成家人催我食快啲……今晚，我想慢慢嚟。	@outpost.json:.CUSTOMERS[7].lines[2];outpost.json:.CUSTOMERS[7].say.q[2]
+339	（小口小口地咬，嚼了二十下才吞，對你豎起大拇指）	[粵]（細細啖咬，咬咗廿下先吞，向你豎起手指公）	@outpost.json:.CUSTOMERS[7].lines[3];outpost.json:.CUSTOMERS[7].say.buy[0]
+340	（拍拍胸口，指著圍欄外面：他去。反正已經沒什麼能再噎住他了）	[粵]（拍拍心口，指住圍欄外面：佢去。反正已經冇嘢可以再噎住佢）	@outpost.json:.CUSTOMERS[7].say.vol[0]
+341	（排太久，他偷偷練習吞口水，練到眼睛都紅了）	[粵]（排太耐，佢偷偷練習吞口水，練到對眼都紅埋）	@outpost.json:.CUSTOMERS[7].say.wait[0]
+342	包！包！我脖子很細，但我肚子很大！	[粵]包！包！我條頸好幼，但我個肚好大！	@outpost.json:.CUSTOMERS[8].lines[0];outpost.json:.CUSTOMERS[8].say.q[0]
+343	一個就夠……開玩笑的，十個。	[粵]一個就夠……講笑，十個。	@outpost.json:.CUSTOMERS[8].lines[1];outpost.json:.CUSTOMERS[8].say.q[1]
+344	包……（整個塞進細脖子裡，脖子立刻變成了包子的形狀）	[粵]包……（成個塞落條幼頸度，條頸即刻變咗個包形）	@outpost.json:.CUSTOMERS[8].lines[2];outpost.json:.CUSTOMERS[8].say.buy[0]
+345	幫你守圍欄，條件是：打完分我一個包。	[粵]幫你守圍欄，條件係：打完分我一個包。	@outpost.json:.CUSTOMERS[8].say.vol[0]
+346	沒包子？……那我盯著蒸籠，盯到它不好意思為止。	[粵]冇包？……咁我望住個蒸籠，望到佢怕醜為止。	@outpost.json:.CUSTOMERS[8].say.wait[0]
+347	出差勾魂，本月第三千零二個。床記得開收據，公帳報銷。	[粵]出差勾魂，本月第三千零二個。張床記得開單，公數報銷。	@outpost.json:.CUSTOMERS[9].lines[0];outpost.json:.CUSTOMERS[9].say.q[0]
+348	一見生財：看見我，你今晚生意就好。這是規定。	[粵]一見生財：見到我，你今晚生意就好。規定嚟㗎。	@outpost.json:.CUSTOMERS[9].lines[1];outpost.json:.CUSTOMERS[9].say.q[1]
+349	收據抬頭寫「地府集團」，事由寫「出差睡覺」。	[粵]收據抬頭寫『地府集團』，事由寫『出差瞓覺』。	@outpost.json:.CUSTOMERS[9].lines[2];outpost.json:.CUSTOMERS[9].say.buy[0]
+350	公務員不當義勇軍。不過圍欄外那些名字，我順手記下。	[粵]公務員唔做義勇軍。不過圍欄外面嗰啲名，我順手記低。	@outpost.json:.CUSTOMERS[9].say.vol[0]
+351	排隊也算工時。我晚了去勾魂，是你的責任。	[粵]排隊都計工時㗎。我遲咗去勾魂，係你嘅責任。	@outpost.json:.CUSTOMERS[9].say.wait[0]
+352	你們開店也不叫上我？	[粵]你哋開檔都唔叫埋我？	@outpost.json:.FOE_LINES[0]
+353	喂，這圍欄是紙紮的嗎？我吹一吹……	[粵]喂，條圍欄係紙紮㗎？我吹一吹……	@outpost.json:.FOE_LINES[10]
+354	打得好痛……不過好久沒人碰過我了。	[粵]打得好痛……不過好耐冇人掂過我喇。	@outpost.json:.FOE_LINES[11]
+355	今晚不行，明晚再來，我很閒。	[粵]今晚唔得，聽晚再嚟，我好得閒。	@outpost.json:.FOE_LINES[12]
+356	你們收不收員工？我搶東西手腳很快的。	[粵]你哋收唔收夥計？我搶嘢好快手㗎。	@outpost.json:.FOE_LINES[13]
+357	我聞到壽包味，順著味道就來了。	[粵]我聞到壽包味，跟住味道就嚟到。	@outpost.json:.FOE_LINES[14]
+358	圍欄後面的客人個個有人燒東西，只有我沒有。	[粵]圍欄後面啲客個個有人燒嘢，淨係我冇。	@outpost.json:.FOE_LINES[15]
+359	一個包，就一個，很久沒人記得我了……	[粵]一個包，就一個，冇人記得我好耐喇……	@outpost.json:.FOE_LINES[1]
+360	圍欄這麼矮，跳一下就過來了。	[粵]圍欄咁矮，跳一跳就過到嚟。	@outpost.json:.FOE_LINES[2]
+361	我不是搶，我是……提前拿。	[粵]我唔係搶，我係……提早攞。	@outpost.json:.FOE_LINES[3]
+362	隔壁攤都沒這麼長的人龍，你們在賣什麼？	[粵]隔籬檔都冇咁長人龍，你哋賣乜嘢？	@outpost.json:.FOE_LINES[4]
+363	我沒冥幣，能不能用故事付帳？	[粵]我冇冥幣，可唔可以用故仔找數？	@outpost.json:.FOE_LINES[5]
+364	守衛大哥，別打，我自己走開……走開一點點。	[粵]守衛大佬，唔好打，我自己行開……行開少少。	@outpost.json:.FOE_LINES[6]
+365	你記得我的名字嗎？不記得？那我多搶一件。	[粵]你記唔記得我個名？唔記得？咁我搶多件。	@outpost.json:.FOE_LINES[7]
+366	那個蒸籠嘆氣嘆得好大聲，我以為在叫我。	[粵]個蒸籠嘆氣嘆得好大聲，我以為係叫我。	@outpost.json:.FOE_LINES[8]
+367	排隊？我排了一百年，都沒人叫過號。	[粵]排隊？我排咗一百年，都未有人叫過號。	@outpost.json:.FOE_LINES[9]
+368	「嘆氣蒸籠」升到 5 級	@outpost.json:.MAPS[0].goals[0].txt
+369	售出 30 件紙衣	[粵]賣出 30 件紙衫	@outpost.json:.MAPS[0].goals[1].txt
+370	「補丁紙衫攤」升到 10 級	[粵]「補丁紙衫檔」升到 10 級	@outpost.json:.MAPS[0].goals[2].txt
+371	解鎖「自轉石磨」	[粵]開「自轉石磨」檔	@outpost.json:.MAPS[0].goals[3].txt
+372	「嘆氣蒸籠」僱滿 2 名員工	[粵]「嘆氣蒸籠」請夠 2 個夥計	@outpost.json:.MAPS[0].goals[4].txt
+373	「枯井豆花」升到 15 級	[粵]「枯井豆腐花」升到 15 級	@outpost.json:.MAPS[0].goals[5].txt
+374	解鎖「磚窯棺材板床」	[粵]開「磚窰棺材板床」檔	@outpost.json:.MAPS[0].goals[6].txt
+375	售出 150 件棺材板床	[粵]賣出 150 件棺材板床	@outpost.json:.MAPS[0].goals[7].txt
+376	「自轉石磨」升到 40 級	@outpost.json:.MAPS[0].goals[8].txt
+377	擊敗主線 Boss：餓鬼王	[粵]打低 餓鬼王	@outpost.json:.MAPS[0].goals[9].txt
+378	拔營了！壽包蒸籠收起來，嘆氣的那群孤魂說他們會留下來看守。	[粵]拔營喇！壽包蒸籠摺埋，嘆氣嗰班孤魂話佢哋會留低守住。	@outpost.json:.MAPS[0].move_line[0]
+379	抬棺鬼：「起——！」……「屋子又變重了，誰偷吃了壽包？」	[粵]抬棺鬼：「起——！」……「間屋又重咗，邊個偷食壽包？」	@outpost.json:.MAPS[0].move_line[1]
+380	石磨還在轉。它不跟我們走，但它說會記得。	[粵]石磨仲喺度轉。佢唔跟我哋走，但佢話會記得。	@outpost.json:.MAPS[0].move_line[2]
+381	「椰殼炭爐」升到 5 級	@outpost.json:.MAPS[1].goals[0].txt
+382	解鎖「割膠拖鞋廠」	[粵]開「割膠拖鞋廠」檔	@outpost.json:.MAPS[1].goals[1].txt
+383	售出 400 件椰殼炭	[粵]賣出 400 件椰殼炭	@outpost.json:.MAPS[1].goals[2].txt
+384	解鎖「會動的竹蒸籠」	[粵]開「郁動竹蒸籠」檔	@outpost.json:.MAPS[1].goals[3].txt
+385	「割膠拖鞋廠」僱滿 2 名員工	[粵]「割膠拖鞋廠」請夠 2 個夥計	@outpost.json:.MAPS[1].goals[4].txt
+386	解鎖「樹下等榴槤」	[粵]開「樹下等榴槤」檔	@outpost.json:.MAPS[1].goals[5].txt
+387	「會動的竹蒸籠」升到 25 級	[粵]「郁動竹蒸籠」升到 25 級	@outpost.json:.MAPS[1].goals[6].txt
+388	解鎖「稻田邊椰漿飯」	[粵]開「稻田邊椰漿飯」檔	@outpost.json:.MAPS[1].goals[7].txt
+389	「稻田邊椰漿飯」升到 25 級	@outpost.json:.MAPS[1].goals[8].txt
+390	打低 Toyol	@outpost.json:.MAPS[1].goals[9].txt[0]
+391	擊敗主線 Boss：Toyol	@outpost.json:.MAPS[1].goals[9].txt[1]
+392	椰林的竹竿動了兩下，好像在跟我們揮手。	[粵]椰林啲竹竿郁咗兩下，好似同我哋揮手。	@outpost.json:.MAPS[1].move_line[0]
+393	抬棺鬼：「路好窄，高腳屋底下過得去嗎？」「過得去，彎下身。」	[粵]抬棺鬼：「條路好窄，高腳屋底過唔過到？」「過到，彎低身。」	@outpost.json:.MAPS[1].move_line[1]
+394	「單腳草鞋攤」升到 5 級	[粵]「單腳草鞋檔」升到 5 級	@outpost.json:.MAPS[2].goals[0].txt
+395	解鎖「霧谷茶寮」	[粵]開「霧谷茶寮」檔	@outpost.json:.MAPS[2].goals[1].txt
+396	解鎖「義莊二手板」	[粵]開「義莊二手板」檔	@outpost.json:.MAPS[2].goals[2].txt
+397	售出 150 件二手棺材板盾	[粵]賣出 150 件二手棺材板盾	@outpost.json:.MAPS[2].goals[3].txt
+398	「義莊二手板」僱滿 2 名員工	[粵]「義莊二手板」請夠 2 個夥計	@outpost.json:.MAPS[2].goals[4].txt
+399	解鎖「二樓紙紮花轎」	[粵]開「二樓紙紮花轎」檔	@outpost.json:.MAPS[2].goals[5].txt
+400	「霧谷茶寮」升到 25 級	@outpost.json:.MAPS[2].goals[6].txt
+401	解鎖「驛站尋人啟事」	[粵]開「驛站尋人啟事」檔	@outpost.json:.MAPS[2].goals[7].txt
+402	「驛站尋人啟事」升到 25 級	@outpost.json:.MAPS[2].goals[8].txt
+403	擊敗主線 Boss：老殭	[粵]打低 老殭	@outpost.json:.MAPS[2].goals[9].txt
+404	屍隊停了一停，看著我們走。整條古道，他們第一次停下來。	[粵]屍隊停咗一停，望住我哋走。成條古道，佢哋第一次停。	@outpost.json:.MAPS[2].move_line[0]
+405	抬棺鬼：「霧這麼大，跟著草鞋腳印走。」「只有一隻腳印耶。」	[粵]抬棺鬼：「霧咁大，跟住草鞋腳印行。」「得一隻腳印喎。」	@outpost.json:.MAPS[2].move_line[1]
+406	「夜捲蕉葉」升到 5 級	@outpost.json:.MAPS[3].goals[0].txt
+407	解鎖「碟頂鹹魚」	[粵]開「碟頂鹹魚」檔	@outpost.json:.MAPS[3].goals[1].txt
+408	解鎖「長臂凍青檸茶」	[粵]開「長臂凍青檸茶」檔	@outpost.json:.MAPS[3].goals[2].txt
+409	「夜捲蕉葉」僱滿 2 名員工	[粵]「夜捲蕉葉」請夠 2 個夥計	@outpost.json:.MAPS[3].goals[3].txt
+410	解鎖「倒吊冥鏹匯兌」	[粵]開「倒吊冥鏹匯兌」檔	@outpost.json:.MAPS[3].goals[4].txt
+411	「長臂凍青檸茶」升到 25 級	@outpost.json:.MAPS[3].goals[5].txt
+412	解鎖「水底吹救生圈」	[粵]開「水底吹救生圈」檔	@outpost.json:.MAPS[3].goals[6].txt
+413	解鎖「碼頭盡頭船票」	[粵]開「碼頭盡頭船飛」檔	@outpost.json:.MAPS[3].goals[7].txt
+414	「碼頭盡頭船票」升到 25 級	[粵]「碼頭盡頭船飛」升到 25 級	@outpost.json:.MAPS[3].goals[8].txt
+415	打低 Pontianak	@outpost.json:.MAPS[3].goals[9].txt[0]
+416	擊敗主線 Boss：Pontianak	@outpost.json:.MAPS[3].goals[9].txt[1]
+417	碼頭盡頭沒人哭了。船票上「回程」那一格，終於有人填了。	[粵]碼頭盡頭冇人喊喇。船飛嗰格「回程」，終於有人填咗。	@outpost.json:.MAPS[3].move_line[0]
+418	抬棺鬼：「鹹魚味跟著整間屋，下一張圖的客人會不會投訴？」	[粵]抬棺鬼：「鹹魚味跟住成間屋，下張圖啲客會唔會投訴？」	@outpost.json:.MAPS[3].move_line[1]
+419	「從不停車的外賣」升到 5 級	[粵]「冇停過外賣」升到 5 級	@outpost.json:.MAPS[4].goals[0].txt
+420	解鎖「紙紮電器檯」	[粵]開「紙紮電器檯」檔	@outpost.json:.MAPS[4].goals[1].txt
+421	解鎖「停擺錶攤」	[粵]開「停咗錶檔」檔	@outpost.json:.MAPS[4].goals[2].txt
+422	售出 200 件紙紮手機 iFon	[粵]賣出 200 件紙紮手機 iFon	@outpost.json:.MAPS[4].goals[3].txt
+423	解鎖「橋底紙紮車房」	[粵]開「橋底紙紮車房」檔	@outpost.json:.MAPS[4].goals[4].txt
+424	「橋底紙紮車房」僱滿 2 名員工	[粵]「橋底紙紮車房」請夠 2 個夥計	@outpost.json:.MAPS[4].goals[5].txt
+425	解鎖「收工醋缸」	[粵]開「收工醋缸」檔	@outpost.json:.MAPS[4].goals[6].txt
+426	解鎖「舊戲院午夜場」	[粵]開「舊戲院午夜場」檔	@outpost.json:.MAPS[4].goals[7].txt
+427	「舊戲院午夜場」升到 25 級	@outpost.json:.MAPS[4].goals[8].txt
+428	打低 Penanggal	@outpost.json:.MAPS[4].goals[9].txt[0]
+429	擊敗主線 Boss：Penanggal	@outpost.json:.MAPS[4].goals[9].txt[1]
+430	電梯停在一樓，門開著，好像在送我們出門。	[粵]升降機停咗喺地下，門開住，好似送我哋出門口。	@outpost.json:.MAPS[4].move_line[0]
+431	抬棺鬼：「過馬路看三次，車禍鬼教的。」	[粵]抬棺鬼：「過馬路望三次，車禍鬼教嘅。」	@outpost.json:.MAPS[4].move_line[1]
+432	舊戲院的招牌熄了，寫著「散場」。	[粵]舊戲院塊招牌熄咗，寫住「散場」。	@outpost.json:.MAPS[4].move_line[2]
+433	「茶水間孟婆湯」升到 5 級	@outpost.json:.MAPS[5].goals[0].txt
+434	解鎖「影印紙西裝」	[粵]開「影印紙西裝」檔	@outpost.json:.MAPS[5].goals[1].txt
+435	解鎖「單褲管紙褲」	[粵]開「單褲管紙褲」檔	@outpost.json:.MAPS[5].goals[2].txt
+436	「影印紙西裝」僱滿 2 名員工	[粵]「影印紙西裝」請夠 2 個夥計	@outpost.json:.MAPS[5].goals[3].txt
+437	解鎖「結霜表格室」	[粵]開「結霜表格室」檔	@outpost.json:.MAPS[5].goals[4].txt
+438	「結霜表格室」升到 25 級	@outpost.json:.MAPS[5].goals[5].txt
+439	解鎖「值班室加班燈」	[粵]開「值班室加班燈」檔	@outpost.json:.MAPS[5].goals[6].txt
+440	解鎖「頂樓棺材板躺椅」	[粵]開「頂樓棺材板躺椅」檔	@outpost.json:.MAPS[5].goals[7].txt
+441	「頂樓棺材板躺椅」升到 25 級	@outpost.json:.MAPS[5].goals[8].txt
+442	擊敗主線 Boss：孟婆	[粵]打低 孟婆	@outpost.json:.MAPS[5].goals[9].txt
+443	總部大樓第一次關燈。原來一千年，也是可以下班的。	[粵]總部大廈第一次熄燈。原來一千年，係可以收工嘅。	@outpost.json:.MAPS[5].move_line[0]
+444	抬棺鬼：「下一站去哪？」阿福：「……放假。」	[粵]抬棺鬼：「下一站去邊？」阿福：「……放假。」	@outpost.json:.MAPS[5].move_line[1]
+445	加速剩餘	[粵]加速剩返	@outpost.json:.STRINGS.boost_left
+446	收益 ×2	@outpost.json:.STRINGS.boost_x2
+447	去打 Boss	@outpost.json:.STRINGS.boss_go[0]
+448	前往挑戰 Boss	@outpost.json:.STRINGS.boss_go[1]
+449	留下成為分村	[粵]留低做分村	@outpost.json:.STRINGS.branch_left
+450	收銀箱	@outpost.json:.STRINGS.cash_till
+451	收取	[粵]收數	@outpost.json:.STRINGS.collect
+452	圍欄	@outpost.json:.STRINGS.fence
+453	圍欄外有孤魂野鬼搗亂！	[粵]圍欄外有孤魂野鬼搞事！	@outpost.json:.STRINGS.fence_alert
+454	目標	@outpost.json:.STRINGS.goal_bar
+455	領取獎勵	@outpost.json:.STRINGS.goal_claim[1]
+456	搞掂！	@outpost.json:.STRINGS.goal_done[0]
+457	下一個目標	@outpost.json:.STRINGS.goal_next
+458	獎勵	@outpost.json:.STRINGS.goal_reward
+459	守衛	@outpost.json:.STRINGS.guard
+460	請人	@outpost.json:.STRINGS.hire[0]
+461	僱用	@outpost.json:.STRINGS.hire[1]
+462	員工已滿	[粵]夥計已經請滿	@outpost.json:.STRINGS.hire_full
+463	級	@outpost.json:.STRINGS.level
+464	呢張圖搞掂晒	@outpost.json:.STRINGS.map_done[0]
+465	本地圖全部完成	@outpost.json:.STRINGS.map_done[1]
+466	地圖進度	@outpost.json:.STRINGS.map_progress
+467	里程碑：收入 ×2	@outpost.json:.STRINGS.milestone
+468	拔營	@outpost.json:.STRINGS.move_btn
+469	拔營後這裡會變成分村，可派鬼駐守。確定嗎？	[粵]拔營之後，呢度會變分村，派鬼駐守。確定？	@outpost.json:.STRINGS.move_confirm
+470	起——！	@outpost.json:.STRINGS.move_go[0]
+471	出發！	@outpost.json:.STRINGS.move_go[1]
+472	還有目標未完成，暫時不能拔營	[粵]仲未做齊目標，未拔得營	@outpost.json:.STRINGS.move_locked
+473	目標全部完成，可以拔營前往下一張地圖	[粵]目標做齊，可以拔營去下一張圖	@outpost.json:.STRINGS.move_ready
+474	收益倍數	@outpost.json:.STRINGS.multiplier
+475	下一個里程碑	[粵]下個里程碑	@outpost.json:.STRINGS.next_milestone
+476	冥幣不足	[粵]冥幣唔夠	@outpost.json:.STRINGS.not_enough
+477	員工照常營業，替你收到：	[粵]夥計照開檔，幫你收咗：	@outpost.json:.STRINGS.offline_body
+478	離線期間	@outpost.json:.STRINGS.offline_title[1]
+479	缺貨了，稍等	[粵]冇貨喇，等等	@outpost.json:.STRINGS.out_of_stock
+480	每秒	@outpost.json:.STRINGS.per_sec
+481	排滿人喇	@outpost.json:.STRINGS.queue_full[0]
+482	隊伍已滿	@outpost.json:.STRINGS.queue_full[1]
+483	點整	@outpost.json:.STRINGS.station_how[0]
+484	做法	@outpost.json:.STRINGS.station_how[1]
+485	開檔	@outpost.json:.STRINGS.unlock[0]
+486	解鎖	@outpost.json:.STRINGS.unlock[1]
+487	解鎖需要	[粵]開檔要	@outpost.json:.STRINGS.unlock_cost
+488	升到最高	[粵]升到盡	@outpost.json:.STRINGS.upgrade_max
+489	升 10 級	@outpost.json:.STRINGS.upgrade_x10
+490	貴賓	[粵]貴客	@outpost.json:.STRINGS.vip
+491	吸血、越打越勇	@patrol.json:.FAC.chan.d
+492	饞念	@patrol.json:.FAC.chan.mat
+493	肉厚、拖慢敵人	@patrol.json:.FAC.lan.d
+494	懶念	@patrol.json:.FAC.lan.mat
+495	高輸出、脆	@patrol.json:.FAC.yuan.d
+496	怨念	@patrol.json:.FAC.yuan.mat
+497	實習生證	@patrol.json:.GEAR.NAMES.acc[0][0]
+498	正式員工證	@patrol.json:.GEAR.NAMES.acc[1][0]
+499	組長證	@patrol.json:.GEAR.NAMES.acc[2][0]
+500	主任證	@patrol.json:.GEAR.NAMES.acc[3][0]
+501	經理證	@patrol.json:.GEAR.NAMES.acc[4][0]
+502	總監證	@patrol.json:.GEAR.NAMES.acc[5][0]
+503	舊恤衫	@patrol.json:.GEAR.NAMES.arm[0][0]
+504	油漬圍裙	@patrol.json:.GEAR.NAMES.arm[0][1]
+505	珊瑚絨睡衣	@patrol.json:.GEAR.NAMES.arm[0][2]
+506	保安制服	@patrol.json:.GEAR.NAMES.arm[1][0]
+507	外賣制服	@patrol.json:.GEAR.NAMES.arm[1][1]
+508	酒店浴袍	@patrol.json:.GEAR.NAMES.arm[1][2]
+509	二手西裝	@patrol.json:.GEAR.NAMES.arm[2][0]
+510	廚師服	@patrol.json:.GEAR.NAMES.arm[2][1]
+511	毛毯斗篷	@patrol.json:.GEAR.NAMES.arm[2][2]
+512	即棄雨衣	@patrol.json:.GEAR.NAMES.arm[3][0]
+513	大胃王戰衣	@patrol.json:.GEAR.NAMES.arm[3][1]
+514	懶人睡袋	@patrol.json:.GEAR.NAMES.arm[3][2]
+515	公司風褸	@patrol.json:.GEAR.NAMES.arm[4][0]
+516	食評家背心	@patrol.json:.GEAR.NAMES.arm[4][1]
+517	連身睡衣	@patrol.json:.GEAR.NAMES.arm[4][2]
+518	總監西裝	@patrol.json:.GEAR.NAMES.arm[5][0]
+519	星級廚袍	@patrol.json:.GEAR.NAMES.arm[5][1]
+520	五星浴袍	@patrol.json:.GEAR.NAMES.arm[5][2]
+521	尖嘴釘書機	@patrol.json:.GEAR.NAMES.wea[0][0]
+522	三層鐵飯盒	@patrol.json:.GEAR.NAMES.wea[0][1]
+523	午睡抱枕	@patrol.json:.GEAR.NAMES.wea[0][2]
+524	雷射筆	@patrol.json:.GEAR.NAMES.wea[1][0]
+525	外賣保溫袋	@patrol.json:.GEAR.NAMES.wea[1][1]
+526	人體工學辦公椅	@patrol.json:.GEAR.NAMES.wea[1][2]
+527	機械鍵盤	@patrol.json:.GEAR.NAMES.wea[2][0]
+528	保溫咖啡壺	@patrol.json:.GEAR.NAMES.wea[2][1]
+529	熱水袋	@patrol.json:.GEAR.NAMES.wea[2][2]
+530	碎紙機	@patrol.json:.GEAR.NAMES.wea[3][0]
+531	自助餐夾	@patrol.json:.GEAR.NAMES.wea[3][1]
+532	按摩槌	@patrol.json:.GEAR.NAMES.wea[3][2]
+533	投影遙控器	@patrol.json:.GEAR.NAMES.wea[4][0]
+534	火鍋長筷	@patrol.json:.GEAR.NAMES.wea[4][1]
+535	U 型頸枕	@patrol.json:.GEAR.NAMES.wea[4][2]
+536	總裁鋼筆	@patrol.json:.GEAR.NAMES.wea[5][0]
+537	金飯碗	@patrol.json:.GEAR.NAMES.wea[5][1]
+538	躺平床墊	@patrol.json:.GEAR.NAMES.wea[5][2]
+539	掛繩	@patrol.json:.GEAR.SLOTS.acc
+540	武器	@patrol.json:.GEAR.SLOTS.wea
+541	一條直線射穿，線上全部中。	@patrol.json:.GEAR.STY.beam.d
+542	快手連打三下，最後一下打飛。	@patrol.json:.GEAR.STY.combo.d
+543	砸中會吸返血。	@patrol.json:.GEAR.STY.drain.d
+544	甩住大圈轉，範圍最大。	@patrol.json:.GEAR.STY.flail.d
+545	一路刺過去，穿兩隻。	@patrol.json:.GEAR.STY.poke.d
+546	遠處夾住敵人拉到面前再打。	@patrol.json:.GEAR.STY.pull.d
+547	遠距離連發三粒釘，射完退半步。	@patrol.json:.GEAR.STY.shoot.d
+548	成張床墊壓落去，大範圍，壓暈。	@patrol.json:.GEAR.STY.slam.d
+549	衝前一下砸落地，震開身邊一圈。	@patrol.json:.GEAR.STY.smash.d
+550	原地轉一圈，掃中身邊所有敵人。	@patrol.json:.GEAR.STY.spin.d
+551	拋過去潑一地，範圍傷害兼減慢。	@patrol.json:.GEAR.STY.splash.d
+552	餓鬼王刻了名的飯盒。三層，沒有一層裝滿過。	[粵]餓鬼王刻咗名嘅飯盒。三層，一層都未裝滿過。	@patrol.json:.GEAR.UNIQUE.m0_eq.d
+553	《幽明錄》裡新死的鬼推了一整晚磨，功勞被人當成老天爺的。	[粵]《幽明錄》新死鬼推咗成晚磨，功勞俾人當咗係老天爺。	@patrol.json:.GEAR.UNIQUE.m0_he.d
+554	Toyol 刻了名的保溫袋，用來裝偷回來的東西。	[粵]Toyol 刻咗名嘅保溫袋，用嚟裝偷返嚟啲嘢。	@patrol.json:.GEAR.UNIQUE.m1_eq.d
+555	老人家說：不要在晾著的衣褲底下走過。	[粵]老人家話：唔好喺晾住嘅衫褲底下行過。	@patrol.json:.GEAR.UNIQUE.m1_he.d
+556	老殭刻了名的熱水袋。跳了這麼遠的路，先暖暖手。	[粵]老殭刻咗名嘅熱水袋。跳咗咁遠嘅路，暖吓手先。	@patrol.json:.GEAR.UNIQUE.m2_eq.d
+557	湘西趕屍，前面敲鑼，叫夜裡趕路的人迴避。	[粵]湘西趕屍，前面敲鑼，叫夜行路人迴避。	@patrol.json:.GEAR.UNIQUE.m2_he.d
+558	Pontianak 刻了名的碎紙機，碎得很細。	[粵]Pontianak 刻咗名嘅碎紙機，碎得好細。	@patrol.json:.GEAR.UNIQUE.m3_eq.d
+559	愛爾蘭民間說：路邊看到梳子不要撿，那是 Banshee 的。	[粵]愛爾蘭民間話：路邊見到梳唔好執，嗰把係 Banshee 嘅。	@patrol.json:.GEAR.UNIQUE.m3_he.d
+560	跳得多，脖子也要保養。	[粵]跳得多，條頸都要保養。	@patrol.json:.GEAR.UNIQUE.m4_eq.d
+561	車禍鬼說：安全帽倒是保住了。	[粵]車禍鬼話：安全帽係保住咗嘅。	@patrol.json:.GEAR.UNIQUE.m4_he.d
+562	高帽寫著「一見生財」，這個碗是公司發的。	[粵]高帽寫住「一見生財」，個碗係公司發嘅。	@patrol.json:.GEAR.UNIQUE.m5_eq.d
+563	黃總留下的球桿，貼著一張便條：「先休息一下」。	[粵]黃總留低嘅球桿，貼住張便條：「唞吓先」。	@patrol.json:.GEAR.UNIQUE.m5_he.d
+564	斷頭石磨	@patrol.json:.LMNAME[0][0]
+565	後巷垃圾站	@patrol.json:.LMNAME[0][10]
+566	狗吠坡	@patrol.json:.LMNAME[0][13]
+567	大宅後廚	@patrol.json:.LMNAME[0][14]
+568	空米缸房	@patrol.json:.LMNAME[0][15]
+569	井底舊水桶	@patrol.json:.LMNAME[0][16]
+570	疊到天花板的蒸籠	[粵]疊到天花嘅蒸籠	@patrol.json:.LMNAME[0][17]
+571	倒地紙紮屋	@patrol.json:.LMNAME[0][18]
+572	長草土堆	@patrol.json:.LMNAME[0][19]
+573	歪脖子槐樹	@patrol.json:.LMNAME[0][1]
+574	吊燈籠小徑	@patrol.json:.LMNAME[0][2]
+575	掉牙石獅	@patrol.json:.LMNAME[0][3]
+576	半塌牛棚	@patrol.json:.LMNAME[0][4]
+577	熄火窰口	@patrol.json:.LMNAME[0][5]
+578	燒焦磚堆	@patrol.json:.LMNAME[0][6]
+579	窰工宿舍	@patrol.json:.LMNAME[0][7]
+580	煙囪殘骸	@patrol.json:.LMNAME[0][8]
+581	生鏽腳車棚	@patrol.json:.LMNAME[1][0]
+582	舊米缸	@patrol.json:.LMNAME[1][10]
+583	屋底舊沙發	@patrol.json:.LMNAME[1][11]
+584	割膠刀架	@patrol.json:.LMNAME[1][12]
+585	一排膠汁杯	@patrol.json:.LMNAME[1][13]
+586	玩具山	@patrol.json:.LMNAME[1][14]
+587	偷來的存錢筒	[粵]偷返嚟嘅錢罌	@patrol.json:.LMNAME[1][15]
+588	果園工寮	@patrol.json:.LMNAME[1][18]
+589	打翻的果籃	[粵]倒瀉嘅果籃	@patrol.json:.LMNAME[1][19]
+590	晾紗籠竹竿	@patrol.json:.LMNAME[1][2]
+591	斷掉的木橋	[粵]斷咗嘅木橋	@patrol.json:.LMNAME[1][3]
+592	雞寮	@patrol.json:.LMNAME[1][4]
+593	倒椰樹	@patrol.json:.LMNAME[1][5]
+594	椰殼山	@patrol.json:.LMNAME[1][6]
+595	舊抽水機	@patrol.json:.LMNAME[1][7]
+596	樹頂樹屋	@patrol.json:.LMNAME[1][8]
+597	驛站馬槽	@patrol.json:.LMNAME[2][0]
+598	生鏽邊境閘	@patrol.json:.LMNAME[2][10]
+599	換錢攤	@patrol.json:.LMNAME[2][11]
+600	客棧馬房	@patrol.json:.LMNAME[2][12]
+601	二樓爛窗	@patrol.json:.LMNAME[2][13]
+602	棺材山	@patrol.json:.LMNAME[2][14]
+603	鋸木枱	@patrol.json:.LMNAME[2][15]
+604	停棺長廊	@patrol.json:.LMNAME[2][16]
+605	霧中石凳	@patrol.json:.LMNAME[2][17]
+606	洞口草藥架	@patrol.json:.LMNAME[2][18]
+607	熄滅的火堆	[粵]熄咗嘅火堆	@patrol.json:.LMNAME[2][19]
+608	一排腳印	@patrol.json:.LMNAME[2][2]
+609	掉落的草鞋	[粵]掉低嘅草鞋	@patrol.json:.LMNAME[2][3]
+610	竹竿擔架	@patrol.json:.LMNAME[2][4]
+611	斷橋橋墩	@patrol.json:.LMNAME[2][5]
+612	擺渡竹筏	@patrol.json:.LMNAME[2][6]
+613	渡口茶寮	@patrol.json:.LMNAME[2][7]
+614	纜繩樁	@patrol.json:.LMNAME[2][8]
+615	界碑	@patrol.json:.LMNAME[2][9]
+616	河口漁排	@patrol.json:.LMNAME[3][0]
+617	劈開的香蕉樹	[粵]斬開嘅蕉樹	@patrol.json:.LMNAME[3][10]
+618	蕉葉堆	@patrol.json:.LMNAME[3][11]
+619	生鏽閘門	@patrol.json:.LMNAME[3][12]
+620	水位尺	@patrol.json:.LMNAME[3][13]
+621	最大嗰棵蕉樹	@patrol.json:.LMNAME[3][14]
+622	吊網屋	@patrol.json:.LMNAME[3][16]
+623	鱷魚曬太陽石	@patrol.json:.LMNAME[3][17]
+624	斷掉的碼頭	[粵]斷咗嘅碼頭	@patrol.json:.LMNAME[3][18]
+625	貨箱山	@patrol.json:.LMNAME[3][19]
+626	翻轉小艇	@patrol.json:.LMNAME[3][1]
+627	洗衫石	@patrol.json:.LMNAME[3][2]
+628	河邊高腳亭	@patrol.json:.LMNAME[3][3]
+629	釣魚凳	@patrol.json:.LMNAME[3][4]
+630	紅樹根迷宮	@patrol.json:.LMNAME[3][5]
+631	泥灘蟹洞	@patrol.json:.LMNAME[3][7]
+632	擱淺木船	@patrol.json:.LMNAME[3][8]
+633	香蕉寮	@patrol.json:.LMNAME[3][9]
+634	沒有巴士的站牌	[粵]冇巴士嘅站牌	@patrol.json:.LMNAME[4][0]
+635	走廊鞋架	@patrol.json:.LMNAME[4][10]
+636	天台水缸	@patrol.json:.LMNAME[4][11]
+637	橋底塗鴉牆	@patrol.json:.LMNAME[4][12]
+638	紙皮屋	@patrol.json:.LMNAME[4][13]
+639	屋頂天線	@patrol.json:.LMNAME[4][14]
+640	晾腸架	@patrol.json:.LMNAME[4][15]
+641	沒有車的車位	[粵]冇車嘅車位	@patrol.json:.LMNAME[4][16]
+642	收攤的推車	[粵]收咗檔嘅推車	@patrol.json:.LMNAME[4][17]
+643	售票窗	@patrol.json:.LMNAME[4][18]
+644	爛海報牆	@patrol.json:.LMNAME[4][19]
+645	爛候車椅	@patrol.json:.LMNAME[4][1]
+646	掛著白布的籬笆	[粵]掛住白布嘅籬笆	@patrol.json:.LMNAME[4][2]
+647	晾衫場	@patrol.json:.LMNAME[4][3]
+648	跳著走的腳印	[粵]跳住走嘅腳印	@patrol.json:.LMNAME[4][4]
+649	壞掉的紅綠燈	[粵]壞咗嘅紅綠燈	@patrol.json:.LMNAME[4][5]
+650	路口宵夜檔	@patrol.json:.LMNAME[4][6]
+651	倒地路牌	@patrol.json:.LMNAME[4][7]
+652	斑馬線	@patrol.json:.LMNAME[4][8]
+653	停擺的電梯	[粵]停咗嘅升降機	@patrol.json:.LMNAME[4][9]
+654	總裁專用車位	@patrol.json:.LMNAME[5][0]
+655	值班床	@patrol.json:.LMNAME[5][10]
+656	茶包山	@patrol.json:.LMNAME[5][11]
+657	歷任董事油畫	@patrol.json:.LMNAME[5][12]
+658	KPI 大螢幕	@patrol.json:.LMNAME[5][13]
+659	黃總辦公枱	@patrol.json:.LMNAME[5][14]
+660	落地玻璃窗	@patrol.json:.LMNAME[5][15]
+661	煙頭花盆	@patrol.json:.LMNAME[5][16]
+662	睡袋堆	@patrol.json:.LMNAME[5][18]
+663	沒了插頭的咖啡機	[粵]冇咗插頭嘅咖啡機	@patrol.json:.LMNAME[5][19]
+664	收費閘	@patrol.json:.LMNAME[5][1]
+665	打卡機	@patrol.json:.LMNAME[5][2]
+666	保安亭	@patrol.json:.LMNAME[5][3];tower_data.json:.LEVELS.flat.units[1][6]
+667	旋轉門	@patrol.json:.LMNAME[5][4]
+668	碎紙機牆	@patrol.json:.LMNAME[5][5]
+669	檔案山	@patrol.json:.LMNAME[5][6]
+670	影印機房	@patrol.json:.LMNAME[5][7]
+671	遺失物箱	@patrol.json:.LMNAME[5][8]
+672	交更白板	@patrol.json:.LMNAME[5][9]
+673	龐總：「阿福，臨時開會。你部門今晚的表現，我們一張張投影片來談。」	[粵]龐總：「阿福，臨時開會。你部門今晚嘅表現，我哋逐張 slide 傾。」	@patrol.json:.MEET[0]
+674	龐總：「我欣賞你的衝勁。下次衝之前，先看一下地圖。」	[粵]龐總：「我欣賞你嘅衝勁。下次衝之前，先睇下地圖。」	@patrol.json:.MEET[10]
+675	龐總：「阿福，你的 KPI 跟你的心跳一樣，平了。」	[粵]龐總：「阿福，你嘅 KPI 好似你嘅心跳，平咗。」	@patrol.json:.MEET[11]
+676	冼小姐：「依公司規定，巡邏倒下不算工傷，算自願加班。」	[粵]冼小姐：「依公司規定，巡邏倒低唔計工傷，計自願加班。」	@patrol.json:.MEET[12]
+677	龐總：「你不用怕，我不會開除你。死了的人開除不了。」	[粵]龐總：「你唔使驚，我唔會炒你。死咗嘅人炒唔到。」	@patrol.json:.MEET[13]
+678	龐總：「我年輕的時候巡夜，一個人打一條街。」（他沒巡過）	[粵]龐總：「我年輕嗰陣巡夜，一個人打一條街。」（佢冇巡過）	@patrol.json:.MEET[14]
+679	龐總：「失敗是成功之母。你媽燒了那麼多東西下來，你也要爭口氣。」	[粵]龐總：「失敗係成功之母。你個媽燒咗咁多嘢落嚟，你都要爭啖氣。」	@patrol.json:.MEET[15]
+680	龐總：「下次帶多點人。人不夠？自己想辦法，這叫 ownership。」	[粵]龐總：「下次帶多啲人。唔夠人？自己諗辦法，呢個叫 ownership。」	@patrol.json:.MEET[16]
+681	冼小姐：「部門士氣調查：你的部門 0 分。不對，是負分。」	[粵]冼小姐：「部門士氣調查：你個部門 0 分。唔係，係負分。」	@patrol.json:.MEET[17]
+682	龐總：「今晚就當交學費。學費誰付？你。」	[粵]龐總：「今晚當交學費。學費邊個俾？你。」	@patrol.json:.MEET[18]
+683	龐總：「散會。阿福留下，我們私下再談談你的前途。」	[粵]龐總：「散會。阿福留低，我哋私下再傾下你嘅前途。」	@patrol.json:.MEET[19]
+684	龐總：「倒下不要緊，最要緊是寫下原因，明早交檢討報告。」	[粵]龐總：「倒低唔緊要，最緊要寫低原因，聽朝交檢討報告。」	@patrol.json:.MEET[1]
+685	龐總：「我不是說你不努力，我是說你努力得不夠有效率。」	[粵]龐總：「我唔係話你唔努力，我係話你努力得唔夠有效率。」	@patrol.json:.MEET[2]
+686	龐總：「你知不知道你倒下的時候，Bryan 在打卡？」	[粵]龐總：「你知唔知你倒低嗰陣，Bryan 喺度打緊卡？」	@patrol.json:.MEET[3]
+687	龐總：「下次記得，倒下之前先 cc 我。」	[粵]龐總：「下次記得，倒低之前先 cc 埋我。」	@patrol.json:.MEET[4]
+688	龐總：「部門不是你一個人的，是公司的。回去休息，明天再來。」	[粵]龐總：「部門唔係你一個人嘅，係公司嘅。返去休息，聽日再嚟。」	@patrol.json:.MEET[5]
+689	龐總：「這個會很短，十五分鐘。」（開了兩小時）	[粵]龐總：「呢個會好短，十五分鐘。」（開咗兩個鐘）	@patrol.json:.MEET[6]
+690	龐總：「你今晚收了幾隻？沒關係，數字不會騙人，我會。」	[粵]龐總：「你今晚收咗幾多隻？唔緊要，數字唔會呃人，我會。」	@patrol.json:.MEET[7]
+691	冼小姐：「阿福，你的病假單要在陰司系統裡補上，謝謝。」	[粵]冼小姐：「阿福，你嘅病假紙要喺陰司系統度補返，唔該。」	@patrol.json:.MEET[8]
+692	龐總：「我們是一個大家庭。家庭成員倒下了，就要扣錢。」	[粵]龐總：「我哋係一個大家庭。家庭成員倒低咗，就要扣錢。」	@patrol.json:.MEET[9]
+693	遊魂變少變慢・收編 +10%	@patrol.json:.PH.off.d
+694	遊魂正常巡邏	@patrol.json:.PH.ot.d
+695	遊魂在摸魚，不惹牠就不動	@patrol.json:.PH.work.d
+696	凶鬼出沒・掉落×2・收編 -10%	@patrol.json:.PH.zi.d
+697	村口槐樹頭	@patrol.json:.TNAME[0][0]
+698	老磚窰	@patrol.json:.TNAME[0][2]
+699	亂葬崗北	@patrol.json:.TNAME[0][4]
+700	餓鬼王大宅	@patrol.json:.TNAME[0][5]
+701	枯井底	@patrol.json:.TNAME[0][6]
+702	廢蒸籠倉	@patrol.json:.TNAME[0][7]
+703	無主孤墳	@patrol.json:.TNAME[0][8]
+704	甘榜入口	@patrol.json:.TNAME[1][0]
+705	椰林深處	@patrol.json:.TNAME[1][2]
+706	舊膠園	@patrol.json:.TNAME[1][4]
+707	Toyol 老窩	@patrol.json:.TNAME[1][5]
+708	老榴槤園	@patrol.json:.TNAME[1][6]
+709	水稻田邊	@patrol.json:.TNAME[1][7]
+710	紅毛丹果園	@patrol.json:.TNAME[1][8]
+711	古道驛站	@patrol.json:.TNAME[2][0]
+712	斷橋渡口	@patrol.json:.TNAME[2][2]
+713	荒廢客棧	@patrol.json:.TNAME[2][4]
+714	老殭棺材鋪	@patrol.json:.TNAME[2][5]
+715	義莊後院	@patrol.json:.TNAME[2][6]
+716	霧谷	@patrol.json:.TNAME[2][7]
+717	採藥人山洞	@patrol.json:.TNAME[2][8]
+718	河口	@patrol.json:.TNAME[3][0]
+719	舊水閘	@patrol.json:.TNAME[3][4]
+720	Pontianak 香蕉樹	@patrol.json:.TNAME[3][5]
+721	漁村廢屋	@patrol.json:.TNAME[3][6]
+722	鱷魚灘	@patrol.json:.TNAME[3][7]
+723	舊碼頭	@patrol.json:.TNAME[3][8]
+724	十字路口	@patrol.json:.TNAME[4][2]
+725	舊組屋	@patrol.json:.TNAME[4][3]
+726	高架橋底	@patrol.json:.TNAME[4][4]
+727	Penanggal 屋頂	@patrol.json:.TNAME[4][5]
+728	廢停車場	@patrol.json:.TNAME[4][6]
+729	夜市後巷	@patrol.json:.TNAME[4][7]
+730	舊戲院	@patrol.json:.TNAME[4][8]
+731	集團停車場	@patrol.json:.TNAME[5][0]
+732	黑白無常值班室	@patrol.json:.TNAME[5][3]
+733	董事會走廊	@patrol.json:.TNAME[5][4]
+734	員工天台	@patrol.json:.TNAME[5][6]
+735	地庫機房	@patrol.json:.TNAME[5][7]
+736	員工休息室	@patrol.json:.TNAME[5][8]
+737	國家銀行每開一次會我就高一次，連續高了三十五年。	@patrol_ghosts.json:.ZH.國家銀行每開一次會我就高一次，一連高咗三十五年。
+738	不對位 −30%	[粵]唔啱位 −30%	@play.json:.BOND_LINES.bad
+739	嗌交 −25%	@play.json:.BOND_LINES.clash[0]
+740	吵架 −25%	@play.json:.BOND_LINES.clash[1]
+741	上手！+20%	[粵]啱手！+20%	@play.json:.BOND_LINES.fit
+742	不上夜班 −50%	[粵]唔上夜班 −50%	@play.json:.BOND_LINES.night
+743	合拍 +15%	@play.json:.BOND_LINES.pair
+744	搶食！你多吃了一口！	[粵]搶食！你食多咗一啖！	@play.json:.CLASH[0].line
+745	老大，那個包是我的！	[粵]大佬，嗰個包係我嘅！	@play.json:.CLASH[1].line
+746	搶工資：他要包，我要錢，錢箱怎麼分？	[粵]搶工資：佢要包，我要錢，個錢箱點分？	@play.json:.CLASH[2].line
+747	你的水滴到我身上了！	[粵]你啲水滴到我身上呀！	@play.json:.CLASH[3].line
+748	拍醒他	[粵]拍醒佢	@play.json:.EVENTS.doze.tap
+749	點擊現形	[粵]撳佢現形	@play.json:.EVENTS.fake.tap
+750	收件	@play.json:.EVENTS.parcel.tap
+751	快撿	[粵]快啲執	@play.json:.EVENTS.rain.tap
+752	先囤著	[粵]囤住先	@play.json:.EVENTS.rate_down.tap
+753	趁機加價	@play.json:.EVENTS.rate_up.tap
+754	點擊收貨	[粵]撳佢收貨	@play.json:.EVENTS.self.tap
+755	我去村口拿錢，馬上回來	[粵]我去村口攞錢，即刻返	@play.json:.MAPS[0].lines.dash[0]
+756	我在槐樹上吊了三十年，給個街坊價吧	[粵]我喺槐樹吊咗三十年，畀個街坊價啦	@play.json:.MAPS[0].lines.haggle[0]
+757	整條村都沒人，你賣給誰？便宜點吧	[粵]條村都冇人，你賣畀邊個？平啲啦	@play.json:.MAPS[0].lines.haggle[1]
+758	井水豆花要夠滑，不滑我跳回井裡	[粵]井水豆腐花要夠滑，唔滑我跳返落井	@play.json:.MAPS[0].lines.picky[0]
+759	餓鬼王聞到宵夜香，打到一半會分心	[粵]餓鬼王聞到宵夜味，打到一半會分心	@play.json:.MAPS[0].sign.weak
+760	睡了上百年，床都爛了……有新的賣嗎？	[粵]瞓咗成百年，張床都爛晒……有冇新嘅賣？	@play.json:.MAPS[0].special.line
+761	做他生意	[粵]做佢生意	@play.json:.MAPS[0].special.tap
+762	我小小一個，站前一點沒人看到的	[粵]我細細粒，企前少少冇人見㗎	@play.json:.MAPS[1].lines.cut[0]
+763	我去樹下拿錢，你等一下	[粵]我去樹頭攞錢，你等陣	@play.json:.MAPS[1].lines.dash[0]
+764	老闆，便宜點吧，大家都是甘榜人	[粵]Boss，平啲啦，大家甘榜仔	@play.json:.MAPS[1].lines.haggle[0]
+765	榴槤都要講價，何況是你的東西	[粵]榴槤都要講價啦，何況係你啲嘢	@play.json:.MAPS[1].lines.haggle[1]
+766	椰漿飯不夠香，我奶奶都會哭著回來	[粵]椰漿飯唔夠香，我阿嫲都會喊返轉頭	@play.json:.MAPS[1].lines.picky[0]
+767	Toyol 看到椰漿飯會停手數錢	[粵]Toyol 見到椰漿飯會停手數錢	@play.json:.MAPS[1].sign.weak
+768	謝謝你撿回瓶子！我叫家人來光顧！	[粵]多謝你執返個樽！我叫埋屋企人嚟幫襯！	@play.json:.MAPS[1].special.line
+769	執返個樽	@play.json:.MAPS[1].special.tap[0]
+770	撿回瓶子	@play.json:.MAPS[1].special.tap[1]
+771	我們殭屍跳得快，排前一點很合理	[粵]我哋殭屍跳得快，排前少少好合理	@play.json:.MAPS[2].lines.cut[0]
+772	趕路！趕路！（跳走）	@play.json:.MAPS[2].lines.dash[0]
+773	走了整條古道，腳都沒了，便宜點吧	[粵]行咗成條古道，對腳都冇晒，平啲啦	@play.json:.MAPS[2].lines.haggle[0]
+774	茶要霧谷頭那棵，不是我喝得出來	[粵]茶要霧谷頭嗰棵，唔係我飲得出	@play.json:.MAPS[2].lines.picky[0]
+775	老殭看到尋人啟事會站著認人	[粵]老殭睇到尋人啟事會企定認人	@play.json:.MAPS[2].sign.weak
+776	（跳）一人……一雙……草鞋……（跳）	[粵]（跳）一人……一對……草鞋……（跳）	@play.json:.MAPS[2].special.line
+777	叫他們停下	[粵]叫停佢哋	@play.json:.MAPS[2].special.tap[0]
+778	叫住他們	@play.json:.MAPS[2].special.tap[1]
+779	我下水拿錢……（沒再上來）	[粵]我落水攞錢……（冇再上嚟）	@play.json:.MAPS[3].lines.dash[0]
+780	我在河底撈了整晚才撈到幾個錢，便宜點吧	[粵]我喺河底撈咗成晚先撈到幾個錢，平啲啦	@play.json:.MAPS[3].lines.haggle[0]
+781	鹹魚要夠鹹，不夠鹹我自己再泡一會	[粵]鹹魚要夠鹹，唔夠鹹我自己泡多陣	@play.json:.MAPS[3].lines.picky[0]
+782	Pontianak 聞到鹹魚味會掩鼻	@play.json:.MAPS[3].sign.weak
+783	岸上熱死了……我已經死了，還是熱	[粵]岸上熱到死……我已經死咗，咁都熱	@play.json:.MAPS[3].special.line
+784	請他喝一杯	[粵]請佢飲杯	@play.json:.MAPS[3].special.tap
+785	不好意思，我趕回撞車那裡報到	[粵]唔好意思，我趕返去撞車嗰度報到	@play.json:.MAPS[4].lines.cut[0]
+786	我趕著送下一單！	[粵]我趕住送下一單！	@play.json:.MAPS[4].lines.dash[0]
+787	這裡是橫死路口，大家都死得不走運，便宜點吧	[粵]呢度係橫死路口，大家都死得唔好彩，平啲啦	@play.json:.MAPS[4].lines.haggle[0]
+788	我送外賣的，懂算數的	[粵]我外賣仔嚟，識計數㗎	@play.json:.MAPS[4].lines.haggle[1]
+789	戲票要中間位，不然我不看	[粵]戲飛要中間位，唔係我唔睇	@play.json:.MAPS[4].lines.picky[0]
+790	Penanggal 看戲看得入神	[粵]Penanggal 睇戲睇到入神	@play.json:.MAPS[4].sign.weak
+791	那部戲好嚇人，要吃點東西壓壓驚	[粵]套戲好驚，要食啲嘢壓吓驚	@play.json:.MAPS[4].special.line
+792	招呼他們	[粵]招呼佢哋	@play.json:.MAPS[4].special.tap
+793	我趕著開會，讓一讓	[粵]我趕住開會，讓一讓	@play.json:.MAPS[5].lines.cut[0]
+794	我回公司拿錢……下個財政年度	[粵]我返公司攞錢……下個財政年度	@play.json:.MAPS[5].lines.dash[0]
+795	公司報銷有上限，可以開張大一點的單嗎？	[粵]公司報銷有上限，可唔可以開張大啲嘅單？	@play.json:.MAPS[5].lines.haggle[0]
+796	我做了三百年都沒升職，便宜點吧	[粵]我做咗三百年都未升職，平啲啦	@play.json:.MAPS[5].lines.haggle[1]
+797	表格要一式三份，少一份我不收	[粵]表格要一式三份，少一份我唔收	@play.json:.MAPS[5].lines.picky[0]
+798	孟婆收到表格要先蓋章	[粵]孟婆收到表格要先蓋印	@play.json:.MAPS[5].sign.weak
+799	今晚又要通宵，孟婆湯十碗，去糖少冰	[粵]今晚又要通頂，孟婆湯十碗，走甜少冰	@play.json:.MAPS[5].special.line
+800	接單	@play.json:.MAPS[5].special.tap
+801	黑白配，一個說一個做	[粵]黑白配，一個講一個做	@play.json:.PAIRS[0].line
+802	紙紮雙寶，摺得特別快	[粵]紙紮孖寶，摺得特別快	@play.json:.PAIRS[1].line
+803	跳跳組，同一個節奏	@play.json:.PAIRS[2].line;play.json:.PAIRS[3].line
+804	師徒同攤，手藝有傳承	[粵]師徒同檔，手勢有傳承	@play.json:.PAIRS[4].line
+805	南洋姊妹，有話聊	[粵]南洋姊妹，有偈傾	@play.json:.PAIRS[5].line
+806	怕火，碰到燈芯就縮手	[粵]怕火，掂到燈芯就縮手	@play.json:.STATIONS.st_denglong.bad[0][1]
+807	不上夜班，看到加班燈就頭痛	[粵]唔上夜班，見到加班燈就頭痛	@play.json:.STATIONS.st_jiabandeng.bad[0][1]
+808	怕糯米，蕉葉包著也怕	[粵]怕糯米，蕉葉包住都怕	@play.json:.STATIONS.st_jiaoye.bad[0][1]
+809	怕糯米，一上崗就腿軟	[粵]怕糯米，一埋位就腳軟	@play.json:.STATIONS.st_nuomici.bad[0][1]
+810	怕糯米，椰漿飯也不敢碰	[粵]怕糯米，椰漿飯都唔敢掂	@play.json:.STATIONS.st_yejiangfan.bad[0][1]
+811	怕火，炭爐一熱就想跑	[粵]怕火，炭爐一熱就想走	@play.json:.STATIONS.st_yeketan.bad[0][1]
+812	我……我是來給錢的！	[粵]我……我嚟俾錢㗎咋！	@play.json:.TEMPERS.caught[0]
+813	別報警！我給、我給！	[粵]唔好報串！我俾、我俾！	@play.json:.TEMPERS.caught[1][0]
+814	別囂張！我給、我給！	@play.json:.TEMPERS.caught[1][1]
+815	借過借過，我趕著投胎！	[粵]唔該借借，我趕住投胎！	@play.json:.TEMPERS.cut.lines[0]
+816	我只是問問而已嘛（停下腳步）	[粵]我淨係問嘢㗎咋（企咗落嚟）	@play.json:.TEMPERS.cut.lines[1][0]
+817	我只是問問而已（站了下來）	@play.json:.TEMPERS.cut.lines[1][1]
+818	我出去拿錢……	[粵]我出去攞錢……	@play.json:.TEMPERS.dash.lines[2]
+819	兩碗當一碗半算行不行？	[粵]兩碗當一碗半計得唔得？	@play.json:.TEMPERS.haggle.lines[0]
+820	我死了好多年，早就沒錢了	[粵]我死咗好多年，一早冇錢㗎喇	@play.json:.TEMPERS.haggle.lines[1]
+821	算便宜點啦，下輩子再來光顧你	[粵]平啲啦，下世幫襯你	@play.json:.TEMPERS.haggle.lines[2][0]
+822	便宜點吧，下輩子再光顧	@play.json:.TEMPERS.haggle.lines[2][1]
+823	這件貨色……這種手藝？	[粵]呢件貨色……咁嘅手勢？	@play.json:.TEMPERS.picky.lines[0]
+824	我生前吃慣好東西的	[粵]我生前食開好嘢㗎	@play.json:.TEMPERS.picky.lines[1]
+825	識貨！這才是手藝！	[粵]識貨！呢個先係手勢！	@play.json:.TEMPERS.picky.ok[0]
+826	不錯，下次再來	[粵]唔錯，下次再嚟	@play.json:.TEMPERS.picky.ok[1]
+827	我帶朋友來了！	[粵]我帶埋朋友嚟呀！	@play.json:.TEMPERS.reg.lines[1]
+828	屍毒	@roles.json:.EXTRA.laojiang[0].pname;roles.json:.EXTRA.nw_baimao[0].pname
+829	二手煙	@roles.json:.EXTRA.n30_yangui[0].pname;scare_squad.json:.SIG.n30_yangui[3]
+830	控場	@roles.json:.SUB.baiwu;roles.json:.SUB.n30_taozhai
+831	破法	@roles.json:.SUB.nw_huapi;roles.json:.SUB.nw_ungaikyo
+832	阿福哥的舊訊息	@scare_ops.json:.INTEL_NAME.afu
+833	珍奶店訂單	@scare_ops.json:.INTEL_NAME.boba
+834	陳總的訊息	@scare_ops.json:.INTEL_NAME.boss
+835	八卦群的傳聞	@scare_ops.json:.INTEL_NAME.gossip
+836	Master Lee 的叮囑	@scare_ops.json:.INTEL_NAME.master
+837	媽媽的湯	@scare_ops.json:.INTEL_NAME.mom
+838	他想辭職	@scare_ops.json:.INTEL_NAME.quit
+839	自拍裡的模糊人影	@scare_ops.json:.INTEL_NAME.selfie
+840	兒子的雞飯	@scare_ops.json:.INTEL_NAME.son
+841	媽，又做到幾點？	@scare_ops.json:.OPS.auntie.apps.msg[0].items[0][2]
+842	做完就回。你先吃，不用等。	@scare_ops.json:.OPS.auntie.apps.msg[0].items[1][2]
+843	我買了你最愛的雞飯，放在桌上。	@scare_ops.json:.OPS.auntie.apps.msg[0].items[2][2]
+844	安娣，今晚地板要拖三次，陳總說要亮。	@scare_ops.json:.OPS.auntie.apps.msg[1].items[0][2]
+845	孫子的生日（去年）	@scare_ops.json:.OPS.auntie.apps.photo[0]
+846	地板（拖完，很亮）	@scare_ops.json:.OPS.auntie.apps.photo[1]
+847	雞飯 外賣	@scare_ops.json:.OPS.auntie.apps.search[0][0]
+848	膝蓋 痛 拖地	@scare_ops.json:.OPS.auntie.apps.search[1][0]
+849	誰踩我的地？！	[粵]邊個踩我啲地？！	@scare_ops.json:.OPS.auntie.msgs[0].say;scare_ops.json:.ZH.邊個踩我啲地？！
+850	剛拖完的地，又有腳印了。	@scare_ops.json:.OPS.auntie.msgs[0].text
+851	（看著手機笑了笑）……好，拖完這間就走。	[粵]（望住手機笑咗一笑）……好，拖埋呢間就走。	@scare_ops.json:.OPS.auntie.msgs[1].say;scare_ops.json:.ZH.（望住手機笑咗一笑）……好，拖埋呢間就走。
+852	媽，早點回來，雞飯凍了。	@scare_ops.json:.OPS.auntie.msgs[1].text
+853	她沒有被嚇到，但今晚會早點回家	@scare_ops.json:.OPS.auntie.msgs[1].why
+854	陳總，你這層樓陰氣很重，水晶球記得對著窗口。	@scare_ops.json:.OPS.boss.apps.msg[0].items[0][2]
+855	還有，千萬不要讓影印機半夜自己開。	@scare_ops.json:.OPS.boss.apps.msg[0].items[1][2]
+856	收到大師！轉帳了。	@scare_ops.json:.OPS.boss.apps.msg[0].items[2][2]
+857	董事會秘書	@scare_ops.json:.OPS.boss.apps.msg[2].items[0][0];scare_ops.json:.OPS.boss.msgs[3].who
+858	提醒：明早九點董事會，請準備本季業績。	@scare_ops.json:.OPS.boss.apps.msg[2].items[0][2]
+859	沒問題，業績很好。	@scare_ops.json:.OPS.boss.apps.msg[2].items[1][2]
+860	水晶球（對著窗口）	@scare_ops.json:.OPS.boss.apps.photo[0]
+861	高爾夫一桿進洞（其實是別人的）	@scare_ops.json:.OPS.boss.apps.photo[1]
+862	本季虧損報表（截圖，標題：不要給董事會看）	@scare_ops.json:.OPS.boss.apps.photo[2]
+863	水晶球 擺放 位置 辦公室	@scare_ops.json:.OPS.boss.apps.search[0][0]
+864	虧損 怎樣 不讓董事會知道	@scare_ops.json:.OPS.boss.apps.search[1][0]
+865	Master Lee 電話	@scare_ops.json:.OPS.boss.apps.search[2][0]
+866	陳總，你後面有人。	@scare_ops.json:.OPS.boss.msgs[0].text
+867	大師！你怎麼看得到？！你在哪裡？！	[粵]大師！你點睇到㗎？！你喺邊呀？！	@scare_ops.json:.OPS.boss.msgs[1].say;scare_ops.json:.ZH.大師！你點睇到㗎？！你喺邊呀？！
+868	陳總，我看到你房裡有個黑影站在水晶球後面。	@scare_ops.json:.OPS.boss.msgs[1].text
+869	（盯著影印機）……它沒開。它沒開，對吧？	[粵]（望住影印機）……佢未開。佢未開，係咪？	@scare_ops.json:.OPS.boss.msgs[2].say;scare_ops.json:.ZH.（望住影印機）……佢未開。佢未開，係咪？
+870	影印機開了沒有？開了就快走。	@scare_ops.json:.OPS.boss.msgs[2].text
+871	今晚？！我的數字還沒整理好！	[粵]今晚？！我份數未整靚呀！	@scare_ops.json:.OPS.boss.msgs[3].say;scare_ops.json:.ZH.今晚？！我份數未整靚呀！
+872	通知：董事會改為今晚三點，地點：二十三樓，陳總的房。	@scare_ops.json:.OPS.boss.msgs[3].text
+873	（背景開著：本季虧損報表.xlsx）	@scare_ops.json:.OPS.boss.pc.lines[0]
+874	（另一個分頁：Master Lee 開運水晶網購）	@scare_ops.json:.OPS.boss.pc.lines[1]
+875	誰把這份東西打開了？！	[粵]邊個開咗呢份嘢出嚟？！	@scare_ops.json:.OPS.boss.pc.ops[0].say;scare_ops.json:.ZH.邊個開咗呢份嘢出嚟？！
+876	把虧損報表切到全螢幕	@scare_ops.json:.OPS.boss.pc.ops[0].text
+877	不要寄！不要寄啊！！	[粵]唔好寄！唔好寄呀！！	@scare_ops.json:.OPS.boss.pc.ops[1].say;scare_ops.json:.ZH.唔好寄！唔好寄呀！！
+878	自動把虧損報表寄給董事會	@scare_ops.json:.OPS.boss.pc.ops[1].text

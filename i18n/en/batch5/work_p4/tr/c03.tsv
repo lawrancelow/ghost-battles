@@ -1,0 +1,170 @@
+330	Every 9s, heavy strike: 1.0x damage; target takes +15% damage for 4s.
+331	Every 9s, snipes the lowest-HP enemy: 1.3x damage.
+332	Every 9s, takes hits for the lowest-HP ally: shield worth 15% HP for 5s.
+333	Every 9s, sets an area ablaze: enemies in range take damage over 4s.
+334	Every 10s, targets flying enemies first (otherwise the nearest): 1.2x damage + pulls them to the ground.
+335	Every 9s, shields the lowest-HP ally: 14% HP for 5s.
+336	Every 10s, powers up: +25% attack and +20% attack speed for 4s.
+337	Every 8s, pierces in a straight line: 0.8x damage to every enemy in the line.
+338	Every 9s, knocks an enemy over: 0.8x damage + weak in the knees for 1s.
+339	Every 10s, hurries everyone along: nearby allies +20% attack speed for 4s.
+340	Every 12s, pins down the densest group of enemies: area root for 1s.
+341	Every 9s, bounces between 3 targets: 0.75x damage, decreasing with each bounce.
+342	Every 10s, pesters the strongest enemy: drains 30 energy and slows them 30% for 3s.
+343	Every 10s, gives nearby allies healing over 4s.
+344	Every 12s, gags the strongest enemy: 0.6x damage + silence for 2s.
+345	Every 10s, bombards the densest group of enemies: 0.7x area damage.
+346	Every 8s, ambushes: 0.6x damage, then poisons for 4s.
+347	Every 11s, sees through the strongest enemy: dispels 1 buff + 0.5x damage.
+348	Every 10s, pounds the ground: nearby enemies take 0.6x damage and are slowed 35% for 3s.
+349	Every 10s, blinks to the enemy back row: 1.2x damage.
+350	Every 11s, turns invisible for 1.5s; the first hit after reappearing deals 1.6x.
+351	Every 8s, heals the lowest-HP ally for 15% HP.
+352	Longevity Buns. The more the better. Don't ask why.
+353	Thick coffin boards. I'm used to solid wood.
+354	Thick coffin boards. I'm used to solid wood.
+355	Where are the Longevity Buns? I'll only have a little... just one basket.
+356	Where are the Longevity Buns? I'll only have a little... just one basket.
+357	Top up first. I'll go to work after this round.
+358	Top up first. I'll go to work after this round.
+359	The Pagoda Tree has to be thick. The branch has to be sturdy.
+360	The Pagoda Tree has to be thick. The branch has to be sturdy.
+361	If you've got the stake, I'll sign on. If not, I'll lend it to you anyway.
+362	If you've got the stake, I'll sign on. If not, I'll lend it to you anyway.
+363	Starved for centuries. Longevity Buns first.
+364	Starved for centuries. Longevity Buns first.
+365	Put the Hell Money down. I sign after I count it.
+366	Put the Hell Money down. I sign after I count it.
+367	No field I walk past ever has a harvest. Bring your own sticky rice.
+368	No field I walk past ever has a harvest. Bring your own sticky rice.
+369	Sticky rice makes wine. Brew first, sign after.
+370	Sticky rice makes wine. Brew first, sign after.
+371	No cucumbers? Sticky rice will do for now.
+372	No cucumbers? Sticky rice will do for now.
+373	While I'm sitting on your chest, some sticky rice would be perfect.
+374	While I'm pressing on your chest, some sticky rice would be perfect.
+375	Put it on my tab. I'll pay you back the moment I have money... probably.
+376	Fresh ones, please. I've already eaten all the expired stuff.
+377	Fresh ones, please. I've already eaten all the expired stuff.
+378	Whatever people owe me, you pay it for them first.
+379	Coffin boards in an extra-large size. I'm flattened really wide.
+380	Coffin boards in an extra-large size. I got stomped really wide.
+381	Pagoda Tree wood isn't for burning... Okay, fine, it's for burning.
+382	Pagoda Tree wood isn't for burning... Yes. Yes, it is for burning.
+383	Cut it into small pieces. I'm scared.
+384	Buy me a new phone with Hell Money. My old one fell off the mountain.
+385	Buy me a new phone with Hell Money. My old one fell off the mountain.
+386	With those coffin boards, I can partition off two more subdivided flats.
+387	With those coffin boards, I can partition off two more subdivided flats.
+388	No rice, no grinding. Money's nice, but I still need rice.
+389	No rice, no grinding. Money's nice, but I still need rice.
+390	Give me the Pagoda Tree wood. I'll put up a shelter first.
+391	Give me the Pagoda Tree wood. I'll put up a shelter first.
+392	Leave the Hell Money with me. It's very safe.
+393	Coffin boards? No need... Actually, maybe a few.
+394	Coffin boards? No need... Actually, maybe a few.
+395	An empty desk with the light on at midnight
+396	The dinner bell after closing time
+397	A shadow hopping down the corridor
+398	A head floating past the window
+399	Laughter outside the window
+400	The woman on the ceiling
+401	Money missing from your wallet
+402	The paper doll under the door
+403	The OT guy heading home, IT on night duty, the auntie taking out the trash: everyone passes through the pantry and the desk aisles to get to the lift.
+404	Late-night commuters, an auntie taking out the trash, students gaming. Passersby scare easily. Starter map.
+405	People waiting for the last bus stay put for a long time: the post by the bus stop will scare the same person over and over.
+406	The company's IT department got a complaint: a computer on the 23rd floor turns itself on at 3 a.m. every night and types one line: "Yes boss, copy that."
+407	I just wanted to hand in the report before I left.
+408	Nobody ever received that report. But the whole company remembers his name.
+409	Word is going around the back alley of the Night Market: "After closing, you can hear someone banging a bowl, all the way down the alley."
+410	Banging the bowl is good manners. It means I'm ready to eat.
+411	Security patrol report: "2 a.m. CCTV shows someone hopping down the corridor. Went to check. Nothing there."
+412	This official is not hopping. This official is walking. Two hundred years, this official has walked this way.
+413	Calling this official an urban legend? Better than calling this official an old-timer.
+414	Someone posted online: "Heard a woman laughing outside my window at midnight. Afterward, it smelled amazing."
+415	Smelled amazing? I wore a new perfume tonight. They have good taste.
+416	Someone in the flats' group chat posted a photo: the corridor ceiling, with a lock of long hair hanging down.
+417	That photo makes me look so fat. Who took it? Tell them to delete it.
+418	...Never mind. Keep it. At least someone remembers me.
+419	Night Market stall owners keep warning each other: "Count your cash twice at closing. Word is some kid's been stealing money."
+420	I only take loose change! I never touch the big bills!
+421	...I touched a tiny bit tonight. That's all.
+422	Resident complaint: "A paper doll keeps getting slipped under my door, and it smiles at me."
+423	I don't get slipped in. I walk in on my own. Big difference.
+424	Wide range. Scares at intervals. Doesn't stop people in their tracks
+425	Drifting Souls
+426	Ghosts Close In
+427	Passersby who walk in start circling on the spot, lost—nobody gets through. It takes several people together to find the way out. After they break free, the Ghost Wall has to close up again
+428	Great Ghost Wall
+429	Pounces on anyone it spots from afar: one heavy hit, stuns them with fright for 2s
+430	Jiangshi Pop-Up
+431	Coffin Pop-Up
+432	Hands on the ground grab people: they move 20%-plus slower in range, and get scared bit by bit
+433	Black Water Tangle
+434	Water Ghost Swarm
+435	Picks one person anywhere in the room, predicts where they're heading, and lobs a bowl there: small-area scare on landing
+436	Hungry Ghost Bowl Toss
+437	Hungry Ghost Rapid Toss
+438	Triggers when stepped on: scares everyone in range once, stunning them with fright for 2s
+439	Imp Ambush
+440	Imp Swarm
+441	Paper Dolls Block the Way
+442	Damage taken -30%
+443	30% chance to dodge
+444	Shines a flashlight on people nearby: damage taken -15%
+445	Runs super fast, damage taken -30%
+446	Delivery Guy
+447	I'm never working OT again!
+448	Boss, help me!
+449	Must be seeing things...
+450	This part isn't on the itinerary!
+451	Stay close, everyone—tour's over, scatter!
+452	Everyone, this is the place from the rumors~
+453	Don't be scared, it's just a story.
+454	Don't be scared, it's just a story.
+455	Forget the data! Run!
+456	I'm quitting the club! Right now!
+457	The machine's beeping! The readings are off the charts!
+458	Finally got something for my report tonight.
+459	Ghost-Hunting Club Student
+460	Forget this order!
+461	The customer can come down and get it!
+462	Three more minutes and it's late...
+463	Taking this shortcut... should be fine, right?
+464	Delivery Girl on Foot
+465	Forget the cart!
+466	Closing up, closing up, no more business tonight!
+467	Young one, grab a stick of fish balls before you go.
+468	I've pushed this cart here for forty years. I've seen it all.
+469	Whoa... totally sober now...
+470	I'm never drinking again!
+471	Hic~ You want a drink too?
+472	Two moons...
+473	Drunk
+474	My groceries!
+475	You little devil, you scared me half to death!
+476	Who's sneaking around over there?
+477	Someone's still out this late?
+478	Auntie with Groceries
+479	Good thing I run fast!
+480	New personal best tonight!
+481	What was that? Can't hear with my earbuds in...
+482	I'm not delivering this order!
+483	Give me a bad review, I don't care!
+484	I'm in a hurry, leave me alone!
+485	Delivery Rider
+486	Where's my car?!
+487	Where's my car!
+488	Not taking any more orders tonight!
+489	Let me turn on my phone light first...
+490	I've seen plenty, but this one really...
+491	Shift's over, shift's over!
+492	Shift's over, shift's over!
+493	Don't panic, everyone. Deep breaths.
+494	The hospital's scarier than this.
+495	Oh no! I want to go back to the hotel!
+496	Why isn't anything showing up in my photos?!
+497	Nothing shows up in the photos?!
+498	Photo first, such a vibe!
+499	I'm closing up, I'm done!

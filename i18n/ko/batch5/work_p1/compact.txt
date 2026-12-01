@@ -1,0 +1,754 @@
+0	abil.json.ABIL.n30_aswang.say	白天看到我，你會以為我是菜市場賣菜的那個。
+1	abil.json.ABIL.n30_baigujing.say +2	三次，你要打足三次才算數，少一次都不行。
+2	abil.json.ABIL.n30_banshee.say	我一叫，就有人要收拾包袱，這次是誰你自己猜。
+3	abil.json.ABIL.n30_bunian.say	出陣名單記得寫上我的名字，不然又當我曠工。
+4	abil.json.ABIL.n30_changgui.say	我負責帶路，咬人的交給老虎，分工很清楚。
+5	abil.json.ABIL.n30_chehuo.say	借過借過！我趕單，撞完這趟再跟你聊。
+6	abil.json.ABIL.n30_chengsi.say	這是自助餐，不吃夠本怎麼對得起自己？
+7	abil.json.ABIL.n30_chochin.say	黑漆漆怎麼打？我幫你照著，你專心打就行。
+8	abil.json.ABIL.n30_churel.say	我的腳指著那邊，其實我是在走過來這邊。
+9	abil.json.ABIL.n30_daji.say	上次打到最後一關才斷氣，這次我一定要看到片尾名單。
+10	abil.json.ABIL.n30_danxiao.say	我、我不是怕啊，我是……在熱身而已！
+11	abil.json.ABIL.n30_diansi.say	不要碰我，我全身還有電。
+12	abil.json.ABIL.n30_diaosi.say	我的舌頭長了一點，你不介意吧？介意也沒辦法。
+13	abil.json.ABIL.n30_dongsi.say	我冷到沒感覺，所以你打我，我也沒感覺。
+14	abil.json.ABIL.n30_dugui.say	買定離手！跟我這一局，保證你連本帶利拿回來。
+15	abil.json.ABIL.n30_gashadokuro.say	越多人倒下，我就越大隻，你們自己小心。
+16	abil.json.ABIL.n30_genderuwo.say	來啊！看著我！你的拖鞋在我這裡，想要就過來拿。
+17	abil.json.ABIL.n30_guhangui.say	入你的隊？包吃包住再說，交通津貼另計。
+18	abil.json.ABIL.n30_guixinniang.say	繡球拋了出去，接不接都好，你都要負責。
+19	abil.json.ABIL.n30_hanba.say	我走過的地方，連你的眼淚都乾掉。
+20	abil.json.ABIL.n30_hannya.say	為什麼他們有護盾我沒有？好，我自己過去拿。
+21	abil.json.ABIL.n30_hantugalah.say	不用抬頭，我自己彎下身跟你說。
+22	abil.json.ABIL.n30_hanturaya.say	你是我的新主人？好，你說什麼我做什麼，連你的樣子我都扮。
+23	abil.json.ABIL.n30_jenglot.say	我個子小，但頭髮長，一甩就一大片。
+24	abil.json.ABIL.n30_jerangkung.say	骨頭拆得下來就丟得出去，環保。
+25	abil.json.ABIL.n30_jiugui.say	先喝一杯！喝完這杯我再告訴你我幫誰。
+26	abil.json.ABIL.n30_kappa.say	請多指教。（鞠躬）……碟子的水灑了一點，沒關係。
+27	abil.json.ABIL.n30_kasaobake.say	下雨沒帶傘？沒關係，有我在，你淋不濕。
+28	abil.json.ABIL.n30_kuchisake.say	這次不問你了，你自己說：我漂不漂亮？
+29	abil.json.ABIL.n30_leipi.say	打雷的時候你站遠一點，我負責全部吸走。
+30	abil.json.ABIL.n30_liulian.say	榴槤一開，敵我不分，每個人都要捂住鼻子。
+31	abil.json.ABIL.n30_maenak.say	Mak 還沒回來，我照樣在這裡等，等你一起打。
+32	abil.json.ABIL.n30_maoshi.say	小心小心——哎呀！又撞到東西，對不起對不起！
+33	abil.json.ABIL.n30_nopperabo.say	我的樣子你記不記得都無所謂，反正老闆也不記得。
+34	abil.json.ABIL.n30_pelesit.say	唧唧！我叫大聲一點，他們整晚都睡不著。
+35	abil.json.ABIL.n30_phiam.say	坐一會而已，你睡你的，我坐我的。
+36	abil.json.ABIL.n30_polong.say	捧穩瓶子，我出去咬完就回來，不用等門。
+37	abil.json.ABIL.n30_qionggui.say	你請我入隊就當是投資，回報率……我晚點再告訴你。
+38	abil.json.ABIL.n30_rokurokubi.say	脖子先伸出去看看，你們在這裡等我。
+39	abil.json.ABIL.n30_shanxiao.say	千萬不要放鞭炮！你一放我就上樹，整場沒得打。
+40	abil.json.ABIL.n30_shedu.say	那條蛇跟我已經很熟，牠只咬別人。
+41	abil.json.ABIL.n30_shidu.say	放心，我已經清空了肚子，這次應該……應該撐得住。
+42	abil.json.ABIL.n30_taozhai.say	欠下的債，做了鬼也要還，我幫你一個一個追。
+43	abil.json.ABIL.n30_tikbalang.say	跟我走，這條路我很熟，熟到走十次都回到這裡。
+44	abil.json.ABIL.n30_vetala.say	猜猜看：什麼東西怎麼打都不死？……答案就在你面前。
+45	abil.json.ABIL.n30_wutou.say	你找我的頭？轉個彎就看到，它會自己滾回來。
+46	abil.json.ABIL.n30_xiangcai.say	我現在比紙還薄，門縫都進得去，你的陣型更進得去。
+47	abil.json.ABIL.n30_xiaosi.say	我盡量不笑……噗，不行，你的陣型太好笑。
+48	abil.json.ABIL.n30_xiasi.say	我一出聲他們就怕，不過通常是我自己先怕。
+49	abil.json.ABIL.n30_yangui.say	放心，抽完這支我就戒……這句我說了第五百次。
+50	abil.json.ABIL.n30_yecha.say	把叉擦到發亮才能出門，你多等一會。
+51	abil.json.ABIL.n30_yesi.say	（咳）……好啊，終於吐出來了，下一顆給你。
+52	abil.json.ABIL.n30_yezi.say	我一指天上，你們最好懂得逃。
+53	abil.json.ABIL.n30_yukionna.say	不用怕，凍住了就不痛，我試過。
+54	abil.json.ABIL.n30_zhongshu.say	排了一整個早上的隊，終於輪到我出場。
+55	abil.json.ABIL.n30_zipai.say	等等，這個角度好看，打完先拍一張……不要動！
+56	abil.json.ABIL.pg_ex.say	七年了，這次是你叫我入隊，不要又只回我一個「哦」。
+57	abil.json.ABIL.pg_ji.say	鬼都怕我，你為什麼不怕？……哦，原來你還沒死。
+58	abil.json.ABIL.pg_landlady.say	進了我的屋就要守我的規矩，我不想說第二次。
+59	abil.json.ABIL.pg_songding.say	你說我是鬼我就是鬼，你說我是羊……讓我想想先。
+60	abil.json.ABIL.pg_tuimo.say	磨我推，功勞你拿，我早就習慣了。
+61	abil.json.ENEMY.huang.why[2] +1	不怕電話：自己會玩的把戲不怕
+62	abil.json.ENEMY.n30_hantugalah.why[2] +2	不怕黑影：自己會玩的把戲不怕
+63	abil.json.MECH.再生.warn	每秒回 2.5% 血
+64	abil.json.MECH.分身.warn	開打放 2 個分身（1 血），之後每 10 秒補返，打錯目標
+65	abil.json.MECH.反傷.warn	近戰攻擊它會反彈 140% 傷害
+66	abil.json.MECH.召喚.warn FLAGS=yue_only	嚇氣滿了就召喚 1 隻嘍囉（最多 3 隻）
+67	abil.json.MECH.嚇氣光環.warn	300px 內我方嚇氣增長只剩一成、陰兵攻 −60%
+68	abil.json.MECH.屍變.warn	倒下 4 秒後半血再起一次
+69	abil.json.MECH.散骨.warn	死後散成 3 隻小怪
+70	abil.json.MECH.殼.warn	殼未破：受傷減半
+71	abil.json.MECH.突襲.warn	開打即繞過陰兵衝向我方遠程／名鬼
+72	abil.json.MECH.迷魂.warn	每 8 秒令身邊 3 隻我方亂走 2.5 秒
+73	abil.json.MECH.隱.warn	每 6 秒隱身 4 秒：無法選它為目標（貼身 50px 內才打得到）
+74	abil.json.MECH.霸體.warn	腳軟／嚇彈起／嚇退無效，追擊不成立
+75	abil.json.MECH.飛.warn	浮空：近戰傷害只有 45%（全體技 70%）
+76	abil.json.TAGS.刺.desc +1	優先斬召喚者；斬殺
+77	abil.json.TAGS.削.desc +1	削嚇氣：停回血 6 秒、延遲召喚
+78	abil.json.TAGS.回.desc +1	吸血／治療：抵消反傷、捱得耐
+79	abil.json.TAGS.定.desc +1	免疫並保護身邊 150px 我方：嚇氣光環、迷魂；吸引突襲者
+80	abil.json.TAGS.拉.desc +1	腳軟拉落地：飛行敵人落地 4 秒（全隊全額）、截停突襲
+81	abil.json.TAGS.掃.desc +1	範圍技：一下清散骨小怪、分身
+82	abil.json.TAGS.收.desc +1	場上有它：屍變的敵人不會再起身
+83	abil.json.TAGS.照.desc +1	命中後讓 150px 內的隱身敵人現形 8 秒、立即破除分身（「燈」類嚇法自帶）
+84	abil.json.TAGS.破.desc +1	多段／重擊：對殼 ×2～×3；控場無視霸體
+85	abil.json.TAGS.遠.desc +1	遠程出手：對飛行單位全額傷害、近身反傷不會反彈
+86	cg_plaque.json.cg_office[0].text +2 FLAGS=overlay_text	加班是福
+87	cg_plaque.json.cg_tavern[0].text +2 FLAGS=overlay_text	奈河一杯
+88	core.json.BUILDINGS.altar.desc +1	花冥幣與壽包，招來雜鬼。
+89	core.json.BUILDINGS.bun.desc +1	把糯米包成壽包（2 糯米 → 1 包）。智力型鬼怪包得最快。等級越高，綠箱開出越多壽包。
+90	core.json.BUILDINGS.camp.desc +1	派鬼來練嚇功（吃壽包）。嚇功越高，回陽間的招牌把戲越嚇人、越省陰氣，巡陰時也打得更痛。等級越高練得越快。
+91	core.json.BUILDINGS.furnace.desc +1	每 5 分鐘可燒出一次冥幣。等級越高，燒得越多。
+92	core.json.BUILDINGS.home.desc +1	等級決定雜鬼名額。村裡有地方住，遊魂就會自願當陰兵，等級越高來得越快。
+93	core.json.BUILDINGS.house.desc +1	村子的中心。等級決定其他建築的等級上限。可派一名「工頭」。
+94	core.json.BUILDINGS.plank.desc +1	把槐木做成棺材板（2 槐木 → 1 板）。力量型鬼怪做得最快。等級越高，藍箱開出越多棺材板。
+95	core.json.BUILDINGS.rice.desc +1	派鬼怪割稻。等級越高，產量越高、崗位越多。
+96	core.json.BUILDINGS.store.desc +1	等級決定各種資源的存放上限。派武力高的鬼怪管倉庫，容量更大。
+97	core.json.BUILDINGS.wood.desc +1	派鬼怪伐木。等級越高，產量越高、崗位越多。
+98	core.json.COMBOS[0].desc +1	黑白無常同時在場：全場嚇彈起後重重摔下。
+99	core.json.COMBOS[1].desc +1	老殭與 Pocong 同時在場：一起跳，全場腳軟。
+100	core.json.FLAVOR.altar	本台負責招魂，不保證招到的是你要的那一個。
+101	core.json.FLAVOR.bun	壽包，祝您長命百歲。本店顧客已全數過世。
+102	core.json.FLAVOR.camp	第一課：怎樣在對方背後出現。第二課：怎樣在對方轉頭時，已經不在。
+103	core.json.FLAVOR.furnace	人間燒一張，陰間收一張。匯率由地府銀行決定，手續費另計。
+104	core.json.FLAVOR.home	甘榜高腳屋，底下特別通風，適合長期不需要呼吸的住戶。
+105	core.json.FLAVOR.house	產權七十年，住戶永久。
+106	core.json.FLAVOR.plank	本店棺材七天包退，前提是你能自己爬出來退。
+107	core.json.FLAVOR.rice	殭屍最怕糯米，所以這片田從來不用請保安。
+108	core.json.FLAVOR.store	由 Toyol 管理。本村失竊率從此為零，因為小偷就在這裡上班。
+109	core.json.FLAVOR.wood	「槐」字拆開，就是木加鬼。砍的時候小心點，別砍到住在裡面的那位。
+110	core.json.FODDER_PERS.egui[0].enter	聞到包子香……我順著味道走了三個村。
+111	core.json.FODDER_PERS.egui[0].lines[0]	一天五餐，是基本。
+112	core.json.FODDER_PERS.egui[0].lines[1]	我不挑食，最重要的是夠多。
+113	core.json.FODDER_PERS.egui[0].lines[2]	包子店幾點開？我已經在排隊了。
+114	core.json.FODDER_PERS.egui[0].lines[3]	有人吃剩了？別浪費，給我。
+115	core.json.FODDER_PERS.egui[0].lines[4]	吃飽才有力氣幹活，所以我一直沒力氣。
+116	core.json.FODDER_PERS.egui[1].enter	我是美食評論家。這村的包子，我會給個公道的分數。
+117	core.json.FODDER_PERS.egui[1].lines[0]	今天的包子皮有點厚，七分。
+118	core.json.FODDER_PERS.egui[1].lines[1]	餡料平衡，但缺乏靈魂。我說的是食物的靈魂。
+119	core.json.FODDER_PERS.egui[1].lines[2]	評分標準：一、熱不熱；二、多不多；三、多不多。
+120	core.json.FODDER_PERS.egui[1].lines[3]	冥街那攤糖水，我給九分，扣一分是因為不能續。
+121	core.json.FODDER_PERS.egui[1].lines[4]	我不是餓鬼，我是專業試吃員。
+122	core.json.FODDER_PERS.egui[2].enter	（躲在門後）……請問，有剩下的包子嗎？
+123	core.json.FODDER_PERS.egui[2].lines[0]	我、我不是想吃，我只是看看……
+124	core.json.FODDER_PERS.egui[2].lines[1]	謝謝你給我吃，我、我會努力工作。
+125	core.json.FODDER_PERS.egui[2].lines[2]	肚子叫得好大聲，對不起。
+126	core.json.FODDER_PERS.egui[2].lines[3]	我吃得很慢，別盯著我。
+127	core.json.FODDER_PERS.egui[2].lines[4]	今天有人分了我半個包子……我收起來做紀念。
+128	core.json.FODDER_PERS.egui[3].enter	我算過了，在你們村打工，每天能吃三點五個包子。
+129	core.json.FODDER_PERS.egui[3].lines[0]	先吃皮，再吃餡，這樣能延長幸福時間。
+130	core.json.FODDER_PERS.egui[3].lines[1]	我把每天的包子分成十份，每個時辰吃一份。
+131	core.json.FODDER_PERS.egui[3].lines[2]	加班有宵夜嗎？沒有？那我效率要扣兩成。
+132	core.json.FODDER_PERS.egui[3].lines[3]	根據我計算，龐總的肚腩相當於三十個包子。
+133	core.json.FODDER_PERS.egui[3].lines[4]	存夠十個冥幣，我就去冥街吃自助餐。計畫進入第三年。
+134	core.json.FODDER_PERS.shuigui[0].enter	（濕漉漉地走進村）哪裡有水？我要熱身。
+135	core.json.FODDER_PERS.shuigui[0].lines[0]	自由式、仰式、蛙式，我樣樣精通。上岸不會。
+136	core.json.FODDER_PERS.shuigui[0].lines[1]	游一百圈再上工，很有精神。
+137	core.json.FODDER_PERS.shuigui[0].lines[2]	你們不會游泳？我可以教，但不包上岸。
+138	core.json.FODDER_PERS.shuigui[0].lines[3]	陸地好乾，我很不習慣。
+139	core.json.FODDER_PERS.shuigui[0].lines[4]	練水底憋氣？我憋了幾十年，再也沒呼吸。
+140	core.json.FODDER_PERS.shuigui[1].enter	（嘆氣）……這裡不是海也不是河，是陸地。
+141	core.json.FODDER_PERS.shuigui[1].lines[0]	我全身濕，不是因為哭，是因為我是水鬼。不過我也有哭。
+142	core.json.FODDER_PERS.shuigui[1].lines[1]	每天都下雨就好了，我會開心點。
+143	core.json.FODDER_PERS.shuigui[1].lines[2]	我想起那條河，好想它。
+144	core.json.FODDER_PERS.shuigui[1].lines[3]	你們笑得好大聲，我好羨慕。
+145	core.json.FODDER_PERS.shuigui[1].lines[4]	沒事，我自己滴乾就好。
+146	core.json.FODDER_PERS.shuigui[2].enter	我帶了釣竿來，村裡有魚塘嗎？
+147	core.json.FODDER_PERS.shuigui[2].lines[0]	釣魚要有耐心，我等了幾十年才等到你們。
+148	core.json.FODDER_PERS.shuigui[2].lines[1]	今天釣到一隻鞋，總比沒有好。
+149	core.json.FODDER_PERS.shuigui[2].lines[2]	我知道哪裡的魚最肥，不過我不說。
+150	core.json.FODDER_PERS.shuigui[2].lines[3]	魚不上鉤，是因為牠們認得我。
+151	core.json.FODDER_PERS.shuigui[2].lines[4]	下班去釣魚，釣到就請大家吃。……還沒釣到過。
+152	core.json.FODDER_PERS.shuigui[3].enter	進村前我擦乾了腳……雖然擦完又濕了。
+153	core.json.FODDER_PERS.shuigui[3].lines[0]	我走過的地方會濕，我會自己拖乾淨。
+154	core.json.FODDER_PERS.shuigui[3].lines[1]	冼小姐，地毯不是我弄濕的，是……好啦，是我。
+155	core.json.FODDER_PERS.shuigui[3].lines[2]	我自備毛巾，三條，每天換。
+156	core.json.FODDER_PERS.shuigui[3].lines[3]	有青苔的地方我第一時間清理，職業習慣。
+157	core.json.FODDER_PERS.shuigui[3].lines[4]	乾淨不是為了別人，是為了自己。
+158	core.json.FODDER_PERS.xiaogui[0].enter	嘻嘻，你剛才有沒有發現你的鞋不見了？
+159	core.json.FODDER_PERS.xiaogui[0].lines[0]	我在倉庫門口放了香蕉皮，冒失鬼又中招了。
+160	core.json.FODDER_PERS.xiaogui[0].lines[1]	你的錢包在……猜猜？
+161	core.json.FODDER_PERS.xiaogui[0].lines[2]	我不是壞，我是有創意。
+162	core.json.FODDER_PERS.xiaogui[0].lines[3]	我把龐總的椅子調低了兩吋，他還沒發現。
+163	core.json.FODDER_PERS.xiaogui[0].lines[4]	今天裝乖一天，明天加倍奉還。
+164	core.json.FODDER_PERS.xiaogui[1].enter	年輕人，我死了一百年，叫我前輩吧。
+165	core.json.FODDER_PERS.xiaogui[1].lines[0]	以前村裡沒這麼多規矩，人家說什麼你就做什麼。
+166	core.json.FODDER_PERS.xiaogui[1].lines[1]	我看起來小，但我把你們大人都看透了。
+167	core.json.FODDER_PERS.xiaogui[1].lines[2]	加班？我見過很多人加班到變成鬼，然後繼續加。
+168	core.json.FODDER_PERS.xiaogui[1].lines[3]	你們大人最愛說「為你好」。
+169	core.json.FODDER_PERS.xiaogui[1].lines[4]	喝茶？好，我請。……用你的錢。
+170	core.json.FODDER_PERS.xiaogui[2].enter	你們村有好多好東西，我能……看看嗎？
+171	core.json.FODDER_PERS.xiaogui[2].lines[0]	我收藏了三百顆鈕扣，每顆都有故事。
+172	core.json.FODDER_PERS.xiaogui[2].lines[1]	這顆是從冼小姐的外套上「借」來的。
+173	core.json.FODDER_PERS.xiaogui[2].lines[2]	別丟東西！你不要可以給我。
+174	core.json.FODDER_PERS.xiaogui[2].lines[3]	我的寶箱放在倉庫最底下，不准看。
+175	core.json.FODDER_PERS.xiaogui[2].lines[4]	收藏不是偷，是保存歷史。
+176	core.json.FODDER_PERS.xiaogui[3].enter	你去哪我就去哪！……可以嗎？
+177	core.json.FODDER_PERS.xiaogui[3].lines[0]	你今天做什麼？我可以跟著嗎？
+178	core.json.FODDER_PERS.xiaogui[3].lines[1]	我幫你搬東西！……搬不動，你幫我搬我。
+179	core.json.FODDER_PERS.xiaogui[3].lines[2]	別走那麼快，我腿短。
+180	core.json.FODDER_PERS.xiaogui[3].lines[3]	你下班能講故事給我聽嗎？
+181	core.json.FODDER_PERS.xiaogui[3].lines[4]	我不是黏人，只是不想一個鬼待著。
+182	core.json.FODDER_PERS.youhun[0].enter	請問……這裡是落魄村嗎？我飄了三晚。
+183	core.json.FODDER_PERS.youhun[0].lines[0]	我又迷路了，這次在倉庫裡。
+184	core.json.FODDER_PERS.youhun[0].lines[1]	地圖我看不懂，因為我不知道自己在地圖哪裡。
+185	core.json.FODDER_PERS.youhun[0].lines[2]	有人見過我家嗎？是一個像家的地方。
+186	core.json.FODDER_PERS.youhun[0].lines[3]	我跟著你飄，你別飄太快。
+187	core.json.FODDER_PERS.youhun[0].lines[4]	今天我找到廁所了，很有成就感。
+188	core.json.FODDER_PERS.youhun[1].enter	你好！初次見面，有興趣了解一下陰間保險嗎？
+189	core.json.FODDER_PERS.youhun[1].lines[0]	我生前賣保險，死了執照還有效。
+190	core.json.FODDER_PERS.youhun[1].lines[1]	保障範圍包括：魂飛、魄散、以及被龐總罵。
+191	core.json.FODDER_PERS.youhun[1].lines[2]	你不買沒關係，我明晚再來。每晚都來。
+192	core.json.FODDER_PERS.youhun[1].lines[3]	簽名？用手指點一下就行，不用血。
+193	core.json.FODDER_PERS.youhun[1].lines[4]	保費很便宜，一天一個冥幣，等於少吃半個包子。
+194	core.json.FODDER_PERS.youhun[2].enter	這村子很像我小時候住的那個……不過多了些鬼。
+195	core.json.FODDER_PERS.youhun[2].lines[0]	以前的包子大多了，我說真的。
+196	core.json.FODDER_PERS.youhun[2].lines[1]	我生前有台收音機，現在只記得它的聲音。
+197	core.json.FODDER_PERS.youhun[2].lines[2]	年輕人，別老盯著手機，看看月亮。
+198	core.json.FODDER_PERS.youhun[2].lines[3]	我那個年代，加班是有宵夜的。
+199	core.json.FODDER_PERS.youhun[2].lines[4]	沒什麼，想起些舊事，多飄一會兒。
+200	core.json.FODDER_PERS.youhun[3].enter	哪裡有位子就在哪裡飄，我很隨意。
+201	core.json.FODDER_PERS.youhun[3].lines[0]	做得完嗎？做不完明天做。
+202	core.json.FODDER_PERS.youhun[3].lines[1]	KPI 是什麼？可以吃嗎？
+203	core.json.FODDER_PERS.youhun[3].lines[2]	龐總罵我，我就當在聽風聲。
+204	core.json.FODDER_PERS.youhun[3].lines[3]	人生最重要的是開心，鬼生也是。
+205	core.json.FODDER_PERS.youhun[3].lines[4]	我飄得慢，但很少撞到東西。
+206	core.json.FODDER_PERS.zhiren[0].enter	打擾了！我是紙紮的，請不要在我旁邊點火。
+207	core.json.FODDER_PERS.zhiren[0].lines[0]	謝謝！麻煩了！不好意思！
+208	core.json.FODDER_PERS.zhiren[0].lines[1]	我的禮貌是用墨水畫上去的，擦不掉。
+209	core.json.FODDER_PERS.zhiren[0].lines[2]	請問能借個迴紋針嗎？我想把耳朵夾回去。
+210	core.json.FODDER_PERS.zhiren[0].lines[3]	冼小姐，你今天很漂亮。……我是紙，不會說謊。
+211	core.json.FODDER_PERS.zhiren[0].lines[4]	每晚下班我都跟大家說晚安，雖然大家都嚇跑了。
+212	core.json.FODDER_PERS.zhiren[1].enter	（小心翼翼地進村）別、別靠太近，我會破。
+213	core.json.FODDER_PERS.zhiren[1].lines[0]	今天濕度太高，我有點軟了。
+214	core.json.FODDER_PERS.zhiren[1].lines[1]	有人打噴嚏，我整個飛到門口了。
+215	core.json.FODDER_PERS.zhiren[1].lines[2]	膠帶是我最好的朋友。
+216	core.json.FODDER_PERS.zhiren[1].lines[3]	搬包子？好啊，但一次一個。
+217	core.json.FODDER_PERS.zhiren[1].lines[4]	我不怕死，我怕皺。
+218	core.json.FODDER_PERS.zhiren[2].enter	我的衣服是手繪的，陰間獨一無二，請慢慢欣賞。
+219	core.json.FODDER_PERS.zhiren[2].lines[0]	我的眉毛畫得好不好？那是阿婆最後一筆。
+220	core.json.FODDER_PERS.zhiren[2].lines[1]	我不做粗活，會掉色。
+221	core.json.FODDER_PERS.zhiren[2].lines[2]	其他紙人都是印刷的，我是原稿。
+222	core.json.FODDER_PERS.zhiren[2].lines[3]	照鏡子我最快，因為我只有一面。
+223	core.json.FODDER_PERS.zhiren[2].lines[4]	有人想跟我拍照嗎？別用閃光燈。
+224	core.json.FODDER_PERS.zhiren[3].enter	到。
+225	core.json.FODDER_PERS.zhiren[3].lines[0]	我的嘴是畫上去的，所以我不會笑。
+226	core.json.FODDER_PERS.zhiren[3].lines[1]	你講的笑話很好笑。（面無表情）
+227	core.json.FODDER_PERS.zhiren[3].lines[2]	上班，下班，摺起來。
+228	core.json.FODDER_PERS.zhiren[3].lines[3]	我沒意見。有意見也沒嘴說。
+229	core.json.FODDER_PERS.zhiren[3].lines[4]	今日天氣：適合紙。
+230	core.json.FODDER_PERS.zombie[0].enter	一、二！一、二！殭屍兵報到！
+231	core.json.FODDER_PERS.zombie[0].lines[0]	跳要整齊，不整齊的出列！
+232	core.json.FODDER_PERS.zombie[0].lines[1]	今天跳了一萬下，明天目標一萬零一下。
+233	core.json.FODDER_PERS.zombie[0].lines[2]	立正！……我一直都是立正。
+234	core.json.FODDER_PERS.zombie[0].lines[3]	操練是為了有一天不用操練。我等了兩百年。
+235	core.json.FODDER_PERS.zombie[0].lines[4]	保持隊形！不要跳去包子店！
+236	core.json.FODDER_PERS.zombie[1].enter	（打哈欠）……我進村了嗎？還是在做夢？
+237	core.json.FODDER_PERS.zombie[1].lines[0]	我邊跳邊睡也行，這是專業技能。
+238	core.json.FODDER_PERS.zombie[1].lines[1]	棺材太硬，地板太冷，我在找理想的床位。
+239	core.json.FODDER_PERS.zombie[1].lines[2]	叫醒我之前，請先預約。
+240	core.json.FODDER_PERS.zombie[1].lines[3]	今天早上我睡過頭兩百年，沒人叫我。
+241	core.json.FODDER_PERS.zombie[1].lines[4]	吃飯？……等我再睡一會兒。
+242	core.json.FODDER_PERS.zombie[2].enter	我不彎腰，不低頭，我只會跳。
+243	core.json.FODDER_PERS.zombie[2].lines[0]	龐總叫我坐下，我說我膝蓋不批准。
+244	core.json.FODDER_PERS.zombie[2].lines[1]	規矩就是規矩，兩百年前怎樣，現在也怎樣。
+245	core.json.FODDER_PERS.zombie[2].lines[2]	轉彎？我要先停，再轉身，再跳。很有原則。
+246	core.json.FODDER_PERS.zombie[2].lines[3]	你叫我改？我改了兩百年也改不了。
+247	core.json.FODDER_PERS.zombie[2].lines[4]	我不是固執，我是全身都硬。
+248	core.json.FODDER_PERS.zombie[3].enter	大家好！我是殭屍兵，但我內心是舞者！
+249	core.json.FODDER_PERS.zombie[3].lines[0]	跳得整齊是操練，跳得漂亮是藝術。
+250	core.json.FODDER_PERS.zombie[3].lines[1]	我自創了一個轉圈，不過轉完要人扶。
+251	core.json.FODDER_PERS.zombie[3].lines[2]	夜市有音樂，我就跳得特別起勁。
+252	core.json.FODDER_PERS.zombie[3].lines[3]	Pocong 是我的偶像，他跳得很有感情。
+253	core.json.FODDER_PERS.zombie[3].lines[4]	今晚下班，有人想看我表演嗎？
+254	core.json.GHOSTS.afu.trait +1	主角。等級跟隨村長等級成長。
+255	core.json.GHOSTS.baiwu.trait +1	帽子上寫什麼，就是什麼規定。
+256	core.json.GHOSTS.eguiking.trait +1 FLAGS=yue_only	肚大如鼓，永遠食唔飽。只認包子當工資。
+257	core.json.GHOSTS.heiwu.trait +1	話少。押送專家。
+258	core.json.GHOSTS.laojiang.trait +1	怕糯米：不能派去糯米田。睡過兩百年棺材，最懂棺材板。
+259	core.json.GHOSTS.mengpo.trait +1	煮了一千年湯。包子鋪大師傅。
+260	core.json.GHOSTS.n30_aswang.lore +1	菲律賓傳說中白天像普通人、晚上變形害人的鬼怪，用細長的舌頭吸食。
+261	core.json.GHOSTS.n30_aswang.say +1	白天我是普通人來的啦。
+262	core.json.GHOSTS.n30_aswang.trait +1	白天好正常，一入夜就變樣。
+263	core.json.GHOSTS.n30_baigujing.lore +1	《西遊記》裡由白骨化成的妖精，三次變化，被三次打倒。
+264	core.json.GHOSTS.n30_baigujing.trait +1	每日照鏡三個鐘。
+265	core.json.GHOSTS.n30_banshee.lore +1	愛爾蘭傳說中的報喪女妖，她一哭嚎，家裡就會有人死。
+266	core.json.GHOSTS.n30_banshee.trait +1	她一開口，整條村都要摀住耳朵。
+267	core.json.GHOSTS.n30_bunian.lore +1	馬來傳說中住在森林裡、凡人看不見的隱形族人。
+268	core.json.GHOSTS.n30_bunian.trait +1	派他去伐木，樹砍完了都沒人見過他。
+269	core.json.GHOSTS.n30_changgui.lore +1	傳說被老虎吃掉的人化成倀鬼，反過來替老虎引路害人，就是成語「為虎作倀」。
+270	core.json.GHOSTS.n30_changgui.trait +1	老虎不肯上班，他自己頂上。
+271	core.json.GHOSTS.n30_chehuo.lore +1	本作原創：騎摩托車趕外賣，綠燈都還沒亮。安全帽倒是保住了。
+272	core.json.GHOSTS.n30_chehuo.say +1	叭叭！借借！
+273	core.json.GHOSTS.n30_chehuo.trait +1	過馬路一定望三次（死後先學識）。
+274	core.json.GHOSTS.n30_chengsi.lore +1	本作原創：自助餐「食夠本」食到最後一碟。
+275	core.json.GHOSTS.n30_chengsi.say +1	仲有甜品未食！
+276	core.json.GHOSTS.n30_chengsi.trait +1	包子鋪他一個人吃掉一半。
+277	core.json.GHOSTS.n30_chochin.lore +1	日本「付喪神」的一種：舊燈籠裂開變成大嘴、伸出舌頭的妖怪。
+278	core.json.GHOSTS.n30_chochin.trait +1	夜市沒電，全靠它照著。
+279	core.json.GHOSTS.n30_churel.lore +1	印度和南亞傳說中，難產或分娩時死去的女人化成的鬼，雙腳是反的。
+280	core.json.GHOSTS.n30_churel.say +1	跟著我的腳印走？你會走錯路的哦。
+281	core.json.GHOSTS.n30_churel.trait +1	她走到哪裡，腳印就指向反方向。
+282	core.json.GHOSTS.n30_daji.lore +1	本作原創：網吧通宵打機打到最後一關，連 Game Over 都未見到。
+283	core.json.GHOSTS.n30_daji.say +1	GG，再來一場！
+284	core.json.GHOSTS.n30_daji.trait +1	叫他上班？他會先問有沒有 Wi-Fi。
+285	core.json.GHOSTS.n30_danxiao.lore +1	「膽小鬼」本來是罵人無膽的俗語；本作把這句說話變成一隻真的鬼。
+286	core.json.GHOSTS.n30_danxiao.trait +1	晚上不肯一個人去廁所。
+287	core.json.GHOSTS.n30_diansi.lore +1	本作原創：濕手去插插頭。頭髮從此再也沒有塌下來過。
+288	core.json.GHOSTS.n30_diansi.trait +1	一靠近插座就會全身抽動。
+289	core.json.GHOSTS.n30_diaosi.lore +1	民間傳說上吊而死的人化成的鬼，形象是吐出長舌、頸上掛著繩。
+290	core.json.GHOSTS.n30_diaosi.trait +1	舌頭比我的命還長，一講話就咬到。
+291	core.json.GHOSTS.n30_dongsi.lore +1	本作原創：去日本看雪，穿著拖鞋短褲。
+292	core.json.GHOSTS.n30_dongsi.trait +1	永遠披住張毯。
+293	core.json.GHOSTS.n30_dugui.lore +1	「賭鬼」是對嗜賭的人的俗稱；本作把這個說法變成一隻真的鬼。
+294	core.json.GHOSTS.n30_dugui.trait +1	叫他管帳？你敢就試試看。
+295	core.json.GHOSTS.n30_gashadokuro.lore +1	日本昭和年代（1960 年代）才流傳開的妖怪「がしゃどくろ」：由許多無人安葬的骸骨聚成的巨大骷髏。並非古籍記載。
+296	core.json.GHOSTS.n30_gashadokuro.trait +1	一餐要吃光整間包子鋪。
+297	core.json.GHOSTS.n30_genderuwo.lore +1	爪哇傳說中渾身是毛、像大猩猩的鬼怪，喜歡捉弄人。
+298	core.json.GHOSTS.n30_genderuwo.say +1	吼！誰把我的香蕉藏起來了？
+299	core.json.GHOSTS.n30_genderuwo.trait +1	喜歡捉弄人，常常把人家的拖鞋藏起來。
+300	core.json.GHOSTS.n30_guhangui.lore +1	粵語「孤寒」即吝嗇；本作把「孤寒鬼」這句罵人說話變成一隻真的鬼。
+301	core.json.GHOSTS.n30_guhangui.say +1	先算清楚，一分錢都不能少。
+302	core.json.GHOSTS.n30_guhangui.trait +1	一個銅錢都要咬一啖驗真假。
+303	core.json.GHOSTS.n30_guixinniang.lore +1	民間冥婚習俗裡的亡故新娘，穿紅嫁衣、蓋紅蓋頭。
+304	core.json.GHOSTS.n30_guixinniang.trait +1	每晚都在村口等，不知道在等誰。
+305	core.json.GHOSTS.n30_hanba.lore +1	古代傳說中引起旱災的怪物，《詩經》有「旱魃為虐」；後世說是屍變而成。
+306	core.json.GHOSTS.n30_hanba.trait +1	她一來，糯米田就全乾了。
+307	core.json.GHOSTS.n30_hannya.lore +1	日本能劇的鬼女面具，表現女人因嫉妒而化成的鬼，頭生雙角。
+308	core.json.GHOSTS.n30_hannya.trait +1	看到人家有新衣服就會冒煙。
+309	core.json.GHOSTS.n30_hantugalah.lore +1	馬來傳說中高瘦得像竹竿的鬼，galah 在馬來語就是長竿。　黑色靈異脫口秀 KS08《不要抬頭》：他其實很懶，整天看地上；越多人看他就越高，「國家銀行每開一次會我就高一次，連續高了三十五年」，跟吉隆坡房價一樣。
+310	core.json.GHOSTS.n30_hantugalah.trait +1	倉庫最高那一格，他一伸手就拿到。
+311	core.json.GHOSTS.n30_hanturaya.lore +1	馬來傳說中由主人供養的強大使魔，能化成主人的模樣做事，主人死前要把它傳給別人。
+312	core.json.GHOSTS.n30_hanturaya.trait +1	他會假扮主人去上班，所以打卡記錄很亂。
+313	core.json.GHOSTS.n30_jenglot.lore +1	印尼傳說（多見於爪哇、蘇門答臘）中長髮長指甲、最長約十二公分的小人形乾屍，據說要用血供養。
+314	core.json.GHOSTS.n30_jenglot.trait +1	頭髮比個身長三倍，洗頭要洗成晚。
+315	core.json.GHOSTS.n30_jerangkung.lore +1	馬來語 jerangkung 指人的骨架；馬來語辭典《Kamus Dewan》收有「hantu jerangkung」一詞，解作「死人的鬼」。民間把它想像成一副會走動的骷髏；1957 年的馬來電影《Hantu Jerangkung》令這個名字廣為人知。散骨、裝骨等情節是本作演繹。
+316	core.json.GHOSTS.n30_jerangkung.say +1	喀喀……等我裝返隻手先。
+317	core.json.GHOSTS.n30_jerangkung.trait +1	行路成日跌甩骨，要自己執返。
+318	core.json.GHOSTS.n30_jiugui.lore +1	「酒鬼」是對嗜酒的人的俗稱；本作把這個說法變成一隻真的鬼。
+319	core.json.GHOSTS.n30_jiugui.trait +1	酒罈抱得比命還緊（雖然命已經沒了）。
+320	core.json.GHOSTS.n30_kappa.lore +1	日本傳說住在河川的妖怪，頭頂的碟子乾了就會沒力，最愛吃青瓜。
+321	core.json.GHOSTS.n30_kappa.say +1	有沒有黃瓜啊？
+322	core.json.GHOSTS.n30_kappa.trait +1	收工要食三條青瓜。
+323	core.json.GHOSTS.n30_kasaobake.lore +1	日本「付喪神」的一種：舊雨傘用久了化成的妖怪，一隻眼、一隻腳、伸長舌頭。
+324	core.json.GHOSTS.n30_kasaobake.trait +1	落雨天特別興奮。
+325	core.json.GHOSTS.n30_kuchisake.lore +1	1979 年在日本流行的都市傳說：戴口罩的女人問路人「我漂亮嗎？」
+326	core.json.GHOSTS.n30_kuchisake.trait +1	最怕人答「麻麻地」。
+327	core.json.GHOSTS.n30_leipi.lore +1	本作原創：颳風下雨在山頂舉起鐵骨傘拍照。
+328	core.json.GHOSTS.n30_leipi.trait +1	打雷的時候千萬不要站在他旁邊。
+329	core.json.GHOSTS.n30_liulian.lore +1	本作原創：榴槤季在樹下等榴槤掉下來，結果等到了。
+330	core.json.GHOSTS.n30_liulian.say +1	貓山王來的啊，很香的！
+331	core.json.GHOSTS.n30_liulian.trait +1	身上永遠有陣榴槤味。
+332	core.json.GHOSTS.n30_maenak.lore +1	泰國最有名的鬼故事：Mae Nak 難產死後仍在家等丈夫 Mak，曾把手臂伸長去撿掉到屋下的青檸。
+333	core.json.GHOSTS.n30_maenak.trait +1	每晚都在門口等老公下班。
+334	core.json.GHOSTS.n30_maoshi.lore +1	「冒失鬼」是形容做事魯莽的人的俗語；本作把它變成一隻真的鬼。
+335	core.json.GHOSTS.n30_maoshi.say +1	不好意思！我不是故意的啦！
+336	core.json.GHOSTS.n30_maoshi.trait +1	叫他搬東西，十件壞三件。
+337	core.json.GHOSTS.n30_nopperabo.lore +1	日本傳說中臉上什麼都沒有的妖怪（のっぺらぼう），專門嚇夜歸人。
+338	core.json.GHOSTS.n30_nopperabo.trait +1	朝九晚五，從來沒遲到過（除了今天）。
+339	core.json.GHOSTS.n30_pelesit.lore +1	馬來傳說中蟋蟀模樣的使魔，常和 Polong 一起被主人派出去。
+340	core.json.GHOSTS.n30_pelesit.trait +1	叫起來整晚唧唧唧，沒有鬼睡得著。
+341	core.json.GHOSTS.n30_phiam.lore +1	泰國傳說坐在睡著的人胸口的鬼，也就是「鬼壓床」。
+342	core.json.GHOSTS.n30_phiam.trait +1	派他去顧倉庫，他坐著就睡著了。
+343	core.json.GHOSTS.n30_polong.lore +1	馬來傳說養在瓶子裡的使魔，主人用自己手指的血餵養，再派它去害人。
+344	core.json.GHOSTS.n30_polong.say +1	捧穩瓶子啊，不要打破！
+345	core.json.GHOSTS.n30_polong.trait +1	要有人捧著瓶子才肯動。
+346	core.json.GHOSTS.n30_qionggui.lore +1	民間年初有「送窮」的習俗，韓愈寫過《送窮文》，要送走的就是窮鬼。
+347	core.json.GHOSTS.n30_qionggui.trait +1	去冥街買東西永遠要講價。
+348	core.json.GHOSTS.n30_rokurokubi.lore +1	日本傳說晚上脖子會伸得很長的妖怪，外表是普通女人。
+349	core.json.GHOSTS.n30_rokurokubi.trait +1	晚上睡覺頭會到處跑。
+350	core.json.GHOSTS.n30_shanxiao.lore +1	古籍裡的山中精怪，傳說只有一隻腳；《荊楚歲時記》說新年燒爆竹就是為了嚇走它。
+351	core.json.GHOSTS.n30_shanxiao.trait +1	最驚過年：一聽到爆竹就躲上樹。
+352	core.json.GHOSTS.n30_shedu.lore +1	本作原創：去爬山想抄近路，坐下休息時剛好坐在一條蛇上。
+353	core.json.GHOSTS.n30_shedu.say +1	哎喲！它又咬我！
+354	core.json.GHOSTS.n30_shedu.trait +1	那條蛇跟他已經變成朋友了。
+355	core.json.GHOSTS.n30_shidu.lore +1	本作原創：吃了放了三天的外賣，人生最後一程是在廁所走完的。
+356	core.json.GHOSTS.n30_shidu.say +1	廁所在哪裡啊！
+357	core.json.GHOSTS.n30_shidu.trait +1	永遠攬住卷廁紙。
+358	core.json.GHOSTS.n30_taozhai.lore +1	民間說法：前世被欠債的人投胎來討債，多用來講敗家的子女。
+359	core.json.GHOSTS.n30_taozhai.trait +1	欠單上面每個名字都是真的。
+360	core.json.GHOSTS.n30_tikbalang.lore +1	菲律賓傳說中馬頭長腿的山林精怪，會讓旅人迷路。
+361	core.json.GHOSTS.n30_tikbalang.say +1	條路？我帶你行……行到天光。
+362	core.json.GHOSTS.n30_tikbalang.trait +1	帶他出門一定迷路。
+363	core.json.GHOSTS.n30_vetala.lore +1	印度傳說附在屍體上的鬼，倒掛在樹上；故事集《僵屍鬼故事二十五則》裡它不停給國王出謎題。
+364	core.json.GHOSTS.n30_vetala.trait +1	你一答對，它就飛回樹上，搬它回村要搬好多趟。
+365	core.json.GHOSTS.n30_wutou.lore +1	民間傳說被斬首而死的鬼，常常捧著自己的頭出現。
+366	core.json.GHOSTS.n30_wutou.say +1	你有沒有看到我的頭？在我手上。
+367	core.json.GHOSTS.n30_wutou.trait +1	看路靠手上那顆頭，所以常常撞牆。
+368	core.json.GHOSTS.n30_xiangcai.lore +1	本作原創：去泰國騎大象自拍，大象也想跟他合照。
+369	core.json.GHOSTS.n30_xiangcai.trait +1	可以從門縫下面進屋。
+370	core.json.GHOSTS.n30_xiaosi.lore +1	本作原創：看棟篤笑笑到斷氣，笑容從此收不回來。
+371	core.json.GHOSTS.n30_xiaosi.say +1	哈哈哈……不要再講了！
+372	core.json.GHOSTS.n30_xiaosi.trait +1	他一笑，整條村都跟著笑。
+373	core.json.GHOSTS.n30_xiasi.lore +1	本作原創：看鬼片看到一半，被貓跳上肩膀嚇死。
+374	core.json.GHOSTS.n30_xiasi.trait +1	他自己都常常被自己嚇到。
+375	core.json.GHOSTS.n30_yangui.lore +1	「煙鬼」是對煙癮很大的人的俗稱；本作把這個說法變成一隻真的鬼。
+376	core.json.GHOSTS.n30_yangui.trait +1	叫他不要在倉庫抽菸，他說「最後一口」。
+377	core.json.GHOSTS.n30_yecha.lore +1	民間傳說中青面獠牙、手持鋼叉的惡鬼。
+378	core.json.GHOSTS.n30_yecha.say +1	邊個夠膽過我條叉？
+379	core.json.GHOSTS.n30_yecha.trait +1	把鋼叉每晚都要擦三次。
+380	core.json.GHOSTS.n30_yesi.lore +1	本作原創：冬至一口吞了三顆湯圓，從此對湯圓又愛又恨。
+381	core.json.GHOSTS.n30_yesi.trait +1	冬至最危險。
+382	core.json.GHOSTS.n30_yezi.lore +1	本作原創：在沙灘椰子樹下睡午覺，一睡就是永遠。
+383	core.json.GHOSTS.n30_yezi.say +1	小心頭頂呀！
+384	core.json.GHOSTS.n30_yezi.trait +1	永遠不肯站在椰子樹下面。
+385	core.json.GHOSTS.n30_yukionna.lore +1	日本雪國傳說中的白衣女妖，暴風雪夜出現，呼出的氣能把人凍死。
+386	core.json.GHOSTS.n30_yukionna.say +1	冷不冷啊？我覺得剛剛好。
+387	core.json.GHOSTS.n30_yukionna.trait +1	她一進倉庫，壽包馬上變急凍。
+388	core.json.GHOSTS.n30_zhongshu.lore +1	本作原創：大熱天時排隊買限量波鞋，排到最後一個。
+389	core.json.GHOSTS.n30_zhongshu.say +1	熱到溶呀……
+390	core.json.GHOSTS.n30_zhongshu.trait +1	手上那支冰棒永遠吃不完。
+391	core.json.GHOSTS.n30_zipai.lore +1	本作原創：為了拍一張美照，退後一步踩到香蕉皮。到今天都還沒刪那張照片。
+392	core.json.GHOSTS.n30_zipai.say +1	等等，再影多張！
+393	core.json.GHOSTS.n30_zipai.trait +1	死了也要打卡。
+394	core.json.GHOSTS.penanggal.trait +1	每天收工要泡倉庫那缸醋。從此只做一份工。
+395	core.json.GHOSTS.pg_ex.lore +2	黑色靈異脫口秀 KS111《鬼可以趕，債趕不走》：分手第二天吃火鍋，被一顆魚丸噎死。之後住進他家的電梯，師傅來了說「不是鬧鬼，是討債」。
+396	core.json.GHOSTS.pg_ex.say +2	七年。我說什麼他都是「哦」。我有說錯嗎？
+397	core.json.GHOSTS.pg_ex.trait +2	住在電梯裡，每層都停。沒人敢說她。
+398	core.json.GHOSTS.pg_ji.lore +2	《聊齋志異·章阿端》：「人死為鬼，鬼死為聻。鬼之畏聻，猶人之畏鬼也。」連鬼都怕他。
+399	core.json.GHOSTS.pg_ji.say +2	我做人做到死，做鬼又做到死。現在我是聻……下一份工作是什麼，沒人告訴我。
+400	core.json.GHOSTS.pg_ji.trait +2	透明到冼小姐點名時每次都記他缺席。
+401	core.json.GHOSTS.pg_landlady.lore +2	黑色靈異脫口秀 KS115《我講第二次》：文良港三層排屋隔成十間房，每間五百。十一點後不准洗澡、有事 ApaKhabar。連自己的房間都租出去，睡雜物房不開冷氣，三十六度悶死。她的自動回覆「收到」，之後還回了半年。
+402	core.json.GHOSTS.pg_landlady.say +2	十一點之後不准洗澡。我說第二次！
+403	core.json.GHOSTS.pg_landlady.trait +2	派她管倉庫，每格都隔成兩格。
+404	core.json.GHOSTS.pg_songding.lore +2	《列異傳》／《搜神記·宋定伯捉鬼》：宋定伯夜行遇鬼，自稱新鬼，問出鬼最怕人吐口水，背著鬼進市集，鬼變成羊，他就把羊賣了一千五百錢。
+405	core.json.GHOSTS.pg_songding.say +2	我教他怎麼當鬼，他教我怎麼當羊。最後收錢的是他。
+406	core.json.GHOSTS.pg_songding.title +1	被宋定伯賣了一千五百錢
+407	core.json.GHOSTS.pg_songding.trait +2	很容易相信人。去冥街買東西，人家開什麼價他都照付。
+408	core.json.GHOSTS.pg_tuimo.lore +2	《幽明錄·新死鬼》：新死的鬼餓得皮包骨，老鬼教他去人家家裡推磨顯靈，他推了一整晚，主人家只當是老天幫忙，一粒米都沒給。
+409	core.json.GHOSTS.pg_tuimo.say +2	我推了一整晚的磨，他們說是「老天爺幫忙」。……我的功勞，又被拿走了。
+410	core.json.GHOSTS.pg_tuimo.trait +2	派去包子鋪磨麵粉，一個頂三個，但要有人誇他。
+411	core.json.GHOSTS.pocong.trait +1	很想找份工，可惜只會跳。
+412	core.json.GHOSTS.pontianak.trait +1	後頸釘著一根棺材釘。不上夜班。
+413	core.json.GHOSTS.tianhua.trait +1	倉庫最上面那一層，只有她拿得到。腰不好：不能派去伐木、割稻。
+414	core.json.GHOSTS.toyol.trait +1	在倉庫打工時，每分鐘會「撿到」一些冥幣。
+415	core.json.GHOSTS.xiaozhi.trait +1	怕火。手巧，包子包得特別好看。
+416	core.json.NICKS[0] +1	阿強
+417	core.json.NICKS[10] +1	阿彬
+418	core.json.NICKS[11] +1	阿娟
+419	core.json.NICKS[12] +1	阿豪
+420	core.json.NICKS[13] +1	阿蓮
+421	core.json.NICKS[14] +1	阿龍
+422	core.json.NICKS[15] +1	阿玲
+423	core.json.NICKS[16] +1	阿發
+424	core.json.NICKS[17] +1	阿輝
+425	core.json.NICKS[18] +1	阿英
+426	core.json.NICKS[19] +1	阿德
+427	core.json.NICKS[21] +1	阿傑
+428	core.json.NICKS[22] +1	阿貴
+429	core.json.NICKS[23] +1	阿秀
+430	core.json.NICKS[2] +1	阿珍
+431	core.json.NICKS[3] +1	阿華
+432	core.json.NICKS[4] +1	阿妹
+433	core.json.NICKS[5] +1	阿Ben
+434	core.json.NICKS[6] +1	阿財
+435	core.json.NICKS[7] +1	阿喜
+436	core.json.NICKS[8] +1	阿旺
+437	core.json.POSTS.boss.desc +1	升級建築省棺材板（看等級）
+438	core.json.POSTS.bun.desc +1	糯米→壽包（看智力）
+439	core.json.POSTS.camp.desc +1	練嚇功：吃壽包，練出更嚇人的招（看武力）
+440	core.json.POSTS.plank.desc +1	槐木→棺材板（看力量）
+441	core.json.POSTS.rice.desc +1	產出糯米（看鬼怪等級）
+442	core.json.POSTS.store.desc +1	提高倉庫容量（看武力）
+443	core.json.POSTS.wood.desc +1	產出槐木（看鬼怪等級）
+444	core.json.SCENE_ORDER[0][0]	序章・最後一個「好」
+445	core.json.SCENE_ORDER[2][0]	第一章・餓鬼搶包
+446	core.json.SCENE_ORDER[3][0]	第二章・小鬼當家
+447	core.json.SCENE_ORDER[4][0]	支線・天花板上的哎喲
+448	core.json.SCENE_ORDER[5][0]	第三章・湘西來的乘客
+449	core.json.SCENE_ORDER[6][0]	第四章・香蕉樹下
+450	core.json.SCENE_ORDER[7][0]	第五章・飛頭與裹屍布
+451	core.json.SCENE_ORDER[8][0]	第六章・地府集團
+452	core.json.SCENE_ORDER[9][0]	尾聲・假條
+453	core.json.SKILLS.afu.desc +1	劈向前方敵人並嚇退；對腳軟目標追擊。
+454	core.json.SKILLS.baiwu.desc +1	全場敵人嚇彈起，順便生財。
+455	core.json.SKILLS.egui.desc +1	搶咬一口並回血。
+456	core.json.SKILLS.eguiking.desc +1	咬一大口，回復傷害 40% 的血；對腳軟目標追擊。
+457	core.json.SKILLS.heiwu.desc +1	鎖鏈橫掃全場；對嚇彈起目標追擊。
+458	core.json.SKILLS.laojiang.desc +1	一跳撞飛前方敵人，使其嚇彈起。
+459	core.json.SKILLS.mengpo.desc +1	全隊回復 30% 血量，並讓敵人「忘記」積攢的能量。
+460	core.json.SKILLS.n30_aswang.desc +1	舌頭像吸管一樣插住，吸走大量血量。
+461	core.json.SKILLS.n30_baigujing.desc +1	送出飛吻變骷髏咬一口，吸回血量。
+462	core.json.SKILLS.n30_banshee.desc +1	一聲尖叫震開全場；對腳軟目標追擊。
+463	core.json.SKILLS.n30_bunian.desc +1	消失後在敵人背後出現，一拍削掉大量能量。
+464	core.json.SKILLS.n30_changgui.desc +1	吹口哨，小老虎撲上去；對腳軟目標追擊。
+465	core.json.SKILLS.n30_chehuo.desc +1	催油門衝過去，碰一聲撞開敵人。
+466	core.json.SKILLS.n30_chengsi.desc +1	挺著大肚撞開敵人，順便吃回一點血。
+467	core.json.SKILLS.n30_chochin.desc +1	張開大嘴咬兩下，噴出一團火。
+468	core.json.SKILLS.n30_churel.desc +1	倒著衝過去一頂，嚇退敵人；對被嚇退的目標追擊。
+469	core.json.SKILLS.n30_daji.desc +1	狂按手掣，按鍵連打四下。
+470	core.json.SKILLS.n30_danxiao.desc +1	閉著眼亂揮三下，誤打誤撞嚇退敵人。
+471	core.json.SKILLS.n30_diansi.desc +1	插頭放電劈過全場，敵人電到腳軟。
+472	core.json.SKILLS.n30_diaosi.desc +1	舌頭從頭頂抽下來，把敵人抽到嚇彈起。
+473	core.json.SKILLS.n30_dongsi.desc +1	一個噴嚏射出冰柱，凍住敵人腳軟；對腳軟目標追擊。
+474	core.json.SKILLS.n30_dugui.desc +1	骰子加飛牌連打三下，順手贏走冥幣。
+475	core.json.SKILLS.n30_gashadokuro.desc +1	巨大骨手拍落全場；對嚇彈起目標追擊。
+476	core.json.SKILLS.n30_genderuwo.desc +1	跳起雙拳搥地，把敵人震到嚇彈起。
+477	core.json.SKILLS.n30_guhangui.desc +1	算盤一摑，算珠彈飛，還要你賠錢。
+478	core.json.SKILLS.n30_guixinniang.desc +1	繡球拋過去，全場敵人嚇彈起。
+479	core.json.SKILLS.n30_hanba.desc +1	推出一波波熱浪烤全場，敵人熱到洩氣。
+480	core.json.SKILLS.n30_hannya.desc +1	帶著殘影暴衝過去，雙爪交叉抓兩下並嚇退。
+481	core.json.SKILLS.n30_hantugalah.desc +1	一步跨過去，從高處彎腰彈額頭，彈到腳軟。
+482	core.json.SKILLS.n30_hanturaya.desc +1	黑影漲高罩落全場，敵人腳軟。
+483	core.json.SKILLS.n30_jenglot.desc +1	原地一轉，長髮掃開全場。
+484	core.json.SKILLS.n30_jerangkung.desc +1	拆下前臂丟出去，打中再飛回來，一共兩下。
+485	core.json.SKILLS.n30_jiugui.desc +1	醉醺醺整個撲過去，撞開敵人。
+486	core.json.SKILLS.n30_kappa.desc +1	禮貌地鞠躬，頭頂的水潑過去，敵人滑倒。
+487	core.json.SKILLS.n30_kasaobake.desc +1	單腳跳過去，長舌一舔，敵人嚇到退開。
+488	core.json.SKILLS.n30_kuchisake.desc +1	「我漂亮嗎？」剪刀咔嚓兩下。
+489	core.json.SKILLS.n30_leipi.desc +1	舉起破傘招雷，劈中全場嚇彈起。
+490	core.json.SKILLS.n30_liulian.desc +1	從背後掏出榴槤甩過去；對腳軟目標追擊。
+491	core.json.SKILLS.n30_maenak.desc +1	手臂一直伸長抓住敵人；對腳軟目標追擊，吸回血量。
+492	core.json.SKILLS.n30_maoshi.desc +1	絆倒撲過去一頭撞中，敵人腳軟。
+493	core.json.SKILLS.n30_nopperabo.desc +1	公事包一記上勾，敵人飛上半空。
+494	core.json.SKILLS.n30_pelesit.desc +1	彈起一大跳撲上去咬；對嚇彈起目標追擊。
+495	core.json.SKILLS.n30_phiam.desc +1	一屁股坐下去，敵人腳軟動彈不得。
+496	core.json.SKILLS.n30_polong.desc +1	從瓶口竄出去咬一口，吸血回來。
+497	core.json.SKILLS.n30_qionggui.desc +1	翻出空口袋，飛蛾撲向全場，削掉敵人能量。
+498	core.json.SKILLS.n30_rokurokubi.desc +1	脖子伸長一頭撞過去；對嚇彈起目標追擊。
+499	core.json.SKILLS.n30_shanxiao.desc +1	單腳跳過去、長臂掃兩下；對嚇彈起目標追擊。
+500	core.json.SKILLS.n30_shedu.desc +1	屁股上的蛇撲出去咬一口，吸回血量。
+501	core.json.SKILLS.n30_shidu.desc +1	轉身一團綠雲，全場燻開。
+502	core.json.SKILLS.n30_taozhai.desc +1	紅油一潑，敵人滑倒、氣到洩氣。
+503	core.json.SKILLS.n30_tikbalang.desc +1	轉身一記後踢，把敵人踢上半空。
+504	core.json.SKILLS.n30_vetala.desc +1	倒吊從天而降臉貼臉大叫，嚇到敵人腳軟、能量清走一截。
+505	core.json.SKILLS.n30_wutou.desc +1	自己個頭當保齡球滾過去，全場腳軟。
+506	core.json.SKILLS.n30_xiangcai.desc +1	扁成紙片橫削兩下；對嚇彈起目標追擊。
+507	core.json.SKILLS.n30_xiaosi.desc +1	爆笑傳染全場，敵人笑到洩氣。
+508	core.json.SKILLS.n30_xiasi.desc +1	突然暴漲大叫，全場敵人嚇到彈開。
+509	core.json.SKILLS.n30_yangui.desc +1	吐出大煙圈套住敵人的頭，嗆到削掉能量。
+510	core.json.SKILLS.n30_yecha.desc +1	一步踏前直刺，嚇退敵人；對腳軟目標追擊。
+511	core.json.SKILLS.n30_yesi.desc +1	把卡著的湯圓咳出去，正中額頭嚇退。
+512	core.json.SKILLS.n30_yezi.desc +1	抬頭一指，天上掉個椰子砸中，敵人腳軟。
+513	core.json.SKILLS.n30_yukionna.desc +1	呼出冰霧凍住全場，敵人腳軟、能量凍結一截。
+514	core.json.SKILLS.n30_zhongshu.desc +1	一道烈日照落全場，敵人曬到洩氣。
+515	core.json.SKILLS.n30_zipai.desc +1	閃光燈一閃，再踩香蕉皮滑過去，鏟到敵人腳軟。
+516	core.json.SKILLS.penanggal.desc +1	飛頭撲咬，吸血 50%；對嚇彈起目標追擊。
+517	core.json.SKILLS.pg_ex.desc +1	一句「我有講錯嗎？」全場啞口無言，跪低。
+518	core.json.SKILLS.pg_ji.desc +1	淡到幾乎看不見，所到之處連鬼都覺得很累，全場削能量。
+519	core.json.SKILLS.pg_landlady.desc +1	大聲宣讀屋規，全場被罰款；講第二次嗰陣仲會加租。
+520	core.json.SKILLS.pg_songding.desc +1	一變成羊就衝過去頂人，頂完才想起自己是鬼。
+521	core.json.SKILLS.pg_tuimo.desc +1	推住石磨原地轉圈，磨到全場頭暈。
+522	core.json.SKILLS.pocong.desc +1	跳起壓向全場；對腳軟目標追擊。
+523	core.json.SKILLS.pontianak.desc +1	長髮捲住嚇彈起的敵人砸向地面（追擊嚇彈起，造成腳軟）。
+524	core.json.SKILLS.shuigui.desc +1	拖倒敵人。
+525	core.json.SKILLS.tianhua.desc +1	從天花板掉下來壓住敵人，造成腳軟；對嚇彈起目標追擊。（掉下來以後，請幫她推上去。）
+526	core.json.SKILLS.toyol.desc +1	偷走敵人能量與冥幣，並嚇退。
+527	core.json.SKILLS.xiaogui.desc +1	從背後偷襲。
+528	core.json.SKILLS.xiaozhi.desc +1	紙錢撒滿全場，所有敵人腳軟。
+529	core.json.SKILLS.youhun.desc +1	一陣陰風，嚇退敵人。
+530	core.json.SKILLS.zhiren.desc +1	鋒利的紙邊。
+531	core.json.SKILLS.zombie.desc +1	撞飛敵人。
+532	ghost_join.json.n30_baigujing.beats[4].text +2	變！
+533	ghost_join.json.n30_bunian.beats[4].text	（只有一個名牌）
+534	ghost_join.json.n30_bunian.beats[5].text	（名牌點頭）
+535	ghost_join.json.n30_changgui.beats[5].text	大王？
+536	ghost_join.json.n30_changgui.beats[6].text	（後面什麼都沒有）
+537	ghost_join.json.n30_danxiao.beats[4].text	咚——！！
+538	ghost_join.json.n30_danxiao.beats[6].text	（縮回地底）
+539	ghost_join.json.n30_dugui.beats[5].text +1	花！
+540	ghost_join.json.n30_dugui.beats[6].text	字！
+541	ghost_join.json.n30_dugui.beats[8].text	再來！
+542	ghost_join.json.n30_genderuwo.beats[4].text	拖鞋飛進來！
+543	ghost_join.json.n30_genderuwo.beats[5].text	（撿回來）
+544	ghost_join.json.n30_guhangui.beats[4].text	（小小聲）砰。
+545	ghost_join.json.n30_guixinniang.beats[4].text	轎夫：要加班費！
+546	ghost_join.json.n30_hanba.beats[4].text	好熱……
+547	ghost_join.json.n30_hanba.beats[5].text	（字融化了）
+548	ghost_join.json.n30_hantugalah.beats[4].text	（頭在畫面上面）
+549	ghost_join.json.n30_hantugalah.beats[5].text	往上看！
+550	ghost_join.json.n30_hantugalah.beats[7].text	（自己縮了下來）
+551	ghost_join.json.n30_hanturaya.beats[5].text	（握手）歡迎！
+552	ghost_join.json.n30_jenglot.beats[4].text	（在哪裡？）
+553	ghost_join.json.n30_jerangkung.beats[7].text	（拼回去了）
+554	ghost_join.json.n30_jiugui.beats[6].text	（整罈酒很重）
+555	ghost_join.json.n30_maoshi.beats[4].text	哐！「新成員加入」
+556	ghost_join.json.n30_pelesit.beats[4].text	唧！
+557	ghost_join.json.n30_pelesit.beats[5].text	唧唧！
+558	ghost_join.json.n30_pelesit.beats[6].text	唧唧唧！
+559	ghost_join.json.n30_pelesit.beats[7].text	多謝！
+560	ghost_join.json.n30_polong.beats[5].text	（滾滾滾）
+561	ghost_join.json.n30_qionggui.beats[4].text	【出場特效】
+562	ghost_join.json.n30_qionggui.beats[5].text	……（沒付錢，停了）
+563	ghost_join.json.n30_shanxiao.beats[4].text	劈哩啪啦！
+564	ghost_join.json.n30_shanxiao.beats[6].text	（跳上了樹）
+565	ghost_join.json.n30_taozhai.beats[4].text	簽收！
+566	ghost_join.json.n30_wutou.beats[5].text	（頭飛過牌坊）
+567	ghost_join.json.n30_wutou.beats[6].text	接住！
+568	ghost_join.json.n30_yangui.beats[7].text	（在抽第二根了）
+569	ghost_join.json.n30_yecha.beats[4].text	證件！
+570	ghost_join.json.n30_yecha.beats[6].text	……我也沒有。
+571	ghost_join.json.pg_tuimo.beats[5].text	（沒有磨？）
+572	market.json.raw.st_yeketan	第 2 章中間料（村子工坊燒）
+573	market.json.streets[1].lock	第 1 道市集考核達標開放
+574	market.json.streets[2].lock	第 2 道市集考核達標開放
+575	market.json.streets[3].lock	第 3 道市集考核達標開放
+576	market.json.streets[4].lock	第 3 章起、回陽間帶到第一批貨源才開
+577	market.json.streets[4].reno	裝修中・陽間貨源洽談中
+578	market.json.system.st_biaoge	第 6 章 KPI 交考核必需品
+579	market.json.system.st_chuanpiao	第 4 章拔營劇情道具
+580	market.json.system.st_daka	第 6 章過勞營業道具打卡鐘
+581	market.json.system.st_duihuan	市集管理處匯兌
+582	market_goods_live.json.GOODS.m_c3_tehlah.n +2	Tehlah 紙紮電動轎（不會跳）
+583	market_goods_live.json.STATIONS.st_c2_bagua.how	椰殼磨亮，鑲一塊鏡。小鬼照到自己，嚇得把錢掉下。
+584	market_goods_live.json.STATIONS.st_c2_banlan.how	甘榜竹林摘回來的斑蘭葉，蒸到整條村都聞得到——Toyol 聞到就來。
+585	market_goods_live.json.STATIONS.st_c2_kudai.how	八個口袋，個個有扣。Toyol 摸了一整晚，只摸到自己的手。
+586	market_goods_live.json.STATIONS.st_c2_lingdang.how	戴上手，一動就響。賣得越多，小鬼越難下手。
+587	market_goods_live.json.STATIONS.st_c2_xianjing.how	膠繩拉一條，銅鈴掛一排。誰偷東西，整條街都聽得到。
+588	market_goods_live.json.STATIONS.st_c3_bangtui.how	把腿紮緊，叫你走就走，別老是跳來跳去。
+589	market_goods_live.json.STATIONS.st_c3_huangfu.how	夾住額頭那張紙，風再大也吹不掉。
+590	market_goods_live.json.STATIONS.st_c3_jiuniang.how	糯米加井水發酵，喝完腿沒那麼僵，跳也跳得高一點。
+591	market_goods_live.json.STATIONS.st_c3_luichar.how	整隊人背同一款，排隊排到義莊門口。
+592	market_goods_live.json.STATIONS.st_c3_luichar.n	Lui Char 屍隊同款帆布包攤
+593	market_goods_live.json.STATIONS.st_c3_modou.how	彈一下，一條黑線；彈兩下，整隊站得筆直。
+594	market_goods_live.json.STATIONS.st_c3_taomu.how	古道旁那棵桃樹砍下來的，握柄已經磨得發亮。
+595	market_goods_live.json.STATIONS.st_c3_tehlah.how	抬轎不用人，坐上去自己走——跟屍隊不一樣，它不用跳。
+596	market_goods_live.json.STATIONS.st_c3_tongling.how	走一步響一下，領隊不用回頭也知道你有沒有脫隊。
+597	market_goods_live.json.STATIONS.st_c3_zong.how	禾稈草燻足三天三夜，屍隊走到哪，香到哪。
+598	market_goods_live.json.STATIONS.st_c4_baihua.how	雞蛋花香飄過來，不一定是她——可能是你的髮夾。
+599	market_goods_live.json.STATIONS.st_c4_beixin.how	碼頭搬貨搬到天亮，背心濕了又乾，乾了又濕。
+600	market_goods_live.json.STATIONS.st_c4_duckson.how	長髮洗完不用再掛上樹晾，一吹就乾。
+601	market_goods_live.json.STATIONS.st_c4_jingdun.how	香蕉莖夠韌，擋得住指甲，擋不住樹上那陣笑聲。
+602	market_goods_live.json.STATIONS.st_c4_kebaya.how	娘惹手繡花樣，穿上像去喝喜酒——別挑白色。
+603	market_goods_live.json.STATIONS.st_c4_luichar.how	蕉葉綠，碼頭限定，排隊排到水裡去。
+604	market_goods_live.json.STATIONS.st_c4_tieding.how	傳說一根釘子釘進她的後頸，她就變回人。我們做成護頸——自己戴，安心點。
+605	market_goods_live.json.STATIONS.st_c4_xiekou.how	扣好紅鞋扣，走夜路不怕掉鞋——掉了也沒人敢撿。
+606	market_goods_live.json.STATIONS.st_c4_zhaxiangjiao.how	炸得咔咔響，香到樹上那位都探頭下來。
+607	market_goods_live.json.STATIONS.st_c5_baizhou.how	清清淡淡，吃完好好上路。鹹蛋幫你剝好——你全身裹著，不方便。
+608	market_goods_live.json.STATIONS.st_c5_bolizui.how	擺在窗口閃閃發光，飛頭看見都要繞路。
+609	market_goods_live.json.STATIONS.st_c5_jingji.how	鄉下人在屋邊種帶刺的植物，讓飛頭不敢低飛——我們做成欄柵，拼好就能用。
+610	market_goods_live.json.STATIONS.st_c5_jingquan.how	頭飛出去之前戴好，回來對位一秒搞定。
+611	market_goods_live.json.STATIONS.st_c5_lalian.how	不用再找人幫你解繩，自己一拉就行——Pocong 都在排隊。
+612	market_goods_live.json.STATIONS.st_c5_neckflip.how	追劇不用飛出去，在棺材裡看到天亮。
+613	market_goods_live.json.STATIONS.st_c5_shalong.how	一塊布，男女老少都能穿，穿著睡覺也行。
+614	market_goods_live.json.STATIONS.st_c5_xiangnang.how	跳到半路忘了回哪個墳？聞一聞就找到路。
+615	market_goods_live.json.STATIONS.st_c6_biandang.how	八點發、九點涼、十點吃，十一點還在做。
+616	market_goods_live.json.STATIONS.st_c6_canquan.how	一張餐券吃一頓，過了十二點就作廢——跟你的假期一樣。
+617	market_goods_live.json.STATIONS.st_c6_dakaqiang.how	一槍一個印，遲到一分鐘都抹不掉。
+618	market_goods_live.json.STATIONS.st_c6_diaosheng.how[0] FLAGS=yue_only	條繩掛喺頸度，放咗工都除唔低。
+619	market_goods_live.json.STATIONS.st_c6_diaosheng.how[1]	繩子掛在脖子上，下了班也摘不下來。
+620	market_goods_live.json.STATIONS.st_c6_lifu.how	升職典禮穿一次就收起來——因為下一次不知道是什麼時候。
+621	market_goods_live.json.STATIONS.st_c6_luichar.how	董事會每人一個，你那個裡面只有會議紀錄。
+622	market_goods_live.json.STATIONS.st_c6_tehlah.how	自動駕駛，自動回公司，自動加班。
+623	market_goods_live.json.STATIONS.st_c6_wenjia.how	擋得住老闆丟過來的文件，擋不住他接著打來的電話。
+624	market_goods_live.json.STATIONS.st_c6_xiongzhang.how	金光閃閃，別在胸前，工資也沒加。
+625	market_new_stalls.json.GOODS.m_c1_dun.mat +1	竹篾＋棺材板
+626	market_new_stalls.json.GOODS.m_c1_huaihua.mat +1	槐花＋糯米＋井水
+627	market_new_stalls.json.GOODS.m_c1_mianao.mat +1	竹紙＋禾稈草（填充）
+628	market_new_stalls.json.GOODS.m_c1_xianghuo.mat +2	竹紙＋香灰
+629	market_new_stalls.json.GOODS.m_c2_bagua.mat +1	椰殼＋鏡片
+630	market_new_stalls.json.GOODS.m_c2_banlan.mat +1	糯米＋斑蘭葉（甘榜竹林副產）
+631	market_new_stalls.json.GOODS.m_c2_kudai.mat +1	竹紙＋膠扣
+632	market_new_stalls.json.GOODS.m_c2_xianjing.mat +2	膠繩＋銅鈴
+633	market_new_stalls.json.GOODS.m_c3_bangtui.mat +1	禾稈草＋布條
+634	market_new_stalls.json.GOODS.m_c3_huangfu.mat +1	竹紙＋硃砂
+635	market_new_stalls.json.GOODS.m_c3_jiuniang.mat +1	糯米＋井水
+636	market_new_stalls.json.GOODS.m_c3_luichar.mat +2	陽間貨源
+637	market_new_stalls.json.GOODS.m_c3_modou.mat +1	茶墨＋繩
+638	market_new_stalls.json.GOODS.m_c3_taomu.mat +1	桃木（古道副產）
+639	market_new_stalls.json.GOODS.m_c3_tongling.mat +1	銅＋竹
+640	market_new_stalls.json.GOODS.m_c3_zong.mat +1	糯米＋禾稈草（燻）＋竹葉
+641	market_new_stalls.json.GOODS.m_c4_baihua.mat +1	竹紙＋白花
+642	market_new_stalls.json.GOODS.m_c4_beixin.mat +1	竹紙＋魚網
+643	market_new_stalls.json.GOODS.m_c4_jingdun.mat +1	香蕉莖
+644	market_new_stalls.json.GOODS.m_c4_kebaya.mat +1	竹紙＋蕉葉染
+645	market_new_stalls.json.GOODS.m_c4_tieding.mat +1	鐵釘＋竹篾
+646	market_new_stalls.json.GOODS.m_c4_xiekou.mat +1	竹紙＋紅染
+647	market_new_stalls.json.GOODS.m_c4_zhaxiangjiao.mat +1	香蕉＋椰油
+648	market_new_stalls.json.GOODS.m_c5_baizhou.mat +1	糯米＋井水＋鹹蛋
+649	market_new_stalls.json.GOODS.m_c5_bolizui.mat +1	回收站玻璃
+650	market_new_stalls.json.GOODS.m_c5_jingji.mat +1	竹棚料＋荊棘
+651	market_new_stalls.json.GOODS.m_c5_jingquan.mat +1	竹紙＋棉
+652	market_new_stalls.json.GOODS.m_c5_lalian.mat +1	竹紙＋報紙漿拉鍊
+653	market_new_stalls.json.GOODS.m_c5_shalong.mat +1	竹紙＋染料
+654	market_new_stalls.json.GOODS.m_c6_biandang.mat +1	糯米＋報紙漿盒
+655	market_new_stalls.json.GOODS.m_c6_canquan.mat +1	竹紙＋碳粉
+656	market_new_stalls.json.GOODS.m_c6_dakaqiang.mat +1	碳粉＋竹
+657	market_new_stalls.json.GOODS.m_c6_diaosheng.mat +1	墨＋繩
+658	market_new_stalls.json.GOODS.m_c6_lifu.mat +1	西裝＋金箔紙
+659	market_new_stalls.json.GOODS.m_c6_wenjia.mat +1	竹紙＋板
+660	market_new_stalls.json.GOODS.m_c6_xiongzhang.mat +1	金箔紙
+661	market_new_stalls.json.STATIONS.st_c4_duckson.n +2	Duckson 紙紮吹風機（吹乾長髮）
+662	market_new_stalls.json.STATIONS.st_c5_neckflip.n +2	Neckflip 陰間串流年卡（追劇不用飛出去）
+663	market_ops.json.goods.0.acc[0].mat	竹＋竹紙
+664	market_ops.json.goods.0.food[2].mat	糯米＋嘆氣包
+665	market_ops.json.goods.0.food[4].mat	豆花＋燈籠
+666	market_ops.json.goods.0.weapon[0].mat	竹、柴、繩、板
+667	market_ops.json.goods.1.food[2].mat	椰漿＋糯米＋椰殼炭
+668	market_ops.json.goods.1.food[3].mat	榴槤＋拖鞋
+669	market_ops.json.goods.1.weapon[1].mat	竹篾＋椰殼炭
+670	market_ops.json.goods.2.acc[2].mat	茶墨＋竹紙
+671	market_ops.json.goods.2.cloth[3].mat	草鞋＋茶
+672	market_ops.json.goods.2.food[1].mat	茶葉＋井水
+673	market_ops.json.goods.2.lux[0].mat	棺材板＋草繩＋紙衣
+674	market_ops.json.goods.2.lux[2].mat	棺材板＋紙衣
+675	market_ops.json.goods.3.food[2].mat	蕉葉＋糯米
+676	market_ops.json.goods.3.food[3].mat	魚
+677	market_ops.json.goods.3.food[4].mat	茶葉＋井水＋青檸
+678	market_ops.json.goods.3.weapon[2].mat	生膠＋竹紙
+679	market_ops.json.goods.4.acc[2].mat	外賣盒＋竹篾
+680	market_ops.json.goods.4.food[2].mat	報紙漿＋普通包子
+681	market_ops.json.goods.4.food[3].mat	嘆氣包（醋種）
+682	market_ops.json.goods.4.food[4].mat	糯米＋醋＋跑車
+683	market_ops.json.goods.4.lux[1].mat	跑車＋停擺錶
+684	market_ops.json.goods.4.lux[3].mat	報紙＋iFon
+685	market_ops.json.goods.5.acc[2].mat	竹篾＋表格
+686	market_ops.json.goods.5.cloth[2].mat	紙衣＋碳粉
+687	market_ops.json.goods.5.food[3].mat	井水＋糯米
+688	market_ops.json.goods.5.lux[0].mat	棺材板＋西裝＋紙褲
+689	market_ops.json.variants.brawl.ch[3].n	Pontianak 與 Churel 爭紅鞋
+690	n30_data.json.GHOSTS.n30_hantugalah.lore	馬來傳說中高瘦得像竹竿的鬼，galah 在馬來語就是長竿。
+691	n30_data.json.GHOSTS.n30_hantugalah.say	你看什麼？看上面一點。
+692	n30_data.json.N30_SITES.banana.desc	泰國、印度、菲律賓、愛爾蘭漂來的「番鬼」。
+693	n30_data.json.N30_SITES.death.desc	各種死法的意外鬼（本作原創）：每日路口輪流有兩隻，亂葬崗也偶然碰到。
+694	n30_data.json.N30_SITES.field.desc	本地的老街坊：民間口中的「什麼什麼鬼」。
+695	n30_data.json.N30_SITES.kampung.desc	馬來與爪哇的鄉野傳說。
+696	n30_data.json.N30_SITES.night.desc	日本妖怪：在夜市暗巷碰到，請它吃宵夜就會跟你走。
+697	n30_data.json.N30_SITES.road.desc	從古書和傳說裡走出來的中國鬼怪。
+698	nat/codex.json.LIST[129].reg	韓
+699	nat/codex.json.LIST[26].reg +2	他
+700	nat/codex.json.LIST[36].reg +2	泰
+701	nat/codex.json.LIST[3].reg +2	馬
+702	nat/codex.json.LIST[42].reg +2	歐
+703	nat/codex.json.LIST[43].reg +2	日
+704	nat/codex.json.LIST[52].reg +2	意
+705	nat/codex.json.REG.中	中國
+706	nat/codex.json.REG.意	原創意外鬼
+707	nat/codex.json.REG.日	日本
+708	nat/codex.json.REG.歐	歐洲
+709	nat/codex.json.REG.泰	泰國／菲律賓／印度
+710	nat/codex.json.REG.韓	韓國
+711	nat/codex.json.REG.馬	馬來／印尼
+712	nat/counter.json.camps.so1_r4_4.gang +2	魔王
+713	nat/counter.json.sys.厲.why.phone	「公司走不開」的那通電話
+714	nat/counter.json.sys.妖.why.cold	山精野獸一凍就要冬眠
+715	nat/counter.json.sys.妖.why.sound	爆竹嚇走山臊
+716	nat/counter.json.sys.官.why.paper	公文、投訴信
+717	nat/counter.json.sys.屍.why.breath	生人氣：一啖氣噴埋面就亂
+718	nat/counter.json.sys.屍.why.sound	雞啼：雞一啼就要返棺
+719	nat/counter.json.sys.橫.why.phone	自己就是因為電話死的
+720	nat/counter.json.sys.紙紮.why.breath	紙輕，一吹就飛
+721	nat/counter.json.sys.紙紮.why.light	紙紮怕火
+722	nat/counter.json.sys.魂.why.breath	飄習慣了
+723	nat/counter.json.sys.魂.why.shadow	以為聻來了（鬼之畏聻）
+724	nat/equip.json.EX_LG.d +2	加工讓招牌技升級（每級 +5%，+5、+10 各開場能量 +20）
+725	nat/equip.json.GRADE_N[1]	良
+726	nat/equip.json.GRADE_N[2]	精
+727	nat/equip.json.GRADE_N[4]	絕
+728	nat/equip.json.ITEMS.eq_anquan.d	頭戴式。安全帽倒是保住了。
+729	nat/equip.json.ITEMS.eq_baoan.d	一穿上就覺得自己守得住整條村，雖然薪水沒加。
+730	nat/equip.json.ITEMS.eq_danca.d	天台曬鹹魚時用來趕麻雀，現在趕鬼。
+731	nat/equip.json.ITEMS.eq_dianzhan.d	照一照，躲起來那隻立刻現形，接著問它要員工證。
+732	nat/equip.json.ITEMS.eq_dingshuji.d	一下釘下去，報告和惡鬼都不會散。
+733	nat/equip.json.ITEMS.eq_fengyou.d	擦兩滴，走得比下班鐘還快。
+734	nat/equip.json.ITEMS.eq_guanban.d	前任用家說很好睡。
+735	nat/equip.json.ITEMS.eq_hero_axe.d	上班第一天公司發的，說是「劈開難題」用。
+736	nat/equip.json.ITEMS.eq_hero_ruler.d	量得出圖紙差多少，量不出薪水差多少。
+737	nat/equip.json.ITEMS.eq_huanshou.d	不知道砍過什麼，總之很有經驗。
+738	nat/equip.json.ITEMS.eq_huoqi.d	大排檔師傅退休那晚交下來：「火要猛，手要快，下班要準時。」
+739	nat/equip.json.ITEMS.eq_jimao.d	一撢一大片，連蜘蛛網都沒了。
+740	nat/equip.json.ITEMS.eq_jinzheng.d	服務滿三十年頒發，鍍金部分已經掉光了。
+741	nat/equip.json.ITEMS.eq_jue_caidao.d	切過三代人的燒味，刀口還記得每一隻鵝。
+742	nat/equip.json.ITEMS.eq_jue_luichar.d	酒紅菱格皮、回形針車線、金色打卡鐘扣，一揹上身就準時下班；陰間女鬼排三晚隊都買不到。
+743	nat/equip.json.ITEMS.eq_jue_suit.d	穿上身說話自動多三成說服力，少三成良心。
+744	nat/equip.json.ITEMS.eq_kafei.d	早上九點泡的，晚上十點才記得喝。
+745	nat/equip.json.ITEMS.eq_laogong.d	洗到全褪色了，還是最耐穿的那件。
+746	nat/equip.json.ITEMS.eq_liangcha.d	高處的衣服叉得下來，飛在天上的也叉得下來。
+747	nat/equip.json.ITEMS.eq_liangchapot.d	喝口涼茶，降火回氣，苦到惡鬼都皺眉。
+748	nat/equip.json.ITEMS.eq_naozhong.d	一響，什麼回血都停；包括你的午睡。
+749	nat/equip.json.ITEMS.eq_paperphone.d	打不通，但是響得很大聲。
+750	nat/equip.json.ITEMS.eq_staffcard.d	掛在胸前，刷卡進閘，刷卡出招。
+751	nat/equip.json.ITEMS.eq_suanpan.d	一顆一顆算，算到殼都爆了。
+752	nat/equip.json.ITEMS.eq_suogu.d	撐傘站在那裡，旁邊的鬼都覺得安心。
+753	nat/equip.json.ITEMS.eq_tengpai.d	藤編的，很透氣，被打中也透氣。
