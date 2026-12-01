@@ -1,0 +1,14 @@
+{
+ "_doc": "老闆 12-01 BGM 驗收清單通過嘅曲（Mac BGM_Studio/outputs/approved）。chapters[i]＝第 i+1 章村莊一般 BGM 歌單（2–3 首，播完交叉淡入下一首）；battle＝戰鬥；boss＝關卡 boss；scare＝回陽間嚇人。版權：01–03、18–20、Boss＝ACE-Step（MIT）；04–05＝MiniMax Music 3（要喺製作名單註明 MiniMax-Music3）；06–17、Battle＝Stable Audio 3（年營收 < 100 萬美元免費商用，要喺 stability.ai 登記）。",
+ "chapters": [
+  ["generalbgm_01", "generalbgm_02", "generalbgm_03"],
+  ["generalbgm_06", "generalbgm_07", "generalbgm_08"],
+  ["generalbgm_12", "generalbgm_13", "generalbgm_14"],
+  ["generalbgm_09", "generalbgm_10", "generalbgm_11"],
+  ["generalbgm_15", "generalbgm_16", "generalbgm_17"],
+  ["generalbgm_04", "generalbgm_05"]
+ ],
+ "scare": ["generalbgm_18", "generalbgm_19", "generalbgm_20"],
+ "battle": ["battlebgm_01", "battlebgm_02", "battlebgm_03", "battlebgm_04", "battlebgm_05", "battlebgm_06", "battlebgm_07", "battlebgm_08", "battlebgm_09", "battlebgm_10", "battlebgm_11", "battlebgm_12", "battlebgm_13", "battlebgm_14", "battlebgm_15"],
+ "boss": ["bossbgm_01", "bossbgm_02"]
+}

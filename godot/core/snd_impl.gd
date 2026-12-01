@@ -28,11 +28,14 @@ func _ready() -> void:
 		var p = AudioStreamPlayer.new(); p.bus = PF.bus("music"); add_child(p); _mus.append(p)
 	_bed = AudioStreamPlayer.new(); _bed.bus = PF.bus("music"); add_child(_bed)
 	_bed2 = AudioStreamPlayer.new(); _bed2.bus = PF.bus("music"); add_child(_bed2)
+	bgm = BGM.new(); add_child(bgm); bgm.setup(self, PF.bus("music"))   # [p87] 真 BGM
 	var v = JSRun.ls.get("gb_sound") if JSRun.get("ls") is Dictionary else null
 	on = str(v) != "0"
 	_apply_master()
 
 const PF = preload("res://game/settings/prefs.gd")
+const BGM = preload("res://core/bgm.gd")
+var bgm
 func _apply_master() -> void:
 	PF.apply_audio(on)   # [settings] 總音量跟設置
 	AudioServer.set_bus_mute(0, not on)
@@ -423,6 +426,7 @@ func _office_ticks() -> AudioStreamWAV:
 
 func _stop_music() -> void:
 	_gen += 1
+	if bgm: bgm.stop()
 	for p in [_bed, _bed2]:
 		if p.playing:
 			var tw = create_tween(); tw.tween_property(p, "volume_db", -60.0, 1.2); tw.tween_callback(p.stop)
@@ -481,6 +485,8 @@ func set_mode(m: String) -> void:
 	_stop_music()
 	if not on: return
 	var g = _gen
+	if m in ["village", "battle", "boss", "scare"] and bgm and bgm.start(m): return   # [p87] 有曲就播真 BGM
+	if m == "boss": m = "battle"
 	match m:
 		"village":
 			var st = await _bed_drone([36.71, 73.42, 110.3], 320, 0.16, 0.05, 8.0)

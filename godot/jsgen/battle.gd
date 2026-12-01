@@ -568,7 +568,7 @@ func _f34(this_, a: Array, env):
 		J.mc(J.G.get("GhostStreet"), "battleBuffs", [J.gp(_s53["this"], "units")])
 	var _t192 = _s53["this"]
 	J.sp(_t192, "active", true)
-	J.mc(J.G.get("Sound"), "setMode", ["battle"])
+	J.mc(J.G.get("Sound"), "setMode", [("boss" if J.t(J.gp(_s53["st"], "boss")) else "battle")])   # [p87] 關卡 boss 用打王 BGM
 	var _t193 = _s53["this"]
 	J.sp(_t193, "sndT", 0.0)
 	var _t194 = J.G.get("$")

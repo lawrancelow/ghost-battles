@@ -299,6 +299,7 @@ func _tab_support() -> void:
 	var ver = str(host.call("_ver_text")) if host != null and host.has_method("_ver_text") else str(ProjectSettings.get_setting("application/config/version", "dev"))
 	_row("版本", _val(ver))
 	_row("製作", _val("Lawrance"))
+	_row("音樂", _val("部分曲目由 MiniMax-Music3 生成"))   # [p87] MiniMax 商用條款要求註明
 	_h("出問題時")
 	_wide("錯誤記錄（複製給開發者）", "", func():
 		if host == null: return

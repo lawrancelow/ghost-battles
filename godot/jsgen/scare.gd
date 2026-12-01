@@ -452,7 +452,7 @@ func _f19(this_, a: Array, env):
 		J.mc(_s30["this"], "bindPan", [v_cv_96])
 	else:
 		J.mc(v_cv_96, "addEventListener", ["pointerdown", Callable(self, "_f23").bind(_s30)])
-	J.mc(J.G.get("Sound"), "setMode", ["story"])
+	J.mc(J.G.get("Sound"), "setMode", ["scare"])   # [p87] 回陽間嚇人：調皮詭異 BGM
 	J.mc(_s30["this"], "renderDock", [])
 	J.mc(_s30["this"], "renderTarget", [])
 	J.mc(_s30["this"], "resize", [])
