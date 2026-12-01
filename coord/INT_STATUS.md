@@ -310,3 +310,8 @@
 - 倉庫總覽改「全部資源」（老闆揀 A＋C）
 - 建造／升級要時間（老闆 12-01）：撳「建造」即刻變「建造中」、升級變「升級中」，面板＋地圖（竹棚／進度條）都有；起 10 秒、升到 Lv L 要 5+4(L−1) 秒、鬼宅 ×1.5；離線照計。模組 game/build/bq.gd、bq_bar.gd；測試 p85bq_test.gd（32 項）。GB_TEST 預設秒起，GB_BQ=1 用真時間。
 - 驗收：男女一條龍 0 錯（男主用 GB_BQ 真時間）、打包自檢 34 項、回歸 8 項全過。village_test 1 項、p56 6 項係舊有失敗（底包一樣），唔關事。
+
+## 2026-12-01 12:4x 補丁 86 已上線（main 44cb8bc；源 286df7b＝hotfix60＝p78）
+- 五隻巡邏鬼（推磨鬼、被賣鬼、聻、前女友鬼、二房東）戰鬥網格骨架：data/nat/patrol_ghosts.json "RIG"（漂浮走法、鬼尾、手），native/patrol_ghosts.gd rigs()（n30_rigs.run 之後登記）。加入片段照用 p84 立繪整身演出（core MeshAnim 要 Spr 清單，巡邏鬼圖唔喺清單，唔郁）。
+- 測試 p85pg_test.gd（12 項＋3 倍解像度截圖：setup/ed56big.sh）。驗收：男女一條龍 0 錯（男主 GB_BQ 真建造時間）、打包自檢 34 項、full SE 0、回歸 4 項全過。
+- 第 3 章 Tehlah 紙紮電動轎圖示（art/r20/mvi_c3_tehlah.png）仍喺審查表 r20_tehlah 等老闆揀；揀咗先上架 st_c3_tehlah。
