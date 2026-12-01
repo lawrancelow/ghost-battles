@@ -9,7 +9,7 @@
 1. 一律白話中文（簡體），唔准英文；全程 Opus 5.5，任何環節（包括 agent）禁用 Fable。生成工具必須可商用。
 2. 佢叫做咩就做咩；改圖＝只處理現有圖，唔准重畫。要生成嘅圖由我哋自己生成（Claude in Chrome，老闆 ChatGPT Plus）。
 3. 做好就上線、上線就通知；講時間要老實。冇講「不需要測試」就照 LINES.md「上線前驗收」做齊。
-4. 要老闆揀嘅嘢：直接做成圖片俾佢揀（例：倉庫改版三方案）。審查表只放美術待審項。
+4. **凡係要老闆驗收或拍板嘅嘢，一律放入審查表（驗收及審查清單），唔准只喺對話問**（老闆 12-01 14:16 再強調）。審查表分三部分：①遊戲驗收清單（每個上線補丁嘅新功能，逐項寫驗收步驟＋截圖，掣＝通過／有問題）②要拍板嘅事（每項列選項，建議放第一，掣用 opts 自訂）③美術待審。要揀方案時直接做成圖片放入去。
 5. 翻譯／審稿要分開兩個 agent（審稿員唔可以係譯者）。
 
 ## 1. 線上狀態
@@ -25,7 +25,7 @@
 見 coord/tools/v2/SETUP.md。驗收腳本：setup/flow.sh（打包版新存檔一條龍，男女）、setup/st.sh（自檢 34＋full）。回歸：p76、p78galah 男女、joss、market_test、p84gi、p84join、p74、p73、p85store_shots。
 
 ## 3. 審查表
-- https://claude.ai/artifact/TpS7pC9XHPvWWDXHkGSvmz（slug d92d0aa2-…），源碼 coord-archive review/index.html；待審：r20_tehlah。
+- https://claude.ai/artifact/TpS7pC9XHPvWWDXHkGSvmz（slug d92d0aa2-…），源碼 coord-archive review/index.html。12-01 14:19 版：驗收 v85_store／v85_build／v85_upgrade／v85_market／v85_dispatch／v85_zh／v86_pg；拍板 d_skin、d_tr2、d_standup、d_aircon、d_stall、d_dagong、d_lime、d_ehou、d_en、d_ja_bao、d_ja_pang、d_ko_chen、d_ko_kaki；美術 r20_tehlah。結果用 db_list feedback 讀。
 
 ## 4. 進行中／待辦
 | 線 | 狀態 |
