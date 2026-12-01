@@ -32,7 +32,7 @@ func all(t) -> void:
 	var acc = []; _all_text(m, acc)
 	var j = " ".join(acc)
 	_chk("畫面冇「主公」", j.find("主公") < 0)
-	_chk("頂欄寫「村長」", j.find("村長") >= 0)
+	_chk("頂欄寫「村長」（p78 起「村長」烘焙入公告欄圖 lv_board）", j.find("村長") >= 0 or ResourceLoader.exists("res://assets/ui/kit/lv_board.webp"))
 	_chk("底部導航寫「衣箱」", j.find("衣箱") >= 0 and j.find("箱子") < 0, "")
 	ab.pressed.emit(); await t.get_tree().create_timer(0.6).timeout
 	var sv = m.get_node_or_null("StoreView")

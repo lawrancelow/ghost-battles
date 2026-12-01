@@ -18,15 +18,30 @@ const EXTRA_USE := {
 	"coins": ["建築升級", "鬼怪升級", "招魂", "過勞鬼市集台升級"],
 	"troops": ["出擊（每 25 個一隊）", "守村防襲擾"],
 }
-const EXTRA_SRC := {"coins": ["化寶爐陽間包裹", "賣材料畀紙紮輝（倉庫總覽）", "過勞鬼市集賣貨", "打關卡", "開紫箱"], "troops": ["民宅（遊魂自願加入）"], "m_shoubao": ["嘆氣蒸籠", "綠箱"]}
+const EXTRA_SRC := {"coins": ["化寶爐陽間包裹", "賣材料給紙紮輝（全部資源）", "過勞鬼市集賣貨", "打關卡", "開紫箱"], "troops": ["民宅（遊魂自願加入）"], "m_shoubao": ["嘆氣蒸籠", "綠箱"]}
 
 var focus := ""        # 頂欄撳邊格入嚟（res 鍵）
 var help_txt := ""     # 嗰格嘅說明
-var tab := -1
+var tab := -1          # 舊版分頁（測試相容；新版全部分段一齊顯示）
 var _root: Control
 var _body: VBoxContainer
 var _tabs := []
 var _t := 0.0
+var sel := ""          # [p85] 揀中咗嘅資源（下面詳情卡）
+var _tiles := {}       # k → {pc, c, r, bar, fill}
+var _pins := {}
+var _sig := ""
+var _alert: RichTextLabel
+var _det: PanelContainer
+var _det_box: VBoxContainer
+var _cols := 4
+
+# [p85] 老闆 12-01 揀「A＋C」：頂部四個大數（冥幣、陰兵、壽包、普通包子）＋紅色快不夠提示＋按生產鏈分四段嘅圖示格；撳一格，下面詳情卡（來源→用途、賣畀輝哥）
+const SECS := [["原料", "一級．村長親手採或派鬼採", 1], ["加工料", "二級．工坊做", 2], ["成品", "三級以上．賣去市集／升級用", 3], ["貨幣．兵力", "", 0]]
+const PINS := ["coins", "troops", "m_shoubao", "m_bao"]
+const INK := Color("#3a2414")
+const DIM := Color("#8a6a4a")
+const KS = preload("res://ui/kit_skin.gd")
 
 func _ready() -> void:
 	load("res://game/onboard/ghost_intro.gd").on_store()   # [p84] Toyol（甘榜第一次開倉庫）
@@ -40,23 +55,40 @@ func _ready() -> void:
 	var fit = func():
 		var vs = _root.size; var w = minf(vs.x - 16.0, 620.0); var h = vs.y - 120.0
 		win.position = Vector2((vs.x - w) * 0.5, 60.0); win.size = Vector2(w, h)
+		_cols = clampi(int((w - 24.0) / 92.0), 4, 6)
 	_root.resized.connect(fit); fit.call()
 	var vb = VBoxContainer.new(); vb.add_theme_constant_override("separation", 6); win.add_child(vb)
 	var hb = HBoxContainer.new(); vb.add_child(hb)
-	var tl = UIKit.label("倉庫總覽", 24, Color("#3a1d10"), "serif", 900); tl.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(tl)
+	var tl = UIKit.label("全部資源", 24, Color("#3a1d10"), "serif", 900); tl.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(tl)
 	var x = UIKit.btn("✕", "gold"); x.name = "Close"; x.custom_minimum_size = Vector2(46, 42); x.pressed.connect(close); hb.add_child(x)
 	if help_txt != "":
-		var h = RichTextLabel.new(); h.bbcode_enabled = true; h.fit_content = true; h.text = help_txt; h.add_theme_font_size_override("normal_font_size", 15); h.add_theme_font_size_override("bold_font_size", 15)
-		h.add_theme_color_override("default_color", Color("#3a2414")); vb.add_child(h)
+		var h = RichTextLabel.new(); h.bbcode_enabled = true; h.fit_content = true; h.text = help_txt; h.add_theme_font_size_override("normal_font_size", 14); h.add_theme_font_size_override("bold_font_size", 14)
+		h.add_theme_color_override("default_color", INK); vb.add_child(h)
 	var pl = PACE.label()
 	if pl != "": vb.add_child(_lbl(pl, 13, Color("#2e5d55")))
-	var tb = HBoxContainer.new(); tb.add_theme_constant_override("separation", 4); vb.add_child(tb)
-	for i in TABS.size():
-		var b = UIKit.btn(TABS[i][0], "", true); b.name = "Tab%d" % i; b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; b.custom_minimum_size = Vector2(0, 40)
-		var ii = i; b.pressed.connect(func(): tab = ii; _render()); tb.add_child(b); _tabs.append(b)
+	# 頂部四個大數
+	var pr = HBoxContainer.new(); pr.add_theme_constant_override("separation", 6); vb.add_child(pr)
+	for k in PINS:
+		var pc = PanelContainer.new(); pc.name = "Pin_" + k; pc.size_flags_horizontal = Control.SIZE_EXPAND_FILL; pc.mouse_filter = Control.MOUSE_FILTER_STOP
+		var ds = KS.dark(UIKit.sb(Color("#2e1c12"), 9, Color("#c9a86a"), 1, Vector4(4, 4, 4, 4))) if KS.ok() else null
+		pc.add_theme_stylebox_override("panel", ds if ds != null else UIKit.sb(Color("#2e1c12"), 9, Color("#c9a86a"), 1, Vector4(4, 4, 4, 4)))
+		var v2 = VBoxContainer.new(); v2.alignment = BoxContainer.ALIGNMENT_CENTER; v2.add_theme_constant_override("separation", 0); v2.mouse_filter = Control.MOUSE_FILTER_IGNORE; pc.add_child(v2)
+		var ic = TextureRect.new(); ic.texture = icon_tex(k); ic.custom_minimum_size = Vector2(0, 30); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; ic.mouse_filter = Control.MOUSE_FILTER_IGNORE; v2.add_child(ic)
+		var n = UIKit.label("", 17, Color("#fff3c8"), "sans", 900); n.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; n.mouse_filter = Control.MOUSE_FILTER_IGNORE; v2.add_child(n)
+		var c = UIKit.label(nm(k), 11, Color("#e8d8b8")); c.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; c.mouse_filter = Control.MOUSE_FILTER_IGNORE; v2.add_child(c)
+		var kk: String = k
+		pc.gui_input.connect(func(e): if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT: select(kk))
+		pr.add_child(pc); _pins[k] = n
+	_alert = RichTextLabel.new(); _alert.bbcode_enabled = true; _alert.fit_content = true; _alert.scroll_active = false; _alert.name = "Alert"
+	_alert.add_theme_font_size_override("normal_font_size", 13); _alert.add_theme_font_size_override("bold_font_size", 13); _alert.add_theme_color_override("default_color", Color("#ffe9c8"))
+	_alert.add_theme_stylebox_override("normal", UIKit.sb(Color("#8a2418"), 8, Color("#ffcf8a"), 1, Vector4(8, 5, 8, 5))); vb.add_child(_alert)
 	var sc = ScrollContainer.new(); sc.size_flags_vertical = Control.SIZE_EXPAND_FILL; sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED; vb.add_child(sc)
-	_body = VBoxContainer.new(); _body.size_flags_horizontal = Control.SIZE_EXPAND_FILL; _body.add_theme_constant_override("separation", 6); sc.add_child(_body)
-	if tab < 0: tab = _tab_of(focus)
+	_body = VBoxContainer.new(); _body.size_flags_horizontal = Control.SIZE_EXPAND_FILL; _body.add_theme_constant_override("separation", 4); sc.add_child(_body)
+	_det = PanelContainer.new(); _det.name = "Detail"
+	_det.add_theme_stylebox_override("panel", UIKit.sb(Color(1, 0.965, 0.86, 0.92), 10, Color("#c9a86a"), 1, Vector4(10, 7, 10, 8))); vb.add_child(_det)
+	_det_box = VBoxContainer.new(); _det_box.add_theme_constant_override("separation", 2); _det.add_child(_det_box)
+	var fk = key_of(focus) if focus != "" else ""
+	sel = fk if fk != "" else "m_wood"
 	_render()
 
 func close() -> void: queue_free()
@@ -75,10 +107,25 @@ static func nm(k: String) -> String:
 static func tier_of(k: String) -> int:
 	if k in SW.EXTRA: return 0
 	return clampi(M.tier(k), 1, 4)
+static func sec_of(k: String) -> int:   # [p85] 四段：一級／二級／三級以上／貨幣兵力
+	var t = tier_of(k)
+	return 0 if t == 0 else mini(t, 3)
 func _tab_of(res_key: String) -> int:
 	var t = tier_of(key_of(res_key)) if res_key != "" else 1
 	for i in TABS.size(): if TABS[i][1] == t: return i
 	return 0
+const RES_ICON := {"m_wood": "wood", "m_rice": "rice", "m_plank": "planks", "m_shoubao": "buns", "coins": "coins", "troops": "troops"}
+static func icon_tex(k: String) -> Texture2D:
+	if RES_ICON.has(k):
+		var t = load("res://ui/res_icon.gd").tex(RES_ICON[k], true)
+		if t != null: return t
+	if k == "m_bao" and ResourceLoader.exists("res://assets/ui/icons/mat_bao_128.webp"): return load("res://assets/ui/icons/mat_bao_128.webp")
+	return PtGfx.tex(M.icon(k))
+static func cap_of(k: String) -> float:
+	if k == "troops":
+		var F = J.G.get("F"); return J.num(J.mc(F, "troopCap", [])) if F != null else 0.0
+	if k in SW.EXTRA: return 0.0
+	return M.cap(k)
 
 # 要顯示嘅：有庫存、有進出、或者係核心資源
 static func shown(k: String) -> bool:
@@ -94,49 +141,108 @@ static func bottlenecks() -> Array:
 		if r[1] > 0.05 and r[1] > r[0] + 0.05 and SW.amt(k) < maxf(10.0, r[1] * 2.0): o.append(k)
 	return o
 
+func select(k: String) -> void:
+	sel = k; Snd.play("click"); _render()
+
 func _render() -> void:
 	if _body == null: return
-	for c in _body.get_children(): c.queue_free()
-	for i in _tabs.size(): _tabs[i].modulate = Color(1, 1, 1) if i == tab else Color(0.7, 0.66, 0.62)
 	var bn = bottlenecks()
+	# 頂部四個大數
+	for k in _pins: _pins[k].text = M.qty(floor(SW.amt(k)))
+	# 快不夠提示
 	if bn.size():
-		var t = "[b][color=#b0281c]快不夠用：[/color][/b]" + "、".join(bn.map(func(k): return "%s（每分鐘用 %s／產 %s）" % [nm(k), M.qty(SW.rate(k)[1]), M.qty(SW.rate(k)[0])]))
-		t += "\n[color=#6e5838]處理：派更多鬼去生產它的地方，或先暫停用它的台。[/color]"
-		_body.add_child(_rich(t, 13))
-	var want = TABS[tab][1]; var n = 0; var hid = 0
-	for k in SW.keys():
-		if tier_of(k) != want: continue
-		if not shown(k): hid += 1; continue
-		_body.add_child(_row(k)); n += 1
-	if n == 0: _body.add_child(_lbl("這一級暫時沒有貨。", 14, Color("#6e5838")))
-	if hid > 0: _body.add_child(_lbl("還有 %d 種材料未有庫存（解鎖對應建築／台後會出現）。" % hid, 12, Color("#8a7458")))
+		var t = ""
+		for k in bn.slice(0, 2):
+			var r = SW.rate(k); var left = SW.amt(k) / maxf(0.01, r[1] - r[0])
+			t += ("\n" if t != "" else "") + "[b][color=#fff3c8]快不夠用：%s[/color][/b]　每分鐘 用 %s／產 %s，約 %s 後用完" % [nm(k), M.qty(snappedf(r[1], 0.1)), M.qty(snappedf(r[0], 0.1)), _dur(left * 60.0)]
+		t += "\n→ 派更多鬼去生產它的地方，或先暫停用它的台。"
+		_alert.text = t; _alert.visible = true
+	else: _alert.visible = false
+	# 分段圖示格：有冇變（顯示嘅資源）先重砌，否則淨係更新數字（唔會跳返頂）
+	var ks = []
+	for k in SW.keys(): if shown(k): ks.append(k)
+	var sig = ",".join(ks) + "|%d" % _cols
+	if sig != _sig:
+		_sig = sig; _build(ks)
+	for k in _tiles: _upd(k, bn.has(k))
+	if not _tiles.has(sel) and not (sel in PINS): sel = "m_wood"
+	_detail()
 
-func _row(k: String) -> Control:
-	var pc = PanelContainer.new(); pc.name = "Row_" + k
-	var hl = k == key_of(focus)
-	pc.add_theme_stylebox_override("panel", UIKit.sb(Color(1, 0.96, 0.84, 0.75 if hl else 0.45), 6, Color("#c0392b") if hl else Color("#b89a52"), 2 if hl else 1, Vector4(10, 6, 10, 6)))
-	var vb = VBoxContainer.new(); vb.add_theme_constant_override("separation", 1); pc.add_child(vb)
-	var top = HBoxContainer.new(); vb.add_child(top)
-	var a = SW.amt(k)
-	var cap = 0.0
-	if k == "troops":
-		var F = J.G.get("F"); cap = J.num(J.mc(F, "troopCap", [])) if F != null else 0.0
-	elif not (k in SW.EXTRA): cap = M.cap(k)
-	var name_l = UIKit.label(nm(k), 18, Color("#2b1d12"), "serif", 800); name_l.size_flags_horizontal = Control.SIZE_EXPAND_FILL; top.add_child(name_l)
-	var amt_t = M.qty(floor(a)) + (("／" + M.qty(cap)) if cap > 0 and cap < 1e8 else "")
-	var al = UIKit.label(amt_t, 18, Color("#b0281c") if cap > 0 and a >= cap - 0.5 else Color("#2b1d12"), "sans", 800); al.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT; al.custom_minimum_size = Vector2(110, 0); top.add_child(al)
-	var r = SW.rate(k)
-	var rt = "[color=#2e7d3a]+%s／分[/color]　[color=#b0281c]−%s／分[/color]" % [M.qty(snappedf(r[0], 0.1)), M.qty(snappedf(r[1], 0.1))]
-	var net = r[0] - r[1]
-	rt += "　淨 %s%s" % ["+" if net >= 0 else "−", M.qty(snappedf(absf(net), 0.1))]
-	if cap > 0 and a >= cap - 0.5: rt += "　[color=#b0281c][b]倉庫滿了：再做也不會增加，請升級倉庫或賣掉[/b][/color]"
-	vb.add_child(_rich(rt, 14))
-	var src = SW.sources(k) + EXTRA_SRC.get(k, [])
-	var use = EXTRA_USE.get(k, []) + SW.uses(k)
-	if src.size(): vb.add_child(_rich("[color=#6e5838]來自：%s[/color]" % "、".join(_uniq(src).slice(0, 5)), 12))
-	if use.size(): vb.add_child(_rich("[color=#6e5838]用途：%s[/color]" % "、".join(_uniq(use).slice(0, 6)), 12))
-	if sell_price(k) > 0.0 and a >= 1.0 and load("res://game/onboard/prestall_story.gd").hui_met():   # [p74]［p75 見過紙紮輝先有］ 老闆 11-30：大排檔前都要有冥幣來源 → 賣畀收買佬
-		var hb = HBoxContainer.new(); hb.alignment = BoxContainer.ALIGNMENT_END; hb.add_theme_constant_override("separation", 8); vb.add_child(hb)
+func _build(ks: Array) -> void:
+	for c in _body.get_children(): c.queue_free()
+	_tiles.clear()
+	var hid = 0
+	for k in SW.keys(): if not shown(k): hid += 1
+	for si in SECS.size():
+		var s = SECS[si]; var L = ks.filter(func(k): return sec_of(k) == int(s[2]))
+		if L.is_empty(): continue
+		var hh = HBoxContainer.new(); hh.add_theme_constant_override("separation", 6); _body.add_child(hh)
+		hh.add_child(UIKit.label(str(s[0]), 16, Color("#5a2a14"), "serif", 900))
+		if str(s[1]) != "":
+			var sub = UIKit.label(str(s[1]), 11, DIM); sub.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hh.add_child(sub)
+		var g = GridContainer.new(); g.columns = _cols; g.add_theme_constant_override("h_separation", 6); g.add_theme_constant_override("v_separation", 6); _body.add_child(g)
+		for k in L: g.add_child(_tile(k))
+	if hid > 0: _body.add_child(_lbl("還有 %d 種材料未解鎖（解鎖對應建築／台後會出現）。" % hid, 12, DIM))
+
+func _tile(k: String) -> Control:
+	var pc = PanelContainer.new(); pc.name = "Row_" + k; pc.size_flags_horizontal = Control.SIZE_EXPAND_FILL; pc.mouse_filter = Control.MOUSE_FILTER_STOP
+	pc.custom_minimum_size = Vector2(0, 112)
+	var v = VBoxContainer.new(); v.add_theme_constant_override("separation", 0); v.mouse_filter = Control.MOUSE_FILTER_IGNORE; pc.add_child(v)
+	var ic = TextureRect.new(); ic.texture = icon_tex(k); ic.custom_minimum_size = Vector2(0, 42); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; ic.mouse_filter = Control.MOUSE_FILTER_IGNORE; v.add_child(ic)
+	var n = UIKit.label(nm(k), 12, Color("#5a3a20")); n.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; n.clip_text = true; n.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS; n.mouse_filter = Control.MOUSE_FILTER_IGNORE; v.add_child(n)
+	var c = RichTextLabel.new(); c.bbcode_enabled = true; c.fit_content = true; c.scroll_active = false; c.autowrap_mode = TextServer.AUTOWRAP_OFF; c.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	c.add_theme_font_size_override("normal_font_size", 11); c.add_theme_font_size_override("bold_font_size", 15); c.add_theme_color_override("default_color", DIM); v.add_child(c)
+	var r = RichTextLabel.new(); r.bbcode_enabled = true; r.fit_content = true; r.scroll_active = false; r.autowrap_mode = TextServer.AUTOWRAP_OFF; r.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	r.add_theme_font_size_override("normal_font_size", 11); v.add_child(r)
+	var bar = Panel.new(); bar.custom_minimum_size = Vector2(0, 5); bar.mouse_filter = Control.MOUSE_FILTER_IGNORE; bar.add_theme_stylebox_override("panel", UIKit.sb(Color(0, 0, 0, 0.16), 3)); v.add_child(bar)
+	var fill = Panel.new(); fill.mouse_filter = Control.MOUSE_FILTER_IGNORE; bar.add_child(fill)
+	var kk: String = k
+	pc.gui_input.connect(func(e): if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT: select(kk))
+	_tiles[k] = {"pc": pc, "c": c, "r": r, "bar": bar, "fill": fill}
+	return pc
+
+func _upd(k: String, hot: bool) -> void:
+	var T = _tiles[k]; var a = SW.amt(k); var cap = cap_of(k); var r = SW.rate(k); var net = r[0] - r[1]
+	var full = cap > 0 and a >= cap - 0.5
+	T.c.text = "[center][b][color=%s]%s[/color][/b]%s[/center]" % ["#b0281c" if full else "#2a160a", M.qty(floor(a)), ("[font_size=10]／%s[/font_size]" % M.qty(cap)) if cap > 0 and cap < 1e8 else ""]
+	if r[0] < 0.01 and r[1] < 0.01: T.r.text = "[center][color=#a89878]—[/color][/center]"
+	else: T.r.text = "[center][color=%s]%s%s／分[/color][/center]" % ["#2e7a3a" if net >= 0 else "#b0301f", "+" if net >= 0 else "−", M.qty(snappedf(absf(net), 0.1))]
+	var pc: PanelContainer = T.pc; var is_sel = k == sel
+	var base = KS.box("card", Vector4(4, 5, 4, 6)) if KS.ok() else null
+	if base == null: base = UIKit.sb(Color(1, 0.96, 0.84, 0.5), 8, Color("#b89a52"), 1, Vector4(4, 5, 4, 6))
+	pc.add_theme_stylebox_override("panel", base)
+	pc.modulate = Color(1, 1, 1)
+	var ring = Color("#c0301f") if hot else (Color("#e0a040") if is_sel else Color(0, 0, 0, 0))
+	if not pc.has_meta("ring"):
+		pc.set_meta("ring", true)
+		pc.draw.connect(func():
+			var rc = pc.get_meta("ring_c", Color(0, 0, 0, 0))
+			if rc.a > 0.0: pc.draw_rect(Rect2(Vector2(1, 1), pc.size - Vector2(2, 2)), rc, false, 2.5))
+	pc.set_meta("ring_c", ring); pc.queue_redraw()
+	var bw = T.bar.size.x; var p = clampf(a / cap, 0.0, 1.0) if cap > 0 and cap < 1e8 else 0.0
+	T.bar.visible = cap > 0 and cap < 1e8
+	T.fill.position = Vector2.ZERO; T.fill.size = Vector2(maxf(2.0, bw * p), 5)
+	T.fill.add_theme_stylebox_override("panel", UIKit.sb(Color("#c03a2a") if (net < 0 and p < 0.2) or full else Color("#4f9a44"), 3))
+
+func _detail() -> void:
+	for c in _det_box.get_children(): c.queue_free()
+	var k = sel; var a = SW.amt(k); var cap = cap_of(k); var r = SW.rate(k); var net = r[0] - r[1]
+	var top = HBoxContainer.new(); top.add_theme_constant_override("separation", 8); _det_box.add_child(top)
+	var ic = TextureRect.new(); ic.texture = icon_tex(k); ic.custom_minimum_size = Vector2(32, 32); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; top.add_child(ic)
+	var nl = UIKit.label(nm(k), 18, Color("#3a1d10"), "serif", 900); top.add_child(nl)
+	var full = cap > 0 and a >= cap - 0.5
+	var al = UIKit.label(M.qty(floor(a)) + (("／" + M.qty(cap)) if cap > 0 and cap < 1e8 else ""), 18, Color("#b0281c") if full else Color("#2b1d12"), "sans", 800); top.add_child(al)
+	var rt = "每分鐘：[color=#2e7d3a]產 +%s[/color]　[color=#b0281c]用 %s[/color]　淨 %s%s" % [M.qty(snappedf(r[0], 0.1)), ("−" + M.qty(snappedf(r[1], 0.1))) if r[1] >= 0.05 else "0", "+" if net >= 0 else "−", M.qty(snappedf(absf(net), 0.1))]
+	if full: rt += "\n[color=#b0281c][b]倉庫滿了：再做也不會增加，請升級倉庫或賣掉[/b][/color]"
+	_det_box.add_child(_rich(rt, 13))
+	var src = _uniq(SW.sources(k) + EXTRA_SRC.get(k, [])).slice(0, 4)
+	var use = _uniq(EXTRA_USE.get(k, []) + SW.uses(k)).slice(0, 5)
+	var ch = ""
+	if src.size(): ch += "[color=#6e5838]來自[/color] " + "、".join(src)
+	if use.size(): ch += ("　→　" if ch != "" else "") + "[color=#6e5838]用途[/color] " + "、".join(use)
+	if ch != "": _det_box.add_child(_rich(ch, 12))
+	if sell_price(k) > 0.0 and a >= 1.0 and load("res://game/onboard/prestall_story.gd").hui_met():   # [p74]［p75 見過紙紮輝先有］
+		var hb = HBoxContainer.new(); hb.alignment = BoxContainer.ALIGNMENT_END; hb.add_theme_constant_override("separation", 8); _det_box.add_child(hb)
 		for n in [10, -1]:
 			var q = minf(floor(a), 10.0) if n == 10 else floor(a)
 			if n == -1 and q <= 10.0: continue
@@ -147,7 +253,11 @@ func _row(k: String) -> Control:
 			var kk: String = k; var qq: float = q
 			b.pressed.connect(func(): sell(kk, qq))
 			hb.add_child(b)
-	return pc
+
+static func _dur(sec: float) -> String:
+	if sec < 90.0: return "%d 秒" % int(maxf(1.0, sec))
+	if sec < 5400.0: return "%d 分鐘" % int(round(sec / 60.0))
+	return "%d 小時" % int(round(sec / 3600.0))
 
 # [p74] 紙紮輝收貨：材料換冥幣（平過自己用，但前期唔使等化寶爐）。每份價錢：一級 1、二級 3、三級 6、四級以上 10
 # 老闆 11-30：做成「賣小紙俾阿媽嘅無良紙紮鋪老闆」——陽間紙紮鋪喺陰間開咗收貨部，收平賣貴
