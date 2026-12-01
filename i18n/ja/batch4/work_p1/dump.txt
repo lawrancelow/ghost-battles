@@ -1,0 +1,2544 @@
+#0 chatter.125304608d | core.json:.CHATTER.afu[0] | sp= fl=[]
+  ZH: 死了以後最大的好處：再也不用回覆「收到」。
+  YUE: 
+#1 chatter.e0aa083bc6 | core.json:.CHATTER.afu[1] | sp= fl=[]
+  ZH: 我生前最怕星期一。現在沒有星期一了，只有頭七。
+  YUE: 
+#2 chatter.2c693d6271 | core.json:.CHATTER.afu[2] | sp= fl=[]
+  ZH: 陰間也有打卡機，用指紋的。我的指紋已經火化了。
+  YUE: 
+#3 chatter.98e0e1598c | core.json:.CHATTER.afu[3] | sp= fl=[]
+  ZH: 原來加班會死，這件事公司培訓沒教過。
+  YUE: 
+#4 chatter.a1352acae3 | core.json:.CHATTER.afu[4] | sp= fl=[]
+  ZH: 死了以後最大的發現：聯邦大道還在塞。
+  YUE: 
+#5 chatter.6183e7bd3e | core.json:.CHATTER.afu[5] ; nat/chatter_data.json:.CHAT_DATA.named.afu[4] | sp= fl=[]
+  ZH: 躺平這件事，我比你們早，也比你們平。
+  YUE: 躺平呢樣嘢，我比你哋早，又比你哋平。
+#6 chatter.eff5596fd1 | core.json:.CHATTER.afu[6] | sp= fl=[]
+  ZH: 東西壞了，是我。東西修好了，是技術員。跟在公司一模一樣。
+  YUE: 
+#7 chatter.889944350d | core.json:.CHATTER.afu[7] ; nat/chatter_data.json:.CHAT_DATA.named.afu[3] | sp= fl=[]
+  ZH: 健身房還在扣我的錢。違約金，可以分期。
+  YUE: 健身室仲扣緊我錢。違約金，可以分期。
+#8 chatter.c2921bac8d | core.json:.CHATTER.baiwu[0] | sp= fl=[]
+  ZH: 我帽子上的字其實印錯了，原本是「一見就收」。
+  YUE: 
+#9 chatter.c9107a1693 | core.json:.CHATTER.baiwu[1] | sp= fl=[]
+  ZH: 我們公務員不加班。加班的，最後都變成我們的客戶。
+  YUE: 
+#10 chatter.1d59e3bcb8 | core.json:.CHATTER.baiwu[2] ; nat/chatter_data.json:.CHAT_DATA.named.baiwu[2] | sp= fl=[]
+  ZH: 舌頭長的好處：吃冰淇淋從來不會滴到手。
+  YUE: 條脷長嘅好處：食雪糕從來唔會滴落手。
+#11 chatter.42b556fe14 | core.json:.CHATTER.baiwu[3] | sp= fl=[]
+  ZH: 我穿白色，所以不能去包子店幫忙，沾滿麵粉也看不出來。
+  YUE: 我著白色，所以唔可以去包子鋪幫手，會黐到成身麵粉都睇唔出。
+#12 chatter.4e88695e63 | core.json:.CHATTER.baiwu[4] | sp= fl=[]
+  ZH: 小黑今天又遲到了，我幫他打了卡。別告訴冼小姐。
+  YUE: 黑仔今日又遲到，我幫佢打咗卡。唔好話俾冼小姐知。
+#13 chatter.5ff71fe50c | core.json:.CHATTER.baiwu[5] | sp= fl=[]
+  ZH: 當公務員最重要的是微笑，就算舌頭比手還長。
+  YUE: 做公務員最重要係微笑，就算條脷長過你條手。
+#14 chatter.9827a68735 | core.json:.CHATTER.egui[0] | sp= fl=[]
+  ZH: 包子！包子！……抱歉，餓了五百年，打招呼都變成這樣。
+  YUE: 
+#15 chatter.222282acdb | core.json:.CHATTER.egui[1] ; nat/chatter_data.json:.CHAT_DATA.named.eguiking[5] | sp= fl=[]
+  ZH: 我不是貪吃，我是在補五百年的飯。
+  YUE: 我唔係貪食，我係補返五百年嘅飯。
+#16 chatter.595f3076b9 | core.json:.CHATTER.egui[2] | sp= fl=[]
+  ZH: 聽說人間有一種東西叫 buffet，任吃任喝，那是天堂嗎？
+  YUE: 
+#17 chatter.7b2060a91d | core.json:.CHATTER.egui[3] | sp= fl=[]
+  ZH: 我喉嚨細，吃一粒米都要排隊。
+  YUE: 我個喉嚨細，食一粒飯要排隊。
+#18 chatter.30ef802ab2 | core.json:.CHATTER.egui[4] | sp= fl=[]
+  ZH: 冼小姐問我有沒有夢想。有，一個包子。
+  YUE: 冼小姐問我有冇夢想。有，一個包。
+#19 chatter.00ee3d20fc | core.json:.CHATTER.egui[5] | sp= fl=[]
+  ZH: 別人說「吃飯了沒」是打招呼，我是認真在問。
+  YUE: 人哋講「食咗飯未」係打招呼，我係認真問。
+#20 chatter.4eb511fec0 | core.json:.CHATTER.eguiking[0] ; nat/chatter_data.json:.CHAT_DATA.named.eguiking[0] | sp= fl=[]
+  ZH: 我的喉嚨細得連八卦都吞不下去。
+  YUE: 我條喉嚨細到連八卦都吞唔落。
+#21 chatter.3ca77e94e5 | core.json:.CHATTER.eguiking[1] ; nat/chatter_data.json:.CHAT_DATA.named.eguiking[1] | sp= fl=[]
+  ZH: 醫生叫我少吃多餐。我做到了：一直少吃，一直多餐。
+  YUE: 醫生叫我少食多餐。我做到喇：一路少食，一路多餐。
+#22 chatter.51fe1ca472 | core.json:.CHATTER.eguiking[2] ; nat/chatter_data.json:.CHAT_DATA.named.eguiking[2] | sp= fl=[]
+  ZH: 五百年來我只學會一件事：吃 buffet 要第一個到。
+  YUE: 五百年嚟我只學識一樣嘢：食 buffet 要第一個到。
+#23 chatter.d09251bdc6 | core.json:.CHATTER.eguiking[3] ; nat/chatter_data.json:.CHAT_DATA.named.eguiking[3] | sp= fl=[]
+  ZH: 別看我肚子大，裡面全是空氣。五百年的空氣。
+  YUE: 唔好睇我個肚咁大，入面全部係空氣。五百年嘅空氣。
+#24 chatter.00b301fb16 | core.json:.CHATTER.eguiking[4] | sp= fl=[]
+  ZH: 包子店老闆一見我就鞠躬，因為他一年的生意靠我。
+  YUE: 包子鋪個老闆見我就鞠躬，因為佢一年嘅生意靠我。
+#25 chatter.da434ba282 | core.json:.CHATTER.eguiking[5] | sp= fl=[]
+  ZH: 當王最大的好處：開飯我說了算。壞處：飯永遠不夠。
+  YUE: 做王最大嘅好處：開飯係我話事。壞處：開飯永遠唔夠。
+#26 chatter.536c228d92 | core.json:.CHATTER.heiwu[0] | sp= fl=[]
+  ZH: 天下太平，是因為大家都死了。
+  YUE: 
+#27 chatter.2efbb15e40 | core.json:.CHATTER.heiwu[1] | sp= fl=[]
+  ZH: 我勾魂從不遲到，比你們的 輕快鐵 還準時。
+  YUE: 
+#28 chatter.3ac46f620b | core.json:.CHATTER.heiwu[2] ; nat/chatter_data.json:.CHAT_DATA.named.heiwu[2] | sp= fl=[]
+  ZH: 鎖鏈是公家發的，弄壞了要寫三份報告。
+  YUE: 條鎖鏈係公家發嘅，整爛要寫三份報告。
+#29 chatter.f41ee41491 | core.json:.CHATTER.heiwu[3] | sp= fl=[]
+  ZH: 小白又說我臉色難看。我的臉是公家配的，不是我選的。
+  YUE: 白仔又話我黑口黑面。我塊面係公家配給，唔係我揀。
+#30 chatter.d3b07a0b77 | core.json:.CHATTER.heiwu[4] | sp= fl=[]
+  ZH: 加班？我們一向用鎖鏈把加班鎖起來。
+  YUE: 加班？我哋一向用鎖鏈將加班鎖住。
+#31 chatter.8d4cbe0dff | core.json:.CHATTER.heiwu[5] | sp= fl=[]
+  ZH: 今天沒客人，好事。你們小心點，別讓我有生意。
+  YUE: 今日冇客，好事。你哋小心啲，唔好俾我有生意。
+#32 chatter.2122dea873 | core.json:.CHATTER.laojiang[0] ; nat/chatter_data.json:.CHAT_DATA.named.laojiang[0] | sp= fl=[]
+  ZH: 本官膝蓋不能彎，所以從不下跪，包括對老闆。
+  YUE: 本官膝頭唔可以屈，所以從來唔跪，包括對老闆。
+#33 chatter.827e089cd4 | core.json:.CHATTER.laojiang[1] ; nat/chatter_data.json:.CHAT_DATA.named.laojiang[1] | sp= fl=[]
+  ZH: 本官的退休金，是用銅錢算的。
+  YUE: 本官嘅退休金，係用銅錢計嘅。
+#34 chatter.57ed9b4dd9 | core.json:.CHATTER.laojiang[2] | sp= fl=[]
+  ZH: 兩百年沒睡好。棺材太硬，枕頭是磚。
+  YUE: 
+#35 chatter.8b2fa82f04 | core.json:.CHATTER.laojiang[3] ; nat/chatter_data.json:.CHAT_DATA.named.laojiang[3] | sp= fl=[]
+  ZH: 誰在本官額頭貼了一張「已讀」？哦，是尋人啟事。
+  YUE: 邊個喺本官額頭貼咗張「已讀」？哦，係尋人啟事。
+#36 chatter.55d84f7e86 | core.json:.CHATTER.laojiang[4] | sp= fl=[]
+  ZH: 本官跳得慢，是因為官威要穩。
+  YUE: 本官跳得慢，係因為官威要穩。
+#37 chatter.36ebfce6b3 | core.json:.CHATTER.laojiang[5] | sp= fl=[]
+  ZH: 本官額頭上這張紙是公文，不許亂撕。
+  YUE: 本官額頭張紙係公文，唔好亂撕。
+#38 chatter.f6792d2ac3 | core.json:.CHATTER.mengpo[0] | sp= fl=[]
+  ZH: 我的湯有三種口味：原味、忘記、還有忘記了我剛才說什麼。
+  YUE: 
+#39 chatter.619a602896 | core.json:.CHATTER.mengpo[1] | sp= fl=[]
+  ZH: 一千年沒放假，我連自己幾歲都忘了。職業病。
+  YUE: 
+#40 chatter.6a40a47fac | core.json:.CHATTER.mengpo[2] | sp= fl=[]
+  ZH: 包子要趁熱吃，跟人生一樣，涼了就沒了。
+  YUE: 
+#41 chatter.83c99d16e9 | core.json:.CHATTER.mengpo[3] | sp= fl=[]
+  ZH: 年輕人，少喝點 teh tarik，多喝點湯。
+  YUE: 
+#42 chatter.73d4cda169 | core.json:.CHATTER.mengpo[4] | sp= fl=[]
+  ZH: 有人說我的湯太淡，他喝完就忘了自己說過。
+  YUE: 有人話我湯太淡，佢飲完就唔記得自己講過。
+#43 chatter.501d3e2d48 | core.json:.CHATTER.mengpo[5] | sp= fl=[]
+  ZH: 年輕人，煩惱太多？喝碗湯，別喝太多。
+  YUE: 年輕人，煩惱太多？飲碗湯，唔好飲太多。
+#44 chatter.eae4ac8966 | core.json:.CHATTER.n30_aswang[0] | sp= fl=[]
+  ZH: 白天我是普通職員，晚上我是……加班職員。
+  YUE: 日頭我係普通職員，夜晚我係……加班職員。
+#45 chatter.157130409e | core.json:.CHATTER.n30_aswang[1] | sp= fl=[]
+  ZH: 我變身不是嚇人，是切換工作模式。
+  YUE: 我變身唔係嚇人，係轉換工作模式。
+#46 chatter.e41e984bbd | core.json:.CHATTER.n30_aswang[2] | sp= fl=[]
+  ZH: 你們看我白天那麼正常，就別問我晚上去哪了。
+  YUE: 你哋見我日頭咁正常，唔好問我夜晚去咗邊。
+#47 chatter.fd068f3eea | core.json:.CHATTER.n30_aswang[3] | sp= fl=[]
+  ZH: 上班打卡一次，晚上再打一次，我是一鬼兩份工。
+  YUE: 返工打卡一次，夜晚再打一次，我係一鬼兩份工。
+#48 chatter.a6b79c0bd8 | core.json:.CHATTER.n30_aswang[4] | sp= fl=[]
+  ZH: 其實很多人都這樣：白天一個樣，晚上另一個樣。
+  YUE: 其實好多人都係咁：日頭一個樣，夜晚另一個樣。
+#49 chatter.6638a8dd6c | core.json:.CHATTER.n30_baigujing[0] | sp= fl=[]
+  ZH: 我每晚敷面膜，雖然我沒有臉。
+  YUE: 我每晚做面膜，雖然我冇面。
+#50 chatter.dbeff252e6 | core.json:.CHATTER.n30_baigujing[1] | sp= fl=[]
+  ZH: 減肥？我都瘦到只剩骨頭了，你還想怎樣？
+  YUE: 減肥？我減到淨返骨，你仲想點？
+#51 chatter.bd372d780b | core.json:.CHATTER.n30_baigujing[2] | sp= fl=[]
+  ZH: 鏡子啊鏡子，誰最美？……你不回答，那就是我了。
+  YUE: 鏡呀鏡，邊個最靚？……你唔答，即係我啦。
+#52 chatter.29a40b55c4 | core.json:.CHATTER.n30_baigujing[3] | sp= fl=[]
+  ZH: 白骨也要保養，鈣片一天三顆。
+  YUE: 白骨都要保養，鈣片一日三粒。
+#53 chatter.e24c18c5a6 | core.json:.CHATTER.n30_baigujing[4] | sp= fl=[]
+  ZH: 當妖婦好累，每天都要裝得很有心機。
+  YUE: 做妖婦好攰，每日都要扮得好有心計。
+#54 chatter.1d23777c90 | core.json:.CHATTER.n30_banshee[0] | sp= fl=[]
+  ZH: 啊——！……不好意思，打了個哈欠。
+  YUE: 啊——！……唔好意思，打個喊露。
+#55 chatter.2a46878411 | core.json:.CHATTER.n30_banshee[1] | sp= fl=[]
+  ZH: 我的嗓門是天生的，不是我想吵。
+  YUE: 我把聲係天生嘅，唔係我想嘈。
+#56 chatter.8d95528913 | core.json:.CHATTER.n30_banshee[2] | sp= fl=[]
+  ZH: 開會叫我當擴音器，我覺得很受重視。
+  YUE: 開會叫我做擴音器，我覺得被重視。
+#57 chatter.82bcbfd6f3 | core.json:.CHATTER.n30_banshee[3] | sp= fl=[]
+  ZH: 我現在只哭，不報喪了，轉行了。
+  YUE: 我淨係喊，唔報喪喇，轉咗行。
+#58 chatter.fc229e7a24 | core.json:.CHATTER.n30_banshee[4] | sp= fl=[]
+  ZH: 冼小姐送了耳塞給全村，就是沒送給我。
+  YUE: 冼小姐送咗副耳塞俾全村，冇送俾我。
+#59 chatter.eaafdc8b6e | core.json:.CHATTER.n30_bunian[0] | sp= fl=[]
+  ZH: 我今天做了很多事，只是你沒看到。
+  YUE: 今日我做咗好多嘢，只係你冇見到。
+#60 chatter.53599e9fa1 | core.json:.CHATTER.n30_bunian[1] | sp= fl=[]
+  ZH: 冼小姐點名，我答「到」，她說沒人回答。
+  YUE: 冼小姐點名，我答到，佢話冇人答。
+#61 chatter.9128d8e98b | core.json:.CHATTER.n30_bunian[2] | sp= fl=[]
+  ZH: 森林裡很安靜，村子裡很吵，但村子裡有包子。
+  YUE: 樹林入面好靜，村入面好嘈，但係村入面有包。
+#62 chatter.966f040ea5 | core.json:.CHATTER.n30_bunian[3] | sp= fl=[]
+  ZH: 隱身不是超能力，是打工仔的生存技能。
+  YUE: 隱身唔係超能力，係打工仔嘅生存技能。
+#63 chatter.c48701bf5e | core.json:.CHATTER.n30_bunian[4] | sp= fl=[]
+  ZH: 你剛才說我壞話，我就在你旁邊聽著。
+  YUE: 你頭先講我壞話，我喺你隔籬聽住。
+#64 chatter.31408e6710 | core.json:.CHATTER.n30_changgui[0] | sp= fl=[]
+  ZH: 以前我替老虎打工，現在替你打工。差別是：你不咬我。
+  YUE: 以前我幫老虎打工，而家幫你打工。分別係：你冇咬我。
+#65 chatter.11d61a7125 | core.json:.CHATTER.n30_changgui[1] | sp= fl=[]
+  ZH: 我不會當老闆，我只會當老闆旁邊那個。
+  YUE: 我唔識做老闆，我淨係識做老闆身邊嗰個。
+#66 chatter.9f4156fd1a | core.json:.CHATTER.n30_changgui[2] | sp= fl=[]
+  ZH: 龐總說什麼我都說「是」，習慣了。
+  YUE: 龐總講乜我都話「係」，習慣咗。
+#67 chatter.2e5feb4940 | core.json:.CHATTER.n30_changgui[3] | sp= fl=[]
+  ZH: 我最會帶路，帶到哪裡就別問了。
+  YUE: 我最叻係帶路，帶去邊就唔好問。
+#68 chatter.586edfd1ae | core.json:.CHATTER.n30_changgui[4] | sp= fl=[]
+  ZH: 有時候想想，我這麼拚，老虎知不知道我的名字？
+  YUE: 有時諗返，我咁拼命，老虎知唔知我個名？
+#69 chatter.70ec549b5d | core.json:.CHATTER.n30_chehuo[0] | sp= fl=[]
+  ZH: 過馬路要看三次：左、右、再左。死後才學會，太遲了。
+  YUE: 過馬路要望三次：左、右、再左。死後先學識，遲咗。
+#70 chatter.f6d83ad6e6 | core.json:.CHATTER.n30_chehuo[1] | sp= fl=[]
+  ZH: 叭叭！借過借過！……不好意思，職業病。
+  YUE: 叭叭！借借！……唔好意思，職業病。
+#71 chatter.39de86046d | core.json:.CHATTER.n30_chehuo[2] | sp= fl=[]
+  ZH: 安全帽裂了，但我堅持戴，這是安全意識。
+  YUE: 頂頭盔爆咗，但係我堅持戴，因為係安全意識。
+#72 chatter.a4ba641dab | core.json:.CHATTER.n30_chehuo[3] | sp= fl=[]
+  ZH: 推車進倉庫要慢慢推，別學我。
+  YUE: 推車入倉要慢慢推，唔好學我。
+#73 chatter.ca8c3895b5 | core.json:.CHATTER.n30_chehuo[4] | sp= fl=[]
+  ZH: 我開車技術很好，是這世界太快了。
+  YUE: 我啲駕駛技術好好，係個世界太快。
+#74 chatter.7dcf3959b3 | core.json:.CHATTER.n30_chengsi[0] | sp= fl=[]
+  ZH: 還有甜點沒吃！……我知道我死了，但甜點沒死。
+  YUE: 仲有甜品未食！……我知我死咗，但係甜品冇死。
+#75 chatter.09a340a1ab | core.json:.CHATTER.n30_chengsi[1] | sp= fl=[]
+  ZH: 自助餐是人類最美麗的陷阱。
+  YUE: 自助餐係人類最美麗嘅陷阱。
+#76 chatter.d22e67c078 | core.json:.CHATTER.n30_chengsi[2] | sp= fl=[]
+  ZH: 我吃了包子店一半，另一半留給你們，夠義氣。
+  YUE: 我食咗包子鋪一半，另一半留俾你哋，夠義氣。
+#77 chatter.4f06845248 | core.json:.CHATTER.n30_chengsi[3] | sp= fl=[]
+  ZH: 我的皮帶已經扣到最後一格，再吃就要用繩子了。
+  YUE: 我條皮帶已經扣到最後一格，再食就要用繩。
+#78 chatter.ace00a9518 | core.json:.CHATTER.n30_chengsi[4] | sp= fl=[]
+  ZH: 飽是一種感覺，我還沒體驗過。
+  YUE: 飽係一種感覺，我未試過。
+#79 chatter.9fa43eeb48 | core.json:.CHATTER.n30_chochin[0] | sp= fl=[]
+  ZH: 冥街今晚停電，全靠我。能加薪嗎？
+  YUE: 冥街今晚停電，靠晒我。我加唔加到人工？
+#80 chatter.beb54e4e85 | core.json:.CHATTER.n30_chochin[1] | sp= fl=[]
+  ZH: 我張大嘴不是要吃你，是打哈欠。
+  YUE: 我張大口唔係想食你，係打喊露。
+#81 chatter.3d523202f7 | core.json:.CHATTER.n30_chochin[2] | sp= fl=[]
+  ZH: 我身上有個破洞，所以說話會漏風。
+  YUE: 我個身有個窿，所以講嘢會漏風。
+#82 chatter.bdac6f0f5d | core.json:.CHATTER.n30_chochin[3] | sp= fl=[]
+  ZH: 照路我最在行，照自己……看不到。
+  YUE: 照路我最叻，照自己……睇唔到。
+#83 chatter.703ade129a | core.json:.CHATTER.n30_chochin[4] | sp= fl=[]
+  ZH: 跟著我走，前面有光；跟太近，會燙。
+  YUE: 跟住我行，前面有光；跟太貼，會熱。
+#84 chatter.723e193778 | core.json:.CHATTER.n30_churel[0] | sp= fl=[]
+  ZH: 跟著我的腳印走？你會回到起點。
+  YUE: 跟我腳印行？你會返到起點。
+#85 chatter.3bb5928979 | core.json:.CHATTER.n30_churel[1] | sp= fl=[]
+  ZH: 我穿鞋要反著穿，買鞋很麻煩。
+  YUE: 我著鞋要倒轉著，買鞋好麻煩。
+#86 chatter.ae788e2b24 | core.json:.CHATTER.n30_churel[2] | sp= fl=[]
+  ZH: 別人往前走，我往後走，但我們去同一個地方。
+  YUE: 人哋向前行，我向後行，但係我哋去同一個地方。
+#87 chatter.eff529a5cc | core.json:.CHATTER.n30_churel[3] | sp= fl=[]
+  ZH: 我走得慢不是因為累，是因為要猜自己往哪走。
+  YUE: 我行得慢唔係因為攰，係因為我要估自己去邊。
+#88 chatter.8c2159912c | core.json:.CHATTER.n30_churel[4] | sp= fl=[]
+  ZH: 大家說我難以捉摸，其實我只是腳反了。
+  YUE: 人哋話我好難捉摸，其實我只係腳反咗。
+#89 chatter.5dddb87c85 | core.json:.CHATTER.n30_daji[0] | sp= fl=[]
+  ZH: GG！……不是說你，是說我自己。
+  YUE: GG！……唔係話你，係話我自己。
+#90 chatter.ab01fe5456 | core.json:.CHATTER.n30_daji[1] | sp= fl=[]
+  ZH: 村裡有網路嗎？沒有？那我不做了……開玩笑的。
+  YUE: 村入面有冇網？冇？咁我唔做喇……講笑啫。
+#91 chatter.0cfcc5c1e7 | core.json:.CHATTER.n30_daji[2] | sp= fl=[]
+  ZH: 我玩遊戲玩到死，現在我在遊戲裡打工。
+  YUE: 我玩遊戲玩到死，而家我喺遊戲入面打工。
+#92 chatter.9037eb371c | core.json:.CHATTER.n30_daji[3] | sp= fl=[]
+  ZH: 割稻就像刷素材，我很有經驗。
+  YUE: 割禾好似刷素材，我好有經驗。
+#93 chatter.3905f177ce | core.json:.CHATTER.n30_daji[4] | sp= fl=[]
+  ZH: 冼小姐說我黑眼圈很重，我說這是限定外觀。
+  YUE: 冼小姐話我黑眼圈好大，我話係限定皮膚。
+#94 chatter.7397d963a7 | core.json:.CHATTER.n30_danxiao[0] | sp= fl=[]
+  ZH: 剛才那個影子是你嗎？……不是？那是誰啊？！
+  YUE: 頭先嗰個影係咪你？……唔係？咁係邊個呀？！
+#95 chatter.3e584ef58c | core.json:.CHATTER.n30_danxiao[1] | sp= fl=[]
+  ZH: 我不怕黑，我只是怕黑裡面有東西。
+  YUE: 我唔驚黑，我只係驚黑入面有嘢。
+#96 chatter.c8980bb0d3 | core.json:.CHATTER.n30_danxiao[2] | sp= fl=[]
+  ZH: 冼小姐叫我值夜班，我辭職信寫好了，還不敢交。
+  YUE: 冼小姐叫我值夜班，我已經寫好辭職信，未夠膽交。
+#97 chatter.9b06b9e373 | core.json:.CHATTER.n30_danxiao[3] | sp= fl=[]
+  ZH: 當鬼最慘是照鏡子：鏡子裡沒有人，更恐怖。
+  YUE: 做鬼最慘係照鏡：鏡入面冇人，仲恐怖。
+#98 chatter.22b9764d5b | core.json:.CHATTER.n30_danxiao[4] | sp= fl=[]
+  ZH: 你走慢一點，我跟著你。不要突然回頭啊！
+  YUE: 你行慢啲，我跟住你。唔好突然回頭呀！
+#99 chatter.4c66ee7f62 | core.json:.CHATTER.n30_diansi[0] | sp= fl=[]
+  ZH: 插座在哪？……別誤會，我是想避開它。
+  YUE: 插蘇喺邊？……唔好誤會，我係想避開佢。
+#100 chatter.0d36d65a2f | core.json:.CHATTER.n30_diansi[1] | sp= fl=[]
+  ZH: 我的頭髮爆炸不是髮型，是電流造型。
+  YUE: 我個頭爆炸唔係髮型，係電流造型。
+#101 chatter.a1793f5128 | core.json:.CHATTER.n30_diansi[2] | sp= fl=[]
+  ZH: 龐總叫我充電，我說不用，我已經充夠一輩子了。
+  YUE: 龐總叫我充電，我話唔使，我已經充夠一世。
+#102 chatter.b4e889dc28 | core.json:.CHATTER.n30_diansi[3] | sp= fl=[]
+  ZH: 濕手不要碰開關，這是我用命換來的知識。
+  YUE: 濕手唔好掂電掣，呢個係我用命換返嚟嘅知識。
+#103 chatter.45481d0fdb | core.json:.CHATTER.n30_diansi[4] | sp= fl=[]
+  ZH: 冥街停電時我能頂一會兒，但不保證效果。
+  YUE: 冥街停電嗰陣，我可以頂一陣，但係唔包效果。
+#104 chatter.c9c4b5142b | core.json:.CHATTER.n30_diaosi[0] | sp= fl=[]
+  ZH: 我的舌頭長，所以講話慢，請多擔待。
+  YUE: 我條脷長，所以講嘢慢，請耐心。
+#105 chatter.068db6e70b | core.json:.CHATTER.n30_diaosi[1] | sp= fl=[]
+  ZH: 吃麵我不用筷子，用舌頭捲。
+  YUE: 食麵我唔使筷子，用脷捲。
+#106 chatter.0d7d45cc0c | core.json:.CHATTER.n30_diaosi[2] | sp= fl=[]
+  ZH: 別人問我怕不怕高，我說我只怕吊著。
+  YUE: 人哋問我驚唔驚高，我話我淨係驚吊。
+#107 chatter.f852e64d1f | core.json:.CHATTER.n30_diaosi[3] | sp= fl=[]
+  ZH: 脖子很僵，別叫我點頭。
+  YUE: 條頸好硬，唔好叫我點頭。
+#108 chatter.f427a3bfde | core.json:.CHATTER.n30_diaosi[4] | sp= fl=[]
+  ZH: 冼小姐說我領帶打得好緊，我說我很久不打領帶了。
+  YUE: 冼小姐話我個領呔打得好緊，我話我唔打領呔好耐喇。
+#109 chatter.6d998e841c | core.json:.CHATTER.n30_dongsi[0] | sp= fl=[]
+  ZH: 哈啾！……有人能借我毯子嗎？我的毯子都結冰了。
+  YUE: 哈啾！……有冇人借張毯俾我？我啲毯都結冰喇。
+#110 chatter.4c82a751e4 | core.json:.CHATTER.n30_dongsi[1] | sp= fl=[]
+  ZH: 雪女問我：「冷不冷？」我已經沒力回答了。
+  YUE: 雪女同我講：「凍唔凍？」我已經冇力答。
+#111 chatter.3a9c6384d5 | core.json:.CHATTER.n30_dongsi[2] | sp= fl=[]
+  ZH: 旱魃是我最好的朋友，他一來我就解凍了。
+  YUE: 旱魃係我最好嘅朋友，佢一嚟我就解凍。
+#112 chatter.d423d1088f | core.json:.CHATTER.n30_dongsi[3] | sp= fl=[]
+  ZH: 我講話會冒白煙，不是抽菸，是冷。
+  YUE: 我講嘢會出白煙，唔係食煙，係凍。
+#113 chatter.700648dab5 | core.json:.CHATTER.n30_dongsi[4] | sp= fl=[]
+  ZH: 熱湯！孟婆湯也行，我不介意忘事。
+  YUE: 熱湯！孟婆湯都得，我唔介意唔記得嘢。
+#114 chatter.054ae9d6ce | core.json:.CHATTER.n30_dugui[0] | sp= fl=[]
+  ZH: 我賭你今晚會誇我。賭注？我這條短褲。
+  YUE: 賭你今晚會讚我。賭注？我條短褲。
+#115 chatter.086fad887d | core.json:.CHATTER.n30_dugui[1] | sp= fl=[]
+  ZH: 我不是輸，我只是把錢暫時寄放在別人那裡。
+  YUE: 我唔係輸，我係暫時將錢寄存喺人哋度。
+#116 chatter.894dec4ecb | core.json:.CHATTER.n30_dugui[2] | sp= fl=[]
+  ZH: 包子店今天賣多少個？大還是小？快下注！
+  YUE: 包子鋪今日賣幾多個？大定細？落注啦！
+#117 chatter.76c3644b95 | core.json:.CHATTER.n30_dugui[3] | sp= fl=[]
+  ZH: 我發誓戒賭。賭你猜我戒不戒得掉？
+  YUE: 我發誓戒賭。賭你我戒唔戒得到？
+#118 chatter.2e6f36fb98 | core.json:.CHATTER.n30_dugui[4] | sp= fl=[]
+  ZH: 冼小姐沒收了我的骰子。沒關係，我還有手指。
+  YUE: 冼小姐收咗我啲骰仔。冇所謂，我仲有手指。
+#119 chatter.3123ab98f0 | core.json:.CHATTER.n30_gashadokuro[0] | sp= fl=[]
+  ZH: 餓……還有包子嗎？……我不是貪吃，是個子大。
+  YUE: 餓……仲有冇包？……我唔係貪，我係大隻。
+#120 chatter.8ffa583876 | core.json:.CHATTER.n30_gashadokuro[1] | sp= fl=[]
+  ZH: 我坐著，整個村子都在我影子裡。
+  YUE: 我坐喺度，成個村都喺我影入面。
+#121 chatter.4e2d656e34 | core.json:.CHATTER.n30_gashadokuro[2] | sp= fl=[]
+  ZH: 我的骨頭是很多骨頭拼起來的，所以很有團隊精神。
+  YUE: 我啲骨係好多骨砌出嚟，所以我好有團隊精神。
+#122 chatter.bb417a545d | core.json:.CHATTER.n30_gashadokuro[3] | sp= fl=[]
+  ZH: 包子店看到我就關門，我能理解。
+  YUE: 包子鋪見到我會關門，我明白嘅。
+#123 chatter.bcc6abae78 | core.json:.CHATTER.n30_gashadokuro[4] | sp= fl=[]
+  ZH: 吃飽了嗎？我還沒。我永遠還沒。
+  YUE: 食飽未？我未。我永遠未。
+#124 chatter.83f14deb53 | core.json:.CHATTER.n30_genderuwo[0] | sp= fl=[]
+  ZH: 誰把我的香蕉藏起來了？我數到三！
+  YUE: 邊個收埋咗我隻蕉？我數到三！
+#125 chatter.99d2edcf6c | core.json:.CHATTER.n30_genderuwo[1] | sp= fl=[]
+  ZH: 我毛多，冬天不用買外套。夏天……別提了。
+  YUE: 我身毛多，冬天唔使買褸。夏天……唔好講。
+#126 chatter.10d38c1a16 | core.json:.CHATTER.n30_genderuwo[2] | sp= fl=[]
+  ZH: 藏別人的拖鞋是藝術，不是犯罪。
+  YUE: 收埋人哋拖鞋係藝術，唔係犯罪。
+#127 chatter.3720c9a7a7 | core.json:.CHATTER.n30_genderuwo[3] | sp= fl=[]
+  ZH: 冼小姐叫我去剪毛，我說這是天然造型。
+  YUE: 冼小姐叫我去剪毛，我話我係天然造型。
+#128 chatter.617fccd4b3 | core.json:.CHATTER.n30_genderuwo[4] | sp= fl=[]
+  ZH: 吼！……不好意思，我只是想跟你說早安。
+  YUE: 吼！……唔好意思，我淨係想同你講早晨。
+#129 chatter.e5a4682e6f | core.json:.CHATTER.n30_guhangui[0] | sp= fl=[]
+  ZH: 這句話我講一次，第二次要收費。
+  YUE: 呢句說話我講一次，第二次要收費。
+#130 chatter.e9132c2bc2 | core.json:.CHATTER.n30_guhangui[1] | sp= fl=[]
+  ZH: 我的冥幣不是用來花的，是用來數的。
+  YUE: 我啲冥幣唔係用嚟使，係用嚟數。
+#131 chatter.4e1d3abf79 | core.json:.CHATTER.n30_guhangui[2] | sp= fl=[]
+  ZH: 吃包子別剝皮，皮也是錢。
+  YUE: 食包唔好剝皮，皮都係錢嚟。
+#132 chatter.e1560874da | core.json:.CHATTER.n30_guhangui[3] | sp= fl=[]
+  ZH: 冼小姐問我要不要捐錢給村子，我說我捐了時間：聽她講了三分鐘。
+  YUE: 冼小姐問我捐唔捐錢俾村，我話我捐咗時間：聽佢講咗三分鐘。
+#133 chatter.3bb57ecde0 | core.json:.CHATTER.n30_guhangui[4] | sp= fl=[]
+  ZH: 燈？不用開，我心裡夠亮。
+  YUE: 燈？唔使開。我個心夠光。
+#134 chatter.421df562d6 | core.json:.CHATTER.n30_guixinniang[0] | sp= fl=[]
+  ZH: 嫁妝我都帶齊了，新郎還沒來。
+  YUE: 嫁妝我帶齊咗，新郎仲未到。
+#135 chatter.e52dc39a1a | core.json:.CHATTER.n30_guixinniang[1] | sp= fl=[]
+  ZH: 穿紅不是為了漂亮，是為了讓你遠遠就看到我。
+  YUE: 紅色唔係為咗靚，係為咗你遠遠都見到我。
+#136 chatter.a6071b935d | core.json:.CHATTER.n30_guixinniang[2] | sp= fl=[]
+  ZH: 等人等到變成鬼，等鬼等到……還是在等。
+  YUE: 等人等到變鬼，等鬼等到……仲係等。
+#137 chatter.2f18acff44 | core.json:.CHATTER.n30_guixinniang[3] | sp= fl=[]
+  ZH: 你們約會記得準時。遲到一會兒，可能就是一輩子。
+  YUE: 你哋拍拖記得準時。遲到一陣，可能就係一世。
+#138 chatter.11fbd75a7a | core.json:.CHATTER.n30_guixinniang[4] | sp= fl=[]
+  ZH: 喜餅我自己吃完了，不用等他。
+  YUE: 喜餅我自己食晒喇，唔使等佢。
+#139 chatter.3a58ef9c20 | core.json:.CHATTER.n30_hanba[0] | sp= fl=[]
+  ZH: 別叫我去割稻，我一去稻子就變乾草。
+  YUE: 唔好叫我去割禾，我一去啲禾就變乾草。
+#140 chatter.210f5ab8de | core.json:.CHATTER.n30_hanba[1] | sp= fl=[]
+  ZH: 別人下雨帶傘，我出門帶風扇。
+  YUE: 人哋落雨帶遮，我出街帶風扇。
+#141 chatter.d2410e846b | core.json:.CHATTER.n30_hanba[2] | sp= fl=[]
+  ZH: 冷氣是人類最偉大的發明，第二是凍檸檬茶。
+  YUE: 冷氣係人類最偉大嘅發明，第二係凍檸茶。
+#142 chatter.e6c9b3e8d8 | core.json:.CHATTER.n30_hanba[3] | sp= fl=[]
+  ZH: 我不是脾氣差，是體溫高。
+  YUE: 我唔係脾氣差，我係體溫高。
+#143 chatter.3977897d13 | core.json:.CHATTER.n30_hanba[4] | sp= fl=[]
+  ZH: 水鬼總是躲著我，他說我讓他縮水。
+  YUE: 水鬼成日避開我，佢話我令佢縮水。
+#144 chatter.b0d1d57276 | core.json:.CHATTER.n30_hannya[0] | sp= fl=[]
+  ZH: 為什麼她的衣服比我新？！……我不是嫉妒，是關心她。
+  YUE: 點解佢件衫比我新？！……我冇嫉妒，我係關心佢。
+#145 chatter.0cb0547f39 | core.json:.CHATTER.n30_hannya[1] | sp= fl=[]
+  ZH: 冒煙不是我在發脾氣，是我太努力了。
+  YUE: 冒煙唔係我發脾氣，係我太勤力。
+#146 chatter.1b77cfae32 | core.json:.CHATTER.n30_hannya[2] | sp= fl=[]
+  ZH: 冼小姐誇了另一隻鬼，我整晚沒睡。
+  YUE: 冼小姐讚咗另一隻鬼，我成晚冇瞓。
+#147 chatter.f635f8f0a9 | core.json:.CHATTER.n30_hannya[3] | sp= fl=[]
+  ZH: 我長得兇，但我的心……也蠻兇的。
+  YUE: 我個樣惡，但係我個心……都幾惡。
+#148 chatter.cb5e2e9c45 | core.json:.CHATTER.n30_hannya[4] | sp= fl=[]
+  ZH: 你只誇我就好，別誇別人。
+  YUE: 你淨係讚我就得，唔好讚第二個。
+#149 chatter.84dd0f6b99 | core.json:.CHATTER.n30_hantugalah[0] | sp= fl=[]
+  ZH: 倉庫最高那一格，是我的專屬辦公室。
+  YUE: 倉庫最高嗰格，係我嘅專屬辦公室。
+#150 chatter.91dbb70ddd | core.json:.CHATTER.n30_hantugalah[1] | sp= fl=[]
+  ZH: 門框是我的天敵，每次都撞頭。
+  YUE: 門框係我嘅天敵，次次撞頭。
+#151 chatter.ff32e9d08e | core.json:.CHATTER.n30_hantugalah[2] | sp= fl=[]
+  ZH: 你們看我時能不能別往上看？我會自卑到長高。
+  YUE: 你哋望我嗰陣，可唔可以唔好望咁上？我會自卑地長高。
+#152 chatter.4fc56a6892 | core.json:.CHATTER.n30_hantugalah[3] | sp= fl=[]
+  ZH: 天氣預報我最準：我的頭已經在雲裡了。
+  YUE: 天氣報告我最準：我個頭已經喺雲入面。
+#153 chatter.a617887247 | core.json:.CHATTER.n30_hantugalah[4] | sp= fl=[]
+  ZH: 曬衣服我一伸手就行，沒人請，我自己去。
+  YUE: 晾衫我一伸手就得，冇人請我，我自己去。
+#154 chatter.3418326714 | core.json:.CHATTER.n30_hanturaya[0] | sp= fl=[]
+  ZH: 我主人叫我等，我等了三十年。他還沒叫我停。
+  YUE: 我主人叫我等，我等咗三十年。佢未叫我停。
+#155 chatter.c5409b5ff1 | core.json:.CHATTER.n30_hanturaya[1] | sp= fl=[]
+  ZH: 打卡紀錄寫我上了兩次班？其中一個是我的影子。
+  YUE: 打卡記錄寫我返咗兩次工？其中一個係我個影。
+#156 chatter.6599f1c019 | core.json:.CHATTER.n30_hanturaya[2] | sp= fl=[]
+  ZH: 當影子最好：不用有自己的意見。
+  YUE: 做影子最好：唔使有自己意見。
+#157 chatter.c8c1f2f7b6 | core.json:.CHATTER.n30_hanturaya[3] | sp= fl=[]
+  ZH: 主人不在，我就扮成主人。扮久了，有時我以為我就是他。
+  YUE: 主人唔喺度，我就扮主人。扮咗咁耐，有時我以為我係佢。
+#158 chatter.54f53f3819 | core.json:.CHATTER.n30_hanturaya[4] | sp= fl=[]
+  ZH: 中午我最小，晚上我最大。
+  YUE: 晏晝我最細隻，夜晚我最大隻。
+#159 chatter.3f4d5a00c6 | core.json:.CHATTER.n30_jenglot[0] | sp= fl=[]
+  ZH: 洗頭用了一整瓶洗髮精，還有一半沒洗到。
+  YUE: 洗頭用咗成支洗頭水，仲有一半未洗。
+#160 chatter.5377c28be3 | core.json:.CHATTER.n30_jenglot[1] | sp= fl=[]
+  ZH: 我不是小，是濃縮。
+  YUE: 我唔係細粒，我係濃縮。
+#161 chatter.094ca44695 | core.json:.CHATTER.n30_jenglot[2] | sp= fl=[]
+  ZH: 指甲留了幾百年，別叫我剪。
+  YUE: 指甲留咗幾百年，唔好叫我剪。
+#162 chatter.23d2dd5761 | core.json:.CHATTER.n30_jenglot[3] | sp= fl=[]
+  ZH: 冷氣一開大，我的頭髮就飄滿整個村。
+  YUE: 冷氣一大，我啲頭髮就成個村咁飄。
+#163 chatter.fd56362292 | core.json:.CHATTER.n30_jenglot[4] | sp= fl=[]
+  ZH: 有人用我的頭髮綁包子，我追了他三條街。
+  YUE: 有人用我啲頭髮綁包子，我追咗佢三條街。
+#164 chatter.956c99aaf0 | core.json:.CHATTER.n30_jerangkung[0] | sp= fl=[]
+  ZH: 我的手剛才掉在包子店，誰撿到請還給我。
+  YUE: 我隻手頭先跌咗喺包子鋪，邊個執到請還返。
+#165 chatter.d813df616f | core.json:.CHATTER.n30_jerangkung[1] | sp= fl=[]
+  ZH: 喀喀聲不是我在笑，是我膝蓋。
+  YUE: 喀喀聲唔係我笑，係我膝頭。
+#166 chatter.a591e84e69 | core.json:.CHATTER.n30_jerangkung[2] | sp= fl=[]
+  ZH: 體檢我最快：連 X 光都不用照。
+  YUE: 體檢我最快：照一照 X 光都唔使。
+#167 chatter.b24c65ddd5 | core.json:.CHATTER.n30_jerangkung[3] | sp= fl=[]
+  ZH: 我沒有肉，所以不能減肥也不會變胖，很公平。
+  YUE: 我冇肉，所以冇得減肥，亦都冇得長胖，好公平。
+#168 chatter.24790a0fdd | core.json:.CHATTER.n30_jerangkung[4] | sp= fl=[]
+  ZH: 風大時我不出門，怕被吹散。
+  YUE: 風大嗰陣我唔出街，怕吹散咗。
+#169 chatter.181f37fa65 | core.json:.CHATTER.n30_jiugui[0] | sp= fl=[]
+  ZH: 我不是醉，我是換個角度看世界。
+  YUE: 我唔係醉，我係用另一個角度睇世界。
+#170 chatter.5263fb324c | core.json:.CHATTER.n30_jiugui[1] | sp= fl=[]
+  ZH: 喝一杯忘一件事。喝到第十杯，我連自己死了都忘了。
+  YUE: 飲一杯忘一件事。飲到第十杯，我連自己死咗都忘記埋。
+#171 chatter.818e0d82b3 | core.json:.CHATTER.n30_jiugui[2] | sp= fl=[]
+  ZH: 孟婆湯？麻煩加冰。
+  YUE: 孟婆湯？唔該加冰。
+#172 chatter.b386cfe4d2 | core.json:.CHATTER.n30_jiugui[3] | sp= fl=[]
+  ZH: 我的臉不是紅，是熱情。
+  YUE: 我塊面唔係紅，係熱情。
+#173 chatter.a1a7393e1a | core.json:.CHATTER.n30_jiugui[4] | sp= fl=[]
+  ZH: 龐總開會時我最有精神，因為我還沒睡醒。
+  YUE: 龐總開會我最精神，因為我未瞓醒。
+#174 chatter.781c32e479 | core.json:.CHATTER.n30_kappa[0] | sp= fl=[]
+  ZH: 小黃瓜要切條，不要切片，片的沒有靈魂。
+  YUE: 青瓜要切條，唔好切片，片嘅冇靈魂。
+#175 chatter.c21d68c171 | core.json:.CHATTER.n30_kappa[1] | sp= fl=[]
+  ZH: 我頭頂的盤子要保持濕潤，所以我總在水桶旁邊上班。
+  YUE: 我頭頂隻碟要保持濕，所以我成日喺水桶隔籬返工。
+#176 chatter.fa55b9f1a2 | core.json:.CHATTER.n30_kappa[2] | sp= fl=[]
+  ZH: 跟我鞠躬要小心，我一鞠躬，盤子裡的水會倒光。
+  YUE: 同我鞠躬要小心，我一鞠，碟入面啲水會倒晒。
+#177 chatter.8fdaa814b5 | core.json:.CHATTER.n30_kappa[3] | sp= fl=[]
+  ZH: 水鬼跟我是同行，不過他做深水區，我做淺水區。
+  YUE: 水鬼同我係同行，不過佢做深水，我做淺水。
+#178 chatter.0ebeef587f | core.json:.CHATTER.n30_kappa[4] | sp= fl=[]
+  ZH: 相撲？我不玩了，上次贏了也沒人給瓜。
+  YUE: 相撲？我唔玩喇，上次贏咗個瓜冇人俾。
+#179 chatter.a22aa22ee4 | core.json:.CHATTER.n30_kasaobake[0] | sp= fl=[]
+  ZH: 下雨了！我能放半天假出去走走嗎？
+  YUE: 落雨喇！我可唔可以放半日假，出去行吓？
+#180 chatter.5110f330d5 | core.json:.CHATTER.n30_kasaobake[1] | sp= fl=[]
+  ZH: 我只有一隻腳，但跳得很有節奏。
+  YUE: 我得一隻腳，但係我跳得好有節奏。
+#181 chatter.7a0c40c802 | core.json:.CHATTER.n30_kasaobake[2] | sp= fl=[]
+  ZH: 以前主人下雨就用我，天晴就忘了我。
+  YUE: 以前主人落雨就用我，天晴就唔記得我。
+#182 chatter.d1f763ea70 | core.json:.CHATTER.n30_kasaobake[3] | sp= fl=[]
+  ZH: 我的眼睛不是在瞪你，是只有一隻，看東西要專心點。
+  YUE: 我隻眼唔係瞪你，係我得一隻，睇嘢要專心啲。
+#183 chatter.226c8b49b1 | core.json:.CHATTER.n30_kasaobake[4] | sp= fl=[]
+  ZH: 太陽很大？我幫你遮，收費一個冥幣。
+  YUE: 太陽好大？我幫你遮，收費一個冥幣。
+#184 chatter.8b15cf75d0 | core.json:.CHATTER.n30_kuchisake[0] | sp= fl=[]
+  ZH: 我美不美？……說「很美」就好，別想那麼久。
+  YUE: 我靚唔靚？……講「好靚」就得，唔好諗咁耐。
+#185 chatter.68936fba33 | core.json:.CHATTER.n30_kuchisake[1] | sp= fl=[]
+  ZH: 我戴口罩不是怕生病，是怕別人問我為什麼笑那麼開。
+  YUE: 我戴口罩唔係怕病，係怕人問我點解笑咁大。
+#186 chatter.055a4cf6e2 | core.json:.CHATTER.n30_kuchisake[2] | sp= fl=[]
+  ZH: 「還好啦」是我最怕的答案。
+  YUE: 「麻麻地」三個字係我最驚嘅答案。
+#187 chatter.111d7c45e1 | core.json:.CHATTER.n30_kuchisake[3] | sp= fl=[]
+  ZH: 我那把剪刀是剪布用的，別那樣看著我。
+  YUE: 我把剪刀係剪布用嘅，你唔好咁望住我。
+#188 chatter.af64d08731 | core.json:.CHATTER.n30_kuchisake[4] | sp= fl=[]
+  ZH: 大家說我笑容燦爛，我說謝謝，我真的很燦爛。
+  YUE: 人哋話我笑容燦爛，我話多謝，我真係好燦爛。
+#189 chatter.b1b200a922 | core.json:.CHATTER.n30_leipi[0] | sp= fl=[]
+  ZH: 打雷時別站我旁邊，不是怕你，是怕你被我連累。
+  YUE: 行雷嗰陣唔好企我隔籬，唔係我驚你，係我驚你被我連累。
+#190 chatter.6a5f82f7c0 | core.json:.CHATTER.n30_leipi[1] | sp= fl=[]
+  ZH: 我焦黑不是曬的，是被劈的。
+  YUE: 我焦唔係曬嘅，係劈嘅。
+#191 chatter.c127ebe48b | core.json:.CHATTER.n30_leipi[2] | sp= fl=[]
+  ZH: 被雷劈一次不夠？我試過三次，每次都很誠懇。
+  YUE: 雷劈一次唔夠？我試過三次，次次都好有誠意。
+#192 chatter.ec40764a9e | core.json:.CHATTER.n30_leipi[3] | sp= fl=[]
+  ZH: 下雨天我不出門，就算龐總叫我也一樣。
+  YUE: 落雨天我唔出門，就算龐總叫我。
+#193 chatter.6ebd0ec5ee | core.json:.CHATTER.n30_leipi[4] | sp= fl=[]
+  ZH: 我身上還有點電，晚上能當夜燈。
+  YUE: 我身上仲有啲電，夜晚可以做夜燈。
+#194 chatter.fb43bbaefc | core.json:.CHATTER.n30_liulian[0] | sp= fl=[]
+  ZH: 這股香味？是我，別開窗。
+  YUE: 呢陣香味？係我，唔好開窗。
+#195 chatter.136a5b68cd | core.json:.CHATTER.n30_liulian[1] | sp= fl=[]
+  ZH: 榴槤是水果之王，我是榴槤之鬼。
+  YUE: 榴槤係水果之王，我係榴槤之鬼。
+#196 chatter.55507849de | core.json:.CHATTER.n30_liulian[2] | sp= fl=[]
+  ZH: 我臉上的洞是光榮的印記。
+  YUE: 我塊面啲窿係光榮印記。
+#197 chatter.74bb7531be | core.json:.CHATTER.n30_liulian[3] | sp= fl=[]
+  ZH: 有人說我臭，我說他還不懂欣賞。
+  YUE: 有人話我臭，我話佢未識欣賞。
+#198 chatter.f9046364e2 | core.json:.CHATTER.n30_liulian[4] | sp= fl=[]
+  ZH: 榴槤季我最忙，要提醒大家別坐在樹下。
+  YUE: 榴槤季我最忙，要提醒大家唔好坐喺樹下面。
+#199 chatter.66d742b5c5 | core.json:.CHATTER.n30_maenak[0] | sp= fl=[]
+  ZH: Mak 今晚會不會早點下班？……他十幾年前就下班了。
+  YUE: Mak 今晚會唔會早啲收工？……佢早十幾年就收咗工。
+#200 chatter.b696def3da | core.json:.CHATTER.n30_maenak[1] | sp= fl=[]
+  ZH: 我煮了飯，沒人回來吃，所以請全村吃。
+  YUE: 我煮咗飯，冇人返嚟食，所以我請晒成條村。
+#201 chatter.af88dcebd5 | core.json:.CHATTER.n30_maenak[2] | sp= fl=[]
+  ZH: 我的手能伸很長，摘樹頂的芒果不用梯子。
+  YUE: 我隻手可以伸好長，摘樹頂啲芒果，唔使梯。
+#202 chatter.82268c9400 | core.json:.CHATTER.n30_maenak[3] | sp= fl=[]
+  ZH: 當老婆當到變成鬼，還是要記得收衣服。
+  YUE: 做老婆做到變鬼，仲係要記得收衫。
+#203 chatter.009fc95a50 | core.json:.CHATTER.n30_maenak[4] | sp= fl=[]
+  ZH: 你們下班記得回家。有人在門口等你，是福氣。
+  YUE: 你哋放工記得返屋企。有人喺門口等你，係福氣。
+#204 chatter.3b2c4c78d1 | core.json:.CHATTER.n30_maoshi[0] | sp= fl=[]
+  ZH: 我今天只摔了四次，破紀錄了！
+  YUE: 我今日只係跌咗四次，破紀錄喎！
+#205 chatter.f264b7226f | core.json:.CHATTER.n30_maoshi[1] | sp= fl=[]
+  ZH: 包子不是我摔爛的……是它們自己跳下去的。
+  YUE: 啲包子唔係我跌爛嘅……係佢哋自己跳落地。
+#206 chatter.c7682af900 | core.json:.CHATTER.n30_maoshi[2] | sp= fl=[]
+  ZH: 我生前就是這樣死的：一腳踩空。死了之後，繼續踩空。
+  YUE: 我生前都係咁死：一腳踩空。死咗之後，繼續踩空。
+#207 chatter.6178864798 | core.json:.CHATTER.n30_maoshi[3] | sp= fl=[]
+  ZH: 倉庫那張「小心地滑」是我貼的，貼的時候我摔了。
+  YUE: 倉庫張「小心地滑」係我貼嘅，貼嗰陣我跌咗。
+#208 chatter.4abfae991a | core.json:.CHATTER.n30_maoshi[4] | sp= fl=[]
+  ZH: 龐總說我是「高風險員工」。我說謝謝，第一次有人說我高。
+  YUE: 龐總話我係「高風險員工」。我話多謝，第一次有人話我高。
+#209 chatter.6a614c0432 | core.json:.CHATTER.n30_nopperabo[0] | sp= fl=[]
+  ZH: 我沒有臉，所以沒人記得我，連冼小姐也不記得。
+  YUE: 我冇面，所以冇人記得我，連冼小姐都唔記得。
+#210 chatter.c7c695f841 | core.json:.CHATTER.n30_nopperabo[1] | sp= fl=[]
+  ZH: 朝九晚五，我十年沒遲到，今天遲了五分鐘。我好內疚。
+  YUE: 朝九晚五，我十年冇遲到，今日遲咗五分鐘。我好內疚。
+#211 chatter.2382c8fc1f | core.json:.CHATTER.n30_nopperabo[2] | sp= fl=[]
+  ZH: 化妝我最省錢：沒地方化。
+  YUE: 化妝我最慳錢：冇得化。
+#212 chatter.24ed9b2d9b | core.json:.CHATTER.n30_nopperabo[3] | sp= fl=[]
+  ZH: 有人說我沒表情，其實我很開心，只是你看不到。
+  YUE: 有人話我冇表情，其實我好開心，只係你睇唔到。
+#213 chatter.7919dc148a | core.json:.CHATTER.n30_nopperabo[4] | sp= fl=[]
+  ZH: 沒臉也有沒臉的好處：做錯事沒人認得我。
+  YUE: 冇面有冇面嘅好處：做錯嘢冇人認得我。
+#214 chatter.819ea719bc | core.json:.CHATTER.n30_pelesit[0] | sp= fl=[]
+  ZH: 唧唧！（意思：早安。）
+  YUE: 唧唧！（意思：早晨。）
+#215 chatter.45b030931d | core.json:.CHATTER.n30_pelesit[1] | sp= fl=[]
+  ZH: 唧……唧唧唧！（意思：今天發薪水了沒？）
+  YUE: 唧……唧唧唧！（意思：今日人工發咗未？）
+#216 chatter.fb3b86cfb4 | core.json:.CHATTER.n30_pelesit[2] | sp= fl=[]
+  ZH: 唧唧唧唧唧！（意思：別開燈，我想睡。）
+  YUE: 唧唧唧唧唧！（意思：唔好開燈，我想瞓。）
+#217 chatter.ef68c7ada4 | core.json:.CHATTER.n30_pelesit[3] | sp= fl=[]
+  ZH: 唧。（意思：我知道你聽不懂，但我說完了。）
+  YUE: 唧。（意思：我知你聽唔明，但我講完喇。）
+#218 chatter.d618eeff36 | core.json:.CHATTER.n30_pelesit[4] | sp= fl=[]
+  ZH: 唧唧？（意思：Polong 的瓶子能借我住一晚嗎？）
+  YUE: 唧唧？（意思：Polong 個樽可唔可以借我住一晚？）
+#219 chatter.0cda99fb36 | core.json:.CHATTER.n30_phiam[0] | sp= fl=[]
+  ZH: 我坐在哪，哪裡就會睡著。包括我自己。
+  YUE: 我坐喺邊度，邊度就會瞓著。包括我自己。
+#220 chatter.a6eb77bdbe | core.json:.CHATTER.n30_phiam[1] | sp= fl=[]
+  ZH: 別說我懶，我是一種氛圍。
+  YUE: 唔好話我懶，我係一種氛圍。
+#221 chatter.f68ee6e0a3 | core.json:.CHATTER.n30_phiam[2] | sp= fl=[]
+  ZH: 你胸口悶？不關我的事，今天我坐在倉庫。
+  YUE: 你胸口翳？唔關我事，今日我坐咗喺倉庫度。
+#222 chatter.3b32d16743 | core.json:.CHATTER.n30_phiam[3] | sp= fl=[]
+  ZH: 開會？我坐在龐總旁邊，他十分鐘就睡著了。
+  YUE: 開會？我坐喺龐總隔籬，佢十分鐘就瞓著咗。
+#223 chatter.83fc919b54 | core.json:.CHATTER.n30_phiam[4] | sp= fl=[]
+  ZH: 重不是我的錯，是地心引力的錯。
+  YUE: 重唔係我嘅錯，係地心吸力嘅錯。
+#224 chatter.276da6bdd1 | core.json:.CHATTER.n30_polong[0] | sp= fl=[]
+  ZH: 這瓶子是我家，別當垃圾丟了。
+  YUE: 個樽係我屋企，唔好當垃圾掉咗。
+#225 chatter.befc30c89e | core.json:.CHATTER.n30_polong[1] | sp= fl=[]
+  ZH: 出門要人捧著，我不是懶，是尊貴。
+  YUE: 出門要人捧，我唔係懶，我係尊貴。
+#226 chatter.b5c0714533 | core.json:.CHATTER.n30_polong[2] | sp= fl=[]
+  ZH: 我的瓶友常問：你那瓶子幾坪？
+  YUE: 我啲樽友成日問：你個樽幾多呎？
+#227 chatter.2842773d7c | core.json:.CHATTER.n30_polong[3] | sp= fl=[]
+  ZH: 二房東想把我的瓶子隔成兩間，我說裡面只有我一個，沒位置了。
+  YUE: 二房東想劏我個樽，我話入面得我一個，冇位。
+#228 chatter.fad86c4c74 | core.json:.CHATTER.n30_polong[4] | sp= fl=[]
+  ZH: 打破瓶子我不會死，只會無家可歸。
+  YUE: 打爛個樽唔係我死，係我無家可歸。
+#229 chatter.5ba1813340 | core.json:.CHATTER.n30_qionggui[0] | sp= fl=[]
+  ZH: 我身上的補丁是限量版，全村只有我一件。
+  YUE: 我啲補丁係限量版，全村得我一件。
+#230 chatter.a0820e25c8 | core.json:.CHATTER.n30_qionggui[1] | sp= fl=[]
+  ZH: 冼小姐說我的薪水晚發了。我說沒關係，我習慣了沒有。
+  YUE: 冼小姐話我人工遲咗發。我話唔緊要，我習慣咗冇。
+#231 chatter.4ec2cef42c | core.json:.CHATTER.n30_qionggui[2] | sp= fl=[]
+  ZH: 借我十個冥幣，明天還你九個，少的那個算利息。
+  YUE: 借我十個冥幣，聽日還你九個，嗰個當利息。
+#232 chatter.ab760cb039 | core.json:.CHATTER.n30_qionggui[3] | sp= fl=[]
+  ZH: 冥街的東西好貴，我只看不買。看也要錢的話，我就閉上眼睛。
+  YUE: 冥街啲嘢好貴，我淨係睇，睇都要錢我就閉埋眼。
+#233 chatter.a18631e30c | core.json:.CHATTER.n30_qionggui[4] | sp= fl=[]
+  ZH: 我的錢包不是破了，是通風設計。
+  YUE: 我個銀包唔係爛，佢係通風。
+#234 chatter.15ca08118b | core.json:.CHATTER.n30_rokurokubi[0] | sp= fl=[]
+  ZH: 昨晚我的頭又去了廚房，今早嘴裡有醬油味。
+  YUE: 尋晚我個頭又去咗廚房，今朝個嘴有陣醬油味。
+#235 chatter.fe5432a72c | core.json:.CHATTER.n30_rokurokubi[1] | sp= fl=[]
+  ZH: 脖子長的好處：排隊不用排，伸過去看就行。
+  YUE: 條頸長嘅好處：排隊我唔使排，伸過去睇就得。
+#236 chatter.6fe57f1036 | core.json:.CHATTER.n30_rokurokubi[2] | sp= fl=[]
+  ZH: 圍巾我要買十條接起來。
+  YUE: 圍巾我要買十條駁埋一齊。
+#237 chatter.67a7c908cd | core.json:.CHATTER.n30_rokurokubi[3] | sp= fl=[]
+  ZH: 我的頭晚上自己出去，身體還以為它在枕頭上。
+  YUE: 我個頭夜晚自己出去，我個身仲以為佢喺枕頭度。
+#238 chatter.332da7beef | core.json:.CHATTER.n30_rokurokubi[4] | sp= fl=[]
+  ZH: 別問我脖子多長，我還沒量完。
+  YUE: 唔好問我條頸有幾長，我未量完。
+#239 chatter.29f00731d4 | core.json:.CHATTER.n30_shanxiao[0] | sp= fl=[]
+  ZH: 我只有一隻腳，所以排隊不怕別人踩到我的腳。
+  YUE: 我得一隻腳，所以排隊唔使驚人踩我隻腳。
+#240 chatter.8f02ef1f57 | core.json:.CHATTER.n30_shanxiao[1] | sp= fl=[]
+  ZH: 山裡沒有 KPI，所以我下山就後悔了。
+  YUE: 山入面冇 KPI，所以我落山就後悔。
+#241 chatter.9054c2dffe | core.json:.CHATTER.n30_shanxiao[2] | sp= fl=[]
+  ZH: 聽到砰一聲我就上樹，別問為什麼。
+  YUE: 聽到砰一聲我就上樹，唔好問我點解。
+#242 chatter.1c00dba6ba | core.json:.CHATTER.n30_shanxiao[3] | sp= fl=[]
+  ZH: 跳房子我一定贏，天生的。
+  YUE: 跳飛機我一定贏，天生嘅。
+#243 chatter.3231c73621 | core.json:.CHATTER.n30_shanxiao[4] | sp= fl=[]
+  ZH: 我一隻腳走路，所以去哪都是單程。
+  YUE: 我一隻腳行路，所以去邊都係單程。
+#244 chatter.ffd6483894 | core.json:.CHATTER.n30_shedu[0] | sp= fl=[]
+  ZH: 哎喲！牠又咬我！……沒事，我們是朋友。
+  YUE: 哎喲！佢又咬我！……冇事，我哋係朋友。
+#245 chatter.1ee5e8377e | core.json:.CHATTER.n30_shedu[1] | sp= fl=[]
+  ZH: 這條蛇陪了我十年，比很多人都長情。
+  YUE: 條蛇陪咗我十年，比好多人都長情。
+#246 chatter.54c9cf1ef8 | core.json:.CHATTER.n30_shedu[2] | sp= fl=[]
+  ZH: 牠咬我不是恨我，是牠表達愛的方式。
+  YUE: 佢咬我唔係恨我，係佢表達愛嘅方式。
+#247 chatter.edf9ac9971 | core.json:.CHATTER.n30_shedu[3] | sp= fl=[]
+  ZH: 你們去草叢記得先踏踏地，讓蛇知道你來了。
+  YUE: 你哋去草叢記得踢吓地先，等啲蛇知你嚟。
+#248 chatter.82b90ee221 | core.json:.CHATTER.n30_shedu[4] | sp= fl=[]
+  ZH: 牠沒毒了，毒全用在我身上了。
+  YUE: 佢冇毒喇，毒都用晒喺我身上。
+#249 chatter.23a330cdd1 | core.json:.CHATTER.n30_shidu[0] | sp= fl=[]
+  ZH: 廁所在哪？……不用回答，我已經在跑了。
+  YUE: 廁所喺邊？……唔使答，我已經跑緊。
+#250 chatter.f2ef69e30a | core.json:.CHATTER.n30_shidu[1] | sp= fl=[]
+  ZH: 冥街那攤魚丸，我勸你別試。
+  YUE: 冥街嗰檔魚蛋，我勸你唔好試。
+#251 chatter.ee0260b981 | core.json:.CHATTER.n30_shidu[2] | sp= fl=[]
+  ZH: 吃東西前我會問：這什麼時候煮的？煮熟了沒？
+  YUE: 食嘢前我會問：呢樣嘢幾時煮？煮得透唔透？
+#252 chatter.37f35277eb | core.json:.CHATTER.n30_shidu[3] | sp= fl=[]
+  ZH: 我的臉發青不是病，是前車之鑑。
+  YUE: 我塊面青唔係病，係我嘅前車之鑑。
+#253 chatter.2569bcfd24 | core.json:.CHATTER.n30_shidu[4] | sp= fl=[]
+  ZH: 包子店是我的心頭好，廁所是我的避難所。
+  YUE: 包子鋪係我嘅心頭好，廁所係我嘅避難所。
+#254 chatter.a0f2a233c0 | core.json:.CHATTER.n30_taozhai[0] | sp= fl=[]
+  ZH: 我的小本子裡，有一頁是寫給你的。
+  YUE: 我本簿仔入面，有一頁係寫畀你嘅。
+#255 chatter.76729e539c | core.json:.CHATTER.n30_taozhai[1] | sp= fl=[]
+  ZH: 人欠錢會跑路，我們鬼欠錢……還是要還。
+  YUE: 人哋欠錢會走佬，我哋鬼欠錢……仍然要還。
+#256 chatter.23cc8d6b7b | core.json:.CHATTER.n30_taozhai[2] | sp= fl=[]
+  ZH: 窮鬼一看到我就穿牆。他不知道，我也會穿牆。
+  YUE: 窮鬼見到我就穿牆。佢唔知道，我都識穿牆。
+#257 chatter.726bfef807 | core.json:.CHATTER.n30_taozhai[3] | sp= fl=[]
+  ZH: 利息不是我定的，是時間定的。我只是幫時間收帳。
+  YUE: 利息唔係我定嘅，係時間定嘅。我只係幫時間收數。
+#258 chatter.ea63e61b20 | core.json:.CHATTER.n30_taozhai[4] | sp= fl=[]
+  ZH: 我不愛錢，我恨爛帳。
+  YUE: 我唔恨錢，我恨爛數。
+#259 chatter.1b11ded146 | core.json:.CHATTER.n30_tikbalang[0] | sp= fl=[]
+  ZH: 你問我路？我知道，只是忘了。
+  YUE: 你問我條路？我知，只係唔記得。
+#260 chatter.b653c08923 | core.json:.CHATTER.n30_tikbalang[1] | sp= fl=[]
+  ZH: 迷路不是壞事，是免費觀光。
+  YUE: 蕩失路唔係壞事，係免費觀光。
+#261 chatter.ced10a84c5 | core.json:.CHATTER.n30_tikbalang[2] | sp= fl=[]
+  ZH: 我腿長，所以迷路也迷得特別遠。
+  YUE: 我腳長，所以蕩失路都蕩得特別遠。
+#262 chatter.f164d549cb | core.json:.CHATTER.n30_tikbalang[3] | sp= fl=[]
+  ZH: 你們叫我馬頭，我比較喜歡「長臉」這個說法。
+  YUE: 你哋叫我馬頭，我比較鍾意叫「長面」。
+#263 chatter.5ab7d834fd | core.json:.CHATTER.n30_tikbalang[4] | sp= fl=[]
+  ZH: 我帶你走捷徑，捷徑就是……等我想想。
+  YUE: 我帶你行捷徑，捷徑就係……等我諗吓。
+#264 chatter.5dd09f4b36 | core.json:.CHATTER.n30_vetala[0] | sp= fl=[]
+  ZH: 猜猜：什麼鬼最怕上班？……答案：全部。
+  YUE: 估吓：乜嘢鬼最怕返工？……答案：全部。
+#265 chatter.690515290c | core.json:.CHATTER.n30_vetala[1] | sp= fl=[]
+  ZH: 猜猜：什麼東西越隔越多？……二房東的房間。
+  YUE: 估吓：乜嘢嘢越劏越多？……二房東嘅房。
+#266 chatter.995ad85b4a | core.json:.CHATTER.n30_vetala[2] | sp= fl=[]
+  ZH: 我倒掛不是耍帥，是讓血流到腦袋，想謎題比較快。
+  YUE: 我倒掛唔係扮型，係血都流去個腦，諗謎題快啲。
+#267 chatter.4743399369 | core.json:.CHATTER.n30_vetala[3] | sp= fl=[]
+  ZH: 答錯沒關係，答錯要陪我聊一整晚。
+  YUE: 答錯唔緊要，答錯要陪我傾一晚。
+#268 chatter.3697f6cd8c | core.json:.CHATTER.n30_vetala[4] | sp= fl=[]
+  ZH: 猜猜：為什麼龐總總叫人加班？……我也猜不到。
+  YUE: 估吓：點解龐總成日叫人加班？……我都估唔到。
+#269 chatter.4d0546e484 | core.json:.CHATTER.n30_wutou[0] | sp= fl=[]
+  ZH: 我的頭今天放在倉庫，記得別當包子搬走。
+  YUE: 我個頭今日放咗喺倉庫，記得唔好當包子搬走。
+#270 chatter.1268ad5467 | core.json:.CHATTER.n30_wutou[1] | sp= fl=[]
+  ZH: 開會我最方便：不想聽就把頭拿出去散步。
+  YUE: 開會我最方便：唔想聽就攞個頭出去行吓。
+#271 chatter.5bbee50aab | core.json:.CHATTER.n30_wutou[2] | sp= fl=[]
+  ZH: 我不是沒主見，是沒頭見。
+  YUE: 我唔係冇主見，我係冇頭見。
+#272 chatter.2e2f26fd3d | core.json:.CHATTER.n30_wutou[3] | sp= fl=[]
+  ZH: 戴帽子？戴哪裡？
+  YUE: 戴帽？戴喺邊？
+#273 chatter.8033564fe4 | core.json:.CHATTER.n30_wutou[4] | sp= fl=[]
+  ZH: 我的頭說它想辭職，我的身體不批准。
+  YUE: 我個頭話佢想辭職，我個身唔批。
+#274 chatter.a0366d19e0 | core.json:.CHATTER.n30_xiangcai[0] | sp= fl=[]
+  ZH: 我現在很薄，能從門縫下鑽進去，沒有我進不去的房子。
+  YUE: 我依家好薄，可以喺門縫下面入去，所以冇屋我入唔到。
+#275 chatter.cfd0583b4d | core.json:.CHATTER.n30_xiangcai[1] | sp= fl=[]
+  ZH: 風大時我會被吹走，記得抓住我。
+  YUE: 風大嗰陣我會飛走，記得捉住我。
+#276 chatter.9e52766300 | core.json:.CHATTER.n30_xiangcai[2] | sp= fl=[]
+  ZH: 當文件夾我最合適，一夾就穩。
+  YUE: 做文件夾我最啱，一夾就夾得穩。
+#277 chatter.0172da136f | core.json:.CHATTER.n30_xiangcai[3] | sp= fl=[]
+  ZH: 我寧願被大象踩，也不想被老闆踩。……其實差不多。
+  YUE: 我寧願被大象踩，都唔想被老闆踩。……其實差唔多。
+#278 chatter.9cbf8a6e29 | core.json:.CHATTER.n30_xiangcai[4] | sp= fl=[]
+  ZH: 減肥？不用，我已經薄到不能再薄了。
+  YUE: 減肥呀？唔使，我已經薄到冇得再薄。
+#279 chatter.78e89a808a | core.json:.CHATTER.n30_xiaosi[0] | sp= fl=[]
+  ZH: 哈哈哈……龐總說今年不加薪……哈哈哈！
+  YUE: 哈哈哈……龐總話今年唔加人工……哈哈哈！
+#280 chatter.108c4c3649 | core.json:.CHATTER.n30_xiaosi[1] | sp= fl=[]
+  ZH: 我不是在笑你，我是在笑……其實就是笑你。
+  YUE: 我唔係笑你，我係笑緊……其實都係笑你。
+#281 chatter.a8bfc45449 | core.json:.CHATTER.n30_xiaosi[2] | sp= fl=[]
+  ZH: 笑死不是誇張，是我的親身經歷。
+  YUE: 笑到死唔係誇張，係我真實經歷。
+#282 chatter.3cdd7d5daf | core.json:.CHATTER.n30_xiaosi[3] | sp= fl=[]
+  ZH: 冼小姐叫我嚴肅點，我想了一下……哈哈哈！
+  YUE: 冼小姐叫我嚴肅啲，我諗咗一陣……哈哈哈！
+#283 chatter.1e1ac27ec3 | core.json:.CHATTER.n30_xiaosi[4] | sp= fl=[]
+  ZH: 別講笑話給我聽，我還沒笑完上一個。
+  YUE: 唔好講笑話俾我聽，我仲未笑完上一個。
+#284 chatter.2ba15fce5c | core.json:.CHATTER.n30_xiasi[0] | sp= fl=[]
+  ZH: 哇！！……原來是我的影子。
+  YUE: 哇！！……原來係我個影。
+#285 chatter.abc33142aa | core.json:.CHATTER.n30_xiasi[1] | sp= fl=[]
+  ZH: 今天我嚇到自己三次。
+  YUE: 我嚇親自己三次，今日。
+#286 chatter.5094eb9aeb | core.json:.CHATTER.n30_xiasi[2] | sp= fl=[]
+  ZH: 我頭髮豎起來不是髮型，是永久受驚狀態。
+  YUE: 我頭髮豎起唔係髮型，係永久驚嚇狀態。
+#287 chatter.57b4ea1858 | core.json:.CHATTER.n30_xiasi[3] | sp= fl=[]
+  ZH: 膽小鬼是我的好朋友，我們一起怕，就沒那麼怕了。
+  YUE: 膽小鬼係我好朋友，我哋一齊驚，冇咁驚。
+#288 chatter.ceb6672fa2 | core.json:.CHATTER.n30_xiasi[4] | sp= fl=[]
+  ZH: 你走路能不能大聲點？我想預先準備被嚇。
+  YUE: 你行路可唔可以大聲啲？我想預先準備被嚇。
+#289 chatter.fbeedee5cf | core.json:.CHATTER.n30_yangui[0] | sp= fl=[]
+  ZH: 我戒菸戒了三百次，每次都很成功。
+  YUE: 我戒咗煙三百次，每次都好成功。
+#290 chatter.9452500258 | core.json:.CHATTER.n30_yangui[1] | sp= fl=[]
+  ZH: 陰間不用怕肺病，最多咳到頭掉下來。
+  YUE: 陰間唔使驚肺癌，最多咳到頭甩。
+#291 chatter.d27721254f | core.json:.CHATTER.n30_yangui[2] | sp= fl=[]
+  ZH: 我不是在抽菸，是幫村子加點霧，比較有氣氛。
+  YUE: 我唔係食煙，我係幫個村加啲霧，有氣氛啲。
+#292 chatter.77f298deb4 | core.json:.CHATTER.n30_yangui[3] | sp= fl=[]
+  ZH: 咳咳……別擔心，這是我的笑聲。
+  YUE: 咳咳……唔使擔心，呢個係我嘅笑聲。
+#293 chatter.2cf8ba1d7e | core.json:.CHATTER.n30_yangui[4] | sp= fl=[]
+  ZH: 冼小姐在倉庫貼了「禁菸」，我在那張紙下面抽，不算犯規。
+  YUE: 冼小姐喺倉庫貼咗「禁煙」，我喺張紙下面食，冇犯規。
+#294 chatter.c4bdeb5217 | core.json:.CHATTER.n30_yecha[0] | sp= fl=[]
+  ZH: 我的叉擦了三次，你看得到我的樣子在上面嗎？
+  YUE: 條叉我擦咗三次，你睇唔睇到我個樣喺上面？
+#295 chatter.aca37a3a54 | core.json:.CHATTER.n30_yecha[1] | sp= fl=[]
+  ZH: 臉青不是生病，是天生的。不用問我有沒有吃青菜。
+  YUE: 青面唔係病，係天生。唔使問我有冇食菜。
+#296 chatter.264f85ab86 | core.json:.CHATTER.n30_yecha[2] | sp= fl=[]
+  ZH: 守夜我最在行，因為我本身就是「夜」叉。
+  YUE: 守夜我最在行，因為我本身就係夜。
+#297 chatter.7665b34fa0 | core.json:.CHATTER.n30_yecha[3] | sp= fl=[]
+  ZH: 有人說我兇。我不是兇，只是牙長得比較突出。
+  YUE: 有人話我惡。我唔係惡，我只係牙生得比較出。
+#298 chatter.00984a6616 | core.json:.CHATTER.n30_yecha[4] | sp= fl=[]
+  ZH: 每晚巡邏，沒人誇，但沒有我就有人哭。
+  YUE: 晚晚巡邏，冇人讚，但係冇我就有人喊。
+#299 chatter.19cdf98d4f | core.json:.CHATTER.n30_yesi[0] | sp= fl=[]
+  ZH: 唔……（指著喉嚨，再指著包子，搖頭）
+  YUE: 唔……（指住喉嚨，再指住包子，搖頭）
+#300 chatter.744ad21d2b | core.json:.CHATTER.n30_yesi[1] | sp= fl=[]
+  ZH: （寫字）：湯圓要切開再吃。
+  YUE: （寫字）：湯圓要切開先食。
+#301 chatter.3a303375be | core.json:.CHATTER.n30_yesi[2] | sp= fl=[]
+  ZH: （寫字）：我不是不想說，是喉嚨塞住了。
+  YUE: （寫字）：我唔係唔想講，係喉嚨塞住咗。
+#302 chatter.85ea938e91 | core.json:.CHATTER.n30_yesi[3] | sp= fl=[]
+  ZH: （寫字）：開會我最受歡迎，因為我從不頂嘴。
+  YUE: （寫字）：開會我最受歡迎，因為我從來唔駁嘴。
+#303 chatter.f303e05845 | core.json:.CHATTER.n30_yesi[4] | sp= fl=[]
+  ZH: 唔唔！（意思：慢慢吃，多嚼幾下。）
+  YUE: 唔唔！（意思：慢慢食，咬多幾啖。）
+#304 chatter.a512b0f6c8 | core.json:.CHATTER.n30_yezi[0] | sp= fl=[]
+  ZH: 不要站在椰子樹下！我說真的！
+  YUE: 唔好企喺椰樹下面！我講真㗎！
+#305 chatter.1edcc640a2 | core.json:.CHATTER.n30_yezi[1] | sp= fl=[]
+  ZH: 我頭上的包是椰子送的紀念品。
+  YUE: 我個頭個包係椰子送嘅紀念品。
+#306 chatter.f5379a1021 | core.json:.CHATTER.n30_yezi[2] | sp= fl=[]
+  ZH: 椰子水我還是喝，但要別人幫我劈好。
+  YUE: 椰汁我照飲，但係要人哋幫我斬好。
+#307 chatter.293317f581 | core.json:.CHATTER.n30_yezi[3] | sp= fl=[]
+  ZH: 颳風時我躲在家裡，看著那些樹，好害怕。
+  YUE: 颳風嗰陣我匿喺屋企，望住啲樹，好驚。
+#308 chatter.f4a576a913 | core.json:.CHATTER.n30_yezi[4] | sp= fl=[]
+  ZH: 人生有些東西會從天而降，例如椰子。
+  YUE: 人生有啲嘢會由天跌落嚟，例如椰子。
+#309 chatter.4b5b7421d7 | core.json:.CHATTER.n30_yukionna[0] | sp= fl=[]
+  ZH: 你覺得冷？我覺得剛剛好。
+  YUE: 你覺得凍？我覺得啱啱好。
+#310 chatter.f0c9c32848 | core.json:.CHATTER.n30_yukionna[1] | sp= fl=[]
+  ZH: 我一嘆氣，壽包就變冰淇淋。
+  YUE: 我一嘆氣，啲壽包就變雪糕。
+#311 chatter.17d9da3309 | core.json:.CHATTER.n30_yukionna[2] | sp= fl=[]
+  ZH: 旱魃跟我成了朋友，我們在一起就是室溫。
+  YUE: 旱魃同我做咗朋友，我哋一齊就係室溫。
+#312 chatter.fe3a53b0ae | core.json:.CHATTER.n30_yukionna[3] | sp= fl=[]
+  ZH: 雪人？不是我的，別亂說。
+  YUE: 雪人？唔係我仔，唔好亂講。
+#313 chatter.971ea18410 | core.json:.CHATTER.n30_yukionna[4] | sp= fl=[]
+  ZH: 夏天才是我的旺季，全村都想坐我旁邊。
+  YUE: 夏天先係我嘅旺季，全村都想坐我隔籬。
+#314 chatter.f2260a3924 | core.json:.CHATTER.n30_zhongshu[0] | sp= fl=[]
+  ZH: 熱……雪糕又融了。
+  YUE: 熱……支雪條又溶喇。
+#315 chatter.966a26bbe6 | core.json:.CHATTER.n30_zhongshu[1] | sp= fl=[]
+  ZH: 我曬了一整天，現在紅得好像熟了。
+  YUE: 我曬咗一日，而家紅到好似熟咗。
+#316 chatter.e3d25ef823 | core.json:.CHATTER.n30_zhongshu[2] | sp= fl=[]
+  ZH: 雪女是我的救命恩人，她旁邊是全村最好的位置。
+  YUE: 雪女係我救命恩人，佢隔籬係全村最好嘅位。
+#317 chatter.59e6bb8701 | core.json:.CHATTER.n30_zhongshu[3] | sp= fl=[]
+  ZH: 喝水！喝水！喝水！重要的事說三次。
+  YUE: 飲水！飲水！飲水！重要嘅嘢講三次。
+#318 chatter.59d36b90fb | core.json:.CHATTER.n30_zhongshu[4] | sp= fl=[]
+  ZH: 旱魃走過來，我馬上離開。我們不能同場。
+  YUE: 旱魃行過嚟，我即刻走。我哋唔可以同場。
+#319 chatter.fe776e3fd7 | core.json:.CHATTER.n30_zipai[0] | sp= fl=[]
+  ZH: 等等！這角度很好，再一張！
+  YUE: 等等！呢個角度好靚，再嚟多張！
+#320 chatter.bba7b91a74 | core.json:.CHATTER.n30_zipai[1] | sp= fl=[]
+  ZH: 我死的時候那張照片拍得很好，只是沒人幫我上傳。
+  YUE: 我死嗰陣張相拍得好好，只係冇人幫我上載。
+#321 chatter.50f02787af | core.json:.CHATTER.n30_zipai[2] | sp= fl=[]
+  ZH: 現在看到香蕉皮我都會讓路。
+  YUE: 香蕉皮我而家見到都會讓路。
+#322 chatter.a55212489b | core.json:.CHATTER.n30_zipai[3] | sp= fl=[]
+  ZH: 你們做事記得拍照留證據，冼小姐要看。
+  YUE: 你哋做嘢記得影相留證據，冼小姐要睇。
+#323 chatter.4b210d3e1d | core.json:.CHATTER.n30_zipai[4] | sp= fl=[]
+  ZH: 打卡不是上班打卡，是我人生意義的打卡。
+  YUE: 打卡唔係返工打卡，係我人生意義打卡。
+#324 chatter.e2effa0a17 | core.json:.CHATTER.penanggal[0] ; nat/chatter_data.json:.CHAT_DATA.named.penanggal[0] | sp= fl=[]
+  ZH: 今天的醋好像過期了，身體塞不回去。
+  YUE: 今日啲醋好似過咗期，個身塞唔返入去。
+#325 chatter.bd0dd9e2f3 | core.json:.CHATTER.penanggal[1] ; nat/chatter_data.json:.CHAT_DATA.named.penanggal[1] | sp= fl=[]
+  ZH: 上班不用通勤，頭飛過去就好。
+  YUE: 返工唔使搭車，個頭飛過去就得。
+#326 chatter.991df5a1fd | core.json:.CHATTER.penanggal[2] ; nat/chatter_data.json:.CHAT_DATA.named.penanggal[2] | sp= fl=[]
+  ZH: 別問我腰圍，我沒有腰。
+  YUE: 唔好問我腰圍，我冇腰。
+#327 chatter.4db2269b74 | core.json:.CHATTER.penanggal[3] ; nat/chatter_data.json:.CHAT_DATA.named.penanggal[3] | sp= fl=[]
+  ZH: 我只有頭，所以老闆說我「很有頭腦」。
+  YUE: 我得個頭，所以老闆話我「好有頭腦」。
+#328 chatter.62e4ae3817 | core.json:.CHATTER.penanggal[4] | sp= fl=[]
+  ZH: 今晚飛出去吃宵夜，身體留下來看家。
+  YUE: 今晚飛出去食宵夜，個身留低睇屋。
+#329 chatter.6ca57e959c | core.json:.CHATTER.penanggal[5] | sp= fl=[]
+  ZH: 圍巾是我最重要的配件，沒它我不出門。
+  YUE: 頸巾係我最重要嘅配件，冇佢我唔出門。
+#330 chatter.e685bb0221 | core.json:.CHATTER.pg_ex[0] | sp= fl=[]
+  ZH: 七年。我說什麼他都回「哦」。你們聽到的，是不是也只有「哦」？
+  YUE: 七年。我講咩佢都係「哦」。你哋聽到嘅，係咪都係「哦」？
+#331 chatter.6ea2d6c75a | core.json:.CHATTER.pg_ex[1] | sp= fl=[]
+  ZH: 電梯每層都停，因為每層都可能有人想跟我說話。
+  YUE: 升降機每層都停，因為每層都可能有人想講嘢俾我聽。
+#332 chatter.1513fa762d | core.json:.CHATTER.pg_ex[2] | sp= fl=[]
+  ZH: 我不恨他。我只是想他多說一個字。
+  YUE: 我唔恨佢。我只係想佢講多一個字。
+#333 chatter.7e9faaef0b | core.json:.CHATTER.pg_ex[3] | sp= fl=[]
+  ZH: 有人回我「收到」，我感動到哭。
+  YUE: 有人回我「收到」，我感動到喊。
+#334 chatter.3da4b83ed5 | core.json:.CHATTER.pg_ex[4] | sp= fl=[]
+  ZH: 跟人聊天要回覆，就算只是一個「嗯」也好。
+  YUE: 同人傾偈要回覆，就算係一個「嗯」都好。
+#335 chatter.a926870124 | core.json:.CHATTER.pg_ji[0] | sp= fl=[]
+  ZH: （冼小姐點名）……我在這。……她又記我缺席了。
+  YUE: （冼小姐點名）……我喺度。……佢又記我缺席。
+#336 chatter.d7f322badb | core.json:.CHATTER.pg_ji[1] | sp= fl=[]
+  ZH: 當人做到死，當鬼又做到死，我是加班加到最後那個。
+  YUE: 做人做到死，做鬼又做到死，我係加班加到最後嗰個。
+#337 chatter.15ffb2b441 | core.json:.CHATTER.pg_ji[2] | sp= fl=[]
+  ZH: 鬼都怕我。我不明白為什麼，我很有禮貌。
+  YUE: 鬼都驚我。我唔明點解，我好有禮貌。
+#338 chatter.06fe5fdeb8 | core.json:.CHATTER.pg_ji[3] | sp= fl=[]
+  ZH: 我透明到連影子都沒有，拍照都要畫上去。
+  YUE: 我透明到連影都冇，影相都要畫返上去。
+#339 chatter.0bbf92fca4 | core.json:.CHATTER.pg_ji[4] | sp= fl=[]
+  ZH: 下一份工作是什麼？……我想，是繼續做這份。
+  YUE: 下一份工係乜？……我諗，係繼續做呢份。
+#340 chatter.485d749334 | core.json:.CHATTER.pg_landlady[0] | sp= fl=[]
+  ZH: 十一點後不准洗澡。我講第三次了。
+  YUE: 十一點之後唔准沖涼。我講第三次喇。
+#341 chatter.40a28edb9b | core.json:.CHATTER.pg_landlady[1] | sp= fl=[]
+  ZH: 倉庫每格隔成兩格，空間利用率提升百分之百。
+  YUE: 倉庫每格劏兩格，空間利用率提升百分之一百。
+#342 chatter.009ee11a30 | core.json:.CHATTER.pg_landlady[2] | sp= fl=[]
+  ZH: 租金？不是我定的，是市場定的。市場就是我。
+  YUE: 租金？唔係我定嘅，係市場定嘅。市場就係我。
+#343 chatter.92ca83eef4 | core.json:.CHATTER.pg_landlady[3] | sp= fl=[]
+  ZH: 水電費另計，呼吸費我還沒收，算你幸運。
+  YUE: 水費電費另計，呼吸費我未收，算你好彩。
+#344 chatter.08f54ad252 | core.json:.CHATTER.pg_landlady[4] | sp= fl=[]
+  ZH: Polong 的瓶子我看過，隔不了。可惜。
+  YUE: Polong 個樽我睇過，劏唔到。可惜。
+#345 chatter.e2b79a4eaa | core.json:.CHATTER.pg_songding[0] | sp= fl=[]
+  ZH: 那人說他也是鬼，我信了。我這輩子都這麼容易相信人。
+  YUE: 嗰個人話佢都係鬼，我信咗。我成世都係咁信人。
+#346 chatter.cbe89715b8 | core.json:.CHATTER.pg_songding[1] | sp= fl=[]
+  ZH: 冥街老闆說衣服一百塊，我給了一百。後來才知道原價十塊。
+  YUE: 冥街個老闆話件衫一百蚊，我俾咗一百蚊。後來先知佢原本賣十蚊。
+#347 chatter.5aedf50be5 | core.json:.CHATTER.pg_songding[2] | sp= fl=[]
+  ZH: 我教人怎麼當鬼，人教我怎麼當羊。學費好貴。
+  YUE: 我教人點做鬼，人教我點做羊。學費好貴。
+#348 chatter.279bde4d83 | core.json:.CHATTER.pg_songding[3] | sp= fl=[]
+  ZH: 一千五百錢，是我的身價。不算便宜吧？
+  YUE: 一千五百錢，係我嘅身價。都唔算平呀？
+#349 chatter.7e5b8a40ea | core.json:.CHATTER.pg_songding[4] | sp= fl=[]
+  ZH: 你說什麼我都信，所以你別騙我，好嗎？
+  YUE: 你講乜我都信，所以你唔好呃我，好唔好？
+#350 chatter.9519d9fd03 | core.json:.CHATTER.pg_tuimo[0] | sp= fl=[]
+  ZH: 我推了一整晚磨，沒人誇我。……你能誇我一句嗎？
+  YUE: 我推咗成晚磨，冇人讚我。……你讚我一句得唔得？
+#351 chatter.332aa4a92d | core.json:.CHATTER.pg_tuimo[1] | sp= fl=[]
+  ZH: 麵粉是我磨的，包子是別人做的，功勞是別人拿的。
+  YUE: 麵粉係我磨嘅，包子係人哋整嘅，功勞係人哋攞嘅。
+#352 chatter.40ebd2bbad | core.json:.CHATTER.pg_tuimo[2] | sp= fl=[]
+  ZH: 推磨不難，難的是推完沒人知道。
+  YUE: 推磨唔難，難係推完冇人知。
+#353 chatter.110d9fc227 | core.json:.CHATTER.pg_tuimo[3] | sp= fl=[]
+  ZH: 冼小姐說我的工作量是三個人的，我說那能拿三份薪水嗎？
+  YUE: 冼小姐話我工作量係三個人，我話咁我攞三份人工得唔得？
+#354 chatter.45e01a2a81 | core.json:.CHATTER.pg_tuimo[4] | sp= fl=[]
+  ZH: 我死了兩次都是因為推磨。我們能談談調職嗎？
+  YUE: 我死咗兩次都係因為推磨。我哋可唔可以傾吓轉崗？
+#355 chatter.3e3b433b37 | core.json:.CHATTER.pocong[0] ; nat/chatter_data.json:.CHAT_DATA.named.pocong[0] | sp= fl=[]
+  ZH: 計步器說我今天零步。我明明跳了兩萬下。
+  YUE: 計步器話我今日零步。我明明跳咗兩萬下。
+#356 chatter.ee1ccfd75a | core.json:.CHATTER.pocong[1] | sp= fl=[]
+  ZH: 手終於自由了，可惜沒有人跟我擊掌。
+  YUE: 
+#357 chatter.d11f332fd2 | core.json:.CHATTER.pocong[2] ; nat/chatter_data.json:.CHAT_DATA.named.pocong[2] | sp= fl=[]
+  ZH: 我穿白色不是為了時尚，是沒得選。
+  YUE: 我著白色唔係為咗潮，係冇得揀。
+#358 chatter.6db56edc2d | core.json:.CHATTER.pocong[3] ; nat/chatter_data.json:.CHAT_DATA.named.pocong[3] | sp= fl=[]
+  ZH: 跳舞？我只會一種舞：一直跳。
+  YUE: 跳舞？我只識一隻舞：一路跳。
+#359 chatter.79bf4a92af | core.json:.CHATTER.pocong[4] | sp= fl=[]
+  ZH: 有人能幫我綁鞋帶嗎？……啊，我沒有鞋。
+  YUE: 有冇人可以幫我綁鞋帶？……啊，我冇鞋。
+#360 chatter.29ee0f5e10 | core.json:.CHATTER.pocong[5] | sp= fl=[]
+  ZH: 排隊我不怕人插隊，因為我跳得比你們高。
+  YUE: 排隊我唔使驚人插隊，因為我跳得比你哋高。
+#361 chatter.5d0ad761ee | core.json:.CHATTER.pontianak[0] | sp= fl=[]
+  ZH: 我只是笑一笑，是你們自己嚇死的。
+  YUE: 
+#362 chatter.d4c29ea8c3 | core.json:.CHATTER.pontianak[1] ; nat/chatter_data.json:.CHAT_DATA.named.pontianak[1] | sp= fl=[]
+  ZH: 香蕉樹的租金，比吉隆坡的公寓便宜多了。
+  YUE: 香蕉樹嘅租，平過吉隆坡啲 condo 好多。
+#363 chatter.c06e8125ed | core.json:.CHATTER.pontianak[2] ; nat/chatter_data.json:.CHAT_DATA.named.pontianak[2] | sp= fl=[]
+  ZH: 後頸這根釘子，是我身上最貴的首飾。
+  YUE: 後頸呢口釘，係我身上最貴嘅首飾。
+#364 chatter.b4767ecb7b | core.json:.CHATTER.pontianak[3] ; nat/chatter_data.json:.CHAT_DATA.named.pontianak[3] | sp= fl=[]
+  ZH: 男人說「明天再來」，我就知道沒有明天了。
+  YUE: 男人話「聽日再嚟」，我就知道冇聽日。
+#365 chatter.fe362826c3 | core.json:.CHATTER.pontianak[4] | sp= fl=[]
+  ZH: 香蕉樹下很涼快，你們夏天可以來坐，我算便宜點。
+  YUE: 香蕉樹下面涼爽，你哋夏天可以嚟坐，我收平啲。
+#366 chatter.4dc2391ef9 | core.json:.CHATTER.pontianak[5] | sp= fl=[]
+  ZH: 我的頭髮很長，不是懶得剪，是長髮才有氣氛。
+  YUE: 我啲頭髮好長，唔係懶剪，係長髮先有氣氛。
+#367 chatter.dec1c77a46 | core.json:.CHATTER.shuigui[0] | sp= fl=[]
+  ZH: 找替身越來越難了，現在大家都不下水，只在家裡滑手機。
+  YUE: 
+#368 chatter.dd05ec6fe4 | core.json:.CHATTER.shuigui[1] | sp= fl=[]
+  ZH: 我的手機泡水了，跟我一樣。
+  YUE: 
+#369 chatter.6fe1df4c3b | core.json:.CHATTER.shuigui[2] | sp= fl=[]
+  ZH: 我在水裡待太久，指紋都泡沒了，所以從來不用打卡。
+  YUE: 
+#370 chatter.6fe17b6554 | core.json:.CHATTER.shuigui[3] | sp= fl=[]
+  ZH: 我全身濕，所以不能坐沙發，冼小姐講過三次。
+  YUE: 我成身濕，所以唔可以坐沙發，冼小姐講過三次。
+#371 chatter.9b76303fbe | core.json:.CHATTER.shuigui[4] | sp= fl=[]
+  ZH: 游泳？不用教，我游了幾十年。上岸才是我的難題。
+  YUE: 游水？唔使教，我游咗幾十年。上水先係我嘅難題。
+#372 chatter.56fa53b03d | core.json:.CHATTER.shuigui[5] | sp= fl=[]
+  ZH: 旱魃一走過來，我就縮小一號。
+  YUE: 旱魃一行過，我就縮細一個碼。
+#373 chatter.9c632dcbd1 | core.json:.CHATTER.tianhua[0] | sp= fl=[]
+  ZH: 倉庫最上面那層的灰，我擦了。下面的，你們自己來。
+  YUE: 
+#374 chatter.81bf3841a7 | core.json:.CHATTER.tianhua[1] | sp= fl=[]
+  ZH: 天花板是我的辦公室。開放式，沒有隔板，老闆看不到我。
+  YUE: 
+#375 chatter.167c51a032 | core.json:.CHATTER.tianhua[2] | sp= fl=[]
+  ZH: 風油不是香水。是我的薪水。
+  YUE: 
+#376 chatter.a914ec5ac3 | core.json:.CHATTER.tianhua[3] ; nat/chatter_data.json:.CHAT_DATA.named.tianhua[3] | sp= fl=[]
+  ZH: 我不是在偷看你們。是腰卡住了，轉不過來。
+  YUE: 我唔係偷睇你哋。係條腰卡住咗，轉唔到。
+#377 chatter.195e9349c5 | core.json:.CHATTER.tianhua[4] | sp= fl=[]
+  ZH: 龐總抬頭找我，我就躲在橫梁後面。
+  YUE: 龐總抬頭搵我，我就攝埋喺橫樑後面。
+#378 chatter.ba8de88d6b | core.json:.CHATTER.tianhua[5] | sp= fl=[]
+  ZH: 腰不好，但我爬天花板的速度還是全村第一。
+  YUE: 腰骨唔好，但係我爬天花板嘅速度仲係全村第一。
+#379 chatter.4252270a29 | core.json:.CHATTER.toyol[0] ; nat/chatter_data.json:.CHAT_DATA.named.toyol[0] | sp= fl=[]
+  ZH: 這張冥幣上印的是誰？面額這麼大，人這麼醜。
+  YUE: 呢張冥幣印住邊個？面額咁大，個人咁醜。
+#380 chatter.09cfabecdb | core.json:.CHATTER.toyol[1] ; nat/chatter_data.json:.CHAT_DATA.named.toyol[1] | sp= fl=[]
+  ZH: 我沒有偷，我只是借。借了三年而已。
+  YUE: 我冇偷，我係借。借咗三年啫。
+#381 chatter.6502ce2881 | core.json:.CHATTER.toyol[2] ; nat/chatter_data.json:.CHAT_DATA.named.toyol[2] | sp= fl=[]
+  ZH: 老闆說可以摸冥幣，沒說不能舔。
+  YUE: 老闆話可以摸冥幣，冇講唔可以舔。
+#382 chatter.3c8db27d5b | core.json:.CHATTER.toyol[3] ; nat/chatter_data.json:.CHAT_DATA.named.toyol[3] | sp= fl=[]
+  ZH: 主人搬家沒帶我，倒是帶走了那盆發財樹。
+  YUE: 主人搬屋冇帶我走，帶咗盆發財樹。
+#383 chatter.d09bbf3fcf | core.json:.CHATTER.toyol[4] | sp= fl=[]
+  ZH: 我不是偷，我是幫冥幣找個新家。
+  YUE: 我唔係偷，我係幫冥幣搵個新屋企。
+#384 chatter.a27132a08f | core.json:.CHATTER.toyol[5] | sp= fl=[]
+  ZH: 存錢筒裡的錢不是我拿的，是它自己走出來的。
+  YUE: 個錢罌入面啲錢唔係我拎嘅，係佢自己行出嚟。
+#385 chatter.57852b7905 | core.json:.CHATTER.xiaogui[0] | sp= fl=[]
+  ZH: 我不偷東西，我只是幫東西換個主人。
+  YUE: 
+#386 chatter.73e7beca1a | core.json:.CHATTER.xiaogui[1] | sp= fl=[]
+  ZH: 大人總說小孩不懂事。我死了一百年，比你懂。
+  YUE: 
+#387 chatter.d5e50b27f7 | core.json:.CHATTER.xiaogui[2] | sp= fl=[]
+  ZH: 我的玩具全是從你們家拿的，謝謝。
+  YUE: 
+#388 chatter.31cf1479cf | core.json:.CHATTER.xiaogui[3] | sp= fl=[]
+  ZH: 我死了一百年，你可以叫我前輩。
+  YUE: 我死咗一百年，你可以叫我前輩。
+#389 chatter.7d89539ace | core.json:.CHATTER.xiaogui[4] | sp= fl=[]
+  ZH: 大人總說「下次吧」，我等了一百年都還沒等到下次。
+  YUE: 大人成日話「下次先」，我等咗一百年都未到下次。
+#390 chatter.b88bc20f34 | core.json:.CHATTER.xiaogui[5] | sp= fl=[]
+  ZH: 我很小隻，但我知道倉庫每一格藏了什麼。
+  YUE: 我好細隻，但係我知道倉庫每一格收埋咗乜嘢。
+#391 chatter.1b8a0b1e7c | core.json:.CHATTER.xiaozhi[0] | sp= fl=[]
+  ZH: 少爺，今天風大，我被吹走了兩次。
+  YUE: 
+#392 chatter.df45546ea4 | core.json:.CHATTER.xiaozhi[1] ; nat/chatter_data.json:.CHAT_DATA.named.xiaozhi[1] | sp= fl=[]
+  ZH: 我是紙做的，不怕被炒，只怕被燒。
+  YUE: 我係紙做嘅，唔怕畀人炒，最怕畀人燒。
+#393 chatter.e8ad3839c6 | core.json:.CHATTER.xiaozhi[2] ; nat/chatter_data.json:.CHAT_DATA.named.xiaozhi[2] | sp= fl=[]
+  ZH: 我不能哭，一哭就會糊掉。
+  YUE: 我唔可以喊，一喊就會溶。
+#394 chatter.6e83b3f216 | core.json:.CHATTER.xiaozhi[3] ; nat/chatter_data.json:.CHAT_DATA.named.xiaozhi[3] | sp= fl=[]
+  ZH: 夫人燒我下來的時候，忘了燒我的薪水。
+  YUE: 夫人燒我落嚟，唔記得燒埋我份人工。
+#395 chatter.a93aeeb942 | core.json:.CHATTER.xiaozhi[4] | sp= fl=[]
+  ZH: 少爺，我今天又被雨點打穿了個洞，自己用飯粒黏好了。
+  YUE: 少爺，我今日又被雨點打穿咗個窿，自己用飯粒黐返。
+#396 chatter.1a94e5691a | core.json:.CHATTER.xiaozhi[5] | sp= fl=[]
+  ZH: 夫人說我是最聽話的傭人，因為我沒辦法辭職。
+  YUE: 夫人話我係最聽話嘅傭人，因為我冇得辭職。
+#397 chatter.b6f62fea06 | core.json:.CHATTER.youhun[0] | sp= fl=[]
+  ZH: 我生前是賣保險的，現在專門賣給活人。
+  YUE: 
+#398 chatter.95d8f54a26 | core.json:.CHATTER.youhun[1] | sp= fl=[]
+  ZH: 我飄了五十年，還沒找到停車位。
+  YUE: 
+#399 chatter.dc01b8287d | core.json:.CHATTER.youhun[2] | sp= fl=[]
+  ZH: 聽說陰間的 Wi-Fi 很快，因為沒人在用。
+  YUE: 
+#400 chatter.6dd27827e7 | core.json:.CHATTER.youhun[3] | sp= fl=[]
+  ZH: 我飄了這麼久，終於有份工作，不能再飄了。
+  YUE: 我飄咗咁耐，終於有份工，冇得再飄喇。
+#401 chatter.c9e95844a2 | core.json:.CHATTER.youhun[4] | sp= fl=[]
+  ZH: 冼小姐說我工作態度好，因為我一直都在……飄著。
+  YUE: 冼小姐話我工作態度好，因為我一直都喺度……飄住。
+#402 chatter.c34db181af | core.json:.CHATTER.youhun[5] | sp= fl=[]
+  ZH: 別人問我住哪，我說：到處。
+  YUE: 人哋問我住邊，我話：周圍。
+#403 chatter.1c99e1cf2f | core.json:.CHATTER.zhiren[0] | sp= fl=[]
+  ZH: 燒我的阿婆忘了畫嘴巴。等等，那我現在怎麼在說話？
+  YUE: 
+#404 chatter.2140630e37 | core.json:.CHATTER.zhiren[1] | sp= fl=[]
+  ZH: 下雨天我請病假，這是紙人的基本權利。
+  YUE: 
+#405 chatter.0f2bf73729 | core.json:.CHATTER.zhiren[2] | sp= fl=[]
+  ZH: 我的保質期寫著：遇火即化。
+  YUE: 
+#406 chatter.d9391e8d63 | core.json:.CHATTER.zhiren[3] | sp= fl=[]
+  ZH: 我最怕別人烤肉，尤其是在我旁邊。
+  YUE: 我最驚人哋燒烤，尤其係喺我隔籬。
+#407 chatter.3e2c6fe976 | core.json:.CHATTER.zhiren[4] | sp= fl=[]
+  ZH: 畫我的阿婆多畫了一根手指，我很感謝她，打字快一點。
+  YUE: 畫我嗰個阿婆畫多咗一隻手指，我好多謝佢，打字快啲。
+#408 chatter.0cad181d23 | core.json:.CHATTER.zhiren[5] | sp= fl=[]
+  ZH: 颳風時我得抱著柱子，不然會飛到隔壁村。
+  YUE: 颳風嗰陣我要攬住支柱，唔係會飛去隔籬村。
+#409 chatter.44fd7f2f8c | core.json:.CHATTER.zombie[0] | sp= fl=[]
+  ZH: 我不累，我只是死了。
+  YUE: 
+#410 chatter.037df5a8b3 | core.json:.CHATTER.zombie[1] | sp= fl=[]
+  ZH: 跳慢一點，我的腰是清朝的。
+  YUE: 
+#411 chatter.84932c6c61 | core.json:.CHATTER.zombie[2] | sp= fl=[]
+  ZH: 我也想彎腰撿錢，可惜膝蓋不同意。
+  YUE: 
+#412 chatter.700eff9273 | core.json:.CHATTER.zombie[3] | sp= fl=[]
+  ZH: 我不用睡，但得坐下，膝蓋不聽話。
+  YUE: 我唔使瞓，但係我要坐，膝頭唔聽話。
+#413 chatter.f54eb6b686 | core.json:.CHATTER.zombie[4] | sp= fl=[]
+  ZH: 當殭屍兵的好處是跳一下就到，壞處是停不下來。
+  YUE: 做殭屍兵好處係：跳一下就到，壞處係：停唔到。
+#414 chatter.177010978b | core.json:.CHATTER.zombie[5] | sp= fl=[]
+  ZH: 打卡機要彎腰才打得到，我們殭屍兵全都遲到。
+  YUE: 打卡機要彎低身先打到，我哋殭屍兵全部遲到。
+#415 chatter.da124bb2ae | core.json:.GHOSTS.mengpo.name ; nat/codex.json:.LIST[8].name ; nat/data.json:.GHOSTS.mengpo.name | sp= fl=['dict_key']
+  ZH: 孟婆
+  YUE: 
+#416 chatter.9db915d0ed | core.json:.GHOSTS.n30_banshee.say ; n30_data.json:.GHOSTS.n30_banshee.say ; quests.json:.recruit.n30_banshee[0][1] | sp= fl=[]
+  ZH: 啊——！……不好意思，習慣了。
+  YUE: 啊——！……唔好意思，習慣咗。
+#417 chatter.6e14081bf7 | core.json:.GHOSTS.n30_bunian.say ; n30_data.json:.GHOSTS.n30_bunian.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_bunian[0] | sp= fl=[]
+  ZH: 你看不到我，但我一直都在。
+  YUE: 你睇唔到我，但我一直喺度。
+#418 chatter.501566a162 | core.json:.GHOSTS.n30_changgui.say ; n30_data.json:.GHOSTS.n30_changgui.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_changgui[0] | sp= fl=[]
+  ZH: 老大，那邊有肉！
+  YUE: 大佬，嗰邊有肉！
+#419 chatter.4a1a5ac31f | core.json:.GHOSTS.n30_chochin.say ; n30_data.json:.GHOSTS.n30_chochin.say ; quests.json:.recruit.n30_chochin[0][1] | sp= fl=[]
+  ZH: 要不要我照你回家？
+  YUE: 要唔要我照你返屋企？
+#420 chatter.78464f5b99 | core.json:.GHOSTS.n30_diansi.say ; n30_data.json:.GHOSTS.n30_diansi.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_diansi[0] | sp= fl=[]
+  ZH: 插座在哪裡？
+  YUE: 插蘇喺邊？
+#421 chatter.8e3a82bc76 | core.json:.GHOSTS.n30_dongsi.say ; n30_data.json:.GHOSTS.n30_dongsi.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_dongsi[0] | sp= fl=[]
+  ZH: 哈……哈啾！
+  YUE: 
+#422 chatter.bd67f2b83a | core.json:.GHOSTS.n30_gashadokuro.say ; n30_data.json:.GHOSTS.n30_gashadokuro.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_gashadokuro[0] | sp= fl=[]
+  ZH: 餓……好餓……
+  YUE: 
+#423 chatter.146e414af8 | core.json:.GHOSTS.n30_guixinniang.say ; n30_data.json:.GHOSTS.n30_guixinniang.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_guixinniang[0] | sp= fl=[]
+  ZH: 良辰吉時，你也一起來吧。
+  YUE: 良辰吉時，你都嚟埋啦。
+#424 chatter.f8320f862c | core.json:.GHOSTS.n30_hanba.say ; n30_data.json:.GHOSTS.n30_hanba.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_hanba[0] | sp= fl=[]
+  ZH: 好熱……有沒有冰檸檬茶？
+  YUE: 好熱……有冇凍檸茶？
+#425 chatter.d724504cf5 | core.json:.GHOSTS.n30_hannya.say ; n30_data.json:.GHOSTS.n30_hannya.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_hannya[0] | sp= fl=[]
+  ZH: 為什麼她有我沒有？！
+  YUE: 點解佢有我冇？！
+#426 chatter.89aa81a54b | core.json:.GHOSTS.n30_hanturaya.say ; n30_data.json:.GHOSTS.n30_hanturaya.say ; quests.json:.recruit.n30_hanturaya[0][1] | sp= fl=[]
+  ZH: 主人叫我做什麼，我就做什麼。
+  YUE: 主人叫我做咩，我就做咩。
+#427 chatter.695cf77ef9 | core.json:.GHOSTS.n30_jenglot.say ; n30_data.json:.GHOSTS.n30_jenglot.say ; quests.json:.recruit.n30_jenglot[0][1] | sp=新 fl=[]
+  ZH: 嘶……不要碰我的頭髮。
+  YUE: 嘶……唔好掂我啲頭髮。
+#428 chatter.3ea535b72e | core.json:.GHOSTS.n30_kasaobake.say ; n30_data.json:.GHOSTS.n30_kasaobake.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_kasaobake[0] | sp= fl=[]
+  ZH: 下雨了！帶我出門啦！
+  YUE: 落雨喇！帶埋我出街啦！
+#429 chatter.c824a5beb9 | core.json:.GHOSTS.n30_maenak.say ; n30_data.json:.GHOSTS.n30_maenak.say ; quests.json:.recruit.n30_maenak[0][1][0] | sp= fl=[]
+  ZH: Mak 收工未呀？
+  YUE: 
+#430 chatter.5a4774c36d | core.json:.GHOSTS.n30_nopperabo.say ; n30_data.json:.GHOSTS.n30_nopperabo.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_nopperabo[0] | sp= fl=[]
+  ZH: 我的長相是不是很普通？
+  YUE: 我個樣係咪好普通？
+#431 chatter.f846efe197 | core.json:.GHOSTS.n30_pelesit.say ; n30_data.json:.GHOSTS.n30_pelesit.say ; nat/bonds_data.json:.BOND_RECRUIT.n30_pelesit.lines[0] {講者：新} | sp=新 fl=[]
+  ZH: 唧唧！唧唧唧！
+  YUE: 
+#432 chatter.8bc0941196 | core.json:.GHOSTS.n30_phiam.say ; n30_data.json:.GHOSTS.n30_phiam.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_phiam[0] | sp= fl=[]
+  ZH: 借你胸口坐一下而已，不用這麼怕。
+  YUE: 借個胸口坐吓啫，唔使咁驚。
+#433 chatter.a9edaf8a2e | core.json:.GHOSTS.n30_rokurokubi.say ; n30_data.json:.GHOSTS.n30_rokurokubi.say ; quests.json:.recruit.n30_rokurokubi[0][1] | sp= fl=[]
+  ZH: 不好意思，我的脖子睡覺不聽話。
+  YUE: 唔好意思，我條頸瞓覺唔聽話。
+#434 chatter.e4718fb4d2 | core.json:.GHOSTS.n30_shanxiao.say ; n30_data.json:.GHOSTS.n30_shanxiao.say ; quests.json:.recruit.n30_shanxiao[0][1][0] | sp= fl=[]
+  ZH: 不要燒鞭炮啦！
+  YUE: 唔好燒爆竹呀！
+#435 chatter.a908172887 | core.json:.GHOSTS.n30_taozhai.say ; n30_data.json:.GHOSTS.n30_taozhai.say ; quests.json:.recruit.n30_taozhai[0][1] | sp= fl=[]
+  ZH: 還錢！今天不還，明天再來！
+  YUE: 還錢！今日唔還，聽日再嚟！
+#436 chatter.cda43bb479 | core.json:.GHOSTS.n30_vetala.say ; n30_data.json:.GHOSTS.n30_vetala.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_vetala[0] | sp= fl=[]
+  ZH: 猜猜看：什麼東西越洗越髒？
+  YUE: 估吓先：乜嘢越洗越污糟？
+#437 chatter.cdf8d1f314 | core.json:.GHOSTS.n30_xiangcai.say ; n30_data.json:.GHOSTS.n30_xiangcai.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_xiangcai[0] | sp= fl=[]
+  ZH: 我現在很薄，很難抓的！
+  YUE: 我依家好薄，好難捉㗎！
+#438 chatter.ce6328ae13 | core.json:.GHOSTS.n30_xiasi.say ; n30_data.json:.GHOSTS.n30_xiasi.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_xiasi[0] | sp= fl=[]
+  ZH: 哇！！……咦，原來是你。
+  YUE: 哇！！……咦，原來係你。
+#439 chatter.b4ff7c0738 | core.json:.GHOSTS.n30_yesi.say ; n30_data.json:.GHOSTS.n30_yesi.say ; nat/chatter_data.json:.CHAT_DATA.named.n30_yesi[0] | sp= fl=[]
+  ZH: 嗯……（指著喉嚨）
+  YUE: 唔……（指住喉嚨）
+#440 chatter.1f32c4785c | core.json:.GHOSTS.xiaozhi.name ; quests.json:.beats[6].story.lines_f[2][0] ; quests.json:.beats[18].story.lines_f[8][0] | sp= fl=['dict_key']
+  ZH: 小紙
+  YUE: 
+#441 chatter.9c93f1c670 | core.json:.LOSE_QUIPS[0] | sp= fl=[]
+  ZH: 別擔心，你已經死過一次了，這次不算。
+  YUE: 
+#442 chatter.054a3b242e | core.json:.LOSE_QUIPS[1] | sp= fl=[]
+  ZH: 輸了。好消息是，陰間沒有第二次死亡證明要填。
+  YUE: 
+#443 chatter.6c7a57bbe1 | core.json:.LOSE_QUIPS[2] | sp= fl=[]
+  ZH: 戰敗。陰兵表示：反正我們本來就是死的。
+  YUE: 
+#444 chatter.32b93020a5 | core.json:.LOSE_QUIPS[3] | sp= fl=[]
+  ZH: 輸了沒關係。黃總說過，失敗是成功之母。他沒說母親也會過勞。
+  YUE: 
+#445 chatter.ef2634e916 | core.json:.PRAISE_CHOP[0] | sp= fl=[]
+  ZH: 砍得好！這一斧有上市公司的氣魄！
+  YUE: 
+#446 chatter.aa7accaa72 | core.json:.PRAISE_CHOP[10] | sp= fl=[]
+  ZH: 親砍樹的英姿已上傳陰間 GoyangGoyang，獲得三個讚。
+  YUE: 
+#447 chatter.e57408d4cf | core.json:.PRAISE_CHOP[11] | sp= fl=[]
+  ZH: 福報！這就是福報！
+  YUE: 
+#448 chatter.1b375addea | core.json:.PRAISE_CHOP[12] | sp= fl=[]
+  ZH: 這把斧頭，比親前公司的人事部還鋒利。
+  YUE: 
+#449 chatter.aa47b8ed18 | core.json:.PRAISE_CHOP[13] | sp= fl=[]
+  ZH: 槐樹倒了，樹上的烏鴉表示要投訴。
+  YUE: 
+#450 chatter.2c4b750f24 | core.json:.PRAISE_CHOP[14] | sp= fl=[]
+  ZH: 親的斧法，讓樹想起了自己被裁員的那天。
+  YUE: 
+#451 chatter.7cfa180055 | core.json:.PRAISE_CHOP[15] | sp= fl=[]
+  ZH: 砍樹不累，累的是不砍樹的鬼！
+  YUE: 
+#452 chatter.825c2a9561 | core.json:.PRAISE_CHOP[1] | sp= fl=[]
+  ZH: 親的手速，連地府集團總部都想挖角！
+  YUE: 
+#453 chatter.e4c756d4bb | core.json:.PRAISE_CHOP[2] | sp= fl=[]
+  ZH: 槐樹表示：被你砍，是它的福報。
+  YUE: 
+#454 chatter.b23c3e5ccf | core.json:.PRAISE_CHOP[3] | sp= fl=[]
+  ZH: 你砍樹的樣子，好像在砍黃總的預算。
+  YUE: 
+#455 chatter.1d4eb7df82 | core.json:.PRAISE_CHOP[4] | sp= fl=[]
+  ZH: 好評+1！再砍一百萬下就能退休了哦～（並不能）
+  YUE: 
+#456 chatter.c669d4420a | core.json:.PRAISE_CHOP[5] | sp= fl=[]
+  ZH: 這一斧，砍出了加班的靈魂！
+  YUE: 
+#457 chatter.0584996c4d | core.json:.PRAISE_CHOP[6] | sp= fl=[]
+  ZH: 監測到親的心跳為零，非常穩定！
+  YUE: 
+#458 chatter.95fff0422d | core.json:.PRAISE_CHOP[7] | sp= fl=[]
+  ZH: 親的努力，地府集團看在眼裡，記在帳上。
+  YUE: 
+#459 chatter.02e9df53f2 | core.json:.PRAISE_CHOP[8] | sp= fl=[]
+  ZH: 木頭不會說謝謝，但系統會：謝謝！
+  YUE: 
+#460 chatter.6306b71b79 | core.json:.PRAISE_CHOP[9] | sp= fl=[]
+  ZH: 這棵樹死得其所，就像親一樣。
+  YUE: 
+#461 chatter.7af518b749 | core.json:.PRAISE_CRAFT[0] | sp= fl=[]
+  ZH: 這塊棺材板，平整得可以拿去開會！
+  YUE: 
+#462 chatter.7d71ec7150 | core.json:.PRAISE_CRAFT[1] | sp= fl=[]
+  ZH: 手工棺材板，帶著親的體溫！親的體溫是零度。
+  YUE: 
+#463 chatter.6f2ce84804 | core.json:.PRAISE_CRAFT[2] | sp= fl=[]
+  ZH: 這手工，連老殭都要點頭！
+  YUE: 
+#464 chatter.534462f96c | core.json:.PRAISE_CRAFT[3] | sp= fl=[]
+  ZH: 產出+1！親就是一台會飄的機器！
+  YUE: 
+#465 chatter.580a9f9f1a | core.json:.PRAISE_CRAFT[4] | sp= fl=[]
+  ZH: 包得真好看，褶子比黃總的皺紋還多！
+  YUE: 
+#466 chatter.743470b5c1 | core.json:.PRAISE_CRAFT[5] | sp= fl=[]
+  ZH: 這個壽包，可以放進陰間米其林！
+  YUE: 
+#467 chatter.1a9302042b | core.json:.PRAISE_CRAFT[6] | sp= fl=[]
+  ZH: 親的手工，地府集團將考慮頒發「年度工具人」！
+  YUE: 
+#468 chatter.b4e3a1d2a3 | core.json:.PRAISE_CRAFT[7] | sp= fl=[]
+  ZH: 又一個壽包！吃了不會長壽，因為大家都死了呢親～
+  YUE: 
+#469 chatter.458b8cf479 | core.json:.PRAISE_CRAFT[8] | sp= fl=[]
+  ZH: 做完這個，再做一百個吧親～
+  YUE: 
+#470 chatter.9a73449034 | core.json:.PRAISE_KIND[0] | sp= fl=[]
+  ZH: 親，砍累了就坐一下。
+  YUE: 
+#471 chatter.544a230d68 | core.json:.PRAISE_KIND[1] | sp= fl=[]
+  ZH: 今天的樹，明天也還在。
+  YUE: 
+#472 chatter.2a1591da78 | core.json:.PRAISE_KIND[2] | sp= fl=[]
+  ZH: 做得很好。做不好，也沒關係。
+  YUE: 
+#473 chatter.3f15337412 | core.json:.PRAISE_KIND[3] | sp= fl=[]
+  ZH: 記得喝水。雖然你不用喝。
+  YUE: 
+#474 chatter.c5470f9cf3 | core.json:.PRAISE_KIND[4] | sp= fl=[]
+  ZH: 你已經很努力了，親。
+  YUE: 
+#475 chatter.e6fc63cae2 | core.json:.PRAISE_KIND[5] | sp= fl=[]
+  ZH: 要不要去包子鋪聞一下香味？聞香不用錢。
+  YUE: 
+#476 chatter.a056d60617 | core.json:.PRAISE_KIND[6] ; tavern.json:.CP[2] | sp= fl=[]
+  ZH: 慢慢來，比較快。
+  YUE: 慢慢嚟，比較快。
+#477 chatter.540c5de7fe | core.json:.PRAISE_KIND[7] | sp= fl=[]
+  ZH: 這一下，是為了自己砍的吧？
+  YUE: 
+#478 chatter.dbbad3c512 | core.json:.PRAISE_RICE[0] | sp= fl=[]
+  ZH: 糯米豐收！殭屍看了會哭。
+  YUE: 
+#479 chatter.ae6125ba91 | core.json:.PRAISE_RICE[1] | sp= fl=[]
+  ZH: 收米的樣子，好像收租的包租公！
+  YUE: 
+#480 chatter.63818ccad8 | core.json:.PRAISE_RICE[2] | sp= fl=[]
+  ZH: 這一把糯米，夠包三十個壽包。
+  YUE: 
+#481 chatter.d08275a573 | core.json:.PRAISE_RICE[3] | sp= fl=[]
+  ZH: 彎腰割稻，是對地府最深的鞠躬。
+  YUE: 
+#482 chatter.0bd8d1a4f8 | core.json:.PRAISE_RICE[4] | sp= fl=[]
+  ZH: 親的鐮刀揮得比績效曲線還漂亮！
+  YUE: 
+#483 chatter.80877861d5 | core.json:.PRAISE_RICE[5] | sp= fl=[]
+  ZH: 稻穀說：能被親收割，是它的榮幸。
+  YUE: 
+#484 chatter.30d3ae1210 | core.json:.PRAISE_RICE[6] | sp= fl=[]
+  ZH: 好評到帳！記得明天也要來哦～
+  YUE: 
+#485 chatter.d52d451f14 | core.json:.PRAISE_RICE[7] | sp= fl=[]
+  ZH: 米粒雖小，KPI 很大！
+  YUE: 
+#486 chatter.d6c0afd392 | core.json:.PRAISE_RICE[8] | sp= fl=[]
+  ZH: 小心蜘蛛網，那是蜘蛛的辦公室，牠也在加班。
+  YUE: 
+#487 chatter.cc7be56541 | core.json:.WIN_QUIPS[0] | sp= fl=[]
+  ZH: 對方已陣亡。嚴格來說，是再陣亡一次。
+  YUE: 
+#488 chatter.111db11491 | core.json:.WIN_QUIPS[1] | sp= fl=[]
+  ZH: 打贏了。傷者不用送醫，直接送回棺材鋪。
+  YUE: 
+#489 chatter.c6a803c6cd | core.json:.WIN_QUIPS[2] | sp= fl=[]
+  ZH: 勝利！系統已自動幫你寫好週報。
+  YUE: 
+#490 chatter.3cd7906784 | core.json:.WIN_QUIPS[3] | sp= fl=[]
+  ZH: 贏了。輸的那邊說要下輩子再努力，可惜大家都沒有下輩子了。
+  YUE: 
+#491 chatter.ffd29b45bc | market_fun.json:.critic.guide ; game/market/mk_fun_ui.gd:281 {var cn = MK.T(FUN.D().critic.get("name", ["甘先生", "甘先生"])); var gd = MK.T(FUN.D().critic.get("guide", ["冥其林指南", "冥其林指南"]))} ; game/market/mk_fun_ui.gd:281 {var cn = MK.T(FUN.D().critic.get("name", ["甘先生", "甘先生"])); var gd = MK.T(FUN.D().critic.get("guide", ["冥其林指南", "冥其林指南"]))} | sp= fl=[]
+  ZH: 冥其林指南
+  YUE: 
+#492 chatter.1b53c1ab8e | market_fun.json:.renown.names[0] | sp= fl=[]
+  ZH: 無名小檔
+  YUE: 
+#493 chatter.e3bc285623 | market_fun.json:.renown.names[1] | sp= fl=[]
+  ZH: 街坊口碑
+  YUE: 
+#494 chatter.035fa82a9e | market_fun.json:.renown.names[2] | sp= fl=[]
+  ZH: 陰間打卡點
+  YUE: 
+#495 chatter.8659a14117 | market_fun.json:.renown.names[3] | sp= fl=[]
+  ZH: 地府米其林
+  YUE: 地府米芝蓮
+#496 chatter.95e69a4bb0 | market_fun.json:.renown.names[4] | sp= fl=[]
+  ZH: 傳說老字號
+  YUE: 
+#497 chatter.44ca1a569e | market_lines.json:.complain[0] | sp= fl=[]
+  ZH: 我的魂請了病假。
+  YUE: 我個魂請咗病假。
+#498 chatter.1b1838cad2 | market_lines.json:.complain[10] | sp= fl=[]
+  ZH: 休息？那是傳說。
+  YUE: 唞下？傳說嚟㗎。
+#499 chatter.f4edceb7ae | market_lines.json:.complain[11] | sp= fl=[]
+  ZH: 我的夢想是坐下。
+  YUE: 我嘅夢想係坐低。
+#500 chatter.b432a5ae91 | market_lines.json:.complain[12] | sp= fl=[]
+  ZH: 誰來替我嘆口氣。
+  YUE: 邊個幫我嘆啖氣。
+#501 chatter.90f55b1f75 | market_lines.json:.complain[13] | sp= fl=[]
+  ZH: 今晚是第幾個今晚？
+  YUE: 今晚係第幾個今晚？
+#502 chatter.b390414ef9 | market_lines.json:.complain[14] | sp= fl=[]
+  ZH: 手在抖，不是感動。
+  YUE: 手震，唔係感動。
+#503 chatter.4294a6cd0d | market_lines.json:.complain[15] | sp= fl=[]
+  ZH: 包子都比我有精神。
+  YUE: 個包都精神過我。
+#504 chatter.364e26a5bb | market_lines.json:.complain[16] | sp= fl=[]
+  ZH: 想請假掃自己的墓。
+  YUE: 想請假拜自己山。
+#505 chatter.5a13d85b04 | market_lines.json:.complain[17] | sp= fl=[]
+  ZH: 加班費用嘆氣結算？
+  YUE: OT 錢用嘆氣找數？
+#506 chatter.4231e56bd7 | market_lines.json:.complain[18] | sp= fl=[]
+  ZH: 我剛剛睡了一秒。
+  YUE: 我頭先瞓咗一秒。
+#507 chatter.f3ec7fb227 | market_lines.json:.complain[19] | sp= fl=[]
+  ZH: 別叫我，叫我的影子。
+  YUE: 咪叫我，叫我個影。
+#508 chatter.565beb4b61 | market_lines.json:.complain[1] | sp= fl=[]
+  ZH: 再賣一籠我就散。
+  YUE: 賣多籠我就散。
+#509 chatter.c2f6ea6e17 | market_lines.json:.complain[2] | sp= fl=[]
+  ZH: 眼皮比蒸籠蓋還重。
+  YUE: 眼皮重過蒸籠蓋。
+#510 chatter.282baf65d7 | market_lines.json:.complain[3] | sp= fl=[]
+  ZH: 下輩子還排我的班？
+  YUE: 下世仲編我更？
+#511 chatter.9dd6848ac5 | market_lines.json:.complain[4] | sp= fl=[]
+  ZH: 我想下班，下輩子也行。
+  YUE: 我想收工，下世都得。
+#512 chatter.672c00c948 | market_lines.json:.complain[5] | sp= fl=[]
+  ZH: 腰呢？我的腰去哪了？
+  YUE: 條腰呢？去咗邊？
+#513 chatter.ca91830396 | market_lines.json:.complain[6] | sp= fl=[]
+  ZH: 老闆，我開始透明了。
+  YUE: 老細，我開始透明喇。
+#514 chatter.76bdeddfb1 | market_lines.json:.complain[7] | sp= fl=[]
+  ZH: 這班上到我想投胎。
+  YUE: 返工返到想投胎。
+#515 chatter.ea1a1566e9 | market_lines.json:.complain[8] | sp= fl=[]
+  ZH: 客人別來了，求你。
+  YUE: 啲客咪嚟喇，求下你。
+#516 chatter.38e46d7f04 | market_lines.json:.complain[9] | sp= fl=[]
+  ZH: 我不是懶，是沒電。
+  YUE: 我唔係懶，係冇電。
+#517 chatter.fc97901262 | market_lines.json:.ev.0.brawl[0].ev | sp= fl=[]
+  ZH: 一隻追債的鬼追著餓鬼繞攤位跑，嘴裡喊「五百年前那一碗」。
+  YUE: 有隻追數鬼追住隻餓鬼圍住個檔口走，嗌住「五百年前嗰一碗」。
+#518 chatter.3f1c210d00 | market_lines.json:.ev.0.brawl[0].pat | sp= fl=[]
+  ZH: 五百年前的帳，利息比包還貴。兩位先停，別踢翻豆花擔。
+  YUE: 五百年前條數，啲利息貴過個包。兩位停一停先，咪踢瀉擔豆花。
+#519 chatter.3083c02a3c | market_lines.json:.ev.0.brawl[1].ev | sp= fl=[]
+  ZH: 兩隻餓鬼為了誰的肚子叫得比較響，當場比賽。
+  YUE: 兩隻餓鬼為咗邊個個肚叫得響啲，即場鬥。
+#520 chatter.9c17b60218 | market_lines.json:.ev.0.brawl[1].pat | sp= fl=[]
+  ZH: 兩位的肚子都很響，客人以為打雷，走光了。小聲一點餓。
+  YUE: 兩位個肚都好響，啲客以為行雷，走晒。細聲啲餓。
+#521 chatter.17494b54a2 | market_lines.json:.ev.0.brawl[2].ev | sp= fl=[]
+  ZH: 幾隻餓鬼把槐花粥互相潑來潑去，說這樣大家都吃得到。
+  YUE: 幾隻餓鬼攞啲槐花粥你潑我、我潑你，話咁樣人人都有得食。
+#522 chatter.5ee6e0ed8f | market_lines.json:.ev.0.brawl[2].pat | sp= fl=[]
+  ZH: 潑出去的粥算外賣，每位各付一鍋的錢。
+  YUE: 潑出街嗰啲當外賣，每位畀一煲錢。
+#523 chatter.282c7c3a1e | market_lines.json:.ev.0.brawl[3].ev | sp= fl=[]
+  ZH: 一群餓鬼圍著豆花擔猛搖，想把豆花全搖出來。
+  YUE: 成班餓鬼圍住擔豆花猛咁搖，想搖晒啲豆花出嚟。
+#524 chatter.6bb254a1da | market_lines.json:.ev.0.brawl[3].pat | sp= fl=[]
+  ZH: 豆花擔本來就走不出村，你們再搖，它連原地都站不住。鬆手。
+  YUE: 擔豆花本身已經行唔出條村，你哋再搖，佢連原地都企唔穩。放手。
+#525 chatter.fc8a16624d | market_lines.json:.ev.0.brawl[4].ev | sp= fl=[]
+  ZH: 兩隻餓鬼搶同一根槐木棍，一人咬一頭，越咬越短。
+  YUE: 兩隻餓鬼爭同一支槐木棍，一人咬一頭，越咬越短。
+#526 chatter.967488f7b9 | market_lines.json:.ev.0.brawl[4].pat | sp= fl=[]
+  ZH: 再咬就剩牙籤了。剩下的一人一半，棍錢也是一人一半。
+  YUE: 再咬就淨返支牙籤。淨低嗰截一人一半，棍錢都係一人一半。
+#527 chatter.1bcfad2401 | market_lines.json:.ev.0.cut_queue[0].ev | sp= fl=[]
+  ZH: 毛屍低著頭硬擠，一身毛把前面五位客人刷到兩邊。
+  YUE: 毛屍𢬿低頭夾硬逼，一身毛掃到前面五位客兩邊散開。
+#528 chatter.b013727d05 | market_lines.json:.ev.0.cut_queue[0].pat | sp= fl=[]
+  ZH: 排隊不是刷鍋。退回去，順便把人家身上的毛撿走。
+  YUE: 排隊唔係洗鑊。褪返後面，順手執返人哋身上啲毛。
+#529 chatter.9f74c1787f | market_lines.json:.ev.0.cut_queue[1].ev | sp= fl=[]
+  ZH: 餓鬼趴在地上，從大家的影子底下爬到最前面。
+  YUE: 餓鬼趴喺地下，喺大家個影下面爬到最前。
+#530 chatter.317e8612bb | market_lines.json:.ev.0.cut_queue[1].pat | sp= fl=[]
+  ZH: 你爬得很低，可是肚子叫得很響。起來，回隊尾。
+  YUE: 你爬得好低，不過個肚叫得好響。起身，返龍尾。
+#531 chatter.2e9782d28b | market_lines.json:.ev.0.cut_queue[2].ev | sp= fl=[]
+  ZH: 一隻餓鬼舉著空碗站到隊首，說自己是來收碗的。
+  YUE: 有隻餓鬼舉住個空碗企喺龍頭，話自己嚟收碗。
+#532 chatter.ed3fe5b50a | market_lines.json:.ev.0.cut_queue[2].pat | sp= fl=[]
+  ZH: 收碗的不會邊收邊舔。碗給我，你去後面。
+  YUE: 收碗嘅唔會一路收一路舔。隻碗畀我，你去後面。
+#533 chatter.ecdfedbf8b | market_lines.json:.ev.0.cut_queue[3].ev | sp= fl=[]
+  ZH: 餓鬼說他昨晚就在排，只是餓到昏過去，現在醒來接著排。
+  YUE: 餓鬼話佢琴晚已經排緊，不過餓到暈咗，而家醒返繼續排。
+#534 chatter.c2fc37d4a0 | market_lines.json:.ev.0.cut_queue[3].pat | sp= fl=[]
+  ZH: 昏過去的位子不保留。在哪裡醒，就從哪裡排起。
+  YUE: 暈咗個位唔留㗎。喺邊度醒，就喺邊度排起。
+#535 chatter.eb08589036 | market_lines.json:.ev.0.cut_queue[4].ev | sp= fl=[]
+  ZH: 十隻餓鬼手拉手，說他們是「一位客人」。
+  YUE: 十隻餓鬼手拖手，話自己係「一位客」。
+#536 chatter.bb5a62f9cc | market_lines.json:.ev.0.cut_queue[4].pat | sp= fl=[]
+  ZH: 一位客人只能買一份。還要當一位嗎？……散開，各排各的。
+  YUE: 一位客淨係買得一份。仲做唔做一位？……散開，各有各排。
+#537 chatter.b093005198 | market_lines.json:.ev.0.steal_cash[0].ev | sp= fl=[]
+  ZH: 餓鬼把收銀箱的冥幣捲成一條條，說是「紙春捲」。
+  YUE: 餓鬼將收銀箱啲冥幣捲到一條條，話係「紙春卷」。
+#538 chatter.8af4e324ff | market_lines.json:.ev.0.steal_cash[0].pat | sp= fl=[]
+  ZH: 春捲要蘸醬，冥幣要入帳。攤開，放回去。
+  YUE: 春卷要點醬，冥幣要入數。攤返開，放返入去。
+#539 chatter.b2c6d6b9c3 | market_lines.json:.ev.0.steal_cash[1].ev | sp= fl=[]
+  ZH: 餓鬼從錢箱抓了一把錢，轉身去隔壁攤買包。
+  YUE: 餓鬼喺錢箱揦咗一揸錢，擰轉身去隔籬檔買包。
+#540 chatter.592ea4ecf9 | market_lines.json:.ev.0.steal_cash[1].pat | sp= fl=[]
+  ZH: 拿這攤的錢買那攤的包，兩攤都不認。錢還來，包也放下。
+  YUE: 攞呢檔啲錢買嗰檔啲包，兩檔都唔認數。錢畀返，個包都放低。
+#541 chatter.36d8a5465c | market_lines.json:.ev.0.steal_cash[2].ev | sp= fl=[]
+  ZH: 一隻餓鬼把舌頭伸進錢箱的縫裡，一張一張舔出來。
+  YUE: 有隻餓鬼伸條脷入錢箱罅，一張一張舔出嚟。
+#542 chatter.6804a79e22 | market_lines.json:.ev.0.steal_cash[2].pat | sp= fl=[]
+  ZH: 舌頭收回去。舔過的那幾張你買下，用乾的錢買。
+  YUE: 條脷收返埋。舔過嗰幾張你買起佢，用乾爽嘅錢買。
+#543 chatter.5f891ab925 | market_lines.json:.ev.0.steal_cash[3].ev | sp= fl=[]
+  ZH: 餓鬼在櫃檯前裝昏倒，倒下時整個身體蓋住收銀碗。
+  YUE: 餓鬼喺櫃檯前面扮暈，一瞓低成個身冚住個收銀碗。
+#544 chatter.eec2bf83d3 | market_lines.json:.ev.0.steal_cash[3].pat | sp= fl=[]
+  ZH: 餓昏的鬼肚子是扁的，你這裡鼓了一塊。吐出來。
+  YUE: 餓暈嘅鬼個肚係扁嘅，你呢度脹咗一嚿。嘔返出嚟。
+#545 chatter.642b340cf0 | market_lines.json:.ev.0.steal_cash[4].ev | sp= fl=[]
+  ZH: 兩隻餓鬼，一隻大聲報菜名引開櫃檯，另一隻伸手進抽屜。
+  YUE: 兩隻餓鬼，一隻大聲讀餐牌引開個收銀，另一隻伸手入櫃桶。
+#546 chatter.91a7b5f5f7 | market_lines.json:.ev.0.steal_cash[4].pat | sp= fl=[]
+  ZH: 菜名報得不錯，留下來幫忙叫賣。伸手的那位，手先留下。
+  YUE: 餐牌讀得唔錯，留低幫手嗌賣。伸手嗰位，隻手留低先。
+#547 chatter.bea5d342f3 | market_lines.json:.ev.0.steal_goods[0].ev | sp= fl=[]
+  ZH: 餓鬼一口把整籠嘆氣包吸進嘴裡，連蒸籠布都不見了。
+  YUE: 餓鬼一啖索晒成籠嘆氣包，連塊蒸籠布都唔見埋。
+#548 chatter.56d6564bb9 | market_lines.json:.ev.0.steal_goods[0].pat | sp= fl=[]
+  ZH: 包子算你買的，蒸籠布吐出來，那是公物。
+  YUE: 啲包當你買咗，塊蒸籠布嘔返出嚟，公家嘢嚟㗎。
+#549 chatter.462a20f342 | market_lines.json:.ev.0.steal_goods[1].ev | sp= fl=[]
+  ZH: 毛屍把糯米糍黏滿全身的毛，大搖大擺走出去。
+  YUE: 毛屍將啲糯米糍黐到成身毛都係，大搖大擺行出去。
+#550 chatter.20af6efa67 | market_lines.json:.ev.0.steal_goods[1].pat[0] | sp= fl=[]
+  ZH: 你進來的時候沒這麼白的。站好，我一顆一顆幫你摘下來。
+  YUE: 你入嚟嗰陣冇咁白㗎。企定，我逐粒逐粒摘返落嚟。
+#551 chatter.5e329bec5f | market_lines.json:.ev.0.steal_goods[1].pat[1] | sp= fl=[]
+  ZH: 你進來的時候沒這麼白。站好，我一顆一顆摘。
+  YUE: 
+#552 chatter.dc55c7a42a | market_lines.json:.ev.0.steal_goods[2].ev | sp= fl=[]
+  ZH: 餓鬼把蒸籠盾當成蒸籠，掀開找不到包子，乾脆整面扛走。
+  YUE: 餓鬼當咗塊蒸籠盾係蒸籠，揭開搵唔到包，索性成塊托走。
+#553 chatter.fe0b5eb169 | market_lines.json:.ev.0.steal_goods[2].pat | sp= fl=[]
+  ZH: 那是盾。裡面沒包子，扛回家也蒸不出來。放下。
+  YUE: 嗰塊係盾。入面冇包，托返屋企都蒸唔出。放低。
+#554 chatter.59a85b01a2 | market_lines.json:.ev.0.steal_goods[3].ev | sp= fl=[]
+  ZH: 一隻餓鬼把加厚紙棉襖裡的禾稈草一根根抽出來吃。
+  YUE: 有隻餓鬼將件加厚紙棉襖入面啲禾稈草，逐條逐條抽出嚟食。
+#555 chatter.5df7eaa836 | market_lines.json:.ev.0.steal_goods[3].pat | sp= fl=[]
+  ZH: 棉襖吃了一半，另一半也算你的。付整件的錢。
+  YUE: 件棉襖食咗一半，另一半都係你嘅。成件畀錢。
+#556 chatter.921024dc3c | market_lines.json:.ev.0.steal_goods[4].ev | sp= fl=[]
+  ZH: 餓鬼對著怕黑燈籠流口水，口水把燈澆熄了，他趁黑摸走兩盞。
+  YUE: 餓鬼對住啲怕黑燈籠流口水，口水淋熄咗盞燈，佢趁黑摸走兩盞。
+#557 chatter.9db8f91a16 | market_lines.json:.ev.0.steal_goods[4].pat | sp= fl=[]
+  ZH: （重新點燈）燈亮了。你懷裡那兩盞也亮著。
+  YUE: （點返著盞燈）著返燈喇。你懷入面嗰兩盞都著緊。
+#558 chatter.3678108ba0 | market_lines.json:.ev.1.brawl[0].ev | sp= fl=[]
+  ZH: 兩隻 Pelesit 為了一份椰漿飯互相吱吱叫，叫到整條街耳鳴。
+  YUE: 兩隻 Pelesit 為咗一份椰漿飯對住吱吱叫，叫到成條街耳鳴。
+#559 chatter.b3d742a147 | market_lines.json:.ev.1.brawl[0].pat | sp= fl=[]
+  ZH: 飯一隻一半。再叫，兩位一起回田裡叫。
+  YUE: 份飯一隻一半。再叫，兩位一齊返田度叫。
+#560 chatter.8a0c1e2479 | market_lines.json:.ev.1.brawl[1].ev | sp= fl=[]
+  ZH: Polong 和 Toyol 吵誰的主人比較疼自己，吵到兩個都哭了。
+  YUE: Polong 同 Toyol 嗌交，拗邊個主人錫自己啲，嗌到兩個都喊。
+#561 chatter.9af4803485 | market_lines.json:.ev.1.brawl[1].pat | sp= fl=[]
+  ZH: 兩位的主人都沒來接。先吃塊斑蘭糕，巡邏隊請。
+  YUE: 兩位嘅主人都冇嚟接。食件斑蘭糕先，巡邏隊請。
+#562 chatter.f928328ed2 | market_lines.json:.ev.1.brawl[2].ev | sp= fl=[]
+  ZH: 三隻 Toyol 把榴槤當球傳，殼上的刺扎了一路的客人。
+  YUE: 三隻 Toyol 當個榴槤係波咁傳，啲拮拮中晒沿路啲客。
+#563 chatter.839cd96bf9 | market_lines.json:.ev.1.brawl[2].pat | sp= fl=[]
+  ZH: 榴槤放下。被扎到的客人，每位打你們手心一下。
+  YUE: 放低個榴槤。畀拮親嘅客，每位打你哋手板一下。
+#564 chatter.29a5c3a48c | market_lines.json:.ev.1.brawl[3].ev | sp= fl=[]
+  ZH: 一群 Toyol 把鈴鐺陷阱全碰響了，比誰讓鈴響得久。
+  YUE: 成班 Toyol 掂晒所有鈴鐺陷阱，鬥邊個搞到個鈴響得耐。
+#565 chatter.051af2cf8b | market_lines.json:.ev.1.brawl[3].pat | sp= fl=[]
+  ZH: 響最久的那位贏，獎品是把鈴鐺一個個掛回去。
+  YUE: 響得最耐嗰位贏，獎品係將啲鈴鐺逐個掛返好。
+#566 chatter.b739768a0d | market_lines.json:.ev.1.brawl[4].ev | sp= fl=[]
+  ZH: 兩隻 Toyol 穿著防盜口袋紙褲比誰口袋多，把別人的貨塞進去充數。
+  YUE: 兩隻 Toyol 着住防盜口袋紙褲鬥多袋，塞人哋啲貨入去充數。
+#567 chatter.d0c48f9dcb | market_lines.json:.ev.1.brawl[4].pat | sp= fl=[]
+  ZH: 口袋裡不是自己的東西，一個口袋罰站一刻。慢慢掏。
+  YUE: 袋入面唔係自己嘅嘢，一個袋罰企三個字。慢慢掏。
+#568 chatter.4e82b71819 | market_lines.json:.ev.1.cut_queue[0].ev | sp= fl=[]
+  ZH: 隊伍中間多了一個瓶子，Polong 從瓶口冒出來說：「我一直在裡面排。」
+  YUE: 條龍中間多咗個樽，Polong 喺樽口標出嚟話：「我一直喺入面排緊。」
+#569 chatter.75cc410253 | market_lines.json:.ev.1.cut_queue[0].pat | sp= fl=[]
+  ZH: 拿瓶子佔位不算數。連瓶帶你，回隊尾。
+  YUE: 攞個樽霸位唔計數。連樽帶你，返龍尾。
+#570 chatter.dc2b8744fe | market_lines.json:.ev.1.cut_queue[1].ev | sp= fl=[]
+  ZH: Polong 化成一縷煙，從客人的袖子鑽進去、領口鑽出來，一路鑽到最前。
+  YUE: Polong 化做一縷煙，喺啲客衫袖捐入去、衫領標返出嚟，一路捐到最前。
+#571 chatter.5b621d0ff8 | market_lines.json:.ev.1.cut_queue[1].pat | sp= fl=[]
+  ZH: 鑽過誰的衣服，就跟誰說對不起。說完去後面。
+  YUE: 捐過邊個件衫，就同邊個講對唔住。講完去後面。
+#572 chatter.8187741aeb | market_lines.json:.ev.1.cut_queue[2].ev | sp= fl=[]
+  ZH: Toyol 假裝走失，站在隊首哭，等店員先招呼他。
+  YUE: Toyol 扮蕩失路，企喺龍頭喊，等店員招呼佢先。
+#573 chatter.e04d662cc7 | market_lines.json:.ev.1.cut_queue[2].pat | sp= fl=[]
+  ZH: 你主人在隊尾招手。過去，他幫你排著。
+  YUE: 你主人喺龍尾揮緊手。過去啦，佢幫你排緊。
+#574 chatter.34daa3164f | market_lines.json:.ev.1.cut_queue[3].ev | sp= fl=[]
+  ZH: Toyol 把客人們的鞋帶綁在一起，趁整排倒下時走到最前。
+  YUE: Toyol 將啲客嘅鞋帶綁埋一齊，趁成排人跌低就行到最前。
+#575 chatter.07fa6235c7 | market_lines.json:.ev.1.cut_queue[3].pat | sp= fl=[]
+  ZH: 一個一個解開，解完向每位鞠躬，再去排。
+  YUE: 逐個逐個解返開，解完同每位鞠躬，先好去排。
+#576 chatter.76881d4741 | market_lines.json:.ev.1.cut_queue[4].ev | sp= fl=[]
+  ZH: Toyol 一路搖著防偷鈴鐺手鏈，喊「巡邏隊辦事，讓一讓」。
+  YUE: Toyol 一路搖住條防偷鈴鐺手鏈，嗌「巡邏隊做嘢，借借」。
+#577 chatter.bdf3003c71 | market_lines.json:.ev.1.cut_queue[4].pat | sp= fl=[]
+  ZH: 巡邏隊在這裡，沒收過你這個隊員。手鏈付錢，人去排隊。
+  YUE: 巡邏隊喺度，冇收過你呢個隊員。條手鏈畀錢，人就去排隊。
+#578 chatter.9931bf1d2f | market_lines.json:.ev.1.steal_cash[0].ev | sp= fl=[]
+  ZH: 沒看到誰，只見冥幣一張張自己飄離櫃檯，排成一行往外走。
+  YUE: 見唔到人，淨係見啲冥幣一張張自己飄離櫃檯，排成一行行出去。
+#579 chatter.9a7679290a | market_lines.json:.ev.1.steal_cash[0].pat | sp= fl=[]
+  ZH: （搖鈴）鈴一響，錢停下、手現形。原路飄回去。
+  YUE: （搖鈴）鈴一響，錢停低、隻手現形。原路飄返去。
+#580 chatter.cc8880a4f8 | market_lines.json:.ev.1.steal_cash[1].ev | sp= fl=[]
+  ZH: Toyol 把冥幣摺成紙船，放進水溝，一艘一艘漂走。
+  YUE: Toyol 將啲冥幣摺做紙船，放落坑渠，一隻一隻漂走。
+#581 chatter.873c21ea23 | market_lines.json:.ev.1.steal_cash[1].pat | sp= fl=[]
+  ZH: 船摺得很好。下游我已經放了網，你自己去撈回來。
+  YUE: 啲船摺得幾靚。下游我落咗網，你自己撈返上嚟。
+#582 chatter.215d81174d | market_lines.json:.ev.1.steal_cash[2].ev | sp= fl=[]
+  ZH: Toyol 用包稻田邊椰漿飯的香蕉葉包走一疊冥幣，裝成外帶。
+  YUE: Toyol 用包椰漿飯嗰塊蕉葉包起一疊冥幣，扮外賣。
+#583 chatter.a5b6aa1bc8 | market_lines.json:.ev.1.steal_cash[2].pat | sp= fl=[]
+  ZH: 這包「椰漿飯」沒有香味，只有錢味。打開。
+  YUE: 呢包「椰漿飯」冇香味，淨係得錢味。打開。
+#584 chatter.8fa90ff16b | market_lines.json:.ev.1.steal_cash[3].ev | sp= fl=[]
+  ZH: 一隻 Toyol 坐在錢箱上「幫忙看守」，起來時錢箱輕了一半。
+  YUE: 有隻 Toyol 坐喺錢箱上面「幫手睇住」，一起身個箱輕咗一半。
+#585 chatter.4fe3df6f86 | market_lines.json:.ev.1.steal_cash[3].pat[0] | sp= fl=[]
+  ZH: 看東西看到東西不見了。你站起來，把褲子甩一甩。
+  YUE: 睇嘢睇到啲嘢唔見咗。你企起身，條褲揈一揈。
+#586 chatter.9e6bfe9e52 | market_lines.json:.ev.1.steal_cash[3].pat[1] | sp= fl=[]
+  ZH: 看守的把東西看沒了。你站起來，褲子抖一抖。
+  YUE: 
+#587 chatter.b611c4e570 | market_lines.json:.ev.1.steal_cash[4].ev[0] | sp= fl=[]
+  ZH: Toyol 把找零的硬幣全換成了彈珠，還說彈珠比較圓。
+  YUE: Toyol 將啲找錢嘅銀仔換晒做波子，仲話波子圓啲。
+#588 chatter.f23c46ffdb | market_lines.json:.ev.1.steal_cash[4].ev[1] | sp= fl=[]
+  ZH: Toyol 把找錢用的銅板全換成彈珠，還說彈珠比較圓。
+  YUE: 
+#589 chatter.1294db33f0 | market_lines.json:.ev.1.steal_cash[4].pat | sp= fl=[]
+  ZH: 彈珠留下當罰款。銅板呢？張嘴。
+  YUE: 啲波子留低當罰款。啲銀仔呢？擘大口。
+#590 chatter.e7e97ccf94 | market_lines.json:.ev.1.steal_goods[0].ev | sp= fl=[]
+  ZH: 「樹下等榴槤」攤上那顆榴槤自己在地上滾，還滾得飛快。
+  YUE: 「樹下等榴槤」嗰檔個榴槤自己喺地下碌，仲碌得好快。
+#591 chatter.dccbe03196 | market_lines.json:.ev.1.steal_goods[0].pat | sp= fl=[]
+  ZH: 榴槤不會自己趕路。下面那位，被刺到了就出聲。
+  YUE: 榴槤唔會自己趕路。下面嗰位，拮親就出聲。
+#592 chatter.938e5ad0f6 | market_lines.json:.ev.1.steal_goods[1].ev | sp= fl=[]
+  ZH: 割膠拖鞋一隻一隻自己走出攤位，每隻下面有一雙小腳。
+  YUE: 啲割膠拖鞋一隻一隻自己行出檔口，每隻下面有對腳仔。
+#593 chatter.3045e592de | market_lines.json:.ev.1.steal_goods[1].pat | sp= fl=[]
+  ZH: 拖鞋下面的各位，穿走可以，一雙一雙來付錢。
+  YUE: 拖鞋下面嗰幾位，着走都得，逐對逐對嚟畀錢。
+#594 chatter.ff38744588 | market_lines.json:.ev.1.steal_goods[2].ev | sp= fl=[]
+  ZH: Toyol 鑽進會動的竹蒸籠頭盔裡，頭盔自己轉著跑出兵器街。
+  YUE: Toyol 捐咗入個會郁嘅竹蒸籠頭盔度，個頭盔自己轉下轉下走出兵器街。
+#595 chatter.81097635f8 | market_lines.json:.ev.1.steal_goods[2].pat | sp= fl=[]
+  ZH: 頭盔是會動，但不會自己逛街。出來。
+  YUE: 個頭盔係識郁，但唔識自己行街。出嚟。
+#596 chatter.19e779a9cf | market_lines.json:.ev.1.steal_goods[3].ev | sp= fl=[]
+  ZH: Toyol 把斑蘭糕一塊塊貼在光頭上，說是新帽子。
+  YUE: Toyol 將啲斑蘭糕一件件黐喺個光頭度，話係新帽。
+#597 chatter.42b924d649 | market_lines.json:.ev.1.steal_goods[3].pat | sp= fl=[]
+  ZH: 帽子不會滴糖水。一塊塊摘下來，算你試戴過，要付錢。
+  YUE: 帽唔會滴糖水。逐件摘返落嚟，當你試戴過，要畀錢。
+#598 chatter.c8ec263534 | market_lines.json:.ev.1.steal_goods[4].ev | sp= fl=[]
+  ZH: Toyol 偷八卦鏡吊墜，照到自己嚇得尖叫，還是抱著跑。
+  YUE: Toyol 偷八卦鏡吊墜，照到自己嚇到尖叫，照樣攬住走。
+#599 chatter.f0ee321b77 | market_lines.json:.ev.1.steal_goods[4].pat | sp= fl=[]
+  ZH: 怕成這樣還偷？你很敬業。鏡子放下，我不照你。
+  YUE: 驚成咁都偷？你都幾敬業。塊鏡放低，我唔照你。
+#600 chatter.d5d3b94190 | market_lines.json:.ev.2.brawl[0].ev | sp= fl=[]
+  ZH: 兩隊屍隊迎面相撞，越跳越高，疊成了三層。
+  YUE: 兩隊屍隊迎頭相撞，越跳越高，疊咗三層。
+#601 chatter.05ee841347 | market_lines.json:.ev.2.brawl[0].pat | sp= fl=[]
+  ZH: 最上面那位先下來，一層一層拆。拆完靠左跳。
+  YUE: 最頂嗰位落嚟先，一層一層拆。拆完靠左跳。
+#602 chatter.ebed5ea24c | market_lines.json:.ev.2.brawl[1].ev | sp= fl=[]
+  ZH: 兩隻醉鬼爭論糯米酒釀算酒還是算甜品，爭到互相扯袖子。
+  YUE: 兩隻醉鬼拗糯米酒釀計酒定計糖水，拗到互相猛衫袖。
+#603 chatter.9d667a7346 | market_lines.json:.ev.2.brawl[1].pat | sp= fl=[]
+  ZH: 是甜品，吃多了就是酒。兩位今晚到此為止。
+  YUE: 係糖水，食得多就係酒。兩位今晚到此為止。
+#604 chatter.969ac4d70e | market_lines.json:.ev.2.brawl[2].ev | sp= fl=[]
+  ZH: 兩個客人拿義莊二手板盾互相拍，比誰的板子舊。
+  YUE: 兩個客攞住義莊二手板盾你拍我、我拍你，鬥邊個塊板舊啲。
+#605 chatter.25ecb72b2c | market_lines.json:.ev.2.brawl[2].pat | sp= fl=[]
+  ZH: 板盾越拍越舊，舊了也不加價。放回去，沒有人贏。
+  YUE: 板盾越拍越舊，舊咗都唔加價。放返低，冇人贏。
+#606 chatter.bbfc3f20f1 | market_lines.json:.ev.2.brawl[3].ev | sp= fl=[]
+  ZH: 一隻殭屍踩住了另一隻的辮子，兩隻都不會彎腰，僵在原地互瞪。
+  YUE: 有隻殭屍踩住另一隻條辮，兩隻都唔識彎腰，僵喺度你眼望我眼。
+#607 chatter.b0f39784b0 | market_lines.json:.ev.2.brawl[3].pat | sp= fl=[]
+  ZH: 我來。（把辮子抽出來）好了，兩位可以繼續不說話。
+  YUE: 等我嚟。（抽返條辮出嚟）得喇，兩位可以繼續唔出聲。
+#608 chatter.a67169c10a | market_lines.json:.ev.2.brawl[4].ev | sp= fl=[]
+  ZH: 幾個客人拿墨斗線玩跳繩，把整條兵器街的路攔住了。
+  YUE: 幾個客攞條墨斗線玩跳繩，攔住晒成條兵器街。
+#609 chatter.a41468a6ca | market_lines.json:.ev.2.brawl[4].pat | sp= fl=[]
+  ZH: 這線落了地就誰都跨不過去，你們想清楚再甩。收起來。
+  YUE: 條線落咗地就邊個都跨唔過，你哋諗清楚先好揈。收埋佢。
+#610 chatter.de28eee7f9 | market_lines.json:.ev.2.cut_queue[0].ev | sp= fl=[]
+  ZH: 道長把屍隊的號碼牌貼在最前面那位客人背上，說隊伍從這裡算起。
+  YUE: 道長將屍隊個號碼牌貼喺最前嗰位客背脊，話條隊由呢度計起。
+#611 chatter.fea44efd93 | market_lines.json:.ev.2.cut_queue[0].pat | sp= fl=[]
+  ZH: 牌子貼哪裡都不算數，腳站哪裡才算。請帶隊到後面。
+  YUE: 個牌貼喺邊都唔計，對腳企喺邊先計。唔該帶隊去後面。
+#612 chatter.5d694ef958 | market_lines.json:.ev.2.cut_queue[1].ev | sp= fl=[]
+  ZH: 殭屍被人從後面一推，筆直地倒在隊首，倒下後就佔著位置。
+  YUE: 殭屍畀人喺後面一推，直挺挺瞓低喺龍頭，瞓低咗就霸住個位。
+#613 chatter.fa310a6b11 | market_lines.json:.ev.2.cut_queue[1].pat | sp= fl=[]
+  ZH: 誰推的誰扶。扶起來，兩位一起去隊尾。
+  YUE: 邊個推邊個扶。扶返起身，兩位一齊去龍尾。
+#614 chatter.a40132292c | market_lines.json:.ev.2.cut_queue[2].ev | sp= fl=[]
+  ZH: 醉鬼說自己是屍隊第十四號，混在隊裡跟著跳，還跳得比誰都高。
+  YUE: 有隻醉鬼話自己係屍隊第十四號，混喺隊入面跟住跳，仲跳得高過人。
+#615 chatter.2d7e0f1822 | market_lines.json:.ev.2.cut_queue[2].pat | sp= fl=[]
+  ZH: 屍隊不喝酒，也不會跳到打嗝。你出來，重排。
+  YUE: 屍隊唔飲酒，亦唔會跳到打思噎。你出嚟，排過。
+#616 chatter.605bc909fb | market_lines.json:.ev.2.cut_queue[3].ev | sp= fl=[]
+  ZH: 殭屍每跳一步就往前擠半個位，半個時辰後已經到了櫃檯。
+  YUE: 殭屍每跳一步就逼前半個位，半個時辰之後已經去到櫃檯。
+#617 chatter.82e490b126 | market_lines.json:.ev.2.cut_queue[3].pat | sp= fl=[]
+  ZH: 一次半個位，我數著，二十次。請一次跳回去。
+  YUE: 一次半個位，我數住，廿次。唔該一次過跳返去。
+#618 chatter.ee89a64ad6 | market_lines.json:.ev.2.cut_queue[4].ev | sp= fl=[]
+  ZH: 一位客人戴著銅鈴耳環搖了搖，前面排隊的殭屍全讓到兩邊。
+  YUE: 有位客戴住對銅鈴耳環搖一搖，前面排緊嗰班殭屍全部讓晒去兩邊。
+#619 chatter.05c65b1e07 | market_lines.json:.ev.2.cut_queue[4].pat | sp= fl=[]
+  ZH: 鈴是你搖的，路不是你的。請各位殭屍先生回原位，你去隊尾。
+  YUE: 個鈴係你搖，條路唔係你㗎。唔該各位殭屍先生返原位，你去龍尾。
+#620 chatter.7a66972b90 | market_lines.json:.ev.2.steal_cash[0].ev | sp= fl=[]
+  ZH: 殭屍伸直的手臂掃過櫃檯，一排銅板全掛在他的長指甲上。
+  YUE: 殭屍伸直對手掃過櫃檯，成排銀仔掛晒喺佢啲長指甲度。
+#621 chatter.7716707c68 | market_lines.json:.ev.2.steal_cash[0].pat | sp= fl=[]
+  ZH: 先生別動……反正你也不太動。我一枚一枚摘下來。
+  YUE: 先生咪郁……反正你都唔多郁。我逐個逐個摘返落嚟。
+#622 chatter.8708077a11 | market_lines.json:.ev.2.steal_cash[1].ev | sp= fl=[]
+  ZH: 殭屍每跳一下，袖子裡就掉出一枚別人的冥幣。
+  YUE: 殭屍每跳一下，衫袖就跌一個人哋嘅冥幣出嚟。
+#623 chatter.8c589a8282 | market_lines.json:.ev.2.steal_cash[1].pat | sp= fl=[]
+  ZH: 跳一下掉一枚，那請原地多跳幾下，掉完為止。
+  YUE: 跳一下跌一個，咁唔該原地跳多幾下，跌晒為止。
+#624 chatter.e8aba35293 | market_lines.json:.ev.2.steal_cash[2].ev | sp= fl=[]
+  ZH: 道長說錢箱「陰氣太重」，要帶回去曬三晚月光。
+  YUE: 道長話個錢箱「陰氣太重」，要攞返去曬三晚月光。
+#625 chatter.4243ca0fee | market_lines.json:.ev.2.steal_cash[2].pat | sp= fl=[]
+  ZH: 錢箱的陰氣我們自己管。道長的手，請先離開箱子。
+  YUE: 錢箱啲陰氣我哋自己搞掂。道長隻手，唔該離開個箱先。
+#626 chatter.3cb8cf0dd8 | market_lines.json:.ev.2.steal_cash[3].ev | sp= fl=[]
+  ZH: 掉隊的殭屍用額頭頂著收銀碗往前跳，碗裡叮噹響。
+  YUE: 有隻甩隊殭屍用額頭頂住個收銀碗向前跳，碗入面叮噹響。
+#627 chatter.0929f3916f | market_lines.json:.ev.2.steal_cash[3].pat | sp= fl=[]
+  ZH: 頂碗是雜技，要收也是我們收賞錢。碗放下。
+  YUE: 頂碗係雜技，要收都係我哋收打賞。隻碗放低。
+#628 chatter.43e4a41a76 | market_lines.json:.ev.2.steal_cash[4].ev | sp= fl=[]
+  ZH: 喝醉的客人把櫃檯的冥幣貼滿自己額頭，說這樣殭屍不敢咬。
+  YUE: 有個飲醉嘅客將櫃檯啲冥幣貼到成個額頭都係，話咁樣殭屍唔敢咬。
+#629 chatter.a34508eebe | market_lines.json:.ev.2.steal_cash[4].pat | sp= fl=[]
+  ZH: 那是櫃檯的錢，貼了也擋不住誰。撕下來，一張都別少。
+  YUE: 嗰啲係櫃檯啲錢，貼咗都擋唔到邊個。撕返落嚟，一張都唔好少。
+#630 chatter.0be141b155 | market_lines.json:.ev.2.steal_goods[0].ev | sp= fl=[]
+  ZH: 屍隊跳過攤位，地面一震，整排貨滾到他們腳邊，跟著走了。
+  YUE: 屍隊跳過個檔口，地下一震，成排貨碌晒去佢哋腳邊，跟住走咗。
+#631 chatter.f81a7ba07e | market_lines.json:.ev.2.steal_goods[0].pat | sp= fl=[]
+  ZH: 跳的可以走，震下來的貨不能跟。我一件件撿，道長麻煩搖慢一點。
+  YUE: 跳嘅可以走，震落嚟啲貨唔跟得。我逐件執返，道長唔該搖慢啲。
+#632 chatter.1b3e53fb24 | market_lines.json:.ev.2.steal_goods[1].ev | sp= fl=[]
+  ZH: 殭屍平舉的雙手上，被人掛了三個古道趕路包。
+  YUE: 殭屍平舉對手，畀人掛咗三個古道趕路包上去。
+#633 chatter.e2241f7634 | market_lines.json:.ev.2.steal_goods[1].pat | sp= fl=[]
+  ZH: 他是屍隊，不是衣架。誰掛的誰來付，三個都算。
+  YUE: 佢係屍隊，唔係衣架。邊個掛邊個畀錢，三個都計。
+#634 chatter.e2b85d236a | market_lines.json:.ev.2.steal_goods[2].ev | sp= fl=[]
+  ZH: 醉鬼抱著整罈糯米酒釀，說要帶回去「鎮宅」。
+  YUE: 有隻醉鬼攬住成埕糯米酒釀，話要攞返去「鎮宅」。
+#635 chatter.0028f92dfd | market_lines.json:.ev.2.steal_goods[2].pat | sp= fl=[]
+  ZH: 鎮宅用糯米，你抱的是酒。罈子放下，人去茶寮醒一醒。
+  YUE: 鎮宅用糯米，你攬住嗰埕係酒。個埕放低，人去茶寮醒下酒。
+#636 chatter.2ca0a19211 | market_lines.json:.ev.2.steal_goods[3].ev | sp= fl=[]
+  ZH: 殭屍跳進衣街，出來時兩隻腳各套了一隻單腳草鞋。
+  YUE: 殭屍跳入衣街，出返嚟兩隻腳各自笠住一隻單腳草鞋。
+#637 chatter.207b1e9249 | market_lines.json:.ev.2.steal_goods[3].pat | sp= fl=[]
+  ZH: 單腳草鞋每位限穿一隻。另一隻脫下，或者付兩份。
+  YUE: 單腳草鞋每位限着一隻。另一隻除返，或者畀兩份錢。
+#638 chatter.84eced5ccc | market_lines.json:.ev.2.steal_goods[4].ev | sp= fl=[]
+  ZH: 有客人撕走驛站尋人啟事，說上面那個就是他本人。
+  YUE: 有個客撕走張驛站尋人啟事，話上面嗰個就係佢本人。
+#639 chatter.d721968937 | market_lines.json:.ev.2.steal_goods[4].pat | sp= fl=[]
+  ZH: 上面寫身高七尺，你只有五尺。啟事貼回去，人去登記。
+  YUE: 上面寫身高七尺，你得五尺。張啟事貼返好，人就去登記。
+#640 chatter.8c616b3934 | market_lines.json:.ev.3.brawl[0].ev | sp= fl=[]
+  ZH: 兩位長髮客人為了最後一對紅鞋鞋扣，各扯一隻不放手。
+  YUE: 兩位長髮客為咗最後一對紅鞋鞋扣，一人猛住一隻唔肯放。
+#641 chatter.461a20906a | market_lines.json:.ev.3.brawl[0].pat | sp= fl=[]
+  ZH: 一位一隻，各付半價。下次進貨，兩位再來湊成對。
+  YUE: 一位一隻，各畀半價。下次返貨，兩位再嚟夾返一對。
+#642 chatter.c83a54d5fc | market_lines.json:.ev.3.brawl[1].ev | sp= fl=[]
+  ZH: 幾隻苦力鬼比誰扛得多，把客人連人帶凳一起扛了起來。
+  YUE: 幾隻咕喱鬼鬥托得多，連人帶凳托埋個客上膊。
+#643 chatter.f9bb487764 | market_lines.json:.ev.3.brawl[1].pat | sp= fl=[]
+  ZH: 客人不是貨。輕輕放下，向他道歉，再請他一杯長臂凍青檸茶。
+  YUE: 個客唔係貨。輕輕放低，同佢講對唔住，再請佢飲杯長臂凍青檸茶。
+#644 chatter.6d446e0bf2 | market_lines.json:.ev.3.brawl[2].ev | sp= fl=[]
+  ZH: 水鬼和苦力鬼吵碼頭那個箱子是誰先碰到的，潑了整條街的水。
+  YUE: 水鬼同咕喱鬼嗌交，拗碼頭個箱邊個掂先，潑到成條街都係水。
+#645 chatter.38e0ed75c5 | market_lines.json:.ev.3.brawl[2].pat | sp= fl=[]
+  ZH: 箱子歸貨主，不歸你們。地是兩位弄濕的，一人一支拖把。
+  YUE: 個箱歸貨主，唔歸你哋。地下係兩位整濕，一人一支地拖。
+#646 chatter.1083ac9c0e | market_lines.json:.ev.3.brawl[3].ev | sp= fl=[]
+  ZH: 幾個客人搶著拿 Duckson 紙紮吹風機互吹，把攤位的布棚吹飛了。
+  YUE: 幾個客爭住攞 Duckson 紙紮風筒互相吹，吹飛埋個檔口帳篷。
+#647 chatter.1764fcc0c5 | market_lines.json:.ev.3.brawl[3].pat | sp= fl=[]
+  ZH: 吹頭髮可以，吹棚不行。誰吹飛的，誰爬上去掛回來。
+  YUE: 吹頭得，吹篷唔得。邊個吹飛，邊個爬上去掛返好。
+#648 chatter.b7823aac87 | market_lines.json:.ev.3.brawl[4].ev | sp= fl=[]
+  ZH: 兩個客人穿同一款可峇雅紙衫，都說對方學自己，越吵越靠近香蕉樹。
+  YUE: 兩個客着同一款可峇雅紙衫，都話對方抄自己，越嗌越行近棵香蕉樹。
+#649 chatter.ef5a4d6cb2 | market_lines.json:.ev.3.brawl[4].pat | sp= fl=[]
+  ZH: 兩位再往前一步，就輪到樹上那位來評誰穿得好看。
+  YUE: 兩位再行前一步，就輪到樹上面嗰位評邊個着得靚。
+#650 chatter.8dda668f18 | market_lines.json:.ev.3.cut_queue[0].ev | sp= fl=[]
+  ZH: Tikbalang 長腿一抬，從整條隊伍頭上跨了過去。
+  YUE: Tikbalang 對長腳一提，喺成條龍頭頂跨咗過去。
+#651 chatter.20cfa26b4f | market_lines.json:.ev.3.cut_queue[0].pat | sp= fl=[]
+  ZH: 馬面大人說你不是他親戚，不能走內部通道。原路跨回去。
+  YUE: 馬面大人話你唔係佢親戚，行唔得內部通道。原路跨返去。
+#652 chatter.5f145c5d05 | market_lines.json:.ev.3.cut_queue[1].ev | sp= fl=[]
+  ZH: 水鬼從隊首旁邊的水缸冒出頭來：「我走水路排的。」
+  YUE: 水鬼喺龍頭側邊個水缸標個頭出嚟：「我行水路排㗎。」
+#653 chatter.cdd1cfce5a | market_lines.json:.ev.3.cut_queue[1].pat | sp= fl=[]
+  ZH: 水路不通櫃檯。請上岸，滴乾，排陸路。
+  YUE: 水路唔通櫃檯。唔該上岸，滴乾水，排陸路。
+#654 chatter.c81f486853 | market_lines.json:.ev.3.cut_queue[2].ev | sp= fl=[]
+  ZH: 苦力鬼扛著一個空箱子喊「借過借過，送貨的」，一路走到櫃檯前。
+  YUE: 咕喱鬼托住個空箱嗌「借借，送貨呀」，一路行到櫃檯前面。
+#655 chatter.80495088b2 | market_lines.json:.ev.3.cut_queue[2].pat | sp= fl=[]
+  ZH: 箱子是空的。送貨的那位，請把自己送回隊尾。
+  YUE: 個箱係空嘅。送貨嗰位，唔該送返自己去龍尾。
+#656 chatter.3be025db09 | market_lines.json:.ev.3.cut_queue[3].ev | sp= fl=[]
+  ZH: 有客人戴上白花髮夾裝成樹上那位，前面的鬼全嚇得讓開。
+  YUE: 有個客戴住白花髮夾扮樹上面嗰位，前面啲鬼嚇到全部讓開。
+#657 chatter.f940898d69 | market_lines.json:.ev.3.cut_queue[3].pat | sp= fl=[]
+  ZH: 她本人排隊都比你規矩。髮夾付錢，人去後面。
+  YUE: 佢本人排隊都規矩過你。髮夾畀錢，人就去後面。
+#658 chatter.42b11adea6 | market_lines.json:.ev.3.cut_queue[4].ev | sp= fl=[]
+  ZH: 一隻紅鞋自己走到隊首站好，鞋的主人在後面喊「那就是我」。
+  YUE: 有隻紅鞋自己行到龍頭企好，鞋主喺後面嗌「嗰個係我呀」。
+#659 chatter.944bc87f72 | market_lines.json:.ev.3.cut_queue[4].pat | sp= fl=[]
+  ZH: 鞋到了，人沒到，不算。請把鞋領回去，一起排。
+  YUE: 隻鞋到咗，人未到，唔計。唔該攞返隻鞋，一齊排。
+#660 chatter.6134c92d28 | market_lines.json:.ev.3.steal_cash[0].ev | sp= fl=[]
+  ZH: 水鬼的濕手從櫃檯下的水窪伸出來，把錢箱往水裡拖。
+  YUE: 水鬼隻濕手喺櫃檯底個水氹伸出嚟，拖個錢箱落水。
+#661 chatter.c84602736f | market_lines.json:.ev.3.steal_cash[0].pat | sp= fl=[]
+  ZH: 錢泡了水也是錢，我認得。箱子推上來，手擦乾再買東西。
+  YUE: 啲錢浸咗水都係錢，我認得。個箱推返上嚟，抹乾隻手先好買嘢。
+#662 chatter.0ba66dbcbb | market_lines.json:.ev.3.steal_cash[1].ev | sp= fl=[]
+  ZH: 碼頭苦力鬼把錢箱扛上肩，說這是「要上船的貨」。
+  YUE: 碼頭咕喱鬼托個錢箱上膊，話係「要落船嘅貨」。
+#663 chatter.f8faf9efc5 | market_lines.json:.ev.3.steal_cash[1].pat | sp= fl=[]
+  ZH: 這箱不上船，船也沒訂。原地卸貨。
+  YUE: 呢箱唔落船，隻船都冇訂。原地落貨。
+#664 chatter.b0fbb77af7 | market_lines.json:.ev.3.steal_cash[2].ev | sp= fl=[]
+  ZH: 一朵白花輕輕落在收銀碗上；花拿開，碗空了。
+  YUE: 有朵白花輕輕跌落個收銀碗度；拎開朵花，個碗空咗。
+#665 chatter.45ddd00c28 | market_lines.json:.ev.3.steal_cash[2].pat | sp= fl=[]
+  ZH: （對著樹上）花我們收下，錢請放回來。花不能找零。
+  YUE: （對住樹上面）朵花我哋收，啲錢唔該放返落嚟。花找唔到錢㗎。
+#666 chatter.e8fd77ff0a | market_lines.json:.ev.3.steal_cash[3].ev | sp= fl=[]
+  ZH: 有客人拿香蕉葉摺的「蕉葉鈔票」付帳，還要求找零。
+  YUE: 有個客攞蕉葉摺成嘅「蕉葉銀紙」找數，仲要找錢。
+#667 chatter.343a2efbae | market_lines.json:.ev.3.steal_cash[3].pat | sp= fl=[]
+  ZH: 蕉葉可以包飯，不能買飯。這張我幫你包個飯，錢另外付。
+  YUE: 蕉葉包得飯，買唔到飯。呢張我幫你包嚿飯，錢就另計。
+#668 chatter.a4b2d4b67e | market_lines.json:.ev.3.steal_cash[4].ev | sp= fl=[]
+  ZH: 苦力鬼說碼頭規矩「見者有份」，從每位客人手上各抽走一張。
+  YUE: 咕喱鬼話碼頭規矩「見者有份」，喺每位客手上面各抽走一張。
+#669 chatter.a410a79e91 | market_lines.json:.ev.3.steal_cash[4].pat | sp= fl=[]
+  ZH: 碼頭的規矩留在碼頭。見者有份，那我也有——全部交給我，我發回去。
+  YUE: 碼頭規矩留返喺碼頭。見者有份，咁我都有份——全部交畀我，我派返出去。
+#670 chatter.21d8d051d8 | market_lines.json:.ev.3.steal_goods[0].ev | sp= fl=[]
+  ZH: 水鬼把一箱碟頂鹹魚拖下水，說魚本來就該在水裡。
+  YUE: 水鬼拖咗成箱碟頂鹹魚落水，話魚本來就應該喺水度。
+#671 chatter.ad7211109e | market_lines.json:.ev.3.steal_goods[0].pat | sp= fl=[]
+  ZH: 曬乾的魚回不去了，你別為難牠。整箱推上來。
+  YUE: 曬乾咗嘅魚返唔到轉頭，你咪難為佢。成箱推返上嚟。
+#672 chatter.f309625926 | market_lines.json:.ev.3.steal_goods[1].ev | sp= fl=[]
+  ZH: 有客人把水底吹救生圈套在身上，一路滾向碼頭。
+  YUE: 有個客笠住個水底吹救生圈，一路碌去碼頭。
+#673 chatter.ec42e7dc5d | market_lines.json:.ev.3.steal_goods[1].pat | sp= fl=[]
+  ZH: 試用到水邊為止。再滾就下水了，下了水就算買。
+  YUE: 試用去到水邊為止。再碌就落水，落咗水就當買。
+#674 chatter.7fa50afeee | market_lines.json:.ev.3.steal_goods[2].ev | sp= fl=[]
+  ZH: 樹上垂下一根線，線頭的小鉤勾住一對紅鞋鞋扣，慢慢往上收。
+  YUE: 樹上面吊咗條線落嚟，線頭個鈎仔鈎住對紅鞋鞋扣，慢慢收返上去。
+#675 chatter.d39bcd9c84 | market_lines.json:.ev.3.steal_goods[2].pat | sp= fl=[]
+  ZH: 釣魚請到碼頭。在這裡釣上去的，每一件都有價錢。
+  YUE: 釣魚唔該去碼頭。喺呢度釣上去嘅，件件都有價。
+#676 chatter.1de16494d2 | market_lines.json:.ev.3.steal_goods[3].ev | sp= fl=[]
+  ZH: 苦力鬼把炸香蕉一串串掛在扁擔上，說是「幫忙送貨」。
+  YUE: 咕喱鬼將啲炸香蕉一串串掛喺擔挑度，話「幫手送貨」。
+#677 chatter.d1e9fbc943 | market_lines.json:.ev.3.steal_goods[3].pat | sp= fl=[]
+  ZH: 送貨有單。你沒有單，只有嘴邊的油。卸下來。
+  YUE: 送貨有單。你冇單，淨係得嘴邊啲油。落返貨。
+#678 chatter.7c942ceb65 | market_lines.json:.ev.3.steal_goods[4].ev | sp= fl=[]
+  ZH: 一位長髮客人試戴白花髮夾，頭髮一甩，十個髮夾全藏進了髮裡。
+  YUE: 有位長髮客試戴白花髮夾，啲頭髮一揈，十個髮夾收晒入頭髮度。
+#679 chatter.098fc6c224 | market_lines.json:.ev.3.steal_goods[4].pat | sp= fl=[]
+  ZH: 小姐的頭髮很美，裡面有十個價錢牌在閃。請梳一梳。
+  YUE: 小姐啲頭髮好靚，入面有十個價錢牌閃緊。唔該梳一梳。
+#680 chatter.816e2ce48d | market_lines.json:.ev.4.brawl[0].ev | sp= fl=[]
+  ZH: 兩顆飛頭在半空互咬對方的頸圈，咬到兩個都鬆了。
+  YUE: 兩個飛頭喺半空互咬對方個頸圈，咬到兩個都鬆晒。
+#681 chatter.f29053151a | market_lines.json:.ev.4.brawl[0].pat | sp= fl=[]
+  ZH: 頸圈鬆了回不了家。兩位先停，我幫你們各自扣好。
+  YUE: 頸圈鬆咗返唔到屋企。兩位停手先，我幫你哋逐個扣返好。
+#682 chatter.b83c9d946c | market_lines.json:.ev.4.brawl[1].ev | sp= fl=[]
+  ZH: 兩隻 Pocong 互相指責對方跳的時候踩到自己，可是誰都沒有手可以指。
+  YUE: 兩隻 Pocong 互相話對方跳嗰陣踩親自己，不過邊個都冇手可以指。
+#683 chatter.51432d5853 | market_lines.json:.ev.4.brawl[1].pat | sp= fl=[]
+  ZH: 兩位都用下巴指，我看懂了。互相點個頭，算是道歉。
+  YUE: 兩位都用下巴指，我睇得明。互相㩒下頭，當講咗對唔住。
+#684 chatter.c73ff91b3a | market_lines.json:.ev.4.brawl[2].ev | sp= fl=[]
+  ZH: 外賣員和客人吵，到底是「丟過來你沒接住」還是「你丟歪了」。
+  YUE: 外賣仔同個客嗌交，拗「掟咗過嚟你接唔到」定係「你掟歪咗」。
+#685 chatter.21c9195d30 | market_lines.json:.ev.4.brawl[2].pat | sp= fl=[]
+  ZH: 丟的賠一半，沒接住的賠一半。下次我站中間接。
+  YUE: 掟嗰個賠一半，接唔到嗰個賠一半。下次我企中間接。
+#686 chatter.bb15bba121 | market_lines.json:.ev.4.brawl[3].ev | sp= fl=[]
+  ZH: 幾顆飛頭把引擎蓋爆米花含在嘴裡互噴，噴得滿街都是。
+  YUE: 幾個飛頭含住啲引擎蓋爆谷互噴，噴到成條街都係。
+#687 chatter.9132a3dc5d | market_lines.json:.ev.4.brawl[3].pat | sp= fl=[]
+  ZH: 爆米花是吃的，不是子彈。地上的每一顆，請用嘴撿回去。
+  YUE: 爆谷係食嘅，唔係子彈。地下每一粒，唔該用把口執返。
+#688 chatter.548988aae5 | market_lines.json:.ev.4.brawl[4].ev | sp= fl=[]
+  ZH: 兩位客人搶 Neckflip 年卡的遙控器，一個要看頭的戲，一個要看身體的戲。
+  YUE: 兩位客爭 Neckflip 年卡個遙控，一個要睇個頭嗰套，一個要睇個身嗰套。
+#689 chatter.676d6ab9f8 | market_lines.json:.ev.4.brawl[4].pat | sp= fl=[]
+  ZH: 頭看上半集，身體看下半集。再搶，兩位一起看廣告。
+  YUE: 個頭睇上半集，個身睇下半集。再爭，兩位一齊睇廣告。
+#690 chatter.dcbf1af127 | market_lines.json:.ev.4.cut_queue[0].ev | sp= fl=[]
+  ZH: Pocong 一跳就越過十位客人，落地時穩穩站在櫃檯前。
+  YUE: Pocong 一跳就跨過十位客，落地嗰陣企到正櫃檯前面。
+#691 chatter.e48a85bc2a | market_lines.json:.ev.4.cut_queue[0].pat | sp= fl=[]
+  ZH: 跳得漂亮，落點錯了。請用同樣的姿勢跳回去。
+  YUE: 跳得靚，落錯位。唔該用同一個姿勢跳返去。
+#692 chatter.9ae0834f30 | market_lines.json:.ev.4.cut_queue[1].ev | sp= fl=[]
+  ZH: 一位客人說他幫全家排隊，話剛說完，後面飛來九顆頭。
+  YUE: 有位客話幫成家人排隊，啱啱講完，後面飛咗九個頭埋嚟。
+#693 chatter.b62a11a300 | market_lines.json:.ev.4.cut_queue[1].pat | sp= fl=[]
+  ZH: 幫家人排可以，一顆頭一個位。九位請從隊尾排起。
+  YUE: 幫屋企人排得，一個頭一個位。九位唔該由龍尾排起。
+#694 chatter.5c3c037270 | market_lines.json:.ev.4.cut_queue[2].ev | sp= fl=[]
+  ZH: 外賣員衝進隊伍中間，大喊「趕時間，這單要超時了」。
+  YUE: 外賣仔衝入條龍中間，大嗌「趕時間呀，張單就過鐘喇」。
+#695 chatter.bd7609a821 | market_lines.json:.ev.4.cut_queue[2].pat | sp= fl=[]
+  ZH: 超時賠錢的是你，不是後面三十位。車停外面，人排裡面。
+  YUE: 過鐘賠錢嗰個係你，唔係後面三十位。架車泊出面，人喺入面排。
+#696 chatter.d423db1530 | market_lines.json:.ev.4.cut_queue[3].ev | sp= fl=[]
+  ZH: Pocong 橫著倒下，從隊尾一路滾到隊首。
+  YUE: Pocong 打橫瞓低，由龍尾一路碌到龍頭。
+#697 chatter.500cb1d2cf | market_lines.json:.ev.4.cut_queue[3].pat[0] | sp= fl=[]
+  ZH: 用滾的也算插隊。扶你起來可以，不過起來的地方是隊尾。
+  YUE: 碌都計打尖。扶你起身得，不過起身嗰度係龍尾。
+#698 chatter.0512d7b2f3 | market_lines.json:.ev.4.cut_queue[3].pat[1] | sp= fl=[]
+  ZH: 滾也算插隊。扶你起來可以，起來的地方是隊尾。
+  YUE: 
+#699 chatter.13f64a6e60 | market_lines.json:.ev.4.cut_queue[4].ev | sp= fl=[]
+  ZH: 飛頭鑽進前面客人的紗籠裡，只露出一雙眼睛，裝成他的肚子。
+  YUE: 飛頭捐入前面位客條紗籠度，淨係露對眼出嚟，扮佢個肚。
+#700 chatter.fce6bf676f | market_lines.json:.ev.4.cut_queue[4].pat | sp= fl=[]
+  ZH: 這位客人的肚子會眨眼。出來，後面排。
+  YUE: 呢位客個肚識眨眼。出嚟，後面排。
+#701 chatter.47c3990a83 | market_lines.json:.ev.4.steal_cash[0].ev | sp= fl=[]
+  ZH: 飛頭嘴裡銜著一根細繩，繩頭的磁石把銅板一串串吸起來。
+  YUE: 飛頭擔住條幼繩，繩頭嚿磁石將啲銀仔一串串吸起。
+#702 chatter.1f406ddc19 | market_lines.json:.ev.4.steal_cash[0].pat | sp= fl=[]
+  ZH: 釣錢要牌照，你沒有手，簽不了名。鬆口，銅板掉回碗裡。
+  YUE: 釣錢要牌照，你冇手，簽唔到名。鬆口，銀仔跌返落碗。
+#703 chatter.76d69b6c1f | market_lines.json:.ev.4.steal_cash[1].ev | sp= fl=[]
+  ZH: Pocong 說手綁著沒法掏錢，請櫃檯自己伸手進布裡拿——裡面是空的。
+  YUE: Pocong 話對手紮住攞唔到錢，叫個收銀自己伸手入塊布度攞——入面係空嘅。
+#704 chatter.0d014a7803 | market_lines.json:.ev.4.steal_cash[1].pat | sp= fl=[]
+  ZH: 空的布付不了帳。你先去找到錢，或者先找回你的手。
+  YUE: 空布找唔到數。你搵到錢先，或者搵返對手先。
+#705 chatter.1f690ab627 | market_lines.json:.ev.4.steal_cash[2].ev | sp= fl=[]
+  ZH: 一顆飛頭伏在收銀箱上不動，說是在「孵錢」。
+  YUE: 有個飛頭伏喺收銀箱上面唔郁，話「孵緊錢」。
+#706 chatter.92e8a5210f | market_lines.json:.ev.4.steal_cash[2].pat | sp= fl=[]
+  ZH: 錢孵不出小錢。請起飛，下面那些不是你生的。
+  YUE: 錢孵唔出錢仔。唔該起飛，下面嗰啲唔係你生嘅。
+#707 chatter.3f3522e4db | market_lines.json:.ev.4.steal_cash[3].ev | sp= fl=[]
+  ZH: 外賣員衝過收銀台不停車，順手把整碗錢當成外賣收走。
+  YUE: 外賣仔衝過收銀台都唔停車，順手當成碗錢係外賣咁收走。
+#708 chatter.e277fb231e | market_lines.json:.ev.4.steal_cash[3].pat | sp= fl=[]
+  ZH: 你的外賣從不停車，我的哨子從不停響。碗丟回來！
+  YUE: 你啲外賣從來唔停車，我個銀雞從來唔停響。掟返隻碗嚟！
+#709 chatter.47760a39f3 | market_lines.json:.ev.4.steal_cash[4].ev | sp= fl=[]
+  ZH: 有客人把停擺錶放在櫃檯上，說時間停了，所以「還沒到付錢的時候」。
+  YUE: 有個客擺隻停擺錶喺櫃檯，話時間停咗，所以「未到畀錢嘅時候」。
+#710 chatter.322be21a71 | market_lines.json:.ev.4.steal_cash[4].pat | sp= fl=[]
+  ZH: 錶停了，帳沒停。現在就是付錢的時候。
+  YUE: 隻錶停咗，條數冇停。而家就係畀錢嘅時候。
+#711 chatter.ed8e9e4ee1 | market_lines.json:.ev.4.steal_goods[0].ev | sp= fl=[]
+  ZH: Pocong 倒在貨架上滾了一圈，起來時全身黏滿墳頭定位香囊。
+  YUE: Pocong 瞓低喺貨架度碌咗一圈，起返身成身黐滿墳頭定位香囊。
+#712 chatter.587c6fa745 | market_lines.json:.ev.4.steal_goods[0].pat | sp= fl=[]
+  ZH: 香囊會帶路。你身上有二十個，今晚會被帶去二十個墳。摘下來。
+  YUE: 香囊識帶路。你身上有廿個，今晚會畀佢帶去廿個墳。摘返落嚟。
+#713 chatter.bae63fde14 | market_lines.json:.ev.4.steal_goods[1].ev | sp= fl=[]
+  ZH: 兩顆飛頭合力咬住荊棘欄柵想拖走，結果頭髮全被勾住。
+  YUE: 兩個飛頭夾手咬住排荊棘欄柵想拖走，結果啲頭髮畀佢鈎晒。
+#714 chatter.37db5adeb4 | market_lines.json:.ev.4.steal_goods[1].pat | sp= fl=[]
+  ZH: 偷防飛頭的東西，你們是第一對。別動，我一根一根解。
+  YUE: 偷防飛頭嘅嘢，你兩個係第一對。咪郁，我逐條逐條解。
+#715 chatter.d744d1fbec | market_lines.json:.ev.4.steal_goods[2].ev | sp= fl=[]
+  ZH: 外賣員把攤位上的收工醋當成訂單，整箱載走。
+  YUE: 外賣仔當咗檔口啲收工醋係柯打，成箱車走。
+#716 chatter.52a70ea7ae | market_lines.json:.ev.4.steal_goods[2].pat | sp= fl=[]
+  ZH: 沒人訂的不叫外賣，叫搬家。掉頭——你不會掉頭？那倒車。
+  YUE: 冇人落單嗰啲唔叫外賣，叫搬屋。掉頭——你唔識掉頭？咁褪車。
+#717 chatter.3f9def7003 | market_lines.json:.ev.4.steal_goods[3].ev | sp= fl=[]
+  ZH: 飛頭把飛頭頸圈一個個套在自己頸根上，套了七個才起飛。
+  YUE: 飛頭將啲飛頭頸圈逐個笠落自己條頸度，笠咗七個先起飛。
+#718 chatter.2be951d0b4 | market_lines.json:.ev.4.steal_goods[3].pat | sp= fl=[]
+  ZH: 你只有一個頭，用不了七個。留一個、付一個的錢，六個放回去。
+  YUE: 你得一個頭，用唔晒七個。留一個、畀一個錢，六個放返低。
+#719 chatter.bf8a0815c5 | market_lines.json:.ev.4.steal_goods[4].ev | sp= fl=[]
+  ZH: 有客人把玻璃碎罐抱在懷裡，說拿著它，飛頭不敢靠近，巡邏隊也不敢。
+  YUE: 有個客攬住個玻璃碎罐，話攞住佢，飛頭唔敢埋身，巡邏隊都唔敢。
+#720 chatter.b25d9a4912 | market_lines.json:.ev.4.steal_goods[4].pat | sp= fl=[]
+  ZH: 飛頭怕，我不怕，我戴了手套。罐子給我。
+  YUE: 飛頭驚，我唔驚，我戴咗手襪。個罐畀我。
+#721 chatter.656231e7fe | market_lines.json:.ev.5.brawl[0].ev | sp= fl=[]
+  ZH: 便當打翻在地，兩個部門的鬼互相指著說：「是他們部門的流程問題。」
+  YUE: 個便當倒瀉喺地，兩個部門啲鬼你指我、我指你：「係佢哋部門流程有問題。」
+#722 chatter.cfd2eeccb7 | market_lines.json:.ev.5.brawl[0].pat | sp= fl=[]
+  ZH: 流程問題先放著，地上的飯是眼前問題。一邊一把掃把。
+  YUE: 流程問題擺低先，地下啲飯係眼前問題。一邊一把掃把。
+#723 chatter.3e8be4efe1 | market_lines.json:.ev.5.brawl[1].ev | sp= fl=[]
+  ZH: 兩位主管搶最後一份加班便當，都說自己加班加得比較晚。
+  YUE: 兩位主管爭最後一份加班便當，都話自己 OT 得夜啲。
+#724 chatter.2d26b6d065 | market_lines.json:.ev.5.brawl[1].pat | sp= fl=[]
+  ZH: 拿打卡紀錄來。……兩位都沒打卡？那便當歸有打卡的店員。
+  YUE: 攞打卡紀錄嚟。……兩位都冇打卡？咁個便當歸有打卡嘅店員。
+#725 chatter.ed35d2fc2d | market_lines.json:.ev.5.brawl[2].ev | sp= fl=[]
+  ZH: 幾位同事在攤位前比誰的工作證照片拍得醜，笑到撞翻貨架。
+  YUE: 幾位同事喺檔口前面鬥邊個工作證張相影得醜，笑到撞跌個貨架。
+#726 chatter.263601b60d | market_lines.json:.ev.5.brawl[2].pat | sp= fl=[]
+  ZH: 照片都很醜，不用比。貨架扶起來，摔壞的平分。
+  YUE: 張張相都好醜，唔使鬥。扶返起個貨架，跌爛嗰啲夾份賠。
+#727 chatter.6cf50e9b37 | market_lines.json:.ev.5.brawl[3].ev | sp= fl=[]
+  ZH: 一群員工鬼在市集中央練「團隊信任後仰」，倒下去沒有一個人接。
+  YUE: 成班員工鬼喺市集中間練「團隊信任後仰」，瞓落去冇一個人接。
+#728 chatter.407fd9ed67 | market_lines.json:.ev.5.brawl[3].pat | sp= fl=[]
+  ZH: 沒人接的那位，我扶你。其他人，每人買一份向他賠罪。
+  YUE: 冇人接嗰位，我扶你。其他人，每人買一份同佢賠罪。
+#729 chatter.ed66970a0e | market_lines.json:.ev.5.brawl[4].ev | sp= fl=[]
+  ZH: 兩隻員工鬼搶著先喊「收到」，一個喊完另一個又喊，停不下來。
+  YUE: 兩隻員工鬼爭住嗌「收到」先，一個嗌完另一個又嗌，停唔到。
+#730 chatter.32352d97c1 | market_lines.json:.ev.5.brawl[4].pat | sp= fl=[]
+  ZH: 兩位都收到了，我也收到了。現在，全部不准收到。
+  YUE: 兩位都收到，我都收到。而家，全部唔准收到。
+#731 chatter.da95f20efa | market_lines.json:.ev.5.cut_queue[0].ev | sp= fl=[]
+  ZH: 主管鬼舉著員工證從隊尾走到隊首，逢人就說「內部通道」。
+  YUE: 主管鬼舉住張員工證由龍尾行到龍頭，逢人就講「內部通道」。
+#732 chatter.2659275b54 | market_lines.json:.ev.5.cut_queue[0].pat | sp= fl=[]
+  ZH: 員工證我看了，職位很高，照片很舊。內部通道在隊尾。
+  YUE: 張證我睇過，職位好高，張相好舊。內部通道喺龍尾。
+#733 chatter.315960ed38 | market_lines.json:.ev.5.cut_queue[1].ev | sp= fl=[]
+  ZH: 秘書鬼替上司排隊，一個人佔了五個位，每個位放一份文件。
+  YUE: 秘書鬼幫上司排隊，一個人霸咗五個位，每個位擺一份文件。
+#734 chatter.ea3ad836ea | market_lines.json:.ev.5.cut_queue[1].pat | sp= fl=[]
+  ZH: 文件不吃便當。一份文件佔一個位不成立，請收成一疊。
+  YUE: 文件唔食便當。一份文件霸一個位唔成立，唔該疊埋一疊。
+#735 chatter.5a5d38d099 | market_lines.json:.ev.5.cut_queue[2].ev | sp= fl=[]
+  ZH: 一位員工鬼說自己在「跨部門對齊」，對著對著就齊到了最前面。
+  YUE: 有位員工鬼話自己「跨部門對齊緊」，對下對下就齊咗去最前。
+#736 chatter.0df6a414e2 | market_lines.json:.ev.5.cut_queue[2].pat | sp= fl=[]
+  ZH: 對齊請對隊尾那條線。這裡只講先來後到。
+  YUE: 對齊唔該對龍尾條線。呢度淨係講先到先得。
+#737 chatter.b0cdfe5c8a | market_lines.json:.ev.5.cut_queue[3].ev | sp= fl=[]
+  ZH: 兩位同事在隊伍中間站著開會，把隊伍斷成兩截，前半截趁機全往前擠。
+  YUE: 兩位同事喺條龍中間企住開會，斬開條龍做兩截，前半截趁機逼晒上前。
+#738 chatter.e6f0f92ab9 | market_lines.json:.ev.5.cut_queue[3].pat | sp= fl=[]
+  ZH: 散會。決議只有一條：全體退回原位。
+  YUE: 散會。決議得一條：全體返原位。
+#739 chatter.c39ff273f1 | market_lines.json:.ev.5.cut_queue[4].ev | sp= fl=[]
+  ZH: 員工鬼拿出一張「加急審批單」，審批人那一欄簽的是他自己。
+  YUE: 員工鬼攞張「加急審批單」出嚟，審批人嗰欄簽嘅係佢自己。
+#740 chatter.7fed2271fc | market_lines.json:.ev.5.cut_queue[4].pat | sp= fl=[]
+  ZH: 自己批自己，在總部也許行，在市集不行。去排。
+  YUE: 自己批自己，喺總部或者得，喺市集就唔得。去排。
+#741 chatter.325b7307b1 | market_lines.json:.ev.5.steal_cash[0].ev | sp= fl=[]
+  ZH: 財務部的鬼把錢箱裡的冥幣一疊疊移進自己的公文夾，說是「內部調撥」。
+  YUE: 財務部隻鬼將錢箱啲冥幣一疊疊搬入自己個公文夾，話係「內部調撥」。
+#742 chatter.2e2c47164c | market_lines.json:.ev.5.steal_cash[0].pat | sp= fl=[]
+  ZH: 調撥要兩個簽名，你只有一個，還是你自己的。調回來。
+  YUE: 調撥要兩個簽名，你得一個，仲要係你自己簽。調返嚟。
+#743 chatter.e8660f7cc7 | market_lines.json:.ev.5.steal_cash[1].ev | sp= fl=[]
+  ZH: 一位職員鬼拿員工證刷卡付帳，刷了十次——市集根本沒有刷卡機。
+  YUE: 有位職員鬼攞員工證嘟卡畀錢，嘟咗十次——市集根本冇嘟卡機。
+#744 chatter.f974156849 | market_lines.json:.ev.5.steal_cash[1].pat | sp= fl=[]
+  ZH: 你刷的是我們的砧板。員工證收好，付現。
+  YUE: 你嘟緊嘅係我哋塊砧板。員工證收好，畀現金。
+#745 chatter.c4da548a0b | market_lines.json:.ev.5.steal_cash[2].ev | sp= fl=[]
+  ZH: 主管鬼說這一餐「記在部門帳上」；問他哪個部門，他說「下一個部門」。
+  YUE: 主管鬼話呢餐「入部門數」；問佢邊個部門，佢話「下一個部門」。
+#746 chatter.3df985d8d5 | market_lines.json:.ev.5.steal_cash[2].pat | sp= fl=[]
+  ZH: 下一個部門還沒成立。這一餐記在你名下，現在結。
+  YUE: 下一個部門都未成立。呢餐入你名，而家找數。
+#747 chatter.81d3344e7b | market_lines.json:.ev.5.steal_cash[3].ev | sp= fl=[]
+  ZH: 有員工鬼把櫃檯的零錢收走，留下一張寫著「已閱」的便條。
+  YUE: 有隻員工鬼攞走櫃檯啲散紙，留低張寫住「已閱」嘅便條。
+#748 chatter.98ef917941 | market_lines.json:.ev.5.steal_cash[3].pat | sp= fl=[]
+  ZH: 已閱不等於已付。便條還你，零錢還我。
+  YUE: 已閱唔等於已畀。張便條還返畀你，啲散紙還返畀我。
+#749 chatter.f2885da00c | market_lines.json:.ev.5.steal_cash[4].ev | sp= fl=[]
+  ZH: 總部的實習鬼被前輩叫來「拿一下部門的錢」，站在錢箱前不知所措。
+  YUE: 總部隻實習鬼畀前輩叫嚟「攞一攞部門啲錢」，企喺錢箱前面唔知點算。
+#750 chatter.9827e96d01 | market_lines.json:.ev.5.steal_cash[4].pat | sp= fl=[]
+  ZH: 叫你來的人在哪？帶我去。你沒事，去吃個包壓壓驚。
+  YUE: 邊個叫你嚟？帶我去搵佢。你冇事，去食個包定下驚。
+#751 chatter.4fa345fdab | market_lines.json:.ev.5.steal_goods[0].ev | sp= fl=[]
+  ZH: 員工鬼抱走十份加班便當，說是「會議用餐」——會議只有他一個人。
+  YUE: 員工鬼攬走十份加班便當，話係「會議用膳」——個會得佢一個人開。
+#752 chatter.3f00122ce7 | market_lines.json:.ev.5.steal_goods[0].pat | sp= fl=[]
+  ZH: 一個人的會議吃一份。另外九份，請九位與會者親自來領。
+  YUE: 一個人開會食一份。另外九份，唔該九位與會者親自嚟攞。
+#753 chatter.37a93e0991 | market_lines.json:.ev.5.steal_goods[1].ev | sp= fl=[]
+  ZH: 有職員把值班室加班燈拆下來帶走，說辦公室那盞壞了三年沒人修。
+  YUE: 有個職員拆咗盞值班室加班燈攞走，話寫字樓嗰盞壞咗三年冇人整。
+#754 chatter.87e91267eb | market_lines.json:.ev.5.steal_goods[1].pat | sp= fl=[]
+  ZH: 報修單我幫你遞。燈裝回去，這盞是要賣的。
+  YUE: 張報修單我幫你遞。盞燈裝返好，呢盞係攞嚟賣嘅。
+#755 chatter.0437935e3b | market_lines.json:.ev.5.steal_goods[2].ev | sp= fl=[]
+  ZH: 主管鬼把另一條單褲管紙褲的褲管也撕走，說要「湊成一條」。
+  YUE: 主管鬼將另一條單褲管紙褲隻褲管都撕埋，話要「夾返一條」。
+#756 chatter.39177e1e66 | market_lines.json:.ev.5.steal_goods[2].pat | sp= fl=[]
+  ZH: 單褲管是款式，不是缺貨。撕下來的那條，按整條算。
+  YUE: 單褲管係款嚟，唔係缺貨。撕咗落嚟嗰條，當成條計。
+#757 chatter.5676337223 | market_lines.json:.ev.5.steal_goods[3].ev | sp= fl=[]
+  ZH: 員工鬼把試喝的孟婆湯 Lite 整鍋喝光，然後說不記得自己喝過。
+  YUE: 員工鬼飲晒成煲試飲嘅孟婆湯 Lite，跟住話唔記得自己飲過。
+#758 chatter.3b26e7c35f | market_lines.json:.ev.5.steal_goods[3].pat | sp= fl=[]
+  ZH: 這鍋是 Lite 版，忘不了這麼多。鍋底還有你的倒影，付錢。
+  YUE: 呢煲係 Lite 版，冇咁易唔記得。煲底仲有你個倒影，畀錢。
+#759 chatter.1c6fa5703c | market_lines.json:.ev.5.steal_goods[4].ev | sp= fl=[]
+  ZH: 兩位同事合力抬走頂樓棺材板躺椅，說「午休用，全層共享」。
+  YUE: 兩位同事夾手抬走張頂樓棺材板躺椅，話「晏晝唞下用，成層共享」。
+#760 chatter.7b4519e2b2 | market_lines.json:.ev.5.steal_goods[4].pat | sp= fl=[]
+  ZH: 共享請共付。全層幾位？一位一份，湊齊了再抬。
+  YUE: 共享就要夾錢。成層幾多位？一位一份，夾夠先好抬。
+#761 chatter.82cfc03f72 | market_lines.json:.pat_n.0.t | sp= fl=[]
+  ZH: 喊了三聲巡邏隊，回我的只有回音。
+  YUE: 嗌咗三聲巡邏隊，應我嘅得返回音。
+#762 chatter.8fe92a4bb1 | market_lines.json:.pat_n.0.who ; game/outpost/mv_scene.gd:467 {_bubble(c.pos + Vector2(-90, -120), MD.T(c.lines[_rng.randi() % c.lines.size()]), MD.S("cust", "客人", "客人"), 2.8)} ; game/outpost/mv_scene.gd:467 {_bubble(c.pos + Vector2(-90, -120), MD.T(c.lines[_rng.randi() % c.lines.size()]), MD.S("cust", "客人", "客人"), 2.8)} | sp= fl=[]
+  ZH: 客人
+  YUE: 
+#763 chatter.9a87fdf5fd | market_lines.json:.pat_n.1.t | sp= fl=[]
+  ZH: 整條街就我一個。左眼看小偷、右眼看插隊，吵架用耳朵聽。
+  YUE: 成條街得我一個。左眼睇小偷、右眼睇打尖，嗌交就用耳仔聽。
+#764 chatter.a170a48ddc | market_lines.json:.pat_n.1.who ; market_lines.json:.pat_n.2.who ; market_lines.json:.pat_n.3.who | sp= fl=[]
+  ZH: 巡邏鬼
+  YUE: 
+#765 chatter.8faf1c86cb | market_lines.json:.pat_n.2.t | sp= fl=[]
+  ZH: 兩個了！你管前半條街，我管後半條——中間誰管？
+  YUE: 有兩個喇！你睇前半條街，我睇後半條——中間邊個睇？
+#766 chatter.6acac90a48 | market_lines.json:.pat_n.3.t | sp= fl=[]
+  ZH: 三個！終於可以輪流眨眼了。
+  YUE: 三個！終於可以輪住眨眼。
+#767 chatter.8d8fddecbf | market_lines.json:.pat_n.4.t | sp= fl=[]
+  ZH: 四個到齊，一隻守一個角。誰想搗亂，請先挑一個角。
+  YUE: 四個齊晒，一個守一個角。邊個想搞事，揀定個角先。
+#768 chatter.e996462f3b | market_lines.json:.praise.0.t | sp= fl=[]
+  ZH: 巡邏隊，好！秩序好，客人才敢回頭。回頭的客人，記得再賣他一個包。
+  YUE: 巡邏隊，好嘢！秩序好，啲客先敢返轉頭。返轉頭嗰啲，記得賣多個包畀佢。
+#769 chatter.7200240468 | market_lines.json:.praise.0.who ; market_lines.json:.praise.1.who ; market_lines.json:.praise.2.who | sp= fl=[]
+  ZH: 甄好賣
+  YUE: 
+#770 chatter.77cc2e889e | market_lines.json:.praise.1.t | sp= fl=[]
+  ZH: 又抓到十隻小手？錢箱終於比我的心還踏實。
+  YUE: 又捉到十隻手仔？個錢箱終於穩陣過我個心。
+#771 chatter.f25aa880a6 | market_lines.json:.praise.2.t | sp= fl=[]
+  ZH: 十件了。屍隊排得比我的帳本還直，給巡邏隊記一功。
+  YUE: 十單喇。屍隊排得直過我本數簿，同巡邏隊記一功。
+#772 chatter.adfbbbca55 | market_lines.json:.praise.3.t | sp= fl=[]
+  ZH: （小聲）十件……做得好。樹上那位剛才也點了頭——我猜的，我沒敢看。
+  YUE: （細細聲）十單……做得好。樹上面嗰位頭先都㩒咗頭——我估嘅，我唔敢望。
+#773 chatter.3909e4a18b | market_lines.json:.praise.4.t | sp= fl=[]
+  ZH: 十件！天上地下都管住了。巡邏隊，脖子辛苦了。
+  YUE: 十單！天上地下都睇得住。巡邏隊，條頸辛苦晒。
+#774 chatter.996d24c937 | market_lines.json:.praise.5.t | sp= fl=[]
+  ZH: 十件。很好。這說明之前有十件沒管好。我們是一個大家庭，家裡不該有十件事。
+  YUE: 十單。好好。即係話之前有十單冇睇好。我哋係一個大家庭，屋企唔應該有十單嘢。
+#775 chatter.39a2fcf8e0 | market_lines.json:.zhen.0.bribe_fail | sp= fl=[]
+  ZH: 禮物？我剛在你攤上買了一模一樣的，還便宜兩毛。退！你當我不會比價？
+  YUE: 禮物？我啱啱喺你檔口買咗件一模一樣嘅，仲平兩毫。退！你當我唔識格價？
+#776 chatter.e82b6a699f | market_lines.json:.zhen.0.car | sp= fl=[]
+  ZH: 紙紮跑車？我一個處長開這個太招搖……停在市集口，當「開張大抽獎」頭獎。抽獎的人是我。
+  YUE: 紙紮跑車？我做處長揸呢架嘢太招積……泊喺市集口，做「開張大抽獎」頭獎。抽獎嗰個係我。
+#777 chatter.8581bbbd42 | market_lines.json:.zhen.0.caught | sp= fl=[]
+  ZH: 有人拍了照。沒關係，照片裡我的手是伸出去「推廣試吃」。你的手伸出來做什麼，你自己解釋。
+  YUE: 有人影咗相。唔緊要，相入面我隻手係伸出去「推廣試食」。你隻手伸出嚟做乜，你自己解釋。
+#778 chatter.ef9d886745 | market_lines.json:.zhen.0.mid | sp= fl=[]
+  ZH: 整條隊排的全是餓鬼？好！餓就是需求，需求就是業績！……等等，他們有沒有付錢？
+  YUE: 成條龍都係餓鬼？好！肚餓即係有需求，有需求即係有業績！……咪住，佢哋有冇畀錢㗎？
+#779 chatter.80887d02ab | market_lines.json:.zhen.0.open | sp= fl=[]
+  ZH: 各位街坊！新市集、新處長、新業績圖！圖我先畫好了，數字你們負責追！
+  YUE: 各位街坊！新市集、新處長、新業績圖！張圖我畫定咗，啲數你哋負責追！
+#780 chatter.00187b7034 | market_lines.json:.zhen.0.overdue | sp= fl=[]
+  ZH: 時間到。包子賣光了，業績卻沒到——你是在賣，還是在派？
+  YUE: 夠鐘。啲包賣晒，條數都未到——你係賣包，定係派包呀？
+#781 chatter.086e759829 | market_lines.json:.zhen.0.pass | sp= fl=[]
+  ZH: 達標！我生前在年貨街喊到斷氣，都沒見過這種搶法！新街，開！
+  YUE: 達標！我生前喺年貨街嗌到斷氣，都未見過咁嘅搶法！新街，開！
+#782 chatter.70b7642fae | market_lines.json:.zhen.0.snack | sp= fl=[]
+  ZH: （咬一口）皮薄餡靚……這種貨色拿來送人？浪費！拿去賣！這次算你「試食推廣」達標。
+  YUE: （咬一啖）皮薄餡靚……咁嘅貨攞嚟送人？嘥晒！攞去賣啦！今次當你「試食推廣」達標。
+#783 chatter.5cd4c1704d | market_lines.json:.zhen.0.watch | sp= fl=[]
+  ZH: （戴上，看錶）指針不動？好錶！時間停了，倒數也就停了。考核延長。
+  YUE: （戴上手，睇一睇）支針唔郁？好錶！時間停咗，倒數咪即係停埋。考核延長。
+#784 chatter.aee5e38ad2 | market_lines.json:.zhen.1.bribe_fail | sp= fl=[]
+  ZH: 這份禮我本來想收，一打開，裡面只剩包裝紙。不是我不收，是有小手比我快。退！
+  YUE: 份禮我本來想收，一打開，入面得返張包裝紙。唔係我唔收，係有隻手仔快過我。退！
+#785 chatter.82b611fddc | market_lines.json:.zhen.1.car | sp= fl=[]
+  ZH: 跑車我收。（回頭）輪子呢？四個輪子剛才還在！……沒輪子也收，當攤位用。達標。
+  YUE: 架跑車我收。（擰轉頭）啲轆呢？四條轆頭先仲喺度㗎！……冇轆都收，當檔口用。達標。
+#786 chatter.63e1b2ed38 | market_lines.json:.zhen.1.caught | sp= fl=[]
+  ZH: 被抓到了？我的禮還沒到手就不見了，贓物在小鬼那裡。抓他，別抓我——抓你也行。
+  YUE: 畀人捉到？我份禮都未到手就唔見咗，贓物喺細路鬼度。捉佢，唔好捉我——捉你都得。
+#787 chatter.8b591c69a5 | market_lines.json:.zhen.1.mid | sp= fl=[]
+  ZH: 營業額我算了三遍，三遍都不一樣。不是你做假帳，是有小手在幫你減帳。
+  YUE: 條數我計咗三次，三次都唔同。唔係你做假數，係有隻手仔幫你減數。
+#788 chatter.ba9f2eb0c3 | market_lines.json:.zhen.1.open | sp= fl=[]
+  ZH: 巡市之前先點名：擴音器在、價錢牌在、業績圖……業績圖呢？誰拿了我的箭頭！
+  YUE: 巡市集之前點一點先：大聲公喺度、價錢牌喺度、業績圖……張圖呢？邊個攞咗我支箭嘴！
+#789 chatter.02f1b20028 | market_lines.json:.zhen.1.overdue | sp= fl=[]
+  ZH: 逾期了。你說錢被偷了？小鬼偷得走錢，偷不走時間。時間是你自己弄丟的。
+  YUE: 過咗期喇。你話啲錢畀人偷咗？細路鬼偷得走錢，偷唔走時間。時間係你自己跌咗。
+#790 chatter.65bc45fa5a | market_lines.json:.zhen.1.pass | sp= fl=[]
+  ZH: 達標！而且錢箱裡的數和帳本對得上——在這裡，這比達標還難。新街，可以開！
+  YUE: 達標！仲要錢箱啲錢同本數簿對得返——喺呢度，呢樣難過達標。新街，開得！
+#791 chatter.5155c405ea | market_lines.json:.zhen.1.snack | sp= fl=[]
+  ZH: （剛要吃，點心少了一塊）……誰？算了。剩下的我收，少的那塊算在小鬼頭上，你達標。
+  YUE: （啱啱想食，點心少咗一件）……邊個？算啦。淨返嗰啲我收，唔見咗嗰件入細路鬼數，你達標。
+#792 chatter.3a54c377a1 | market_lines.json:.zhen.1.watch | sp= fl=[]
+  ZH: 好錶。（戴上，再加三把鎖）這次我要戴到明晚都還在。達標，快走，別讓小鬼看見。
+  YUE: 靚錶。（戴上手，再加三把鎖）今次我要戴到聽晚都仲喺度。達標，快啲走，咪畀細路鬼睇到。
+#793 chatter.0c7ff99bc4 | market_lines.json:.zhen.2.bribe_fail | sp= fl=[]
+  ZH: 這份禮跳了三下才到我手上，到手已經過了保鮮期。退給你，讓它跳回去。
+  YUE: 份禮跳咗三下先到我手，到手已經過咗保鮮期。退返畀你，等佢跳返去。
+#794 chatter.5e05892d05 | market_lines.json:.zhen.2.car | sp= fl=[]
+  ZH: 跑車？屍隊十二位乘客正缺一輛。我轉手租給道長，租金……不關你的事。達標！
+  YUE: 跑車？屍隊十二位乘客啱啱爭一架。我轉手租畀道長，租金……唔關你事。達標！
+#795 chatter.e435279707 | market_lines.json:.zhen.2.caught | sp= fl=[]
+  ZH: 道長一搖鈴，整隊乘客一齊轉頭看著我們。十二個目擊證人，沒有一個會說話——算你走運。罰款照交。
+  YUE: 道長一搖鈴，成隊乘客齊齊擰轉頭望住我哋。十二個目擊證人，冇一個識講嘢——算你好彩。罰款照交。
+#796 chatter.36969b9ffd | market_lines.json:.zhen.2.mid | sp= fl=[]
+  ZH: 客流不錯，一來就是一整隊。問題是他們只會往前跳，不會停下來掏錢。你想辦法。
+  YUE: 人流唔錯，一嚟就成隊。問題係佢哋淨係識向前跳，唔識停低攞錢出嚟。你諗辦法。
+#797 chatter.ceac2385ae | market_lines.json:.zhen.2.open | sp= fl=[]
+  ZH: 管理處——巡——市！……抱歉，剛才跟著屍隊走了一段，嘴巴還在跳。
+  YUE: 管理處——巡——市集！……唔好意思，頭先跟住屍隊行咗一段，把口仲跳緊。
+#798 chatter.be5cdf1398 | market_lines.json:.zhen.2.overdue | sp= fl=[]
+  ZH: 逾期。人家屍隊從湘西跳到南洋都準時，你從倉庫走到攤位就遲了？
+  YUE: 過期。人哋屍隊由湘西跳到南洋都準時，你由貨倉行去檔口都遲？
+#799 chatter.ad0a218ade | market_lines.json:.zhen.2.pass | sp= fl=[]
+  ZH: 達標！業績跟殭屍一樣直上直下，這次是直上！開新街——叫道長先別搖鈴，我要講話！
+  YUE: 達標！盤數同殭屍一樣直上直落，今次係直上！開新街——叫道長咪搖鈴住，我要講嘢！
+#800 chatter.46c9c694c4 | market_lines.json:.zhen.2.snack | sp= fl=[]
+  ZH: 臘味點心？（聞）香。（額頭被貼了一張價錢牌，動不了）……誰貼的？撕掉。達標。
+  YUE: 臘味點心？（聞一聞）香。（額頭畀人貼咗張價錢牌，郁唔到）……邊個貼㗎？撕咗佢。達標。
+#801 chatter.39938d4d24 | market_lines.json:.zhen.2.watch | sp= fl=[]
+  ZH: 這錶走一下、停一下，跟屍隊一個節奏。配！今晚我跟他們對時，你達標。
+  YUE: 隻錶行一下、停一下，同屍隊一個拍子。襯！今晚我同佢哋對錶，你達標。
+#802 chatter.e485859b44 | market_lines.json:.zhen.3.bribe_fail | sp= fl=[]
+  ZH: （小聲）你拆包裝紙這麼大聲，整棵樹都聽見了。這麼高調的禮我不敢收，拿走。
+  YUE: （細細聲）你拆包裝紙拆到咁大聲，成棵樹都聽到。咁高調嘅禮我唔敢收，攞走。
+#803 chatter.4579952798 | market_lines.json:.zhen.3.car | sp= fl=[]
+  ZH: 這車我不敢開過那棵樹……停在碼頭，當我的流動叫賣台。離樹遠一點，我才敢大聲。達標！
+  YUE: 架車我唔敢揸過嗰棵樹……泊喺碼頭，做我嘅流動叫賣台。離棵樹遠啲，我先敢大聲。達標！
+#804 chatter.36b43ed9b4 | market_lines.json:.zhen.3.caught | sp= fl=[]
+  ZH: （極小聲）樹上那位全看見了，一聲都沒出。那位越是不出聲，我越是要罰你。
+  YUE: （極細聲）樹上面嗰位全部睇到晒，一聲都冇出。嗰位越係唔出聲，我越係要罰你。
+#805 chatter.40de955781 | market_lines.json:.zhen.3.mid | sp= fl=[]
+  ZH: 碼頭收工那一波客流很好。樹上那位……算不算客流？她看了三晚，一樣都沒買。
+  YUE: 碼頭收工嗰浸人流好好。樹上面嗰位……計唔計人流？佢睇咗三晚，一件都冇買。
+#806 chatter.21b1d57f97 | market_lines.json:.zhen.3.open | sp= fl=[]
+  ZH: （擴音器調到最小聲）各位街坊……管理處巡市……小聲鼓掌就好，樹上有人在休息。
+  YUE: （大聲公校到最細聲）各位街坊……管理處巡市集……細細聲拍手得喇，樹上面有人唞緊。
+#807 chatter.1b21b866d8 | market_lines.json:.zhen.3.overdue | sp= fl=[]
+  ZH: 逾期了。我本來要大聲罵你，可是我不敢大聲。你自己想像我很大聲。
+  YUE: 過期喇。我本來想大大聲鬧你，不過我唔敢大聲。你自己當我好大聲啦。
+#808 chatter.9d502b1e7e | market_lines.json:.zhen.3.pass | sp= fl=[]
+  ZH: （小聲）達標……賣、賣、賣……（頭頂掉下一朵白花）她、她也鼓掌了！新街快開！
+  YUE: （細細聲）達標……賣、賣、賣……（頭頂跌咗朵白花落嚟）佢、佢都拍手喎！快啲開新街！
+#809 chatter.2c20dc423b | market_lines.json:.zhen.3.snack | sp= fl=[]
+  ZH: 炸的？夠脆。（咔）……（頭頂傳來一聲「咔」）我、我分一半放樹下。達標。
+  YUE: 炸嘅？夠脆。（咔）……（頭頂傳嚟一聲「咔」）我、我分一半擺喺樹下。達標。
+#810 chatter.feb8d1b0d3 | market_lines.json:.zhen.3.watch | sp= fl=[]
+  ZH: 好錶，還有夜光。（樹上伸下一隻手，指了指）……她說錶帶配紅色好看。我換。你達標。
+  YUE: 靚錶，仲有夜光。（樹上面伸隻手落嚟指一指）……佢話錶帶襯紅色好睇。我換。你達標。
+#811 chatter.b7a63f8f0c | market_lines.json:.zhen.4.bribe_fail | sp= fl=[]
+  ZH: 我剛伸手，頭頂就有一顆頭盯著我。有人證的禮，我一律不收。拿回去。
+  YUE: 我啱啱伸手，頭頂就有個頭望實我。有人證嘅禮，我一律唔收。攞返去。
+#812 chatter.9e7665562d | market_lines.json:.zhen.4.car | sp= fl=[]
+  ZH: 跑車要有天窗。沒有？（一顆頭撞穿車頂）現在有了。收下，達標！
+  YUE: 跑車要有天窗。冇？（一個頭撞穿車頂）而家有喇。收，達標！
+#813 chatter.f6cd01276d | market_lines.json:.zhen.4.caught | sp= fl=[]
+  ZH: 天上有顆頭從頭看到尾。它說可以不講出去，條件是罰款分它一半。所以你要交雙份。
+  YUE: 天上面有個頭由頭睇到尾。佢話可以唔講出去，條件係罰款分佢一半。所以你要交雙份。
+#814 chatter.78b6a365b6 | market_lines.json:.zhen.4.mid | sp= fl=[]
+  ZH: 客流怎麼算？頭來了、身體沒來，算半位；跳著來的算一位，不過他排錯隊，再扣半位。
+  YUE: 人流點計？個頭嚟咗、個身冇嚟，計半位；跳住嚟嗰位計一位，不過佢排錯隊，扣返半位。
+#815 chatter.d6d6864c73 | market_lines.json:.zhen.4.open | sp= fl=[]
+  ZH: （仰著頭）管理處巡市！今晚地上、天上一起巡。脖子酸的請舉手——沒有手的，點個頭就行。
+  YUE: （岳高頭）管理處巡市集！今晚地下、天上一齊巡。頸梗嘅舉手——冇手嘅，㩒下頭就得。
+#816 chatter.18c8d4cafd | market_lines.json:.zhen.4.overdue | sp= fl=[]
+  ZH: 逾期。你的業績跟那位綁著的客人一樣——跳了一整晚，還在原地。
+  YUE: 過期。你盤數同嗰位紮住嘅客一樣——跳咗成晚，仲喺原地。
+#817 chatter.9800b28ff2 | market_lines.json:.zhen.4.pass | sp= fl=[]
+  ZH: 達標！按頭算達標，按身體算也達標！我把圖舉高一點，讓天上的客人也看看！
+  YUE: 達標！計頭又達標，計身又達標！我舉高啲張圖，等天上面啲客都睇下！
+#818 chatter.3ca4f4e470 | market_lines.json:.zhen.4.snack | sp= fl=[]
+  ZH: 點心放桌上就——（一顆頭飛過）沒了。……她留了一個好評。好評我收，你達標。
+  YUE: 點心放喺枱面就——（一個頭飛過）冇咗。……佢留低咗個好評。好評我收，你達標。
+#819 chatter.1944b6f826 | market_lines.json:.zhen.4.watch | sp= fl=[]
+  ZH: 錶停了？在這條街，停擺才正常。準時的那些，個個都過勞。收下，達標。
+  YUE: 隻錶停咗？喺呢條街，停咗先至正常。準時嗰啲，個個都過勞。收，達標。
+#820 chatter.fd6cab2309 | market_lines.json:.zhen.5.bribe_fail | sp= fl=[]
+  ZH: 集團規定：禮物超過一個包子的價錢要申報。你這份剛好值兩個。退，順便幫我填申報表。
+  YUE: 集團規定：禮物超過一個包嘅價錢要申報。你呢份啱啱好值兩個。退，順便幫我填埋張申報表。
+#821 chatter.b2598cab91 | market_lines.json:.zhen.5.car | sp= fl=[]
+  ZH: 跑車我不能收，停車位要總監級才有。……車主寫你，我來開；罰單寫你，也是你收。達標！
+  YUE: 跑車我收唔得，車位要總監級先有。……車主寫你名，我揸；告票寫你名，都係你收。達標！
+#822 chatter.f0613f7938 | market_lines.json:.zhen.5.caught | sp= fl=[]
+  ZH: 龐總看到了。他沒罵你，只是把你的名字抄下來。在集團，被抄名比被罵貴得多。
+  YUE: 龐總睇到喇。佢冇鬧你，淨係將你個名抄低。喺集團，畀人抄名貴過畀人鬧好多。
+#823 chatter.4339f576b1 | market_lines.json:.zhen.5.mid | sp= fl=[]
+  ZH: 總部下班那一波，人人拿餐券打九折。九折也是業績，報告請寫「讓利給家人」。
+  YUE: 總部放工嗰浸人，個個攞餐券打九折。九折都係業績，報告唔該寫「讓利畀家人」。
+#824 chatter.6a3a303d3e | market_lines.json:.zhen.5.open | sp= fl=[]
+  ZH: （收起擴音器，站得筆直）各位同事，管理處例行巡查。今天不喊「賣」，今天叫「創造價值」。龐總在看。
+  YUE: （收埋大聲公，企到筆直）各位同事，管理處例行巡查。今日唔嗌「賣」，今日叫「創造價值」。龐總睇緊。
+#825 chatter.5a51325a2f | market_lines.json:.zhen.5.overdue | sp= fl=[]
+  ZH: 逾期。按集團規定，我要寫檢討——寫你的。寫完你簽名，我拿去交。
+  YUE: 過期。照集團規矩，我要寫檢討——寫你嗰份。寫完你簽名，我攞去交。
+#826 chatter.1fbc338b27 | market_lines.json:.zhen.5.pass | sp= fl=[]
+  ZH: 達標。（左右看，龐總不在，掏出擴音器）賣！賣！賣！……（收好）咳。恭喜，流程走完。
+  YUE: 達標。（左望右望，龐總唔喺度，攞返個大聲公出嚟）賣！賣！賣！……（收返埋）咳。恭喜，流程行完。
+#827 chatter.7564a341c5 | market_lines.json:.zhen.5.snack | sp= fl=[]
+  ZH: 總部樓下那家的點心？我排了三百年都沒排到。……這不算收禮，算「跨部門交流」。達標。
+  YUE: 總部樓下嗰間嘅點心？我排咗三百年都排唔到。……呢啲唔算收禮，叫「跨部門交流」。達標。
+#828 chatter.e26795d8ab | market_lines.json:.zhen.5.watch | sp= fl=[]
+  ZH: 這錶跟龐總那隻同款？不行，不能跟上司撞錶。……我戴在袖子裡面。達標。
+  YUE: 隻錶同龐總嗰隻同款？唔得，唔可以同上司撞錶㗎。……我戴喺衫袖入面。達標。
+#829 chatter.ed1d855fc5 | nat/bonds_data.json:.BOND_FEUDS[0].end.friends[0][0] ; nat/bonds_data.json:.BOND_FEUDS[0].end.rivals[2][0] ; nat/bonds_data.json:.BOND_FEUDS[0].end.united[0][0] | sp= fl=['dict_key', 'internal_cmp']
+  ZH: 旁白
+  YUE: 
+#830 chatter.d584b67ecc | nat/bonds_data.json:.BOND_FEUDS[0].end.friends[0][1] | sp= fl=[]
+  ZH: 兩隻鬼發現：一個冷、一個熱，加在一起剛好是全村最舒服的溫度。
+  YUE: 兩隻鬼發現：一個冷、一個熱，夾埋係全村最舒服嘅溫度。
+#831 chatter.9c00347e63 | nat/bonds_data.json:.BOND_FEUDS[0].end.friends[0][2] | sp= fl=[]
+  ZH: 兩隻鬼發現：一冷一熱，加起來是全村最舒服的溫度。
+  YUE: 
+#832 chatter.31b89ba0b6 | nat/bonds_data.json:.BOND_FEUDS[0].end.friends[1][1] | sp= fl=[]
+  ZH: 你站近一點，我就不會凍著。
+  YUE: 你企近啲，我就唔使凍親。
+#833 chatter.0bbd54a712 | nat/bonds_data.json:.BOND_FEUDS[0].end.friends[1][2] | sp= fl=[]
+  ZH: 你站近一點，我就不會冷到。
+  YUE: 
+#834 chatter.1e31b0ef47 | nat/bonds_data.json:.BOND_FEUDS[0].end.friends[2][1] ; nat/bonds_data.json:.BOND_FEUDS[0].end.friends[2][2] | sp= fl=[]
+  ZH: 你站近一點，我就不會熱死。
+  YUE: 你企近啲，我就唔使熱死。
+#835 chatter.3c08f46d10 | nat/bonds_data.json:.BOND_FEUDS[0].end.friends[3][1] ; nat/bonds_data.json:.BOND_FEUDS[0].end.friends[3][2] | sp= fl=[]
+  ZH: 恭喜，你們是全村第一台冷氣機。
+  YUE: 恭喜，你哋係全村第一部冷氣機。
+#836 chatter.d26f5164f1 | nat/bonds_data.json:.BOND_FEUDS[0].end.rivals[0][1] | sp= fl=[]
+  ZH: 他在哪裡，我就不在哪裡。
+  YUE: 佢喺邊，我就唔喺邊。
+#837 chatter.2cea9e8b15 | nat/bonds_data.json:.BOND_FEUDS[0].end.rivals[0][2] | sp= fl=[]
+  ZH: 她在哪裡，我就不在哪裡。
+  YUE: 
+#838 chatter.00868f9d53 | nat/bonds_data.json:.BOND_FEUDS[0].end.rivals[1][1] | sp= fl=[]
+  ZH: 他在哪裡，我就要在哪裡——跟他搶。
+  YUE: 佢喺邊，我就要喺邊——同佢搶。
+#839 chatter.7fe82308a9 | nat/bonds_data.json:.BOND_FEUDS[0].end.rivals[1][2] | sp= fl=[]
+  ZH: 她在哪裡，我就要在哪裡——跟她搶。
+  YUE: 
+#840 chatter.2a28f04cd6 | nat/bonds_data.json:.BOND_FEUDS[0].end.rivals[2][1] | sp= fl=[]
+  ZH: 村裡從此有了天氣預報：看兩隻鬼站在哪裡就知道。
+  YUE: 村入面從此有咗天氣預報：睇兩隻鬼企喺邊。
+#841 chatter.1ac02f7838 | nat/bonds_data.json:.BOND_FEUDS[0].end.rivals[2][2] | sp= fl=[]
+  ZH: 村裡從此有了天氣預報：看兩隻鬼站在哪裡。
+  YUE: 
+#842 chatter.5ad71b4dd9 | nat/bonds_data.json:.BOND_FEUDS[0].end.united[0][1] | sp= fl=[]
+  ZH: 綁在一起的兩隻鬼摔了十九次之後，一起轉頭盯著冼小姐。
+  YUE: 綁埋一齊嘅兩隻鬼跌咗十九次之後，一齊轉頭望住冼小姐。
+#843 chatter.02f641426d | nat/bonds_data.json:.BOND_FEUDS[0].end.united[0][2] | sp= fl=[]
+  ZH: 綁在一起的兩隻鬼摔了十九次之後，一起轉頭看著冼小姐。
+  YUE: 
+#844 chatter.4e071caaf2 | nat/bonds_data.json:.BOND_FEUDS[0].end.united[1][1] ; nat/bonds_data.json:.BOND_FEUDS[0].end.united[1][2] | sp= fl=[]
+  ZH: 你冷不冷？
+  YUE: 你凍唔凍？
+#845 chatter.3fffed1378 | nat/bonds_data.json:.BOND_FEUDS[0].end.united[2][1] ; nat/bonds_data.json:.BOND_FEUDS[0].end.united[2][2] | sp= fl=[]
+  ZH: 你熱不熱？
+  YUE: 你熱唔熱？
+#846 chatter.5d25380085 | nat/bonds_data.json:.BOND_FEUDS[0].end.united[3][0] ; nat/bonds_data.json:.BOND_FEUDS[4].end.united[3][0] ; nat/bonds_data.json:.BOND_FEUDS[7].end.united[3][0] | sp= fl=['dict_key', 'internal_cmp']
+  ZH: 冼小姐
+  YUE: 
+#847 chatter.81e7c4f3a0 | nat/bonds_data.json:.BOND_FEUDS[0].end.united[3][1] | sp= fl=[]
+  ZH: ……今日調解會，圓滿結束～
+  YUE: 

@@ -1,0 +1,1041 @@
+0	arch.shuigui[4].lines[5]			我写了一首诗给河：「你带走了我，我留下了你。」河没回复。
+1	arch.shuigui[4].lines[6][0](+1)			夜雨最美。……谁关了路灯？我要看雨。
+2	arch.shuigui[4].lines[7][0]			胜利的滋味……就像雨后的空气。很湿。
+3	arch.shuigui[4].lines[7][1]			胜利的滋味……像雨后的空气。好湿。
+4	arch.shuigui[4].lines[8][0]			输了……正好，今天下雨，没人看得到我哭。
+5	arch.shuigui[4].lines[8][1]			输了……正好，今天下雨，没人看到我哭。
+6	arch.shuigui[4].lines[9][0]			{N}进村？他喜不喜欢雨？……不喜欢？我会让他喜欢上。
+7	arch.shuigui[4].lines[9][1]			{N}进村了？他喜不喜欢雨？……不喜欢？我会让他喜欢。
+8	arch.shuigui[5].lines[0]			这条河好脏！谁丢的塑胶瓶？！
+9	arch.shuigui[5].lines[1]			我住在河里五十年，见证了它从清变浊。我很心痛。
+10	arch.shuigui[5].lines[2]			请自备水杯。不要再用一次性塑胶杯。
+11	arch.shuigui[5].lines[3]			我在河底捡了三百个塑胶袋。有一个是我的。我道歉。
+12	arch.shuigui[5].lines[4]			烧冥币也要环保：选再生纸。
+13	arch.shuigui[5].lines[5]			我想推动「无塑胶瓶阴间」。没鬼理我。我继续推。
+14	arch.shuigui[5].lines[6][0](+1)			糯米田灌溉要省水。水是宝。我知道，我住在水里。
+15	arch.shuigui[5].lines[7][0](+1)			赢了！庆功宴请用可重复使用的碗！
+16	arch.shuigui[5].lines[8][0]			输了……就像地球一样。但是我们还有机会。
+17	arch.shuigui[5].lines[8][1]			输了……就像地球一样。但我们还有机会。
+18	arch.shuigui[5].lines[9][0]			庞总印了一百页报告。我说：庞总，树会痛的。他说：树没有 KPI。
+19	arch.shuigui[5].lines[9][1]			庞总印了一百页报告。我说：庞总，树很痛。他说：树没有 KPI。
+20	arch.shuigui[6].lines[0]			Dude，今天的浪好棒！……我是说那个水洼。
+21	arch.shuigui[6].lines[1]			我生前在 Cherating 冲浪。死了以后在水沟冲。
+22	arch.shuigui[6].lines[2]			Chill lah bro，人生就像浪，有高有低。我现在在最低点。
+23	arch.shuigui[6].lines[3]			我的冲浪板是纸扎的。一下水就没了。所以我只摆姿势。
+24	arch.shuigui[6].lines[4]			Vibe 很重要。庞总没有 vibe。
+25	arch.shuigui[6].lines[5]			我晒了一百年太阳，但还是很白。水鬼就是这样。
+26	arch.shuigui[6].lines[6][0]			Night swim，最 chill。……别学我。
+27	arch.shuigui[6].lines[6][1]			夜泳最 chill。……不要学我。
+28	arch.shuigui[6].lines[8][0](+1)			No worries，下一个浪会更好。
+29	arch.shuigui[6].lines[9][0]			{N}进村？Welcome bro！你冲不冲浪？
+30	arch.shuigui[6].lines[9][1]			{N}进村了？Welcome bro！你冲不冲浪？
+31	arch.shuigui[7].lines[0]			哪里漏水？我一听就知道。
+32	arch.shuigui[7].lines[1]			我在水里住这么久，全村的水管我都游过。
+33	arch.shuigui[7].lines[2]			你家厕所塞住了？是我……不是，是你。
+34	arch.shuigui[7].lines[3]			水电工的职业病：看到水就想钻进去。我的职业病：已经钻进去了。
+35	arch.shuigui[7].lines[4]			我收费很合理：上门不用钱，因为我从水管来。
+36	arch.shuigui[7].lines[5]			半夜你听到水管有声音？不用怕，是我下班回家。
+37	arch.shuigui[7].lines[6][0]			仓库的水管有点生锈。我游了进去，现在是我有点生锈。
+38	arch.shuigui[7].lines[6][1]			仓库的水管有点生锈。我游进去，现在是我有点生锈。
+39	arch.shuigui[7].lines[7][0](+1)			赢了！我开个水龙头庆祝！……水呢？哦，是我。
+40	arch.shuigui[7].lines[8][0]			输了……好像水沟塞住了一样。让我通一通。
+41	arch.shuigui[7].lines[8][1]			输了……像水沟塞住一样。等我通一通。
+42	arch.shuigui[7].lines[9][0](+1)			冼小姐说我上班时间不能待在水管里。我说我在里面工作。
+43	arch.xiaogui[0].lines[0]			Let's have a meeting。我们今天的议程：糖果。
+44	arch.xiaogui[0].lines[1]			我是这个仓库的 CEO。Chief Eating Officer。
+45	arch.xiaogui[0].lines[2]			你的表现不错。加薪？……我给你一颗糖。
+46	arch.xiaogui[0].lines[3]			我的商业计划：借钱、借更多钱、不还。
+47	arch.xiaogui[0].lines[4]			我跟 Toyol 合作，他做营运，我做策略。就是我坐著。
+48	arch.xiaogui[0].lines[5][0]			I need this done by yesterday。……昨天是哪一天？
+49	arch.xiaogui[0].lines[5][1]			I need this done by yesterday。……昨天是哪天？
+50	arch.xiaogui[0].lines[6][0]			庞总跟我开会。我们两个 CEO，谈了半个小时都没有结论。他说我很有潜质。
+51	arch.xiaogui[0].lines[6][1]			庞总跟我开会。我们两个 CEO，聊了半小时没结论。他说我很有潜力。
+52	arch.xiaogui[0].lines[7][0]			Good job, team！今晚 team building：食糖。
+53	arch.xiaogui[0].lines[7][1]			Good job, team！今晚团队活动：吃糖。
+54	arch.xiaogui[0].lines[8][0]			We need to restructure。……意思就是我先躲起来。
+55	arch.xiaogui[0].lines[8][1]			We need to restructure。……就是我先躲起来。
+56	arch.xiaogui[0].lines[9][0]			{N} joined the company！Welcome onboard！你的 KPI 是：陪我玩。
+57	arch.xiaogui[0].lines[9][1]			{N} 加入公司了！Welcome onboard！你的 KPI 是：陪我玩。
+58	arch.xiaogui[1].lines[0]			我收集了三百颗钮扣。全都是你们衣服上的。
+59	arch.xiaogui[1].lines[1]			这是我的收藏：一只袜子、另一只不同颜色的袜子、第三只袜子。
+60	arch.xiaogui[1].lines[2]			我藏的东西太多，连我自己都忘了藏在哪里。
+61	arch.xiaogui[1].lines[3]			Genderuwo 收拖鞋，我收鞋带。我们是不同门派。
+62	arch.xiaogui[1].lines[4]			我最珍贵的收藏：庞总的笔。他还没发现。
+63	arch.xiaogui[1].lines[5]			我不是偷，我是保存文物。
+64	arch.xiaogui[1].lines[6][0](+1)			仓库好棒。很多东西可以「保存」。
+65	arch.xiaogui[1].lines[7][0]			赢了！我收了对方一面旗子当纪念！
+66	arch.xiaogui[1].lines[7][1]			赢了！我收了对方一面旗当纪念！
+67	arch.xiaogui[1].lines[8][0]			{N}进村？他有没有什么特别的东西？我只是看看。
+68	arch.xiaogui[1].lines[8][1]			{N}进村了？他有没有特别的东西？我只是看看。
+69	arch.xiaogui[1].lines[9][0]			Bryan 的篮球现在在我的收藏里。他以为是 Genderuwo 拿走的。
+70	arch.xiaogui[1].lines[9][1]			Bryan 的篮球现在在我的收藏里。他以为是 Genderuwo 拿的。
+71	arch.xiaogui[2].lines[0]			为什么天是黑的？
+72	arch.xiaogui[2].lines[1]			为什么僵尸要跳？为什么不走路？为什么不飞？
+73	arch.xiaogui[2].lines[2][0]			为什么大人老是说「等一下」？等一下是多久？
+74	arch.xiaogui[2].lines[2][1]			为什么大人总说「等一下」？一下是多久？
+75	arch.xiaogui[2].lines[3]			为什么包子要折褶？为什么不折成星星？
+76	arch.xiaogui[2].lines[4]			为什么庞总总说 KPI？KPI 是一种糖吗？
+77	arch.xiaogui[2].lines[5]			为什么你不回答我？为什么？为什么？
+78	arch.xiaogui[2].lines[6]			为什么孟婆会忘事？为什么她记得煮汤？
+79	arch.xiaogui[2].lines[7][0](+1)			为什么晚上要睡觉？为什么鬼晚上不睡？为什么我们是鬼？
+80	arch.xiaogui[2].lines[8][0](+1)			为什么我们赢了？……因为我们厉害？为什么我们厉害？
+81	arch.xiaogui[2].lines[9][0](+1)			{N}为什么会来？他为什么叫{N}？
+82	arch.xiaogui[3].lines[0]			年轻人，先喝杯茶。
+83	arch.xiaogui[3].lines[1]			我虽然小小一只，但我死了一百年，比你们全部都大。
+84	arch.xiaogui[3].lines[2]			现在的鬼一点礼貌都没有。我们那时候见到大人要叫「老大」。
+85	arch.xiaogui[3].lines[3]			我腰不好。不要问我为什么这么小腰就不好。
+86	arch.xiaogui[3].lines[4]			我喜欢听粤曲。……我知道你以为我会喜欢卡通。
+87	arch.xiaogui[3].lines[5]			我的退休计划：找个好位置晒太阳。
+88	arch.xiaogui[3].lines[6][0]			朝早五点起身，做早操，饮早茶。呢个先叫生活。
+89	arch.xiaogui[3].lines[6][1]			早上五点起床，做早操，喝早茶。这才叫生活。
+90	arch.xiaogui[3].lines[7][0](+1)			赢了？好，好。后生可畏。
+91	arch.xiaogui[3].lines[8][0](+1)			输了？唉，我早就说了，要稳一点。
+92	arch.xiaogui[3].lines[9][0]			{N}进村？年轻人，坐下，我跟你讲讲做人的道理。
+93	arch.xiaogui[3].lines[9][1]			{N}进村了？年轻人，坐下，我跟你讲讲做人的道理。
+94	arch.xiaogui[4].lines[0]			嘻嘻，我在庞总的椅子上放了一颗弹珠。
+95	arch.xiaogui[4].lines[1]			你的包子里面……没东西。是我吃了馅。嘻嘻。
+96	arch.xiaogui[4].lines[2]			我把老僵的寻人启事换成「我好可爱」。他贴了一整天。
+97	arch.xiaogui[4].lines[3]			我在仓库门口放了「小心地滑」。地不滑。大家都走得很慢。嘻嘻。
+98	arch.xiaogui[4].lines[4]			我跟 Genderuwo 是好朋友。他藏鞋，我藏鞋带。合作无间。
+99	arch.xiaogui[4].lines[5]			你背上有张纸写著「我好厉害」。……我贴的。但是是真的。
+100	arch.xiaogui[4].lines[6][0]			我在庞总的平板上设了一个闹钟，每小时响一次：「休息一下吧」。
+101	arch.xiaogui[4].lines[6][1]			我在庞总的平板设了闹钟，每小时响一次：「休息一下吧」。
+102	arch.xiaogui[4].lines[7][0]			我在 Bryan 的球里灌了水。他拍了半个小时，都弹不起来。
+103	arch.xiaogui[4].lines[7][1]			我在 Bryan 的球里灌了水。他拍了半小时，弹不起来。
+104	arch.xiaogui[4].lines[8][0]			赢了！我在对方的旗子上画了一个鬼脸！
+105	arch.xiaogui[4].lines[8][1]			赢了！我在对方的旗子上画了个鬼脸！
+106	arch.xiaogui[4].lines[9][0](+1)			晚上是恶作剧的黄金时间。嘻嘻嘻。
+107	arch.xiaogui[5].lines[0]			早安！请问我可以帮你吗？
+108	arch.xiaogui[5].lines[1]			请、谢谢、对不起。我每天说三百次。
+109	arch.xiaogui[5].lines[2]			我捡了你掉的铜钱。还给你。……我真的没偷，我跟其他小鬼不一样。
+110	arch.xiaogui[5].lines[3]			我每天都跟孟婆婆说早安。她每天都不记得我。我每天都再说一次。
+111	arch.xiaogui[5].lines[4]			我已经做完功课了。……我没功课。我自己出了一份。
+112	arch.xiaogui[5].lines[5]			有人说我很乖。我很开心，但我会不会太乖了？
+113	arch.xiaogui[5].lines[6][0](+1)			仓库我整理得很整齐！每样东西都有标签！
+114	arch.xiaogui[5].lines[7][0]			恭喜大家！大家都好努力！
+115	arch.xiaogui[5].lines[7][1]			恭喜大家！大家都很努力！
+116	arch.xiaogui[5].lines[8][0](+1)			没关系！我们尽力了！我帮大家倒杯水。
+117	arch.xiaogui[5].lines[9][0]			欢迎{N}！我帮你拿行李！……你没有行李？那我帮你拿空气。
+118	arch.xiaogui[5].lines[9][1]			欢迎{N}！我帮你拿行李！……你没行李？我帮你拿空气。
+119	arch.xiaogui[6].lines[0]			你要什么？我去拿！
+120	arch.xiaogui[6].lines[1]			我一天跑两百趟。送信、送包子、送八卦。
+121	arch.xiaogui[6].lines[2]			我小小一只，所以跑得很快。地心引力对我没什么兴趣。
+122	arch.xiaogui[6].lines[3]			阴间外送平台想请我。我说我已经在做全村的外送了。
+123	arch.xiaogui[6].lines[4]			我收费很便宜：一颗糖一趟。急件两颗。
+124	arch.xiaogui[6].lines[5]			我记得全村每一间房子的门。包括秘密的门。
+125	arch.xiaogui[6].lines[6][0]			仓库搬货？交畀我！我一次搬一粒米，搬好多次。
+126	arch.xiaogui[6].lines[6][1]			仓库搬货？交给我！我一次搬一粒米，搬很多次。
+127	arch.xiaogui[6].lines[7][0](+1)			赢了！我马上跑去告诉全村！
+128	arch.xiaogui[6].lines[8][0](+1)			输了……我跑去告诉全村……还是算了，我走慢一点。
+129	arch.xiaogui[6].lines[9][0]			{N}进村！我已经帮他送了三趟东西！他还没叫过我。
+130	arch.xiaogui[6].lines[9][1]			{N}进村了！我已经帮他送了三趟东西！他还没叫过我。
+131	arch.xiaogui[7].lines[0]			可不可以开著灯？
+132	arch.xiaogui[7].lines[1]			我是鬼，但我怕黑。不要笑我。
+133	arch.xiaogui[7].lines[2]			我睡觉要抱著提灯妖。他说很热，但他没走。
+134	arch.xiaogui[7].lines[3]			有没有人陪我去厕所？胆小鬼？……他也不敢。
+135	arch.xiaogui[7].lines[4]			我躲在床底下，因为床底最黑……咦，那我为什么要躲在这？
+136	arch.xiaogui[7].lines[5]			我讲鬼故事给自己听，吓到自己。
+137	arch.xiaogui[7].lines[6][0]			天黑喇……灯呢？灯呢？
+138	arch.xiaogui[7].lines[6][1]			天黑了……灯呢？灯呢？
+139	arch.xiaogui[7].lines[7][0]			天光喇！我最钟意天光！
+140	arch.xiaogui[7].lines[7][1]			天亮了！我最喜欢天亮！
+141	arch.xiaogui[7].lines[8][0]			赢了！……可不可以开灯庆祝？
+142	arch.xiaogui[7].lines[8][1]			赢了！……可以开灯庆祝吗？
+143	arch.xiaogui[7].lines[9][0]			{N}进村？他有没有带手电筒？
+144	arch.xiaogui[7].lines[9][1]			{N}进村了？他有没有带手电筒？
+145	arch.youhun[0].lines[0]			你有没有买来世保险？现在买，下辈子打九折。
+146	arch.youhun[0].lines[1]			我生前卖保险，死了也是。业绩比生前好，因为客人没得拒绝。
+147	arch.youhun[0].lines[2]			有没有考虑过「魂飞魄散险」？很多鬼都说用得上。
+148	arch.youhun[0].lines[3]			我的计划书只有两页：第一页条款，第二页签名。第三页……小字。
+149	arch.youhun[0].lines[4]			你不用马上决定。我会每天来提醒你。每天。
+150	arch.youhun[0].lines[5]			理赔？当然有。只要你能证明你还没死。
+151	arch.youhun[0].lines[6][0]			{N}进村？他有没有买保险？我过去打个招呼。
+152	arch.youhun[0].lines[6][1]			{N}进村了？他有没有买保险？我过去打个招呼。
+153	arch.youhun[0].lines[7][0]			输了？幸好我帮大家买了「战败险」。……我忘了缴保费。
+154	arch.youhun[0].lines[7][1]			输了？还好我帮大家买了「战败险」。……我忘了缴保费。
+155	arch.youhun[0].lines[8][0]			庞总说他不需要保险。我说：庞总，KPI 是会死人的。
+156	arch.youhun[0].lines[8][1]			庞总说他不需要保险。我说：庞总，KPI 会死人的。
+157	arch.youhun[0].lines[9]			我的座右铭：生有时，死有时，保险要及时。
+158	arch.youhun[1].lines[0]			请问……这里是哪里？
+159	arch.youhun[1].lines[1]			我飘了五十年，还没找到回家的路。
+160	arch.youhun[1].lines[2]			我跟著 GPS 飘，GPS 叫我「回转」，我回转了三百次。
+161	arch.youhun[1].lines[3]			我本来要去包子铺。为什么我会在糯米田？
+162	arch.youhun[1].lines[4]			村里只有四条路，我迷路了三次。
+163	arch.youhun[1].lines[5]			我跟 Tikbalang 一起走，我们发现了一个新村子。原来是我们的村子。
+164	arch.youhun[1].lines[6]			有人叫我「跟著我」。我跟了，跟到他家去。
+165	arch.youhun[1].lines[7][0]			晚上更看不到路了。不过白天我也看不到。
+166	arch.youhun[1].lines[7][1]			晚上更看不到路。不过白天我也看不到。
+167	arch.youhun[1].lines[8][0]			伐木场在……（指错方向）那里！
+168	arch.youhun[1].lines[8][1]			伐木场在……（指错方向）那边！
+169	arch.youhun[1].lines[9][0]			{N}进村？他认得路吗？可不可以带我回家？
+170	arch.youhun[1].lines[9][1]			{N}进村了？他认得路吗？可不可以带我回家？
+171	arch.youhun[2].lines[0]			我们那个年代，一碗云吞面五毛钱。
+172	arch.youhun[2].lines[1]			以前没有手机，大家约几点就几点。现在个个都说「晚一点」。
+173	arch.youhun[2].lines[2]			我年轻时，飘得很快的。现在飘两步要喘三喘。
+174	arch.youhun[2].lines[3]			以前烧冥币，烧一张就是一张。现在一烧就一亿，没价值。
+175	arch.youhun[2].lines[4]			你们年轻人听什么歌？我只听许冠杰。
+176	arch.youhun[2].lines[5]			我们以前上班一周做六天，没人投诉。……有啦，没人理。
+177	arch.youhun[2].lines[6]			以前村里没电，大家晚上围著讲鬼故事。现在我们就是鬼故事。
+178	arch.youhun[2].lines[7][0]			早上喝杯茶，看份报纸。报纸是烧给我的那一份，三十年前的。
+179	arch.youhun[2].lines[7][1]			早上喝杯茶，看份报纸。报纸是我烧下来的，三十年前的。
+180	arch.youhun[2].lines[8][0]			赢了？好！就像我们当年打赢隔壁村那次！……我们那次输了。
+181	arch.youhun[2].lines[8][1]			赢了？好！像我们当年打赢隔壁村那次！……我们输了。
+182	arch.youhun[2].lines[9][0]			{N}进村？年轻人，我跟你讲讲我们那个年代……
+183	arch.youhun[2].lines[9][1]			{N}进村了？年轻人，我跟你讲讲我们那个年代……
+184	arch.youhun[3].lines[0]			死了也没关系！至少不用缴税！
+185	arch.youhun[3].lines[1]			今天下雨？好啊！不用浇花！
+186	arch.youhun[3].lines[2]			我没有身体？好啊！不用减肥！
+187	arch.youhun[3].lines[3][0]			今天没发薪水？好啊！不用烦恼怎么花！
+188	arch.youhun[3].lines[3][1]			今天没薪水？好啊！不用想怎么花！
+189	arch.youhun[3].lines[4]			你吓我？好啊！我好久没心跳了！……哦，我没有心跳。
+190	arch.youhun[3].lines[5]			庞总骂我？好啊！表示他记得我的名字！
+191	arch.youhun[3].lines[6][0]			输了？好啊！下次一定会进步！
+192	arch.youhun[3].lines[6][1]			输了？好啊！下次一定有进步空间！
+193	arch.youhun[3].lines[7][0]			赢了？好啊！……我不知道该说什么，我平时就已经很开心了。
+194	arch.youhun[3].lines[7][1]			赢了？好啊！……我不知道说什么，我平时就已经很开心。
+195	arch.youhun[3].lines[8][0]			晚上很黑？好啊！看得到星星！
+196	arch.youhun[3].lines[8][1]			晚上好黑？好啊！看得到星星！
+197	arch.youhun[3].lines[9][0](+1)			冼小姐说要扣我薪水？好啊！我学会理财了！
+198	arch.youhun[4].lines[0]			你知道吗？我听说……
+199	arch.youhun[4].lines[1]			我不是八卦，我是关心。关心每个人的私事。
+200	arch.youhun[4].lines[2]			我跟你说，你不要跟别人说：天花姐其实是……唉，不说了，你知道就好。
+201	arch.youhun[4].lines[3]			孟婆跟饿鬼王，好像有点什么喔。……他们在聊包子馅。
+202	arch.youhun[4].lines[4]			我飘得快，所以全村的消息我最先知道。
+203	arch.youhun[4].lines[5]			有人说我话多。我说：我只有嘴没身体，当然多。
+204	arch.youhun[4].lines[6][0](+1)			我听 Bryan 说——不对，Bryan 说的不能信。我自己编一个。
+205	arch.youhun[4].lines[7][0]			{N}进村？他怎么死的？几岁？结婚了没？我只是问问。
+206	arch.youhun[4].lines[7][1]			{N}进村了？他怎么死的？几岁？结婚了没？我只是问问。
+207	arch.youhun[4].lines[8][0]			庞总今天穿了一双新鞋，你知道为什么吗？……我也不知道，我想问你。
+208	arch.youhun[4].lines[8][1]			庞总今天穿了双新鞋，你知道为什么吗？……我也不知道，我想问你。
+209	arch.youhun[4].lines[9][0](+1)			晚上的八卦最好听。来，坐过来。
+210	arch.youhun[5].lines[0]			我飘，故我在。
+211	arch.youhun[5].lines[1]			如果一个游魂在森林里叹气，没人听到，他算叹过气吗？
+212	arch.youhun[5].lines[2]			人死了是鬼。鬼死了又是什么？我想了五十年。
+213	arch.youhun[5].lines[3]			包子是什么？是面包著馅，还是馅在等面？
+214	arch.youhun[5].lines[4]			我没有身体，但我有思想。有时我宁愿换回来。
+215	arch.youhun[5].lines[5]			上班的意义是什么？……领薪水。好，我想通了。
+216	arch.youhun[5].lines[6][0](+1)			胜利只是失败的另一种形式。……不是，我们真的赢了。
+217	arch.youhun[5].lines[7][0](+1)			输，是一种存在。我们存在得很成功。
+218	arch.youhun[5].lines[8][0](+1)			夜晚是白天的影子。我是人的影子。我们都很黑。
+219	arch.youhun[5].lines[9][0]			庞总问我「你的价值是什么」。我回答了两个小时。他睡著了。
+220	arch.youhun[5].lines[9][1]			庞总问我「你的价值是什么」。我答了两个钟头。他睡著了。
+221	arch.youhun[6].lines[0]			Yo yo！今晚的 vibe 很 chill，大家飘起来！
+222	arch.youhun[6].lines[1]			我生前在夜店打碟，死了在坟场打碟。观众一样不动。
+223	arch.youhun[6].lines[2]			Bro，这首歌 BPM 一百二，很适合跳尸。
+224	arch.youhun[6].lines[3]			我的歌单叫「Dead Beats」。很 fit。
+225	arch.youhun[6].lines[4]			赶尸人的铃，我 sample 来当 drop。僵尸兵全都会跳。
+226	arch.youhun[6].lines[5]			早上？Sorry，我不懂这个字。
+227	arch.youhun[6].lines[6][0](+1)			今晚的 headliner 是……月亮！
+228	arch.youhun[6].lines[8][0]			输了？没问题，我 play 一首 sad song，你们哭完就好了。
+229	arch.youhun[6].lines[8][1]			输了？没问题，我放首悲伤的歌，你们哭完就好。
+230	arch.youhun[6].lines[9][0](+1)			冼小姐说晚上太吵。我调小了……bass。
+231	arch.youhun[7].lines[0]			不……用……急……
+232	arch.youhun[7].lines[1]			我飘得很慢。我早上出门，晚上才到门口。
+233	arch.youhun[7].lines[2]			人家说「赶著投胎」。我不赶。我排了五十年，排第三千。
+234	arch.youhun[7].lines[3]			我吃一个包子，吃了一整个下午。很好吃喔。
+235	arch.youhun[7].lines[4]			庞总叫我快一点。我快了，从慢变成……慢一点点。
+236	arch.youhun[7].lines[5]			我回 ApaKhabar 要三天。不是不理你，是在想怎么回。
+237	arch.youhun[7].lines[6][0]			{N}……进……村……了？我……去……欢迎……他。（明天才到）
+238	arch.youhun[7].lines[6][1]			{N}……进……村……了？我……去……欢迎……他。（明天到）
+239	arch.youhun[7].lines[7][0](+1)			赢……了……？好……（三分钟后）耶。
+240	arch.youhun[7].lines[8][0]			割稻……要……慢慢……割……先……割得……靓。
+241	arch.youhun[7].lines[8][1]			割稻……要……慢慢……割……才……割得……漂亮。
+242	arch.youhun[7].lines[9][0](+1)			冼小姐要我今天交报告。我说：今天是哪一天？
+243	arch.zhiren[0].lines[0]			这个包包是纸扎 Lui Char，限量版，全阴间只有三个。
+244	arch.zhiren[0].lines[1]			我这双鞋是纸扎 Air Jordang。不能踩水洼，但很好看。
+245	arch.zhiren[0].lines[2][0]			Fake？不是 fake，是纸。两样东西不一样。
+246	arch.zhiren[0].lines[2][1]			假货？不是假货，是纸做的。两回事。
+247	arch.zhiren[0].lines[3]			我的表是纸扎劳力士。不会走，但永远是漂亮的十点十分。
+248	arch.zhiren[0].lines[4]			我每季都叫家人烧新款下来。他们说：你死了还这么会花？
+249	arch.zhiren[0].lines[5]			Darling，你的衣服是什么牌子？……没牌子？Oh no。
+250	arch.zhiren[0].lines[6][0](+1)			赢了！今晚穿纸扎 Chanai 庆祝！
+251	arch.zhiren[0].lines[7][0](+1)			输了……没关系，至少我输得很 stylish。
+252	arch.zhiren[0].lines[8][0]			庞总的公事包是人造皮。我一眼就看出来了。我是纸，我对假货很熟。
+253	arch.zhiren[0].lines[8][1]			庞总的公事包是假皮。我一眼就看得出来。我是纸，我很懂假货。
+254	arch.zhiren[0].lines[9][0]			夜晚出街要著黑色。纸扎 Padah，黑色限定。
+255	arch.zhiren[0].lines[9][1]			晚上出门要穿黑色。纸扎 Padah，黑色限定。
+256	arch.zhiren[1].lines[0]			今天会不会下雨？气象台说三成。三成很高的！
+257	arch.zhiren[1].lines[1]			化宝炉今天开了没？开了我就不走那边。
+258	arch.zhiren[1].lines[2]			有人在喝东西。他会不会打翻？我先站远一点。
+259	arch.zhiren[1].lines[3]			烟鬼走过来了！救命！
+260	arch.zhiren[1].lines[4]			我每天出门带三把伞。一把挡雨，一把挡水，一把挡你。
+261	arch.zhiren[1].lines[5]			我睡觉不敢流口水。
+262	arch.zhiren[1].lines[6][0]			夜晚露水重……我要揾件胶袋套住自己。
+263	arch.zhiren[1].lines[6][1]			晚上露水重……我要找个塑胶袋套住自己。
+264	arch.zhiren[1].lines[7][0](+1)			包子铺？蒸气！好多蒸气！我会变软！
+265	arch.zhiren[1].lines[8][0]			赢了！好！……不过大家别开香槟，会溅到的。
+266	arch.zhiren[1].lines[8][1]			赢了！好！……不过大家不要开香槟，会溅到。
+267	arch.zhiren[1].lines[9][0]			{N}进村？他是不是水鬼？不是？好，我放心一点了。
+268	arch.zhiren[1].lines[9][1]			{N}进村了？他是不是水鬼？不是？好，我放心一点。
+269	arch.zhiren[2].lines[0]			你看我的手，折过一千只纸鹤。有几只是我自己。
+270	arch.zhiren[2].lines[1]			别人整理头发，我整理折痕。今天这条折痕很完美。
+271	arch.zhiren[2].lines[2]			我今天早上把自己折小一半，方便坐巴士。
+272	arch.zhiren[2].lines[3]			你的衣服皱了。让我帮你折好。……不要动。
+273	arch.zhiren[2].lines[4]			艺术的最高境界：一张纸，不剪、不黏。我就是。
+274	arch.zhiren[2].lines[5]			有人把我折错了一角。我一整天都不舒服。
+275	arch.zhiren[2].lines[6][0]			包子要折十八个褶。我折了二十四个，每一个褶都是一件作品。
+276	arch.zhiren[2].lines[6][1]			包子要折十八个褶。我折了二十四个，每个褶都是一件作品。
+277	arch.zhiren[2].lines[7][0](+1)			赢了！我折一条纸龙庆祝！……折好已经是明天了。
+278	arch.zhiren[2].lines[8][0]			输了。无所谓，就像折错了，摊平再来。
+279	arch.zhiren[2].lines[8][1]			输了。没关系，就像折错了，摊平再来。
+280	arch.zhiren[2].lines[9][0]			{N}进村？我折了一个欢迎牌给他。他以为是菜单。
+281	arch.zhiren[2].lines[9][1]			{N}进村了？我折了一个欢迎牌给他。他以为是菜单。
+282	arch.zhiren[3].lines[0]			（举手抚额）啊……我是纸，我的命运，薄如纸！
+283	arch.zhiren[3].lines[1]			我生前是大戏班的纸扎道具。我记得每一句台词。
+284	arch.zhiren[3].lines[2]			今天的角色：一个很努力上班的纸人。演出时间：一个钟头。
+285	arch.zhiren[3].lines[3]			你知道吗，我哭戏最好看。但我不能哭，一哭就糊。所以我很压抑。
+286	arch.zhiren[3].lines[4]			导演说我表情太平面。我说：我是纸。
+287	arch.zhiren[3].lines[5]			每一天都是舞台，每一只鬼都是观众。今天没观众，因为大家在上班。
+288	arch.zhiren[3].lines[6][0]			（鞠躬）谢谢！谢谢！谢谢各位！……他们没有拍手。
+289	arch.zhiren[3].lines[6][1]			（鞠躬）谢谢！谢谢！谢谢各位！……他们没鼓掌。
+290	arch.zhiren[3].lines[7][0](+1)			（跪下）天啊！为什么要这样对我！……好，收工。
+291	arch.zhiren[3].lines[8][0]			庞总开会，我演了一个很专心的员工。他给了我「最佳表现奖」。
+292	arch.zhiren[3].lines[8][1]			庞总开会，我演了一个很专心的员工。他给了我「最佳表现」。
+293	arch.zhiren[3].lines[9][0](+1)			夜幕低垂……我的独白时间到了。
+294	arch.zhiren[4].lines[0]			您好，欢迎来到落魄村。请问有什么可以帮您？
+295	arch.zhiren[4].lines[1]			您的意见对我们很重要。请稍候，您的意见将被忽略。
+296	arch.zhiren[4].lines[2]			不好意思，这个问题超出我的服务范围。请按「返回主选单」。
+297	arch.zhiren[4].lines[3]			系统升级中，预计需要三到五个工作天。
+298	arch.zhiren[4].lines[4]			感谢您耐心等候。您前面还有三百二十位。
+299	arch.zhiren[4].lines[5]			我没有情绪，只有预设回复。……请你不要这样看著我。
+300	arch.zhiren[4].lines[6][0](+1)			恭喜您！您已成功战胜敌人。请为本次服务评分。
+301	arch.zhiren[4].lines[7][0](+1)			很遗憾，您的战斗未能完成。请重新尝试，或联络阿福。
+302	arch.zhiren[4].lines[8][0](+1)			欢迎新会员 {N}。您的会员编号是：四四四。
+303	arch.zhiren[4].lines[9][0]			冼小姐问我对工作满不满意。我回答：「请稍候，正在为您转接。」
+304	arch.zhiren[4].lines[9][1]			冼小姐问我满不满意这份工作。我答：「请稍候，正在为您转接。」
+305	arch.zhiren[5].lines[0]			少爷，您的茶已经准备好了。是冷的，因为我不能靠近火。
+306	arch.zhiren[5].lines[1]			我是夫人订的「豪华管家套装」。包烫衣、打扫、说「是的，少爷」。
+307	arch.zhiren[5].lines[2]	是的，少爺。		是的，少爷。
+308	arch.zhiren[5].lines[3]			少爷，您的鞋已擦好。床已铺好。您的 report……我不敢碰。
+309	arch.zhiren[5].lines[4]			管家守则第一条：永远不比主人早睡。所以我没睡过。
+310	arch.zhiren[5].lines[5]			我跟小纸出自同一间纸扎店。她是标准版，我是豪华版。她不承认。
+311	arch.zhiren[5].lines[6][0](+1)			恭喜少爷。我已准备好庆功纸扎香槟。请勿饮用。
+312	arch.zhiren[5].lines[7][0]			少爷辛苦了。我已准备好热毛巾——冻毛巾。
+313	arch.zhiren[5].lines[7][1]			少爷辛苦了。我已准备好热毛巾——冷毛巾。
+314	arch.zhiren[5].lines[8][0](+1)			少爷，{N}的房间已经准备好了。我放了一份纸扎欢迎礼。
+315	arch.zhiren[5].lines[9][0]			少爷，夜深了。请容我为您关灯。……灯是纸扎的，本来就没开。
+316	arch.zhiren[5].lines[9][1]			少爷，夜深了。请容许我帮您关灯。……灯是纸扎的，本来就没开。
+317	arch.zhiren[6].lines[0]			看什么看？！我是纸！没见过纸吗？！
+318	arch.zhiren[6].lines[1]			谁把我折了一角？！出来！
+319	arch.zhiren[6].lines[2]			我很容易生气。因为我很容易皱。两件事有关系。
+320	arch.zhiren[6].lines[3]			我生起气来会燃烧！……不行，不能燃烧。我会冷静。
+321	arch.zhiren[6].lines[4]			你再说一次「薄」字，我就……我就折你！
+322	arch.zhiren[6].lines[5]			最讨厌别人把我当草稿纸！
+323	arch.zhiren[6].lines[6][0]			赢了！！早就应该赢了！！为什么要这么久！！
+324	arch.zhiren[6].lines[6][1]			赢了！！早就该赢了！！怎么拖这么久！！
+325	arch.zhiren[6].lines[7][0](+1)			输了？！谁负责？！……我？好，我负责。
+326	arch.zhiren[6].lines[8][0](+1)			庞总说我脾气差。我马上说：我没有！！
+327	arch.zhiren[6].lines[9][0]			Bryan 拿我来擦汗！！我已经写了投诉信！！用他来写！！
+328	arch.zhiren[6].lines[9][1]			Bryan 拿我擦汗！！我已经写了投诉信！！用他来写！！
+329	arch.zhiren[7].lines[0]			今天的风好舒服……我想飞……
+330	arch.zhiren[7].lines[1]			我在想云是不是也是纸做的。
+331	arch.zhiren[7].lines[2]			啊，我又被风吹走了。没关系，风会带我去好地方。
+332	arch.zhiren[7].lines[3]			我做了个梦：我变成一架纸飞机。醒来以后，我真的在天上。
+333	arch.zhiren[7].lines[4]			如果我是风筝就好了。有一条线，就不会忘了回家。
+334	arch.zhiren[7].lines[5]			你说什么？我刚才在看小鸟。
+335	arch.zhiren[7].lines[6][0]			晚上的星星像一个个破洞，透出光来。原来天空也是纸做的。
+336	arch.zhiren[7].lines[6][1]			晚上的星星像小洞，透出光。原来天也是纸做的。
+337	arch.zhiren[7].lines[7][0](+1)			伐木……树好高……我想飘上去……
+338	arch.zhiren[7].lines[8][0]			赢了？……啊，对耶。好开心。我刚才在看云。
+339	arch.zhiren[7].lines[8][1]			赢了？……啊，对喔。好开心。我刚才在看云。
+340	arch.zhiren[7].lines[9][0]			{N}进村？他有没有翅膀？……没有？好可惜。
+341	arch.zhiren[7].lines[9][1]			{N}进村了？他有没有翅膀？……没有？好可惜。
+342	arch.zombie[0].lines[0]			子曰：跳而时习之，不亦乐乎。
+343	arch.zombie[0].lines[1]			按《大清律例》第三百条：僵尸不得弯腰。老夫一向守法。
+344	arch.zombie[0].lines[2]			你们这些后生，说话要有章法。「OK」这两个字，出自哪本经书？
+345	arch.zombie[0].lines[3]			老夫考了十次科举，第十一次……跳出了棺材。
+346	arch.zombie[0].lines[4]			礼不可废。见到阿福要作揖。作完揖，要找人扶起来。
+347	arch.zombie[0].lines[5]			老夫额头这张寻人启事，乃朝廷公文，闲杂人等不得撕。
+348	arch.zombie[0].lines[6]			古人云：劳心者治人，劳力者治于人。老夫两样都不做，老夫跳。
+349	arch.zombie[0].lines[7]			今日之后生，竟以手机代笔墨。老夫痛心。……Wi-Fi 密码是什么？
+350	arch.zombie[0].lines[8][0](+1)			月黑风高，正宜读书。可惜老夫的眼睛已经凸出来了。
+351	arch.zombie[0].lines[9][0]			棺木者，人生之终点，亦老夫之起点。
+352	arch.zombie[0].lines[9][1]			棺木，是人生的终点，也是老夫的起点。
+353	arch.zombie[1].lines[0]			你看我的姿势：直！这叫核心肌群！
+354	arch.zombie[1].lines[1]			别人练平板支撑一分钟。我练了两百年。
+355	arch.zombie[1].lines[2]			跳一下，燃烧零点五卡路里。我今天跳了一万下，你自己算。
+356	arch.zombie[1].lines[3]			我手伸直不是因为死了，是在练肩膀。
+357	arch.zombie[1].lines[4]			我的肌肉是硬的。全部都是硬的。字面上的意思。
+358	arch.zombie[1].lines[5]			蛋白质很重要。糯米是碳水，所以我不吃。不是因为怕。
+359	arch.zombie[1].lines[6][0]			劈柴是最好的 functional training。
+360	arch.zombie[1].lines[6][1]			砍柴是最好的功能性训练。
+361	arch.zombie[1].lines[7]			你看我的脸，零脂肪。因为没肉。
+362	arch.zombie[1].lines[8]			健身房不让我进，说我太硬，会弄坏机器。
+363	arch.zombie[1].lines[9][0]			赢了！这就是练 core 的成果！
+364	arch.zombie[1].lines[9][1]			赢了！这就是练核心的成果！
+365	arch.zombie[2].lines[0]			哎呀……我的膝盖……两百年没弯过，好痛。
+366	arch.zombie[2].lines[1]			每跳一下，我的腰都会「喀」一声。你听到了吗？
+367	arch.zombie[2].lines[2]			我不是不想做事，是关节不想。
+368	arch.zombie[2].lines[3]			天气潮湿，我的骨头会预报下雨。今晚会下。
+369	arch.zombie[2].lines[4]			有没有跌打酒？我的脚趾……哪一只？全部。
+370	arch.zombie[2].lines[5]			医生说我要多运动。我说：我只会跳，跳很痛。
+371	arch.zombie[2].lines[6]			天花姐介绍了一间跌打馆给我。师傅一推，我整个人翻过来了。
+372	arch.zombie[2].lines[7]			我想找一副软一点的棺材。最好有记忆棉。
+373	arch.zombie[2].lines[8][0]			输了……不是我不努力，是我的膝盖先投降了。
+374	arch.zombie[2].lines[8][1]			输了……不是我不努力，是膝盖先投降。
+375	arch.zombie[2].lines[9][0]			晚上很冷，我的骨头会痛。谁借我一条毯子？
+376	arch.zombie[2].lines[9][1]			晚上冷，我的骨头会痛。谁借条毯子？
+377	arch.zombie[3].lines[0]			月光照在坟头，我想起一首诗：「床前明月光……我没有床。」
+378	arch.zombie[3].lines[1]			我写了首新诗，叫《跳》。整首只有一个字：跳。
+379	arch.zombie[3].lines[2]			人生如棺，有进有出。……这句是不是很有深度？
+380	arch.zombie[3].lines[3]			我在咖啡店坐了一个下午，没点饮料。我只是想感受一下孤独。
+381	arch.zombie[3].lines[4]			寻人启事遮住我一只眼。我用另一只眼看世界，世界只剩一半的美。
+382	arch.zombie[3].lines[5]			我的日记本有三百页，全都在写月亮。
+383	arch.zombie[3].lines[6]			你知道僵尸为什么要伸直手吗？因为我们一直想拥抱，却抱不到。
+384	arch.zombie[3].lines[7][0]			今晚月色好美。（其实我想讲：我好闷。）
+385	arch.zombie[3].lines[7][1]			今晚月色真美。（其实我想说：我好无聊。）
+386	arch.zombie[3].lines[8][0](+1)			天亮了。又一天没人读我的诗。
+387	arch.zombie[3].lines[9][0]			输了。我会把这份痛，写成一首诗。题目：《又输》。
+388	arch.zombie[3].lines[9][1]			输了。我会把这份痛写成一首诗。题目：《又输了》。
+389	arch.zombie[4].lines[0]			你们以为我在跳？不是，我在跳舞！
+390	arch.zombie[4].lines[1]			一、二、三、跳！一、二、三、跳！……这支舞是我自己编的。
+391	arch.zombie[4].lines[2]			我最喜欢的舞：Hip Hop。因为有个 Hop。
+392	arch.zombie[4].lines[3]			有没有音乐？没有？没关系，我的膝盖会打拍子。
+393	arch.zombie[4].lines[4]			我参加过跳舞比赛。评审说我舞步单一。我说：这叫风格。
+394	arch.zombie[4].lines[5]			赶尸人摇铃，我以为是 DJ。跟著跳了三个村子。
+395	arch.zombie[4].lines[6]			跳舞最重要的是感情。我没有表情，所以全靠脚。
+396	arch.zombie[4].lines[7][0](+1)			赢了！来，大家一起跳！一、二、三、跳！
+397	arch.zombie[4].lines[8][0]			晚上是 party 时间！谁跟我一起跳？
+398	arch.zombie[4].lines[8][1]			晚上是派对时间！谁跟我跳？
+399	arch.zombie[4].lines[9][0]			割稻好有节奏感：割、割、跳；割、割、跳。
+400	arch.zombie[4].lines[9][1]			割稻很有节奏感：割、割、跳；割、割、跳。
+401	arch.zombie[5].lines[0]			做事要按程序。先填表，再盖章，再等三到五个工作天。
+402	arch.zombie[5].lines[1]			我在大清衙门当了四十年文员。我认得所有表格的编号。
+403	arch.zombie[5].lines[2]			额头这张寻人启事是我的工作证。过期了，要续。
+404	arch.zombie[5].lines[3]			你问我为什么不做事？因为你还没交申请表。
+405	arch.zombie[5].lines[4]			我已经退休两百年了，退休金还没批下来。应该快了。
+406	arch.zombie[5].lines[5]			午休时间是十二点到一点。十一点五十九分，我已经准备好了。
+407	arch.zombie[5].lines[6]			这件事不是我负责的。你去找第三号窗口。
+408	arch.zombie[5].lines[7]			我做事很稳当：不做，就不会错。
+409	arch.zombie[5].lines[8][0](+1)			冼小姐的表格少了一格「备注」。我帮她补上了。她很感动。
+410	arch.zombie[5].lines[9][0]			仓库交畀我，每件货都要登记、盖印、存档。出货就……再讲。
+411	arch.zombie[5].lines[9][1]			仓库交给我，每件货都要登记、盖章、存档。出货嘛……再说。
+412	arch.zombie[6].lines[0]			想当年，我一跳跳过万里长城。
+413	arch.zombie[6].lines[1]			我跟衙门师爷斗过，他的告示还是我教他写的。
+414	arch.zombie[6].lines[2]			你知道我以前在哪个衙门做事吗？皇宫！厨房！管酱油！
+415	arch.zombie[6].lines[3]			我的棺材是金丝楠木，是乾隆送的。……他忘了送给谁，我拿了。
+416	arch.zombie[6].lines[4]			我一个打十个阴兵！……十个稻草人。差不多啦。
+417	arch.zombie[6].lines[5]			我跳得比高铁还快。高铁不信，它没跟我比过。
+418	arch.zombie[6].lines[6]			我以前有七个老婆。全是纸扎的。
+419	arch.zombie[6].lines[7][0]			赢了？小场面。我当年一晚打赢三个村。
+420	arch.zombie[6].lines[7][1]			赢了？小场面。我当年一晚打赢三个村子。
+421	arch.zombie[6].lines[8][0](+1)			输了？我故意的，给对方一点面子。
+422	arch.zombie[6].lines[9][0]			{N}进村？叫他来听我讲故事，我的故事很长。
+423	arch.zombie[6].lines[9][1]			{N}进村了？叫他来听我讲故事，我的故事很长。
+424	arch.zombie[7].lines[1]			……（挥手）……
+425	arch.zombie[7].lines[2]			……你、你好。……（跳开）
+426	arch.zombie[7].lines[3]			……我不是不理你……我、我的寻人启事遮著脸，觉得比较安全。
+427	arch.zombie[7].lines[4]			……今天……天气……很好。
+428	arch.zombie[7].lines[5]			……可不可以……不要看著我？
+429	arch.zombie[7].lines[6]			……我、我包了个包子……给你。……不、不用谢。
+430	arch.zombie[7].lines[7]			……（跳到柱子后面）
+431	arch.zombie[7].lines[8][0](+1)			……{N}……你好。……（跳走）
+432	arch.zombie[7].lines[9][0](+1)			……赢、赢了。……（小小声）耶。
+433	arch.zombie[8].lines[0]			Bro，我现在 all in 冥币。下个月会 to the moon。
+434	arch.zombie[8].lines[1]			我在棺材铺买了三个单位收租。租客不会投诉，因为他们……在睡。
+435	arch.zombie[8].lines[2]			你要长线投资。像我，在棺材里 hold 了两百年。
+436	arch.zombie[8].lines[3]			我买了一种新币，叫「僵尸币」。它没跌过，因为它没动过。
+437	arch.zombie[8].lines[4]			被动收入很重要。我的被动收入是别人烧给我的纸扎。
+438	arch.zombie[8].lines[5]			我的投资建议：买低卖高。我自己是买高卖低。
+439	arch.zombie[8].lines[6]			庞总说 KPI，我说 ROI。我们聊不来。
+440	arch.zombie[8].lines[7][0](+1)			赢了！我要把战利品 reinvest！
+441	arch.zombie[8].lines[8][0](+1)			输了。没问题，这叫 buy the dip。
+442	arch.zombie[8].lines[9][0]			仓库是我的 portfolio。我每天 check 三次。
+443	arch.zombie[8].lines[9][1]			仓库是我的投资组合。我每天 check 三次。
+444	arch.zombie[9].lines[0]			那边……是不是有糯米？我闻到了！我闻到了！
+445	arch.zombie[9].lines[1]			我每天检查三次鞋底有没有沾到糯米。
+446	arch.zombie[9].lines[2]			糯米鸡、麻糬、糯米饭……我做噩梦都是这三样。
+447	arch.zombie[9].lines[3]			包子铺？包子里面有没有糯米？你确定？你发誓？
+448	arch.zombie[9].lines[4]			有人说珍珠奶茶的珍珠不是糯米。我还是不信。
+449	arch.zombie[9].lines[5]			我搬家了，因为隔壁是糯米田。……结果新家隔壁也是。
+450	arch.zombie[9].lines[6]			地上有一粒白色的东西！……是盐。我没事。我没事。
+451	arch.zombie[9].lines[7][0]			你、你派我去边度？？？
+452	arch.zombie[9].lines[7][1]			你、你派我去哪里？？？
+453	arch.zombie[9].lines[8][0]			晚上老鼠会不会把糯米带进屋里？我今晚不睡了。
+454	arch.zombie[9].lines[8][1]			晚上老鼠会不会把糯米带进屋？我今晚不睡了。
+455	arch.zombie[9].lines[9][0]			{N}进村？他身上有没有糯米味？我要先闻一闻。
+456	arch.zombie[9].lines[9][1]			{N}进村了？他身上有没有糯米味？我要先闻闻。
+457	enter.egui[0].lines[0]	旁白		一只饿鬼冲进村，直奔包子铺。
+458	enter.egui[0].lines[1]	G		包！包！包！……你好，我叫{n}。包！
+459	enter.egui[0].toast			冲进村：「包！包！包！」
+460	enter.egui[1].lines[0]	G		请问员工餐是几点？
+461	enter.egui[1].lines[1]	阿福		你还没开始上班。
+462	enter.egui[1].lines[2]	G		所以我先问清楚。
+463	enter.egui[1].toast			第一句问员工餐几点。
+464	enter.egui[2].lines[0]	旁白		一只饿鬼在村口嗅了很久，跟著鼻子走进来。
+465	enter.egui[2].lines[1]	G		包子铺、宵夜摊、还有……谁家在煎蛋？
+466	enter.egui[2].toast			跟著鼻子走进村。
+467	enter.egui[3].lines[0]	G		我是美食部落客。你们村有什么招牌菜？
+468	enter.egui[3].lines[1](+2)	阿福		寿包。
+469	enter.egui[3].lines[2]	G		好，我会写一篇真心评价。
+470	enter.egui[3].toast			一来就要试招牌菜。
+471	enter.egui[4].lines[0]	旁白		饿鬼进村之前，先在路边捡了三粒饭。
+472	enter.egui[4].lines[1]	G		不要浪费。你好，我叫{n}。
+473	enter.egui[4].toast			进村前先捡了三粒饭。
+474	enter.egui[5].lines[0]	G		（从背包拿出一支锅铲）我来应征厨师。
+475	enter.egui[5].lines[1](+1)	阿福		我们请的是杂工。
+476	enter.egui[5].lines[2]	G		……杂工也要吃饭的嘛。我来煮。
+477	enter.egui[5].toast			带著锅铲来应征。
+478	enter.egui[6].lines[0]	G		我在减肥，不要带我经过包子铺。
+479	enter.egui[6].lines[1]	阿福		你住在包子铺隔壁。
+480	enter.egui[6].toast			「我在减肥。」——住包子铺隔壁。
+481	enter.egui[7].lines[0]	G		我是晚上才动的。白天当我不存在。
+482	enter.egui[7].lines[1]	阿福		现在是晚上。
+483	enter.egui[7].lines[2]	G		……那宵夜在哪？
+484	enter.egui[7].toast			第一句问宵夜在哪。
+485	enter.egui[8].lines[0]	G		这个村子……有包子。根据我的研究，包子是……
+486	enter.egui[8].lines[1]	阿福		你可以先上班再说。
+487	enter.egui[8].lines[2]	G		……好。我会一边做一边讲。
+488	enter.egui[8].toast			进村就开始讲包子历史。
+489	enter.egui[9].lines[0]	G		饿……也是一种饱。
+490	enter.egui[9].lines[1]	阿福		你确定？
+491	enter.egui[9].lines[2]	G		不确定。有包子吗？
+492	enter.egui[9].toast			「饿也是一种饱。……有包子吗？」
+493	enter.shuigui[0].lines[0]	旁白		村口出现一串湿脚印，一路滴到阿福面前。
+494	enter.shuigui[0].lines[1]	G		不好意思，把你的地板滴湿了。
+495	enter.shuigui[0].toast			一路滴著水进村。
+496	enter.shuigui[1].lines[0]	旁白		村口的水洼冒了几个泡，一只水鬼从里面爬出来。
+497	enter.shuigui[1].lines[1]	G		这个水洼好浅，我爬了好久。
+498	enter.shuigui[1].toast			从村口的水洼爬出来。
+499	enter.shuigui[2].lines[0]	G		（吹一下哨子，喷出一点水）大家好！我是{n}，游泳教练！
+500	enter.shuigui[2].lines[1]	阿福		我们村没有游泳池。
+501	enter.shuigui[2].lines[2]	G		……我可以等下雨。
+502	enter.shuigui[2].toast			吹完哨子喷出了一点水。
+503	enter.shuigui[3].lines[0]	G		有没有水？快点！我快干了！
+504	enter.shuigui[3].lines[1]	旁白		阿福递了一桶水。水鬼整桶淋在自己头上。
+505	enter.shuigui[3].lines[2]	G		……好多了。你好。
+506	enter.shuigui[3].toast			进村第一件事：要一桶水淋头。
+507	enter.shuigui[4].lines[0]	G		Hi！（递名片，名片是湿的）我是猎头。你有没有兴趣……
+508	enter.shuigui[4].lines[2]	G		OK，那我先当你的员工。我们慢慢聊。
+509	enter.shuigui[4].toast			递上一张湿掉的名片。
+510	enter.shuigui[5].lines[0]	G		我带了伴手礼：一条鱼。牠是我朋友，不要吃牠。
+511	enter.shuigui[5].toast			带了一条鱼当伴手礼——不准吃。
+512	enter.shuigui[6].lines[0]	旁白		水鬼一进村，天就开始下毛毛雨。
+513	enter.shuigui[6].lines[1]	G		你看，天都为我们的相遇流泪。
+514	enter.shuigui[6].lines[2]	阿福		……你可以叫它停吗？
+515	enter.shuigui[6].toast			他一进村就开始下雨。
+516	enter.shuigui[7].lines[0]	G		（从背后拿出三个塑胶瓶）我在你们村口的河里捡到的。谁丢的？
+517	enter.shuigui[7].toast			进村先交出三个塑胶瓶。
+518	enter.shuigui[8].lines[0]	G		Yo bro！这里的浪怎么样？
+519	enter.shuigui[8].lines[1]	阿福		我们在山里。
+520	enter.shuigui[8].lines[2]	G		……Chill，我冲水洼也行。
+521	enter.shuigui[8].toast			「这里的浪怎么样？」
+522	enter.shuigui[9].lines[0]	旁白		村口的水井传出「咯咯」声。一只水鬼从井口爬出来，手上拿著扳手。
+523	enter.shuigui[9].lines[1]	G		你这口井的管子漏水。顺手帮你修好了。
+524	enter.shuigui[9].toast			从井口爬出来，顺手修好了水管。
+525	enter.xiaogui[0].lines[0]	旁白		仓库门口的地板动了一下，一只小鬼从缝隙钻出来。
+526	enter.xiaogui[0].lines[1]	G		嘻嘻，我早就在这里了。你们现在才看到我而已。
+527	enter.xiaogui[0].toast			从地板缝钻出来：「我早就在这里。」
+528	enter.xiaogui[1].lines[0]	旁白		一只小鬼飞快地跑进村，手上抱著一袋东西。
+529	enter.xiaogui[1].lines[1]	阿福		袋子里是什么？
+530	enter.xiaogui[1].lines[2]	G		我的行李。……还有你的钱包。还你。
+531	enter.xiaogui[1].toast			进村顺手把钱包还给阿福。
+532	enter.xiaogui[2].lines[0]	G		Hi！我是{n}，我来当 CEO。
+533	enter.xiaogui[2].lines[2]	G		OK，那我当杂工的 CEO。
+534	enter.xiaogui[2].toast			「我来当 CEO。」
+535	enter.xiaogui[3].lines[0]	旁白		小鬼进村时，顺手捡了三颗石头、一条鞋带和一颗钮扣。
+536	enter.xiaogui[3].lines[1]	G		收藏品。你好。
+537	enter.xiaogui[3].toast			进村顺手捡了三样「收藏品」。
+538	enter.xiaogui[4].lines[0]	G		为什么你叫阿福？为什么你这么累？为什么这里这么黑？
+539	enter.xiaogui[4].lines[1]	阿福		……你可以先去上班吗？
+540	enter.xiaogui[4].toast			一来就问了十个「为什么」。
+541	enter.xiaogui[5].lines[0]	G		（拍拍身上的灰）唉，路途遥远。年轻人，有茶吗？
+542	enter.xiaogui[5].lines[1]	阿福		……你叫我年轻人？
+543	enter.xiaogui[5].lines[2]	G		我已经死了一百年了。
+544	enter.xiaogui[5].toast			小小一只，叫阿福「年轻人」。
+545	enter.xiaogui[6].lines[0]	旁白		阿福走过村口，椅子突然自己移开了。
+546	enter.xiaogui[6].lines[1]	G		嘻嘻！新人报到！
+547	enter.xiaogui[6].toast			报到礼物：移开阿福的椅子。
+548	enter.xiaogui[7].lines[0]	G		早安！打扰了！请多多指教！我可以进来吗？
+549	enter.xiaogui[7].lines[2]	G		谢谢！麻烦了！对不起！
+550	enter.xiaogui[7].toast			一进村说了十次「谢谢」。
+551	enter.xiaogui[8].lines[0]	G		到了！有什么要送？有什么要拿？我一天可以跑两百趟！
+552	enter.xiaogui[8].toast			「有什么要送？我跑得很快！」
+553	enter.xiaogui[9].lines[0]	旁白		小鬼从村口探头进来，看了很久。
+554	enter.xiaogui[9].lines[1]	G		你们村……晚上有开灯吗？
+555	enter.xiaogui[9].toast			第一句问晚上有没有开灯。
+556	enter.youhun[0].lines[0]	旁白		一阵凉风吹过，一只游魂慢慢飘进村。
+557	enter.youhun[0].lines[1]	G		请问……这里可以住吗？我飘了好久。
+558	enter.youhun[0].toast			飘了好久，终于有地方住。
+559	enter.youhun[10].lines[0]	G		有没有 Wi-Fi？
+560	enter.youhun[10].lines[2]	G		……也好，我专心工作。
+561	enter.youhun[10].toast			第一句就问有没有 Wi-Fi。
+562	enter.youhun[1].lines[0]	G		不好意思，我本来是要去隔壁村的。
+563	enter.youhun[1].lines[1]	阿福		隔壁村在另一个方向。
+564	enter.youhun[1].lines[2]	G		……那我先住下。反正我也不认得路回去。
+565	enter.youhun[1].toast			本来要去隔壁村，走错来了这里。
+566	enter.youhun[2].lines[0]	G		你好！恭喜你被抽中，可以免费试用我们的来世保险！
+567	enter.youhun[2].lines[1]	阿福		我是招你来工作，不是买保险。
+568	enter.youhun[2].lines[2]	G		可以两样一起做。
+569	enter.youhun[2].toast			一进村就推销保险。
+570	enter.youhun[3].lines[0]	旁白		一只游魂极速飘进村，飘过头，又飘回来。
+571	enter.youhun[3].lines[1]	G		煞不住，不好意思。
+572	enter.youhun[3].toast			飘太快，煞不住。
+573	enter.youhun[4].lines[0]	G		这个村子……我年轻时来过。那时还没有这个村子。
+574	enter.youhun[4].toast			「我年轻时来过……」
+575	enter.youhun[5].lines[0]	G		你好！我叫{n}。听说你们村有很多八卦？
+576	enter.youhun[5].lines[1]	阿福		……没有。
+577	enter.youhun[5].lines[2]	G		有的，现在有我了。
+578	enter.youhun[5].toast			「听说你们村有很多八卦？」
+579	enter.youhun[6].lines[0]	G		Yo！What's up 落魄村！Make some noise！
+580	enter.youhun[6].lines[1]	旁白		全村一片寂静。
+581	enter.youhun[6].lines[2]	G		……观众好冷。
+582	enter.youhun[6].toast			Yo！What's up 落魄村！……没人回应。
+583	enter.youhun[7].lines[0]	G		我是谁？我为什么在这里？我要去哪里？
+584	enter.youhun[7].lines[1]	阿福		你是{n}，来打工的，要去伐木场。
+585	enter.youhun[7].lines[2]	G		……很实际。我喜欢。
+586	enter.youhun[7].toast			「我是谁？」「你是来打工的。」
+587	enter.youhun[8].lines[0]	G		哇！好漂亮的村子！好多坟！好多树！好黑！好开心！
+588	enter.youhun[8].toast			「好黑！好开心！」
+589	enter.youhun[9].lines[0]	旁白		远处有一只游魂正在飘过来。
+590	enter.youhun[9].lines[1]	旁白		……一分钟后，他还在远处。
+591	enter.youhun[9].lines[2]	G		我……到……了……
+592	enter.youhun[9].toast			招了他一会儿，他还在路上。
+593	enter.zhiren[0].lines[0]	旁白		化宝炉冒出一阵烟，一个纸人从天上飘下来，落地前翻了两个筋斗。
+594	enter.zhiren[0].lines[1]	G		送货到！请签收。
+595	enter.zhiren[0].toast			从天上飘下来：「请签收。」
+596	enter.zhiren[1].lines[0]	旁白		一阵风把纸人吹进村，贴在鬼宅门口。
+597	enter.zhiren[1].lines[1]	G		不好意思……可以把我撕下来吗？轻一点。
+598	enter.zhiren[1].toast			被风吹进村，贴在门口。
+599	enter.zhiren[2].lines[0]	G		（落地，拍一拍纸扎西装）Darling，这里有没有 VIP 房？
+600	enter.zhiren[2].lines[1]	阿福		有。就是棺材铺。
+601	enter.zhiren[2].lines[2]	G		……好吧。
+602	enter.zhiren[2].toast			第一句问有没有 VIP 房。
+603	enter.zhiren[3].lines[0]	G		这附近有没有河？有没有井？有没有人抽烟？
+604	enter.zhiren[3].lines[1]	阿福		有化宝炉。
+605	enter.zhiren[3].lines[2]	G		……（在村口站了三分钟才肯走进来）
+606	enter.zhiren[3].toast			问清楚有没有水有没有火才肯进村。
+607	enter.zhiren[4].lines[0]	旁白		纸人进村第一件事，是把自己摊平，重新折一次。
+608	enter.zhiren[4].lines[1]	G		路上皱了。现在好了。你好，我是{n}。
+609	enter.zhiren[4].toast			进村先把自己重新折一遍。
+610	enter.zhiren[5].lines[0]	G		（张开双手）我——来——了！
+611	enter.zhiren[5].lines[1]	G		这一刻，我等了一辈子！……其实是烧了三分钟。
+612	enter.zhiren[5].toast			「我——来——了！」
+613	enter.zhiren[6].lines[0]	G		你好。欢迎使用纸人服务。请选择语言：粤语请按一，中文请按二。
+614	enter.zhiren[6].lines[1]	阿福		……二？
+615	enter.zhiren[6].lines[2]	G		已选择：二。正在为您转接……转接失败。我自己做吧。
+616	enter.zhiren[6].toast			「粤语请按一，中文请按二。」
+617	enter.zhiren[7].lines[0]	G		少爷。（深深鞠躬）夫人吩咐我来照顾您。
+618	enter.zhiren[7].lines[1]	阿福		我妈又烧了一个？
+619	enter.zhiren[7].lines[2]	G		是豪华版，包烫衣服。
+620	enter.zhiren[7].toast			「少爷，夫人吩咐我来照顾您。」
+621	enter.zhiren[8].lines[0]	G		谁烧我下来的？！烧得我一个角都焦了！
+622	enter.zhiren[8].lines[1]	阿福		……你好。
+623	enter.zhiren[8].lines[2]	G		……你好。我叫{n}。我很生气。
+624	enter.zhiren[8].toast			一来就生气：「一个角焦了！」
+625	enter.zhiren[9].lines[0]	旁白		纸人随风飘进村，在半空停了一下，好像不想落地。
+626	enter.zhiren[9].lines[1]	G		啊……到了吗？我还想多飞一下。
+627	enter.zhiren[9].toast			「到了吗？我还想多飞一下。」
+628	enter.zombie[0].lines[0]	旁白		一只僵尸兵从村口跳进来——直接撞上门框。
+629	enter.zombie[0].lines[1]	G		……门口太矮。不关我的事。
+630	enter.zombie[0].toast			咚！门口太矮！
+631	enter.zombie[10].lines[0]	G		（在门口停下，嗅了十下）……这里没糯米吧？你确定？
+632	enter.zombie[10].lines[1]	阿福		……右手边是糯米田。
+633	enter.zombie[10].lines[2]	G		（从左边跳进去）
+634	enter.zombie[10].toast			一进村先闻有没有糯米。
+635	enter.zombie[11].lines[0]	G		Bro，这个村子位置不错。我想入股。
+636	enter.zombie[11].lines[1]	阿福		你有什么资产？
+637	enter.zombie[11].lines[2]	G		一副棺材，一张寻人启事，还有很多潜力。
+638	enter.zombie[11].toast			一进村就问能不能入股。
+639	enter.zombie[12].lines[0]	旁白		一只僵尸兵在村口站了很久，跳一步，退一步。
+640	enter.zombie[12].lines[1]	G		……我、我可以进来吗？
+641	enter.zombie[12].toast			在村口犹豫了半小时才跳进来。
+642	enter.zombie[1].lines[0]	旁白		远处传来铃声：叮、叮、叮。一排僵尸跟著节奏跳过来。
+643	enter.zombie[1].lines[1]	旁白		铃声停了。其他僵尸跳走了，只剩一只。
+644	enter.zombie[1].lines[2]	G		……我是不是跳错站了？
+645	enter.zombie[1].toast			叮、叮、叮……我跳错站了？
+646	enter.zombie[2].lines[0]	旁白		新来的僵尸兵，额头的寻人启事刚好遮住两只眼，他在村口原地转了三圈。
+647	enter.zombie[2].lines[1]	G		请问……这里是不是落魄村？
+648	enter.zombie[2].lines[2]	阿福		你对著的那个是树。
+649	enter.zombie[2].toast			寻人启事遮住眼，我对著树报到。
+650	enter.zombie[3].lines[0]	G		新人报到！（鞠躬）
+651	enter.zombie[3].lines[1]	旁白		他弯下去之后，就再也没起来。
+652	enter.zombie[3].lines[2]	G		……可以找个人扶我吗？
+653	enter.zombie[3].toast			鞠了个躬，起不来了。
+654	enter.zombie[4].lines[0]	旁白		一辆阴间 Tumpang 在村口急停。僵尸兵跳下车，司机一踩油门跑了。
+655	enter.zombie[4].lines[1]	G		我还没付钱……他也还没给我评分。
+656	enter.zombie[4].toast			搭 Tumpang 来，司机吓得不收钱。
+657	enter.zombie[5].lines[0]	G		（双手递上一张纸，手伸直递了一分钟）我的履历。
+658	enter.zombie[5].lines[1]	阿福		「专长：跳。经验：两百年。期望薪资：不要有糯米。」……录取了。
+659	enter.zombie[5].toast			带了份履历，专长：跳。
+660	enter.zombie[6].lines[0]	旁白		新来的僵尸兵一边跳一边转圈，最后摆了个姿势。
+661	enter.zombie[6].lines[1]	G		这支舞叫《初到贵村》。谢谢！
+662	enter.zombie[6].toast			跳著舞进村，还摆了姿势。
+663	enter.zombie[7].lines[0]	G		学生拜见村长。按礼，应三跪九叩。
+664	enter.zombie[7].lines[1]	G		……但学生跪不了。可以用跳代替吗？
+665	enter.zombie[7].toast			想三跪九叩，结果跳了九下。
+666	enter.zombie[8].lines[0]	G		（跳进村，在门口做了十下深蹲——没蹲下去）
+667	enter.zombie[8].lines[1]	G		热身完成。健身房在哪？
+668	enter.zombie[8].toast			一进村就问健身房在哪。
+669	enter.zombie[9].lines[0]	G		哎……哎……哎……（每跳一下喊一声）
+670	enter.zombie[9].lines[1]	G		到、到了……有没有跌打酒？
+671	enter.zombie[9].toast			每跳一下喊一声「哎」。
+672	feud.aircon:fight[0].lines[0]	A		二十八！
+673	feud.aircon:fight[0].lines[1]	B		十六！
+674	feud.aircon:friends[0].lines[0](+1)	A		二十二度。
+675	feud.aircon:friends[0].lines[2]	A		……我们今天不用吵架，有点不习惯。
+676	feud.aircon:rivals[0].lines[0]	A		遥控器在哪？
+677	feud.aircon:rivals[0].lines[1]	B		不知道。
+678	feud.aircon:rivals[0].lines[2]	A		你坐在上面。
+679	feud.aircon:united[0].lines[0]	A		庞总办公室几度？
+680	feud.aircon:united[0].lines[1]	B		二十二。
+681	feud.aircon:united[0].lines[2]	A		今晚去他那里睡？
+682	feud.aircon:united[0].lines[3]	B		我带枕头。
+683	feud.bones:fight[0].lines[1]	B		我骨头比你多！
+684	feud.bones:friends[0].lines[0]	A		今天搬什么？
+685	feud.bones:friends[0].lines[1]	B		搬去哪都行，我在上面跳。
+686	feud.bones:friends[0].lines[2]	A		好。（捧起整间屋）
+687	feud.bones:rivals[0].lines[0]	B		我今天两百零六根。
+688	feud.bones:united[0].lines[0]	A		庞总今天弯腰了吗？
+689	feud.bones:united[0].lines[1]	B		没有。他还在怕。
+690	feud.buffet:fight[0].lines[0]	A		这盘是我的！
+691	feud.buffet:fight[0].lines[1]	B		我等了五百年！
+692	feud.buffet:friends[0].lines[0]	A		你闻完了没？我可以吃了吗？
+693	feud.buffet:friends[0].lines[1]	B		等一下，我在闻叉烧包的灵魂。
+694	feud.buffet:friends[0].lines[2]	A		好。慢慢闻。
+695	feud.buffet:rivals[0].lines[0]	A		今晚 buffet 七点开。我六点去排队。
+696	feud.buffet:rivals[0].lines[1]	B		我五点已经在那里了。
+697	feud.buffet:rivals[0].lines[2]	A		……我四点去。
+698	feud.buffet:rivals[0].lines[3]	B		我昨晚就在那里了。
+699	feud.buffet:united[0].lines[0]	A		Bryan 今晚又说不吃。
+700	feud.buffet:united[0].lines[1]	B		我们坐在他旁边。
+701	feud.buffet:united[0].lines[2]	A		他吃一口，我吃十口。
+702	feud.buffet:united[0].lines[3]	B		他吃一口，我闻完他那盘。
+703	feud.clumsy:fight[0].lines[0]	A		你撞我！
+704	feud.clumsy:fight[0].lines[1]	B		你吓我！
+705	feud.clumsy:friends[0].lines[0]	B		我要摔了！
+706	feud.clumsy:friends[0].lines[1]	A		我闪！
+707	feud.clumsy:friends[0].lines[2]	B		没撞到！好！
+708	feud.clumsy:rivals[0].lines[2](+1)	A		哇啊！
+709	feud.clumsy:rivals[0].lines[3]	B		（再摔）
+710	feud.clumsy:united[0].lines[0]	A		冼小姐今天摔倒了。
+711	feud.clumsy:united[0].lines[1]	B		她要填工伤表。
+712	feud.clumsy:united[0].lines[3]	B		我们帮她递笔。
+713	feud.cold_heat:fight[0].lines[0]	A		你走开一点。
+714	feud.cold_heat:fight[0].lines[1]	B		你先走开。
+715	feud.cold_heat:friends[0].lines[0]	A		今天几度？
+716	feud.cold_heat:friends[0].lines[1]	B		你站近一点就刚刚好。
+717	feud.cold_heat:friends[0].lines[2]	A		我们是全村最好用的冷气机。
+718	feud.cold_heat:friends[1].lines[0]	B		我今天没融化任何东西。
+719	feud.cold_heat:friends[1].lines[1]	A		我今天没冻到任何人。
+720	feud.cold_heat:friends[1].lines[2]	B		我们进步了。
+721	feud.cold_heat:rivals[0].lines[0]	A		你走过我家，我的雪人没了头。
+722	feud.cold_heat:rivals[0].lines[1]	B		你走过我家，我的茶变成冰块。
+723	feud.cold_heat:rivals[0].lines[2]	A		扯平。
+724	feud.cold_heat:rivals[0].lines[3]	B		不扯平，我的茶比较贵。
+725	feud.cold_heat:united[0].lines[0]	A		冼小姐今天又说要办 team building。
+726	feud.cold_heat:united[0].lines[1]	B		我们一起去。
+727	feud.cold_heat:united[0].lines[2]	A		我负责冷场。
+728	feud.cold_heat:united[0].lines[3]	B		我负责暖场——热到她走。
+729	feud.debt:fight[0].lines[1]	A		再借一次！
+730	feud.debt:friends[0].lines[0]	B		今天包了几个？
+731	feud.debt:friends[0].lines[1]	A		一百个。
+732	feud.debt:friends[0].lines[2]	B		划掉一百块。还差三万七千九。
+733	feud.debt:friends[0].lines[3]	A		好有成就感。
+734	feud.debt:rivals[0].lines[0]	A		讨债鬼，借我一块。
+735	feud.debt:rivals[0].lines[1]	B		你知不知道你欠我多少？
+736	feud.debt:rivals[0].lines[2]	A		知道，所以我想凑个整数。
+737	feud.debt:united[0].lines[0]	A		庞总今天又说要「投资」。
+738	feud.debt:united[0].lines[1]	B		我记下了。他欠我们两次。
+739	feud.debt:united[0].lines[2]	A		那我们一起去收。
+740	feud.debt:united[0].lines[3]	B		带红油。
+741	feud.diva:fight[0].lines[0]	A		香蕉园是我的！
+742	feud.diva:fight[0].lines[1]	B		芒果树是我的！
+743	feud.diva:friends[0].lines[1]	A		明天。你呢？
+744	feud.diva:friends[0].lines[2]	B		也是明天。
+745	feud.diva:friends[0].lines[3]	A		那我们一起等。
+746	feud.diva:rivals[0].lines[1]	B		（伸手过来关了她的灯）
+747	feud.diva:rivals[0].lines[2]	A		……嘻嘻。
+748	feud.diva:united[0].lines[0]	A		Bryan 今晚又在篮球场。
+749	feud.diva:united[0].lines[1]	B		他听得到笑声吗？
+750	feud.diva:united[0].lines[2]	A		很远很远那种。
+751	feud.face:fight[0].lines[0]	A		我才恐怖！
+752	feud.face:friends[0].lines[0]	A		今天有客人吗？
+753	feud.face:friends[0].lines[1]	B		没有。全被吓跑了。
+754	feud.face:friends[0].lines[2]	A		好，业绩稳定。
+755	feud.face:rivals[0].lines[1]	B		为什么问我？！
+756	feud.face:united[0].lines[0]	A		Bryan 今天又说他是全村最帅。
+757	feud.face:united[0].lines[1]	B		我们一起去问他。
+758	feud.face:united[0].lines[2]	A		「你漂亮吗？」
+759	feud.face:united[0].lines[3]	B		「为什么你有我没有？！」
+760	feud.fruit:fight[0].lines[0]	A		椰子！
+761	feud.fruit:fight[0].lines[1]	B		榴梿！
+762	feud.fruit:friends[0].lines[0]	A		今天有水果掉下来吗？
+763	feud.fruit:friends[0].lines[1]	B		没有。很平安。
+764	feud.fruit:friends[0].lines[2]	A		我们的讲座有效。
+765	feud.fruit:rivals[0].lines[0]	A		今天椰子掉了三个。
+766	feud.fruit:rivals[0].lines[1]	B		香蕉园没有榴梿树。
+767	feud.fruit:rivals[0].lines[2]	A		所以你又输了。
+768	feud.fruit:united[0].lines[0]	A		Bryan 今天又在树下打球。
+769	feud.fruit:united[0].lines[1]	B		我们要不要提醒他？
+770	feud.fruit:united[0].lines[2]	A		……等他打完再说。
+771	feud.height:fight[0].lines[1]	B		我跳得比你高！
+772	feud.height:friends[0].lines[0]	A		上来，站我肩膀上。
+773	feud.height:friends[0].lines[1]	B		我看到隔壁村了！
+774	feud.height:friends[0].lines[2]	A		他们在做什么？
+775	feud.height:friends[0].lines[3]	B		他们在看我们。
+776	feud.height:rivals[0].lines[1]	B		你看什么？往下看。我在你膝盖那里跳。
+777	feud.height:united[0].lines[0]	A		Bryan 今天又找我们打三对一。
+778	feud.height:united[0].lines[1]	B		我们两个，加上他自己。
+779	feud.height:united[0].lines[2]	A		很公平。
+780	feud.laugh_fear:fight[0].lines[0](+1)	A		哈哈哈！
+781	feud.laugh_fear:fight[0].lines[1]	B		不要笑我！
+782	feud.laugh_fear:friends[0].lines[0]	A		哈哈，你今天跳得好高！
+783	feud.laugh_fear:friends[0].lines[1]	B		谢谢！我练了好久！
+784	feud.laugh_fear:rivals[0].lines[0](+2)	A		哈——
+785	feud.laugh_fear:rivals[0].lines[2](+1)	A		哈哈哈哈！
+786	feud.laugh_fear:rivals[0].lines[3]	B		哇啊！！
+787	feud.laugh_fear:united[0].lines[0]	A		冼小姐又发了一份三千页的手册。
+788	feud.laugh_fear:united[0].lines[1]	B		我们一起坐在她门口，不笑，不怕。
+789	feud.laugh_fear:united[0].lines[2]	A		……面无表情。
+790	feud.lights:fight[0].lines[1]	B		你滴到我身上了！
+791	feud.lights:friends[0].lines[0]	A		今晚下雨，你冷不冷？
+792	feud.lights:friends[0].lines[1]	B		不冷，你遮著我。
+793	feud.lights:friends[0].lines[2]	A		你照著我。
+794	feud.lights:rivals[0].lines[0]	A		租伞送光。
+795	feud.lights:rivals[0].lines[1]	B		租光送伞。
+796	feud.lights:rivals[0].lines[2]	A		……我们两摊都没收钱。
+797	feud.lights:united[0].lines[0]	A		Bryan 的篮球灯今晚很亮。
+798	feud.lights:united[0].lines[1]	B		他还在找他的球。
+799	feud.lights:united[0].lines[2]	A		不要告诉他。
+800	feud.long:fight[0].lines[1](+1)	B		我比你高！
+801	feud.long:friends[0].lines[0]	A		今天晒了几件衣服？
+802	feud.long:friends[0].lines[1]	B		三十件。你的舌头撑得住吗？
+803	feud.long:friends[0].lines[2]	A		（含糊）撑得住。
+804	feud.long:rivals[0].lines[0]	A		我今天长了一公分。
+805	feud.long:rivals[0].lines[1]	B		我多伸两公分。
+806	feud.long:rivals[0].lines[2]	A		那我……（舌头打了个结）
+807	feud.long:united[0].lines[0]	A		庞总的新尺在哪？
+808	feud.long:united[0].lines[1]	B		他收在抽屉里。
+809	feud.long:united[0].lines[2]	A		我的舌头伸得进抽屉。
+810	feud.missing:fight[0].lines[0]	A		你有头没脸！
+811	feud.missing:fight[0].lines[1]	B		你有脸没头！
+812	feud.missing:friends[0].lines[0]	A		今天我的头可以放你肩膀上吗？
+813	feud.missing:friends[0].lines[1]	B		可以。今天我的脸就是你。
+814	feud.missing:rivals[0].lines[1]	B		我今天没脸见了二十个客户。
+815	feud.missing:rivals[0].lines[2]	A		……你赢了。
+816	feud.missing:united[0].lines[0]	A		冼小姐的照片挂在大厅。
+817	feud.missing:united[0].lines[1]	B		我已经对著她的笑容练了一晚。
+818	feud.missing:united[0].lines[2]	A		练成了吗？
+819	feud.missing:united[0].lines[3]	B		没脸，练不了。
+820	feud.phone:fight[0].lines[0]	A		我先充！
+821	feud.phone:fight[0].lines[1]	B		我先占位！
+822	feud.phone:friends[0].lines[0]	A		你拍到我赢的那一下了吗？
+823	feud.phone:friends[0].lines[1]	B		拍了！还有慢动作！
+824	feud.phone:friends[0].lines[2]	A		我要拿来当头像！
+825	feud.phone:rivals[0].lines[0](+1)	A		三点。
+826	feud.phone:rivals[0].lines[2]	A		你又来抢插座？
+827	feud.phone:united[0].lines[0]	A		庞总的平板 1%。
+828	feud.phone:united[0].lines[1]	B		萤幕上那张自拍很好看。
+829	feud.phone:united[0].lines[2]	A		他没删？
+830	feud.phone:united[0].lines[3]	B		他不会删。
+831	feud.poor:friends[0].lines[0]	A		今天我教你：怎么用一块钱过一个礼拜。
+832	feud.poor:friends[0].lines[1]	B		我教你：怎么有一万也装只有一块。
+833	feud.poor:friends[0].lines[2]	A		我们是最强理财组合。
+834	feud.poor:rivals[0].lines[0]	A		你今天花了多少？
+835	feud.poor:rivals[0].lines[1]	B		零。你呢？
+836	feud.poor:rivals[0].lines[2]	A		零。……但我没钱，所以我赢。
+837	feud.poor:rivals[0].lines[3]	B		我有钱也不花，所以我赢。
+838	feud.poor:united[0].lines[0]	A		冼小姐又说要凑钱。
+839	feud.poor:united[0].lines[1]	B		我们一起请病假。
+840	feud.poor:united[0].lines[2]	A		病假不用钱。
+841	feud.upside:fight[0].lines[1]	B		先回答我的谜语！
+842	feud.upside:friends[0].lines[0]	B		谜语：什么东西越挂越痛？
+843	feud.upside:friends[0].lines[2]	B		答对了。今天贴块新的。
+844	feud.upside:rivals[0].lines[2]	A		你的头发过界了。
+845	feud.upside:united[0].lines[0]	A		冼小姐的新表格又要倒著填。
+846	feud.upside:united[0].lines[1]	B		我们倒著签，她倒著看。
+847	feud.upside:united[0].lines[2]	A		负负得正。
+848	feud.volt:fight[0].lines[0]	A		我才是最有电的！
+849	feud.volt:fight[0].lines[1](+1)	B		我才是！
+850	feud.volt:friends[0].lines[0]	A		今晚谁负责照明？
+851	feud.volt:friends[0].lines[1]	B		你负责大灯，我负责手机充电。
+852	feud.volt:friends[0].lines[2]	A		合作愉快。
+853	feud.volt:rivals[0].lines[0]	A		你刚刚跳电了。
+854	feud.volt:rivals[0].lines[1]	B		是你先打雷的。
+855	feud.volt:united[0].lines[0]	A		庞总的平板又在充电。
+856	feud.volt:united[0].lines[1]	B		我们帮他「加速」。
+857	gen[0].lines[0]	A		{B}，你今天做了多少？
+858	gen[0].lines[1]	B		很多。
+859	gen[0].lines[2]	A		多少？
+860	gen[0].lines[3]	B		……很多。不要再问了。
+861	gen[10].lines[0]	A		我今天学会了一件新事情。
+862	gen[10].lines[1]	B		什么？
+863	gen[10].lines[2]	A		忘了。我喝了孟婆那碗汤。
+864	gen[11].lines[0]	A		这么晚还没睡？
+865	gen[11].lines[1]	B		我是鬼。晚上才是白天。
+866	gen[11].lines[2]	A		那白天是什么？
+867	gen[11].lines[3]	B		加班。
+868	gen[12].lines[0]	A		你听得到那个声音吗？
+869	gen[12].lines[1]	B		听得到。
+870	gen[12].lines[3]	B		是你肚子饿。
+871	gen[13].lines[0]	A		晚上好安静。
+872	gen[13].lines[2]	A		太安静了。讲个鬼故事来听听。
+873	gen[13].lines[3]	B		从前有一只鬼……他去上班。完。
+874	gen[13].lines[4]	A		……好恐怖。
+875	gen[14].lines[1]	B		加什么？
+876	gen[14].lines[2]	A		多一个寿包。
+877	gen[14].lines[3]	B		……也算加了。
+878	gen[15].lines[0]	A		刚才打得好！你那招好厉害！
+879	gen[15].lines[1]	B		我也不知道我做了什么。
+880	gen[15].lines[2]	A		那就是天分。
+881	gen[16].lines[0]	A		输了……
+882	gen[16].lines[1]	B		没关系，我们又不会死。
+883	gen[16].lines[2]	A		……我们已经死了。
+884	gen[16].lines[3]	B		所以才不会再死。
+885	gen[17].lines[0]	A		你觉得为什么输了？
+886	gen[17].lines[1]	B		对方很厉害。
+887	gen[17].lines[2]	A		不是，是我们还没吃饭。
+888	gen[17].lines[3]	B		有道理。我们去吃饭。
+889	gen[18].lines[0]	A		你见过{N}了吗？
+890	gen[18].lines[1]	B		见过了。他好像人不错。
+891	gen[18].lines[2]	A		「好人」？我们是鬼耶。
+892	gen[18].lines[3]	B		那他是好鬼。
+893	gen[19].lines[0]	A		又有新同事了。
+894	gen[19].lines[1]	B		他住哪？
+895	gen[19].lines[2]	A		你隔壁。
+896	gen[19].lines[3]	B		……我要买耳塞。
+897	gen[1].lines[0]	A		你有没有听说？
+898	gen[1].lines[1]	B		听说什么？
+899	gen[1].lines[2]	A		我也不知道，所以才问你。
+900	gen[20].lines[0]	A		庞总今天又来了。
+901	gen[20].lines[1]	B		他说了什么？
+902	gen[20].lines[2]	A		「KPI」说了十七次。
+903	gen[20].lines[3]	B		比上次少三次。他有进步。
+904	gen[21].lines[0]	A		你怎么应付庞总？
+905	gen[21].lines[1]	B		他讲话，我点头。他走了，我继续做我的事。
+906	gen[21].lines[2]	A		好专业。
+907	gen[22].lines[0]	A		Bryan 又说事情都是他做的。
+908	gen[22].lines[1]	B		他做了什么？
+909	gen[22].lines[2]	A		他站在旁边看。
+910	gen[22].lines[3]	B		看也很累的。
+911	gen[23].lines[0]	A		Bryan 刚才跟我说你坏话。
+912	gen[23].lines[1]	B		他刚才也跟我说你坏话。
+913	gen[23].lines[2]	A		……我们不如一起说他坏话？
+914	gen[24].lines[0]	A		冼小姐叫我填表。
+915	gen[24].lines[1]	B		什么表？
+916	gen[24].lines[2]	A		「填表申请表」。
+917	gen[24].lines[3]	B		我上礼拜填了「填表申请表的申请表」。
+918	gen[25].lines[0]	A		冼小姐今天笑得好甜。
+919	gen[25].lines[1]	B		快跑。有表要填了。
+920	gen[26].lines[0]	A		我想换工作。
+921	gen[26].lines[1]	B		换去哪？
+922	gen[26].lines[2]	A		去隔壁村。
+923	gen[26].lines[3]	B		隔壁村也是阿福管的。
+924	gen[26].lines[4]	A		……那我留下。
+925	gen[27].lines[0]	A		{B}，你觉得我们是朋友吗？
+926	gen[27].lines[2]	A		那你可以借钱给我吗？
+927	gen[27].lines[3]	B		……我们没那么熟。
+928	gen[28].lines[0]	A		你今天为什么这么开心？
+929	gen[28].lines[1]	B		我今天没被吓到。
+930	gen[28].lines[3]	B		哇！……你突然讲话干嘛！
+931	gen[2].lines[0]	A		今晚吃什么？
+932	gen[2].lines[2]	A		昨晚呢？
+933	gen[2].lines[4]	A		……明晚呢？
+934	gen[2].lines[5]	B		不要问你知道答案的问题。
+935	gen[3].lines[0]	A		{B}，你死了多久？
+936	gen[3].lines[1]	B		没算过。你呢？
+937	gen[3].lines[2]	A		我也没有。……我们是不是该庆祝一下？
+938	gen[4].lines[0]	A		我觉得阿福最近很累。
+939	gen[4].lines[1]	B		他生前就很累了。
+940	gen[4].lines[2]	A		那他死了也没休息过？
+941	gen[4].lines[3]	B		他是我们之中最像鬼的。
+942	gen[5].lines[0]	A		借个火？
+943	gen[5].lines[1]	B		我怕火。
+944	gen[5].lines[2]	A		我也怕。我只是想试试你怕不怕。
+945	gen[6].lines[0]	A		你觉不觉得这里很像上班？
+946	gen[6].lines[1]	B		是啊。有老板、有 KPI、有 HR。
+947	gen[6].lines[2]	A		唯一不同：我们已经死了。
+948	gen[6].lines[3]	B		上班也是。
+949	gen[7].lines[0]	A		{B}，你的梦想是什么？
+950	gen[7].lines[1]	B		投胎。
+951	gen[7].lines[2]	A		投胎做什么？
+952	gen[7].lines[3]	B		当一只猫。不用上班。
+953	gen[8].lines[0]	A		今天天气不错喔。
+954	gen[8].lines[1]	B		好吗？太阳好大。
+955	gen[8].lines[2]	A		我是说，适合我们。阴阴的。
+956	gen[9].lines[0]	A		你觉得我们村会不会上新闻？
+957	gen[9].lines[1]	B		阴间新闻台常常报导。
+958	gen[9].lines[2]	A		报什么？
+959	gen[9].lines[3]	B		「落魄村又有鬼搞出事情」。
+960	named.afu[0]			死了最大的好处：不用再回「收到」。
+961	named.afu[10][0]			晚上这么安静，我反而不习惯。没有 notification 的声音，好像少了点什么。
+962	named.afu[10][1]			晚上这么安静，我反而不习惯。没有通知声，好像少了什么。
+963	named.afu[11][0]			早上不用搭 LRT，是我死了之后最开心的事。
+964	named.afu[11][1]			早上不用挤 LRT，是我死后最开心的事。
+965	named.afu[11][2](+2)		internal_cmp	晨
+966	named.afu[12][0]			打赢了。要是生前上班也能打赢老板就好了。
+967	named.afu[12][1]			打赢了。如果生前上班也能打赢老板就好了。
+968	named.afu[13][0]			输了没关系，我生前每次 appraisal 都是这样过的。
+969	named.afu[13][1]			输了没关系，我生前每次考核都是这样过的。
+970	named.afu[14][0]			{N}进村了，我要找间屋子给他……先看看有没有棺材板。
+971	named.afu[14][1]			{N}进村了，我要找间屋给他……先看有没有棺材板。
+972	named.afu[15][0]			庞总来过之后，我的眼皮跳了整整一个小时。生前留下的后遗症。
+973	named.afu[15][1]			庞总来过以后，我眼皮跳了一个钟头。生前留下的后遗症。
+974	named.afu[16][0]			Bryan 又说他功劳最大。我想起我上一份工作的 team lead。
+975	named.afu[16][1]			Bryan 又说他功劳大。我想起上一份工的 team lead。
+976	named.afu[17][0]			冼小姐说我「态度有待改善」。我都死了耶，还要改？
+977	named.afu[17][1]			冼小姐说我「态度有待改善」。我都死了，还要改？
+978	named.afu[18][0]			我开了一个试算表来算村里的帐。
+979	named.afu[18][1]			我开了个试算表算村里的帐。
+980	named.afu[19][0]			这个试算表有十二个 tab。我开始觉得不对劲。
+981	named.afu[19][1]			那个试算表有十二个 tab。我开始觉得不对劲。
+982	named.afu[1]			我生前最怕星期一。现在没有星期一，只有头七。
+983	named.afu[20][0]			我刚才帮试算表加了一个 pivot table。我又变回上班族了。
+984	named.afu[20][1]			我刚才帮试算表加了个 pivot table。我又变回打工仔了。
+985	named.afu[21][0]			以前做到死，现在做到有一个村。都是做，但感觉不一样。
+986	named.afu[21][1]			以前做到死，现在做出了一个村。都是做，但感觉不一样。
+987	named.afu[2]			原来加班会死，公司 training 没教过。
+988	named.afu[5]			当村长跟当 manager 一样：出事找我，搞定是大家的功劳。
+989	named.afu[6][0]			我死𠮶日，个 report 仲未 save。
+990	named.afu[6][1]			我死那天，那份 report 还没 save。
+991	named.afu[7]			阴间最大的福利：没人叫我「Fu 哥，帮个忙」。
+992	named.afu[8]			我现在懂为什么老板总说「当自己家」——原来是叫你睡在这里。
+993	named.afu[9][0]			三点。我条件反射地打开了 email。
+994	named.afu[9][1]			三点。我条件反射打开了 email。
+995	named.afu[9][2](+2)		internal_cmp	夜
+996	named.baiwu[0]			我帽子上那四个字其实印错了，原本是「一见就收」。
+997	named.baiwu[10][0]			做工头好，我最识讲「辛苦晒」。
+998	named.baiwu[10][1]			当工头很好，我最会说「辛苦了」。
+999	named.baiwu[11][0](+1)			赢了！一见生财！……我的意思是，有奖金吗？
+1000	named.baiwu[12][0]			输了没问题，我可以帮你开一张证明：「非战之罪」。
+1001	named.baiwu[12][1]			输了没问题，我可以帮你开证明：「非战之罪」。
+1002	named.baiwu[13][0]			{N}进村？我登记一下：姓名、死因、有没有欠债。
+1003	named.baiwu[13][1]			{N}进村了？我登记一下：姓名、死因、有没有欠债。
+1004	named.baiwu[14][0]			庞总跟我谈了半个小时的 KPI。我们公务员不用管 KPI，但我很有礼貌地听完了。
+1005	named.baiwu[14][1]			庞总跟我聊了半小时 KPI。我们公务员不用管 KPI，但我很有礼貌地听完了。
+1006	named.baiwu[15][0]			我想换顶帽，写新四个字。
+1007	named.baiwu[15][1]			我想换顶帽子，写新的四个字。
+1008	named.baiwu[16][0]			我想了「准时下班」。上面说太敏感。
+1009	named.baiwu[16][1]			我想了「准时下班」。上头说太敏感。
+1010	named.baiwu[17][0](+1)			最后批下来的是：「一见生财（新版）」。
+1011	named.baiwu[18][0]			冼小姐问我们公务员要不要填年度考核。我说我们的考核是一千年一次。
+1012	named.baiwu[18][1]			冼小姐问我们公务员要不要填年度考核。我说我们一千年考核一次。
+1013	named.baiwu[19][0]			Bryan 问我怎样才能「一见生财」。我说：见到我之前，先把债还清。
+1014	named.baiwu[19][1]			Bryan 问我怎样才能「一见生财」。我说：见到我之前，先还清债。
+1015	named.baiwu[1]			我们公务员不加班。加班的，最后都成了我们的客户。
+1016	named.baiwu[3]			老黑话少，我话多。所以我们是黄金搭档。
+1017	named.baiwu[4]			笑口常开是我的职业要求。黑无常的职业要求：不要笑。
+1018	named.baiwu[5]			我管帐，黑无常收帐。分工很清楚。
+1019	named.baiwu[6]			有人见到我会发财，有人见到我会发抖。看你有没有欠东西。
+1020	named.baiwu[7]			阴间公务员有退休金，不过要死了才发。我们已经死了，所以……在等。
+1021	named.baiwu[8]			我帽子高，进门要弯腰。好像在跟每间屋子鞠躬。
+1022	named.baiwu[9][0]			夜晚勾魂𠮶阵，我会讲「晚安」。礼貌。
+1023	named.baiwu[9][1]			晚上勾魂的时候，我会说「晚安」。礼貌。
+1024	named.eguiking[10][0]			斩柴好，斩完有柴，有柴就有火，有火就有得煮。我谂得好远。
+1025	named.eguiking[10][1]			砍柴好，砍完有柴，有柴就有火，有火就能煮。我想得很远。
+1026	named.eguiking[11][0]			包子铺派我去？……你肯定？
+1027	named.eguiking[11][1]			派我去包子铺？……你确定？
+1028	named.eguiking[12][0]			打赢了！庆功宴几点？我连碗都带来了。
+1029	named.eguiking[12][1]			打赢了！庆功宴几点？我带碗来。
+1030	named.eguiking[13][0]			输了无所谓，最要紧是今晚有没有宵夜。
+1031	named.eguiking[13][1]			输了无所谓，最重要是今晚有没有宵夜。
+1032	named.eguiking[14][0]			{N}进村？他吃不吃包子？不吃最好，我帮他吃。
+1033	named.eguiking[14][1]			{N}进村了？他吃不吃包子？不吃最好，我帮他吃。
+1034	named.eguiking[15][0]			庞总说要「瘦身」。我已经瘦了五百年。
+1035	named.eguiking[15][1]			庞总说公司要「瘦身」。我已经瘦了五百年。
+1036	named.eguiking[16][0](+1)			我决定减肥。
+1037	named.eguiking[17][0]			减肥第二天：我减了一粒米。也就是我一整天的口粮。
+1038	named.eguiking[17][1]			减肥第二天：我减了一粒米。也就是我一整天的粮食。
+1039	named.eguiking[18][0]			减肥失败。原因：已经没有东西可以再减了。
+1040	named.eguiking[18][1]			减肥失败。原因：没东西可以再减了。

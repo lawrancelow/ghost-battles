@@ -1,0 +1,190 @@
+451	{N} moved in? Are they warm? I want to borrow their coat.
+452	^
+453	Boss Pong told me to "chill out." I'm already chilled. To death.
+454	Hanba gave me an electric fan.
+455	The fan blows hot air! First time I've ever cried because I was touched.
+456	^
+457	Now Hanba and I are good friends. I stand next to him, he stands next to Yuki-onna. We're the comfiest triangle in the village.
+458	^
+459	The office aircon is fixed at twenty-two degrees, per Ms. Sinn. I come to work wrapped in three blankets.
+460	^
+461	Bryan cranked the aircon to max. I tried reasoning with him. He wouldn't listen. So I sneezed on him. He turned it off.
+462	^
+463	I always wear a blanket. The blanket and I have become one.
+464	I fell asleep in an aircon room and never woke up.
+465	My favorite spot: right next to the joss furnace.
+466	Malaysia is this hot, and I still feel cold. It's not the weather. It's inside.
+467	My drinks have to be hot. Hot coffee, hot milk tea, hot water. Hot water's best, because it's cheapest.
+468	Yuki-onna and I stand together in the coldest corner of the village. I can't leave, or she'll be sad.
+469	My winter lasts all year.
+470	People say they're "freezing to death." I actually did. Different level.
+471	It's even colder at night... ACHOO! Who opened the window?
+472	^
+473	Putting me in charge of the warehouse? You sure? Just saying. I'm very honest.
+474	We won! Told you! I bet on us! ...Bet what? Don't ask.
+475	^
+476	We lost? No problem. Next round I'm doubling my bet.
+477	{N} is new? Do they play Big Two?
+478	^
+479	Boss Pong promised a bonus for hitting KPI. I already know what I'm betting it on.
+480	^
+481	I said I'm quitting gambling.
+482	^
+483	The village started taking bets on whether I can quit.
+484	^
+485	I bet on myself not quitting. I won.
+486	^
+487	Salary advances need a reason, Ms. Sinn says. I wrote: "Opportunity waits for no one."
+488	Bryan bet me he could sink a three-pointer. He sank it, I lost. Then he said I was the one who passed him the ball.
+489	^
+490	I lost everything down to one pair of shorts. The shorts are borrowed too.
+491	I don't gamble. I invest in probability.
+492	Life is like rolling dice: roll a six, that's luck. Roll a one... roll again.
+493	I've got a system that never loses. It's called "next time."
+494	My lucky number is eight. Today I lost eighty thousand.
+495	They say nine out of ten gamblers lose. I'm always that one... I mean, those nine.
+496	When I see a bird take off, I bet on whether it'll fly left or right.
+497	I'm not afraid of losing. I'm afraid of stopping.
+498	My luck's always better at night. I said that last night too.
+499	^
+500	Chopping wood? I can snap a whole tree with one hand. But I'd ask the tree first.
+501	^
+502	We won... Can we eat now?
+503	We lost... So hungry... Those two things aren't related, but both are true.
+504	^
+505	{N} has arrived? ...They're so tiny. I won't eat them. Promise.
+506	^
+507	Boss Pong says we need to "digest our resources." I'd love to, but I have no stomach.
+508	^
+509	All-You-Can-Eat Ghost is teaching me how to eat my fill.
+510	^
+511	He told me to eat slower. So I ate slower, and the food slowly fell out through the gaps in my bones.
+512	He told me to eat slower. So I ate slower, and the food slowly fell out.
+513	We invented a new way to eat: I eat, he catches, I eat it again. Very eco-friendly.
+514	^
+515	Ms. Sinn had me fill out a staff meal application. When she saw the portion size, she changed it to "special case."
+516	^
+517	Bryan treated me to dinner to win me over. I ate through his entire month's salary. He never invited me again.
+518	^
+519	One meal for me is the whole Bun Shop. That's why the Bun Shop has security bars now.
+520	I'm built from a whole lot of skeletons stuck together. Some of the bones chat at night.
+521	I'm huge, but I'm very shy.
+522	I have to give notice before I sit down, so I don't squash anyone.
+523	I have so many bones that my ID card has to be a booklet.
+524	People call me a giant. I say: I'm just big-boned.
+525	The Hungry Ghost King and I are in the same boat. His throat is thin. I have no throat at all.
+526	When I eat, the food falls right out. I don't have a stomach.
+527	At night I go clack-clack-clack down the road, and everyone thinks it's thunder. Don't worry. It's just me, hungry.
+528	^
+529	Chopping wood is great! I snap a tree with one hand! ...Oh, not snap. Chop.
+530	^
+531	We won! ROAR! (pounds chest)
+532	We lost... I'm going up a treetop to calm down.
+533	^
+534	{N} moved in? I'll give them a slipper as a welcome gift. ...One of their own.
+535	^
+536	Boss Pong came to inspect, so I hid one of his shoes. He hopped around the whole village on one foot. Shanxiao was thrilled.
+537	^
+538	Everyone says I've stashed too many slippers.
+539	^
+540	I decided to give them back. But I forgot which one belongs to whom.
+541	^
+542	I opened a lost-and-found just for slippers. Business is better than the Bun Shop's.
+543	Ms. Sinn says I must wear clothes to work. I wore a tank top. She said, "...I guess that counts."
+544	^
+545	Bryan's sneakers are with me. He looked for them all day. I haven't decided whether to give them back.
+546	I love pranking people. I hide their slippers. Today I hid twenty.
+547	I'm hairy enough that I don't need clothes. Ms. Sinn disagrees.
+548	I laugh like thunder, but deep down I'm shy.
+549	I live up a big tree, next door to Pontianak. She laughs, I laugh. Lively all night.
+550	Grooming my fur takes all morning. So I'm often late.
+551	I'm great at passing for human, but my tail always shows.
+552	Someone gave me a bunch of bananas. I was so moved, I only remembered to say thanks after I'd eaten them all.
+553	People see me and shout "Gorilla!" I'm actually a ghost. A step above gorillas.
+554	At night I watch the stars from a treetop. I'm asleep by star number three.
+555	^
+556	Count it properly. Not one cent short.
+557	Leave the warehouse to me. Not one grain of rice will go missing—or go out the door.
+558	^
+559	We won? Who's paying for the victory feast? ...Just asking.
+560	We lost? Who's covering the medical bills? Don't look at me.
+561	^
+562	{N} joined the village? Did they bring a gift? No? ...Fine. One less gift to return.
+563	^
+564	Boss Pong announced cost cuts. I'm so moved. Finally, someone gets me.
+565	^
+566	Last month I dropped a copper coin.
+567	^
+568	I searched for a whole month. I noticed Broke Ghost staring at his pillow all day.
+569	^
+570	I've decided to let it go. Pursuing it would cost money.
+571	^
+572	Ms. Sinn announced we're all splitting the bill for the company dinner. I called in sick.
+573	^
+574	Bryan bought everyone coffee. I had three cups, because they were free.
+575	I bite every copper coin to check it's real. My teeth are worth more than the coins.
+576	Dinner invitation? Sure. You're paying.
+577	I don't turn the lights on. I remember where everything is.
+578	My abacus is a family heirloom. Handed down three generations, and I've still never bought a new one.
+579	They say money can't buy happiness. I agree. So I don't spend any.
+580	When I eat a bun, I eat the paper on the bottom too. Paper has nutrients.
+581	When someone lends me money, I pay it back right away. They never lend to me twice. Perfectly normal.
+582	All the Hell Money people burn for me, I save. The Underworld Bank's interest rate is low, but interest is interest.
+583	At night I count my money, then count it again, to make sure it hasn't secretly had babies.
+584	At night I count my money, then count it again, to make sure none of it has secretly slipped away.
+585	Making longevity buns is nice. Just like the wedding cakes in my dowry. Nobody eats either.
+586	^
+587	We won! Let me lift my veil just a little and look... Good! Veil back down.
+588	We lost? It's fine. I'm used to waiting. Next time.
+589	Someone new? {N}? ...Not the one. Keep waiting.
+590	^
+591	Ms. Sinn asked my marital status. I said: married, waiting. She didn't know which box to check.
+592	^
+593	I installed a doorbell at the village entrance.
+594	The doorbell rang! ...It was Bryan. Wrong button.
+595	I put a sign on the doorbell: "Please don't ring by mistake." Nobody rang this morning. I was so disappointed.
+596	^
+597	Boss Pong asked who I'm waiting for—a client? I said: yes. A lifetime client.
+598	Bryan offered to find me a husband. I said no. I don't need one more to wait for.
+599	^
+600	Every night I wait at the village entrance. I don't know who for. The waiting's become a habit.
+601	My red veil is very heavy, because a spider lives in it.
+602	My dowry is twelve chests, all paper effigies. The most useful one is the paper fridge.
+603	People ask when I'm getting married. I already am. He just hasn't shown up.
+604	I've been handing out wedding invitations for a hundred years. Still not done.
+605	Walking around with a veil over my head is dangerous. I've hit three doors. Not my fault—those doors are in unlucky spots.
+606	What I hate most is people saying "It's about time you got married." I'm a hundred years past "about time."
+607	My dress is bright red, so I never need blush.
+608	It's midnight. I'm going out to wait. Don't wait up for me.
+609	The sticky rice paddy? Me? ...Have you thought this through?
+610	We won! A heated celebration! ...And when I say "heated," I mean it.
+611	We lost. I need to cool down. But I can't cool down.
+612	^
+613	{N} just arrived? Do they mind heat? ...I'll say hello later.
+614	^
+615	Boss Pong wants KPIs to "heat up." I delivered. His shirt was soaked through.
+616	I bought an electric fan.
+617	The fan blows hot air.
+618	I gave the fan to Frostbite Ghost. He was so touched. So was I.
+619	The office aircon can't keep up with me, so Ms. Sinn asked me to sit farther away. Now I sit outside the door.
+620	^
+621	Bryan stood next to me gossiping. Halfway through, his hair gel melted.
+622	^
+623	When I walk by, the sticky rice paddy dries up. I don't mean to.
+624	People do rain dances. I'm the reason they have to.
+625	My dream job: ice cream shop. The job I should never have: ice cream shop.
+626	I never carry an umbrella. It's never going to rain.
+627	Need laundry dried? Ten minutes with me. Dried fish? Five.
+628	I drink water fast. Not because I'm thirsty. It evaporates.
+629	Yuki-onna and I don't get along. Not our personalities. Our temperatures.
+630	People say I'm "warm." I'm actually an introvert. I just run hot.
+631	It's cooler at night, so I can finally go out for a walk. ...Actually, it never cooled down. Wishful thinking.
+632	^
+633	The Bun Shop? Why are Paige's bun pleats prettier than mine?! ...(smoke)
+634	We won! ...But why did THEY get MVP and not me?!
+635	^
+636	We lost. At least the other side didn't push their luck... They did?!
+637	^
+638	{N} is new here? Where did they buy those clothes?!
+639	^
+640	Boss Pong praised Nopperabo. (smoke) Why not me? I have a face!

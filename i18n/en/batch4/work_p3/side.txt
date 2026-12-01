@@ -1,0 +1,1041 @@
+0 - 我寫了一首詩給河：「你帶走了我，我留下了你。」河沒回覆。 || I wrote the river a poem: "You carried me away. I left you behind." The river never wrote back.
+1 - 夜雨最美。……誰關了路燈？我要看雨。 || Night rain is the most beautiful. ...Who turned off the streetlight? I'm trying to watch the rain.
+2 - 勝利的滋味……就像雨後的空氣。很濕。 || The taste of victory... like the air after rain. Very damp.
+3 - 勝利的滋味……像雨後的空氣。好濕。 || The taste of victory... like the air after rain. Very damp.
+4 - 輸了……正好，今天下雨，沒人看得到我哭。 || We lost... Good timing. It's raining today, so nobody can see me cry.
+5 - 輸了……正好，今天下雨，沒人看到我哭。 || We lost... Good timing. It's raining today, so nobody can see me cry.
+6 - {N}進村？他喜不喜歡雨？……不喜歡？我會讓他喜歡上。 || {N} moved in? Do they like rain? ...No? I'll make them like it.
+7 - {N}進村了？他喜不喜歡雨？……不喜歡？我會讓他喜歡。 || {N} moved in? Do they like rain? ...No? I'll make them like it.
+8 - 這條河好髒！誰丟的塑膠瓶？！ || This river is filthy! Who threw in a plastic bottle?!
+9 - 我住在河裡五十年，見證了它從清變濁。我很心痛。 || I've lived in this river fifty years. I watched it go from clear to murky. It breaks my heart.
+10 - 請自備水杯。不要再用一次性塑膠杯。 || Please bring your own cup. No more single-use plastic.
+11 - 我在河底撿了三百個塑膠袋。有一個是我的。我道歉。 || I pulled three hundred plastic bags off the riverbed. One of them was mine. I apologize.
+12 - 燒冥幣也要環保：選再生紙。 || Burning Hell Money? Go green: choose recycled paper.
+13 - 我想推動「無塑膠瓶陰間」。沒鬼理我。我繼續推。 || I'm campaigning for a Plastic-Bottle-Free Underworld. No ghost is listening. I keep campaigning.
+14 - 糯米田灌溉要省水。水是寶。我知道，我住在水裡。 || Irrigate the sticky rice paddy sparingly. Water is precious. I would know. I live in it.
+15 - 贏了！慶功宴請用可重複使用的碗！ || We won! Reusable bowls only at the victory feast, please!
+16 - 輸了……就像地球一樣。但是我們還有機會。 || We lost... just like the planet. But there's still time.
+17 - 輸了……就像地球一樣。但我們還有機會。 || We lost... just like the planet. But there's still time.
+18 - 龐總印了一百頁報告。我說：龐總，樹會痛的。他說：樹沒有 KPI。 || Boss Pong printed a hundred-page report. I said, "Boss Pong, the trees feel that." He said, "Trees don't have KPIs."
+19 - 龐總印了一百頁報告。我說：龐總，樹很痛。他說：樹沒有 KPI。 || Boss Pong printed a hundred-page report. I said, "Boss Pong, the trees feel that." He said, "Trees don't have KPIs."
+20 - Dude，今天的浪好棒！……我是說那個水窪。 || Dude, the waves are sick today! ...I mean that puddle.
+21 - 我生前在 Cherating 衝浪。死了以後在水溝衝。 || When I was alive, I surfed Cherating. Now that I'm dead, I surf the storm drain.
+22 - Chill lah bro，人生就像浪，有高有低。我現在在最低點。 || Chill, dude. Life's like a wave. Highs and lows. I'm currently at the lowest point.
+23 - 我的衝浪板是紙紮的。一下水就沒了。所以我只擺姿勢。 || My surfboard's a paper effigy. Gone the second it touches water. So I just pose.
+24 - Vibe 很重要。龐總沒有 vibe。 || Vibes are everything. Boss Pong has zero vibes.
+25 - 我曬了一百年太陽，但還是很白。水鬼就是這樣。 || A hundred years in the sun and I'm still pale. Water ghost thing.
+26 - Night swim，最 chill。……別學我。 || Night swims are the most chill. ...Don't copy me.
+27 - 夜泳最 chill。……不要學我。 || Night swims are the most chill. ...Don't copy me.
+28 - No worries，下一個浪會更好。 || No worries. Next wave'll be better.
+29 - {N}進村？Welcome bro！你衝不衝浪？ || {N} moved in? Welcome, dude! You surf?
+30 - {N}進村了？Welcome bro！你衝不衝浪？ || {N} moved in? Welcome, dude! You surf?
+31 - 哪裡漏水？我一聽就知道。 || Got a leak somewhere? I can hear it from here.
+32 - 我在水裡住這麼久，全村的水管我都游過。 || I've lived in water so long, I've swum through every pipe in the village.
+33 - 你家廁所塞住了？是我……不是，是你。 || Your toilet's clogged? That's me... No. That's you.
+34 - 水電工的職業病：看到水就想鑽進去。我的職業病：已經鑽進去了。 || A plumber's occupational hazard: see water, want to crawl in. Mine: already crawled in.
+35 - 我收費很合理：上門不用錢，因為我從水管來。 || My rates are very fair. No call-out fee, because I come through the pipes.
+36 - 半夜你聽到水管有聲音？不用怕，是我下班回家。 || Noises in the pipes at midnight? Don't worry. That's just me commuting home.
+37 - 倉庫的水管有點生鏽。我游了進去，現在是我有點生鏽。 || The warehouse pipes are a little rusty. I swam in, and now I'm a little rusty.
+38 - 倉庫的水管有點生鏽。我游進去，現在是我有點生鏽。 || The warehouse pipes are a little rusty. I swam in, and now I'm a little rusty.
+39 - 贏了！我開個水龍頭慶祝！……水呢？哦，是我。 || We won! I'll turn on a tap to celebrate! ...Where's the water? Oh. It's me.
+40 - 輸了……好像水溝塞住了一樣。讓我通一通。 || We lost... like a clogged drain. Let me plunge it.
+41 - 輸了……像水溝塞住一樣。等我通一通。 || We lost... like a clogged drain. Let me plunge it.
+42 - 冼小姐說我上班時間不能待在水管裡。我說我在裡面工作。 || Ms. Sinn says I can't hang out in the pipes during work hours. I told her that's where I work.
+43 - Let's have a meeting。我們今天的議程：糖果。 || Let's have a meeting. Today's agenda: candy.
+44 - 我是這個倉庫的 CEO。Chief Eating Officer。 || I'm the CEO of this warehouse. Chief Eating Officer.
+45 - 你的表現不錯。加薪？……我給你一顆糖。 || Great performance. A raise? ...Here, have a candy.
+46 - 我的商業計畫：借錢、借更多錢、不還。 || My business plan: borrow money, borrow more money, never pay it back.
+47 - 我跟 Toyol 合作，他做營運，我做策略。就是我坐著。 || I partnered with Toyol. He runs operations, I handle strategy. Strategy means I sit.
+48 - I need this done by yesterday。……昨天是哪一天？ || I need this done by yesterday. ...Which day was yesterday?
+49 - I need this done by yesterday。……昨天是哪天？ || I need this done by yesterday. ...Which day was yesterday?
+50 - 龐總跟我開會。我們兩個 CEO，談了半個小時都沒有結論。他說我很有潛質。 || Boss Pong and I had a meeting. Two CEOs, half an hour, zero conclusions. He says I have potential.
+51 - 龐總跟我開會。我們兩個 CEO，聊了半小時沒結論。他說我很有潛力。 || Boss Pong and I had a meeting. Two CEOs, half an hour, zero conclusions. He says I have potential.
+52 - Good job, team！今晚 team building：食糖。 || Good job, team! Tonight's team building: candy.
+53 - Good job, team！今晚團隊活動：吃糖。 || Good job, team! Tonight's team building: candy.
+54 - We need to restructure。……意思就是我先躲起來。 || We need to restructure. ...Meaning I go hide first.
+55 - We need to restructure。……就是我先躲起來。 || We need to restructure. ...Meaning I go hide first.
+56 - {N} joined the company！Welcome onboard！你的 KPI 是：陪我玩。 || {N} joined the company! Welcome onboard! Your KPI: play with me.
+57 - {N} 加入公司了！Welcome onboard！你的 KPI 是：陪我玩。 || {N} joined the company! Welcome onboard! Your KPI: play with me.
+58 - 我收集了三百顆鈕扣。全都是你們衣服上的。 || I've collected three hundred buttons. All from your clothes.
+59 - 這是我的收藏：一隻襪子、另一隻不同顏色的襪子、第三隻襪子。 || My collection: one sock, another sock in a different color, and a third sock.
+60 - 我藏的東西太多，連我自己都忘了藏在哪裡。 || I've hidden so much stuff, even I forget where I hid it.
+61 - Genderuwo 收拖鞋，我收鞋帶。我們是不同門派。 || Genderuwo collects slippers. I collect shoelaces. We're different schools.
+62 - 我最珍貴的收藏：龐總的筆。他還沒發現。 || The jewel of my collection: Boss Pong's pen. He hasn't noticed yet.
+63 - 我不是偷，我是保存文物。 || I'm not stealing. I'm preserving artifacts.
+64 - 倉庫好棒。很多東西可以「保存」。 || I love the warehouse. So many things to "preserve."
+65 - 贏了！我收了對方一面旗子當紀念！ || We won! I took one of their flags as a souvenir!
+66 - 贏了！我收了對方一面旗當紀念！ || We won! I took one of their flags as a souvenir!
+67 - {N}進村？他有沒有什麼特別的東西？我只是看看。 || {N} moved in? Do they have anything special? I'm just looking.
+68 - {N}進村了？他有沒有特別的東西？我只是看看。 || {N} moved in? Do they have anything special? I'm just looking.
+69 - Bryan 的籃球現在在我的收藏裡。他以為是 Genderuwo 拿走的。 || Bryan's basketball is in my collection now. He thinks Genderuwo took it.
+70 - Bryan 的籃球現在在我的收藏裡。他以為是 Genderuwo 拿的。 || Bryan's basketball is in my collection now. He thinks Genderuwo took it.
+71 - 為什麼天是黑的？ || Why is the sky black?
+72 - 為什麼殭屍要跳？為什麼不走路？為什麼不飛？ || Why do jiangshi hop? Why don't they walk? Why don't they fly?
+73 - 為什麼大人老是說「等一下」？等一下是多久？ || Why do grown-ups always say "in a minute"? How long is a minute?
+74 - 為什麼大人總說「等一下」？一下是多久？ || Why do grown-ups always say "in a minute"? How long is a minute?
+75 - 為什麼包子要摺褶？為什麼不摺成星星？ || Why do buns have pleats? Why not fold them into stars?
+76 - 為什麼龐總總說 KPI？KPI 是一種糖嗎？ || Why does Boss Pong always say KPI? Is KPI a kind of candy?
+77 - 為什麼你不回答我？為什麼？為什麼？ || Why aren't you answering me? Why? Why?
+78 - 為什麼孟婆會忘事？為什麼她記得煮湯？ || Why does Meng Po forget things? Why does she remember to make soup?
+79 - 為什麼晚上要睡覺？為什麼鬼晚上不睡？為什麼我們是鬼？ || Why do we sleep at night? Why don't ghosts sleep at night? Why are we ghosts?
+80 - 為什麼我們贏了？……因為我們厲害？為什麼我們厲害？ || Why did we win? ...Because we're good? Why are we good?
+81 - {N}為什麼會來？他為什麼叫{N}？ || Why did {N} come? Why are they called {N}?
+82 - 年輕人，先喝杯茶。 || Young man, have some tea first.
+83 - 我雖然小小一隻，但我死了一百年，比你們全部都大。 || I may be tiny, but I've been dead a hundred years. I'm older than all of you.
+84 - 現在的鬼一點禮貌都沒有。我們那時候見到大人要叫「老大」。 || Ghosts these days have no manners. In my day, you called your elders "Big Boss."
+85 - 我腰不好。不要問我為什麼這麼小腰就不好。 || My back's bad. Don't ask how someone this small has a bad back.
+86 - 我喜歡聽粵曲。……我知道你以為我會喜歡卡通。 || I like Cantonese opera. ...I know. You thought I'd like cartoons.
+87 - 我的退休計畫：找個好位置曬太陽。 || My retirement plan: find a nice spot in the sun.
+88 - 朝早五點起身，做早操，飲早茶。呢個先叫生活。 || Up at five, morning exercises, then dim sum and tea. Now that's living.
+89 - 早上五點起床，做早操，喝早茶。這才叫生活。 || Up at five, morning exercises, then dim sum and tea. Now that's living.
+90 - 贏了？好，好。後生可畏。 || We won? Good, good. The young ones will outdo us yet.
+91 - 輸了？唉，我早就說了，要穩一點。 || We lost? Sigh. I told you: slow and steady.
+92 - {N}進村？年輕人，坐下，我跟你講講做人的道理。 || {N} moved in? Young one, sit down. Let me teach you a thing or two about life.
+93 - {N}進村了？年輕人，坐下，我跟你講講做人的道理。 || {N} moved in? Young one, sit down. Let me teach you a thing or two about life.
+94 - 嘻嘻，我在龐總的椅子上放了一顆彈珠。 || Hee hee. I put a marble on Boss Pong's chair.
+95 - 你的包子裡面……沒東西。是我吃了餡。嘻嘻。 || Your bun has... nothing inside. I ate the filling. Hee hee.
+96 - 我把老殭的尋人啟事換成「我好可愛」。他貼了一整天。 || I swapped Old Jiangshi's missing-person notice for one that says "I'M SO CUTE." He wore it all day.
+97 - 我在倉庫門口放了「小心地滑」。地不滑。大家都走得很慢。嘻嘻。 || I put a "CAUTION: WET FLOOR" sign at the warehouse door. The floor's dry. Everyone walks real slow now. Hee hee.
+98 - 我跟 Genderuwo 是好朋友。他藏鞋，我藏鞋帶。合作無間。 || Genderuwo and I are best friends. He hides shoes, I hide shoelaces. Perfect teamwork.
+99 - 你背上有張紙寫著「我好厲害」。……我貼的。但是是真的。 || There's a note on your back that says "I'M AWESOME." ...I stuck it there. But it's true.
+100 - 我在龐總的平板上設了一個鬧鐘，每小時響一次：「休息一下吧」。 || I set an alarm on Boss Pong's tablet. Goes off every hour: "Take a break."
+101 - 我在龐總的平板設了鬧鐘，每小時響一次：「休息一下吧」。 || I set an alarm on Boss Pong's tablet. Goes off every hour: "Take a break."
+102 - 我在 Bryan 的球裡灌了水。他拍了半個小時，都彈不起來。 || I filled Bryan's ball with water. He dribbled it for half an hour. It never bounced.
+103 - 我在 Bryan 的球裡灌了水。他拍了半小時，彈不起來。 || I filled Bryan's ball with water. He dribbled it for half an hour. It never bounced.
+104 - 贏了！我在對方的旗子上畫了一個鬼臉！ || We won! I drew a ghost face on their flag!
+105 - 贏了！我在對方的旗子上畫了個鬼臉！ || We won! I drew a ghost face on their flag!
+106 - 晚上是惡作劇的黃金時間。嘻嘻嘻。 || Night is prime time for pranks. Hee hee hee.
+107 - 早安！請問我可以幫你嗎？ || Good morning! May I help you?
+108 - 請、謝謝、對不起。我每天說三百次。 || Please, thank you, sorry. I say them three hundred times a day.
+109 - 我撿了你掉的銅錢。還給你。……我真的沒偷，我跟其他小鬼不一樣。 || I picked up the coin you dropped. Here you go. ...I really didn't steal it. I'm not like the other imps.
+110 - 我每天都跟孟婆婆說早安。她每天都不記得我。我每天都再說一次。 || Every day I say good morning to Granny Meng. Every day she doesn't remember me. Every day I say it again.
+111 - 我已經做完功課了。……我沒功課。我自己出了一份。 || I finished my homework. ...I don't have homework. I assigned myself some.
+112 - 有人說我很乖。我很開心，但我會不會太乖了？ || Someone said I'm well-behaved. It made me happy. But am I too well-behaved?
+113 - 倉庫我整理得很整齊！每樣東西都有標籤！ || I organized the warehouse really neatly! Everything has a label!
+114 - 恭喜大家！大家都好努力！ || Congratulations, everyone! Everyone worked so hard!
+115 - 恭喜大家！大家都很努力！ || Congratulations, everyone! Everyone worked so hard!
+116 - 沒關係！我們盡力了！我幫大家倒杯水。 || It's okay! We did our best! I'll pour everyone a glass of water.
+117 - 歡迎{N}！我幫你拿行李！……你沒有行李？那我幫你拿空氣。 || Welcome, {N}! Let me take your bags! ...You don't have bags? Then I'll take the air.
+118 - 歡迎{N}！我幫你拿行李！……你沒行李？我幫你拿空氣。 || Welcome, {N}! Let me take your bags! ...You don't have bags? Then I'll take the air.
+119 - 你要什麼？我去拿！ || What do you need? I'll get it!
+120 - 我一天跑兩百趟。送信、送包子、送八卦。 || Two hundred runs a day. Letters, buns, gossip.
+121 - 我小小一隻，所以跑得很快。地心引力對我沒什麼興趣。 || I'm tiny, so I run fast. Gravity isn't that interested in me.
+122 - 陰間外送平台想請我。我說我已經在做全村的外送了。 || An Underworld delivery app tried to hire me. I told them I already deliver for the whole village.
+123 - 我收費很便宜：一顆糖一趟。急件兩顆。 || My rates are cheap: one candy per run. Rush jobs, two.
+124 - 我記得全村每一間房子的門。包括秘密的門。 || I know every door in the village. Including the secret ones.
+125 - 倉庫搬貨？交畀我！我一次搬一粒米，搬好多次。 || Moving stock in the warehouse? Leave it to me! I carry one grain of rice at a time. Lots of times.
+126 - 倉庫搬貨？交給我！我一次搬一粒米，搬很多次。 || Moving stock in the warehouse? Leave it to me! I carry one grain of rice at a time. Lots of times.
+127 - 贏了！我馬上跑去告訴全村！ || We won! I'm running to tell the whole village!
+128 - 輸了……我跑去告訴全村……還是算了，我走慢一點。 || We lost... I'll run and tell the village... Actually, never mind. I'll walk slowly.
+129 - {N}進村！我已經幫他送了三趟東西！他還沒叫過我。 || {N} moved in! I've already made three deliveries for them! They haven't even called me yet.
+130 - {N}進村了！我已經幫他送了三趟東西！他還沒叫過我。 || {N} moved in! I've already made three deliveries for them! They haven't even called me yet.
+131 - 可不可以開著燈？ || Can we leave the light on?
+132 - 我是鬼，但我怕黑。不要笑我。 || I'm a ghost, but I'm scared of the dark. Don't laugh.
+133 - 我睡覺要抱著提燈妖。他說很熱，但他沒走。 || I sleep hugging Chochin-obake. He says it's too hot, but he hasn't left.
+134 - 有沒有人陪我去廁所？膽小鬼？……他也不敢。 || Will anyone come to the bathroom with me? Scaredy Ghost? ...He's too scared too.
+135 - 我躲在床底下，因為床底最黑……咦，那我為什麼要躲在這？ || I hide under the bed because it's the darkest place... Wait. Then why am I hiding here?
+136 - 我講鬼故事給自己聽，嚇到自己。 || I tell myself ghost stories and scare myself.
+137 - 天黑喇……燈呢？燈呢？ || It's getting dark... Where's the light? Where's the light?
+138 - 天黑了……燈呢？燈呢？ || It's getting dark... Where's the light? Where's the light?
+139 - 天光喇！我最鍾意天光！ || It's morning! Morning's my favorite!
+140 - 天亮了！我最喜歡天亮！ || It's morning! Morning's my favorite!
+141 - 贏了！……可不可以開燈慶祝？ || We won! ...Can we turn the lights on to celebrate?
+142 - 贏了！……可以開燈慶祝嗎？ || We won! ...Can we turn the lights on to celebrate?
+143 - {N}進村？他有沒有帶手電筒？ || {N} moved in? Did they bring a flashlight?
+144 - {N}進村了？他有沒有帶手電筒？ || {N} moved in? Did they bring a flashlight?
+145 - 你有沒有買來世保險？現在買，下輩子打九折。 || Got afterlife insurance yet? Buy now and get ten percent off your next life.
+146 - 我生前賣保險，死了也是。業績比生前好，因為客人沒得拒絕。 || I sold insurance when I was alive. Still do. Sales are better now, because clients can't exactly say no.
+147 - 有沒有考慮過「魂飛魄散險」？很多鬼都說用得上。 || Have you considered our "Soul Obliteration Plan"? Lots of ghosts say they could use one.
+148 - 我的計畫書只有兩頁：第一頁條款，第二頁簽名。第三頁……小字。 || My policy is only two pages. Page one: terms. Page two: signature. Page three... the fine print.
+149 - 你不用馬上決定。我會每天來提醒你。每天。 || No need to decide right now. I'll come remind you every day. Every. Day.
+150 - 理賠？當然有。只要你能證明你還沒死。 || Claims? Of course. As long as you can prove you're not dead yet.
+151 - {N}進村？他有沒有買保險？我過去打個招呼。 || {N} moved in? Are they insured? I'll go say hi.
+152 - {N}進村了？他有沒有買保險？我過去打個招呼。 || {N} moved in? Are they insured? I'll go say hi.
+153 - 輸了？幸好我幫大家買了「戰敗險」。……我忘了繳保費。 || We lost? Good thing I took out "Defeat Insurance" for everyone. ...I forgot to pay the premium.
+154 - 輸了？還好我幫大家買了「戰敗險」。……我忘了繳保費。 || We lost? Good thing I took out "Defeat Insurance" for everyone. ...I forgot to pay the premium.
+155 - 龐總說他不需要保險。我說：龐總，KPI 是會死人的。 || Boss Pong says he doesn't need insurance. I told him, "Boss Pong, KPIs can kill."
+156 - 龐總說他不需要保險。我說：龐總，KPI 會死人的。 || Boss Pong says he doesn't need insurance. I told him, "Boss Pong, KPIs can kill."
+157 - 我的座右銘：生有時，死有時，保險要及時。 || My motto: A time to live, a time to die, and a time to get insured.
+158 - 請問……這裡是哪裡？ || Excuse me... where is this?
+159 - 我飄了五十年，還沒找到回家的路。 || I've been drifting for fifty years and still haven't found my way home.
+160 - 我跟著 GPS 飄，GPS 叫我「迴轉」，我迴轉了三百次。 || I follow the GPS. It keeps saying "make a U-turn." I've made three hundred U-turns.
+161 - 我本來要去包子鋪。為什麼我會在糯米田？ || I was heading to the Bun Shop. Why am I in the sticky rice paddy?
+162 - 村裡只有四條路，我迷路了三次。 || The village has four roads. I've gotten lost three times.
+163 - 我跟 Tikbalang 一起走，我們發現了一個新村子。原來是我們的村子。 || I went for a walk with Tikbalang and we discovered a new village. Turned out it was ours.
+164 - 有人叫我「跟著我」。我跟了，跟到他家去。 || Someone told me, "Follow me." So I did. All the way to his house.
+165 - 晚上更看不到路了。不過白天我也看不到。 || At night I can see the road even less. Then again, I can't see it during the day either.
+166 - 晚上更看不到路。不過白天我也看不到。 || At night I can see the road even less. Then again, I can't see it during the day either.
+167 - 伐木場在……（指錯方向）那裡！ || The Lumber Yard is... (points the wrong way) over there!
+168 - 伐木場在……（指錯方向）那邊！ || The Lumber Yard is... (points the wrong way) over there!
+169 - {N}進村？他認得路嗎？可不可以帶我回家？ || {N} moved in? Do they know the way around? Could they take me home?
+170 - {N}進村了？他認得路嗎？可不可以帶我回家？ || {N} moved in? Do they know the way around? Could they take me home?
+171 - 我們那個年代，一碗雲吞麵五毛錢。 || In our day, a bowl of wonton noodles cost fifty cents.
+172 - 以前沒有手機，大家約幾點就幾點。現在個個都說「晚一點」。 || No phones back then. You said a time, you showed up. Now everyone says "running a bit late."
+173 - 我年輕時，飄得很快的。現在飄兩步要喘三喘。 || When I was young, I floated fast. Now two steps and I'm out of breath.
+174 - 以前燒冥幣，燒一張就是一張。現在一燒就一億，沒價值。 || Back then, one Hell Money note was worth one note. Now you burn a hundred million at a time. Worthless.
+175 - 你們年輕人聽什麼歌？我只聽許冠傑。 || What do you young folks listen to? I only listen to Sam Hui.
+176 - 我們以前上班一週做六天，沒人投訴。……有啦，沒人理。 || We worked six days a week back then, and nobody complained. ...Fine, they did. Nobody listened.
+177 - 以前村裡沒電，大家晚上圍著講鬼故事。現在我們就是鬼故事。 || No electricity in the village back then. At night we'd sit around telling ghost stories. Now we are the ghost stories.
+178 - 早上喝杯茶，看份報紙。報紙是燒給我的那一份，三十年前的。 || A cup of tea and the paper in the morning. The paper was burned down to me thirty years ago.
+179 - 早上喝杯茶，看份報紙。報紙是我燒下來的，三十年前的。 || A cup of tea and the paper in the morning. The paper was burned down to me thirty years ago.
+180 - 贏了？好！就像我們當年打贏隔壁村那次！……我們那次輸了。 || We won? Great! Just like when we beat the next village back in the day! ...We lost that one.
+181 - 贏了？好！像我們當年打贏隔壁村那次！……我們輸了。 || We won? Great! Just like when we beat the next village back in the day! ...We lost that one.
+182 - {N}進村？年輕人，我跟你講講我們那個年代…… || {N} moved in? Young one, let me tell you about the old days...
+183 - {N}進村了？年輕人，我跟你講講我們那個年代…… || {N} moved in? Young one, let me tell you about the old days...
+184 - 死了也沒關係！至少不用繳稅！ || Being dead's not so bad! At least no taxes!
+185 - 今天下雨？好啊！不用澆花！ || Raining today? Great! No need to water the plants!
+186 - 我沒有身體？好啊！不用減肥！ || I don't have a body? Great! No need to diet!
+187 - 今天沒發薪水？好啊！不用煩惱怎麼花！ || No paycheck today? Great! No stress about how to spend it!
+188 - 今天沒薪水？好啊！不用想怎麼花！ || No paycheck today? Great! No stress about how to spend it!
+189 - 你嚇我？好啊！我好久沒心跳了！……哦，我沒有心跳。 || You scared me? Great! My heart hasn't raced in ages! ...Oh. I don't have a heartbeat.
+190 - 龐總罵我？好啊！表示他記得我的名字！ || Boss Pong yelled at me? Great! That means he knows my name!
+191 - 輸了？好啊！下次一定會進步！ || We lost? Great! There's nowhere to go but up!
+192 - 輸了？好啊！下次一定有進步空間！ || We lost? Great! There's nowhere to go but up!
+193 - 贏了？好啊！……我不知道該說什麼，我平時就已經很開心了。 || We won? Great! ...I don't know what to say. I'm already this happy every day.
+194 - 贏了？好啊！……我不知道說什麼，我平時就已經很開心。 || We won? Great! ...I don't know what to say. I'm already this happy every day.
+195 - 晚上很黑？好啊！看得到星星！ || Dark tonight? Great! You can see the stars!
+196 - 晚上好黑？好啊！看得到星星！ || Dark tonight? Great! You can see the stars!
+197 - 冼小姐說要扣我薪水？好啊！我學會理財了！ || Ms. Sinn's docking my pay? Great! I'm learning to budget!
+198 - 你知道嗎？我聽說…… || Did you know? I heard...
+199 - 我不是八卦，我是關心。關心每個人的私事。 || I'm not nosy. I care. About everyone's private business.
+200 - 我跟你說，你不要跟別人說：天花姐其實是……唉，不說了，你知道就好。 || Between you and me, don't tell anyone: Sister Ceiling is actually... ugh, never mind. As long as you know.
+201 - 孟婆跟餓鬼王，好像有點什麼喔。……他們在聊包子餡。 || Meng Po and the Hungry Ghost King... something's going on there. ...They were discussing bun fillings.
+202 - 我飄得快，所以全村的消息我最先知道。 || I float fast, so I hear all the village news first.
+203 - 有人說我話多。我說：我只有嘴沒身體，當然多。 || People say I talk too much. I say: I'm all mouth and no body. Of course I do.
+204 - 我聽 Bryan 說——不對，Bryan 說的不能信。我自己編一個。 || I heard from Bryan that— no, wait. You can't trust anything Bryan says. I'll make one up myself.
+205 - {N}進村？他怎麼死的？幾歲？結婚了沒？我只是問問。 || {N} moved in? How did they die? How old? Married? Just asking.
+206 - {N}進村了？他怎麼死的？幾歲？結婚了沒？我只是問問。 || {N} moved in? How did they die? How old? Married? Just asking.
+207 - 龐總今天穿了一雙新鞋，你知道為什麼嗎？……我也不知道，我想問你。 || Boss Pong wore new shoes today. Know why? ...Me neither. I was going to ask you.
+208 - 龐總今天穿了雙新鞋，你知道為什麼嗎？……我也不知道，我想問你。 || Boss Pong wore new shoes today. Know why? ...Me neither. I was going to ask you.
+209 - 晚上的八卦最好聽。來，坐過來。 || Nighttime gossip is the juiciest. Come, sit closer.
+210 - 我飄，故我在。 || I float, therefore I am.
+211 - 如果一個遊魂在森林裡嘆氣，沒人聽到，他算嘆過氣嗎？ || If a Wandering Soul sighs in a forest and no one hears it, did he really sigh?
+212 - 人死了是鬼。鬼死了又是什麼？我想了五十年。 || When people die, they become ghosts. When ghosts die, what do they become? I've pondered it for fifty years.
+213 - 包子是什麼？是麵包著餡，還是餡在等麵？ || What is a bun? Is the dough wrapping the filling, or is the filling waiting for the dough?
+214 - 我沒有身體，但我有思想。有時我寧願換回來。 || I have no body, but I have thoughts. Some days I'd trade back.
+215 - 上班的意義是什麼？……領薪水。好，我想通了。 || What is the meaning of work? ...A paycheck. Good. I've figured it out.
+216 - 勝利只是失敗的另一種形式。……不是，我們真的贏了。 || Victory is merely another form of defeat. ...No, wait. We actually won.
+217 - 輸，是一種存在。我們存在得很成功。 || To lose is a form of existence. We exist very successfully.
+218 - 夜晚是白天的影子。我是人的影子。我們都很黑。 || Night is the shadow of day. I am the shadow of a person. We are all very dark.
+219 - 龐總問我「你的價值是什麼」。我回答了兩個小時。他睡著了。 || Boss Pong asked me, "What is your value?" I answered for two hours. He fell asleep.
+220 - 龐總問我「你的價值是什麼」。我答了兩個鐘頭。他睡著了。 || Boss Pong asked me, "What is your value?" I answered for two hours. He fell asleep.
+221 - Yo yo！今晚的 vibe 很 chill，大家飄起來！ || Yo yo! The vibe tonight is super chill. Everybody float!
+222 - 我生前在夜店打碟，死了在墳場打碟。觀眾一樣不動。 || Alive, I DJ'd at nightclubs. Dead, I DJ at the graveyard. The crowd's just as still.
+223 - Bro，這首歌 BPM 一百二，很適合跳屍。 || Yo, this track's a hundred twenty BPM. Perfect for jiangshi hopping.
+224 - 我的歌單叫「Dead Beats」。很 fit。 || My playlist's called "Dead Beats." Fitting.
+225 - 趕屍人的鈴，我 sample 來當 drop。殭屍兵全都會跳。 || I sampled the corpse driver's bell for the drop. Every jiangshi soldier starts hopping.
+226 - 早上？Sorry，我不懂這個字。 || Morning? Sorry, don't know that word.
+227 - 今晚的 headliner 是……月亮！ || Tonight's headliner is... the moon!
+228 - 輸了？沒問題，我 play 一首 sad song，你們哭完就好了。 || We lost? No problem. I'll play a sad song, you all cry it out, and we're good.
+229 - 輸了？沒問題，我放首悲傷的歌，你們哭完就好。 || We lost? No problem. I'll play a sad song, you all cry it out, and we're good.
+230 - 冼小姐說晚上太吵。我調小了……bass。 || Ms. Sinn says it's too loud at night. So I turned down the... bass.
+231 - 不……用……急…… || No... need... to... rush...
+232 - 我飄得很慢。我早上出門，晚上才到門口。 || I float very slowly. I leave home in the morning and reach the door by night.
+233 - 人家說「趕著投胎」。我不趕。我排了五十年，排第三千。 || People talk about being "in a rush to reincarnate." Not me. I've been in line fifty years. I'm number three thousand.
+234 - 我吃一個包子，吃了一整個下午。很好吃喔。 || I ate one bun. Took the whole afternoon. It was delicious.
+235 - 龐總叫我快一點。我快了，從慢變成……慢一點點。 || Boss Pong told me to hurry up. So I did. From slow to... slightly less slow.
+236 - 我回 ApaKhabar 要三天。不是不理你，是在想怎麼回。 || It takes me three days to reply on ApaKhabar. I'm not ignoring you. I'm thinking about what to say.
+237 - {N}……進……村……了？我……去……歡迎……他。（明天才到） || {N}... has... moved... in...? I'll... go... welcome... them. (Arrives tomorrow.)
+238 - {N}……進……村……了？我……去……歡迎……他。（明天到） || {N}... has... moved... in...? I'll... go... welcome... them. (Arrives tomorrow.)
+239 - 贏……了……？好……（三分鐘後）耶。 || We... won...? Great... (three minutes later) Yay.
+240 - 割稻……要……慢慢……割……先……割得……靚。 || Harvesting... rice... slowly... is... how... you... do... it... right.
+241 - 割稻……要……慢慢……割……才……割得……漂亮。 || Harvesting... rice... slowly... is... how... you... do... it... right.
+242 - 冼小姐要我今天交報告。我說：今天是哪一天？ || Ms. Sinn wants my report today. I said, "Which day is today?"
+243 - 這個包包是紙紮 Lui Char，限量版，全陰間只有三個。 || This bag is a paper Lui Char. Limited edition. Only three in the whole Underworld.
+244 - 我這雙鞋是紙紮 Air Jordang。不能踩水窪，但很好看。 || These shoes are paper Air Jordangs. Can't step in puddles, but they look amazing.
+245 - Fake？不是 fake，是紙。兩樣東西不一樣。 || Fake? It's not fake. It's paper. Totally different things.
+246 - 假貨？不是假貨，是紙做的。兩回事。 || Fake? It's not fake. It's paper. Totally different things.
+247 - 我的錶是紙紮勞力士。不會走，但永遠是漂亮的十點十分。 || My watch is a paper Rolex. Doesn't tick, but it's always a gorgeous ten past ten.
+248 - 我每季都叫家人燒新款下來。他們說：你死了還這麼會花？ || Every season I make my family burn me the new collection. They say, "You're dead and you still spend like this?"
+249 - Darling，你的衣服是什麼牌子？……沒牌子？Oh no。 || Darling, what brand are your clothes? ...No brand? Oh no.
+250 - 贏了！今晚穿紙紮 Chanai 慶祝！ || We won! Tonight I'm wearing paper Chanai to celebrate!
+251 - 輸了……沒關係，至少我輸得很 stylish。 || We lost... Whatever. At least I lost in style.
+252 - 龐總的公事包是人造皮。我一眼就看出來了。我是紙，我對假貨很熟。 || Boss Pong's briefcase is faux leather. Spotted it in one second. I'm paper. I know fakes.
+253 - 龐總的公事包是假皮。我一眼就看得出來。我是紙，我很懂假貨。 || Boss Pong's briefcase is faux leather. Spotted it in one second. I'm paper. I know fakes.
+254 - 夜晚出街要著黑色。紙紮 Padah，黑色限定。 || Going out at night? Wear black. Paper Padah, black edition only.
+255 - 晚上出門要穿黑色。紙紮 Padah，黑色限定。 || Going out at night? Wear black. Paper Padah, black edition only.
+256 - 今天會不會下雨？氣象台說三成。三成很高的！ || Will it rain today? The forecast says thirty percent. Thirty percent is a lot!
+257 - 化寶爐今天開了沒？開了我就不走那邊。 || Is the Joss Furnace lit today? If it is, I'm not walking that way.
+258 - 有人在喝東西。他會不會打翻？我先站遠一點。 || Someone's drinking something. What if they spill? I'll stand back a little.
+259 - 菸鬼走過來了！救命！ || Chain-Smoker Ghost is coming this way! Help!
+260 - 我每天出門帶三把傘。一把擋雨，一把擋水，一把擋你。 || I carry three umbrellas every day. One for rain, one for water, one for you.
+261 - 我睡覺不敢流口水。 || I don't dare drool in my sleep.
+262 - 夜晚露水重……我要搵件膠袋套住自己。 || Heavy dew tonight... I need a plastic bag to wrap myself in.
+263 - 晚上露水重……我要找個塑膠袋套住自己。 || Heavy dew tonight... I need a plastic bag to wrap myself in.
+264 - 包子鋪？蒸氣！好多蒸氣！我會變軟！ || The Bun Shop? Steam! So much steam! I'll go soggy!
+265 - 贏了！好！……不過大家別開香檳，會濺到的。 || We won! Great! ...But nobody pop the champagne. It splashes.
+266 - 贏了！好！……不過大家不要開香檳，會濺到。 || We won! Great! ...But nobody pop the champagne. It splashes.
+267 - {N}進村？他是不是水鬼？不是？好，我放心一點了。 || {N} moved in? Are they a Water Ghost? No? Okay, I feel a little better.
+268 - {N}進村了？他是不是水鬼？不是？好，我放心一點。 || {N} moved in? Are they a Water Ghost? No? Okay, I feel a little better.
+269 - 你看我的手，摺過一千隻紙鶴。有幾隻是我自己。 || Look at these hands. They've folded a thousand paper cranes. A few of them were me.
+270 - 別人整理頭髮，我整理摺痕。今天這條摺痕很完美。 || Other people fix their hair. I fix my creases. Today's crease is perfect.
+271 - 我今天早上把自己摺小一半，方便坐巴士。 || This morning I folded myself in half so I'd fit on the bus.
+272 - 你的衣服皺了。讓我幫你摺好。……不要動。 || Your clothes are wrinkled. Let me fold them for you. ...Hold still.
+273 - 藝術的最高境界：一張紙，不剪、不黏。我就是。 || The highest form of art: one sheet of paper, no cutting, no glue. That's me.
+274 - 有人把我摺錯了一角。我一整天都不舒服。 || Someone folded one of my corners wrong. I've felt off all day.
+275 - 包子要摺十八個褶。我摺了二十四個，每一個褶都是一件作品。 || A bun takes eighteen pleats. I did twenty-four. Every pleat is a work of art.
+276 - 包子要摺十八個褶。我摺了二十四個，每個褶都是一件作品。 || A bun takes eighteen pleats. I did twenty-four. Every pleat is a work of art.
+277 - 贏了！我摺一條紙龍慶祝！……摺好已經是明天了。 || We won! I'll fold a paper dragon to celebrate! ...By the time it's done, it'll be tomorrow.
+278 - 輸了。無所謂，就像摺錯了，攤平再來。 || We lost. Whatever. It's like a bad fold. Smooth it flat and start over.
+279 - 輸了。沒關係，就像摺錯了，攤平再來。 || We lost. Whatever. It's like a bad fold. Smooth it flat and start over.
+280 - {N}進村？我摺了一個歡迎牌給他。他以為是菜單。 || {N} moved in? I folded them a welcome sign. They thought it was a menu.
+281 - {N}進村了？我摺了一個歡迎牌給他。他以為是菜單。 || {N} moved in? I folded them a welcome sign. They thought it was a menu.
+282 - （舉手撫額）啊……我是紙，我的命運，薄如紙！ || (hand to forehead) Alas... I am paper. My fate is paper-thin!
+283 - 我生前是大戲班的紙紮道具。我記得每一句台詞。 || In life, I was a paper prop for a Cantonese opera troupe. I remember every line.
+284 - 今天的角色：一個很努力上班的紙人。演出時間：一個鐘頭。 || Today's role: a paper doll who works very hard. Running time: one hour.
+285 - 你知道嗎，我哭戲最好看。但我不能哭，一哭就糊。所以我很壓抑。 || You know, my crying scenes are my best work. But I can't cry, or I'll turn to mush. So I keep it all bottled up.
+286 - 導演說我表情太平面。我說：我是紙。 || The director said my expressions were too flat. I said: I'm paper.
+287 - 每一天都是舞台，每一隻鬼都是觀眾。今天沒觀眾，因為大家在上班。 || All the world's a stage, and every ghost an audience. No audience today, though. Everyone's at work.
+288 - （鞠躬）謝謝！謝謝！謝謝各位！……他們沒有拍手。 || (bows) Thank you! Thank you! Thank you all! ...They didn't clap.
+289 - （鞠躬）謝謝！謝謝！謝謝各位！……他們沒鼓掌。 || (bows) Thank you! Thank you! Thank you all! ...They didn't clap.
+290 - （跪下）天啊！為什麼要這樣對我！……好，收工。 || (falls to knees) Heavens! Why must you do this to me! ...Okay, that's a wrap.
+291 - 龐總開會，我演了一個很專心的員工。他給了我「最佳表現獎」。 || In Boss Pong's meeting, I played a very attentive employee. He gave me "Best Performance."
+292 - 龐總開會，我演了一個很專心的員工。他給了我「最佳表現」。 || In Boss Pong's meeting, I played a very attentive employee. He gave me "Best Performance."
+293 - 夜幕低垂……我的獨白時間到了。 || Night falls... it is time for my monologue.
+294 - 您好，歡迎來到落魄村。請問有什麼可以幫您？ || Hello, and welcome to Rockbottom Village. How may I help you?
+295 - 您的意見對我們很重要。請稍候，您的意見將被忽略。 || Your feedback is important to us. Please hold while your feedback is ignored.
+296 - 不好意思，這個問題超出我的服務範圍。請按「返回主選單」。 || Sorry, that request is outside my scope of service. Please press "Return to Main Menu."
+297 - 系統升級中，預計需要三到五個工作天。 || System upgrade in progress. Estimated completion: three to five working days.
+298 - 感謝您耐心等候。您前面還有三百二十位。 || Thank you for your patience. There are three hundred twenty callers ahead of you.
+299 - 我沒有情緒，只有預設回覆。……請你不要這樣看著我。 || I have no emotions, only preset replies. ...Please don't look at me like that.
+300 - 恭喜您！您已成功戰勝敵人。請為本次服務評分。 || Congratulations! You have successfully defeated the enemy. Please rate your service experience.
+301 - 很遺憾，您的戰鬥未能完成。請重新嘗試，或聯絡阿福。 || We regret that your battle could not be completed. Please try again, or contact Ah Fook.
+302 - 歡迎新會員 {N}。您的會員編號是：四四四。 || Welcome, new member {N}. Your membership number is: four-four-four.
+303 - 冼小姐問我對工作滿不滿意。我回答：「請稍候，正在為您轉接。」 || Ms. Sinn asked if I'm satisfied with my job. I replied, "Please hold while I transfer your call."
+304 - 冼小姐問我滿不滿意這份工作。我答：「請稍候，正在為您轉接。」 || Ms. Sinn asked if I'm satisfied with my job. I replied, "Please hold while I transfer your call."
+305 - 少爺，您的茶已經準備好了。是冷的，因為我不能靠近火。 || Young Master, your tea is ready. It is cold, as I am not permitted near fire.
+306 - 我是夫人訂的「豪華管家套裝」。包燙衣、打掃、說「是的，少爺」。 || I am Madam's "Deluxe Butler Package." Includes ironing, cleaning, and saying "Yes, Young Master."
+307 是的，少爺。 是的，少爺。 || Yes, Young Master.
+308 - 少爺，您的鞋已擦好。床已鋪好。您的 report……我不敢碰。 || Young Master, your shoes are polished. Bed made. Your report... I don't dare touch it.
+309 - 管家守則第一條：永遠不比主人早睡。所以我沒睡過。 || Butler's Rule Number One: never retire before the master. Hence, I have never slept.
+310 - 我跟小紙出自同一間紙紮店。她是標準版，我是豪華版。她不承認。 || Paige and I came from the same paper offerings shop. She's the standard model. I'm the deluxe. She won't admit it.
+311 - 恭喜少爺。我已準備好慶功紙紮香檳。請勿飲用。 || Congratulations, Young Master. I have prepared a paper champagne for the occasion. Not for drinking.
+312 - 少爺辛苦了。我已準備好熱毛巾——凍毛巾。 || Well done, Young Master. I have prepared a hot towel—a cold towel.
+313 - 少爺辛苦了。我已準備好熱毛巾——冷毛巾。 || Well done, Young Master. I have prepared a hot towel—a cold towel.
+314 - 少爺，{N}的房間已經準備好了。我放了一份紙紮歡迎禮。 || Young Master, {N}'s room is ready. I have left a paper welcome gift.
+315 - 少爺，夜深了。請容我為您關燈。……燈是紙紮的，本來就沒開。 || Young Master, it is late. Allow me to turn off the light for you. ...The light is paper. It was never on.
+316 - 少爺，夜深了。請容許我幫您關燈。……燈是紙紮的，本來就沒開。 || Young Master, it is late. Allow me to turn off the light for you. ...The light is paper. It was never on.
+317 - 看什麼看？！我是紙！沒見過紙嗎？！ || What are you staring at?! I'm paper! Never seen paper before?!
+318 - 誰把我摺了一角？！出來！ || Who dog-eared me?! Show yourself!
+319 - 我很容易生氣。因為我很容易皺。兩件事有關係。 || I get angry easily. Because I crease easily. The two are related.
+320 - 我生起氣來會燃燒！……不行，不能燃燒。我會冷靜。 || When I get angry, I burst into flames! ...No. No flames. I'll calm down.
+321 - 你再說一次「薄」字，我就……我就摺你！ || Say "thin" one more time and I'll... I'll FOLD you!
+322 - 最討厭別人把我當草稿紙！ || I hate it when people treat me like scrap paper!
+323 - 贏了！！早就應該贏了！！為什麼要這麼久！！ || We won!! Should've won ages ago!! Why did it take so long!!
+324 - 贏了！！早就該贏了！！怎麼拖這麼久！！ || We won!! Should've won ages ago!! Why did it take so long!!
+325 - 輸了？！誰負責？！……我？好，我負責。 || We lost?! Who's responsible?! ...Me? Fine. I'm responsible.
+326 - 龐總說我脾氣差。我馬上說：我沒有！！ || Boss Pong says I have a temper. I immediately said: I DO NOT!!
+327 - Bryan 拿我來擦汗！！我已經寫了投訴信！！用他來寫！！ || Bryan used me to wipe his sweat!! I've already written a complaint!! ON HIM!!
+328 - Bryan 拿我擦汗！！我已經寫了投訴信！！用他來寫！！ || Bryan used me to wipe his sweat!! I've already written a complaint!! ON HIM!!
+329 - 今天的風好舒服……我想飛…… || The breeze feels so nice today... I want to fly...
+330 - 我在想雲是不是也是紙做的。 || I wonder if clouds are made of paper too.
+331 - 啊，我又被風吹走了。沒關係，風會帶我去好地方。 || Oh, the wind blew me away again. That's okay. The wind will take me somewhere nice.
+332 - 我做了個夢：我變成一架紙飛機。醒來以後，我真的在天上。 || I dreamed I was a paper airplane. When I woke up, I really was in the sky.
+333 - 如果我是風箏就好了。有一條線，就不會忘了回家。 || If only I were a kite. With a string, I'd never forget the way home.
+334 - 你說什麼？我剛才在看小鳥。 || What did you say? I was watching the birds.
+335 - 晚上的星星像一個個破洞，透出光來。原來天空也是紙做的。 || At night the stars look like little holes in the sky, with light shining through. So the sky is paper too.
+336 - 晚上的星星像小洞，透出光。原來天也是紙做的。 || At night the stars look like little holes in the sky, with light shining through. So the sky is paper too.
+337 - 伐木……樹好高……我想飄上去…… || Logging... the trees are so tall... I want to float up there...
+338 - 贏了？……啊，對耶。好開心。我剛才在看雲。 || We won? ...Oh, right. Yay. I was watching the clouds.
+339 - 贏了？……啊，對喔。好開心。我剛才在看雲。 || We won? ...Oh, right. Yay. I was watching the clouds.
+340 - {N}進村？他有沒有翅膀？……沒有？好可惜。 || {N} moved in? Do they have wings? ...No? What a shame.
+341 - {N}進村了？他有沒有翅膀？……沒有？好可惜。 || {N} moved in? Do they have wings? ...No? What a shame.
+342 - 子曰：跳而時習之，不亦樂乎。 || The Master said: "To hop, and to practice hopping in due season—is that not a joy?"
+343 - 按《大清律例》第三百條：殭屍不得彎腰。老夫一向守法。 || Per Article 300 of the Great Qing Legal Code: a jiangshi shall not bend at the waist. This old scholar has always been law-abiding.
+344 - 你們這些後生，說話要有章法。「OK」這兩個字，出自哪本經書？ || You youngsters must speak with propriety. "OK"—from which of the Classics does that derive?
+345 - 老夫考了十次科舉，第十一次……跳出了棺材。 || This old scholar sat the imperial exams ten times. On the eleventh attempt... he hopped out of his coffin.
+346 - 禮不可廢。見到阿福要作揖。作完揖，要找人扶起來。 || Etiquette must not be abandoned. When one sees Ah Fook, one bows with clasped hands. After bowing, one must find someone to help one back up.
+347 - 老夫額頭這張尋人啟事，乃朝廷公文，閒雜人等不得撕。 || The missing-person notice upon this old scholar's brow is an official imperial document. Idlers shall not tear it.
+348 - 古人云：勞心者治人，勞力者治於人。老夫兩樣都不做，老夫跳。 || The ancients said: those who labor with their minds govern; those who labor with their bodies are governed. This old scholar does neither. This old scholar hops.
+349 - 今日之後生，竟以手機代筆墨。老夫痛心。……Wi-Fi 密碼是什麼？ || The youth of today write with phones instead of brush and ink. This old scholar is heartbroken. ...What's the Wi-Fi password?
+350 - 月黑風高，正宜讀書。可惜老夫的眼睛已經凸出來了。 || A moonless, windy night: ideal for study. Alas, this old scholar's eyes have already popped out.
+351 - 棺木者，人生之終點，亦老夫之起點。 || The coffin: the end of a man's life, and the beginning of this old scholar's.
+352 - 棺木，是人生的終點，也是老夫的起點。 || The coffin: the end of a man's life, and the beginning of this old scholar's.
+353 - 你看我的姿勢：直！這叫核心肌群！ || Look at my posture: straight! That's what you call core strength!
+354 - 別人練平板支撐一分鐘。我練了兩百年。 || Other people plank for one minute. I've been planking for two hundred years.
+355 - 跳一下，燃燒零點五卡路里。我今天跳了一萬下，你自己算。 || Every hop burns half a calorie. I did ten thousand today. Do the math.
+356 - 我手伸直不是因為死了，是在練肩膀。 || My arms aren't straight because I'm dead. I'm working on my shoulders.
+357 - 我的肌肉是硬的。全部都是硬的。字面上的意思。 || My muscles are rock hard. Every single one. Literally.
+358 - 蛋白質很重要。糯米是碳水，所以我不吃。不是因為怕。 || Protein is important. Sticky rice is carbs, so I don't eat it. Not because I'm scared.
+359 - 劈柴是最好的 functional training。 || Chopping wood is the best functional training.
+360 - 砍柴是最好的功能性訓練。 || Chopping wood is the best functional training.
+361 - 你看我的臉，零脂肪。因為沒肉。 || Look at my face. Zero fat. Because there's no flesh.
+362 - 健身房不讓我進，說我太硬，會弄壞機器。 || The gym won't let me in. They say I'm too stiff and I'll break the machines.
+363 - 贏了！這就是練 core 的成果！ || We won! That's what core training gets you!
+364 - 贏了！這就是練核心的成果！ || We won! That's what core training gets you!
+365 - 哎呀……我的膝蓋……兩百年沒彎過，好痛。 || Ow... my knees... haven't bent in two hundred years. It hurts.
+366 - 每跳一下，我的腰都會「喀」一聲。你聽到了嗎？ || Every time I hop, my back goes "crack." Did you hear that?
+367 - 我不是不想做事，是關節不想。 || It's not that I don't want to work. My joints don't.
+368 - 天氣潮濕，我的骨頭會預報下雨。今晚會下。 || When it's humid, my bones forecast rain. It's going to rain tonight.
+369 - 有沒有跌打酒？我的腳趾……哪一隻？全部。 || Got any bruise liniment? My toes... which one? All of them.
+370 - 醫生說我要多運動。我說：我只會跳，跳很痛。 || The doctor says I need more exercise. I told him: all I can do is hop, and hopping hurts.
+371 - 天花姐介紹了一間跌打館給我。師傅一推，我整個人翻過來了。 || Sister Ceiling recommended a bone-setter. The master gave me one push and I flipped right over.
+372 - 我想找一副軟一點的棺材。最好有記憶棉。 || I want a softer coffin. Memory foam, ideally.
+373 - 輸了……不是我不努力，是我的膝蓋先投降了。 || We lost... It's not that I didn't try. My knees surrendered first.
+374 - 輸了……不是我不努力，是膝蓋先投降。 || We lost... It's not that I didn't try. My knees surrendered first.
+375 - 晚上很冷，我的骨頭會痛。誰借我一條毯子？ || It's cold at night, and my bones ache. Could someone lend me a blanket?
+376 - 晚上冷，我的骨頭會痛。誰借條毯子？ || It's cold at night, and my bones ache. Could someone lend me a blanket?
+377 - 月光照在墳頭，我想起一首詩：「床前明月光……我沒有床。」 || Moonlight on the graves reminds me of a poem: "Before my bed, the bright moonlight... I don't have a bed."
+378 - 我寫了首新詩，叫《跳》。整首只有一個字：跳。 || I wrote a new poem. It's called "Hop." The whole thing is one word: hop.
+379 - 人生如棺，有進有出。……這句是不是很有深度？ || Life is like a coffin: some go in, some come out. ...Pretty deep, right?
+380 - 我在咖啡店坐了一個下午，沒點飲料。我只是想感受一下孤獨。 || I sat in a cafe all afternoon without ordering a drink. I just wanted to feel the loneliness.
+381 - 尋人啟事遮住我一隻眼。我用另一隻眼看世界，世界只剩一半的美。 || The missing-person notice covers one of my eyes. I see the world with the other one, and the world is only half as beautiful.
+382 - 我的日記本有三百頁，全都在寫月亮。 || My diary has three hundred pages. Every one is about the moon.
+383 - 你知道殭屍為什麼要伸直手嗎？因為我們一直想擁抱，卻抱不到。 || Do you know why jiangshi hold their arms out? Because we're always reaching for a hug we can never have.
+384 - 今晚月色好美。（其實我想講：我好悶。） || The moon is beautiful tonight. (What I actually mean is: I'm bored out of my mind.)
+385 - 今晚月色真美。（其實我想說：我好無聊。） || The moon is beautiful tonight. (What I actually mean is: I'm bored out of my mind.)
+386 - 天亮了。又一天沒人讀我的詩。 || Dawn. Another day nobody read my poems.
+387 - 輸了。我會把這份痛，寫成一首詩。題目：《又輸》。 || We lost. I will turn this pain into a poem. Title: "Lost Again."
+388 - 輸了。我會把這份痛寫成一首詩。題目：《又輸了》。 || We lost. I will turn this pain into a poem. Title: "Lost Again."
+389 - 你們以為我在跳？不是，我在跳舞！ || You think I'm hopping? No. I'm dancing!
+390 - 一、二、三、跳！一、二、三、跳！……這支舞是我自己編的。 || One, two, three, hop! One, two, three, hop! ...I choreographed this myself.
+391 - 我最喜歡的舞：Hip Hop。因為有個 Hop。 || My favorite dance style: hip-hop. Because it's got a hop in it.
+392 - 有沒有音樂？沒有？沒關係，我的膝蓋會打拍子。 || No music? That's fine. My knees will keep the beat.
+393 - 我參加過跳舞比賽。評審說我舞步單一。我說：這叫風格。 || I entered a dance contest once. The judges said my moves lacked variety. I said: that's called a signature style.
+394 - 趕屍人搖鈴，我以為是 DJ。跟著跳了三個村子。 || The corpse driver rang his bell and I thought he was a DJ. Followed him through three villages.
+395 - 跳舞最重要的是感情。我沒有表情，所以全靠腳。 || The most important thing in dance is feeling. I don't have facial expressions, so it's all in the feet.
+396 - 贏了！來，大家一起跳！一、二、三、跳！ || We won! Come on, everybody hop! One, two, three, hop!
+397 - 晚上是 party 時間！誰跟我一起跳？ || Night is party time! Who's hopping with me?
+398 - 晚上是派對時間！誰跟我跳？ || Night is party time! Who's hopping with me?
+399 - 割稻好有節奏感：割、割、跳；割、割、跳。 || Harvesting rice has such a great rhythm: cut, cut, hop. Cut, cut, hop.
+400 - 割稻很有節奏感：割、割、跳；割、割、跳。 || Harvesting rice has such a great rhythm: cut, cut, hop. Cut, cut, hop.
+401 - 做事要按程序。先填表，再蓋章，再等三到五個工作天。 || Everything follows procedure. First fill out the form, then get it stamped, then wait three to five working days.
+402 - 我在大清衙門當了四十年文員。我認得所有表格的編號。 || I spent forty years as a clerk at a Qing yamen. I know every form number by heart.
+403 - 額頭這張尋人啟事是我的工作證。過期了，要續。 || The missing-person notice on my forehead is my staff ID. It's expired. Needs renewing.
+404 - 你問我為什麼不做事？因為你還沒交申請表。 || You ask why I'm not working? Because you haven't submitted the request form.
+405 - 我已經退休兩百年了，退休金還沒批下來。應該快了。 || I retired two hundred years ago, and my pension still hasn't been approved. Any day now.
+406 - 午休時間是十二點到一點。十一點五十九分，我已經準備好了。 || Lunch break is from twelve to one. At eleven fifty-nine, I am ready.
+407 - 這件事不是我負責的。你去找第三號窗口。 || That matter falls outside my responsibilities. Please proceed to Counter Three.
+408 - 我做事很穩當：不做，就不會錯。 || I'm very reliable at work: if you don't do anything, you can't do anything wrong.
+409 - 冼小姐的表格少了一格「備註」。我幫她補上了。她很感動。 || Ms. Sinn's form was missing a "Remarks" box. I added one for her. She was very moved.
+410 - 倉庫交畀我，每件貨都要登記、蓋印、存檔。出貨就……再講。 || Leave the warehouse to me. Every item gets logged, stamped, and filed. Shipping out... we'll discuss that later.
+411 - 倉庫交給我，每件貨都要登記、蓋章、存檔。出貨嘛……再說。 || Leave the warehouse to me. Every item gets logged, stamped, and filed. Shipping out... we'll discuss that later.
+412 - 想當年，我一跳跳過萬里長城。 || Back in the day, I hopped clean over the Great Wall in one go.
+413 - 我跟衙門師爺鬥過，他的告示還是我教他寫的。 || I once went toe to toe with the magistrate's chief adviser. I'm the one who taught him how to write his proclamations.
+414 - 你知道我以前在哪個衙門做事嗎？皇宮！廚房！管醬油！ || Know which office I used to work in? The Imperial Palace! The kitchen! I was in charge of soy sauce!
+415 - 我的棺材是金絲楠木，是乾隆送的。……他忘了送給誰，我拿了。 || My coffin is golden-thread nanmu, a gift from the Qianlong Emperor. ...He forgot who it was for, so I took it.
+416 - 我一個打十個陰兵！……十個稻草人。差不多啦。 || I took on ten ghost troops single-handed! ...Ten scarecrows. Close enough.
+417 - 我跳得比高鐵還快。高鐵不信，它沒跟我比過。 || I hop faster than high-speed rail. The train doesn't believe me. It's never raced me.
+418 - 我以前有七個老婆。全是紙紮的。 || I used to have seven wives. All of them paper.
+419 - 贏了？小場面。我當年一晚打贏三個村。 || We won? Small stuff. Back in my day I beat three villages in one night.
+420 - 贏了？小場面。我當年一晚打贏三個村子。 || We won? Small stuff. Back in my day I beat three villages in one night.
+421 - 輸了？我故意的，給對方一點面子。 || We lost? I let them win. Had to give them a little face.
+422 - {N}進村？叫他來聽我講故事，我的故事很長。 || {N} moved in? Tell them to come hear my stories. My stories are very long.
+423 - {N}進村了？叫他來聽我講故事，我的故事很長。 || {N} moved in? Tell them to come hear my stories. My stories are very long.
+424 - ……（揮手）…… || ...(waves)...
+425 - ……你、你好。……（跳開） || ...H-hello. ...(hops away)
+426 - ……我不是不理你……我、我的尋人啟事遮著臉，覺得比較安全。 || ...I'm not ignoring you... I-it's just, the missing-person notice covers my face, and that feels safer.
+427 - ……今天……天氣……很好。 || ...Today... the weather... is nice.
+428 - ……可不可以……不要看著我？ || ...Could you... not look at me?
+429 - ……我、我包了個包子……給你。……不、不用謝。 || ...I-I wrapped a bun... for you. ...N-no need to thank me.
+430 - ……（跳到柱子後面） || ...(hops behind a pillar)
+431 - ……{N}……你好。……（跳走） || ...{N}... hello. ...(hops away)
+432 - ……贏、贏了。……（小小聲）耶。 || ...W-we won. ...(very quietly) Yay.
+433 - Bro，我現在 all in 冥幣。下個月會 to the moon。 || Bro, I'm all in on Hell Money now. Next month it's going to the moon.
+434 - 我在棺材鋪買了三個單位收租。租客不會投訴，因為他們……在睡。 || I bought three units at the Coffin Shop to rent out. The tenants never complain, because they're... asleep.
+435 - 你要長線投資。像我，在棺材裡 hold 了兩百年。 || You've got to invest long-term. Like me: held in a coffin for two hundred years.
+436 - 我買了一種新幣，叫「殭屍幣」。它沒跌過，因為它沒動過。 || I bought a new coin called JiangshiCoin. It's never dropped, because it's never moved.
+437 - 被動收入很重要。我的被動收入是別人燒給我的紙紮。 || Passive income is key. Mine is the paper offerings people burn for me.
+438 - 我的投資建議：買低賣高。我自己是買高賣低。 || My investment advice: buy low, sell high. Personally, I buy high and sell low.
+439 - 龐總說 KPI，我說 ROI。我們聊不來。 || Boss Pong says KPI. I say ROI. We just don't click.
+440 - 贏了！我要把戰利品 reinvest！ || We won! I'm reinvesting the loot!
+441 - 輸了。沒問題，這叫 buy the dip。 || We lost. No problem. It's called buying the dip.
+442 - 倉庫是我的 portfolio。我每天 check 三次。 || The warehouse is my portfolio. I check it three times a day.
+443 - 倉庫是我的投資組合。我每天 check 三次。 || The warehouse is my portfolio. I check it three times a day.
+444 - 那邊……是不是有糯米？我聞到了！我聞到了！ || Is that... sticky rice over there? I can smell it! I can smell it!
+445 - 我每天檢查三次鞋底有沒有沾到糯米。 || I check the soles of my feet for sticky rice three times a day.
+446 - 糯米雞、麻糬、糯米飯……我做噩夢都是這三樣。 || Lo mai gai, mochi, sticky rice... my nightmares are always those three.
+447 - 包子鋪？包子裡面有沒有糯米？你確定？你發誓？ || The Bun Shop? Is there sticky rice in the buns? Are you sure? Do you swear?
+448 - 有人說珍珠奶茶的珍珠不是糯米。我還是不信。 || Some people say the pearls in bubble tea aren't sticky rice. I still don't believe it.
+449 - 我搬家了，因為隔壁是糯米田。……結果新家隔壁也是。 || I moved because my place was next to the sticky rice paddy. ...My new place is next to it too.
+450 - 地上有一粒白色的東西！……是鹽。我沒事。我沒事。 || Something white on the ground! ...It's salt. I'm fine. I'm fine.
+451 - 你、你派我去邊度？？？ || Wh-where are you sending me???
+452 - 你、你派我去哪裡？？？ || Wh-where are you sending me???
+453 - 晚上老鼠會不會把糯米帶進屋裡？我今晚不睡了。 || At night, could rats carry sticky rice into the house? I'm not sleeping tonight.
+454 - 晚上老鼠會不會把糯米帶進屋？我今晚不睡了。 || At night, could rats carry sticky rice into the house? I'm not sleeping tonight.
+455 - {N}進村？他身上有沒有糯米味？我要先聞一聞。 || {N} moved in? Do they smell like sticky rice? I need to sniff them first.
+456 - {N}進村了？他身上有沒有糯米味？我要先聞聞。 || {N} moved in? Do they smell like sticky rice? I need to sniff them first.
+457 旁白 一隻餓鬼衝進村，直奔包子鋪。 || A Hungry Ghost charges into the village and makes a beeline for the Bun Shop.
+458 G 包！包！包！……你好，我叫{n}。包！ || Bun! Bun! Bun! ...Hello, I'm {n}. Bun!
+459 - 衝進村：「包！包！包！」 || Charged in yelling "Bun! Bun! Bun!"
+460 G 請問員工餐是幾點？ || What time is the staff meal?
+461 阿福 你還沒開始上班。 || You haven't even started work yet.
+462 G 所以我先問清楚。 || That's why I'm asking now.
+463 - 第一句問員工餐幾點。 || First question: what time is the staff meal?
+464 旁白 一隻餓鬼在村口嗅了很久，跟著鼻子走進來。 || A Hungry Ghost sniffs at the village gate for a long time, then follows its nose in.
+465 G 包子鋪、宵夜攤、還有……誰家在煎蛋？ || The Bun Shop, a supper stall, and... who's frying eggs?
+466 - 跟著鼻子走進村。 || Followed its nose into the village.
+467 G 我是美食部落客。你們村有什麼招牌菜？ || I'm a food blogger. What's your village's signature dish?
+468 阿福 壽包。 || Longevity buns.
+469 G 好，我會寫一篇真心評價。 || Great. I'll write an honest review.
+470 - 一來就要試招牌菜。 || Wants to try the signature dish on arrival.
+471 旁白 餓鬼進村之前，先在路邊撿了三粒飯。 || Before entering the village, the Hungry Ghost picks three grains of rice off the roadside.
+472 G 不要浪費。你好，我叫{n}。 || Waste not. Hello, I'm {n}.
+473 - 進村前先撿了三粒飯。 || Picked up three grains of rice before coming in.
+474 G （從背包拿出一支鍋鏟）我來應徵廚師。 || (pulls a spatula out of a backpack) I'm here to apply for cook.
+475 阿福 我們請的是雜工。 || We're hiring for odd jobs.
+476 G ……雜工也要吃飯的嘛。我來煮。 || ...Odd-jobbers have to eat too. I'll cook.
+477 - 帶著鍋鏟來應徵。 || Showed up to the interview with a spatula.
+478 G 我在減肥，不要帶我經過包子鋪。 || I'm on a diet. Don't take me past the Bun Shop.
+479 阿福 你住在包子鋪隔壁。 || You live next door to the Bun Shop.
+480 - 「我在減肥。」——住包子鋪隔壁。 || "I'm on a diet." Lives next door to the Bun Shop.
+481 G 我是晚上才動的。白天當我不存在。 || I only move at night. During the day, pretend I don't exist.
+482 阿福 現在是晚上。 || It's night now.
+483 G ……那宵夜在哪？ || ...Then where's supper?
+484 - 第一句問宵夜在哪。 || First question: where's supper?
+485 G 這個村子……有包子。根據我的研究，包子是…… || This village... has buns. According to my research, the bun is...
+486 阿福 你可以先上班再說。 || How about you start work first.
+487 G ……好。我會一邊做一邊講。 || ...Fine. I'll talk while I work.
+488 - 進村就開始講包子歷史。 || Started lecturing on the history of buns on arrival.
+489 G 餓……也是一種飽。 || Hunger... is also a kind of fullness.
+490 阿福 你確定？ || Are you sure?
+491 G 不確定。有包子嗎？ || No. Got any buns?
+492 - 「餓也是一種飽。……有包子嗎？」 || "Hunger is a kind of fullness. ...Got any buns?"
+493 旁白 村口出現一串濕腳印，一路滴到阿福面前。 || A trail of wet footprints appears at the village gate, dripping all the way up to Ah Fook.
+494 G 不好意思，把你的地板滴濕了。 || Sorry, I got your floor wet.
+495 - 一路滴著水進村。 || Dripped all the way into the village.
+496 旁白 村口的水窪冒了幾個泡，一隻水鬼從裡面爬出來。 || Bubbles rise from the puddle at the village gate. A Water Ghost climbs out of it.
+497 G 這個水窪好淺，我爬了好久。 || This puddle's so shallow. It took me forever to climb out.
+498 - 從村口的水窪爬出來。 || Climbed out of the puddle at the village gate.
+499 G （吹一下哨子，噴出一點水）大家好！我是{n}，游泳教練！ || (blows a whistle; a little water sprays out) Hi, everyone! I'm {n}, your swim coach!
+500 阿福 我們村沒有游泳池。 || Our village doesn't have a pool.
+501 G ……我可以等下雨。 || ...I can wait for rain.
+502 - 吹完哨子噴出了一點水。 || Blew a whistle. A little water sprayed out.
+503 G 有沒有水？快點！我快乾了！ || Got any water? Quick! I'm drying out!
+504 旁白 阿福遞了一桶水。水鬼整桶淋在自己頭上。 || Ah Fook hands over a bucket of water. The Water Ghost dumps the whole thing over its own head.
+505 G ……好多了。你好。 || ...Much better. Hello.
+506 - 進村第一件事：要一桶水淋頭。 || First thing on arrival: a bucket of water over the head.
+507 G Hi！（遞名片，名片是濕的）我是獵頭。你有沒有興趣…… || Hi! (hands over a business card; it's soggy) I'm a headhunter. Would you be interested in...
+508 G OK，那我先當你的員工。我們慢慢聊。 || OK, then I'll start as your employee for now. We'll circle back.
+509 - 遞上一張濕掉的名片。 || Handed over a soggy business card.
+510 G 我帶了伴手禮：一條魚。牠是我朋友，不要吃牠。 || I brought you a gift: a fish. He's my friend. Don't eat him.
+511 - 帶了一條魚當伴手禮——不准吃。 || Brought a fish as a gift. Not for eating.
+512 旁白 水鬼一進村，天就開始下毛毛雨。 || The moment the Water Ghost enters the village, it starts to drizzle.
+513 G 你看，天都為我們的相遇流淚。 || See? Even the sky weeps at our meeting.
+514 阿福 ……你可以叫它停嗎？ || ...Could you make it stop?
+515 - 他一進村就開始下雨。 || The moment he arrived, it started raining.
+516 G （從背後拿出三個塑膠瓶）我在你們村口的河裡撿到的。誰丟的？ || (produces three plastic bottles from behind his back) Found these in the river by your gate. Who threw them in?
+517 - 進村先交出三個塑膠瓶。 || First thing on arrival: handed over three plastic bottles.
+518 G Yo bro！這裡的浪怎麼樣？ || Yo, dude! How's the surf around here?
+519 阿福 我們在山裡。 || We're in the mountains.
+520 G ……Chill，我衝水窪也行。 || ...Chill. I can surf a puddle.
+521 - 「這裡的浪怎麼樣？」 || "How's the surf around here?"
+522 旁白 村口的水井傳出「咯咯」聲。一隻水鬼從井口爬出來，手上拿著扳手。 || A gurgling sound rises from the village well. A Water Ghost climbs out, wrench in hand.
+523 G 你這口井的管子漏水。順手幫你修好了。 || The pipe in your well was leaking. Fixed it while I was down there.
+524 - 從井口爬出來，順手修好了水管。 || Climbed out of the well and fixed the pipe on the way.
+525 旁白 倉庫門口的地板動了一下，一隻小鬼從縫隙鑽出來。 || The floorboards at the warehouse door shift. An Imp squeezes out through the gap.
+526 G 嘻嘻，我早就在這裡了。你們現在才看到我而已。 || Hee hee, I've been here the whole time. You're only just noticing me.
+527 - 從地板縫鑽出來：「我早就在這裡。」 || Squeezed out of the floorboards: "I was here all along."
+528 旁白 一隻小鬼飛快地跑進村，手上抱著一袋東西。 || An Imp dashes into the village, hugging a bag of stuff.
+529 阿福 袋子裡是什麼？ || What's in the bag?
+530 G 我的行李。……還有你的錢包。還你。 || My luggage. ...And your wallet. Here you go.
+531 - 進村順手把錢包還給阿福。 || Gave Ah Fook his wallet back on the way in.
+532 G Hi！我是{n}，我來當 CEO。 || Hi! I'm {n}. I'm here to be CEO.
+533 G OK，那我當雜工的 CEO。 || OK, then I'll be CEO of Odd Jobs.
+534 - 「我來當 CEO。」 || "I'm here to be CEO."
+535 旁白 小鬼進村時，順手撿了三顆石頭、一條鞋帶和一顆鈕扣。 || On the way in, the Imp picks up three pebbles, a shoelace, and a button.
+536 G 收藏品。你好。 || Collectibles. Hello.
+537 - 進村順手撿了三樣「收藏品」。 || Picked up three "collectibles" on the way in.
+538 G 為什麼你叫阿福？為什麼你這麼累？為什麼這裡這麼黑？ || Why are you called Ah Fook? Why are you so tired? Why is it so dark here?
+539 阿福 ……你可以先去上班嗎？ || ...Could you just go to work first?
+540 - 一來就問了十個「為什麼」。 || Asked ten "why"s right off the bat.
+541 G （拍拍身上的灰）唉，路途遙遠。年輕人，有茶嗎？ || (dusts himself off) Ah, what a long journey. Young man, is there any tea?
+542 阿福 ……你叫我年輕人？ || ...You're calling me young man?
+543 G 我已經死了一百年了。 || I've been dead for a hundred years.
+544 - 小小一隻，叫阿福「年輕人」。 || Tiny, and calls Ah Fook "young man."
+545 旁白 阿福走過村口，椅子突然自己移開了。 || As Ah Fook passes the village gate, a chair suddenly slides away by itself.
+546 G 嘻嘻！新人報到！ || Hee hee! New guy reporting for duty!
+547 - 報到禮物：移開阿福的椅子。 || Arrival gift: pulled Ah Fook's chair out.
+548 G 早安！打擾了！請多多指教！我可以進來嗎？ || Good morning! Sorry to bother you! Pleased to meet you! May I come in?
+549 G 謝謝！麻煩了！對不起！ || Thank you! Sorry for the trouble! I apologize!
+550 - 一進村說了十次「謝謝」。 || Said "thank you" ten times on the way in.
+551 G 到了！有什麼要送？有什麼要拿？我一天可以跑兩百趟！ || I'm here! Anything to deliver? Anything to fetch? I can do two hundred runs a day!
+552 - 「有什麼要送？我跑得很快！」 || "Anything to deliver? I'm fast!"
+553 旁白 小鬼從村口探頭進來，看了很久。 || An Imp pokes its head in at the village gate and looks around for a long time.
+554 G 你們村……晚上有開燈嗎？ || Does your village... keep the lights on at night?
+555 - 第一句問晚上有沒有開燈。 || First question: are the lights on at night?
+556 旁白 一陣涼風吹過，一隻遊魂慢慢飄進村。 || A cool breeze blows through, and a Wandering Soul drifts slowly into the village.
+557 G 請問……這裡可以住嗎？我飄了好久。 || Excuse me... could I live here? I've been drifting for so long.
+558 - 飄了好久，終於有地方住。 || Drifted a long time. Finally found a place to stay.
+559 G 有沒有 Wi-Fi？ || Is there Wi-Fi?
+560 G ……也好，我專心工作。 || ...Just as well. I'll focus on work.
+561 - 第一句就問有沒有 Wi-Fi。 || First question: is there Wi-Fi?
+562 G 不好意思，我本來是要去隔壁村的。 || Sorry, I was actually on my way to the next village.
+563 阿福 隔壁村在另一個方向。 || The next village is the other way.
+564 G ……那我先住下。反正我也不認得路回去。 || ...Then I'll stay here for now. I don't know the way back anyway.
+565 - 本來要去隔壁村，走錯來了這裡。 || Was headed to the next village. Ended up here instead.
+566 G 你好！恭喜你被抽中，可以免費試用我們的來世保險！ || Hello! Congratulations, you've been selected for a free trial of our afterlife insurance!
+567 阿福 我是招你來工作，不是買保險。 || I'm recruiting you to work, not to buy insurance.
+568 G 可以兩樣一起做。 || I can do both.
+569 - 一進村就推銷保險。 || Started selling insurance the moment he arrived.
+570 旁白 一隻遊魂極速飄進村，飄過頭，又飄回來。 || A Wandering Soul zooms into the village, overshoots, then floats back.
+571 G 煞不住，不好意思。 || Couldn't brake. Sorry.
+572 - 飄太快，煞不住。 || Floated in too fast. Couldn't brake.
+573 G 這個村子……我年輕時來過。那時還沒有這個村子。 || This village... I came here when I was young. There was no village here back then.
+574 - 「我年輕時來過……」 || "I came here when I was young..."
+575 G 你好！我叫{n}。聽說你們村有很多八卦？ || Hi! I'm {n}. I hear your village has lots of gossip?
+576 阿福 ……沒有。 || ...No.
+577 G 有的，現在有我了。 || It does now. You've got me.
+578 - 「聽說你們村有很多八卦？」 || "I hear your village has lots of gossip?"
+579 G Yo！What's up 落魄村！Make some noise！ || Yo! What's up, Rockbottom Village! Make some noise!
+580 旁白 全村一片寂靜。 || Dead silence across the village.
+581 G ……觀眾好冷。 || ...Tough crowd.
+582 - Yo！What's up 落魄村！……沒人回應。 || Yo! What's up, Rockbottom Village! ...No response.
+583 G 我是誰？我為什麼在這裡？我要去哪裡？ || Who am I? Why am I here? Where am I going?
+584 阿福 你是{n}，來打工的，要去伐木場。 || You're {n}. You're here to work. You're going to the Lumber Yard.
+585 G ……很實際。我喜歡。 || ...Very practical. I like it.
+586 - 「我是誰？」「你是來打工的。」 || "Who am I?" "You're here to work."
+587 G 哇！好漂亮的村子！好多墳！好多樹！好黑！好開心！ || Wow! What a beautiful village! So many graves! So many trees! So dark! So happy!
+588 - 「好黑！好開心！」 || "So dark! So happy!"
+589 旁白 遠處有一隻遊魂正在飄過來。 || In the distance, a Wandering Soul is drifting this way.
+590 旁白 ……一分鐘後，他還在遠處。 || ...A minute later, he's still in the distance.
+591 G 我……到……了…… || I'm... here...
+592 - 招了他一會兒，他還在路上。 || Recruited a while ago. Still on the way.
+593 旁白 化寶爐冒出一陣煙，一個紙人從天上飄下來，落地前翻了兩個筋斗。 || Smoke puffs out of the Joss Furnace. A Paper Doll floats down from the sky, doing two somersaults before it lands.
+594 G 送貨到！請簽收。 || Delivery! Please sign here.
+595 - 從天上飄下來：「請簽收。」 || Floated down from the sky: "Please sign here."
+596 旁白 一陣風把紙人吹進村，貼在鬼宅門口。 || A gust of wind blows a Paper Doll into the village and plasters it to the haunted house door.
+597 G 不好意思……可以把我撕下來嗎？輕一點。 || Excuse me... could you peel me off? Gently.
+598 - 被風吹進村，貼在門口。 || Blown into the village and stuck to the door.
+599 G （落地，拍一拍紙紮西裝）Darling，這裡有沒有 VIP 房？ || (lands and smooths out a paper suit) Darling, is there a VIP room here?
+600 阿福 有。就是棺材鋪。 || Yes. It's called the Coffin Shop.
+601 G ……好吧。 || ...Fine.
+602 - 第一句問有沒有 VIP 房。 || First question: is there a VIP room?
+603 G 這附近有沒有河？有沒有井？有沒有人抽菸？ || Any rivers nearby? Wells? Anyone who smokes?
+604 阿福 有化寶爐。 || There's a Joss Furnace.
+605 G ……（在村口站了三分鐘才肯走進來） || ...(stands at the village gate for three minutes before agreeing to come in)
+606 - 問清楚有沒有水有沒有火才肯進村。 || Checked for water and fire before agreeing to come in.
+607 旁白 紙人進村第一件事，是把自己攤平，重新摺一次。 || The Paper Doll's first act in the village: unfolding itself flat and folding itself up again.
+608 G 路上皺了。現在好了。你好，我是{n}。 || Got creased on the way. All better now. Hello, I'm {n}.
+609 - 進村先把自己重新摺一遍。 || Refolded itself on arrival.
+610 G （張開雙手）我——來——了！ || (arms flung wide) I—have—ARRIVED!
+611 G 這一刻，我等了一輩子！……其實是燒了三分鐘。 || I have waited a lifetime for this moment! ...Okay, a three-minute burn.
+612 - 「我——來——了！」 || "I—have—ARRIVED!"
+613 G 你好。歡迎使用紙人服務。請選擇語言：粵語請按一，中文請按二。 || Hello. Welcome to Paper Doll Services. Please select your language. For Cantonese, press one. For Mandarin, press two.
+614 阿福 ……二？ || ...Two?
+615 G 已選擇：二。正在為您轉接……轉接失敗。我自己做吧。 || You have selected: two. Transferring your call... Transfer failed. I'll handle it myself.
+616 - 「粵語請按一，中文請按二。」 || "For Cantonese, press one. For Mandarin, press two."
+617 G 少爺。（深深鞠躬）夫人吩咐我來照顧您。 || Young Master. (bows deeply) Madam has sent me to look after you.
+618 阿福 我媽又燒了一個？ || Mom burned another one?
+619 G 是豪華版，包燙衣服。 || The deluxe model. Ironing included.
+620 - 「少爺，夫人吩咐我來照顧您。」 || "Young Master, Madam has sent me to look after you."
+621 G 誰燒我下來的？！燒得我一個角都焦了！ || Who burned me down here?! One of my corners is scorched!
+622 阿福 ……你好。 || ...Hello.
+623 G ……你好。我叫{n}。我很生氣。 || ...Hello. I'm {n}. I am very angry.
+624 - 一來就生氣：「一個角焦了！」 || Angry on arrival: "One of my corners is scorched!"
+625 旁白 紙人隨風飄進村，在半空停了一下，好像不想落地。 || A Paper Doll drifts into the village on the wind, hovers in midair for a moment, as if it doesn't want to land.
+626 G 啊……到了嗎？我還想多飛一下。 || Ah... are we here already? I wanted to fly a little longer.
+627 - 「到了嗎？我還想多飛一下。」 || "Are we here already? I wanted to fly a little longer."
+628 旁白 一隻殭屍兵從村口跳進來——直接撞上門框。 || A jiangshi soldier hops in through the village gate—straight into the doorframe.
+629 G ……門口太矮。不關我的事。 || ...The doorway's too low. Not my fault.
+630 - 咚！門口太矮！ || THUNK! The doorway's too low!
+631 G （在門口停下，嗅了十下）……這裡沒糯米吧？你確定？ || (stops at the gate and sniffs ten times) ...There's no sticky rice here, right? You sure?
+632 阿福 ……右手邊是糯米田。 || ...The sticky rice paddy's on your right.
+633 G （從左邊跳進去） || (hops in on the left)
+634 - 一進村先聞有沒有糯米。 || Sniffed for sticky rice before coming in.
+635 G Bro，這個村子位置不錯。我想入股。 || Bro, this village has a great location. I want to buy in.
+636 阿福 你有什麼資產？ || What assets do you have?
+637 G 一副棺材，一張尋人啟事，還有很多潛力。 || One coffin, one missing-person notice, and tons of potential.
+638 - 一進村就問能不能入股。 || Asked to buy a stake the moment he arrived.
+639 旁白 一隻殭屍兵在村口站了很久，跳一步，退一步。 || A jiangshi soldier stands at the village gate for a long time. One hop forward, one hop back.
+640 G ……我、我可以進來嗎？ || ...C-can I come in?
+641 - 在村口猶豫了半小時才跳進來。 || Hesitated at the gate for half an hour before hopping in.
+642 旁白 遠處傳來鈴聲：叮、叮、叮。一排殭屍跟著節奏跳過來。 || A bell rings in the distance: ding, ding, ding. A line of jiangshi hops this way in time with it.
+643 旁白 鈴聲停了。其他殭屍跳走了，只剩一隻。 || The bell stops. The other jiangshi hop away. Only one is left.
+644 G ……我是不是跳錯站了？ || ...Did I get off at the wrong stop?
+645 - 叮、叮、叮……我跳錯站了？ || Ding, ding, ding... Did I get off at the wrong stop?
+646 旁白 新來的殭屍兵，額頭的尋人啟事剛好遮住兩隻眼，他在村口原地轉了三圈。 || The new jiangshi soldier's missing-person notice happens to cover both eyes. He spins in place three times at the village gate.
+647 G 請問……這裡是不是落魄村？ || Excuse me... is this Rockbottom Village?
+648 阿福 你對著的那個是樹。 || That's a tree you're talking to.
+649 - 尋人啟事遮住眼，我對著樹報到。 || Notice over my eyes. Reported for duty to a tree.
+650 G 新人報到！（鞠躬） || Reporting for duty! (bows)
+651 旁白 他彎下去之後，就再也沒起來。 || He bends over, and never comes back up.
+652 G ……可以找個人扶我嗎？ || ...Could someone help me up?
+653 - 鞠了個躬，起不來了。 || Bowed. Couldn't get back up.
+654 旁白 一輛陰間 Tumpang 在村口急停。殭屍兵跳下車，司機一踩油門跑了。 || An Underworld Tumpang screeches to a halt at the village gate. The jiangshi soldier hops out, and the driver floors it.
+655 G 我還沒付錢……他也還沒給我評分。 || I haven't paid yet... and he hasn't rated me either.
+656 - 搭 Tumpang 來，司機嚇得不收錢。 || Came by Tumpang. The driver was too scared to take the fare.
+657 G （雙手遞上一張紙，手伸直遞了一分鐘）我的履歷。 || (holds out a sheet of paper with both hands, arms rigid, for a full minute) My resume.
+658 阿福 「專長：跳。經驗：兩百年。期望薪資：不要有糯米。」……錄取了。 || "Skills: hopping. Experience: two hundred years. Expected salary: no sticky rice." ...You're hired.
+659 - 帶了份履歷，專長：跳。 || Brought a resume. Skills: hopping.
+660 旁白 新來的殭屍兵一邊跳一邊轉圈，最後擺了個姿勢。 || The new jiangshi soldier hops and spins, then strikes a pose.
+661 G 這支舞叫《初到貴村》。謝謝！ || This dance is called "First Night in Your Village." Thank you!
+662 - 跳著舞進村，還擺了姿勢。 || Danced into the village and struck a pose.
+663 G 學生拜見村長。按禮，應三跪九叩。 || This humble student greets the Village Chief. Protocol calls for three kneelings and nine kowtows.
+664 G ……但學生跪不了。可以用跳代替嗎？ || ...But this humble student cannot kneel. May hopping be substituted?
+665 - 想三跪九叩，結果跳了九下。 || Meant to kneel and kowtow nine times. Hopped nine times instead.
+666 G （跳進村，在門口做了十下深蹲——沒蹲下去） || (hops into the village and does ten squats at the gate—without actually bending)
+667 G 熱身完成。健身房在哪？ || Warm-up complete. Where's the gym?
+668 - 一進村就問健身房在哪。 || First question: where's the gym?
+669 G 哎……哎……哎……（每跳一下喊一聲） || Oof... oof... oof... (one for every hop)
+670 G 到、到了……有沒有跌打酒？ || M-made it... Got any bruise liniment?
+671 - 每跳一下喊一聲「哎」。 || Said "oof" with every single hop.
+672 A 二十八！ || Twenty-eight!
+673 B 十六！ || Sixteen!
+674 A 二十二度。 || Twenty-two degrees.
+675 A ……我們今天不用吵架，有點不習慣。 || ...We don't have to fight today. Feels weird.
+676 A 遙控器在哪？ || Where's the remote?
+677 B 不知道。 || No idea.
+678 A 你坐在上面。 || You're sitting on it.
+679 A 龐總辦公室幾度？ || What's the temperature in Boss Pong's office?
+680 B 二十二。 || Twenty-two.
+681 A 今晚去他那裡睡？ || Sleep over there tonight?
+682 B 我帶枕頭。 || I'll bring pillows.
+683 B 我骨頭比你多！ || I've got more bones than you!
+684 A 今天搬什麼？ || What are we moving today?
+685 B 搬去哪都行，我在上面跳。 || Move it wherever. I'll hop on top.
+686 A 好。（捧起整間屋） || Okay. (picks up the whole house)
+687 B 我今天兩百零六根。 || I've got two hundred six today.
+688 A 龐總今天彎腰了嗎？ || Did Boss Pong bend over today?
+689 B 沒有。他還在怕。 || Nope. He's still scared.
+690 A 這盤是我的！ || This plate is mine!
+691 B 我等了五百年！ || I've waited five hundred years!
+692 A 你聞完了沒？我可以吃了嗎？ || Done sniffing yet? Can I eat now?
+693 B 等一下，我在聞叉燒包的靈魂。 || Hold on. I'm smelling the soul of this char siu bao.
+694 A 好。慢慢聞。 || Okay. Take your time.
+695 A 今晚 buffet 七點開。我六點去排隊。 || Tonight's buffet opens at seven. I'm lining up at six.
+696 B 我五點已經在那裡了。 || I was already there at five.
+697 A ……我四點去。 || ...I'll go at four.
+698 B 我昨晚就在那裡了。 || I've been there since last night.
+699 A Bryan 今晚又說不吃。 || Bryan says he's skipping dinner again tonight.
+700 B 我們坐在他旁邊。 || We'll sit right next to him.
+701 A 他吃一口，我吃十口。 || He eats one bite, I eat ten.
+702 B 他吃一口，我聞完他那盤。 || He eats one bite, I sniff his whole plate clean.
+703 A 你撞我！ || You bumped into me!
+704 B 你嚇我！ || You scared me!
+705 B 我要摔了！ || I'm gonna fall!
+706 A 我閃！ || Dodging!
+707 B 沒撞到！好！ || Missed me! Nice!
+708 A 哇啊！ || Waaah!
+709 B （再摔） || (falls again)
+710 A 冼小姐今天摔倒了。 || Ms. Sinn fell over today.
+711 B 她要填工傷表。 || She'll have to fill out a workplace injury form.
+712 B 我們幫她遞筆。 || We'll hand her the pen.
+713 A 你走開一點。 || Move away a bit.
+714 B 你先走開。 || You move first.
+715 A 今天幾度？ || What's the temperature today?
+716 B 你站近一點就剛剛好。 || Stand a little closer and it's just right.
+717 A 我們是全村最好用的冷氣機。 || We're the best aircon in the village.
+718 B 我今天沒融化任何東西。 || I didn't melt anything today.
+719 A 我今天沒凍到任何人。 || I didn't freeze anyone today.
+720 B 我們進步了。 || We're making progress.
+721 A 你走過我家，我的雪人沒了頭。 || You walked past my place and my snowman lost its head.
+722 B 你走過我家，我的茶變成冰塊。 || You walked past my place and my tea turned into an ice cube.
+723 A 扯平。 || We're even.
+724 B 不扯平，我的茶比較貴。 || Not even. My tea cost more.
+725 A 冼小姐今天又說要辦 team building。 || Ms. Sinn wants another team-building day.
+726 B 我們一起去。 || We'll go together.
+727 A 我負責冷場。 || I'll freeze the room.
+728 B 我負責暖場——熱到她走。 || I'll warm things up—until she's too hot to stay.
+729 A 再借一次！ || Lend me one more time!
+730 B 今天包了幾個？ || How many did you wrap today?
+731 A 一百個。 || A hundred.
+732 B 劃掉一百塊。還差三萬七千九。 || That's a hundred bucks off. Thirty-seven thousand nine hundred to go.
+733 A 好有成就感。 || So rewarding.
+734 A 討債鬼，借我一塊。 || Hey, Debt Collector, spot me a dollar.
+735 B 你知不知道你欠我多少？ || Do you have any idea how much you owe me?
+736 A 知道，所以我想湊個整數。 || Yeah. That's why I want to round it up.
+737 A 龐總今天又說要「投資」。 || Boss Pong says he wants to "invest" again.
+738 B 我記下了。他欠我們兩次。 || I've written it down. That's twice he owes us.
+739 A 那我們一起去收。 || Then let's go collect together.
+740 B 帶紅油。 || Bring the red paint.
+741 A 香蕉園是我的！ || The banana plantation is mine!
+742 B 芒果樹是我的！ || The mango tree is mine!
+743 A 明天。你呢？ || Tomorrow. Yours?
+744 B 也是明天。 || Also tomorrow.
+745 A 那我們一起等。 || Then let's wait together.
+746 B （伸手過來關了她的燈） || (reaches over and switches off her lamp)
+747 A ……嘻嘻。 || ...Hee hee.
+748 A Bryan 今晚又在籃球場。 || Bryan's at the basketball court again tonight.
+749 B 他聽得到笑聲嗎？ || Can he hear the laughing?
+750 A 很遠很遠那種。 || The far, far away kind.
+751 A 我才恐怖！ || I'm the scary one!
+752 A 今天有客人嗎？ || Any customers today?
+753 B 沒有。全被嚇跑了。 || Nope. Scared them all off.
+754 A 好，業績穩定。 || Good. Numbers are steady.
+755 B 為什麼問我？！ || Why are you asking ME?!
+756 A Bryan 今天又說他是全村最帥。 || Bryan says he's the best-looking in the village again.
+757 B 我們一起去問他。 || Let's go ask him together.
+758 A 「你漂亮嗎？」 || "Am I pretty?"
+759 B 「為什麼你有我沒有？！」 || "Why do you get that and I don't?!"
+760 A 椰子！ || Coconut!
+761 B 榴槤！ || Durian!
+762 A 今天有水果掉下來嗎？ || Anything fall out of the trees today?
+763 B 沒有。很平安。 || Nope. All safe.
+764 A 我們的講座有效。 || Our safety talk is working.
+765 A 今天椰子掉了三個。 || Three coconuts fell today.
+766 B 香蕉園沒有榴槤樹。 || There are no durian trees in the banana plantation.
+767 A 所以你又輸了。 || So you lose again.
+768 A Bryan 今天又在樹下打球。 || Bryan's shooting hoops under the trees again today.
+769 B 我們要不要提醒他？ || Should we warn him?
+770 A ……等他打完再說。 || ...Let him finish his game first.
+771 B 我跳得比你高！ || I hop higher than you!
+772 A 上來，站我肩膀上。 || Come on up. Stand on my shoulders.
+773 B 我看到隔壁村了！ || I can see the next village!
+774 A 他們在做什麼？ || What are they doing?
+775 B 他們在看我們。 || They're watching us.
+776 B 你看什麼？往下看。我在你膝蓋那裡跳。 || What are you looking at? Look down. I'm hopping around your knees.
+777 A Bryan 今天又找我們打三對一。 || Bryan wants to play us three-on-one again.
+778 B 我們兩個，加上他自己。 || The two of us, plus himself.
+779 A 很公平。 || Very fair.
+780 A 哈哈哈！ || Hahaha!
+781 B 不要笑我！ || Stop laughing at me!
+782 A 哈哈，你今天跳得好高！ || Haha, you hopped so high today!
+783 B 謝謝！我練了好久！ || Thanks! I've been practicing for ages!
+784 A 哈—— || Ha—
+785 A 哈哈哈哈！ || Hahahaha!
+786 B 哇啊！！ || Waaah!!
+787 A 冼小姐又發了一份三千頁的手冊。 || Ms. Sinn sent out another three-thousand-page handbook.
+788 B 我們一起坐在她門口，不笑，不怕。 || Let's sit outside her door together. No laughing, no flinching.
+789 A ……面無表情。 || ...Total poker face.
+790 B 你滴到我身上了！ || You're dripping on me!
+791 A 今晚下雨，你冷不冷？ || It's raining tonight. Are you cold?
+792 B 不冷，你遮著我。 || Nope. You're keeping me covered.
+793 A 你照著我。 || And you light me up.
+794 A 租傘送光。 || Rent an umbrella, get a light free.
+795 B 租光送傘。 || Rent a light, get an umbrella free.
+796 A ……我們兩攤都沒收錢。 || ...Neither of our stalls is charging anything.
+797 A Bryan 的籃球燈今晚很亮。 || Bryan's court lights are really bright tonight.
+798 B 他還在找他的球。 || He's still looking for his ball.
+799 A 不要告訴他。 || Don't tell him.
+800 B 我比你高！ || I'm taller than you!
+801 A 今天曬了幾件衣服？ || How much laundry today?
+802 B 三十件。你的舌頭撐得住嗎？ || Thirty pieces. Can your tongue take it?
+803 A （含糊）撐得住。 || (garbled) I'b fide.
+804 A 我今天長了一公分。 || I grew a centimeter today.
+805 B 我多伸兩公分。 || I'll stretch two more.
+806 A 那我……（舌頭打了個結） || Then I'll... (tongue ties itself in a knot)
+807 A 龐總的新尺在哪？ || Where's Boss Pong's new ruler?
+808 B 他收在抽屜裡。 || He keeps it in his drawer.
+809 A 我的舌頭伸得進抽屜。 || My tongue can reach into the drawer.
+810 A 你有頭沒臉！ || You've got a head but no face!
+811 B 你有臉沒頭！ || You've got a face but no head!
+812 A 今天我的頭可以放你肩膀上嗎？ || Can I rest my head on your shoulders today?
+813 B 可以。今天我的臉就是你。 || Sure. Today, your face is mine.
+814 B 我今天沒臉見了二十個客戶。 || I faced twenty clients today. Without a face.
+815 A ……你贏了。 || ...You win.
+816 A 冼小姐的照片掛在大廳。 || Ms. Sinn's photo is hanging in the lobby.
+817 B 我已經對著她的笑容練了一晚。 || I spent all night practicing her smile.
+818 A 練成了嗎？ || Did you get it down?
+819 B 沒臉，練不了。 || No face. Nothing to practice with.
+820 A 我先充！ || I'm charging first!
+821 B 我先佔位！ || I called dibs on the spot!
+822 A 你拍到我贏的那一下了嗎？ || Did you get my winning move on camera?
+823 B 拍了！還有慢動作！ || Got it! In slow-mo too!
+824 A 我要拿來當頭像！ || That's my new profile pic!
+825 A 三點。 || Three o'clock.
+826 A 你又來搶插座？ || You're here to hog the outlet again?
+827 A 龐總的平板 1%。 || Boss Pong's tablet: 1%.
+828 B 螢幕上那張自拍很好看。 || The selfie on the lock screen looks great.
+829 A 他沒刪？ || He didn't delete it?
+830 B 他不會刪。 || He never will.
+831 A 今天我教你：怎麼用一塊錢過一個禮拜。 || Today I'll teach you how to live a whole week on one dollar.
+832 B 我教你：怎麼有一萬也裝只有一塊。 || I'll teach you how to have ten thousand and act like you've only got one.
+833 A 我們是最強理財組合。 || We're the ultimate personal finance duo.
+834 A 你今天花了多少？ || How much did you spend today?
+835 B 零。你呢？ || Zero. You?
+836 A 零。……但我沒錢，所以我贏。 || Zero. ...But I have no money, so I win.
+837 B 我有錢也不花，所以我贏。 || I have money and still didn't spend any, so I win.
+838 A 冼小姐又說要湊錢。 || Ms. Sinn wants everyone to chip in again.
+839 B 我們一起請病假。 || Let's both call in sick.
+840 A 病假不用錢。 || Sick days are free.
+841 B 先回答我的謎語！ || Answer my riddle first!
+842 B 謎語：什麼東西越掛越痛？ || Riddle: what hurts more the longer it hangs?
+843 B 答對了。今天貼塊新的。 || Correct. Fresh pain-relief patch today.
+844 A 你的頭髮過界了。 || Your hair's over the line.
+845 A 冼小姐的新表格又要倒著填。 || Ms. Sinn's new form has to be filled out upside down again.
+846 B 我們倒著簽，她倒著看。 || We sign upside down, she reads upside down.
+847 A 負負得正。 || Two negatives make a positive.
+848 A 我才是最有電的！ || I'm the most electrifying ghost here!
+849 B 我才是！ || No, I do!
+850 A 今晚誰負責照明？ || Who's on lighting tonight?
+851 B 你負責大燈，我負責手機充電。 || You do the big lights. I'll do phone charging.
+852 A 合作愉快。 || Pleasure doing business.
+853 A 你剛剛跳電了。 || You just tripped the breaker.
+854 B 是你先打雷的。 || You thundered first.
+855 A 龐總的平板又在充電。 || Boss Pong's tablet is charging again.
+856 B 我們幫他「加速」。 || Let's help it "speed up."
+857 A {B}，你今天做了多少？ || {B}, how much did you get done today?
+858 B 很多。 || A lot.
+859 A 多少？ || How much?
+860 B ……很多。不要再問了。 || ...A lot. Stop asking.
+861 A 我今天學會了一件新事情。 || I learned something new today.
+862 B 什麼？ || What?
+863 A 忘了。我喝了孟婆那碗湯。 || Forgot. I had a bowl of Meng Po's soup.
+864 A 這麼晚還沒睡？ || Still up this late?
+865 B 我是鬼。晚上才是白天。 || I'm a ghost. Night is my daytime.
+866 A 那白天是什麼？ || Then what's your daytime?
+867 B 加班。 || Overtime.
+868 A 你聽得到那個聲音嗎？ || Can you hear that sound?
+869 B 聽得到。 || I can hear it.
+870 B 是你肚子餓。 || It's your stomach growling.
+871 A 晚上好安靜。 || The night's so quiet.
+872 A 太安靜了。講個鬼故事來聽聽。 || Too quiet. Tell me a ghost story.
+873 B 從前有一隻鬼……他去上班。完。 || Once upon a time, there was a ghost... He went to work. The end.
+874 A ……好恐怖。 || ...Terrifying.
+875 B 加什麼？ || Extra what?
+876 A 多一個壽包。 || One more longevity bun.
+877 B ……也算加了。 || ...I guess that counts.
+878 A 剛才打得好！你那招好厲害！ || Great fight just now! That move of yours was amazing!
+879 B 我也不知道我做了什麼。 || I have no idea what I did.
+880 A 那就是天分。 || That's called talent.
+881 A 輸了…… || We lost...
+882 B 沒關係，我們又不會死。 || It's fine. It's not like we're going to die.
+883 A ……我們已經死了。 || ...We're already dead.
+884 B 所以才不會再死。 || Exactly. So we can't die again.
+885 A 你覺得為什麼輸了？ || Why do you think we lost?
+886 B 對方很厲害。 || The other side was strong.
+887 A 不是，是我們還沒吃飯。 || No. It's because we hadn't eaten yet.
+888 B 有道理。我們去吃飯。 || Good point. Let's go eat.
+889 A 你見過{N}了嗎？ || Have you met {N}?
+890 B 見過了。他好像人不錯。 || Yeah. Seems like a good person.
+891 A 「好人」？我們是鬼耶。 || "Good person"? We're ghosts.
+892 B 那他是好鬼。 || Then a good ghost.
+893 A 又有新同事了。 || Another new coworker.
+894 B 他住哪？ || Where are they staying?
+895 A 你隔壁。 || Next door to you.
+896 B ……我要買耳塞。 || ...I need earplugs.
+897 A 你有沒有聽說？ || Did you hear?
+898 B 聽說什麼？ || Hear what?
+899 A 我也不知道，所以才問你。 || No idea. That's why I'm asking you.
+900 A 龐總今天又來了。 || Boss Pong came by again today.
+901 B 他說了什麼？ || What did he say?
+902 A 「KPI」說了十七次。 || "KPI." Seventeen times.
+903 B 比上次少三次。他有進步。 || Three fewer than last time. He's improving.
+904 A 你怎麼應付龐總？ || How do you deal with Boss Pong?
+905 B 他講話，我點頭。他走了，我繼續做我的事。 || He talks, I nod. He leaves, I go back to what I was doing.
+906 A 好專業。 || So professional.
+907 A Bryan 又說事情都是他做的。 || Bryan's saying he did all the work again.
+908 B 他做了什麼？ || What did he do?
+909 A 他站在旁邊看。 || Stood next to it and watched.
+910 B 看也很累的。 || Watching's tiring too.
+911 A Bryan 剛才跟我說你壞話。 || Bryan was just badmouthing you to me.
+912 B 他剛才也跟我說你壞話。 || He was just badmouthing you to me too.
+913 A ……我們不如一起說他壞話？ || ...Want to badmouth him together?
+914 A 冼小姐叫我填表。 || Ms. Sinn told me to fill out a form.
+915 B 什麼表？ || What form?
+916 A 「填表申請表」。 || "Application to Fill Out a Form."
+917 B 我上禮拜填了「填表申請表的申請表」。 || Last week I filled out the "Application for the Application to Fill Out a Form."
+918 A 冼小姐今天笑得好甜。 || Ms. Sinn smiled so sweetly today.
+919 B 快跑。有表要填了。 || Run. There's a form coming.
+920 A 我想換工作。 || I want to change jobs.
+921 B 換去哪？ || Change to what?
+922 A 去隔壁村。 || The next village over.
+923 B 隔壁村也是阿福管的。 || Ah Fook runs the next village too.
+924 A ……那我留下。 || ...Then I'll stay.
+925 A {B}，你覺得我們是朋友嗎？ || {B}, do you think we're friends?
+926 A 那你可以借錢給我嗎？ || Then can you lend me some money?
+927 B ……我們沒那麼熟。 || ...We're not that close.
+928 A 你今天為什麼這麼開心？ || Why are you so happy today?
+929 B 我今天沒被嚇到。 || Nothing scared me today.
+930 B 哇！……你突然講話幹嘛！ || Waah! ...Why'd you suddenly talk?!
+931 A 今晚吃什麼？ || What's for dinner tonight?
+932 A 昨晚呢？ || And last night?
+933 A ……明晚呢？ || ...And tomorrow night?
+934 B 不要問你知道答案的問題。 || Don't ask questions you already know the answer to.
+935 A {B}，你死了多久？ || {B}, how long have you been dead?
+936 B 沒算過。你呢？ || Never counted. You?
+937 A 我也沒有。……我們是不是該慶祝一下？ || Me neither. ...Should we celebrate or something?
+938 A 我覺得阿福最近很累。 || I think Ah Fook's been really tired lately.
+939 B 他生前就很累了。 || He was already tired when he was alive.
+940 A 那他死了也沒休息過？ || So he hasn't rested since he died either?
+941 B 他是我們之中最像鬼的。 || He's the most ghostly of all of us.
+942 A 借個火？ || Got a light?
+943 B 我怕火。 || I'm scared of fire.
+944 A 我也怕。我只是想試試你怕不怕。 || Me too. I just wanted to see if you were.
+945 A 你覺不覺得這裡很像上班？ || Don't you think this place feels just like work?
+946 B 是啊。有老闆、有 KPI、有 HR。 || Yeah. There's a boss, KPIs, HR.
+947 A 唯一不同：我們已經死了。 || The only difference: we're already dead.
+948 B 上班也是。 || So is everyone at work.
+949 A {B}，你的夢想是什麼？ || {B}, what's your dream?
+950 B 投胎。 || Reincarnation.
+951 A 投胎做什麼？ || As what?
+952 B 當一隻貓。不用上班。 || A cat. No work.
+953 A 今天天氣不錯喔。 || Nice weather today.
+954 B 好嗎？太陽好大。 || Is it? The sun's so strong.
+955 A 我是說，適合我們。陰陰的。 || I mean nice for us. Nice and gloomy.
+956 A 你覺得我們村會不會上新聞？ || Think our village will ever make the news?
+957 B 陰間新聞台常常報導。 || Underworld News covers us all the time.
+958 A 報什麼？ || Covering what?
+959 B 「落魄村又有鬼搞出事情」。 || "Ghosts Cause Trouble in Rockbottom Village, Again."
+960 - 死了最大的好處：不用再回「收到」。 || Best part of being dead: never having to reply "Copy that" again.
+961 - 晚上這麼安靜，我反而不習慣。沒有 notification 的聲音，好像少了點什麼。 || It's so quiet at night, I can't get used to it. No notification sounds. Feels like something's missing.
+962 - 晚上這麼安靜，我反而不習慣。沒有通知聲，好像少了什麼。 || It's so quiet at night, I can't get used to it. No notification sounds. Feels like something's missing.
+963 - 早上不用搭 LRT，是我死了之後最開心的事。 || Not having to squeeze onto the LRT every morning: best thing about being dead.
+964 - 早上不用擠 LRT，是我死後最開心的事。 || Not having to squeeze onto the LRT every morning: best thing about being dead.
+965 - 晨 || 晨
+966 - 打贏了。要是生前上班也能打贏老闆就好了。 || Won. If only I could've beaten my boss like this when I was alive.
+967 - 打贏了。如果生前上班也能打贏老闆就好了。 || Won. If only I could've beaten my boss like this when I was alive.
+968 - 輸了沒關係，我生前每次 appraisal 都是這樣過的。 || Losing's fine. I got through every performance appraisal I ever had the same way.
+969 - 輸了沒關係，我生前每次考核都是這樣過的。 || Losing's fine. I got through every performance appraisal I ever had the same way.
+970 - {N}進村了，我要找間屋子給他……先看看有沒有棺材板。 || {N} moved in. I need to find them a house... First, check if there are any coffin boards.
+971 - {N}進村了，我要找間屋給他……先看有沒有棺材板。 || {N} moved in. I need to find them a house... First, check if there are any coffin boards.
+972 - 龐總來過之後，我的眼皮跳了整整一個小時。生前留下的後遺症。 || After Boss Pong's visit, my eyelid twitched for a whole hour. Lingering side effect from being alive.
+973 - 龐總來過以後，我眼皮跳了一個鐘頭。生前留下的後遺症。 || After Boss Pong's visit, my eyelid twitched for a whole hour. Lingering side effect from being alive.
+974 - Bryan 又說他功勞最大。我想起我上一份工作的 team lead。 || Bryan's claiming the most credit again. Reminds me of the team lead at my last job.
+975 - Bryan 又說他功勞大。我想起上一份工的 team lead。 || Bryan's claiming the most credit again. Reminds me of the team lead at my last job.
+976 - 冼小姐說我「態度有待改善」。我都死了耶，還要改？ || Ms. Sinn says my "attitude needs improvement." I'm dead. I still have to improve?
+977 - 冼小姐說我「態度有待改善」。我都死了，還要改？ || Ms. Sinn says my "attitude needs improvement." I'm dead. I still have to improve?
+978 - 我開了一個試算表來算村裡的帳。 || I started a spreadsheet to keep the village accounts.
+979 - 我開了個試算表算村裡的帳。 || I started a spreadsheet to keep the village accounts.
+980 - 這個試算表有十二個 tab。我開始覺得不對勁。 || The spreadsheet has twelve tabs now. Something's starting to feel off.
+981 - 那個試算表有十二個 tab。我開始覺得不對勁。 || The spreadsheet has twelve tabs now. Something's starting to feel off.
+982 - 我生前最怕星期一。現在沒有星期一，只有頭七。 || When I was alive, I dreaded Mondays. Now there are no Mondays. Just the Seventh Day.
+983 - 我剛才幫試算表加了一個 pivot table。我又變回上班族了。 || I just added a pivot table to the spreadsheet. I'm a wage slave again.
+984 - 我剛才幫試算表加了個 pivot table。我又變回打工仔了。 || I just added a pivot table to the spreadsheet. I'm a wage slave again.
+985 - 以前做到死，現在做到有一個村。都是做，但感覺不一樣。 || Before, I worked myself to death. Now I've worked myself a whole village. Still work, but it feels different.
+986 - 以前做到死，現在做出了一個村。都是做，但感覺不一樣。 || Before, I worked myself to death. Now I've worked myself a whole village. Still work, but it feels different.
+987 - 原來加班會死，公司 training 沒教過。 || Turns out overtime can kill you. Company training never covered that.
+988 - 當村長跟當 manager 一樣：出事找我，搞定是大家的功勞。 || Being village chief is just like being a manager: when something goes wrong, it's on me. When it's fixed, it's everyone's credit.
+989 - 我死嗰日，個 report 仲未 save。 || The day I died, my report still wasn't saved.
+990 - 我死那天，那份 report 還沒 save。 || The day I died, my report still wasn't saved.
+991 - 陰間最大的福利：沒人叫我「Fu 哥，幫個忙」。 || Best perk of the Underworld: nobody saying "Hey, Brother Fook, help me out."
+992 - 我現在懂為什麼老闆總說「當自己家」——原來是叫你睡在這裡。 || Now I finally get why bosses always say "Treat this place like home." They mean you sleep there.
+993 - 三點。我條件反射地打開了 email。 || Three o'clock. On reflex, I opened my email.
+994 - 三點。我條件反射打開了 email。 || Three o'clock. On reflex, I opened my email.
+995 - 夜 || 夜
+996 - 我帽子上那四個字其實印錯了，原本是「一見就收」。 || The four words on my hat are actually a misprint. They were supposed to say "Reaped at First Sight."
+997 - 做工頭好，我最識講「辛苦晒」。 || Being foreman is great. Nobody says "Thanks for your hard work" better than me.
+998 - 當工頭很好，我最會說「辛苦了」。 || Being foreman is great. Nobody says "Thanks for your hard work" better than me.
+999 - 贏了！一見生財！……我的意思是，有獎金嗎？ || We won! Fortune at First Sight! ...What I mean is, is there a bonus?
+1000 - 輸了沒問題，我可以幫你開一張證明：「非戰之罪」。 || Losing's no problem. I can issue you a certificate: "Defeat Not Attributable to Performance."
+1001 - 輸了沒問題，我可以幫你開證明：「非戰之罪」。 || Losing's no problem. I can issue you a certificate: "Defeat Not Attributable to Performance."
+1002 - {N}進村？我登記一下：姓名、死因、有沒有欠債。 || {N} moved in? Let me register them: name, cause of death, any outstanding debts.
+1003 - {N}進村了？我登記一下：姓名、死因、有沒有欠債。 || {N} moved in? Let me register them: name, cause of death, any outstanding debts.
+1004 - 龐總跟我談了半個小時的 KPI。我們公務員不用管 KPI，但我很有禮貌地聽完了。 || Boss Pong talked KPIs at me for half an hour. We civil servants don't do KPIs, but I listened politely to the end.
+1005 - 龐總跟我聊了半小時 KPI。我們公務員不用管 KPI，但我很有禮貌地聽完了。 || Boss Pong talked KPIs at me for half an hour. We civil servants don't do KPIs, but I listened politely to the end.
+1006 - 我想換頂帽，寫新四個字。 || I'd like a new hat. With four new words on it.
+1007 - 我想換頂帽子，寫新的四個字。 || I'd like a new hat. With four new words on it.
+1008 - 我想了「準時下班」。上面說太敏感。 || I proposed "Clock Out On Time." Upstairs said it was too sensitive.
+1009 - 我想了「準時下班」。上頭說太敏感。 || I proposed "Clock Out On Time." Upstairs said it was too sensitive.
+1010 - 最後批下來的是：「一見生財（新版）」。 || What finally got approved: "Fortune at First Sight (New Version)."
+1011 - 冼小姐問我們公務員要不要填年度考核。我說我們的考核是一千年一次。 || Ms. Sinn asked if we civil servants want to do annual appraisals. I told her we get appraised once every thousand years.
+1012 - 冼小姐問我們公務員要不要填年度考核。我說我們一千年考核一次。 || Ms. Sinn asked if we civil servants want to do annual appraisals. I told her we get appraised once every thousand years.
+1013 - Bryan 問我怎樣才能「一見生財」。我說：見到我之前，先把債還清。 || Bryan asked me how to get "Fortune at First Sight." I told him: pay off your debts before you see me.
+1014 - Bryan 問我怎樣才能「一見生財」。我說：見到我之前，先還清債。 || Bryan asked me how to get "Fortune at First Sight." I told him: pay off your debts before you see me.
+1015 - 我們公務員不加班。加班的，最後都成了我們的客戶。 || We civil servants don't do overtime. The ones who do overtime all end up as our clients.
+1016 - 老黑話少，我話多。所以我們是黃金搭檔。 || Old Black doesn't talk much, and I talk a lot. That's why we're the perfect pair.
+1017 - 笑口常開是我的職業要求。黑無常的職業要求：不要笑。 || Smiling at all times is part of my job description. Black Impermanence's job description: no smiling.
+1018 - 我管帳，黑無常收帳。分工很清楚。 || I keep the books, Black Impermanence collects. Very clear division of labor.
+1019 - 有人見到我會發財，有人見到我會發抖。看你有沒有欠東西。 || Some people see me and strike it rich. Some see me and start shaking. Depends whether you owe anything.
+1020 - 陰間公務員有退休金，不過要死了才發。我們已經死了，所以……在等。 || Underworld civil servants get a pension, but it only pays out after you die. We're already dead, so... we're waiting.
+1021 - 我帽子高，進門要彎腰。好像在跟每間屋子鞠躬。 || My hat's so tall I have to duck through doorways. It's like I'm bowing to every house.
+1022 - 夜晚勾魂嗰陣，我會講「晚安」。禮貌。 || When I collect souls at night, I say "good night." Manners.
+1023 - 晚上勾魂的時候，我會說「晚安」。禮貌。 || When I collect souls at night, I say "good night." Manners.
+1024 - 斬柴好，斬完有柴，有柴就有火，有火就有得煮。我諗得好遠。 || Chopping wood is good. Chop wood, you get firewood. Firewood makes fire. Fire means cooking. I think long-term.
+1025 - 砍柴好，砍完有柴，有柴就有火，有火就能煮。我想得很遠。 || Chopping wood is good. Chop wood, you get firewood. Firewood makes fire. Fire means cooking. I think long-term.
+1026 - 包子鋪派我去？……你肯定？ || Sending me to the Bun Shop? ...Are you sure?
+1027 - 派我去包子鋪？……你確定？ || Sending me to the Bun Shop? ...Are you sure?
+1028 - 打贏了！慶功宴幾點？我連碗都帶來了。 || We won! What time's the victory feast? I brought my own bowl.
+1029 - 打贏了！慶功宴幾點？我帶碗來。 || We won! What time's the victory feast? I brought my own bowl.
+1030 - 輸了無所謂，最要緊是今晚有沒有宵夜。 || Losing doesn't matter. What matters is whether there's supper tonight.
+1031 - 輸了無所謂，最重要是今晚有沒有宵夜。 || Losing doesn't matter. What matters is whether there's supper tonight.
+1032 - {N}進村？他吃不吃包子？不吃最好，我幫他吃。 || {N} moved in? Do they eat buns? Better if they don't. I'll eat theirs for them.
+1033 - {N}進村了？他吃不吃包子？不吃最好，我幫他吃。 || {N} moved in? Do they eat buns? Better if they don't. I'll eat theirs for them.
+1034 - 龐總說要「瘦身」。我已經瘦了五百年。 || Boss Pong says the company needs to "slim down." I've been slimming down for five hundred years.
+1035 - 龐總說公司要「瘦身」。我已經瘦了五百年。 || Boss Pong says the company needs to "slim down." I've been slimming down for five hundred years.
+1036 - 我決定減肥。 || I've decided to go on a diet.
+1037 - 減肥第二天：我減了一粒米。也就是我一整天的口糧。 || Diet, day two: I cut out one grain of rice. That's my entire daily ration.
+1038 - 減肥第二天：我減了一粒米。也就是我一整天的糧食。 || Diet, day two: I cut out one grain of rice. That's my entire daily ration.
+1039 - 減肥失敗。原因：已經沒有東西可以再減了。 || Diet failed. Reason: there's nothing left to cut.
+1040 - 減肥失敗。原因：沒東西可以再減了。 || Diet failed. Reason: there's nothing left to cut.

@@ -1,0 +1,150 @@
+301	My mouth hangs open like this not because I want to eat you. My shade is torn.
+302	My tongue is very long. It's my wick.
+303	What I fear most: strong wind and heavy rain. Since I made friends with Kasa-obake, I only fear one of them.
+304	The Mid-Autumn Festival is my big night. Every other day I'm a supporting role.
+305	I'm not the brightest, but I've got atmosphere.
+306	Someone wanted to replace me with an LED bulb. I didn't sleep all night.
+307	I light people's way, and they never thank me. They thank the moonlight.
+308	Night's here. I'm on the clock. Who needs a light?
+309	^
+310	Rice harvest is great. Wherever I walk, the rice falls the opposite way. Very artistic.
+311	^
+312	We won! I'm running forward... actually backward. Either way, it's celebrating.
+313	^
+314	We lost? I'll take two steps back... well, forward. To calm down.
+315	{N} is arriving? I'll go meet them. Don't any of you follow my footprints.
+316	^
+317	Boss Pong keeps saying "look forward." I can't. I can only walk backward toward the front.
+318	^
+319	I signed up for the drill team.
+320	^
+321	The instructor shouted "Forward march!" The whole squad went forward. I went backward.
+322	^
+323	The instructor says I'm the biggest individualist on the team. He moved me to the back—which is actually the front.
+324	^
+325	Ms. Sinn's rule: punch "IN" and "OUT" on the time clock. I punched "IN." The machine said "OUT."
+326	^
+327	Bryan followed my footprints to find where I hid my stuff. He walked right out of the village.
+328	^
+329	My feet face backward. When I walk forward, my footprints point back.
+330	People who chase me follow my footprints and end up back at their own house.
+331	I wear my shoes on backward. Wear them the right way and I can't walk.
+332	My best dance move: the moonwalk. I was born doing it.
+333	My long hair covers my face so nobody can tell which way I'm looking.
+334	I'm late everywhere I go. I have to work out which way is front.
+335	I go shopping with Tikbalang. Neither of us knows where we are. We have a great time.
+336	The sneaker ad says "Keep moving forward." I haven't bought a single pair.
+337	Went for a walk tonight. My footprints scared the night-patrol ghost troops half to death.
+338	^
+339	Chopping wood is just grinding mats. Nobody grinds mats like me.
+340	^
+341	Victory! MVP is me! ...Right?
+342	Defeat... Not my fault. Blame my teammates.
+343	^
+344	New player {N} has joined! New teammate! What role do they main?
+345	^
+346	Boss Pong handed out tasks. I asked him: "Any rewards? How much EXP?"
+347	^
+348	I've decided to quit gaming.
+349	^
+350	Day one of quitting: I treated logging like a game and chopped down forty trees.
+351	Ah Fook called me the village's Lumber King. I thought I'd unlocked an achievement.
+352	^
+353	No gaming at work, Ms. Sinn says. I said I'm not gaming, I'm "testing software." She asked what software. I said: life.
+354	Bryan says I suck at games. We went 1v1 and he lost. He said my machine was lagging.
+355	^
+356	I pulled three straight all-nighters at a cyber cafe. On day four I leveled up—all the way up.
+357	Sending me to work? First question: is there Wi-Fi?
+358	My rank is Diamond. My life is Bronze.
+359	My last words were "Let me finish this round."
+360	I greet everyone with "GG."
+361	I see health bars on everything. Boss Pong's is really long.
+362	My fingers are fast, ten clicks a second. Great for pleating buns.
+363	My teammates were always going AFK. Only after I died did I learn what permanently AFK feels like.
+364	Night? Night is prime time. Daytime is just a loading screen.
+365	^
+366	D-don't scare me...
+367	The warehouse is so dark... Can I bring Chochin-obake to work with me?
+368	^
+369	W-we won? Really? I had my eyes shut. I didn't see.
+370	^
+371	We lost... I knew it. I was scared the whole time.
+372	{N} m-moved in? A-are they scary?
+373	^
+374	Boss Pong came by, so I hid in the Coffin Shop. He thought I'd called in sick.
+375	^
+376	I've decided to train my courage: one minute of looking out the window every night.
+377	^
+378	First night, I saw Rokurokubi's head float past. I fainted.
+379	^
+380	Second night, I looked with the curtains closed. Good progress.
+381	^
+382	Ms. Sinn signed me up for a "Courage Workshop." It was held in a graveyard. I didn't go.
+383	^
+384	Bryan yelled right behind me. I was fine. His ball went flying, though.
+385	^
+386	I'm a ghost myself, but I'm terrified of ghosts.
+387	I'm too scared to go to the bathroom alone at night, so I bring Died-Laughing Ghost. His laughing makes it worse.
+388	When I look in the mirror, I close my eyes first.
+389	Someone tapped my shoulder, and I floated up a tree in fright. It was a leaf.
+390	The three things I fear most: the dark, silence, and anyone saying "Behind you..."
+391	I can't listen to ghost stories. The ghosts in them sound like people I know.
+392	First thing every morning: check that I'm still here.
+393	They say "timid as a mouse." I asked a mouse. It said it's braver than me.
+394	I-it's dark... Who turned off the light? Me? Oh. It was me.
+395	^
+396	Warehouse light's broken? I'll just stand in there.
+397	^
+398	We lost... I tripped a breaker.
+399	{N} is here? I'll shake their hand—no, better not. I'll wave.
+400	^
+401	Boss Pong's tablet died, so I charged it. Now it turns itself on.
+402	I want to be an electrician.
+403	^
+404	My master told me to cut the power first. I cut it very carefully. Lesson learned.
+405	My master told me to switch off the main first. I switched it off very carefully. Lesson learned.
+406	Now I'm the safest electrician in the village. Because I know what unsafe feels like.
+407	^
+408	Ms. Sinn asked me to do a workplace safety demo. I demonstrated "Don't do this." Very effective.
+409	Bryan borrowed my hand to charge his phone. I charged it. Now his phone texts Ms. Sinn on its own every day.
+410	^
+411	Whenever I get near an outlet, I feel all wrong. Like running into an ex.
+412	Since my hair got fried, I don't need a blow-dryer. It stands up by itself.
+413	When I was alive, I changed a light bulb at home without switching off the main.
+414	My phone never needs charging. I just touch it.
+415	When someone shakes my hand, their hair stands up too.
+416	I'm most afraid of rain. Water and electricity—you know how it goes.
+417	Flickering is normal for me. No need to file a repair request.
+418	Lightning-Rod Ghost and I compared voltage. He's a billion volts, I'm two hundred forty. But I'm consistent.
+419	Blackout tonight? Don't worry, I've got this. ...I mean, don't touch me.
+420	^
+421	My tongue is longer than my life was. I bite it all the time when I talk.
+422	I wrap buns fast. My tongue seals the tops. ...Don't ask if it's hygienic.
+423	^
+424	We won! I'm sticking out my tongue and throwing a V for victory!
+425	We lost... It's fine. My tongue loses to my teeth all the time.
+426	{N} is new? I said hello: "Welh... welhhh..." Ugh. Bit it again.
+427	^
+428	Boss Pong told me to "get to the point." I did. He couldn't understand it. So now I have no point.
+429	^
+430	I signed up for a public speaking class.
+431	^
+432	The teacher says my words come out tongue-tied. I said: not tied. Bitten.
+433	I graduated. The teacher says I'm "very infectious"—he caught a faceful of my spit.
+434	Ms. Sinn thinks my tongue hurts the company image. I tucked it into my scarf.
+435	Bryan tried sticking his tongue out like me. Pulled a muscle.
+436	^
+437	I'm the best at eating popsicles. One lick and it's gone.
+438	I don't mumble because of bad diction. My tongue just has a lot of personality.
+439	Stamp-licking speed: number one in the village.
+440	Can't understand what I'm saying? That's fine. Neither can I, mostly.
+441	My tongue doubles as a necktie. Very handy for work.
+442	I don't need a spoon for soup.
+443	People tell me to "hold my tongue." I'd love to, but it won't listen.
+444	I had a length contest with Rokurokubi. Her neck's long, my tongue's long. She won. I want a rematch.
+445	At bedtime I fold my tongue neatly and set it beside the pillow.
+446	^
+447	When the morning sun comes out, I finally feel a little warmer. Heatstroke Ghost has already run off to hide.
+448	^
+449	We won! Great! I... ACHOO! ...celebrate.
+450	We lost... I got even colder.

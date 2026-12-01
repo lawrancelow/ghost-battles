@@ -1,0 +1,197 @@
+641	^
+642	I've decided to work on inner peace.
+643	^
+644	I took up meditation. The person next to me meditates better than I do. (smoke)
+645	^
+646	So now I envy myself instead. Today's me envies yesterday's me, so I'm making progress.
+647	^
+648	Ms. Sinn says the workplace needs "positive thinking." I thought about it for a second: why does SHE get to be so positive?!
+649	^
+650	Bryan won an "Employee of the Month" award. I smoked all night. The whole village thought there was a fire.
+651	^
+652	When I see someone in new clothes, my head starts smoking.
+653	My horns grew out of envy. One more centimeter for every jealous fit.
+654	I try very hard not to envy people. I envy the people who don't have to try.
+655	My mask is famous, but everyone remembers the mask, not me. I envy the mask.
+656	Once I calm down, I'm actually very gentle. I just rarely calm down.
+657	My smoke is color-coded: green is envy, red is anger, purple is both.
+658	People call me petty. I'm just very sensitive to comparisons.
+659	I hate scrolling my feed. It's all people doing better than me.
+660	Nobody posts new photos at night. Finally, I can rest.
+661	^
+662	What are you looking at? Look up a bit.
+663	Top shelf in the warehouse, leave it to me. Bottom shelf, leave it to Toyol.
+664	^
+665	We won! I'm stretching my arm up to wave hello to the sky!
+666	^
+667	We lost... I'll shrink down a bit and calm down.
+668	{N} just arrived? I spotted them from up here. There's a grain of rice on top of their head.
+669	^
+670	Boss Pong told me to "manage up." I'm already way up.
+671	^
+672	Someone asked me to join the basketball team.
+673	I just reach out and score. The coach says it's too easy. Not entertaining enough.
+674	^
+675	Now I'm the hoop. Most important player on the team.
+676	Ms. Sinn had me measure my height for a form. The box only fits three digits. I didn't fit.
+677	^
+678	Bryan says he's taller than me. He stood on a chair. I looked at him once, and he got shorter.
+679	^
+680	The top shelf in the warehouse, I just reach up and grab. The bottom shelf, I have to kneel down.
+681	I duck going into a house and duck coming out. My back works harder than I do.
+682	The more you look at me, the taller I get. So don't look.
+683	I don't need a bamboo pole to hang laundry. I am the bamboo pole.
+684	At concerts I don't need to push to the front. I can see from the very back. The people behind me can't, though.
+685	Sister Ceiling and I are close. We meet up at the ceiling.
+686	When they measure my height, one tape measure isn't enough. They have to join three.
+687	I was very short as a kid. Then somebody looked at me.
+688	At night I stand at the village entrance and keep a lookout for everyone, far as I can see.
+689	Foreman? I can turn into your workers. One of me does the work of three.
+690	^
+691	Master won! So I won too! ...Is that how I'm supposed to say it?
+692	^
+693	We lost... Master, I can turn into you and go apologize to them.
+694	^
+695	{N} has joined us? Do they need someone to cover their shifts?
+696	^
+697	Boss Pong asked if I'm the real one. I said I'm the real one's shadow. He said, "Close enough."
+698	^
+699	Ah Fook told me to take a day off.
+700	^
+701	I don't know how to take a day off. So I took it looking like Ah Fook.
+702	^
+703	So the villagers thought Ah Fook skipped work, and Ms. Sinn gave him a warning. Sorry.
+704	^
+705	Ms. Sinn wants separate contracts for me and my master. I signed both. In two different handwritings.
+706	^
+707	Bryan wanted me to turn into him and sit in his meeting while he played ball. I said no. I don't cover for people with no conscience.
+708	^
+709	I go to work disguised as my master, so the attendance records are a mess.
+710	I'm a big black shadow. What I fear most is someone turning on the light.
+711	My master retired. I didn't. I'm still doing his job.
+712	I can turn into you and go to your meetings. You just stay home and sleep. ...Want to try?
+713	People pay for shift cover. Mine's free, so nobody appreciates it.
+714	At noon, when the sun's strongest, I shrink to my smallest. Like a lunch break.
+715	The question I dread most: "What do YOU want?"
+716	I worked one man's job for ten years. His boss said he'd been "very steady lately."
+717	Night is when I'm biggest. Big enough to cover the whole village. Sorry.
+718	^
+719	Chopping wood? My hair will snag on the branches. I'm bringing a comb.
+720	^
+721	We won! Hssss! (hair flip)
+722	We lost... Even my hair is drooping.
+723	^
+724	Newcomer {N}? What brand of shampoo do they use?
+725	^
+726	Boss Pong wants us to "comb through our processes." I lent him a comb.
+727	I want to try a new hairstyle.
+728	The salon says I need to book three days ahead. Because the cut takes three days.
+729	^
+730	In the end I just tied it in a braid. The braid is longer than the road to the village entrance.
+731	^
+732	Hair can't drag on the floor, Ms. Sinn says—workplace safety. I wrapped it around my neck like a scarf.
+733	^
+734	Bryan stepped on my hair and fell. He says I tripped him.
+735	^
+736	My hair is three times longer than my body. Washing it takes all night.
+737	My nails are very long, but I don't need manicures. They curl on their own.
+738	I'm all dried out, so heat doesn't bother me. Hanba and I get along great.
+739	I'm tiny, so people think I'm a doll. A kid once tried to take me home.
+740	What I hate most is people saying "Maybe go a little shorter?" Cut your own!
+741	I use a whole bottle of conditioner every time.
+742	I have to hold my hair up when I walk, like the train of a wedding dress.
+743	Someone wanted to buy me and keep me on their altar. I told them I don't take offerings. I take shampoo.
+744	At night my hair moves on its own. Don't be scared. It's just stretching.
+745	^
+746	Clack clack... Hang on, let me put my hand back on.
+747	Making coffin boards? I'm very interested. I've never had a coffin of my own.
+748	^
+749	We won! Time for a skeleton dance! Clack-clack-clack-clack!
+750	We lost... I'm falling apart. Literally.
+751	{N} moved in? I shook their hand. ...They ran off with my hand.
+752	^
+753	Boss Pong wants a "lean, bare-bones structure." I'm already down to the bones.
+754	^
+755	I'm missing a rib.
+756	Turns out Kappa took that rib to use as a chopstick.
+757	^
+758	Kappa gave it back and even washed it. Now I have one extra-white rib.
+759	Ms. Sinn had me get a health checkup. The doctor looked at the X-ray and said: "Same as normal."
+760	^
+761	Bryan borrowed my bones as drumsticks. When he gave them back, there was an extra one. I don't know whose it is either.
+762	Bryan borrowed one of my bones as a drumstick. When he gave it back, there was an extra one. I don't know whose it is either.
+763	Bones fall off me all the time when I walk, and I have to pick them up. Today I missed one.
+764	I have no flesh, so I'm not afraid of getting skinny.
+765	My favorite music: the xylophone. It sounds just like me.
+766	I'm noisy when I walk at night. Clack, clack. Dogs think someone's knocking.
+767	I have two hundred and six bones. I've counted. Some days it's only two hundred and five.
+768	A dog grabbed one of my bones and ran. I chased it for three blocks.
+769	When I do my skeleton dance, the audience says I've got great rhythm. Because I'm my own percussion section.
+770	People say someone's "all skin and bones." I skipped the skin.
+771	When the moonlight hits me at night, I glow white. So pretty. So scary.
+772	^
+773	Hic~ One more drink, then we'll talk!
+774	The sticky rice paddy is great. Sticky rice makes wine. I've been thinking about it all morning.
+775	^
+776	We won! Cheers! Hic~
+777	We lost? Have a drink, and you'll forget. Meng Po says her soup works the same way.
+778	^
+779	{N}'s joined the village? Drinks tonight to welcome them! Hic~
+780	^
+781	No drinking on the job, Boss Pong says. I said I'm not drinking. I'm just holding it.
+782	I've decided to cut back on booze and switch to tea.
+783	^
+784	Tea is great. I've had ten cups already. I'm a little drunk.
+785	^
+786	Turns out my teapot was full of wine. Who filled it? ...Right. I did.
+787	^
+788	Ms. Sinn asked if I have a drinking problem. I said: no problem. Plenty of drinks.
+789	^
+790	Bryan bought me drinks to pump me for gossip. I drank them all, then forgot it all.
+791	^
+792	I'm not drunk. My face is just naturally red.
+793	I hold my wine jar tighter than I ever held on to life. Life's already gone, so I'm hugging the jar.
+794	Some people get drunk and spill the truth. I get drunk and spill the wine.
+795	I've had a thousand drinks and only remember the first. The rest were its brothers.
+796	My favorite exercise: raising a glass.
+797	I can't swim, but I can marinate. In wine.
+798	Don't drink and drive. I follow the rules. Even dead, I've never driven.
+799	People ask how much I drink. I say: not much. One jar.
+800	Late at night is the best time to drink with the moon. The moon doesn't drink, so I drink for it.
+801	Got any cucumbers?
+802	The sticky rice paddy is nice. It has water. But no cucumbers. Can I plant some?
+803	^
+804	We won! I'll eat a cucumber to celebrate. Two.
+805	^
+806	We lost... The dish on my head dried out a bit. Anyone got water?
+807	^
+808	{N} is here? Did they bring cucumbers?
+809	^
+810	Boss Pong bowed to me. I bowed back, and all the water in my head dish poured into his shoes.
+811	^
+812	I planted cucumbers behind the house.
+813	The cucumbers grew nicely. Then Hanba walked past. Once.
+814	^
+815	Now I have a whole garden of dried cucumbers. Turns out they're delicious.
+816	^
+817	Ms. Sinn told me to take my hat off at work. I said it's not a hat. It's an organ.
+818	^
+819	Bryan stole my cucumbers. I chased him three blocks and he fell in the river. I saved him. I'm very professional.
+820	^
+821	After work I eat three cucumbers. Not greed. Recharging.
+822	The dish on my head can't dry out, or I lose my strength. So I dread bowing—the water spills out... It's complicated.
+823	When someone bows to me, I have to bow back. So I keep my distance from people.
+824	I swim fast, but I don't like swimming pools. Too much chlorine.
+825	Favorite sushi: kappa maki, the cucumber roll. Second favorite: also kappa maki.
+826	My shell isn't a backpack. Don't ask to store stuff in it.
+827	Water Ghost and I are in the same line of work. He looks for someone to take his place. I look for cucumbers.
+828	Rainy days are my favorite. My dish refills itself.
+829	At night I go soak in the river. Recharge a little.
+830	^
+831	The sticky rice paddy needs water, so I blocked the rain for it. ...That's not how it works?
+832	^
+833	We won! I'll spin around to celebrate! Water splashes all over you.
+834	^
+835	We lost... I'll fold myself up and stand in the corner.
+836	{N} just moved in? Do they have an umbrella? No? Great! I've got a job!
+837	^

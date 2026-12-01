@@ -1,0 +1,1752 @@
+@n30_kasaobake#14 [boss] chatter.068dd5e490 chatter.a4f328478a
+  M: 龐總說「未雨綢繆」。我好開心，終於有人提到我。
+  Y: 龐總話「未雨綢繆」。我好開心，終於有人講到我。
+@n30_kasaobake#15 [arc:kasa:1] chatter.4d98a20139 chatter.586409254d
+  M: 我想去旅行。去一個常下雨的地方。
+  Y: 我想去旅行。去一個成日落雨嘅地方。
+@n30_kasaobake#16 [arc:kasa:2] chatter.c1c096ec67 chatter.d3b51e5f08
+  M: 人家說：你已經在馬來西亞了。
+  Y: 人哋話：你已經喺馬來西亞。
+@n30_kasaobake#17 [arc:kasa:3] chatter.da2729c7e1 chatter.b863a2b6c7
+  M: 我決定不去旅行。我已經在天堂了。
+  Y: 我決定唔去旅行。我已經喺天堂。
+@n30_kasaobake#18 [hr] chatter.b58a5dfc9f chatter.8ac4daf3db
+  M: 冼小姐問我有沒有其他技能。我說：我會擋雨，也會擋事。
+  Y: 冼小姐問我有冇其他技能。我話：我識擋雨同埋擋事。
+@n30_kasaobake#19 [rival] chatter.15d63aebc0 chatter.cccfed121d
+  M: Bryan 借我去遮雨，用完不還。我自己單腳跳回來。
+  Y: Bryan 借我去遮雨，遮完唔還。我自己單腳跳返嚟。
+@n30_kasaobake#1 [] chatter.225b68b767
+  M: 我只有一隻眼、一隻腳、一條舌頭。極簡主義。
+  Y: 我得一隻眼、一隻腳、一條脷。極簡主義。
+@n30_kasaobake#2 [] chatter.00229c2745
+  M: 我以前是一把傘，用了一百年被丟掉了。所以變成鬼。報復方式：下雨不讓人用。
+  Y: 我以前係把遮，用咗一百年畀人掉咗。所以我變咗鬼。報復方式：落雨唔畀人用。
+@n30_kasaobake#3 [] chatter.3ac50ce5c1
+  M: 晴天我很無聊，站在牆角想人生。
+  Y: 晴天我好悶，企喺牆角諗人生。
+@n30_kasaobake#4 [] chatter.12a7d05c3a
+  M: 我最怕大風。上次我被吹翻了，一整晚收不回來。
+  Y: 我最驚大風。上次我反咗，成晚收唔返。
+@n30_kasaobake#5 [] chatter.c0f999f28c
+  M: 我舔人一下，是表示友好。不要誤會。
+  Y: 我舔人一下，係表示友好。唔好誤會。
+@n30_kasaobake#6 [] chatter.f7f64e7ba2
+  M: 我單腳跳出門，人家以為我是新款玩具。
+  Y: 我單腳跳出街，啲人以為我係新款玩具。
+@n30_kasaobake#7 [] chatter.ec8716760c
+  M: 有人叫我「折疊傘」。我不是，我是傳統手工的。
+  Y: 有人叫我「縮骨遮」。我唔係，我係傳統手工。
+@n30_kasaobake#8 [] chatter.abfccc9415
+  M: 我跟雨水是好朋友，跟太陽是陌生人。
+  Y: 我同雨水係好朋友，同太陽係陌生人。
+@n30_kasaobake#9 [夜] chatter.61f2768726 chatter.61f2768726
+  M: 下雨的晚上最棒。我會出去單腳跳一圈。
+  Y: 落雨嘅夜晚最正。我會出去單腳跳一圈。
+@n30_kuchisake#10 [p:bun] chatter.5dc0f22a0c chatter.e65c9208b4
+  M: 包子鋪？我包的包子很漂亮。……你覺得呢？
+  Y: 包子鋪？我包包好靚。……你覺得呢？
+@n30_kuchisake#11 [win] chatter.1fa5bf99e3 chatter.0791b88acd
+  M: 贏了！……我在笑，你看不到，口罩遮住了。還好。
+  Y: 贏咗！……我笑緊，你睇唔到，口罩遮住。好彩。
+@n30_kuchisake#12 [lose] chatter.b4028c2a6a chatter.843641ca5a
+  M: 輸了……我漂亮嗎？……不用回答，今天不是時候。
+  Y: 輸咗……我靚唔靚？……唔好答，今日唔係時候。
+@n30_kuchisake#13 [new] chatter.7bd3571950 chatter.bfb907884c
+  M: {N}進村了？我去問他一個問題。
+  Y: {N}入村？我去問佢個問題。
+@n30_kuchisake#14 [boss] chatter.6b33e13be1 chatter.46c8a93803
+  M: 龐總答了「OK 啦」。我不知道「OK 啦」是漂亮還是不漂亮。我想了三天。
+  Y: 龐總答咗「OK 啦」。我唔知「OK 啦」係靚定唔靚。我諗咗三日。
+@n30_kuchisake#15 [arc:kuchi:1] chatter.ff6c241403 chatter.ff6c241403
+  M: 我決定去上自信課。
+  Y: 我決定去上自信課。
+@n30_kuchisake#16 [arc:kuchi:2] chatter.6ec47feb49 chatter.6ec47feb49
+  M: 老師叫我對著鏡子說「我很漂亮」。我說了，鏡子裂了。
+  Y: 導師叫我對住鏡講「我好靚」。我講咗，塊鏡裂咗。
+@n30_kuchisake#17 [arc:kuchi:3] chatter.8a313cb89d chatter.7c73006b21
+  M: 老師說：「有進步，至少你沒問鏡子。」
+  Y: 導師話：「有進步，至少你冇問塊鏡。」
+@n30_kuchisake#18 [hr] chatter.3320fd2309 chatter.2361d70e42
+  M: 冼小姐說工作時不能問同事外貌問題。我改問：「我專不專業？」
+  Y: 冼小姐話工作時唔可以問同事外貌問題。我改咗問：「我專唔專業？」
+@n30_kuchisake#19 [rival] chatter.f5b1af8349 chatter.5146d2f821
+  M: Bryan 回答我「你是全村最美」。我知道他對每個人都這樣說。
+  Y: Bryan 答我「你係全村最靚」。我知佢對每個都咁講。
+@n30_kuchisake#1 [] chatter.5358010cc8
+  M: 我最怕人答「還好」。答「漂亮」我又不信。
+  Y: 我最怕人答「麻麻地」。答「靚」我又唔信。
+@n30_kuchisake#2 [] chatter.7df362b7c1
+  M: 我戴口罩戴了幾十年，疫情時終於沒人覺得我奇怪了。
+  Y: 我戴口罩戴咗幾十年，疫情嗰陣終於冇人覺得我奇怪。
+@n30_kuchisake#3 [] chatter.8a5379b7b4
+  M: 我的剪刀是用來剪頭髮的。真的。大部分時候。
+  Y: 我把較剪係用嚟剪頭髮㗎。真係。大部分時間。
+@n30_kuchisake#4 [] chatter.cfcf2a5ede
+  M: 我笑起來很燦爛。燦爛到耳朵。
+  Y: 我笑起上嚟好闊。闊到耳仔。
+@n30_kuchisake#5 [] chatter.6257aaad06
+  M: 我吃飯要拿口罩，所以吃飯不讓人看。
+  Y: 我食飯要除口罩，所以我食飯唔畀人望。
+@n30_kuchisake#6 [] chatter.47048faa1d
+  M: 有人送了一盒糖給我。我很感動，他跑得很快。
+  Y: 有人送咗盒糖畀我。我好感動，佢跑得好快。
+@n30_kuchisake#7 [] chatter.7c33651260
+  M: 我問「我漂亮嗎」不是想嚇人，是真的沒自信。
+  Y: 我問「我靚唔靚」唔係想嚇人，係真係冇自信。
+@n30_kuchisake#8 [] chatter.10f3c407e5
+  M: 口罩我有一百個，搭配不同衣服。
+  Y: 口罩我有一百個，配唔同衫。
+@n30_kuchisake#9 [夜] chatter.5abbabc0fe chatter.5abbabc0fe
+  M: 晚上出門，我會問路人一個問題。他們通常不回答。
+  Y: 夜晚出街，我會問路人一個問題。佢哋通常唔答。
+@n30_leipi#0 [] chatter.ba962870e8
+  M: 又來了！
+  Y: 又嚟！
+@n30_leipi#10 [p:wood] chatter.10c99729e7 chatter.f622441c60
+  M: 伐木場？樹很高，我不站樹下。我在空地砍。
+  Y: 伐木場？樹好高，我唔企樹下。我喺空地斬。
+@n30_leipi#11 [win] chatter.681de8cd72 chatter.681de8cd72
+  M: 贏了！我多冒點煙慶祝。
+  Y: 贏咗！我冒多啲煙慶祝。
+@n30_leipi#12 [lose] chatter.51f8f58b52 chatter.f0dcba467b
+  M: 輸了……又來了！不是，這次是輸。
+  Y: 輸咗……又嚟！唔係，今次係輸。
+@n30_leipi#13 [new] chatter.b27440d18e chatter.f166d7a3ed
+  M: {N}進村了？他站遠一點，比較安全。
+  Y: {N}入村？佢企遠啲，安全啲。
+@n30_leipi#14 [boss] chatter.bb729c505c chatter.c4e0d27a31
+  M: 龐總說「打鐵趁熱」。我說：你不要說「打」，雷聽到會來。
+  Y: 龐總話「打鐵趁熱」。我話：你唔好講「打」，雷聽到會嚟。
+@n30_leipi#15 [arc:leipi:1] chatter.48af3af7f6 chatter.750399bbb2
+  M: 我買了一支避雷針。
+  Y: 我買咗支避雷針。
+@n30_leipi#16 [arc:leipi:2] chatter.0e65a39073 chatter.1d9ed9a362
+  M: 我把避雷針插在頭頂。
+  Y: 我插咗支避雷針喺頭頂。
+@n30_leipi#17 [arc:leipi:3] chatter.82d02e0bbf chatter.3b32863633
+  M: ……又來了！
+  Y: ……又嚟！
+@n30_leipi#18 [hr] chatter.f2d021c7c8 chatter.965317c34f
+  M: 冼小姐說我的煙觸發了火警。我說我沒抽菸，是我自己在冒煙。
+  Y: 冼小姐話我嘅煙觸發咗火警鐘。我話我冇食煙，係我自己冒緊。
+@n30_leipi#19 [rival] chatter.dc5635a04d chatter.b9898d909b
+  M: Bryan 在雷雨天打球，叫我陪他。我說：你先去，我晚點來找你——我跟雷一起來。
+  Y: Bryan 喺雷暴天打波，叫我陪佢。我話：你走先，我遲啲嚟搵你——我同雷一齊嚟。
+@n30_leipi#1 [] chatter.4afe83645a
+  M: 打雷時千萬不要站在我旁邊。雷都認得我。
+  Y: 行雷嗰陣千祈唔好企我隔籬。雷都認得我。
+@n30_leipi#2 [] chatter.796ad9fbc6
+  M: 我全身焦黑冒煙，不是燒烤，是個人風格。
+  Y: 我全身焦黑冒煙，唔係燒烤，係個人風格。
+@n30_leipi#3 [] chatter.73149a12b6
+  M: 我的傘破了，因為它擋過雷。它是英雄。
+  Y: 我把遮爛咗，因為佢擋過雷。佢係英雄。
+@n30_leipi#4 [] chatter.991ff7799f
+  M: 我生前在高爾夫球場揮桿。雷也揮下來了。
+  Y: 我生前喺高爾夫球場揮桿。雷都揮咗落嚟。
+@n30_leipi#5 [] chatter.92b0a4ce32
+  M: 我頭髮永遠是捲的，不用燙髮。
+  Y: 我頭髮永遠都係捲嘅，唔使電髮。
+@n30_leipi#6 [] chatter.7dc589402b
+  M: 我跟電死鬼比誰的電大。我十億伏，他兩百四十。我贏。
+  Y: 我同電死鬼鬥邊個電大。我十億伏，佢二百四十。我贏。
+@n30_leipi#7 [] chatter.0fb815eda4
+  M: 人家說「晴天霹靂」。我是雨天霹靂。很正常。
+  Y: 人哋話「晴天霹靂」。我係落雨霹靂。好正常。
+@n30_leipi#8 [] chatter.ce7a02012f
+  M: 我最不喜歡的天氣：雷雨。我最熟悉的天氣：雷雨。
+  Y: 我最唔鍾意嘅天氣：雷暴。我最熟嘅天氣：雷暴。
+@n30_leipi#9 [夜] chatter.82653c3a29 chatter.7267ed6ec8
+  M: 今晚雲好多……我先進屋。
+  Y: 今晚好多雲……我入屋先。
+@n30_liulian#0 [] chatter.8e166125a8
+  M: 貓山王來的，很香的！
+  Y: 貓山王嚟㗎，好香㗎！
+@n30_liulian#10 [p:store] chatter.a29b96fc34 chatter.d4125ce954
+  M: 倉庫？我在最裡面放了一顆榴槤。不用謝。
+  Y: 倉庫？我放咗個榴槤喺最入面。唔使多謝。
+@n30_liulian#11 [win] chatter.ca67b596d3 chatter.ca67b596d3
+  M: 贏了！今晚開榴槤！
+  Y: 贏咗！今晚開榴槤！
+@n30_liulian#12 [lose] chatter.c27e55ef56 chatter.e98d585405
+  M: 輸了……吃顆榴槤冷靜一下。上火，但開心。
+  Y: 輸咗……食個榴槤冷靜吓。熱氣，但係開心。
+@n30_liulian#13 [new] chatter.02e4b85de4 chatter.24afd75b6a
+  M: {N}進村了？他吃不吃榴槤？不吃？……我會慢慢感化他。
+  Y: {N}入村？佢食唔食榴槤？唔食？……我會慢慢感化佢。
+@n30_liulian#14 [boss] chatter.39cd8eb2aa chatter.39cd8eb2aa
+  M: 龐總開會，我坐了進去。會議提早半小時結束。
+  Y: 龐總開會，我坐咗入去。會議提早半個鐘完。
+@n30_liulian#15 [arc:liulian:1] chatter.ce41531c9b chatter.1550f0ec42
+  M: 我想開榴槤攤。
+  Y: 我想開榴槤檔。
+@n30_liulian#16 [arc:liulian:2] chatter.1201327778 chatter.f18d4811cd
+  M: 第一天沒客人。因為我長得太像產品。
+  Y: 第一日冇客。因為我嘅樣太似產品。
+@n30_liulian#17 [arc:liulian:3] chatter.9388365508 chatter.f3d1fb195f
+  M: 第二天我戴了口罩，賣光了。原來客人怕的不是榴槤，是我。
+  Y: 第二日我戴咗口罩，賣晒。原來客人怕嘅唔係榴槤，係我。
+@n30_liulian#18 [hr] chatter.f92da201f6 chatter.6faf0d85af
+  M: 冼小姐說辦公室不准有強烈氣味。我說我天生的。她換了座位。
+  Y: 冼小姐話辦公室唔准有強烈氣味。我話我天生嘅。佢搬咗位。
+@n30_liulian#19 [rival] chatter.414150697b chatter.345d78424e
+  M: Bryan 說榴槤臭。我塞了一顆到他球鞋裡。他現在懂了。
+  Y: Bryan 話榴槤臭。我塞咗一粒入佢波鞋。佢而家明白喇。
+@n30_liulian#1 [] chatter.f1524c32d1
+  M: 我身上永遠有股榴槤味。有人愛，有人逃。
+  Y: 我身上永遠有陣榴槤味。有人愛，有人走。
+@n30_liulian#2 [] chatter.139cbbb42f
+  M: 我臉上有一百個洞，是榴槤留下的簽名。
+  Y: 我塊面有一百個窿，係榴槤留低嘅簽名。
+@n30_liulian#3 [] chatter.2c57e3e86b
+  M: 飯店不讓我入住。榴槤不准進，我也不准。
+  Y: 酒店唔畀我入住。榴槤唔准入，我都唔准。
+@n30_liulian#4 [] chatter.7800671629
+  M: 人家說「榴槤樹下不要站」。我知道，太晚了。
+  Y: 人哋話「榴槤樹下唔好企」。我知，遲咗。
+@n30_liulian#5 [] chatter.d43c9be872
+  M: 我分得出貓山王、黑刺、D24。一聞就知。死了也有專業。
+  Y: 我分得出貓山王、黑刺、D24。一聞就知。死咗都有專業。
+@n30_liulian#6 [] chatter.660b417890
+  M: 我跟椰子砸死鬼比哪種水果殺傷力大。他說物理，我說藝術。
+  Y: 我同椰子砸死鬼鬥邊樣生果殺傷力大。佢話物理，我話藝術。
+@n30_liulian#7 [] chatter.e162e6549e
+  M: 我一走進電梯，大家都走出去。
+  Y: 我一行入電梯，大家都行出去。
+@n30_liulian#8 [] chatter.6dd444bdb6
+  M: 我很香。你不覺得？那是你的問題。
+  Y: 我好香。你唔覺？咁係你嘅問題。
+@n30_liulian#9 [夜] chatter.aa4cc3e8c3 chatter.7451fdc3ae
+  M: 晚上榴槤會掉，我出去撿。不是撿屍，是撿榴槤。
+  Y: 夜晚啲榴槤會跌，我出去檢吓。唔係檢屍，係檢榴槤。
+@n30_maenak#10 [p:bun] chatter.01d8841ae7 chatter.eaf39a7cc3
+  M: 包子鋪好，我的手伸得長，包子一伸就擺好。
+  Y: 包子鋪好，我隻手伸得長，啲包一伸就擺好。
+@n30_maenak#11 [win] chatter.b710d76075 chatter.b710d76075
+  M: 贏了！今晚加菜！
+  Y: 贏咗！今晚加餸！
+@n30_maenak#12 [lose] chatter.b26f5a4084 chatter.b26f5a4084
+  M: 輸了？沒事，先回家吃飯。
+  Y: 輸咗？冇事，返屋企食飯先。
+@n30_maenak#13 [new] chatter.f31343a774 chatter.f990680c3f
+  M: {N}進村了？我多煮一碗飯。
+  Y: {N}入村？我煮多一碗飯。
+@n30_maenak#14 [boss] chatter.e8454727d6 chatter.bd5d056294
+  M: 龐總常常留到很晚。我叫他早點回家，家裡有人等。他說沒有。我很同情他。
+  Y: 龐總成日留到好夜。我叫佢早啲返屋企，屋企有人等。佢話冇。我好同情佢。
+@n30_maenak#15 [arc:maenak:1] chatter.d501930e9f chatter.d501930e9f
+  M: 我在門口裝了一盞燈，等老公回來。
+  Y: 我喺門口裝咗盞燈，等老公返。
+@n30_maenak#16 [arc:maenak:2] chatter.c103733b0b chatter.c6fc691de7
+  M: 燈引來很多飛蛾。牠們陪我等。
+  Y: 盞燈引咗好多飛蛾。佢哋陪我等。
+@n30_maenak#17 [arc:maenak:3] chatter.6136f2a4ce chatter.6136f2a4ce
+  M: 現在我有一百隻飛蛾朋友。老公還沒回來，但我不再寂寞了。
+  Y: 而家我有一百隻飛蛾朋友。老公仲未返，但我唔再寂寞。
+@n30_maenak#18 [hr] chatter.0b2314666d chatter.bb9e6dc58f
+  M: 冼小姐問我緊急聯絡人。我寫了老公。她打過去，電話還在響。
+  Y: 冼小姐問我緊急聯絡人。我寫咗老公。佢打過去，電話仲喺度響。
+@n30_maenak#19 [rival] chatter.0ada5a8497 chatter.be04a5b3a7
+  M: Bryan 偷吃我煮的飯。我把手伸到他家，拿回了碗。
+  Y: Bryan 偷食我煮嘅飯。我隻手伸咗去佢屋企，攞返個碗。
+@n30_maenak#1 [] chatter.2a64b28be3
+  M: 我每晚在門口等老公下班。等了一百多年。他應該很多加班。
+  Y: 我每晚喺門口等老公收工。等咗一百幾年。佢應該好多 OT。
+@n30_maenak#2 [] chatter.b365a4b8ba
+  M: 我的手很長，可以在廚房伸手到樓下摘芒果。
+  Y: 我隻手好長，可以喺廚房伸手落樓下摘芒果。
+@n30_maenak#3 [] chatter.1dddf4cd8d
+  M: 我煮飯很好吃。老公一直說「下次回來吃」。
+  Y: 我煮飯好好食。老公一直話「下次返嚟食」。
+@n30_maenak#4 [] chatter.f93eb2ec2d
+  M: 我伸長手撿地上的東西，很方便。不過嚇到外送員了。
+  Y: 我條手伸長嚟執地下嘢，好方便。不過嚇親送外賣嘅。
+@n30_maenak#5 [] chatter.10e71177c9
+  M: 我最喜歡唱歌。我一唱，全村都聽得到。他們不一定喜歡。
+  Y: 我最鍾意唱歌。我唱，成條村都聽到。佢哋未必鍾意。
+@n30_maenak#6 [] chatter.87782df63c
+  M: 我很賢慧：煮飯、洗衣、等人。三樣都很熟練。
+  Y: 我好賢慧：煮飯、洗衫、等人。三樣都好熟手。
+@n30_maenak#7 [] chatter.7f459d6408
+  M: 有人問我為什麼不放手。我說：我的手太長，放不下。
+  Y: 有人問我點解唔放手。我話：我隻手太長，放唔到。
+@n30_maenak#8 [] chatter.41f65e1a4e
+  M: 我跟 Pontianak 很熟。我們都是等人的專家。
+  Y: 我同 Pontianak 好熟。我哋都係等人嘅專家。
+@n30_maenak#9 [夜] chatter.e6059efd42 chatter.38ded7e2d3
+  M: 晚上了，我煮好飯等他回來。你們要不要吃？煮多了。
+  Y: 夜喇，我煮定飯，等佢返。你哋要唔要食？煮多咗。
+@n30_maoshi#0 [] chatter.2ad4fb9b4d
+  M: 對不起！我不是故意的！
+  Y: 唔好意思！我唔係故意㗎！
+@n30_maoshi#10 [p:plank] chatter.82401c74d5 chatter.d2e50f7186
+  M: 做棺材板？好！……（砰）對不起，那塊是做好的。
+  Y: 做棺材板？好！……（嘭）唔好意思，嗰塊係做好咗嘅。
+@n30_maoshi#11 [win] chatter.b9e904f5f0 chatter.b9e904f5f0
+  M: 贏了！我跳起來慶祝——（摔倒）沒事沒事！
+  Y: 贏咗！我跳起身慶祝——（跌）冇事冇事！
+@n30_maoshi#12 [lose] chatter.f7423e25db chatter.f7423e25db
+  M: 輸了……是不是我剛才撞倒了那面旗？
+  Y: 輸咗……係咪我頭先撞跌咗面旗？
+@n30_maoshi#13 [new] chatter.6b0789cd35 chatter.6b0789cd35
+  M: {N}進村了！我去幫他搬行李！……啊，行李！
+  Y: {N}入村！我去幫佢搬行李！……啊，個行李！
+@n30_maoshi#14 [boss] chatter.649c5bde6f chatter.d1f5e38817
+  M: 龐總來巡視，我很小心地倒了杯茶給他。茶很穩，是我摔了。
+  Y: 龐總嚟巡，我好小心咁斟咗杯茶畀佢。杯茶好穩，係我跌。
+@n30_maoshi#15 [arc:maoshi:1] chatter.4e49711029 chatter.4e49711029
+  M: 我買了一雙防滑鞋。
+  Y: 我買咗對防滑鞋。
+@n30_maoshi#16 [arc:maoshi:2] chatter.a874393267 chatter.c058e75d9f
+  M: 防滑鞋很有效。我現在不會滑——我會絆倒。
+  Y: 對防滑鞋好有效。我而家唔會滑——我會絆親。
+@n30_maoshi#17 [arc:maoshi:3] chatter.2d8a8e5e4a chatter.952179e16a
+  M: 膽小鬼說他看我摔多了，已經不怕了。我幫到人了！
+  Y: 膽小鬼話佢見我跌得多，已經唔驚喇。我幫到人！
+@n30_maoshi#18 [hr] chatter.c0daf0c7ce chatter.0793017f38
+  M: 冼小姐要我填工傷表。我一個月填了三十份，她幫我印成一本。
+  Y: 冼小姐要我填工傷表。我一個月填咗三十份，佢幫我印咗一本。
+@n30_maoshi#19 [rival] chatter.7278dfa066 chatter.8b451c8536
+  M: Bryan 絆了我一下，說是意外。我信，因為我也常常意外。
+  Y: Bryan 絆咗我一下，話係意外。我信，因為我都成日意外。
+@n30_maoshi#1 [] chatter.4c52b25ecc
+  M: 我今天摔了七次。比昨天少一次，有進步。
+  Y: 我今日跌咗七次。比尋日少一次，有進步。
+@n30_maoshi#2 [] chatter.4e85853e90
+  M: 我搬東西，十件破三件。另外七件是因為我沒碰到。
+  Y: 我搬嘢，十件爛三件。另外七件係因為我冇掂到。
+@n30_maoshi#3 [] chatter.5bfd4fdebb
+  M: 我生前是踩到自己鞋帶摔死的。死後……我沒鞋帶了，但還是會摔。
+  Y: 我生前係踩到自己鞋帶跌死嘅。死咗之後……我冇鞋帶喇，但係仍然跌。
+@n30_maoshi#4 [] chatter.cfb4fded9c
+  M: 我不是粗心大意，我是粗心大鬼。
+  Y: 我唔係大頭蝦，我係大頭鬼。
+@n30_maoshi#5 [] chatter.2b790de4bb
+  M: 有人說「慢慢來」。我慢慢來，慢慢摔。
+  Y: 有人話「慢慢嚟」。我慢慢嚟，慢慢跌。
+@n30_maoshi#6 [] chatter.20d3d65ffa
+  M: 我有一個優點：摔完馬上站起來。因為我很有經驗。
+  Y: 我有一個優點：跌完會即刻企返起身。因為我好有經驗。
+@n30_maoshi#7 [] chatter.8be7aed6a1
+  M: 我以前打破過老闆的獎盃。他說「沒關係」，第二天我就沒了工作。
+  Y: 我以前打碎過老闆個獎盃。佢話「冇所謂」，第二日我就冇咗份工。
+@n30_maoshi#8 [] chatter.7758449309
+  M: 我走路會撞門、撞柱子、撞人。今天撞到自己。我也不知道怎麼做到的。
+  Y: 我行路會撞門、撞柱、撞人。今日撞到自己。我都唔知點做到。
+@n30_maoshi#9 [夜] chatter.855be4f450 chatter.19ebb11031
+  M: 晚上看不清楚，我會少摔一點。因為我不敢動。
+  Y: 夜晚睇唔清楚，我會跌少啲。因為我唔敢郁。
+@n30_nopperabo#10 [晨] chatter.c278787386 chatter.e2ae1451bd
+  M: 早上我會先擦擦臉。擦完沒差別，但這是儀式感。
+  Y: 朝早我會先抹抹塊面。抹完冇分別，但係係儀式感。
+@n30_nopperabo#11 [win] chatter.bd2ac7283f chatter.bd2ac7283f
+  M: 贏了。（我很開心，你看不到。）
+  Y: 贏咗。（我好開心，你睇唔到。）
+@n30_nopperabo#12 [lose] chatter.e9dc12737f chatter.dd979d435c
+  M: 輸了。（我很難過，你也看不到。）
+  Y: 輸咗。（我好傷心，你都睇唔到。）
+@n30_nopperabo#13 [new] chatter.1b77b84167 chatter.5a9507d0a6
+  M: {N}進村了？我對他笑一笑。他沒反應，因為他看不到。
+  Y: {N}入村？我同佢笑一笑。佢冇反應，因為佢睇唔到。
+@n30_nopperabo#14 [boss] chatter.b79989d87b chatter.229f49fcc5
+  M: 龐總說我「很專業，沒情緒」。他不知道我心裡在罵他。
+  Y: 龐總話我「好專業，冇情緒」。佢唔知我心入面鬧緊佢。
+@n30_nopperabo#15 [arc:noppe:1] chatter.7649c6fda2 chatter.17c10741bd
+  M: 我想試著畫一張臉。
+  Y: 我想試吓畫個面。
+@n30_nopperabo#16 [arc:noppe:2] chatter.700a57dd5a chatter.79014e36a3
+  M: 白骨精幫我畫了。畫完我像龐總。
+  Y: 白骨精幫我畫咗。畫完我似龐總。
+@n30_nopperabo#17 [arc:noppe:3] chatter.b03c984cb4 chatter.9fce8b3b7a
+  M: 我馬上擦掉了。沒臉總比像龐總好。
+  Y: 我即刻抹咗佢。冇面好過似龐總。
+@n30_nopperabo#18 [hr] chatter.c99f3fb312 chatter.ad97113b7d
+  M: 冼小姐要我在員工證照片上「笑一笑」。我笑了。照片跟之前一樣。
+  Y: 冼小姐要我喺員工證相「笑一笑」。我笑咗。張相同之前一樣。
+@n30_nopperabo#19 [rival] chatter.f510ffdf17 chatter.95ea6179d6
+  M: Bryan 說我沒臉見人。我說：至少我沒有兩張臉。
+  Y: Bryan 話我冇面見人。我話：至少我冇兩副面。
+@n30_nopperabo#1 [] chatter.411b74c2ba
+  M: 朝九晚五，從來沒遲到過。除了今天。
+  Y: 朝九晚五，從來冇遲到過。除咗今日。
+@n30_nopperabo#2 [] chatter.431ce215fc
+  M: 我沒有臉，所以不怕丟臉。
+  Y: 我冇面，所以我唔驚冇面。
+@n30_nopperabo#3 [] chatter.c6a05b03e0
+  M: 開會從來沒人看得穿我在想什麼。因為沒東西可看。
+  Y: 我開會從來唔會畀人睇穿我諗咩。因為冇嘢睇。
+@n30_nopperabo#4 [] chatter.c2293fdbb1
+  M: 我領帶打得很好。沒臉的人，最重要的是穿著。
+  Y: 我整呔整得好正。冇面嘅人，最緊要係衣著。
+@n30_nopperabo#5 [] chatter.1969530997
+  M: 我不用化妝，省了很多錢。
+  Y: 我唔使化妝，慳咗好多錢。
+@n30_nopperabo#6 [] chatter.2eea5874db
+  M: 我的情緒：平靜、平靜、還有平靜。你看不到別的。
+  Y: 我嘅情緒：平靜、平靜、同埋平靜。你睇唔到其他。
+@n30_nopperabo#7 [] chatter.6b6d0bde7f
+  M: 有人說我「沒表情」。不對，我是「沒臉」。表情我有，在心裡。
+  Y: 有人話我「冇表情」。唔啱，我係「冇面」。表情我有，喺心入面。
+@n30_nopperabo#8 [] chatter.028fb1cae7
+  M: 上班最好：沒人知道我是不是在睡覺。
+  Y: 返工最好：冇人知我係咪喺度瞓覺。
+@n30_nopperabo#9 [夜] chatter.b135da1fd2 chatter.3091ed240d
+  M: 晚上出門，我戴個面具。不是嚇人，是不想嚇人。
+  Y: 夜晚出街，我帶個面具。唔係嚇人，係唔想嚇人。
+@n30_pelesit#10 [p:rice] chatter.218c36125d chatter.5b7e6a0d49
+  M: 糯米田很好，很多草，很多朋友。
+  Y: 糯米田好，好多草，好多朋友。
+@n30_pelesit#11 [win] chatter.9cc52a630f chatter.9cc52a630f
+  M: 唧！唧唧唧！（翻譯：贏了！我們好厲害！）
+  Y: 唧！唧唧唧！（翻譯：贏咗！我哋好叻！）
+@n30_pelesit#12 [lose] chatter.895c5e8181 chatter.895c5e8181
+  M: 唧……（翻譯：輸了，我不想說話。）
+  Y: 唧……（翻譯：輸咗，我唔想講嘢。）
+@n30_pelesit#13 [new] chatter.a0061d2044 chatter.ffa6494b1f
+  M: {N}進村了？唧唧！（翻譯：他有沒有帶拖鞋？）
+  Y: {N}入村？唧唧！（翻譯：佢有冇帶拖鞋？）
+@n30_pelesit#14 [boss] chatter.3d2b43300a chatter.3d2b43300a
+  M: 龐總開會，我唧了一聲。龐總以為是他的平板在響。
+  Y: 龐總開會，我唧咗一聲。龐總以為係佢部平板響。
+@n30_pelesit#15 [arc:pelesit:1] chatter.85a98bf6fb chatter.46bc6f6242
+  M: 我在學講人話。
+  Y: 我學緊講人話。
+@n30_pelesit#16 [arc:pelesit:2] chatter.13d832b0df chatter.6360e8662c
+  M: 我學會了第一個字：「唧」。
+  Y: 我識講第一個字：「唧」。
+@n30_pelesit#17 [arc:pelesit:3] chatter.4e3b2855a5 chatter.4e3b2855a5
+  M: 老師說那個不算。我說：在我們那裡是算的。
+  Y: 老師話嗰個唔算。我話：喺我哋度係算。
+@n30_pelesit#18 [hr] chatter.4995dc9ae7 chatter.e07bffc34a
+  M: 冼小姐說我晚上太吵，警告信一封。我收到以後，唧了一整晚表示抗議。
+  Y: 冼小姐話我夜晚太嘈，警告信一封。我收到之後，唧咗成晚表示抗議。
+@n30_pelesit#19 [rival] chatter.b903d27440 chatter.392797f9e5
+  M: （唧唧）翻譯：Bryan 又在說謊。
+  Y: （唧唧）我翻譯：Bryan 又講大話。
+@n30_pelesit#1 [] chatter.87a9437627
+  M: （唧）翻譯：我今天很開心。
+  Y: （唧）我翻譯：我今日好開心。
+@n30_pelesit#2 [] chatter.53cde5e8c0
+  M: （唧唧）翻譯：誰吃了我那粒米？
+  Y: （唧唧）我翻譯：邊個食咗我粒米？
+@n30_pelesit#3 [] chatter.1043d6a6be
+  M: 我一叫就是一整晚唧唧聲。不是我想，是我聲音的預設值。
+  Y: 我叫起上嚟成晚唧唧聲。唔係我想，係我把聲嘅預設。
+@n30_pelesit#4 [] chatter.d179c99afc
+  M: 我是使魔，但沒有主人。現在我的主人是……我自己。
+  Y: 我係使魔，但係冇主人。而家我個主人係……我自己。
+@n30_pelesit#5 [] chatter.42c1dbd595
+  M: 人家小時候抓蟋蟀玩。現在輪到我抓他們。
+  Y: 人哋細個捉蟋蟀玩。而家輪到我捉佢哋。
+@n30_pelesit#6 [] chatter.cb4a7d0abf
+  M: 我小小一隻，但聲音比 Banshee 大。……開玩笑，沒人比她大聲。
+  Y: 我細細隻，但係我把聲大過 Banshee。……講笑，冇人大得過佢。
+@n30_pelesit#7 [] chatter.5997ebf2ba
+  M: （唧唧唧唧）翻譯：不要踩我。
+  Y: （唧唧唧唧）我翻譯：唔好踩我。
+@n30_pelesit#8 [] chatter.0f1af3748d
+  M: 我最怕的東西：拖鞋。
+  Y: 我最驚嘅嘢：拖鞋。
+@n30_pelesit#9 [夜] chatter.722dc86e6f chatter.390f41acaf
+  M: （唧唧唧唧唧——）晚上我停不下來。對不起。
+  Y: （唧唧唧唧唧——）夜晚我唔停得口。對唔住。
+@n30_phiam#10 [p:store] chatter.2b2eb2c25d chatter.2b2eb2c25d
+  M: 倉庫……好舒服……（呼——）
+  Y: 倉庫……好舒服……（呼——）
+@n30_phiam#11 [win] chatter.bc52cec8e5 chatter.bc52cec8e5
+  M: 贏了？好……我坐下來慶祝……（呼——）
+  Y: 贏咗？好……我坐低慶祝……（呼——）
+@n30_phiam#12 [lose] chatter.fffdab7984 chatter.8c26daf3c4
+  M: 輸了……我找個胸口坐一下，平靜心情。
+  Y: 輸咗……我搵個胸口坐吓，平靜吓心情。
+@n30_phiam#13 [new] chatter.81583f257d chatter.71e1794bab
+  M: {N}進村了？他睡哪一間？……我只是問問。
+  Y: {N}入村？佢瞓邊間？……我淨係問吓。
+@n30_phiam#14 [boss] chatter.919d8ff363 chatter.be038e2b2c
+  M: 龐總開會開到一半睡著了。不關我的事，我坐在隔壁椅子上。
+  Y: 龐總開會開到一半瞓著咗。唔關我事，我坐喺隔籬張櫈。
+@n30_phiam#15 [arc:phiam:1] chatter.1d572d940e chatter.d4c1fd7971
+  M: 我報了失眠治療班，當講師。
+  Y: 我報咗失眠治療班，做導師。
+@n30_phiam#16 [arc:phiam:2] chatter.176091a4b4 chatter.55dcd7bfd2
+  M: 第一堂學員全睡著了，我也睡著了。
+  Y: 第一堂學員全部瞓著咗，我都瞓著咗。
+@n30_phiam#17 [arc:phiam:3] chatter.b279677b42 chatter.46d0f53771
+  M: 第二堂沒人來。他們說第一堂已經治好了。
+  Y: 第二堂冇人嚟。佢哋話第一堂已經醫好咗。
+@n30_phiam#18 [hr] chatter.c737ecd50b chatter.44156b2519
+  M: 冼小姐說我上班睡覺，要扣薪水。我說我的工作內容就是睡覺。她查了，真的是。
+  Y: 冼小姐話我上班瞓覺，要扣人工。我話我嘅 job description 就係瞓覺。佢翻查咗，真係。
+@n30_phiam#19 [rival] chatter.477e0fdf3c chatter.e38e9edf3f
+  M: Bryan 開會說謊，我坐上他胸口。他馬上說真話。
+  Y: Bryan 開會講大話，我坐喺佢心口。佢即刻講真話。
+@n30_phiam#1 [] chatter.94e89aade0
+  M: 人家說「鬼壓床」。我不是壓，是坐。差很多。
+  Y: 人哋話「鬼壓床」。我唔係壓，我係坐。好大分別。
+@n30_phiam#2 [] chatter.767af5fd4c
+  M: 我被派去看倉庫，一坐下就睡著了。我的工作性質就是這樣。
+  Y: 我派去顧倉，坐低就瞓著咗。我嘅工作性質係咁。
+@n30_phiam#3 [] chatter.7f1e3948b6
+  M: 現在的人都睡不著，滑手機滑到三點。我坐在他胸口等他睡，等到我自己睡著了。
+  Y: 而家啲人瞓唔著，個個碌手機碌到三點。我坐喺佢胸口等佢瞓，等到我自己瞓著。
+@n30_phiam#4 [] chatter.491a64b4fa
+  M: 我很輕，大概一包米那麼重。十公斤那種。
+  Y: 我好輕，大約一包米咁重。一包十公斤嗰種。
+@n30_phiam#5 [] chatter.bdc59c782b
+  M: 別人醒來看到我會尖叫。我也會叫，因為我也被嚇到。
+  Y: 人哋醒咗見到我會嗌。我都會嗌，因為我都嚇親。
+@n30_phiam#6 [] chatter.e137b52b99
+  M: 我做這行很多年，沒有一個客人給過好評。
+  Y: 我做呢行好多年，冇一個客畀過好評。
+@n30_phiam#7 [] chatter.8661cb53c7
+  M: 我最喜歡的床：厚床墊。最不喜歡：吊床。坐不穩。
+  Y: 我最鍾意嘅床：厚褥。最唔鍾意：吊床。坐唔穩。
+@n30_phiam#8 [] chatter.5dd9f752eb
+  M: 我沒有上班時間，因為我的工作在別人下班之後。
+  Y: 我唔使返工時間，因為我嘅工作係人哋放工之後。
+@n30_phiam#9 [夜] chatter.ab928a5c9f chatter.63209377b7
+  M: 晚上了，我上班了。不好意思，誰想當第一個？
+  Y: 夜喇，到我返工。唔好意思，邊個想第一個？
+@n30_polong#0 [] chatter.a20f1ec906
+  M: 捧穩瓶子啦，不要打破！
+  Y: 捧穩個樽呀，唔好打爛！
+@n30_polong#10 [p:store] chatter.47d1348a6f chatter.47d1348a6f
+  M: 倉庫很好，瓶子放在架子上，沒人會撞到。
+  Y: 倉庫好，個樽放喺架上面，冇人撞到。
+@n30_polong#11 [win] chatter.7a69382d07 chatter.7a69382d07
+  M: 贏了！搖我的瓶子慶祝！輕一點輕一點！
+  Y: 贏咗！搖我個樽慶祝！輕力啲輕力啲！
+@n30_polong#12 [lose] chatter.95bc771ec2 chatter.95bc771ec2
+  M: 輸了……我躲在瓶底冷靜一下。
+  Y: 輸咗……我匿喺樽底冷靜吓。
+@n30_polong#13 [new] chatter.ad9e074caf chatter.fcdf44934a
+  M: {N}進村了？他住不住瓶子？不住？好可惜，很舒服的。
+  Y: {N}入村？佢住唔住樽？唔住？好可惜，好舒服㗎。
+@n30_polong#14 [boss] chatter.24c0cda193 chatter.bb44632a56
+  M: 龐總說要「跳出框框」。我很想，但我的瓶子沒框，只有瓶口。
+  Y: 龐總話要「跳出框框」。我好想，但係我個樽冇框，得個樽口。
+@n30_polong#15 [arc:polong:1] chatter.5dad750f2f chatter.9b3aa1da90
+  M: 我想搬家。
+  Y: 我想搬屋。
+@n30_polong#16 [arc:polong:2] chatter.fc8e9f354f chatter.fc8e9f354f
+  M: 看了一間大一點的：一個醬油瓶。
+  Y: 睇咗間大啲嘅：一個醬油樽。
+@n30_polong#17 [arc:polong:3] chatter.be39e7b12f chatter.8b6cbc0ef0
+  M: 搬進去以後，我現在全身醬油味。餓鬼王一直跟著我。
+  Y: 搬咗入去，我而家成身豉油味。餓鬼王成日跟住我。
+@n30_polong#18 [hr] chatter.8d44a03f46 chatter.eced8f75bd
+  M: 冼小姐說住址不能寫「瓶子」。我改成：「玻璃瓶，三樓架上」。
+  Y: 冼小姐話我嘅住址唔可以寫「樽」。我改咗：「玻璃樽，三樓架」。
+@n30_polong#19 [rival] chatter.0b15eb750a chatter.959c69fc9d
+  M: Bryan 把我的瓶子當籃球投。進了，但我暈了一整天。
+  Y: Bryan 將我個樽當籃球射。入咗，但係我暈咗成日。
+@n30_polong#1 [] chatter.429bf58fc2
+  M: 我住在瓶子裡。租金零，但很擠。
+  Y: 我住喺個樽入面。租金零，但係好迫。
+@n30_polong#2 [] chatter.e8460bddae
+  M: 我要有人捧著瓶子才肯動。不是懶，是瓶子沒腳。
+  Y: 我要人捧住個樽先肯郁。唔係懶，係個樽冇腳。
+@n30_polong#3 [] chatter.0becaf2113
+  M: 我的瓶子是玻璃的，所以很怕摔。我跟冒失鬼保持距離。
+  Y: 我個樽係玻璃，所以我好怕跌。我同冒失鬼保持距離。
+@n30_polong#4 [] chatter.a6ee0b9858
+  M: 別人問我住哪裡。我說：瓶子。
+  Y: 人哋問我住邊。我答：樽。
+@n30_polong#5 [] chatter.b1abb821c9
+  M: 瓶口很小，所以我吃飯要一粒一粒放進來。餓鬼王很懂我。
+  Y: 樽口好細，所以我食飯要一粒一粒入。餓鬼王好明白我。
+@n30_polong#6 [] chatter.d27ca2b950
+  M: 我最喜歡人家搖我的瓶子。像坐雲霄飛車。
+  Y: 我最鍾意人哋搖吓我個樽。好似坐過山車。
+@n30_polong#7 [] chatter.d363208db7
+  M: 有人想把我的瓶子拿去回收。我喊救命喊了半小時。
+  Y: 有人想將我個樽拎去回收。我嗌救命嗌咗半個鐘。
+@n30_polong#8 [] chatter.a09cfa0ed4
+  M: 我的瓶子有標籤，寫著「請勿飲用」。很有自知之明。
+  Y: 我個樽有標籤，寫住「請勿飲用」。好有自知之明。
+@n30_polong#9 [夜] chatter.da72dc1f33 chatter.bc4009d5b7
+  M: 晚上月光照進瓶子，像住了一間有天窗的房子。
+  Y: 夜晚有月光照入樽，好似住咗間天窗屋。
+@n30_qionggui#0 [] chatter.cc1a3a9d51
+  M: 先借我，有錢馬上還……應該。
+  Y: 借住先，有錢即刻還……應該。
+@n30_qionggui#10 [p:wood] chatter.2cbdef2684 chatter.d0c9eec799
+  M: 砍柴最好，碎柴我可以撿回家。
+  Y: 斬柴最好，啲柴頭我可以執返屋企。
+@n30_qionggui#11 [win] chatter.e30840ef6b chatter.e30840ef6b
+  M: 贏了！有沒有發紅包？我不介意小包的。
+  Y: 贏咗！有冇派利是？我唔介意細封。
+@n30_qionggui#12 [lose] chatter.418bd9d14b chatter.c7a2b755de
+  M: 輸了也無所謂，我本來就沒東西可輸。
+  Y: 輸咗都冇所謂，我本身就冇嘢輸。
+@n30_qionggui#13 [new] chatter.9d71fdd344 chatter.771d3523a9
+  M: {N}進村了。他有沒有不要的舊衣服？
+  Y: {N}入村喎。佢有冇舊衫唔要？
+@n30_qionggui#14 [boss] chatter.df21b7f6ed chatter.df21b7f6ed
+  M: 龐總說要開源節流。我只會節流，因為沒有源。
+  Y: 龐總話要開源節流。我淨係識節流，因為冇源。
+@n30_qionggui#15 [arc:qiong:1] chatter.4dadc41587 chatter.9768182707
+  M: 我撿到一個銅錢。
+  Y: 我執到一個銅錢。
+@n30_qionggui#16 [arc:qiong:2] chatter.9f667bdb72 chatter.55a345fcfd
+  M: 我把銅錢放在枕頭下，每晚數一次。
+  Y: 我將個銅錢放咗喺枕頭底，每晚數一次。
+@n30_qionggui#17 [arc:qiong:3] chatter.3427e8e55c chatter.82fccb28a8
+  M: 孤寒鬼說他上個月掉了一個銅錢。我今晚睡不著了。
+  Y: 孤寒鬼話佢上個月跌咗一個銅錢。我今晚瞓唔著。
+@n30_qionggui#18 [hr] chatter.fcda121faf chatter.a23a461812
+  M: 冼小姐說發薪前要填銀行帳戶。我寫：枕頭底下。
+  Y: 冼小姐話出糧之前要填銀行戶口。我寫：枕頭底。
+@n30_qionggui#19 [rival] chatter.104783941d chatter.4969ba9cf3
+  M: Bryan 請大家喝東西，沒請我。我站在旁邊聞。
+  Y: Bryan 請大家飲嘢，冇請我。我企喺隔籬聞。
+@n30_qionggui#1 [] chatter.3e558b9287
+  M: 我的衣服有十三個補丁，第十四個是補在補丁上的。
+  Y: 我件衫有十三個補丁，第十四個係補丁上面嘅補丁。
+@n30_qionggui#2 [] chatter.4aedbe876d
+  M: 別人存錢，我存收據。至少收據不會用完。
+  Y: 人哋儲錢，我儲收據。至少收據唔會用完。
+@n30_qionggui#3 [] chatter.6776b09157
+  M: 我的理財秘訣：沒有財，就不用理。
+  Y: 我嘅理財秘訣：冇財，就唔使理。
+@n30_qionggui#4 [] chatter.7e15f97b2d
+  M: 冥幣通脹，我也沒感覺。零乘一千還是零。
+  Y: 冥幣通脹，我都冇感覺。零乘一千都係零。
+@n30_qionggui#5 [] chatter.31483ed408
+  M: 我最喜歡「免費」兩個字。第二喜歡「試吃」。
+  Y: 我最鍾意「免費」兩個字。第二鍾意「試食」。
+@n30_qionggui#6 [] chatter.c687dee2c1
+  M: 我的錢包很新，因為從來沒用過。
+  Y: 我個銀包好新，因為從來冇用過。
+@n30_qionggui#7 [] chatter.e273805921
+  M: 窮不是問題，問題是大家都知道我窮。
+  Y: 窮唔係問題，問題係大家都知我窮。
+@n30_qionggui#8 [] chatter.f61e63cc67
+  M: 我吃飯從來不用 AA，因為沒人約我。
+  Y: 我食飯從來唔使 AA，因為冇人約我。
+@n30_qionggui#9 [夜] chatter.449f7d7a73 chatter.449f7d7a73
+  M: 晚上省電，我沒開燈。其實我也沒有燈。
+  Y: 夜晚慳電，我冇開燈。其實我都冇燈。
+@n30_rokurokubi#10 [p:store] chatter.fc3006800e chatter.a3be28c70c
+  M: 倉庫最高那格？我伸頭去看看有沒有貨。有，還有一隻老鼠。
+  Y: 倉庫最高嗰格？我伸個頭去睇吓有冇貨。有，仲有隻老鼠。
+@n30_rokurokubi#11 [win] chatter.9e58c9853d chatter.7238531cbb
+  M: 贏了！我伸長脖子看勝利！
+  Y: 贏咗！我伸高條頸望勝利！
+@n30_rokurokubi#12 [lose] chatter.746385e705 chatter.4527089b2f
+  M: 輸了……我縮回脖子，冷靜一下。
+  Y: 輸咗……我縮返條頸，冷靜吓。
+@n30_rokurokubi#13 [new] chatter.16591fff3e chatter.77b5dcd7a5
+  M: {N}進村了？我已經伸頭去看了。他很有禮貌，叫了一聲「哇」。
+  Y: {N}入村？我已經伸咗個頭去睇。佢好有禮貌，叫咗聲「哇」。
+@n30_rokurokubi#14 [boss] chatter.332726d257 chatter.267c38b220
+  M: 龐總說要「眼光放遠」。我脖子都伸出村口了。
+  Y: 龐總話要「眼光放遠」。我條頸都伸咗出村口。
+@n30_rokurokubi#15 [arc:roku:1] chatter.a114624987 chatter.af0896f693
+  M: 我想買個頸枕。
+  Y: 我諗住買個頸枕。
+@n30_rokurokubi#16 [arc:roku:2] chatter.c2836a1a05 chatter.886b9f9d34
+  M: 頸枕只有一個尺寸。我買了十二個。
+  Y: 頸枕得一個尺寸。我買咗十二個。
+@n30_rokurokubi#17 [arc:roku:3] chatter.7640cfc632 chatter.c9f1abccb2
+  M: 我現在脖子像一條毛毛蟲。很舒服。
+  Y: 我而家條頸好似一條毛毛蟲。好舒服。
+@n30_rokurokubi#18 [hr] chatter.2bf68fb78a chatter.bf77861852
+  M: 冼小姐說我上班時頭不能離開座位。我身體在這裡，我的頭說：「我也在這裡。」
+  Y: 冼小姐話我上班時間個頭唔可以離開座位。我個身喺度，我個頭話：「我都喺度。」
+@n30_rokurokubi#19 [rival] chatter.6e1f5147ca chatter.5b49ecd4fe
+  M: Bryan 在牆後說閒話。我的脖子伸過去，他馬上改口誇人。
+  Y: Bryan 喺牆後面講是非。我條頸伸過去，佢即刻改口讚人。
+@n30_rokurokubi#1 [] chatter.c5e56de2fb
+  M: 晚上睡覺我的頭會到處跑。今天早上在廚房醒來。
+  Y: 夜晚瞓覺我個頭會周圍去。今朝喺廚房醒。
+@n30_rokurokubi#2 [] chatter.0b56c93628
+  M: 我的脖子可以伸到二樓。所以我住一樓，順便看二樓。
+  Y: 我條頸可以伸到二樓。所以我住一樓，睇埋二樓。
+@n30_rokurokubi#3 [] chatter.2320631781
+  M: 圍巾我要買十條，接起來才夠長。
+  Y: 頸巾我要買十條，駁埋先夠長。
+@n30_rokurokubi#4 [] chatter.89af46b21d
+  M: 我看電影不用買前排的票。
+  Y: 我睇電影唔使買前排飛。
+@n30_rokurokubi#5 [] chatter.ef73d0855d
+  M: 我最怕有人跟我說「伸長脖子等」。我真的會。
+  Y: 我最驚有人同我講「伸長條頸等」。我真係會。
+@n30_rokurokubi#6 [] chatter.f79970fc11
+  M: 我的脖子打結了，要找三個人幫我解開。
+  Y: 我條頸打結咗，要搵三個人幫我解。
+@n30_rokurokubi#7 [] chatter.df8de1fb44
+  M: 我很喜歡八卦。脖子長，聽得遠。
+  Y: 我好鍾意八卦。條頸長，聽得遠。
+@n30_rokurokubi#8 [] chatter.6d15f242d3
+  M: 我曬衣服不用夾子，掛在脖子上就好。
+  Y: 我晾衫唔使夾，掛喺條頸度就得。
+@n30_rokurokubi#9 [夜] chatter.e8aad91e08 chatter.e8aad91e08
+  M: 我今晚會好好睡。如果你在你家看到我的頭，請叫它回來。
+  Y: 我今晚會好好瞓。如果你喺你屋企見到我個頭，請佢返嚟。
+@n30_shanxiao#0 [] chatter.779eb9ea2d
+  M: 不要放鞭炮啦！
+  Y: 唔好燒爆竹呀！
+@n30_shanxiao#10 [p:wood] chatter.a451e994fa chatter.affc90c0d8
+  M: 砍柴好，我熟悉樹。每棵樹我都知道它的名字。
+  Y: 斬柴好，我熟樹。每棵樹我都識得佢個名。
+@n30_shanxiao#11 [win] chatter.891d3c8811 chatter.891d3c8811
+  M: 贏了！我跳上屋頂慶祝！……下不來了。
+  Y: 贏咗！我跳上屋頂慶祝！……落唔返嚟。
+@n30_shanxiao#12 [lose] chatter.3174b2046e chatter.3174b2046e
+  M: 輸了？沒事，我跳回山上冷靜一下。
+  Y: 輸咗？冇事，我跳返上山冷靜吓。
+@n30_shanxiao#13 [new] chatter.a6f06456b9 chatter.de36cd9192
+  M: {N}進村了？他有沒有帶鞭炮？沒有？好，可以當朋友。
+  Y: {N}入村？佢有冇帶爆竹？冇？好，可以做朋友。
+@n30_shanxiao#14 [boss] chatter.d2f89302fa chatter.d2f89302fa
+  M: 龐總說要「兩條腿走路」。我做不到。
+  Y: 龐總話要「兩條腿走路」。我做唔到。
+@n30_shanxiao#15 [arc:shanxiao:1] chatter.e9ec80b8c7 chatter.2143234ec6
+  M: 有人說中秋也有煙火。
+  Y: 有人話中秋都有煙花。
+@n30_shanxiao#16 [arc:shanxiao:2] chatter.6abd0b52f4 chatter.85c2ff773a
+  M: 我已經在樹頂找好位置了。
+  Y: 我已經喺樹頂搵定位。
+@n30_shanxiao#17 [arc:shanxiao:3] chatter.c39c7d84ea chatter.35ebf659b9
+  M: 原來中秋是玩燈籠。我在樹頂等了一晚，看到提燈妖走過。它跟我揮手。
+  Y: 原來中秋係玩燈籠。我喺樹頂等咗成晚，見到提燈妖行過。佢同我揮手。
+@n30_shanxiao#18 [hr] chatter.0f81b80a93 chatter.0f81b80a93
+  M: 冼小姐說職安規定要穿一雙安全鞋。我穿了一隻，另一隻掛在脖子上。
+  Y: 冼小姐話職安健規定要著一對安全鞋。我著咗一隻，另一隻掛頸。
+@n30_shanxiao#19 [rival] chatter.4ce4ef2f48 chatter.657ebbb7bd
+  M: Bryan 叫我跟他比跳高。我贏了，他說我犯規，因為我沒助跑。
+  Y: Bryan 叫我同佢鬥跳高。我贏咗，佢話我犯規，因為我冇助跑。
+@n30_shanxiao#1 [] chatter.5d83dcefdb
+  M: 我只有一隻腳，但跳得比你們兩隻腳還高。
+  Y: 我得一隻腳，但係跳得高過你哋兩隻腳。
+@n30_shanxiao#2 [] chatter.4220c18ddb
+  M: 過年是我最怕的季節。別人過年，我過關。
+  Y: 過年係我最驚嘅季節。人哋過年，我過關。
+@n30_shanxiao#3 [] chatter.8348b8ab44
+  M: 我買鞋很省，一買就一隻。
+  Y: 我買鞋好慳，一買就一隻。
+@n30_shanxiao#4 [] chatter.49ee48ec32
+  M: 鞋店說要一雙才賣。我說我買一隻，另一隻送你。
+  Y: 鞋舖話一對先賣。我話我買一隻，送你另一隻。
+@n30_shanxiao#5 [] chatter.65f8cc36aa
+  M: 我在山裡住了幾百年，第一次住村子。房子好近，跳一下就撞到。
+  Y: 我喺山度住咗幾百年，第一次住村。啲屋好近，跳一跳就撞到。
+@n30_shanxiao#6 [] chatter.762e857455
+  M: 我單腳站得很穩。瑜伽老師說我天生就是「樹式」。
+  Y: 我單腳企得好穩。瑜伽導師話我天生係「樹式」。
+@n30_shanxiao#7 [] chatter.dfd3036f8d
+  M: 人家叫我獨腳山精。我叫自己「極簡主義」。
+  Y: 人哋話我獨腳山精。我叫自己「極簡主義」。
+@n30_shanxiao#8 [] chatter.33f0731cd6
+  M: 最怕聽到「拍拍手」。我只有一隻手空著。
+  Y: 最驚聽到「拍拍手」。我得一隻手空。
+@n30_shanxiao#9 [夜] chatter.9dc0b49dc0 chatter.9dc0b49dc0
+  M: 晚上山風很大，我單腳站在屋頂吹風，很有詩意。
+  Y: 夜晚山風好大，我單腳企喺屋頂吹風，好有詩意。
+@n30_shedu#0 [] chatter.237978cfe4
+  M: 哎喲！牠又咬我！
+  Y: 哎喲！佢又咬我！
+@n30_shedu#10 [p:rice] chatter.85ee418da6 chatter.1afbf914af
+  M: 糯米田有很多草。阿青很興奮。我很怕。
+  Y: 糯米田有好多草。阿青好興奮。我好驚。
+@n30_shedu#11 [win] chatter.5fa40d5dfb chatter.14d8aa82c0
+  M: 贏了！阿青也很開心，牠咬更緊了。哎喲。
+  Y: 贏咗！阿青都好開心，佢咬緊啲。哎喲。
+@n30_shedu#12 [lose] chatter.7c6c2c07ee chatter.3c6250e15e
+  M: 輸了……阿青好像也不開心，牠鬆了一點。我好感動。
+  Y: 輸咗……阿青好似都唔開心，佢鬆咗少少。我好感動。
+@n30_shedu#13 [new] chatter.a6e2f22d4f chatter.f79b0af98b
+  M: {N}進村了？阿青想跟他打招呼。我勸牠不要。
+  Y: {N}入村？阿青想同佢打招呼。我勸佢唔好。
+@n30_shedu#14 [boss] chatter.f57c061ed9 chatter.f57c061ed9
+  M: 龐總說我上班帶寵物。我說：牠是我身體的一部分。
+  Y: 龐總話我上班帶寵物。我話：佢係我身體嘅一部分。
+@n30_shedu#15 [arc:shedu:1] chatter.c79b1a02b7 chatter.9670ed8981
+  M: 阿青生日了。
+  Y: 阿青生日喇。
+@n30_shedu#16 [arc:shedu:2] chatter.a97cf54d05 chatter.a97cf54d05
+  M: 我送了一隻假老鼠給牠。牠鬆口去咬了。
+  Y: 我送咗隻假老鼠畀佢。佢鬆咗口去咬。
+@n30_shedu#17 [arc:shedu:3] chatter.626a95ca5b chatter.04ba0c9464
+  M: 幾十年來第一次沒咬我。我好不習慣，又把牠找回來咬我。
+  Y: 幾十年嚟第一次冇咬住我。我好唔慣，搵返佢返嚟咬。
+@n30_shedu#18 [hr] chatter.f8a594f165 chatter.80056bb9c2
+  M: 冼小姐說阿青要申請員工證。牠的照片是咬著我手的。
+  Y: 冼小姐話阿青要申請員工證。佢張相係咬住我隻手嘅。
+@n30_shedu#19 [rival] chatter.652af9b40b chatter.652af9b40b
+  M: Bryan 想摸阿青。阿青鬆開我，咬住了他。我第一次覺得阿青很有品味。
+  Y: Bryan 想摸阿青。阿青鬆咗我，咬住佢。我第一次覺得阿青好有品味。
+@n30_shedu#1 [] chatter.cbaef8b9f2
+  M: 這條蛇跟我已經是朋友了。牠咬著我，我帶著牠。
+  Y: 條蛇同我已經做咗朋友。佢咬住我，我帶住佢。
+@n30_shedu#2 [] chatter.ccdddbd611
+  M: 牠叫阿青。牠不肯鬆口，我又甩不掉，那就當朋友咯。
+  Y: 佢叫阿青。佢唔肯鬆口，我又甩唔甩，咪做朋友囉。
+@n30_shedu#3 [] chatter.e615913fa3
+  M: 我去哪裡都要帶阿青。牠是我的……配件。
+  Y: 我去邊都要帶阿青。佢係我嘅……配件。
+@n30_shedu#4 [] chatter.87347df05f
+  M: 有人問我痛不痛。我說：痛了幾十年，已經變成一種感覺。
+  Y: 有人問我痛唔痛。我話：痛咗幾十年，已經變咗感覺。
+@n30_shedu#5 [] chatter.20db6a485b
+  M: 阿青很喜歡聽歌。我唱歌的時候，牠咬得輕一點。
+  Y: 阿青好鍾意聽歌。我唱歌嗰陣，佢咬細力啲。
+@n30_shedu#6 [] chatter.5358e2b9e0
+  M: 我生前在草叢找球，找到一條蛇。
+  Y: 我生前喺草叢搵波，搵到條蛇。
+@n30_shedu#7 [] chatter.14aa3c8816
+  M: 阿青很有禮貌，牠咬人之前會嘶一聲。
+  Y: 阿青好有禮貌，佢咬人之前會嘶一聲。
+@n30_shedu#8 [] chatter.694de8e051
+  M: 人家叫我「蛇咬鬼」。我叫自己「有寵物的鬼」。
+  Y: 人哋叫我「蛇咬鬼」。我叫自己「有寵物嘅鬼」。
+@n30_shedu#9 [夜] chatter.dab12da2c3 chatter.d6a7beb6a6
+  M: 晚上阿青睡著了，會咬鬆一點。是我最舒服的時候。
+  Y: 夜晚阿青瞓著咗，佢會咬鬆少少。係我最舒服嘅時候。
+@n30_shidu#0 [] chatter.2de8925e78
+  M: 廁所在哪裡啦！
+  Y: 廁所喺邊呀！
+@n30_shidu#10 [p:bun] chatter.931353590c chatter.2982677c99
+  M: 包子鋪？我負責檢查新鮮度。一聞不對，我第一個跑。
+  Y: 包子鋪？我負責檢查新鮮度。一聞唔對路，我第一個跑。
+@n30_shidu#11 [win] chatter.3619328af6 chatter.3619328af6
+  M: 贏了！我好開心，開心到……廁所在哪裡？
+  Y: 贏咗！我好開心，開心到……廁所喺邊？
+@n30_shidu#12 [lose] chatter.8a0e2166f6 chatter.b4bd325d3b
+  M: 輸了……我的肚子也不舒服。不相關，是習慣。
+  Y: 輸咗……我個肚都唔舒服。唔關事，係習慣。
+@n30_shidu#13 [new] chatter.7a1f5fe5bd chatter.5c082c2533
+  M: {N}進村了？我帶他參觀全村的廁所。
+  Y: {N}入村？我帶佢參觀全村廁所。
+@n30_shidu#14 [boss] chatter.9c23a2585e chatter.8c420e1f01
+  M: 龐總請大家吃外賣。我看了單子，說：「這家我吃過。」大家馬上不吃了。
+  Y: 龐總請大家食外賣。我睇咗張單，話：「呢間我食過。」大家即刻唔食。
+@n30_shidu#15 [arc:shidu:1] chatter.4c4a246914 chatter.5ea677fa16
+  M: 我決定當食品安全督察。
+  Y: 我決定做食物安全督察。
+@n30_shidu#16 [arc:shidu:2] chatter.e0baf34237 chatter.e0baf34237
+  M: 第一間檢查的是包子鋪。孟婆給了我一碗湯試喝。
+  Y: 第一間檢查嘅係包子鋪。孟婆畀咗一碗湯我試。
+@n30_shidu#17 [arc:shidu:3] chatter.5e68ffd0e1 chatter.7376dda8bc
+  M: 我喝完忘了自己是來檢查的。報告寫了：「好喝」。
+  Y: 我飲完唔記得自己係嚟檢查。報告寫咗：「好味」。
+@n30_shidu#18 [hr] chatter.4417b99ae7 chatter.4417b99ae7
+  M: 冼小姐說我上班時間上廁所次數太多。我交了一份醫生證明，三頁。
+  Y: 冼小姐話我上班時間去廁所次數太多。我交咗份醫生紙，三頁。
+@n30_shidu#19 [rival] chatter.99a7b81e33 chatter.d9252806c8
+  M: Bryan 塞給我一盒過期壽司。我馬上還給他。他吃了。他今天沒來上班。
+  Y: Bryan 塞咗盒過期壽司畀我。我即刻還返畀佢。佢食咗。佢今日冇返工。
+@n30_shidu#1 [] chatter.15c47089c6
+  M: 我永遠抱著一卷衛生紙。它是我的安全感。
+  Y: 我永遠攬住卷廁紙。佢係我嘅安全感。
+@n30_shidu#2 [] chatter.60c5ffd731
+  M: 我吃了一盤放了三天的炒飯。最後一盤。
+  Y: 我食咗一碟放咗三日嘅炒飯。最後一碟。
+@n30_shidu#3 [] chatter.825b93fdf2
+  M: 我的人生：吃、後悔、跑。
+  Y: 我嘅人生：食、後悔、跑。
+@n30_shidu#4 [] chatter.fa3d7215e1
+  M: 我的臉發青，不是化妝，是本色。
+  Y: 我塊面青，唔係化妝，係本色。
+@n30_shidu#5 [] chatter.84caa6cf40
+  M: 過勞鬼市集我不去。我跟它們有一段歷史。
+  Y: 過勞鬼市集我唔去。我同佢哋有一段歷史。
+@n30_shidu#6 [] chatter.e4ea6644a3
+  M: 有人說「不乾不淨，吃了沒病」。我是反證。
+  Y: 有人話「唔乾唔淨，食咗冇病」。我係反證。
+@n30_shidu#7 [] chatter.b51da9973c
+  M: 我知道全村每一間廁所在哪裡。我是全村最好的導遊。
+  Y: 我知道全村每一個廁所喺邊。我係全村最好嘅導遊。
+@n30_shidu#8 [] chatter.7041510e45
+  M: 我吃東西前會聞三次、看三次、問三次。然後不吃。
+  Y: 我食嘢之前會聞三次、望三次、問三次。之後唔食。
+@n30_shidu#9 [夜] chatter.d6448f3f19 chatter.d6448f3f19
+  M: 晚上吃宵夜？……我不吃。我跟宵夜有仇。
+  Y: 夜晚宵夜？……我唔食。我同宵夜有仇。
+@n30_taozhai#10 [p:store] chatter.8ceeb5a10c chatter.531e586ad8
+  M: 管倉庫很好，我可以順便點清楚誰借東西沒還。
+  Y: 管倉庫好，我可以順便點清楚邊個借咗嘢冇還。
+@n30_taozhai#11 [win] chatter.9e3529e68b chatter.fcaba87098
+  M: 贏了！對方欠我們一場勝利，今天收回了。
+  Y: 贏咗！對方欠我哋一場勝利，今日收返。
+@n30_taozhai#12 [lose] chatter.81b04c9910 chatter.6332819772
+  M: 輸了？記下：對方欠我們一場。
+  Y: 輸咗？記低：對方欠我哋一場。
+@n30_taozhai#13 [new] chatter.4838eb04f3 chatter.346aa94717
+  M: {N}進村了？我先看看他在不在我的本子裡。
+  Y: {N}入村？我先睇吓佢喺唔喺我本簿度。
+@n30_taozhai#14 [boss] chatter.55b2757021 chatter.0ce70ab798
+  M: 龐總問我討債技巧。我說：盯著他，不要眨眼。他眨了。
+  Y: 龐總問我收數技巧。我話：望住佢，唔好眨眼。佢眨咗。
+@n30_taozhai#15 [arc:taozhai:1] chatter.f482919cb9 chatter.09b9a7c831
+  M: 賭鬼說下個月還我。
+  Y: 賭鬼話下個月還我。
+@n30_taozhai#16 [arc:taozhai:2] chatter.22a188d772 chatter.22a188d772
+  M: 下個月到了，賭鬼說「下個月」是指下下個月。
+  Y: 下個月到咗，賭鬼話「下個月」係指下下個月。
+@n30_taozhai#17 [arc:taozhai:3] chatter.18e724c023 chatter.5f7382e730
+  M: 我現在在他家門口擺了張桌子上班。
+  Y: 我而家喺佢門口開咗張枱返工。
+@n30_taozhai#18 [hr] chatter.824f2b13bb chatter.11cb878ef5
+  M: 冼小姐叫我不要在公司潑紅油。我改用紅色螢光筆。
+  Y: 冼小姐叫我唔好喺公司淋紅油。我改用紅色 highlighter。
+@n30_taozhai#19 [rival] chatter.837d16b9e4 chatter.837d16b9e4
+  M: Bryan 欠我兩杯咖啡錢。我記在第一百頁。
+  Y: Bryan 欠我兩杯咖啡錢。我記咗喺第一百頁。
+@n30_taozhai#1 [] chatter.7712a843a1
+  M: 欠單上每個名字都是真的。有幾個還沒出生。
+  Y: 張欠單上面每個名都係真嘅。有幾個仲未出世。
+@n30_taozhai#2 [] chatter.62dce61d7b
+  M: 我不是壞人，我只是記性好。
+  Y: 我唔係壞人，我淨係好記性。
+@n30_taozhai#3 [] chatter.d0df4ad076
+  M: 你欠我的不是錢，是信任。……還有錢。
+  Y: 你欠我嘅唔係錢，係信任。……同埋錢。
+@n30_taozhai#4 [] chatter.57afc35e0b
+  M: 我討債很有禮貌：先敲門，再敲門，再潑紅油。
+  Y: 我收數好有禮貌：先敲門，再敲門，再淋紅油。
+@n30_taozhai#5 [] chatter.0e7315e35b
+  M: 我的本子記到第三百頁。第一頁是我自己欠別人的，我撕了。
+  Y: 我本簿仔記到第三百頁。第一頁係我自己欠人嘅，我撕咗。
+@n30_taozhai#6 [] chatter.6cdf0caa8f
+  M: 紅油很貴，所以我潑得很準。
+  Y: 紅油好貴，所以我淋得好準。
+@n30_taozhai#7 [] chatter.bb157de19e
+  M: 我最喜歡月底。月底是收成期。
+  Y: 我最鍾意月尾。月尾係收成期。
+@n30_taozhai#8 [] chatter.fa512f8a3b
+  M: 有人說「債多不愁」。我說：你不愁，我愁。
+  Y: 有人話「債多唔愁」。我話：你唔愁，我愁。
+@n30_taozhai#9 [夜] chatter.a9b581fbfb chatter.a9b581fbfb
+  M: 晚上敲門最有效，因為大家都在家。
+  Y: 夜晚敲門最有效，因為大家都喺屋企。
+@n30_tikbalang#10 [p:wood] chatter.fd4be3d4ee chatter.fd4be3d4ee
+  M: 去伐木場？……在哪裡？
+  Y: 去伐木場？……喺邊？
+@n30_tikbalang#11 [win] chatter.23ea9c72e4 chatter.e6db926edb
+  M: 贏了！我跑一圈慶祝！……有沒有人知道我跑去哪裡了？
+  Y: 贏咗！我跑一圈慶祝！……有冇人知我跑咗去邊？
+@n30_tikbalang#12 [lose] chatter.e3562459c5 chatter.e3562459c5
+  M: 輸了……我出去走走，想一想。晚點回來。可能明天。
+  Y: 輸咗……我出去行吓，諗吓。遲啲返。可能聽日。
+@n30_tikbalang#13 [new] chatter.a36ad20aca chatter.4215c07a22
+  M: {N}進村了？我去接他！……他比我先到。
+  Y: {N}入村？我去接佢！……佢比我早到。
+@n30_tikbalang#14 [boss] chatter.6094e15a51 chatter.e863e06638
+  M: 龐總叫我帶他去巡倉庫。我們巡了三個村子。
+  Y: 龐總叫我帶佢去巡倉庫。我哋巡咗三條村。
+@n30_tikbalang#15 [arc:tik:1] chatter.01522ac339 chatter.01522ac339
+  M: 我決定學看地圖。
+  Y: 我決定學睇地圖。
+@n30_tikbalang#16 [arc:tik:2] chatter.894f71104c chatter.e93527b907
+  M: 我買了一張地圖。拿反了兩天才發現。
+  Y: 我買咗一張地圖。我拎反咗兩日先發覺。
+@n30_tikbalang#17 [arc:tik:3] chatter.58cbd2e2f4 chatter.aaa6e162ad
+  M: 我現在會看地圖了。我找到自己在哪：在地圖外面。
+  Y: 我而家識睇地圖喇。我搵到自己喺邊：喺地圖外面。
+@n30_tikbalang#18 [hr] chatter.a456331a07 chatter.69d193e62e
+  M: 冼小姐說我遲到太多。我說我沒遲到，我只是先去了別的地方。
+  Y: 冼小姐話我遲到太多。我話我冇遲，我只係去咗第二度先嚟。
+@n30_tikbalang#19 [rival] chatter.e69ea4c9e8 chatter.e69ea4c9e8
+  M: Bryan 叫我帶他抄近路。他現在應該還在山裡。
+  Y: Bryan 叫我帶佢抄近路。佢而家應該仲喺山度。
+@n30_tikbalang#1 [] chatter.7a5c320cc9
+  M: 帶我出門一定迷路。不是我不認路，是路不認我。
+  Y: 帶我出門，一定蕩失路。唔係我唔識路，係條路唔識我。
+@n30_tikbalang#2 [] chatter.8e939d3ed9
+  M: 我馬頭長腿，人家以為我是賽馬。我跑得比烏龜還慢。
+  Y: 我馬頭長腳，人哋以為我係賽馬。我跑得慢過烏龜。
+@n30_tikbalang#3 [] chatter.a7e3bd72be
+  M: 你衣服反過來穿？……好吧，我不帶你繞圈了。
+  Y: 你件衫反轉著？……得，我唔帶你兜圈喇。
+@n30_tikbalang#4 [] chatter.e2b9518ec7
+  M: 有人說騎我會發財。沒人騎得上，因為我太高了。
+  Y: 有人話騎我會發達。冇人騎得上，因為我太高。
+@n30_tikbalang#5 [] chatter.f806c2fa2a
+  M: 我用導航，導航都說「重新計算路線」。
+  Y: 我用導航，導航都話「重新計算路線」。
+@n30_tikbalang#6 [] chatter.13a341ebcb
+  M: 我的鬃毛很漂亮，我每天梳兩次。
+  Y: 我啲鬃毛好靚，我每日梳兩次。
+@n30_tikbalang#7 [] chatter.0460055837
+  M: 我最喜歡問路。他們說「直走」，我就左轉。
+  Y: 我最鍾意問路。佢哋話「直行」，我就轉左。
+@n30_tikbalang#8 [] chatter.eca95c0ef3
+  M: 我跟人約在村口，結果在村尾等了三個鐘頭。
+  Y: 我同人約喺村口，結果我喺村尾等咗三個鐘。
+@n30_tikbalang#9 [夜] chatter.452cf8968b chatter.11c36dee86
+  M: 晚上我出去走走。如果天亮還沒回來，不用找我，我很快就回來。
+  Y: 夜晚我出去行吓。如果天光未返，唔使搵我，我好快返。
+@n30_vetala#10 [p:store] chatter.250cd29928 chatter.f9edae2fbc
+  M: 倉庫有很多橫樑，很好。我可以邊掛邊點貨。
+  Y: 倉庫有好多橫樑，好正。我可以邊吊邊點貨。
+@n30_vetala#11 [win] chatter.195071b50b chatter.195071b50b
+  M: 贏了！猜猜為什麼？……因為我們厲害。答對了。
+  Y: 贏咗！估吓點解？……因為我哋叻。答啱。
+@n30_vetala#12 [lose] chatter.2d160d5ba5 chatter.2d1e41808b
+  M: 輸了。猜猜為什麼？……不用回答，我知道。
+  Y: 輸咗。估吓點解？……唔好答，我知。
+@n30_vetala#13 [new] chatter.550bb43cff chatter.8728766059
+  M: {N}進村了？我要出一道謎語迎接他。
+  Y: {N}入村？我要出條謎題迎接佢。
+@n30_vetala#14 [boss] chatter.2528dddeab chatter.4de57c939f
+  M: 龐總答不出我的謎語，所以今天走不了。他很開心，第一次不用上班。
+  Y: 龐總答唔到我條謎題，所以佢今日唔走得。佢好開心，第一次唔使返工。
+@n30_vetala#15 [arc:vetala:1] chatter.ec8f694dea chatter.892c7090b4
+  M: 我想出一道沒人答得出的謎語。
+  Y: 我想出一條冇人答到嘅謎題。
+@n30_vetala#16 [arc:vetala:2] chatter.0a31ad222f chatter.ad49282c89
+  M: 我想了三天。謎語是：「我在想什麼？」
+  Y: 我諗咗三日。條謎題係：「我諗緊咩？」
+@n30_vetala#17 [arc:vetala:3] chatter.55dc0154a2 chatter.55dc0154a2
+  M: 孟婆答對了：「你忘了。」她是對的。
+  Y: 孟婆答啱咗：「你唔記得。」佢係對嘅。
+@n30_vetala#18 [hr] chatter.65d4ba05f2 chatter.f896002d6a
+  M: 冼小姐面試要我回答問題。我反問了她三題。她錄取了我，因為她還沒答出來。
+  Y: 冼小姐面試要我答問題。我反問咗佢三條。佢錄用咗我，因為佢未答到。
+@n30_vetala#19 [rival] chatter.f1837ed712 chatter.6222fe160e
+  M: Bryan 答我的謎語，抄了冒失鬼的答案。冒失鬼答錯，他也錯。
+  Y: Bryan 答我條謎題，抄咗冒失鬼個答案。冒失鬼答錯，佢都錯。
+@n30_vetala#1 [] chatter.c384eedbb5
+  M: 答案是：水。猜不到？那你先別走。
+  Y: 答案係：水。你估唔到？咁你唔走得住。
+@n30_vetala#2 [] chatter.4d991054d7
+  M: 我倒掛著，所以看世界是反的。我覺得是你們反了。
+  Y: 我倒吊住，所以我睇世界係反嘅。我覺得係你哋反。
+@n30_vetala#3 [] chatter.6a05be434a
+  M: 我出謎語不是為了難你，是我太無聊。
+  Y: 我出謎題唔係為咗難你，係我太悶。
+@n30_vetala#4 [] chatter.9fe56c65cc
+  M: 有人答對我的謎語，我很開心，但又要想下一題。好累。
+  Y: 有人答啱我嘅謎題，我好開心，但係我又要搵第二條。好攰。
+@n30_vetala#5 [] chatter.59df7cdfbc
+  M: 我倒掛了一千年，血都在頭上。所以我很聰明。
+  Y: 我倒吊咗一千年，血都喺個頭度。所以我好聰明。
+@n30_vetala#6 [] chatter.ab7b834ec2
+  M: 猜猜：什麼有頭沒身，有身沒頭？答：無頭鬼和他的頭。
+  Y: 估吓：乜嘢有頭冇身，有身冇頭？答：無頭鬼同佢個頭。
+@n30_vetala#7 [] chatter.2d61e33637
+  M: 我最喜歡的樹：大榕樹。樹枝夠多可以掛。
+  Y: 我最鍾意嘅樹：大榕樹。夠枝吊。
+@n30_vetala#8 [] chatter.5f372bbb5a
+  M: 有人背著我走了一整晚，我講了一整晚故事。他最後說：「求你別再講了。」
+  Y: 有人背我行咗成晚，我講咗成晚故事。佢最後話：「求你唔好再講。」
+@n30_vetala#9 [夜] chatter.cded646f86 chatter.8ff2abad61
+  M: 晚上猜謎時間。猜猜：什麼東西晚上才出現？……我。
+  Y: 夜晚謎題時間。估吓：乜嘢嘢夜晚先出現？……我。
+@n30_wutou#10 [p:wood] chatter.578d5507e7 chatter.e45000c336
+  M: 砍柴要兩隻手，所以我把頭放在樹樁上看著。
+  Y: 斬柴要兩隻手，所以我將個頭放喺樹頭度睇住。
+@n30_wutou#11 [win] chatter.be49e70d00 chatter.c31f0933eb
+  M: 贏了！我把頭拋上天慶祝！……誰幫我接住？
+  Y: 贏咗！我將個頭拋上天慶祝！……邊個幫我接？
+@n30_wutou#12 [lose] chatter.6be641dac1 chatter.04152cd237
+  M: 輸了……我的頭低頭看地，身體還站得很直。
+  Y: 輸咗……我個頭望住地下，我個身仲企得好直。
+@n30_wutou#13 [new] chatter.654689178a chatter.3e9d01928e
+  M: {N}進村了？我跟他點頭。……用手點。
+  Y: {N}入村？我同佢點頭。……用手點。
+@n30_wutou#14 [boss] chatter.35af1faa99 chatter.3d9c734a5a
+  M: 龐總叫我「抬起頭做人」。我舉起了手。
+  Y: 龐總叫我「抬起頭做人」。我舉高咗隻手。
+@n30_wutou#15 [arc:wutou:1] chatter.fcb817f692 chatter.fcb817f692
+  M: 我的頭不見了！
+  Y: 我個頭唔見咗！
+@n30_wutou#16 [arc:wutou:2] chatter.f2c61caa6f chatter.a414197924
+  M: 原來我的頭在河童的盤子上，他以為是小黃瓜。
+  Y: 原來我個頭喺河童個盤度，佢以為係青瓜。
+@n30_wutou#17 [arc:wutou:3] chatter.7d5fc8d854 chatter.8d185a9d15
+  M: 我現在頭上貼了張紙：「不是小黃瓜」。
+  Y: 我而家個頭貼咗張紙：「非青瓜」。
+@n30_wutou#18 [hr] chatter.8d402fa704 chatter.8d402fa704
+  M: 冼小姐要我拍證件照。我拍了兩張，一張頭，一張身體。
+  Y: 冼小姐要我影證件相。我影咗兩張，一張頭，一張身。
+@n30_wutou#19 [rival] chatter.ad0822ef4b chatter.2c5d9f29a5
+  M: Bryan 想借我的頭打籃球。我沒給。他已經借了別人的功勞。
+  Y: Bryan 借我個頭打籃球。我冇畀。佢已經借咗人哋功勞。
+@n30_wutou#1 [] chatter.7f5cdd0838
+  M: 我看路靠手上的頭，所以常常撞牆。
+  Y: 我睇路靠手上個頭，所以成日撞牆。
+@n30_wutou#2 [] chatter.ce4ba14461
+  M: 我抱著頭走路，人家以為我捧著西瓜。
+  Y: 我抱住個頭行路，人哋以為我捧緊個西瓜。
+@n30_wutou#3 [] chatter.1d8f4586d9
+  M: 我最怕有人跟我握手。我會忘記手上有東西。
+  Y: 我最驚有人同我握手。我會唔記得我手上有嘢。
+@n30_wutou#4 [] chatter.158b8df741
+  M: 我有很多圍巾，一條都用不上。
+  Y: 我啲頸巾好多，冇一條用得著。
+@n30_wutou#5 [] chatter.f24d9f95e1
+  M: 戴帽子很麻煩，要先把頭放下。
+  Y: 戴帽好麻煩，要先放低個頭。
+@n30_wutou#6 [] chatter.47c5635311
+  M: 我的頭自己看方向，身體自己走。通常意見不一樣。
+  Y: 我個頭會自己睇方向，我個身會自己行。通常意見唔同。
+@n30_wutou#7 [] chatter.4305c10f93
+  M: 我擦皮鞋很厲害，因為頭可以放在地上近距離看。
+  Y: 我擦皮鞋好叻，因為個頭可以放喺地下近距離睇。
+@n30_wutou#8 [] chatter.bd626372d7
+  M: 人家說我「沒頭沒腦」。不對，我有，只是放錯位置。
+  Y: 人哋話我「冇頭冇腦」。唔啱，我有，淨係擺錯位。
+@n30_wutou#9 [夜] chatter.3b323c1be0 chatter.2ad779da17
+  M: 晚上我把頭放在床頭，它會幫我看門口。
+  Y: 夜晚我將個頭放喺床頭，佢會幫我睇門口。
+@n30_xiangcai#10 [p:store] chatter.f3c5e1898c chatter.06bd771fb6
+  M: 倉庫？我可以進到最窄的縫裡點貨。
+  Y: 倉庫？我可以入去最窄嗰條罅點貨。
+@n30_xiangcai#11 [win] chatter.71ff7ff701 chatter.3063482448
+  M: 贏了！我飛上天慶祝——不是，是風吹的。
+  Y: 贏咗！我飛上天慶祝——唔係，係風吹。
+@n30_xiangcai#12 [lose] chatter.1f98422fbe chatter.1f98422fbe
+  M: 輸了……我更扁了。心情上的扁。
+  Y: 輸咗……我更加扁咗。心情嘅扁。
+@n30_xiangcai#13 [new] chatter.05f1b11882 chatter.54368adf1e
+  M: {N}進村了？我從門縫進他家打招呼。他嚇到了。
+  Y: {N}入村？我由門縫入佢屋打招呼。佢嚇親。
+@n30_xiangcai#14 [boss] chatter.6a606a56f0 chatter.1870600c10
+  M: 龐總說要「壓縮成本」。我說：我已經壓縮了。
+  Y: 龐總話要「壓縮成本」。我話：我已經壓縮咗。
+@n30_xiangcai#15 [arc:xiangcai:1] chatter.7cbc70b719 chatter.7cbc70b719
+  M: 我想變回厚一點。
+  Y: 我想變返厚啲。
+@n30_xiangcai#16 [arc:xiangcai:2] chatter.be5ac21a7d chatter.be5ac21a7d
+  M: 我吃了十個包子。我現在是一張很飽的紙。
+  Y: 我食咗十個包。我而家係一張好飽嘅紙。
+@n30_xiangcai#17 [arc:xiangcai:3] chatter.a9345ba6c9 chatter.67b8b15006
+  M: 撐死鬼教我多吃點。我變得像一本書那麼厚。大家都很感動。
+  Y: 撐死鬼教我食多啲。我變咗一本書咁厚。大家都好感動。
+@n30_xiangcai#18 [hr] chatter.4eb9f29494 chatter.38308ce051
+  M: 冼小姐要我坐好椅子。我坐了，沒人看得到我。她以為我缺席。
+  Y: 冼小姐要我坐好張櫈。我坐咗，冇人睇到我。佢以為我缺席。
+@n30_xiangcai#19 [rival] chatter.83499aae5c chatter.20224cea2b
+  M: Bryan 坐在我身上。他坐了一個鐘頭才發現。我已經習慣了。
+  Y: Bryan 坐咗喺我度。佢坐咗成個鐘先知。我已經習慣咗。
+@n30_xiangcai#1 [] chatter.125fbc6a88
+  M: 我可以從門縫底下進屋。所以我從來不帶鑰匙。
+  Y: 我可以喺門縫下面入屋。所以我從來唔帶鎖匙。
+@n30_xiangcai#2 [] chatter.3c3009621c
+  M: 我以前在動物園工作。大象很友善，只是重了一點。
+  Y: 我以前喺動物園做嘢。大象好友善，淨係重咗少少。
+@n30_xiangcai#3 [] chatter.89a2a97cb5
+  M: 大風一吹，我會飛。今天早上飛到隔壁村。
+  Y: 大風一吹，我會飛。今朝飛咗去隔籬村。
+@n30_xiangcai#4 [] chatter.92e6921820
+  M: 我當書籤很好用。
+  Y: 我做書籤好好用。
+@n30_xiangcai#5 [] chatter.919b9417c8
+  M: 我睡覺不用床，夾在兩本書中間就好。
+  Y: 我瞓覺唔使床，夾喺兩本書中間就得。
+@n30_xiangcai#6 [] chatter.9245ab1856
+  M: 我跟小紙是同類。她是紙做的，我是變成紙。
+  Y: 我同小紙係同類。佢係紙做，我係變咗紙。
+@n30_xiangcai#7 [] chatter.24a2f57cf2
+  M: 有人把我當地毯。我不介意，但不要踩我的臉。
+  Y: 有人將我當地氈。我唔介意，但係唔好踩我塊面。
+@n30_xiangcai#8 [] chatter.67361bcb7d
+  M: 我的優點：不佔空間。缺點：常常被人坐著。
+  Y: 我嘅優點：唔佔位。缺點：成日畀人坐住。
+@n30_xiangcai#9 [夜] chatter.eef2476ef5 chatter.1d493a2d34
+  M: 晚上有風，我要夾在窗框上睡。
+  Y: 夜晚有風，我要夾住窗框瞓。
+@n30_xiaosi#0 [] chatter.2b1faf3c57
+  M: 哈哈哈……不要再說了！
+  Y: 哈哈哈……唔好再講喇！
+@n30_xiaosi#10 [p:plank] chatter.e97837735e chatter.e97837735e
+  M: 做棺材板……哈哈哈！對不起，「棺材」兩個字好好笑。
+  Y: 做棺材板……哈哈哈！對唔住，「棺材」兩個字好好笑。
+@n30_xiaosi#11 [win] chatter.4f9150d683 chatter.4f9150d683
+  M: 贏了！哈哈哈哈！我笑到停不下來！
+  Y: 贏咗！哈哈哈哈！我笑到停唔到！
+@n30_xiaosi#12 [lose] chatter.70b8636679 chatter.0bc7811c1e
+  M: 輸了……哈……不是笑，我抽筋。
+  Y: 輸咗……哈……唔係笑，我抽筋。
+@n30_xiaosi#13 [new] chatter.19da0de484 chatter.54842b5dc9
+  M: {N}進村了？哈哈！他的樣子……不是笑他，我笑我自己。
+  Y: {N}入村？哈哈！佢個樣……唔係笑佢，我笑我自己。
+@n30_xiaosi#14 [boss] chatter.d32ea0ef67 chatter.2274928a22
+  M: 龐總開會說「我們要認真」。我笑了半小時。
+  Y: 龐總開會講「我哋要認真」。我笑咗半個鐘。
+@n30_xiaosi#15 [arc:xiaosi:1] chatter.d5adb3857a chatter.b067e3430a
+  M: 我想找回把我笑死的那個笑話。
+  Y: 我想搵返我笑死嗰個笑話。
+@n30_xiaosi#16 [arc:xiaosi:2] chatter.aa669ab465 chatter.094d692214
+  M: 我問了全村，沒人知道。孟婆說她知道，但忘了。
+  Y: 我問咗全村，冇人知。孟婆話佢知，但係唔記得。
+@n30_xiaosi#17 [arc:xiaosi:3] chatter.38d15da155 chatter.38d15da155
+  M: 最後我發現那個笑話是：「放心，不會死人的。」……哈哈哈哈！
+  Y: 最後我發覺個笑話係：「放心，唔會死人嘅。」……哈哈哈哈！
+@n30_xiaosi#18 [hr] chatter.6ba23041da chatter.4cbe107158
+  M: 冼小姐說開會不准笑。我忍了十秒，然後笑倒在地上。她記下：「已盡力」。
+  Y: 冼小姐話開會唔准笑。我忍咗十秒，之後笑到跌落地。佢記低咗：「已盡力」。
+@n30_xiaosi#19 [rival] chatter.48d11f7c9e chatter.e0f09132d8
+  M: Bryan 講了個笑話，沒人笑。我笑了，因為他的笑話太不好笑了。
+  Y: Bryan 講咗個笑話，冇人笑。我笑咗，因為佢個笑話太難笑。
+@n30_xiaosi#1 [] chatter.0e61d150ef
+  M: 我是笑死的。到現在我都不知道那個笑話是什麼。
+  Y: 我係笑死嘅。到而家我都唔知個笑話係咩。
+@n30_xiaosi#2 [] chatter.ca6e20e2de
+  M: 我一笑，全村都跟著笑。一下子所有人都不知道在笑什麼。
+  Y: 我一笑，成條村都跟住笑。一陣間全部人都唔知笑咩。
+@n30_xiaosi#3 [] chatter.e9aed8839b
+  M: 我最怕別人講笑話。……哈哈哈哈哈！講了！
+  Y: 我最驚人哋講笑話。……哈哈哈哈哈！講咗！
+@n30_xiaosi#4 [] chatter.5bc1be7225
+  M: 葬禮我不能去。上次我去了，大家以為我在慶祝。
+  Y: 葬禮我唔可以去。上次我去咗，大家以為我係慶祝。
+@n30_xiaosi#5 [] chatter.dd8c670282
+  M: 我笑到肚子痛，但我沒肚子。我也不知道哪裡痛。
+  Y: 我笑到肚痛，但係我冇肚。我都唔知邊度痛。
+@n30_xiaosi#6 [] chatter.10d2e49e18
+  M: 我聽到「哈」字就會笑。哈密瓜、哈欠、哈利波特。
+  Y: 我聽到「哈」字就會笑。哈密瓜、哈欠、哈利波特。
+@n30_xiaosi#7 [] chatter.41978a5134
+  M: 人家說「笑一笑，十年少」。我是笑一笑，沒了。
+  Y: 人哋話「笑一笑，少一少」。我係笑一笑，冇咗。
+@n30_xiaosi#8 [] chatter.85197a5a1e
+  M: 我有個缺點：越嚴肅的場合，我越想笑。
+  Y: 我有個缺點：嚴肅嘅場合，我會更加想笑。
+@n30_xiaosi#9 [夜] chatter.c4456c1ffc chatter.c4456c1ffc
+  M: 晚上好安靜……哈、哈、哈……對不起，我想起早上的事。
+  Y: 夜晚好靜……哈、哈、哈……對唔住，我諗起朝早嘅嘢。
+@n30_xiasi#10 [p:store] chatter.cf9374afb2 chatter.cf9374afb2
+  M: 倉庫有老鼠。……哇！
+  Y: 倉庫有老鼠。……哇！
+@n30_xiasi#11 [win] chatter.820eb62c5d chatter.8e3a7ec883
+  M: 贏了？哇！好嚇人！……我是說好開心。
+  Y: 贏咗？哇！好嚇人！……我意思係好開心。
+@n30_xiasi#12 [lose] chatter.09c0f0cf6a chatter.4fc496d00d
+  M: 輸、輸了……我早就被嚇到了。
+  Y: 輸、輸咗……我早就嚇親咗。
+@n30_xiasi#13 [new] chatter.a35af1fc6e chatter.5dddf1a4b2
+  M: {N}進村了？哇！……他很友善。對不起，我反應過度。
+  Y: {N}入村？哇！……佢好友善。對唔住，我反應過度。
+@n30_xiasi#14 [boss] chatter.bf9f773fd6 chatter.5cc26a3db1
+  M: 龐總突然出現。我跳上天花板，跟天花姐打了個招呼。
+  Y: 龐總突然出現。我彈咗上天花，同天花姐打咗個招呼。
+@n30_xiasi#15 [arc:xiasi:1] chatter.9a9ae06079 chatter.c80d5368ba
+  M: 我決定辦驚喜派對，給膽小鬼。
+  Y: 我決定做驚喜派對，畀膽小鬼。
+@n30_xiasi#16 [arc:xiasi:2] chatter.5265cff609 chatter.5265cff609
+  M: 燈一開，大家喊「Surprise！」。我自己嚇暈了。
+  Y: 燈一開，大家嗌「Surprise！」。我自己嚇暈咗。
+@n30_xiasi#17 [arc:xiasi:3] chatter.3607f1a388 chatter.04f60f374e
+  M: 膽小鬼說這是他收過最好的禮物：看到有鬼比他更怕。
+  Y: 膽小鬼話係佢收過最好嘅禮物：見到有鬼比佢更驚。
+@n30_xiasi#18 [hr] chatter.a0cee73095 chatter.1d236f9c18
+  M: 冼小姐在我背後說「早安」。我請了三天病假。
+  Y: 冼小姐喺我背後講「早晨」。我請咗三日病假。
+@n30_xiasi#19 [rival] chatter.37415b983f chatter.37415b983f
+  M: Bryan 故意在我背後拍球。我嚇得撞倒了他。他說我襲擊他。
+  Y: Bryan 故意喺我背後拍波。我嚇到撞跌咗佢。佢話我襲擊佢。
+@n30_xiasi#1 [] chatter.047d38e566
+  M: 我自己都常常被自己嚇到。今早照鏡子，嚇了三次。
+  Y: 我自己都成日畀自己嚇親。今朝照鏡，嚇咗三次。
+@n30_xiasi#2 [] chatter.f8f0d55a34
+  M: 我頭髮全豎起來，不是髮型，是後遺症。
+  Y: 我頭髮全部豎起，唔係髮型，係後遺症。
+@n30_xiasi#3 [] chatter.0cdd6cc17c
+  M: 我是嚇死的。嚇死我的是……一隻蟑螂。
+  Y: 我係嚇死嘅。嚇死我嗰個係……一隻蟑螂。
+@n30_xiasi#4 [] chatter.7f45f88de9
+  M: 有人走過來，我嚇到。沒人走過來，我又嚇到：怎麼這麼安靜？
+  Y: 有人行過嚟，我嚇親。冇人行過嚟，我又嚇親：點解咁靜？
+@n30_xiasi#5 [] chatter.6dc0be176f
+  M: 我跟膽小鬼是好朋友，我們輪流嚇到對方。
+  Y: 我同膽小鬼係好朋友，我哋輪流嚇親對方。
+@n30_xiasi#6 [] chatter.8f8cad90bc
+  M: 我嚇得跳起的高度，可以參加奧運。
+  Y: 我彈起嘅高度，可以入奧運。
+@n30_xiasi#7 [] chatter.d0bcb23626
+  M: 我最怕三樣東西：蟑螂、驚喜派對、還有我自己的影子。
+  Y: 我最驚三樣嘢：蟑螂、驚喜派對、同埋我自己個影。
+@n30_xiasi#8 [] chatter.d70a75d04c
+  M: 人家說「嚇死人喔」。我會回答：「會。」
+  Y: 人哋話「嚇死人咩」。我會答：「會。」
+@n30_xiasi#9 [夜] chatter.94cbfa730c chatter.e4eb44e5ec
+  M: 晚、晚上了。我不出去。外面好黑，裡面……也好黑。哇！
+  Y: 夜……夜晚喇。我唔出去。外面好黑，入面……都好黑。哇！
+@n30_yangui#0 [] chatter.c988558564
+  M: 咳咳……沒事，抽一口就好。
+  Y: 咳咳……冇事，食多口就好。
+@n30_yangui#10 [p:store] chatter.f88afc9974 chatter.1224cce137
+  M: 倉庫很多易燃物，所以我在很遠的地方抽。遠到我的手伸進來。
+  Y: 倉庫好多易燃物，所以我食煙係喺好遠嗰度食。遠到我隻手伸入嚟。
+@n30_yangui#11 [win] chatter.bd3f487370 chatter.10ffd7be45
+  M: 贏了！我抽……我是說，深呼吸，慶祝。
+  Y: 贏咗！我食……我意思係，深呼吸，慶祝。
+@n30_yangui#12 [lose] chatter.ff4ff08222 chatter.ff4ff08222
+  M: 輸了，咳咳，沒事，咳，我撐得住。
+  Y: 輸咗，咳咳，冇事，咳，我頂得順。
+@n30_yangui#13 [new] chatter.63ad772a80 chatter.305493e771
+  M: {N}進村了？他抽不抽菸？……不抽好，不要學我。
+  Y: {N}入村？佢食唔食煙？……唔食好，唔好學我。
+@n30_yangui#14 [hr] chatter.370fe1c9b1 chatter.bbbde3900e
+  M: 冼小姐在我門口貼了「無菸職場」。我躲在紙後面抽。
+  Y: 冼小姐喺我門口貼咗張「無煙職場」。我喺張紙後面食。
+@n30_yangui#15 [arc:yangui:1] chatter.598dec9762 chatter.4dd1c5c05c
+  M: 我決定改嚼口香糖。
+  Y: 我決定改食香口膠。
+@n30_yangui#16 [arc:yangui:2] chatter.e63a3084d0 chatter.e63a3084d0
+  M: 口香糖嚼完，我習慣性地去點火。
+  Y: 香口膠食完，我習慣咗去點火。
+@n30_yangui#17 [arc:yangui:3] chatter.2507f42e34 chatter.03478e195a
+  M: 原來口香糖點不著。我學到了。
+  Y: 原來香口膠點唔著。我學到嘢。
+@n30_yangui#18 [boss] chatter.4df1fc71ca chatter.02e9de7ba2
+  M: 龐總說我效率低，因為常出去抽菸。我說我抽菸時在想公事。
+  Y: 龐總話我效率低，因為成日出去食煙。我話我食煙嗰陣諗緊公事。
+@n30_yangui#19 [rival] chatter.9109d2f3e4 chatter.e0fe1d6a5c
+  M: Bryan 借火。我沒給，我說：你要的是別人的功勞，不是火。
+  Y: Bryan 借火。我冇畀，我話：你要嘅係人哋功勞，唔係火。
+@n30_yangui#1 [] chatter.32f7c49c7c
+  M: 醫生說我要戒菸。我說醫生，你晚了一點。
+  Y: 醫生話我要戒煙。我話醫生，你遲咗啲。
+@n30_yangui#2 [] chatter.7503647b2a
+  M: 我不是菸鬼，我是「香」鬼。人家拜我都是用香的。
+  Y: 我唔係煙鬼，我係「香」鬼。人哋拜我都係用香。
+@n30_yangui#3 [] chatter.bf2f62caff
+  M: 倉庫不准抽菸。我知道，所以我在門口抽。煙自己飄進去的。
+  Y: 倉庫唔准食煙。我知，所以我喺門口食。煙自己飄入去。
+@n30_yangui#4 [] chatter.74fa946f6e
+  M: 我咳一聲，全村以為在打雷。
+  Y: 我咳一聲，成條村以為行雷。
+@n30_yangui#5 [] chatter.32e8bbbdc8
+  M: 我戒過很多次菸。最長一次戒了三分鐘。
+  Y: 我戒過煙好多次。最長一次戒咗三分鐘。
+@n30_yangui#6 [] chatter.1888c95a92
+  M: 我的肺比黑無常的衣服還黑。
+  Y: 我個肺黑過黑無常件衫。
+@n30_yangui#7 [] chatter.02b80d5ff7
+  M: 燒香給我的人越來越少，現在都用電子香。電子香沒味道的。
+  Y: 燒香畀我嘅人越嚟越少，而家都用電子香。電子香冇味㗎。
+@n30_yangui#8 [] chatter.efeb3a3541
+  M: 我想當健康大使。沒人肯請我。
+  Y: 我想做健康大使。冇人肯請。
+@n30_yangui#9 [夜] chatter.39c87d0211 chatter.3c18bf2dff
+  M: 晚上一個人站在門口咳嗽，很有型。我覺得。
+  Y: 夜晚一個人企喺門口咳，好有型。我覺得。
+@n30_yecha#0 [] chatter.599cc77ed9
+  M: 誰敢過我這把叉？
+  Y: 邊個夠膽過我條叉？
+@n30_yecha#10 [p:camp] chatter.9f28db9f57 chatter.cfa463fe70
+  M: 練陰兵我最厲害，我一舉叉，他們就立正。
+  Y: 練陰兵我最叻，我一舉叉，佢哋就企直。
+@n30_yecha#11 [win] chatter.d2235a858e chatter.db8505fb76
+  M: 贏了！我的叉今晚加餐：多擦一次。
+  Y: 贏咗！我條叉今晚加餐：擦多一次。
+@n30_yecha#12 [lose] chatter.8a5c147d23 chatter.487a664a7a
+  M: 輸了……我的叉很失望。我要跟它談談。
+  Y: 輸咗……我條叉好失望。我要同佢傾吓。
+@n30_yecha#13 [new] chatter.c99d0c6f91 chatter.2a93eadb64
+  M: {N}進村了？我去歡迎他！……他跑了。我說了什麼嗎？
+  Y: {N}入村？我去歡迎佢！……佢走咗。我講咗咩？
+@n30_yecha#14 [boss] chatter.a4e1503956 chatter.a4e1503956
+  M: 龐總看到我的叉，馬上說「我們不用開會了」。很好用。
+  Y: 龐總見到我把叉，即刻話「我哋唔使開會喇」。好用。
+@n30_yecha#15 [arc:yecha:1] chatter.7498baf819 chatter.ea72aa6583
+  M: 我想學做豆花。
+  Y: 我想學整豆腐花。
+@n30_yecha#16 [arc:yecha:2] chatter.b3d124a1c3 chatter.75a69e3d3c
+  M: 我用叉子撈豆漿，撈了三個鐘頭。
+  Y: 我用把叉撈豆漿，撈咗三個鐘。
+@n30_yecha#17 [arc:yecha:3] chatter.069041d5e8 chatter.002ac20218
+  M: 孟婆給了我一支湯匙。我第一次覺得被理解。
+  Y: 孟婆畀咗我一個匙羹。我第一次覺得自己被理解。
+@n30_yecha#18 [hr] chatter.4dcc077bd2 chatter.58f7c06077
+  M: 冼小姐說叉子是危險物品，要登記。我登記它為配偶。
+  Y: 冼小姐話把叉係危險品，要登記。我登記咗佢做配偶。
+@n30_yecha#19 [rival] chatter.e1f14c4df1 chatter.ea5437ba6e
+  M: Bryan 想摸我的叉。我看了他一眼。他改摸自己的球。
+  Y: Bryan 想摸我條叉。我望咗佢一眼。佢改摸自己個波。
+@n30_yecha#1 [] chatter.1eabb97839
+  M: 我的鋼叉每晚擦三次。擦完再擦，因為我怕它不開心。
+  Y: 我把鋼叉每晚擦三次。擦完再擦，因為我驚佢唔開心。
+@n30_yecha#2 [] chatter.85d457300b
+  M: 我青面獠牙，但很有禮貌。
+  Y: 我青面獠牙，但係我好有禮貌。
+@n30_yecha#3 [] chatter.7e5151564d
+  M: 別人看到我就跑。我只是想問路而已。
+  Y: 人哋見到我就走。我淨係想問路咋。
+@n30_yecha#4 [] chatter.be0c19e758
+  M: 我最喜歡的食物：豆腐。想不到吧？
+  Y: 我最鍾意嘅食物：豆腐。估唔到啩？
+@n30_yecha#5 [] chatter.1f82f89b82
+  M: 我的叉是古董，有人出價五十萬。我不賣，它是我老婆。
+  Y: 我把叉係古董，有人出價五十萬。我唔賣，佢係我老婆。
+@n30_yecha#6 [] chatter.2896769a09
+  M: 我的牙這麼長，刷牙要用兩支牙刷。
+  Y: 我隻牙咁長，刷牙要用兩支牙刷。
+@n30_yecha#7 [] chatter.cd96f8e929
+  M: 我晨運舉重，舉的是我的叉。
+  Y: 我晨運舉鐵，舉嘅係我把叉。
+@n30_yecha#8 [] chatter.1726707158
+  M: 當夜叉很辛苦，白天沒人請。
+  Y: 做夜叉好辛苦，日頭冇人請。
+@n30_yecha#9 [夜] chatter.c2fa3e5b10 chatter.44596cbc37
+  M: 晚上是我的主場。夜叉夜叉，名字都說了。
+  Y: 夜晚係我主場。夜叉夜叉，個名都話咗。
+@n30_yesi#10 [p:bun] chatter.3a7f7eab4d chatter.e63ba2f50b
+  M: 包子鋪？我會把包子切小塊。客人以為是點心。
+  Y: 包子鋪？我會將啲包切細粒。客人以為係點心。
+@n30_yesi#11 [win] chatter.2cdc9b3a6a chatter.2cdc9b3a6a
+  M: 贏了！我吃……我喝杯水慶祝。
+  Y: 贏咗！我食……我飲杯水慶祝。
+@n30_yesi#12 [lose] chatter.8f35ff7bd2 chatter.2a3417faf8
+  M: 輸了……我喉嚨好像又卡住了。不是食物，是情緒。
+  Y: 輸咗……我喉嚨好似又塞咗。唔係食物，係情緒。
+@n30_yesi#13 [new] chatter.eacee6dd4f chatter.4a09d0cf86
+  M: {N}進村了？他有沒有帶伴手禮？如果是湯圓，不要給我。
+  Y: {N}入村？佢有冇帶手信？如果係湯圓，唔好畀我。
+@n30_yesi#14 [boss] chatter.7f53f84eda chatter.b714cc2337
+  M: 龐總說這份工作要「吞得下」。我馬上搖頭。
+  Y: 龐總話份工作要「食得落」。我即刻搖頭。
+@n30_yesi#15 [arc:yesi:1] chatter.96486fc665 chatter.ea276a7348
+  M: 冬至快到了。
+  Y: 冬至就快到喇。
+@n30_yesi#16 [arc:yesi:2] chatter.8dca8f8ef7 chatter.d628f72ee4
+  M: 大家問我冬至怎麼過。我說：在家，沒湯圓，三把刀，一杯水。
+  Y: 大家問我冬至點過。我話：喺屋企，冇湯圓，三把刀，一杯水。
+@n30_yesi#17 [arc:yesi:3] chatter.c2e829e658 chatter.31949220c8
+  M: 冬至過了。我熬過去了！慶祝：吃了一顆小湯圓。……嗯……（指著喉嚨）
+  Y: 冬至過咗。我捱過去喇！慶祝：食咗粒細湯圓。……唔……（指住喉嚨）
+@n30_yesi#18 [hr] chatter.bea67e1fd6 chatter.bea67e1fd6
+  M: 冼小姐問我有沒有食物過敏。我寫：所有圓形的東西。
+  Y: 冼小姐問我有冇食物敏感。我寫：所有圓形嘅嘢。
+@n30_yesi#19 [rival] chatter.053e8a6ff4 chatter.a378e1ec78
+  M: Bryan 塞了一顆魚丸到我嘴裡。我沒事，他自己笑到噎住了。
+  Y: Bryan 塞咗粒魚蛋入我口。我冇事，佢自己笑到噎親。
+@n30_yesi#1 [] chatter.44c4510697
+  M: （吞了口口水）好，可以講話了。我是噎死鬼，冬至最危險。
+  Y: （吞咗一啖口水）好，可以講嘢喇。我係噎死鬼，冬至最危險。
+@n30_yesi#2 [] chatter.d568f4c8a7
+  M: 我吃湯圓一定切成四份。切開還要小口小口吃。
+  Y: 我食湯圓一定切開四份。切開都要細細啖。
+@n30_yesi#3 [] chatter.547934347e
+  M: 我跟人吃飯，大家都盯著我吃。他們怕。我也怕。
+  Y: 我同人食飯，個個望住我食。佢哋驚。我都驚。
+@n30_yesi#4 [] chatter.2e5c16a8d5
+  M: 我最喜歡的食物：粥。第二喜歡：湯。第三：水。
+  Y: 我最鍾意嘅嘢食：粥。第二鍾意：湯。第三：水。
+@n30_yesi#5 [] chatter.dfd3e30a83
+  M: 有人請我吃年糕。我馬上報警。
+  Y: 有人請我食年糕。我即刻報警。
+@n30_yesi#6 [] chatter.beaa1dbbcd
+  M: 我講話很慢，因為每句都要先吞口水。
+  Y: 我講嘢好慢，因為每句都要吞一啖口水先。
+@n30_yesi#7 [] chatter.f900d74d5a
+  M: 我會急救。不是我學的，是我當過太多次病人。
+  Y: 我識急救。唔係我學，係我做過太多次病人。
+@n30_yesi#8 [] chatter.55c3ce25af
+  M: 人家說「能吃是福」。我說「吞得下才是福」。
+  Y: 人哋話「食得是福」。我話「吞得先係福」。
+@n30_yesi#9 [夜] chatter.cfad7e0cbd chatter.d63d8e63ef
+  M: 晚上吃宵夜？……我喝杯水就好。
+  Y: 夜晚宵夜？……我飲杯水就算。
+@n30_yezi#0 [] chatter.78a9335120
+  M: 小心頭上啦！
+  Y: 小心頭頂呀！
+@n30_yezi#10 [p:wood] chatter.0bc92687b5 chatter.0bc92687b5
+  M: 伐木場？有沒有椰子樹？沒有？好，我去。
+  Y: 伐木場？有冇椰樹？冇？好，我去。
+@n30_yezi#11 [win] chatter.6c292522fa chatter.2407efe07e
+  M: 贏了！我把安全帽拋上天慶祝！……我馬上撿回來戴。
+  Y: 贏咗！我拋頂頭盔上天慶祝！……我即刻撿返戴。
+@n30_yezi#12 [lose] chatter.c6c5eafd0f chatter.c05d2178c0
+  M: 輸了……我頭上的包又痛了。
+  Y: 輸咗……我個包又痛。
+@n30_yezi#13 [new] chatter.8e398c1342 chatter.1e6f5b4fdd
+  M: {N}進村了？他住的那間屋旁邊有沒有椰子樹？要搬。
+  Y: {N}入村？佢住嗰間屋旁邊有冇椰樹？要搬。
+@n30_yezi#14 [boss] chatter.db0298728e chatter.6280c4123b
+  M: 龐總說「天塌下來當被子蓋」。我說：不要開玩笑，會掉的。
+  Y: 龐總話「天跌落嚟當被冚」。我話：唔好講笑，會跌嘅。
+@n30_yezi#15 [arc:yezi:1] chatter.5ee3be0037 chatter.5ee3be0037
+  M: 有人送了一顆椰子給我。
+  Y: 有人送咗個椰子畀我。
+@n30_yezi#16 [arc:yezi:2] chatter.1dcf9a1862 chatter.49887c08c4
+  M: 我把椰子放在地上，盯了它三天。它沒動。
+  Y: 我將個椰子放咗喺地下，望咗佢三日。佢冇郁。
+@n30_yezi#17 [arc:yezi:3] chatter.db7a5eb05c chatter.381cb155fd
+  M: 第四天我喝了它。好甜。我原諒了所有椰子。……除了那一顆。
+  Y: 第四日我飲咗佢。好甜。我原諒咗所有椰子。……除咗嗰個。
+@n30_yezi#18 [hr] chatter.54485d3994 chatter.54485d3994
+  M: 冼小姐說職安要評估「高空墜物」。我交了一份三十頁的報告。
+  Y: 冼小姐話職安健要評估「高空墮物」。我交咗份三十頁嘅報告。
+@n30_yezi#19 [rival] chatter.ddead8031e chatter.03a0f964c2
+  M: Bryan 在椰子樹下打球。我叫了他三次。他不聽。我記下了時間。
+  Y: Bryan 喺椰樹下面打波。我叫咗佢三次。佢唔聽。我記低咗時間。
+@n30_yezi#1 [] chatter.6f118709e3
+  M: 我永遠不肯站在椰子樹下。我已經站過一次了。
+  Y: 我永遠唔肯企喺椰樹下面。我已經企過一次。
+@n30_yezi#2 [] chatter.1c55dc7c64
+  M: 我頭上的包是紀念品。
+  Y: 我頭頂個包係紀念品。
+@n30_yezi#3 [] chatter.71d1410ad7
+  M: 我喝椰子水前會先看看天。
+  Y: 我飲椰青會先望吓天。
+@n30_yezi#4 [] chatter.e40522dce1
+  M: 椰子從十米掉下來，力道等於一台鼠鹿。
+  Y: 椰子由十米跌落嚟，力度等於一部鼠鹿。
+@n30_yezi#5 [] chatter.e01fe361e0
+  M: 別人去海灘曬太陽。我去海灘看樹頂。
+  Y: 人哋去沙灘曬太陽。我去沙灘望樹頂。
+@n30_yezi#6 [] chatter.284c4c10df
+  M: 我戴安全帽逛街。人家以為我是外送員。
+  Y: 我戴頭盔行街。人哋以為我送外賣。
+@n30_yezi#7 [] chatter.8c639babcd
+  M: 我跟榴槤砸死鬼是同鄉。我們都是被水果殺的。
+  Y: 我同榴槤砸死鬼係同鄉。我哋都係俾生果殺嘅。
+@n30_yezi#8 [] chatter.b5243617a5
+  M: 我的頭很硬。但最終還是輸給了椰子。
+  Y: 我嘅頭好硬。佢始終都輸咗畀椰子。
+@n30_yezi#9 [夜] chatter.8af39644ac chatter.e6d16601d1
+  M: 晚上椰子會不會掉？……我不出去。
+  Y: 夜晚啲椰子會唔會跌？……我唔出去。
+@n30_yukionna#10 [p:bun] chatter.6edf105e30 chatter.25e722ce47
+  M: 包子鋪？我進去以後，包子要等兩個鐘頭才蒸得熱。
+  Y: 包子鋪？我入去之後，啲包要等兩個鐘先蒸得熱。
+@n30_yukionna#11 [win] chatter.85f72a22b2 chatter.5e8a99ef95
+  M: 贏了！我下一場雪慶祝！……你們先去拿外套。
+  Y: 贏咗！我落一場雪慶祝！……你哋去拎件外套先。
+@n30_yukionna#12 [lose] chatter.78b0ffc279 chatter.78b0ffc279
+  M: 輸了……我冷靜一下。我很容易冷靜。
+  Y: 輸咗……我冷靜一下。我好容易冷靜。
+@n30_yukionna#13 [new] chatter.ba24eefa16 chatter.0107a46e8c
+  M: {N}進村了？我歡迎他……用一口暖暖的氣。但我沒有暖的氣。
+  Y: {N}入村？我歡迎佢……用一口暖暖嘅氣。但係我冇暖嘅氣。
+@n30_yukionna#14 [boss] chatter.b4f7a517b8 chatter.b4f7a517b8
+  M: 龐總說要「冷靜處理」。我很在行。他的領帶結冰了。
+  Y: 龐總話要「冷靜處理」。我好在行。佢條領呔結咗冰。
+@n30_yukionna#15 [arc:yuki:1] chatter.a81bfc5cd7 chatter.a81bfc5cd7
+  M: 我想學煲湯。
+  Y: 我想學煲湯。
+@n30_yukionna#16 [arc:yuki:2] chatter.230a736d8a chatter.4e7da861ef
+  M: 孟婆教我。我煲了三個鐘頭，湯變成冰棒。
+  Y: 孟婆教我。我煲咗三個鐘，個湯變咗雪條。
+@n30_yukionna#17 [arc:yuki:3] chatter.211c858444 chatter.bb5d1eca36
+  M: 孟婆說：「也是湯，冷了點而已。」我好感動。中暑鬼全吃光了。
+  Y: 孟婆話：「都係湯，凍啲啫。」我好感動。中暑鬼食晒。
+@n30_yukionna#18 [hr] chatter.1844bebef6 chatter.86fe80aa2c
+  M: 冼小姐要我坐離冷氣口遠一點。我說我就是冷氣口。
+  Y: 冼小姐要我坐遠冷氣口。我話我就係冷氣口。
+@n30_yukionna#19 [rival] chatter.978bf45a04 chatter.458e7c29d1
+  M: Bryan 站我旁邊說好涼。後來他說閒話，我呵了一口氣，他的臉凍到說不出話。
+  Y: Bryan 企喺我隔籬話好涼。之後佢講是非，我呵咗一口氣，佢塊面凍到講唔到嘢。
+@n30_yukionna#1 [] chatter.08bd92a072
+  M: 我一進倉庫，壽包馬上變冷凍。保存期限長了三個月。
+  Y: 我一入倉庫，啲壽包即刻變急凍。保鮮期長咗三個月。
+@n30_yukionna#2 [] chatter.3948fb4a1f
+  M: 我呵一口氣就下雪。所以我不能打噴嚏。
+  Y: 我呵一口氣就落雪。所以我唔可以打噴嚏。
+@n30_yukionna#3 [] chatter.4efa5d7597
+  M: 我最想試的東西：熱湯。我試過，湯結冰了。
+  Y: 我最想試嘅嘢：熱湯。我試過，湯結咗冰。
+@n30_yukionna#4 [] chatter.1beaed34b7
+  M: 馬來西亞好熱，我很辛苦。但大家都很喜歡站在我旁邊。
+  Y: 馬來西亞好熱，我好辛苦。但係大家都好鍾意企喺我隔籬。
+@n30_yukionna#5 [] chatter.b1134090ac
+  M: 我跟人握手，他要馬上去泡熱水。
+  Y: 我同人握手，佢要即刻去浸熱水。
+@n30_yukionna#6 [] chatter.51ac4966e2
+  M: 我穿白色不是為了好看，是耐髒。雪也是白的。
+  Y: 我著白色唔係為咗靚，係耐污。雪都係白。
+@n30_yukionna#7 [] chatter.6e46adb47e
+  M: 有人叫我「人肉冷氣」。我不是人，我是鬼肉冷氣。
+  Y: 有人叫我做「人肉冷氣」。我唔係人，我係鬼肉冷氣。
+@n30_yukionna#8 [] chatter.3af605f3a7
+  M: 我不會游泳，因為一下水，泳池就變溜冰場。
+  Y: 我唔識游水，因為一落水，個池就變溜冰場。
+@n30_yukionna#9 [夜] chatter.39a25c7b44 chatter.59fd84aa1f
+  M: 晚上好涼……我是說，對你們來說很冷。對不起。
+  Y: 夜晚好涼……我意思係，對你哋嚟講好凍。對唔住。
+@n30_zhongshu#10 [晨] chatter.e95be5b18c chatter.e95be5b18c
+  M: 早上太陽出來，我要找地方躲。天花板最好。
+  Y: 朝早太陽出嚟，我要搵地方避。天花板最好。
+@n30_zhongshu#11 [win] chatter.6f4bccd089 chatter.d54668c361
+  M: 贏了！我吃支冰棒慶祝。它融了。我吃棍子。
+  Y: 贏咗！我食支雪條慶祝。佢溶咗。我食個棍。
+@n30_zhongshu#12 [lose] chatter.378245d202 chatter.8e9bf10829
+  M: 輸了……我沒力，因為太熱。不相關，但是真的。
+  Y: 輸咗……我冇力，因為太熱。唔關事，但係係真。
+@n30_zhongshu#13 [new] chatter.682d6b0b04 chatter.9246d1b6e9
+  M: {N}進村了？他涼不涼？我想站他旁邊。
+  Y: {N}入村？佢凍唔凍？我想企佢隔籬。
+@n30_zhongshu#14 [boss] chatter.687cbc6622 chatter.e56c4333c2
+  M: 龐總說這個 project 很「熱」。我馬上請假。
+  Y: 龐總話份 project 好「熱」。我即刻請假。
+@n30_zhongshu#15 [arc:zhongshu:1] chatter.dcdada53eb chatter.dcdada53eb
+  M: 凍死鬼送了一條毯子給我。
+  Y: 凍死鬼送咗張毯畀我。
+@n30_zhongshu#16 [arc:zhongshu:2] chatter.98b02f9f4f chatter.5e44deb2d0
+  M: 我很感動，但我用不了。我把毯子冰在冰箱裡。
+  Y: 我好感動，但係我唔用得。我將張毯雪咗喺雪櫃。
+@n30_zhongshu#17 [arc:zhongshu:3] chatter.0eec2adc8c chatter.0eec2adc8c
+  M: 現在我有一條冰毯。我跟凍死鬼交換：他用我的熱水袋，我用他的毯子。完美。
+  Y: 而家我有一張凍毯。我同凍死鬼交換：佢用我嘅熱水袋，我用佢張毯。完美。
+@n30_zhongshu#18 [hr] chatter.38540c797a chatter.07ff8e8322
+  M: 冼小姐說冷氣二十六度是公司規定。我暈倒了。
+  Y: 冼小姐話冷氣二十六度係公司規定。我暈咗。
+@n30_zhongshu#19 [rival] chatter.03b02da5db chatter.b817ab277a
+  M: Bryan 在大太陽下叫我陪他打球。我拒絕了。我已經死過一次了。
+  Y: Bryan 喺太陽底下叫我陪佢打波。我拒絕咗。我已經死過一次。
+@n30_zhongshu#1 [] chatter.e56e8d84ec
+  M: 我手上的冰棒永遠吃不完。它融得比我吃得快。
+  Y: 我手上支雪條永遠食唔切。佢溶得快過我食。
+@n30_zhongshu#2 [] chatter.79a33ce6b3
+  M: 我曬得通紅，不是害羞。
+  Y: 我曬到通紅，唔係害羞。
+@n30_zhongshu#3 [] chatter.e48348db7b
+  M: 我生前在太陽底下排隊買奶茶排了兩個鐘頭。奶茶還沒拿到。
+  Y: 我生前喺太陽底下排隊買奶茶排咗兩個鐘。奶茶都未攞到。
+@n30_zhongshu#4 [] chatter.368284e55e
+  M: 我的偶像：雪女。我的鄰居：旱魃。人生啊。
+  Y: 我嘅偶像：雪女。我嘅鄰居：旱魃。人生。
+@n30_zhongshu#5 [] chatter.c217faf6ae
+  M: 我出門一定帶三樣東西：扇子、毛巾、冰棒。冰棒會融，所以帶兩支。
+  Y: 我出街一定帶三樣嘢：扇、毛巾、雪條。雪條會溶，所以帶兩支。
+@n30_zhongshu#6 [] chatter.21abe57707
+  M: 我最討厭的一句話：「今天天氣真好。」
+  Y: 我最憎嘅一句：「今日幾好天喎。」
+@n30_zhongshu#7 [] chatter.34640540f7
+  M: 有人說「多出去曬太陽很健康」。我曬了，沒了。
+  Y: 有人話「多啲出去曬太陽好健康」。我曬咗，冇咗。
+@n30_zhongshu#8 [] chatter.5e523985cf
+  M: 我喝冰檸檬茶要去冰——不是，要加冰，多加點。
+  Y: 我飲凍檸茶要走冰——唔係，要加冰，加多啲。
+@n30_zhongshu#9 [夜] chatter.e56248843c chatter.6142a8f66d
+  M: 晚上終於涼一點。我可以吃完一支冰棒了。
+  Y: 夜晚終於涼啲。我可以食完一支雪條。
+@n30_zipai#10 [p:rice] chatter.9c96fdbad1 chatter.4f7d9b586d
+  M: 糯米田很有鄉村感，我拍了三百張。割了兩棵稻。
+  Y: 糯米田好有鄉郊 feel，我影咗三百張。割咗兩棵禾。
+@n30_zipai#11 [win] chatter.ca96ee91ca chatter.a32d0d6f36
+  M: 贏了！大合照！別動！再一張！
+  Y: 贏咗！大合照！唔好郁！再嚟一張！
+@n30_zipai#12 [lose] chatter.b847775afa chatter.b847775afa
+  M: 輸了……沒關係，拍張照紀念「成長」。
+  Y: 輸咗……唔緊要，影張相紀念「成長」。
+@n30_zipai#13 [new] chatter.d3ba04b358 chatter.3e5b40fbbc
+  M: {N}進村了？我要第一個跟他合照！
+  Y: {N}入村？我要第一個同佢合照！
+@n30_zipai#14 [boss] chatter.a7b3285867 chatter.769b1ce80f
+  M: 龐總開會，我拍了他的側臉。他說了三次「沒用」。我配了文案。
+  Y: 龐總開會，我影咗佢側面。佢話咗「冇用」三次。我配咗個 caption。
+@n30_zipai#15 [arc:zipai:1] chatter.8503ab2fe0 chatter.29a545ddaf
+  M: 我想當網紅。
+  Y: 我想做網紅。
+@n30_zipai#16 [arc:zipai:2] chatter.38489cb992 chatter.38489cb992
+  M: 我開了直播。第一個觀眾是打機猝死鬼，他以為是遊戲。
+  Y: 我開咗直播。第一個觀眾係打機猝死鬼，佢以為係遊戲。
+@n30_zipai#17 [arc:zipai:3] chatter.ba7564e1c3 chatter.ba7564e1c3
+  M: 現在我們一起直播。他打遊戲，我拍他打遊戲。觀眾增加到四個。
+  Y: 而家我哋一齊直播。佢打機，我影佢打機。觀眾增加到四個。
+@n30_zipai#18 [hr] chatter.09d9a39075 chatter.09d9a39075
+  M: 冼小姐說上班不准用手機拍照。我改用平板。
+  Y: 冼小姐話上班唔准用手機影相。我改咗用平板。
+@n30_zipai#19 [rival] chatter.3a4a695f74 chatter.d87d2126c2
+  M: Bryan 偷了我的照片 post 到他那裡，說是他拍的。照片裡是他自己。他怎麼拍的？
+  Y: Bryan 偷咗我張相 post 喺佢度，話係佢影。張相入面係佢自己。佢點影？
+@n30_zipai#1 [] chatter.73929cbbff
+  M: 我踩到香蕉皮摔死的。那張照片很美，可惜沒 post 出去。
+  Y: 我踩到香蕉皮跌死嘅。張相好靚，可惜冇 post 到。
+@n30_zipai#2 [] chatter.4670efb2cf
+  M: 死了也要打卡。陰間也有 Wi-Fi。
+  Y: 死咗都要打卡。陰間都有 Wi-Fi。
+@n30_zipai#3 [] chatter.7c6828224f
+  M: 我的粉絲有三千個，全都是鬼。真的鬼，不是殭屍粉。
+  Y: 我嘅 followers 有三千個，全部都係鬼。真係鬼，唔係殭屍粉。
+@n30_zipai#4 [] chatter.dc3664682e
+  M: 光線很重要，所以我永遠站在提燈妖旁邊。
+  Y: 光線好緊要，所以我永遠企喺提燈妖隔籬。
+@n30_zipai#5 [] chatter.269a22ad20
+  M: 我拍照都 45 度角，因為臉的另一邊有個鞋印。
+  Y: 我影相 45 度角，因為我塊面另外一邊有個鞋印。
+@n30_zipai#6 [] chatter.d1dfdbc2f9
+  M: 吃飯前一定要拍照，等食物冷了再吃。
+  Y: 食飯之前一定要影相，等啲嘢食凍晒先食。
+@n30_zipai#7 [] chatter.4fd8da92bd
+  M: 我的人生格言：沒拍照，等於沒發生。
+  Y: 我嘅人生格言：冇影相，等於冇發生。
+@n30_zipai#8 [] chatter.560af0a804
+  M: 我的自拍棍是陪葬品，我很愛它。
+  Y: 我自拍棍係陪葬品，我好愛佢。
+@n30_zipai#9 [夜] chatter.0948d4117c chatter.bbd21bfd7c
+  M: 夜景好美！……濾鏡選「月光」還是「陰間」？
+  Y: 夜景好靚！……濾鏡揀「月光」定「陰間」？
+@penanggal#10 [p:store] chatter.e3c2bc7eac chatter.b6922905a7
+  M: 倉庫那缸醋是我的，請不要拿來沾餃子。
+  Y: 倉庫缸醋係我嘅，唔該唔好攞嚟點餃子。
+@penanggal#11 [win] chatter.a39a30228a chatter.9ee457cbed
+  M: 贏了！我飛一圈慶祝。身體留下看家。
+  Y: 贏咗！我飛一圈慶祝。身留低睇屋。
+@penanggal#12 [lose] chatter.82641f0f86 chatter.b7f11ce471
+  M: 輸了。我的身體應該很擔心我……如果它有頭可以想事情。
+  Y: 輸咗。我個身應該好擔心我……如果佢有頭諗嘢。
+@penanggal#13 [new] chatter.227c2a7aa4 chatter.5c75eb4d19
+  M: {N}進村了？我飛過去看看。不用走，很方便。
+  Y: {N}入村？我飛過去望吓。唔使行，好方便。
+@penanggal#14 [hr] chatter.2d6c21639b chatter.9033a7a047
+  M: 冼小姐要我頭和身體分開打卡。她說這樣才公平。
+  Y: 冼小姐要我頭同身分開打卡。佢話咁先公平。
+@penanggal#15 [arc:pena:1] chatter.af7bb0f770 chatter.af7bb0f770
+  M: 我買了一頂帽子。
+  Y: 我買咗頂帽。
+@penanggal#16 [arc:pena:2] chatter.5e8d5c711a chatter.5e8d5c711a
+  M: 帽子太大，飛起來像一架 UFO。
+  Y: 頂帽太大，飛起上嚟似一架 UFO。
+@penanggal#17 [arc:pena:3] chatter.903bacac9e chatter.903bacac9e
+  M: 隔壁村報警了，說看到不明飛行物。是我。
+  Y: 隔籬村報咗警，話見到不明飛行物。係我。
+@penanggal#18 [boss] chatter.c34e8ccf88 chatter.3c0944cc17
+  M: 龐總問我為什麼不全身上班。我說：我的身體在做另一份兼職。
+  Y: 龐總問我點解唔用全身返工。我答：我嘅身做緊另一份 part-time。
+@penanggal#19 [rival] chatter.10a3a833f2 chatter.2e2850df8d
+  M: Bryan 說我「沒有腳」。他錯了，我是沒有身體。
+  Y: Bryan 話我「冇腳仔」。佢錯，我係冇身仔。
+@penanggal#4 [] chatter.da035e2a2c
+  M: 我的身體留在家裡，它比我還準時。
+  Y: 我個身留咗喺屋企，佢比我更準時。
+@penanggal#5 [] chatter.9aa58c93fc
+  M: 我當過接生婆，接過很多寶寶。現在我只接訂單。
+  Y: 我做過接生婆，接過好多 BB。而家我淨係接訂單。
+@penanggal#6 [] chatter.a27c53a8da
+  M: 頭飛太快頭髮會打結。沒身體，就沒手梳。
+  Y: 個頭飛得太快，啲頭髮會打結。冇身，冇手梳。
+@penanggal#7 [] chatter.f66ab071c1
+  M: 別人說「身首異處」很慘。我叫它彈性上班。
+  Y: 人哋講「身首異處」係慘事。我叫佢做彈性上班。
+@penanggal#8 [] chatter.5d7d930c67
+  M: 飛行最怕撞到曬衣繩。
+  Y: 飛行最驚撞到晾衫繩。
+@penanggal#9 [夜] chatter.131fe34ca6 chatter.1ff44186a4
+  M: 晚上飛出去，月亮很圓。我也很圓——以頭來說。
+  Y: 夜晚飛出去，個月亮好圓。我都好圓——個頭嚟講。
+@pocong#10 [p:wood] chatter.96e1c700cb chatter.52aeceab86
+  M: 砍柴時我要跳過去、砍一下、跳回來。效率……有待改善。
+  Y: 斬柴嗰陣我要跳過去、斬一下、跳返嚟。效率……有待改善。
+@pocong#11 [win] chatter.188a052571 chatter.21c8bbd35e
+  M: 打贏了！我舉手歡呼！……第一次能這樣做。
+  Y: 打贏！我舉手歡呼！……第一次可以咁做。
+@pocong#12 [lose] chatter.c7ae0d3658 chatter.0067987e44
+  M: 輸了，我跳回家。估計要跳一個鐘頭。
+  Y: 輸咗，我跳返屋企。估計要跳一個鐘。
+@pocong#13 [new] chatter.2c68143774 chatter.9e6207d4bf
+  M: {N}來了？我跟他擊掌！……他縮手了。
+  Y: {N}嚟咗？我同佢 give me five！……佢縮手。
+@pocong#14 [rival] chatter.f934625655 chatter.f3195494ce
+  M: Bryan 叫我跟他打球。我說不用學，我天生會跳。
+  Y: Bryan 叫我同佢打波。我話我唔使學，我天生就識跳。
+@pocong#15 [arc:pocong:1] chatter.60dc2d3bab chatter.60dc2d3bab
+  M: 我報名了跳繩比賽。
+  Y: 我報咗跳繩比賽。
+@pocong#16 [arc:pocong:2] chatter.92e61cab5c chatter.92e61cab5c
+  M: 評審說我沒用繩子，不算分。
+  Y: 評判話我冇用繩，唔計分。
+@pocong#17 [arc:pocong:3] chatter.72e400c3b7 chatter.325d5da3b7
+  M: 我用了繩子。評審說我用錯了：不是綁在自己身上。
+  Y: 我用咗繩。評判話我用錯：唔係綁住自己。
+@pocong#18 [hr] chatter.78dd3995b4 chatter.78dd3995b4
+  M: 冼小姐叫我填「出勤記錄」。我寫：跳勤。
+  Y: 冼小姐叫我填「出勤記錄」。我寫：跳勤。

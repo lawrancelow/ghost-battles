@@ -1,0 +1,1147 @@
+0	chatter.e37de29b50	.BOND_FEUDS[0].end.united[3][2]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]		……今天的調解會，圓滿結束～	|	
+1	chatter.d0e0918f55	.BOND_FEUDS[0].rb	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]		你走開一點！	|你企開啲！	
+2	chatter.c801940c6e	.BOND_FEUDS[0].s1.a.lines[0]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	阿福	冰箱是她家，你要拿東西，先敲門。	|雪櫃係佢屋企，你要攞嘢，先敲門。	
+3	chatter.244fdee9bd	.BOND_FEUDS[0].s1.a.lines[1]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	B	（對著冰箱門敲了三下，門立刻融出一個洞）	|（對住雪櫃門敲咗三下，道門即刻溶咗一個窿）	
+4	chatter.5405d7f8d5	.BOND_FEUDS[0].s1.b.lines[0]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	阿福	天氣熱，喝杯冰的很正常。	|天氣熱，飲杯凍嘢好正常。	
+5	chatter.bbc0762d12	.BOND_FEUDS[0].s1.b.lines[1]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	A	（冷冷地看著阿福）你的被子，今晚會很冷。	|（冷冷咁望住阿福）你張被，今晚會好凍。	
+6	chatter.06f69b2d64	.BOND_FEUDS[0].s1.lines[0]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	A	（呵一口冷氣）包子鋪的冰箱是我家，誰打開了它的門？	|（呵一口冷氣）包子鋪個雪櫃係我屋企，邊個開咗佢道門？	
+7	chatter.13f8a60284	.BOND_FEUDS[0].s1.lines[1]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	B	我。我熱到受不了，進去拿杯冰檸檬茶。	|我。我熱到頂唔順，入去攞杯凍檸茶。	
+8	chatter.5a14c17a40	.BOND_FEUDS[0].s1.lines[2]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	A	你一開門，我家就變成溫泉了。	|你一開門，我屋企就變咗溫泉。	
+9	chatter.c5b2feb90d	.BOND_FEUDS[0].s1.lines[3]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	B	你一呵氣，我的茶就變成冰棒！我想喝，不是想咬！	|你一呵氣，我杯茶就變咗冰條！我想飲，唔係想咬！	
+10	chatter.3a050dbf0c	.BOND_FEUDS[0].s1.lines[4]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	阿福	……兩位，可不可以——	|……兩位，可唔可以——	
+11	chatter.af95f48db7	.BOND_FEUDS[0].s1.x.lines[0]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	冼小姐	親愛的同事～調解會，請兩位坐近一點，增進溝通。	|親愛嘅同事～調解會，請兩位坐近啲，增進溝通。	
+12	chatter.cbdb320f53	.BOND_FEUDS[0].s1.x.lines[1]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	旁白	兩隻鬼坐近。冼小姐的眼鏡先起霧，再結冰。	|兩隻鬼坐近。冼小姐副眼鏡先起霧，再結冰。	
+13	chatter.e1647a62d2	.BOND_FEUDS[0].s2.a.lines[0]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	阿福	村子左邊劃給雪女，旱魃不准過界。	|村左邊畫俾雪女，旱魃唔准過界。	
+14	chatter.4bdad30372	.BOND_FEUDS[0].s2.b.lines[0]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	阿福	村子右邊劃給旱魃，雪女不准過界。	|村右邊畫俾旱魃，雪女唔准過界。	
+15	chatter.625796b908	.BOND_FEUDS[0].s2.lines[0]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	旁白	一個禮拜後，村裡出現兩種天氣：左邊下雪，右邊大旱。	|一個禮拜後，村入面出現兩種天氣：左邊落雪，右邊大旱。	
+16	chatter.b591b06f86	.BOND_FEUDS[0].s2.lines[1]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	A	她一走過，我的雪人就變成一灘水。	|佢一行過，我啲雪人就變咗一灘水。	
+17	chatter.a167f0ef95	.BOND_FEUDS[0].s2.lines[2]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	B	她一走過，我的衣服就硬到可以站起來。	|佢一行過，我啲衫就硬到可以企。	
+18	chatter.216975428a	.BOND_FEUDS[0].s2.x.label	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]		冼小姐：請兩位一起做 team-building	|冼小姐：請兩位一齊做 team-building	
+19	chatter.7ebfdb1df0	.BOND_FEUDS[0].s2.x.lines[0]	[F0 cold_heat A=雪女=Yuki-onna B=旱魃=Hanba x=hr]	冼小姐	今天的活動：兩人三腳。請綁在一起。	|今日活動：兩人三腳。請綁埋一齊。	
+20	chatter.130472a3ff	.BOND_FEUDS[10].end.friends[0][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		無頭鬼把頭放在無臉鬼的肩膀上，兩隻鬼終於湊成一個完整的人。	|無頭鬼將個頭擺喺無臉鬼膊頭，兩隻鬼終於變成一隻完整嘅人。	
+21	chatter.0cd018b2b6	.BOND_FEUDS[10].end.friends[0][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		無頭鬼把頭放在無臉鬼肩膀上，兩隻鬼終於湊成一個完整的人。	|	
+22	chatter.886c98fa2d	.BOND_FEUDS[10].end.friends[1][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		我負責說話。	|我負責講嘢。	+1
+23	chatter.150ef3a941	.BOND_FEUDS[10].end.friends[2][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		我負責返工。	|	
+24	chatter.93b21168a2	.BOND_FEUDS[10].end.friends[2][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		我負責上班。	|	
+25	chatter.1d1af2c38e	.BOND_FEUDS[10].end.friends[3][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		……同我生前一模一樣。	|	
+26	chatter.f72658f7ae	.BOND_FEUDS[10].end.friends[3][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		……跟我生前一模一樣。	|	
+27	chatter.ec1de8e223	.BOND_FEUDS[10].end.rivals[0][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		兩隻鬼從此鬥邊個比較齊全。	|	
+28	chatter.f87ad87ed8	.BOND_FEUDS[10].end.rivals[0][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		兩隻鬼從此比誰比較齊全。	|	
+29	chatter.3036247ea2	.BOND_FEUDS[10].end.rivals[1][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		我今天拿著頭跑了十公里。	|我今日拎住個頭跑咗十公里。	
+30	chatter.3bf81ec1e0	.BOND_FEUDS[10].end.rivals[1][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	A	我今天捧著頭跑了十公里。	|我今日拎住個頭跑咗十公里。	+1
+31	chatter.69cc972c77	.BOND_FEUDS[10].end.rivals[2][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		我今天沒臉見了十個客人。	|我今日冇面見咗十個客。	
+32	chatter.13fb5e05ec	.BOND_FEUDS[10].end.rivals[2][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		我今天沒臉見了十個客戶。	|	
+33	chatter.7205436746	.BOND_FEUDS[10].end.rivals[3][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		……兩個都好厲害。	|	
+34	chatter.065709790c	.BOND_FEUDS[10].end.rivals[3][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		……兩個都很厲害。	|	
+35	chatter.fc415231d3	.BOND_FEUDS[10].end.united[0][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		大合照洗出來：全村都沒表情，只有冼小姐在笑。	|大合照沖出嚟：全村都冇表情，只有冼小姐喺度笑。	+1
+36	chatter.7ac1aef7fe	.BOND_FEUDS[10].end.united[1][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		你們看，她那個笑容。	|你哋睇，佢個笑容。	
+37	chatter.a445b2aa6b	.BOND_FEUDS[10].end.united[1][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		你們看，她的笑容。	|	
+38	chatter.158d3acef5	.BOND_FEUDS[10].end.united[2][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		比我還沒臉。	|比我更冇面。	
+39	chatter.fe83d65fb4	.BOND_FEUDS[10].end.united[2][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		比我更沒臉。	|	
+40	chatter.89255bdb59	.BOND_FEUDS[10].end.united[3][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		當晚，兩隻鬼把合照裡冼小姐的臉剪下來，貼到無臉鬼的臉上。	|當晚，兩隻鬼將合照入面冼小姐塊面剪咗，貼返落無臉鬼度。	
+41	chatter.b3d724d6b3	.BOND_FEUDS[10].end.united[3][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		當晚，兩隻鬼把合照裡冼小姐的臉剪下來，貼到無臉鬼臉上。	|	
+42	chatter.462f02ccc4	.BOND_FEUDS[10].end.united[4][1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		（照鏡子）……原來笑是這麼辛苦的。	|（照鏡）……原來笑係咁辛苦。	
+43	chatter.d26b72c3c0	.BOND_FEUDS[10].end.united[4][2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		（照鏡子）……原來笑這麼累。	|	
+44	chatter.032f7ad114	.BOND_FEUDS[10].rb	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]		你的頭拿穩一點！	|你個頭拎穩啲！	
+45	chatter.d9438e12c0	.BOND_FEUDS[10].s1.a.lines[0]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	阿福	無頭鬼比較齊全，至少樣樣都有。	|無頭鬼齊全，至少樣樣都有。	
+46	chatter.6d1dee801a	.BOND_FEUDS[10].s1.a.lines[1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	B	（領帶整得很用力）	|（整呔整到好用力）	
+47	chatter.23fa0ec1e7	.BOND_FEUDS[10].s1.b.lines[0]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	阿福	無臉鬼比較齊全，至少不用拿著。	|無臉鬼齊全，至少唔使拎住。	
+48	chatter.6fba815104	.BOND_FEUDS[10].s1.b.lines[1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	A	（頭在手上嘆氣）	|（個頭喺手度嘆氣）	
+49	chatter.6cf8f756fd	.BOND_FEUDS[10].s1.lines[0]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	A	（捧著頭）我沒有頭，但我有一顆頭。	|（捧住個頭）我冇頭，但係我有個頭。	
+50	chatter.9a7c45e51f	.BOND_FEUDS[10].s1.lines[1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	B	（整領帶）我有頭，但沒有臉。	|（整呔）我有頭，但係冇面。	
+51	chatter.ab53dd71fc	.BOND_FEUDS[10].s1.lines[2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	A	所以我比你齊全。	|	
+52	chatter.58e99c0ef4	.BOND_FEUDS[10].s1.lines[3]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	B	我的零件全部在身上。你的，要拿著。	|我嘅部件全部喺身度。你嘅，要拎住。	
+53	chatter.aeaf67abb6	.BOND_FEUDS[10].s1.x.lines[0]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	冼小姐	根據檔案，無頭鬼的工作證沒有頭，無臉鬼的工作證沒有臉。兩張都要補交。	|根據檔案，無頭鬼張工作證冇頭，無臉鬼張工作證冇面。兩張都要補交。	
+54	chatter.23f244e1a2	.BOND_FEUDS[10].s2.a.lines[0]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	阿福	無頭鬼，頭放在無臉鬼肩膀上。	|無頭鬼，個頭放喺無臉鬼膊頭。	
+55	chatter.57c865f02f	.BOND_FEUDS[10].s2.b.lines[0]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	阿福	無臉鬼，你站前面，代表全村的專業。	|無臉鬼，你企前面，代表全村嘅專業。	
+56	chatter.c1ea335434	.BOND_FEUDS[10].s2.lines[0]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	旁白	村裡拍大合照。	|村入面影大合照。	
+57	chatter.14599131e8	.BOND_FEUDS[10].s2.lines[1]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	A	我的頭要放哪裡？	|我個頭要放喺邊？	
+58	chatter.e7491a1e69	.BOND_FEUDS[10].s2.lines[2]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	B	我的臉要怎麼笑？	|我塊面要點笑？	
+59	chatter.0c4d7df2d9	.BOND_FEUDS[10].s2.x.lines[0]	[F10 missing A=無頭鬼=無頭鬼 B=無臉鬼=Nopperabo x=hr]	冼小姐	統一表情：請全村跟無臉鬼一樣。	|	
+60	chatter.b4e5c6e566	.BOND_FEUDS[11].end.friends[0][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		Hantu Galah 托著山魈，山魈站在他肩膀上單腳跳。	|Hantu Galah 托住山魈，山魈企喺佢膊頭單腳跳。	+1
+61	chatter.a0c33f35f0	.BOND_FEUDS[11].end.friends[1][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		你夠不夠高？	|你夠唔夠高？	
+62	chatter.5e3b5abcd8	.BOND_FEUDS[11].end.friends[1][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		你夠高了嗎？	|	
+63	chatter.67e94645ad	.BOND_FEUDS[11].end.friends[2][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		夠。我見到隔籬村。	|	
+64	chatter.83641e964e	.BOND_FEUDS[11].end.friends[2][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		夠了。我看到隔壁村了。	|	
+65	chatter.10fd116aca	.BOND_FEUDS[11].end.friends[3][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		恭喜，全村最高的瞭望台。	|恭喜，全村最高嘅瞭望台。	+1
+66	chatter.6a0f520135	.BOND_FEUDS[11].end.rivals[0][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		兩隻鬼每天比高。一個逼人抬頭看他，一個在人家面前跳。	|兩隻鬼每日鬥高。一個岳高頭叫人望佢，一個喺佢面前跳。	
+67	chatter.c7906c29cf	.BOND_FEUDS[11].end.rivals[0][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		兩隻鬼每天比高。一個叫人抬頭看他，一個在他面前跳。	|	
+68	chatter.01225bc5bf	.BOND_FEUDS[11].end.rivals[1][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		別看他，看我。	|唔好望佢，望我。	
+69	chatter.2191f63237	.BOND_FEUDS[11].end.rivals[1][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		不要看他，看我。	|	
+70	chatter.a64459f7b7	.BOND_FEUDS[11].end.rivals[2][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		別看他，他會變高。	|唔好望佢，佢會高。	
+71	chatter.2b962fd183	.BOND_FEUDS[11].end.rivals[2][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		不要看他，他會變高。	|	
+72	chatter.d1d39d4760	.BOND_FEUDS[11].end.rivals[3][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		村民結論：最好兩個都別看。	|村民結論：最好兩個都唔好望。	
+73	chatter.58527d85ec	.BOND_FEUDS[11].end.rivals[3][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		村民結論：最好兩個都不要看。	|	
+74	chatter.4f8e41e28d	.BOND_FEUDS[11].end.united[0][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		比賽開始。Hantu Galah 守籃板，山魈一跳一個入。	|	
+75	chatter.d9fe3e5a81	.BOND_FEUDS[11].end.united[0][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		比賽開始。Hantu Galah 守籃板，山魈一跳就進一球。	|	
+76	chatter.74d28ed25a	.BOND_FEUDS[11].end.united[1][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		兄弟……三打一……我呢隊得我一個……	|	
+77	chatter.8d83992ab1	.BOND_FEUDS[11].end.united[1][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		兄弟……三打一……我們這隊只有我一個……	|	
+78	chatter.9ad3a71630	.BOND_FEUDS[11].end.united[2][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		你說三打一的嘛。	|你話三打一㗎嘛。	+1
+79	chatter.078d0aeaee	.BOND_FEUDS[11].end.united[3][1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		我們兩個，加你自己。	|我哋兩個，加你自己。	
+80	chatter.44e1b06e4d	.BOND_FEUDS[11].end.united[3][2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		我們兩個，加上你自己。	|	
+81	chatter.3b86dbeefb	.BOND_FEUDS[11].rb[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		別抬頭！	|唔好岳高頭！	
+82	chatter.d45a546e59	.BOND_FEUDS[11].rb[1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]		不要抬頭！	|	
+83	chatter.64981ec546	.BOND_FEUDS[11].s1.a.lines[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	阿福	高的贏，倉庫最高那一格要靠他。	|高嘅贏，倉庫最高嗰格要靠佢。	
+84	chatter.118c2e71ad	.BOND_FEUDS[11].s1.a.lines[1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	B	（跳上倉庫頂，把最高那一格的東西拿下來）	|（跳上倉庫頂，攞咗最高嗰格嘢落嚟）	
+85	chatter.fc7268c2b5	.BOND_FEUDS[11].s1.b.lines[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	阿福	單腳的贏，效率高。	|單腳嘅贏，效率高。	
+86	chatter.27cfe6356f	.BOND_FEUDS[11].s1.b.lines[1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	A	（抬頭看天）……你看，又高了。	|（岳高頭望天）……你睇，又高咗。	
+87	chatter.797e9ad4d1	.BOND_FEUDS[11].s1.lines[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	A	（從上面往下看）你好矮。	|（由上面望落嚟）你好矮。	
+88	chatter.df25caff2e	.BOND_FEUDS[11].s1.lines[1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	B	（單腳跳）我一隻腳都跳得比你膝蓋高。	|（單腳跳）我一隻腳都跳得高過你膝頭。	
+89	chatter.7e5426cef4	.BOND_FEUDS[11].s1.lines[2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	A	你跳多高都沒用。我站著，都比你高。	|你跳得幾高都冇用。我企定，都高過你。	
+90	chatter.ed1bf61ac3	.BOND_FEUDS[11].s1.lines[3]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	B	你站多高都沒用。你兩隻腳，都走不贏我一隻。	|你企得幾高都冇用。你兩隻腳，都行唔贏我一隻。	
+91	chatter.6845f813a2	.BOND_FEUDS[11].s1.x.lines[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	Bryan	兄弟，籃球最公平：高的攔，跳的進。三打一，我一隊。	|兄弟，籃球最公平：高嘅攔，跳嘅入。三打一，我一隊。	
+92	chatter.ef79edb278	.BOND_FEUDS[11].s2.a.lines[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	阿福	Hantu Galah 換。	|	
+93	chatter.dace9ec034	.BOND_FEUDS[11].s2.b.lines[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	阿福	山魈換。	|	
+94	chatter.c12a9081bd	.BOND_FEUDS[11].s2.lines[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	旁白	村裡要換一個燈泡，在牌坊頂上。	|村入面要換一個燈泡，喺牌坊頂。	
+95	chatter.a2fa74f6a3	.BOND_FEUDS[11].s2.lines[1]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	A	我伸手就換得到。	|我伸手就換到。	
+96	chatter.3d23985758	.BOND_FEUDS[11].s2.lines[2]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	B	我一跳就換得到。	|我一跳就換到。	
+97	chatter.22dcdcdb71	.BOND_FEUDS[11].s2.x.lines[0]	[F11 height A=Hantu Galah=? B=山魈=山魈 x=bryan]	Bryan	進一球換一次燈泡！	|入一球換一次燈泡！	
+98	chatter.3ef0071f02	.BOND_FEUDS[12].end.friends[0][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		餓者髑髏捧著整間棺材鋪，Jerangkung 在上面跳舞。	|餓者髑髏捧住間棺材鋪，Jerangkung 喺上面跳舞。	+1
+99	chatter.ab87201393	.BOND_FEUDS[12].end.friends[1][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		我第一次覺得自己有用。	|	+1
+100	chatter.4b4ced4bee	.BOND_FEUDS[12].end.friends[2][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		我第一次有這麼大的舞台。	|我第一次有咁大嘅舞台。	+1
+101	chatter.56ebddd8d0	.BOND_FEUDS[12].end.friends[3][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		……全村最大型的搬家表演。	|……全村最大型嘅搬屋表演。	+1
+102	chatter.8958eb77b8	.BOND_FEUDS[12].end.rivals[0][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		兩隻鬼每日比骨頭：一個比大，一個比多。	|	
+103	chatter.5fa1468b7c	.BOND_FEUDS[12].end.rivals[0][2]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		兩隻鬼每天比骨頭：一個比大，一個比多。	|	
+104	chatter.21417a68cd	.BOND_FEUDS[12].end.rivals[1][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		我有二百零六條。	|	
+105	chatter.63ab6623d8	.BOND_FEUDS[12].end.rivals[1][2]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		我有兩百零六根。	|	
+106	chatter.8e61247bf5	.BOND_FEUDS[12].end.rivals[2][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	A	我也是。	|我都係。	+2
+107	chatter.6df01cb3a4	.BOND_FEUDS[12].end.rivals[3][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	B	……那我多跳一支舞。	|……咁我多跳一隻舞。	+2
+108	chatter.e28e7b5e6b	.BOND_FEUDS[12].end.united[0][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		搬完家，兩隻鬼數了數骨頭——多了一根。	|搬完屋，兩隻鬼數吓骨頭——多咗一條。	
+109	chatter.a1b2a843a6	.BOND_FEUDS[12].end.united[0][2]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		搬完家，兩隻鬼數了數骨頭——多出一根。	|	
+110	chatter.a576ff12da	.BOND_FEUDS[12].end.united[1][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		不是我的。	|唔係我嘅。	+1
+111	chatter.39499a12e5	.BOND_FEUDS[12].end.united[2][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		也不是我的。	|都唔係我嘅。	+1
+112	chatter.5a287f2024	.BOND_FEUDS[12].end.united[3][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		……（摸一摸自己條腰）	|	
+113	chatter.12fba50901	.BOND_FEUDS[12].end.united[3][2]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		……（摸了摸自己的腰）	|	
+114	chatter.fc81bec748	.BOND_FEUDS[12].end.united[4][1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]		那天之後，龐總拿著平板，再也不敢彎腰。	|	+1
+115	chatter.8cd6e78959	.BOND_FEUDS[12].rb	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	A	我骨頭比你大！	|我骨頭大過你！	+1
+116	chatter.1eced19f7f	.BOND_FEUDS[12].s1.a.lines[0]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	阿福	大的贏，有氣勢。	|大嘅贏，有氣勢。	
+117	chatter.1dde658ad2	.BOND_FEUDS[12].s1.a.lines[1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	B	（跳了一段很傷心的骷髏舞）	|（跳咗一段好傷心嘅骷髏舞）	
+118	chatter.c0155f11ad	.BOND_FEUDS[12].s1.b.lines[0]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	阿福	小的贏，會跳舞。	|細嘅贏，識跳舞。	
+119	chatter.6f2504583c	.BOND_FEUDS[12].s1.b.lines[1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	A	（坐下，壓扁了棺材鋪）	|（坐低，壓扁咗棺材鋪）	
+120	chatter.b0dc7d4812	.BOND_FEUDS[12].s1.lines[0]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	A	（喀喀）我的骨頭，每一根都比你整副還大。	|（喀喀）我嘅骨頭，每一條都大過你成副。	
+121	chatter.f5db3910c4	.BOND_FEUDS[12].s1.lines[1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	B	（喀喀喀）我的骨頭小，但我會跳骷髏舞。	|（喀喀喀）我嘅骨頭細，但係我識跳骷髏舞。	
+122	chatter.6767822703	.BOND_FEUDS[12].s1.lines[2]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	A	跳舞有什麼用？我一伸手，可以抓住整間房子。	|跳舞有咩用？我一伸手，可以揸住成間屋。	
+123	chatter.e979358630	.BOND_FEUDS[12].s1.lines[3]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	B	你抓住房子做什麼？	|你揸住間屋做咩？	
+124	chatter.150c8006b0	.BOND_FEUDS[12].s1.lines[4]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	A	……我也不知道。所以我才這麼餓。	|……我都唔知。所以我先咁肚餓。	
+125	chatter.cc391ee6cf	.BOND_FEUDS[12].s1.x.lines[0]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	龐總	骨頭按公斤計。重的，多做點事。	|骨頭按公斤計。重嘅，做多啲嘢。	
+126	chatter.e976b6b167	.BOND_FEUDS[12].s2.a.lines[0]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	阿福	餓者髑髏搬。	|	
+127	chatter.816fa5e702	.BOND_FEUDS[12].s2.b.lines[0]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	阿福	Jerangkung 搬。	|	
+128	chatter.4e6c0b42d7	.BOND_FEUDS[12].s2.lines[0]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	旁白	棺材鋪要搬家。	|棺材鋪要搬屋。	
+129	chatter.5f3f966653	.BOND_FEUDS[12].s2.lines[1]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	A	我一隻手就搬完。	|我一隻手搬晒。	
+130	chatter.6c2c1673f7	.BOND_FEUDS[12].s2.lines[2]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	B	我搬小件的，一邊搬一邊跳舞，大家看得開心。	|我搬細件嘅，一路搬一路跳舞，個個睇得開心。	
+131	chatter.650a37c83c	.BOND_FEUDS[12].s2.x.lines[0]	[F12 bones A=餓者髑髏=Gashadokuro B=Hantu Jerangkung=? x=boss]	龐總	最晚搬完的那個，扣一根骨頭。	|最遲搬完嗰個，扣一條骨。	
+132	chatter.e2ba16209f	.BOND_FEUDS[13].end.friends[0][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		兩隻鬼找到了共同點：都是倒吊、都會腰痛。	|兩隻鬼搵到共同點：都係倒吊、都係腰痛。	
+133	chatter.401a1757fc	.BOND_FEUDS[13].end.friends[0][2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		兩隻鬼找到共同點：都是倒掛、都是腰痛。	|	
+134	chatter.5142107597	.BOND_FEUDS[13].end.friends[1][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		謎題：什麼東西越吊越痛？	|謎題：乜嘢嘢越吊越痛？	
+135	chatter.aacd7c363c	.BOND_FEUDS[13].end.friends[1][2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		謎題：什麼東西越掛越痛？	|	
+136	chatter.764ee279d2	.BOND_FEUDS[13].end.friends[2][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		我條腰。	|	
+137	chatter.65b675e66b	.BOND_FEUDS[13].end.friends[2][2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	A	我的腰。	|我條腰。	+1
+138	chatter.76d50021b6	.BOND_FEUDS[13].end.friends[3][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		答對了。（在他背上貼一塊藥膏）	|答啱。（貼一塊藥膏落佢背脊）	
+139	chatter.bde67965f6	.BOND_FEUDS[13].end.friends[3][2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		答對了。（在她背上貼一塊藥膏）	|	
+140	chatter.7125a62ca2	.BOND_FEUDS[13].end.friends[4][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		……全村第一間倒吊物理治療中心。	|	
+141	chatter.e203db6a6a	.BOND_FEUDS[13].end.friends[4][2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		……全村第一間倒掛物理治療中心。	|	
+142	chatter.f9919f50b3	.BOND_FEUDS[13].end.rivals[0][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		兩隻鬼在天花板上畫了一條線，一人一半。	|兩隻鬼將天花板畫咗條線，一人一半。	+1
+143	chatter.9b99a8829b	.BOND_FEUDS[13].end.rivals[1][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	A	你的腳過界了。	|你條腳過咗界。	+2
+144	chatter.7cdbb125bf	.BOND_FEUDS[13].end.rivals[2][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		我沒有腳，我是吊著的。	|我冇腳，我吊緊。	
+145	chatter.e48d1eda40	.BOND_FEUDS[13].end.rivals[2][2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	B	我沒有腳，我是掛著的。	|我冇腳，我吊緊。	+1
+146	chatter.eda252c9f0	.BOND_FEUDS[13].end.rivals[3][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		倉庫下面的鬼，從此不敢抬頭。	|倉庫下面嘅鬼，從此唔敢岳高頭。	+1
+147	chatter.83af3b6c50	.BOND_FEUDS[13].end.united[0][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		冼小姐的申請表，兩隻鬼倒著簽完，冼小姐倒過來看也看不懂。	|冼小姐嘅申請表，兩隻鬼倒轉簽完，冼小姐倒轉都睇唔明。	+1
+148	chatter.c157cbfe09	.BOND_FEUDS[13].end.united[1][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		冼小姐，你要不要上來看？	|冼小姐，你要唔要上嚟睇？	+1
+149	chatter.8de97fdf2c	.BOND_FEUDS[13].end.united[2][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		我扶你。	|	+1
+150	chatter.05aebf6827	.BOND_FEUDS[13].end.united[3][1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		冼小姐在天花板吊了三個小時，下來之後批准了——天花板免費使用。	|冼小姐吊咗喺天花板三個鐘，落嚟之後批咗——天花板免費使用。	
+151	chatter.9e48576204	.BOND_FEUDS[13].end.united[3][2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		冼小姐在天花板上掛了三個鐘頭，下來以後批准了——天花板免費使用。	|	
+152	chatter.96a36f98cd	.BOND_FEUDS[13].rb	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	A	這位子是我的！	|個位係我嘅！	+1
+153	chatter.a774a6055f	.BOND_FEUDS[13].s1.a.lines[0]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	阿福	天花姐先來的，位子是她的。	|天花姐先嚟，個位係佢嘅。	
+154	chatter.a73fc1252e	.BOND_FEUDS[13].s1.a.lines[1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	B	（倒掛著移到天花板另一邊，繼續出謎題）	|（倒吊住去咗天花板另一邊，繼續出謎題）	
+155	chatter.19080638d1	.BOND_FEUDS[13].s1.b.lines[0]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	阿福	Vetala 掛得好，位子給他。	|Vetala 吊得好，個位畀佢。	
+156	chatter.163f82828b	.BOND_FEUDS[13].s1.b.lines[1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	A	（慢慢降到地上）……我第一次站在地上，原來這麼矮。	|（慢慢降落地）……我第一次企喺地下，原來咁矮。	
+157	chatter.789ca61164	.BOND_FEUDS[13].s1.lines[0]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	旁白	倉庫天花板最好的位子，今早多了一隻鬼倒掛著。	|倉庫天花板最好嗰個位，今朝多咗一隻鬼倒吊緊。	
+158	chatter.0808351777	.BOND_FEUDS[13].s1.lines[1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	A	（扶著腰）哎喲……這個位子，我爬了二十年才爬到。	|（扶住條腰）哎喲……呢個位，我爬咗二十年先爬到。	
+159	chatter.59a43afa65	.BOND_FEUDS[13].s1.lines[2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	B	（倒掛著）想要回這個位子？先回答我一道謎題。	|（倒吊住）想要返個位？先答我一條謎題。	
+160	chatter.8e278506db	.BOND_FEUDS[13].s1.lines[3]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	A	我腰痛，沒心情答謎題。	|我腰骨痛，冇心機答謎題。	
+161	chatter.0450bd724d	.BOND_FEUDS[13].s1.lines[4]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	B	謎題是：什麼東西越掛越痛？	|謎題係：乜嘢嘢越吊越痛？	
+162	chatter.7e90ee517b	.BOND_FEUDS[13].s1.x.label	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		請冼小姐開「天花板使用權」會議	|	
+163	chatter.a20bad6e71	.BOND_FEUDS[13].s1.x.lines[0]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	冼小姐	天花板屬於公司資產，要先填申請表——倒著填。	|天花板屬公司資產，要先填申請表——倒轉填。	
+164	chatter.50dcbc18ef	.BOND_FEUDS[13].s2.a.lines[0]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	阿福	Vetala，晚上不准出謎題。	|Vetala，夜晚唔准出謎題。	
+165	chatter.d71610b2a4	.BOND_FEUDS[13].s2.b.lines[0]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	阿福	天花姐，晚上不准喊哎喲。	|天花姐，夜晚唔准叫哎喲。	
+166	chatter.3c41bad6a4	.BOND_FEUDS[13].s2.lines[0]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	旁白	半夜，倉庫天花板傳出兩個聲音。	|半夜，倉庫天花板傳出兩把聲。	
+167	chatter.7cb846a089	.BOND_FEUDS[13].s2.lines[1]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	A	哎喲——	|	
+168	chatter.54d2c0b91d	.BOND_FEUDS[13].s2.lines[2]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	B	答錯。再來。	|答錯。再嚟。	
+169	chatter.2c0b4eecac	.BOND_FEUDS[13].s2.x.label	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]		冼小姐：申請表要兩個一起簽	|冼小姐：申請表要兩個一齊簽	
+170	chatter.fb5b94821a	.BOND_FEUDS[13].s2.x.lines[0]	[F13 upside A=天花姐=天花姐 B=Vetala=? x=hr]	冼小姐	請兩位在天花板上簽名。倒著簽。	|請兩位喺天花板上面簽名。倒轉簽。	
+171	chatter.b33a73f4e4	.BOND_FEUDS[14].end.friends[0][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		唐傘妖撐住提燈妖，提燈妖照住唐傘妖。	|	
+172	chatter.054278eb57	.BOND_FEUDS[14].end.friends[0][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		唐傘妖替提燈妖撐傘，提燈妖替唐傘妖照路。	|	
+173	chatter.d760857b14	.BOND_FEUDS[14].end.friends[1][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		你不會熄。	|你唔會熄。	
+174	chatter.b6c6224d1e	.BOND_FEUDS[14].end.friends[1][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		你不會熄了。	|	
+175	chatter.765c270b2a	.BOND_FEUDS[14].end.friends[2][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		你不會沒用。	|你唔會冇用。	
+176	chatter.7fda24bf1d	.BOND_FEUDS[14].end.friends[2][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		你不會沒用了。	|	
+177	chatter.8c83f625e4	.BOND_FEUDS[14].end.friends[3][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		……全夜市最浪漫的一個角落。	|……全夜市最浪漫嘅一個角落。	+1
+178	chatter.7939b936ab	.BOND_FEUDS[14].end.rivals[0][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		兩隻鬼在夜市各自擺攤：一個出租傘，一個出租光。	|兩隻鬼喺夜市各自開檔：一個租遮，一個租光。	
+179	chatter.5a8f935fee	.BOND_FEUDS[14].end.rivals[0][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		兩隻鬼在夜市各自開攤：一個出租傘，一個出租光。	|	
+180	chatter.754ecd18e1	.BOND_FEUDS[14].end.rivals[1][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		租遮送光？	|	
+181	chatter.e806069391	.BOND_FEUDS[14].end.rivals[1][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		租傘送光？	|	
+182	chatter.d675b2f3a9	.BOND_FEUDS[14].end.rivals[2][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		……租光送遮？	|	
+183	chatter.a11e2244c3	.BOND_FEUDS[14].end.rivals[2][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		……租光送傘？	|	
+184	chatter.79b3ce1c9e	.BOND_FEUDS[14].end.rivals[3][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		兩檔鬥平，鬥到全部免費。	|	
+185	chatter.a624c412d7	.BOND_FEUDS[14].end.rivals[3][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		兩攤比便宜，比到全部免費。	|	
+186	chatter.f652a898d1	.BOND_FEUDS[14].end.united[0][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		Bryan 在黑暗中投了一球，打中燈籠，燈籠撞倒了那把傘。	|Bryan 喺黑暗入面射咗一球，打中咗燈籠，燈籠撞跌把遮。	
+187	chatter.c788f08314	.BOND_FEUDS[14].end.united[0][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		Bryan 在黑暗中投了一球，打中燈籠，燈籠撞倒了傘。	|	
+188	chatter.e5258f0310	.BOND_FEUDS[14].end.united[1][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		（爬返起身）	|	
+189	chatter.85032cfbcd	.BOND_FEUDS[14].end.united[1][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		（爬起來）	|	
+190	chatter.71e33fd550	.BOND_FEUDS[14].end.united[2][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		（重新點火）	|	+1
+191	chatter.d752674f3e	.BOND_FEUDS[14].end.united[3][1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		當晚，Bryan 的籃球被「暫借」，拿去做成了夜市第一盞球燈。	|當晚，Bryan 個籃球被「暫借」，用嚟做咗夜市第一個波波燈。	
+192	chatter.ad13062386	.BOND_FEUDS[14].end.united[3][2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]		當晚，Bryan 的籃球被「暫借」，拿去做了夜市第一盞球燈。	|	
+193	chatter.42e4fc72d3	.BOND_FEUDS[14].rb	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	A	你擋住我的光了！	|你遮住我道光！	+1
+194	chatter.fe3104c4ed	.BOND_FEUDS[14].s1.a.lines[0]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	阿福	馬來西亞天天下雨，傘比較重要。	|馬來西亞日日落雨，遮重要啲。	
+195	chatter.94c39b18de	.BOND_FEUDS[14].s1.a.lines[1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	B	（火光小了一半）	|（火光細咗一半）	
+196	chatter.1f36f7063b	.BOND_FEUDS[14].s1.b.lines[0]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	阿福	鬼也怕黑，燈籠比較重要。	|鬼都怕黑，燈籠重要啲。	
+197	chatter.423d037a9b	.BOND_FEUDS[14].s1.b.lines[1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	A	（收起自己，站在牆角）	|（收埋自己，企喺牆角）	
+198	chatter.05fc646e2e	.BOND_FEUDS[14].s1.lines[0]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	A	（轉一圈）夜市一下雨，大家都需要我。	|（轉個圈）夜市一落雨，大家都需要我。	
+199	chatter.f1c7683e7f	.BOND_FEUDS[14].s1.lines[1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	B	（火光一閃）夜市一停電，大家都需要我。	|	
+200	chatter.af70596204	.BOND_FEUDS[14].s1.lines[2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	A	你一淋雨就熄。	|	
+201	chatter.a3cee0150f	.BOND_FEUDS[14].s1.lines[3]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	B	你一不下雨就沒用。	|你一冇雨就冇用。	
+202	chatter.ef301a1fe1	.BOND_FEUDS[14].s1.lines[4]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	A	（舔一舔嘴）你再說一次？	|（舔一舔嘴）你講多次？	
+203	chatter.5007cc9eb7	.BOND_FEUDS[14].s1.x.lines[0]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	Bryan	兄弟，今晚夜場籃球，一個負責照明，一個負責擋雨！	|	
+204	chatter.f17ef8fdfb	.BOND_FEUDS[14].s2.a.lines[0]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	阿福	先躲雨，跟唐傘妖走。	|先避雨，跟唐傘妖。	
+205	chatter.c0462b4ece	.BOND_FEUDS[14].s2.b.lines[0]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	阿福	先看路，跟提燈妖走。	|先睇路，跟提燈妖。	
+206	chatter.34791230fa	.BOND_FEUDS[14].s2.lines[0]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	旁白	夜市又下雨，又停電。	|夜市又落雨，又停電。	
+207	chatter.9bbaddc401	.BOND_FEUDS[14].s2.lines[1]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	A	大家快到我下面來！	|大家快啲過嚟我下面！	
+208	chatter.28029da6ee	.BOND_FEUDS[14].s2.lines[2]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	B	大家快跟著我！	|大家快啲跟住我！	
+209	chatter.62732afb07	.BOND_FEUDS[14].s2.x.lines[0]	[F14 lights A=唐傘妖=Kasa-obake B=提燈妖=Chochin-obake x=bryan]	Bryan	下雨又停電？照打！我最喜歡在黑暗中進球！	|落雨又停電？照打！我最鍾意喺黑暗入面入波！	
+210	chatter.bc7c85b0da	.BOND_FEUDS[15].end.friends[0][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		兩隻鬼共用一支手機：一個打遊戲，一個趁他打遊戲的時候拍他。	|兩隻鬼共用一部電話：一個打機，一個喺佢打機嗰陣影佢。	
+211	chatter.7930594a33	.BOND_FEUDS[15].end.friends[0][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		兩隻鬼共用一支手機：一個打電動，一個在他打電動時拍他。	|	
+212	chatter.f17995aed2	.BOND_FEUDS[15].end.friends[1][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		你贏嗰下個表情好靚！	|	
+213	chatter.9f662bb792	.BOND_FEUDS[15].end.friends[1][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		你贏的時候那個表情很好看！	|	
+214	chatter.815a3eb5f6	.BOND_FEUDS[15].end.friends[2][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		你拍的照片，我可以拿來當 profile pic！	|你影嘅相，我可以做 profile pic！	
+215	chatter.54872df5b4	.BOND_FEUDS[15].end.friends[2][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		你拍的照片，我可以拿來當頭像！	|	
+216	chatter.008a3baa6e	.BOND_FEUDS[15].end.friends[3][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		……全村第一個 influencer 組合。	|	
+217	chatter.7530aceb2f	.BOND_FEUDS[15].end.friends[3][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		……全村第一個網紅組合。	|	
+218	chatter.832d1d0e9e	.BOND_FEUDS[15].end.rivals[0][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		兩隻鬼每晚三點去霸插蘇。	|	
+219	chatter.31a407ed5b	.BOND_FEUDS[15].end.rivals[0][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		兩隻鬼每晚三點去搶插座。	|	
+220	chatter.dd54b8ba56	.BOND_FEUDS[15].end.rivals[1][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	B	你又來？	|你又嚟？	+2
+221	chatter.548ba3e92f	.BOND_FEUDS[15].end.rivals[1][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		你又來了？	|	
+222	chatter.bbbff52d40	.BOND_FEUDS[15].end.rivals[2][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		你也來了？	|	
+223	chatter.6296ad8b75	.BOND_FEUDS[15].end.rivals[3][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		結果兩支手機都沒充到電，因為兩隻鬼都睡著了。	|結果兩部電話都冇叉到，因為兩隻鬼都瞓著咗。	
+224	chatter.996e55df92	.BOND_FEUDS[15].end.rivals[3][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		結果兩支手機都沒充到，因為兩隻鬼都睡著了。	|	
+225	chatter.258f7e98dc	.BOND_FEUDS[15].end.united[0][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		兩隻鬼發現：龐總的平板一充就充一整晚，他自己睡著了。	|兩隻鬼發現：龐總部平板一叉就叉成晚，佢自己瞓咗。	
+226	chatter.a2ec10454c	.BOND_FEUDS[15].end.united[0][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		兩隻鬼發現：龐總的平板一充就充整晚，他自己睡著了。	|	
+227	chatter.df4e4c5613	.BOND_FEUDS[15].end.united[1][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		我們……把它拔掉？	|我哋……拔咗佢？	
+228	chatter.6cd6b61d8c	.BOND_FEUDS[15].end.united[1][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		我們……拔掉它？	|	
+229	chatter.c3c125b7c5	.BOND_FEUDS[15].end.united[2][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		先影張相做證據。	|	
+230	chatter.33306b1711	.BOND_FEUDS[15].end.united[2][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		先拍張照當證據。	|	
+231	chatter.50dad24e4f	.BOND_FEUDS[15].end.united[3][1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		第二天早上，龐總的平板剩 1%。螢幕上是一張自拍：兩隻鬼對著他比心。	|第二朝，龐總部平板 1%。屏幕上面係一張自拍：兩隻鬼對住佢比心。	
+232	chatter.7a0a35b353	.BOND_FEUDS[15].end.united[3][2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		第二天早上，龐總的平板剩 1%。螢幕上是一張自拍：兩隻鬼對著他比愛心。	|	
+233	chatter.d14bdeaede	.BOND_FEUDS[15].rb	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]		我還有 1%！	|我仲有 1%！	
+234	chatter.47d8fd51e8	.BOND_FEUDS[15].s1.a.lines[0]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	阿福	打電動的先充。	|打機嗰個先叉。	
+235	chatter.f445fad8b3	.BOND_FEUDS[15].s1.a.lines[1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	B	（手機關機）……我剛剛那個角度很美的……	|（電話熄機）……我啱啱個 angle 好靚㗎……	
+236	chatter.838f6546b0	.BOND_FEUDS[15].s1.b.lines[0]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	阿福	拍照的先充。	|影相嗰個先叉。	
+237	chatter.cf5270fe20	.BOND_FEUDS[15].s1.b.lines[1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	A	（手機關機）……我只差一局……	|（電話熄機）……我仲差一 round……	
+238	chatter.a076b3e0ac	.BOND_FEUDS[15].s1.lines[0]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	旁白	全村只有一個插座。兩支手機，同時剩 1%。	|全村得一個插蘇。兩部電話，同時剩 1%。	
+239	chatter.e09e1a6f95	.BOND_FEUDS[15].s1.lines[1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	A	（狂按）我在打排位賽！斷線會扣分！	|（狂按）我打緊排位賽！斷線會扣分！	
+240	chatter.a56ead933d	.BOND_FEUDS[15].s1.lines[2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	B	（舉高手機）今晚光線很美，不拍浪費！	|（舉高電話）我今晚個光線好靚，唔影浪費！	
+241	chatter.95161be5e8	.BOND_FEUDS[15].s1.lines[3]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	A	你拍來做什麼？又沒人看。	|你影嚟做咩？都冇人睇。	
+242	chatter.563571e356	.BOND_FEUDS[15].s1.lines[4]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	B	你打來做什麼？你隊友都 AFK 了。	|你打嚟做咩？你隊友都 AFK。	
+243	chatter.60204067f7	.BOND_FEUDS[15].s1.x.lines[0]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	龐總	插座使用權歸 KPI 最高的員工。（插上自己的平板）	|插蘇使用權歸 KPI 最高嘅員工。（插住自己部平板）	
+244	chatter.eb36752379	.BOND_FEUDS[15].s2.a.lines[0]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	阿福	打機猝死鬼先，他先放的。	|打機猝死鬼先，佢放先。	
+245	chatter.84ce2f7515	.BOND_FEUDS[15].s2.b.lines[0]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	阿福	自拍跌死鬼先，他先佔的。	|自拍跌死鬼先，佢霸先。	
+246	chatter.6e97dabaac	.BOND_FEUDS[15].s2.lines[0]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	旁白	第二晚，插座前面已經有兩支手機在排隊。	|第二晚，插蘇前面已經有兩部電話排隊。	
+247	chatter.4fdd4b6cfe	.BOND_FEUDS[15].s2.lines[1]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	A	我先放在這裡的。	|我放咗喺度先。	
+248	chatter.a25c5b0d4c	.BOND_FEUDS[15].s2.lines[2]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	B	我凌晨三點就來佔位了。	|我凌晨三點已經嚟霸位。	
+249	chatter.802f9019f8	.BOND_FEUDS[15].s2.x.lines[0]	[F15 phone A=打機猝死鬼=Rage-Quit Ghost B=自拍跌死鬼=Selfie-Fall Ghost x=boss]	龐總	我的平板還沒充滿，你們等。	|我部平板仲未叉夠，你哋等。	
+250	chatter.4f9bcef1be	.BOND_FEUDS[16].end.friends[0][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		兩隻鬼發現：冒失鬼一摔，膽小鬼馬上嚇得彈開——所以從來沒撞到。	|兩隻鬼發現：冒失鬼一跌，膽小鬼即刻嚇到彈開——所以從來冇撞到。	
+251	chatter.88b6472d2c	.BOND_FEUDS[16].end.friends[0][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		兩隻鬼發現：冒失鬼一摔，膽小鬼就嚇得彈開——所以從來沒撞到。	|	
+252	chatter.ea11beeb10	.BOND_FEUDS[16].end.friends[1][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		我跌，你閃。	|	
+253	chatter.df968ac2dc	.BOND_FEUDS[16].end.friends[1][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		我摔，你閃。	|	
+254	chatter.6addcb64cc	.BOND_FEUDS[16].end.friends[2][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		我驚，你跌。	|	
+255	chatter.544665a1f7	.BOND_FEUDS[16].end.friends[2][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		我怕，你摔。	|	
+256	chatter.045f115057	.BOND_FEUDS[16].end.friends[3][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		……全村最安全的意外組合。	|……全村最安全嘅意外組合。	+1
+257	chatter.8b85f87301	.BOND_FEUDS[16].end.rivals[0][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		兩隻鬼從此一見面就互相嚇。	|	+1
+258	chatter.5558d1216f	.BOND_FEUDS[16].end.rivals[1][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	B	哇！	|嘩！	+2
+259	chatter.8b74665ea2	.BOND_FEUDS[16].end.rivals[2][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		（跌）	|	
+260	chatter.1e9c0f8142	.BOND_FEUDS[16].end.rivals[2][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	B	（摔倒）	|（跌）	+1
+261	chatter.fcf7919098	.BOND_FEUDS[16].end.rivals[3][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		（再嚇）哇呀！	|	
+262	chatter.64a09ff4d1	.BOND_FEUDS[16].end.rivals[3][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		（再嚇一跳）哇啊！	|	
+263	chatter.0952a1c226	.BOND_FEUDS[16].end.rivals[4][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		村民已經習慣了。有時候他們一天不嚇人，大家反而不安心。	|村民已經習慣。有時佢哋一日唔嚇，大家反而唔安心。	
+264	chatter.0ba3210843	.BOND_FEUDS[16].end.rivals[4][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		村民已經習慣了。有時他們一天沒嚇，大家反而不安心。	|	
+265	chatter.31f113439c	.BOND_FEUDS[16].end.united[0][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		工傷影片播到一半，兩隻鬼一起尖叫，一起摔倒，一起撞翻了投影機。	|工傷影片播到一半，兩隻鬼一齊尖叫，一齊跌，一齊撞跌咗投影機。	
+266	chatter.5cbabb04b3	.BOND_FEUDS[16].end.united[0][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		工傷影片播到一半，兩隻鬼一起尖叫，一起摔倒，一起撞倒了投影機。	|	
+267	chatter.a89d31d560	.BOND_FEUDS[16].end.united[1][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		……（寫低）培訓期間發生工傷。	|	
+268	chatter.929fe8ca58	.BOND_FEUDS[16].end.united[1][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		……（寫下）培訓期間發生工傷。	|	
+269	chatter.296cc4ea54	.BOND_FEUDS[16].end.united[2][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		冼小姐，你都要填工傷表。	|	
+270	chatter.a392b3328d	.BOND_FEUDS[16].end.united[2][2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		冼小姐，妳也要填工傷表。	|	
+271	chatter.c840efe58b	.BOND_FEUDS[16].end.united[3][1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	A	一式三份。	|	+2
+272	chatter.869bc12438	.BOND_FEUDS[16].rb[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		哇啊——不好意思！	|哇呀——唔好意思！	
+273	chatter.17c3e381d1	.BOND_FEUDS[16].rb[1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		哇啊——對不起！	|	
+274	chatter.95ebea5e3b	.BOND_FEUDS[16].s1.a.lines[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	阿福	冒失鬼，你走路小心一點。	|冒失鬼，你行路小心啲。	
+275	chatter.b0be0add21	.BOND_FEUDS[16].s1.a.lines[1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	B	好！（一轉身，踢翻了一桶糯米）	|好！（一轉身，踢跌咗一桶糯米）	
+276	chatter.425a53dbc6	.BOND_FEUDS[16].s1.b.lines[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	阿福	膽小鬼，你不用這麼怕。	|膽小鬼，你唔使咁驚。	
+277	chatter.c825c3c326	.BOND_FEUDS[16].s1.b.lines[1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	A	好……（一陣風吹過）哇啊！！	|好……（一陣風吹過）哇呀！！	
+278	chatter.757a73f6a6	.BOND_FEUDS[16].s1.lines[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	B	（摔倒，正好撞上膽小鬼的背）對不起！	|（跌親，撞正膽小鬼背脊）唔好意思！	
+279	chatter.62bb7bad08	.BOND_FEUDS[16].s1.lines[1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	A	（嚇得跳起來）哇啊！！	|（嚇到彈起）哇呀！！	
+280	chatter.50a987b8b0	.BOND_FEUDS[16].s1.lines[2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	B	（被嚇到又摔一次）哇啊！！你嚇死我了！	|（嚇到又跌一次）哇呀！！你嚇死我！	
+281	chatter.d00584f155	.BOND_FEUDS[16].s1.lines[3]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	A	是你嚇死我！	|係你嚇死我！	
+282	chatter.60e7b23e3c	.BOND_FEUDS[16].s1.x.lines[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	冼小姐	親愛的同事～請兩位描述事發經過。	|親愛嘅同事～請兩位講述事發經過。	
+283	chatter.fb0d3581f4	.BOND_FEUDS[16].s1.x.lines[1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	A	他撞我。	|佢撞我。	
+284	chatter.fd63e86ba8	.BOND_FEUDS[16].s1.x.lines[2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	B	他嚇我。	|佢嚇我。	
+285	chatter.34e4f1a56b	.BOND_FEUDS[16].s1.x.lines[3]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	冼小姐	……（寫下）互為工傷。	|……（寫低）互相工傷。	
+286	chatter.f04e4767f0	.BOND_FEUDS[16].s2.a.lines[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	阿福	膽小鬼走前面，冒失鬼慢慢跟。	|膽小鬼行前面，冒失鬼慢慢跟。	
+287	chatter.2ffac78e0f	.BOND_FEUDS[16].s2.b.lines[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	阿福	冒失鬼走前面，膽小鬼閉著眼跟。	|冒失鬼行前面，膽小鬼閉埋眼跟。	
+288	chatter.a589565250	.BOND_FEUDS[16].s2.lines[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	旁白	兩隻鬼被派去一起搬東西。	|兩隻鬼被派去一齊搬嘢。	
+289	chatter.1e9034ddeb	.BOND_FEUDS[16].s2.lines[1]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	A	你走前面，我怕。	|你行前面，我驚。	
+290	chatter.827c753915	.BOND_FEUDS[16].s2.lines[2]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	B	你走前面，我會撞到你。	|你行前面，我會撞到你。	
+291	chatter.47883dc4be	.BOND_FEUDS[16].s2.x.label	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]		冼小姐：派兩個去安全培訓	|	
+292	chatter.a7488b80b9	.BOND_FEUDS[16].s2.x.lines[0]	[F16 clumsy A=膽小鬼=Scaredy Ghost B=冒失鬼=Klutz Ghost x=hr]	冼小姐	安全培訓第一課：請觀看工傷影片。	|	
+293	chatter.372a110f2e	.BOND_FEUDS[17].end.friends[0][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		兩隻女鬼一起坐在香蕉樹下等。	|兩隻女鬼一齊坐喺香蕉樹下等。	+1
+294	chatter.7aa58093f0	.BOND_FEUDS[17].end.friends[1][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		你老公幾點收工？	|	
+295	chatter.8fdfc56a63	.BOND_FEUDS[17].end.friends[2][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		他說明天。	|佢話明天。	+1
+296	chatter.1171d29956	.BOND_FEUDS[17].end.friends[3][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		我嗰個都話明天。	|	
+297	chatter.159d455a6a	.BOND_FEUDS[17].end.friends[3][2]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		我那個也說明天。	|	
+298	chatter.eea1015508	.BOND_FEUDS[17].end.friends[4][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		……那我們一起等明天。	|……咁我哋一齊等明天。	+1
+299	chatter.f2b825b4d6	.BOND_FEUDS[17].end.rivals[0][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		兩隻女鬼每晚鬥笑、鬥唱、鬥伸手。	|	
+300	chatter.9315593ba3	.BOND_FEUDS[17].end.rivals[0][2]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		兩隻女鬼每晚比笑、比唱、比伸手。	|	
+301	chatter.63c2d29a7a	.BOND_FEUDS[17].end.rivals[1][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		你們可不可以小聲一點？	|你哋可唔可以細聲啲？	+1
+302	chatter.05a868a514	.BOND_FEUDS[17].end.rivals[2][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	A	嘻——	|	+2
+303	chatter.1407e0f6dd	.BOND_FEUDS[17].end.rivals[3][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		（手伸進阿福的屋子裡，關了燈）	|（隻手伸咗入阿福間屋，熄咗燈）	
+304	chatter.d9c7f4aa2b	.BOND_FEUDS[17].end.rivals[3][2]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		（手伸進阿福的房間，關了燈）	|	
+305	chatter.8f676e0bce	.BOND_FEUDS[17].end.united[0][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		「等人環節」算了三個小時，Bryan 自己走了。	|「等人環節」計咗三個鐘，Bryan 自己走咗。	
+306	chatter.5c0a6fd0e6	.BOND_FEUDS[17].end.united[0][2]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		「等人環節」計了三個鐘頭，Bryan 自己走了。	|	
+307	chatter.d09218e5d5	.BOND_FEUDS[17].end.united[1][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		……他走了。	|……佢走咗。	+1
+308	chatter.7252695a8b	.BOND_FEUDS[17].end.united[2][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		他說「明天再來」。	|佢話「明天再嚟」。	+1
+309	chatter.f6398c4ce5	.BOND_FEUDS[17].end.united[3][1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		兩隻女鬼對望一眼。那一晚，Bryan 在籃球場聽到很遠很遠的笑聲。	|	+1
+310	chatter.970378bbaf	.BOND_FEUDS[17].rb	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		誰才是香蕉園一姐？	|邊個先係香蕉園一姐？	
+311	chatter.becc2e43ce	.BOND_FEUDS[17].s1.a.lines[0]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	阿福	香蕉園是 Pontianak 的。	|香蕉園係 Pontianak 嘅。	
+312	chatter.efe2496136	.BOND_FEUDS[17].s1.a.lines[1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	B	那芒果樹是我的。（伸長手把整棵樹的芒果都摘走）	|咁芒果樹係我嘅。（伸長隻手攞走成棵樹嘅芒果）	
+313	chatter.9d25a763b2	.BOND_FEUDS[17].s1.b.lines[0]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	阿福	芒果樹和香蕉樹，一人一棵。	|芒果樹同香蕉樹，一人一棵。	
+314	chatter.3dd076f0c2	.BOND_FEUDS[17].s1.b.lines[1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	A	（笑了一聲）……你聽得出我在多遠嗎？	|（笑咗一聲）……你聽唔聽到我喺幾遠？	
+315	chatter.51f9a9dccd	.BOND_FEUDS[17].s1.lines[0]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	A	（撥長髮）香蕉園是我的地盤，sayang。	|（撥長髮）香蕉園係我嘅地盤，sayang。	
+316	chatter.be013fd054	.BOND_FEUDS[17].s1.lines[1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	B	（哼歌）我只是摘個芒果，不用這麼大反應。	|（哼歌）我只係摘個芒果，唔使咁大反應。	
+317	chatter.5ba469d6b0	.BOND_FEUDS[17].s1.lines[2]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	A	我的笑聲，越遠越大聲。	|我嘅笑聲，越遠越大聲。	
+318	chatter.bb1dfbdaf6	.BOND_FEUDS[17].s1.lines[3]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	B	我的手，可以伸到樓下摘芒果。	|我嘅手，可以伸到樓下摘芒果。	
+319	chatter.a04a8a5899	.BOND_FEUDS[17].s1.lines[4]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	A	……Alamak，你手長，我聲長。	|	
+320	chatter.7df1d19b2d	.BOND_FEUDS[17].s1.x.lines[0]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	Bryan	兄弟，這樣：選美！我當主持兼評審！	|兄弟，咁樣：選美！我做主持兼評判！	
+321	chatter.3a5949793d	.BOND_FEUDS[17].s2.a.lines[0]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	阿福	Pontianak 等得久一點……不對，等得專業一點。	|Pontianak 等得耐啲……唔係，等得專業啲。	
+322	chatter.f6182d8bf3	.BOND_FEUDS[17].s2.b.lines[0]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	阿福	Mae Nak 等得比較久。	|Mae Nak 等得耐啲。	
+323	chatter.f0d42b5d99	.BOND_FEUDS[17].s2.lines[0]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	旁白	兩隻女鬼同時在等一個人下班——各等各的。	|兩隻女鬼同時等緊一個人收工——各自等自己嘅。	
+324	chatter.0f05b01e04	.BOND_FEUDS[17].s2.lines[1]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	A	我等了一百年。	|我等咗一百年。	
+325	chatter.47aca2aff4	.BOND_FEUDS[17].s2.lines[2]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	B	我等了一百多年。	|我等咗一百幾年。	
+326	chatter.d17d01cd43	.BOND_FEUDS[17].s2.x.label	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]		Bryan：選美加一個「等人環節」	|Bryan：選美加多個「等人環節」	
+327	chatter.84a5fa9d6b	.BOND_FEUDS[17].s2.x.lines[0]	[F17 diva A=Pontianak=? B=Mae Nak=? x=bryan]	Bryan	下一個環節：誰等得久！我幫你們計時！	|下一個環節：邊個等得耐！我幫你哋計時！	
+328	chatter.975fde48c5	.BOND_FEUDS[1].end.friends[0][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		兩隻鬼最後選了二十二度，一個加件衣服，一個脫件衣服。	|兩隻鬼最後揀咗二十二度，一個加件衫，一個減件衫。	
+329	chatter.d55d098e3f	.BOND_FEUDS[1].end.friends[0][2]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		兩隻鬼最後選了二十二度，一個多穿一件，一個少穿一件。	|	
+330	chatter.7b26faa61d	.BOND_FEUDS[1].end.friends[1][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		恭喜，你們解決了全世界辦公室都解決不了的問題。	|恭喜，你哋解決咗全世界辦公室解決唔到嘅問題。	+1
+331	chatter.e772546d34	.BOND_FEUDS[1].end.rivals[0][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		遙控器而家分開兩邊：上半部歸凍死鬼，下半部歸中暑鬼。	|	
+332	chatter.10c29e2886	.BOND_FEUDS[1].end.rivals[0][2]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		遙控器現在分成兩半：上半部歸凍死鬼，下半部歸中暑鬼。	|	
+333	chatter.a3e9dfd35b	.BOND_FEUDS[1].end.rivals[1][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		那開關呢？	|咁開關掣呢？	
+334	chatter.7b23720e23	.BOND_FEUDS[1].end.rivals[1][2]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		那開關鍵呢？	|	
+335	chatter.55bbde20d0	.BOND_FEUDS[1].end.rivals[2][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		在中間。	|喺中間。	+1
+336	chatter.46536a30e1	.BOND_FEUDS[1].end.rivals[3][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		所以誰都開不了。	|所以冇人開到。	
+337	chatter.33db50b088	.BOND_FEUDS[1].end.rivals[3][2]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		所以沒人開得了。	|	
+338	chatter.16df31c09c	.BOND_FEUDS[1].end.united[0][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		凍死鬼和中暑鬼，第一次站在同一邊。	|凍死鬼同中暑鬼，第一次企喺同一邊。	+1
+339	chatter.2f04c3ac46	.BOND_FEUDS[1].end.united[1][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		龐總，你的辦公室有冷氣吧？	|龐總，你間辦公室有冷氣㗎？	+1
+340	chatter.c36feeb4e7	.BOND_FEUDS[1].end.united[2][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		幾度？	|	+1
+341	chatter.a1f2d72424	.BOND_FEUDS[1].end.united[3][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		……二十二度。	|	+1
+342	chatter.ce05b52cb7	.BOND_FEUDS[1].end.united[4][1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		當晚，兩隻鬼搬進了龐總的辦公室。	|當晚，兩隻鬼搬咗入龐總辦公室。	+1
+343	chatter.b48dce68db	.BOND_FEUDS[1].rb	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]		二十八度！	|	
+344	chatter.db2803875e	.BOND_FEUDS[1].s1.a.lines[0]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	阿福	二十八度。冷氣是用來不熱，不是用來冷到人的。	|二十八度。冷氣係用嚟唔熱，唔係用嚟凍親。	
+345	chatter.eff049b45c	.BOND_FEUDS[1].s1.a.lines[1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	B	（打開冰箱門，把頭塞進去）	|（打開雪櫃門，攝咗個頭入去）	
+346	chatter.df34bc6e10	.BOND_FEUDS[1].s1.b.lines[0]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	阿福	十六度。晚上睡覺要冷一點才睡得好。	|十六度。夜晚瞓覺要凍啲先瞓得好。	
+347	chatter.1316e7b03e	.BOND_FEUDS[1].s1.b.lines[1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	A	（裹了三條被子，再把阿福的被子也裹上）	|（裹咗三張被，再裹埋阿福張被）	
+348	chatter.7196500f9f	.BOND_FEUDS[1].s1.lines[0]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	旁白	村公所裝了第一台冷氣。遙控器只有一個。	|村公所裝咗第一部冷氣。遙控器得一個。	
+349	chatter.969daaa2cc	.BOND_FEUDS[1].s1.lines[1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	A	（發著抖）二十八度。不、不可以再低。	|（震震下）二十八度。唔、唔可以再低。	
+350	chatter.edbdcfffc3	.BOND_FEUDS[1].s1.lines[2]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	B	（擦汗）十六度。不可以再高。	|（抹汗）十六度。唔可以再高。	
+351	chatter.6c29f2cb62	.BOND_FEUDS[1].s1.lines[3]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	A	我凍死過一次，你知道是什麼感覺嗎？	|我凍死過一次，你知唔知咩感覺？	
+352	chatter.03fca40242	.BOND_FEUDS[1].s1.lines[4]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	B	我熱死過一次，你知道是什麼感覺嗎？	|我熱死過一次，你知唔知咩感覺？	
+353	chatter.7f81035e14	.BOND_FEUDS[1].s1.x.lines[0]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	龐總	根據數據，冷氣每降一度，成本上升百分之八。從今天起，冷氣——關掉。	|根據數據，冷氣費每降一度，成本升百分之八。由今日起，冷氣——熄。	
+354	chatter.4bbbc6ab1a	.BOND_FEUDS[1].s1.x.lines[1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	旁白	兩隻鬼同時看著龐總。	|兩隻鬼同時望住龐總。	
+355	chatter.f127f2e9c8	.BOND_FEUDS[1].s2.a.lines[0]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	阿福	遙控器交給凍死鬼保管。	|遙控器交俾凍死鬼保管。	
+356	chatter.9736671b59	.BOND_FEUDS[1].s2.b.lines[0]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	阿福	遙控器交給中暑鬼保管。	|遙控器交俾中暑鬼保管。	
+357	chatter.553ab386b9	.BOND_FEUDS[1].s2.lines[0]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	旁白	半夜三點，遙控器自己從二十八度跳到十六度，再跳回二十八度。	|半夜三點，遙控器自己由二十八度跳去十六度，再跳返二十八度。	
+358	chatter.50ea426df4	.BOND_FEUDS[1].s2.lines[1]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	A	你偷偷調低！	|	
+359	chatter.3bba0522ba	.BOND_FEUDS[1].s2.lines[2]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	B	你偷偷調高！	|	
+360	chatter.50e4d0d5bd	.BOND_FEUDS[1].s2.x.lines[0]	[F1 aircon A=凍死鬼=Frostbite Ghost B=中暑鬼=Heatstroke Ghost x=boss]	龐總	每做滿一百個壽包，開冷氣一分鐘。	|每做夠一百個壽包，開冷氣一分鐘。	
+361	chatter.22053192f4	.BOND_FEUDS[2].end.friends[0][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		兩隻鬼搵到合作方法：撐死鬼食，餓鬼王聞。	|	
+362	chatter.5167716dc8	.BOND_FEUDS[2].end.friends[0][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		兩隻鬼找到合作方式：撐死鬼吃，餓鬼王聞。	|	
+363	chatter.50c0b6df20	.BOND_FEUDS[2].end.friends[1][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		你食得越香，我聞得越飽。	|	
+364	chatter.93e549b203	.BOND_FEUDS[2].end.friends[1][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		你吃得越香，我聞得越飽。	|	
+365	chatter.32756865f1	.BOND_FEUDS[2].end.friends[2][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		你聞得越陶醉，我食得越有成功感。	|	
+366	chatter.4744d1665f	.BOND_FEUDS[2].end.friends[2][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		你聞得越陶醉，我吃得越有成就感。	|	
+367	chatter.cd0b66ae6b	.BOND_FEUDS[2].end.friends[3][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		……這是我見過最健康的飲食關係。	|……呢個係我見過最健康嘅飲食關係。	+1
+368	chatter.76df5486eb	.BOND_FEUDS[2].end.rivals[0][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		他在 buffet，我就在 buffet。	|佢喺 buffet，我就喺 buffet。	+1
+369	chatter.af1ccc8461	.BOND_FEUDS[2].end.rivals[1][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		他在廁所，我也要在廁所門口等著。	|佢喺廁所，我都要喺廁所門口等住。	
+370	chatter.22e62731cf	.BOND_FEUDS[2].end.rivals[1][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		他在廁所，我也要在廁所門口守著。	|	
+371	chatter.971341cd4a	.BOND_FEUDS[2].end.rivals[2][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		兩隻鬼從此在每一家 buffet 門口，比誰先到。	|兩隻鬼從此喺每一個 buffet 嘅門口，鬥早到。	
+372	chatter.75055b633e	.BOND_FEUDS[2].end.rivals[2][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		兩隻鬼從此在每一個 buffet 門口，比誰先到。	|	
+373	chatter.285e754589	.BOND_FEUDS[2].end.united[0][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		Bryan 那張「宣傳照」上，沒有一盤是有東西吃的。	|Bryan 張「宣傳相」上面，冇一碟有嘢食。	
+374	chatter.b6a0c8f156	.BOND_FEUDS[2].end.united[0][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		Bryan 的「宣傳照」上，沒有一盤有食物。	|	
+375	chatter.a8de5890ba	.BOND_FEUDS[2].end.united[1][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		兄弟，你說過不吃的。	|兄弟，你講過唔食。	
+376	chatter.b32c89e106	.BOND_FEUDS[2].end.united[1][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		兄弟，你說過不吃。	|	
+377	chatter.b0609c6343	.BOND_FEUDS[2].end.united[2][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		你拍完照，那盤東西去哪了？	|你影完相，碟嘢去咗邊？	
+378	chatter.c54795887c	.BOND_FEUDS[2].end.united[2][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		你拍完照，菜去哪裡了？	|	
+379	chatter.bc36873e06	.BOND_FEUDS[2].end.united[3][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		……呢個叫「打卡」。	|	
+380	chatter.600a5d0199	.BOND_FEUDS[2].end.united[3][2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		……這叫「打卡」。	|	
+381	chatter.68ac1e289f	.BOND_FEUDS[2].end.united[4][1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		當晚，兩隻鬼坐在 Bryan 床邊，一個吃，一個聞，聞到天亮。	|當晚，兩隻鬼坐喺 Bryan 床邊，一個食，一個聞，聞到天光。	+1
+382	chatter.ea2e8769fe	.BOND_FEUDS[2].rb	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]		不要搶我那份！	|唔好搶我嗰份！	
+383	chatter.5fd75cf5bb	.BOND_FEUDS[2].s1.a.lines[0]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	阿福	撐死鬼先吃，他吃得快。	|撐死鬼先食，佢食得快。	
+384	chatter.9368166104	.BOND_FEUDS[2].s1.a.lines[1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	旁白	十分鐘後，buffet 全空了。餓鬼王對著空盤，聞了一整晚。	|十分鐘後，buffet 冇晒。餓鬼王對住空盤，聞咗成晚。	
+385	chatter.64fdb3084b	.BOND_FEUDS[2].s1.b.lines[0]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	阿福	餓鬼王先，他等了五百年。	|餓鬼王先，佢等咗五百年。	
+386	chatter.ec7b1ab36c	.BOND_FEUDS[2].s1.b.lines[1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	旁白	餓鬼王吃了一粒米，用了兩個鐘頭。撐死鬼在後面餓到想再死一次。	|餓鬼王食咗一粒米，用咗兩個鐘。撐死鬼喺後面餓到想死第二次。	
+387	chatter.5db0f3b30f	.BOND_FEUDS[2].s1.lines[0]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	旁白	七月十四鬼節，村裡擺 buffet。	|	
+388	chatter.ba818d795b	.BOND_FEUDS[2].s1.lines[1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	A	（排第一個）我一個鐘頭可以吃八十個包。	|（排第一）我一個鐘可以食八十個包。	
+389	chatter.bf3fc7096e	.BOND_FEUDS[2].s1.lines[2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	B	我的喉嚨細過針，一個鐘頭吃半粒米。	|我喉嚨細過針，一個鐘食半粒米。	
+390	chatter.3238a23065	.BOND_FEUDS[2].s1.lines[3]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	B	但我餓了五百年。這個 buffet，我有優先權！	|但係我餓咗五百年。呢個 buffet，我有優先權！	
+391	chatter.55c1e186ce	.BOND_FEUDS[2].s1.lines[4]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	A	優先權是給吃得下的！	|優先權係俾食得落嘅！	
+392	chatter.cfa3c2fbed	.BOND_FEUDS[2].s1.x.lines[0]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	Bryan	兄弟，這樣吧：進球的先吃。我來旁述。	|兄弟，咁樣啦：入波嘅先食。我做旁述。	
+393	chatter.556a02d3c4	.BOND_FEUDS[2].s1.x.lines[1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	旁白	比賽期間，Bryan 一個人吃光了整個 buffet。	|比賽期間，Bryan 一個人食晒成個 buffet。	
+394	chatter.ca7dddee70	.BOND_FEUDS[2].s2.a.lines[0]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	阿福	撐死鬼先，但是限時十分鐘。	|撐死鬼先，但係限時十分鐘。	
+395	chatter.58742fa016	.BOND_FEUDS[2].s2.b.lines[0]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	阿福	餓鬼王先，但是限吃一粒米。	|餓鬼王先，但係限食一粒米。	
+396	chatter.f666460312	.BOND_FEUDS[2].s2.lines[0]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	旁白	第二年鬼節，兩隻鬼一早已經站在 buffet 桌前面。	|第二年鬼節，兩隻鬼一早已經喺 buffet 枱前面企定。	
+397	chatter.5c533d6cf7	.BOND_FEUDS[2].s2.lines[1]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	A	今年我不讓。	|今年我唔讓。	
+398	chatter.422052e571	.BOND_FEUDS[2].s2.lines[2]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	B	今年我也不讓。	|今年我都唔讓。	
+399	chatter.0d06df817a	.BOND_FEUDS[2].s2.x.lines[0]	[F2 buffet A=撐死鬼=All-You-Can-Eat Ghost B=餓鬼王=餓鬼王 x=bryan]	Bryan	今年我不吃！我只拍照，幫大家宣傳。	|今年我唔食！我淨係影相，幫大家宣傳。	
+400	chatter.ca1dffd6dd	.BOND_FEUDS[3].end.friends[0][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		討債鬼開始每日陪賭鬼包包，一個包，一個數。	|	
+401	chatter.10e9143fa1	.BOND_FEUDS[3].end.friends[0][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		討債鬼開始每天陪賭鬼包包子，一個包，一個數。	|	
+402	chatter.08136e4bf1	.BOND_FEUDS[3].end.friends[1][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		你包一個，我刪一蚊。	|	
+403	chatter.115a7bae3a	.BOND_FEUDS[3].end.friends[1][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		你包一個，我劃掉一塊。	|	
+404	chatter.1766be50f3	.BOND_FEUDS[3].end.friends[2][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		那我還要包多久？	|咁我仲要包幾耐？	+1
+405	chatter.5ecf7301ca	.BOND_FEUDS[3].end.friends[3][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		三十八年。	|	+1
+406	chatter.0fcdef1b1f	.BOND_FEUDS[3].end.friends[4][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		……也不算差，起碼有帳可算。	|……都唔算差，有得計數。	
+407	chatter.003c72d732	.BOND_FEUDS[3].end.friends[4][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		……也不算差，至少有個數。	|	
+408	chatter.59ba3f779a	.BOND_FEUDS[3].end.rivals[0][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		兩隻鬼從此日日見面：一個追數，一個借錢。	|	
+409	chatter.35ea278275	.BOND_FEUDS[3].end.rivals[0][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		兩隻鬼從此天天見面：一個討債，一個借錢。	|	
+410	chatter.b37b631cbd	.BOND_FEUDS[3].end.rivals[1][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		討債鬼，可不可以借我一塊錢？	|討債鬼，可唔可以借我一蚊？	
+411	chatter.8b1fea8865	.BOND_FEUDS[3].end.rivals[1][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		討債鬼，可以借我一塊嗎？	|	
+412	chatter.d91f3cbeee	.BOND_FEUDS[3].end.rivals[2][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		……（寫低）四萬八千零一。	|	
+413	chatter.9c58207273	.BOND_FEUDS[3].end.rivals[2][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		……（寫下）四萬八千零一。	|	
+414	chatter.4025bb7177	.BOND_FEUDS[3].end.united[0][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		賭鬼有限公司上市第一日，股價跌九成。	|	
+415	chatter.89e884f9e1	.BOND_FEUDS[3].end.united[0][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		賭鬼有限公司上市第一天，股價跌了九成。	|	
+416	chatter.deb39c16b0	.BOND_FEUDS[3].end.united[1][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		龐總，你賣了多少股？	|龐總，你賣咗幾多股？	+1
+417	chatter.ccb8604885	.BOND_FEUDS[3].end.united[2][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		全部？	|	+1
+418	chatter.5822e319a2	.BOND_FEUDS[3].end.united[3][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		……呢個叫「套現」。	|	
+419	chatter.97206b4541	.BOND_FEUDS[3].end.united[3][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		……這叫「套現」。	|	
+420	chatter.6d2f7f791f	.BOND_FEUDS[3].end.united[4][1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		當晚，龐總家門口多了兩道紅油漆。	|當晚，龐總門口多咗兩道紅油。	
+421	chatter.5768d11ef7	.BOND_FEUDS[3].end.united[4][2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]		當晚，龐總門口多了兩道紅油。	|	
+422	chatter.d24db585e9	.BOND_FEUDS[3].rb	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	B	還錢！	|	+2
+423	chatter.a7cbaaa750	.BOND_FEUDS[3].s1.a.lines[0]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	阿福	給他一次機會。	|畀佢一次機會。	
+424	chatter.2f639f23a5	.BOND_FEUDS[3].s1.a.lines[1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	旁白	賭鬼擲骰子。結果：欠四萬八。	|賭鬼擲骰。結果：欠四萬八。	
+425	chatter.b710657089	.BOND_FEUDS[3].s1.b.lines[0]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	阿福	欠債還錢，天經地義。	|	
+426	chatter.5dd14fb3cf	.BOND_FEUDS[3].s1.b.lines[1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	A	（翻遍口袋）……我只剩一顆骰子。	|（翻晒口袋）……我得返一粒骰仔。	
+427	chatter.495bc613b6	.BOND_FEUDS[3].s1.b.lines[2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	B	那我收骰子。	|咁我收骰仔。	
+428	chatter.d7ed7fa2dc	.BOND_FEUDS[3].s1.lines[0]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	B	（抖一抖欠單）賭鬼！你欠我三萬八！	|（抖一抖張欠單）賭鬼！你欠我三萬八！	
+429	chatter.38dd490f9e	.BOND_FEUDS[3].s1.lines[1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	A	再借我一萬，這一把一定翻本，一次還你四萬。	|再借我一萬，今鋪一定翻本，一次過還你四萬。	
+430	chatter.1c614754fd	.BOND_FEUDS[3].s1.lines[2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	B	你上次也是這樣說。	|你上次都係咁講。	
+431	chatter.05aa728517	.BOND_FEUDS[3].s1.lines[3]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	A	上次差一點點。	|上次差少少。	
+432	chatter.d67c5cf88d	.BOND_FEUDS[3].s1.x.lines[0]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	龐總	債務重組：賭鬼欠的錢，轉成公司股份。	|債務重組：賭鬼欠嘅錢，轉為公司股份。	
+433	chatter.2b8c98d9a3	.BOND_FEUDS[3].s1.x.lines[1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	B	什麼公司？	|咩公司？	
+434	chatter.c2b33ae49f	.BOND_FEUDS[3].s1.x.lines[2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	龐總	賭鬼有限公司。	|	
+435	chatter.f0cc2ed2f9	.BOND_FEUDS[3].s2.a.lines[0]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	阿福	紅油算你的，運氣也算你的。	|紅油算你嘅，運氣都算你嘅。	
+436	chatter.14294002f4	.BOND_FEUDS[3].s2.b.lines[0]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	阿福	叫他做工抵債，每天幫包子鋪包一百個包。	|叫佢做嘢抵債，每日幫包子鋪包一百個包。	
+437	chatter.5de8bcdfce	.BOND_FEUDS[3].s2.lines[0]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	旁白	討債鬼在賭鬼門口刷了一道紅油：「還錢」。	|討債鬼喺賭鬼門口刷咗一道紅油：「還錢」。	
+438	chatter.b095ccfb5d	.BOND_FEUDS[3].s2.lines[1]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	A	紅色？好兆頭！今天一定贏！	|紅色？好意頭！今日一定贏！	
+439	chatter.489bf61000	.BOND_FEUDS[3].s2.lines[2]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	B	……他連紅油都當成好運。	|……佢連紅油都當係好運。	
+440	chatter.7cb7598eab	.BOND_FEUDS[3].s2.x.lines[0]	[F3 debt A=賭鬼=賭鬼 B=討債鬼=討債鬼 x=boss]	龐總	賭鬼有限公司今天上市。招股價：三萬八。	|賭鬼有限公司今日上市。招股價：三萬八。	
+441	chatter.d69c1a7469	.BOND_FEUDS[4].end.friends[0][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		兩隻鬼開了一個「省錢互助會」。	|兩隻鬼開咗一個「慳錢互助會」。	+1
+442	chatter.a27b623ff1	.BOND_FEUDS[4].end.friends[1][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		我教他怎樣沒錢也能過日子。	|我教佢點樣冇錢都過到日子。	+1
+443	chatter.620b475463	.BOND_FEUDS[4].end.friends[2][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		我教他怎樣有錢也裝沒錢。	|我教佢點樣有錢都扮冇錢。	+1
+444	chatter.6be13c5397	.BOND_FEUDS[4].end.friends[3][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		……你們是全村理財能力最強的組合。	|……你哋係全村理財能力最強嘅組合。	+1
+445	chatter.708dcbfc45	.BOND_FEUDS[4].end.rivals[0][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		他有錢，但比我還窮。	|佢有錢，但係比我更窮。	
+446	chatter.9156c0d2ba	.BOND_FEUDS[4].end.rivals[0][2]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		他有錢，但比我更窮。	|	
+447	chatter.3c880bb2c5	.BOND_FEUDS[4].end.rivals[1][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		他沒錢，但比我還會花。	|佢冇錢，但係比我更大使。	
+448	chatter.6c0ac63481	.BOND_FEUDS[4].end.rivals[1][2]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		他沒錢，但比我更會花。	|	
+449	chatter.244d27672d	.BOND_FEUDS[4].end.rivals[2][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		兩隻鬼為了比誰比較省，比了一整年。結果兩隻都沒花過一塊錢。	|兩隻鬼為咗邊個比較慳，鬥咗成年。結果兩隻都冇使過一蚊。	
+450	chatter.53802426ba	.BOND_FEUDS[4].end.rivals[2][2]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		兩隻鬼為了誰比較省，鬥了一整年。結果兩隻都沒花過一塊錢。	|	
+451	chatter.aee9c3f45a	.BOND_FEUDS[4].end.united[0][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		兩隻鬼發現，HR 墊付的那筆錢，記在他們兩個的薪水裡扣。	|兩隻鬼發現，HR 墊支嗰筆錢，記咗喺佢哋兩個嘅人工度扣。	+1
+452	chatter.6632d9648f	.BOND_FEUDS[4].end.united[1][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		我沒有薪水。	|我冇人工。	
+453	chatter.c3139f217b	.BOND_FEUDS[4].end.united[3][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		所以你們欠公司的，一式三份～	|所以你哋欠公司，一式三份～	
+454	chatter.6387236e45	.BOND_FEUDS[4].end.united[3][2]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		所以你們欠公司，一式三份～	|	
+455	chatter.512e60cbcc	.BOND_FEUDS[4].end.united[4][1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		當晚，兩隻鬼聯手把墊付單據吞進了肚子。	|當晚，兩隻鬼聯手將墊支單據食咗落肚。	
+456	chatter.bc825c287f	.BOND_FEUDS[4].end.united[4][2]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		當晚，兩隻鬼聯手把墊付單據吃下了肚。	|	
+457	chatter.79a880773a	.BOND_FEUDS[4].rb	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	A	你出錢！	|	+2
+458	chatter.c7320750fd	.BOND_FEUDS[4].s1.a.lines[0]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	阿福	沒錢不要緊，心意最要緊。	|冇錢唔緊要，心意最緊要。	
+459	chatter.f2821160ce	.BOND_FEUDS[4].s1.a.lines[1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	B	那我也出心意。	|咁我都出心意。	
+460	chatter.ac4f11ef38	.BOND_FEUDS[4].s1.b.lines[0]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	阿福	不出也沒關係，不要吃就好。	|唔夾唔緊要，唔好食就得。	
+461	chatter.42d3a236dc	.BOND_FEUDS[4].s1.b.lines[1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	B	（馬上掏出五塊）……我有心意。	|（即刻掏出五蚊）……我有心意。	
+462	chatter.bba3754bc2	.BOND_FEUDS[4].s1.lines[0]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	旁白	村裡湊錢買生日蛋糕給小紙，每隻鬼出五塊。	|村入面夾錢買生日蛋糕俾小紙，每隻鬼夾五蚊。	
+463	chatter.8ebb6007d0	.BOND_FEUDS[4].s1.lines[1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	A	（翻出口袋）我只有兩毛錢。	|（翻出口袋）我得兩毫子。	
+464	chatter.2d5cbaaafe	.BOND_FEUDS[4].s1.lines[2]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	B	我有，但是我不出。	|我有，但係我唔夾。	
+465	chatter.adc3ea53bf	.BOND_FEUDS[4].s1.lines[3]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	A	你有錢為什麼不出？	|你有錢點解唔夾？	
+466	chatter.e1290c3957	.BOND_FEUDS[4].s1.lines[4]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	B	因為有錢不是給人知道的。	|因為有錢唔係俾人知嘅。	
+467	chatter.b21e9918c9	.BOND_FEUDS[4].s1.x.label	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]		請冼小姐訂一條「湊錢政策」	|請冼小姐定一個「夾錢政策」	
+468	chatter.5f92c2dde8	.BOND_FEUDS[4].s1.x.lines[0]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	冼小姐	新政策：湊錢按薪水比例計算。	|新政策：夾錢按人工比例計。	
+469	chatter.026a81b530	.BOND_FEUDS[4].s1.x.lines[1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	A	我沒薪水。	|我冇人工。	+1
+470	chatter.03b693d2dd	.BOND_FEUDS[4].s1.x.lines[2]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	B	我也沒有。	|我都冇。	+2
+471	chatter.6e59c895ee	.BOND_FEUDS[4].s1.x.lines[3]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	冼小姐	……那由 HR 先墊付。	|……咁由 HR 先墊支。	
+472	chatter.75faac5b86	.BOND_FEUDS[4].s2.a.lines[0]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	阿福	窮鬼吃大塊的。	|窮鬼食大件。	
+473	chatter.f41950a413	.BOND_FEUDS[4].s2.b.lines[0]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	阿福	孤寒鬼吃大塊的。	|孤寒鬼食大件。	
+474	chatter.4a6943d677	.BOND_FEUDS[4].s2.lines[0]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	旁白	蛋糕到了。分蛋糕的時候，兩隻鬼同時伸手。	|蛋糕到咗。分蛋糕嗰陣，兩隻鬼同時伸手。	
+475	chatter.cfa067075c	.BOND_FEUDS[4].s2.lines[1]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	A	我沒錢，所以要吃多一點，省一餐飯。	|我冇錢，所以要食多啲，慳返餐飯。	
+476	chatter.3599b19270	.BOND_FEUDS[4].s2.lines[2]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	B	我有出錢，所以要吃多一點，吃回本。	|我有出錢，所以要食多啲，食返夠本。	
+477	chatter.2d666f5716	.BOND_FEUDS[4].s2.x.lines[0]	[F4 poor A=窮鬼=窮鬼 B=孤寒鬼=孤寒鬼 x=hr]	冼小姐	最大塊歸 HR，因為是 HR 墊付的。	|最大件歸 HR，因為係 HR 墊支。	
+478	chatter.8c0d8483a3	.BOND_FEUDS[5].end.friends[0][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		兩隻鬼合作辦了一場「水果安全講座」，教人走在樹下要抬頭。	|兩隻鬼合作開咗間「生果安全講座」，教人行樹下要岳高頭。	
+479	chatter.c735d3aab9	.BOND_FEUDS[5].end.friends[0][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		兩隻鬼合作辦了「水果安全講座」，教人走在樹下要抬頭。	|	
+480	chatter.e29aac367f	.BOND_FEUDS[5].end.friends[1][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		看到椰子，往左閃。	|睇到椰子，向左閃。	+1
+481	chatter.c793292639	.BOND_FEUDS[5].end.friends[2][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		聞到榴槤，向右閃。	|	
+482	chatter.11358c2dca	.BOND_FEUDS[5].end.friends[2][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		聞到榴槤，往右閃。	|	
+483	chatter.864847f820	.BOND_FEUDS[5].end.friends[3][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		兩樣一起來呢？	|兩樣一齊嚟呢？	+1
+484	chatter.26b37ff328	.BOND_FEUDS[5].end.friends[5][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		那就歡迎你加入我們。	|咁就歡迎你加入我哋。	+1
+485	chatter.99b49cd4c2	.BOND_FEUDS[5].end.rivals[0][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		兩隻鬼到現在還在比：每天記下香蕉園哪種水果掉得比較多。	|兩隻鬼到而家仲喺度鬥：每日記低香蕉園邊種生果跌得多。	
+486	chatter.e935356d1c	.BOND_FEUDS[5].end.rivals[0][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		兩隻鬼到現在還在比：每天記錄香蕉園哪種水果掉得多。	|	
+487	chatter.c4386d4380	.BOND_FEUDS[5].end.rivals[1][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		今日椰子三個。	|	
+488	chatter.0ab613d378	.BOND_FEUDS[5].end.rivals[1][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		今天椰子三個。	|	
+489	chatter.2caec24c41	.BOND_FEUDS[5].end.rivals[2][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		香蕉園沒有榴槤樹的。	|香蕉園冇榴槤樹㗎。	
+490	chatter.f2f503bcb5	.BOND_FEUDS[5].end.rivals[2][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		香蕉園沒有榴槤樹啊。	|	
+491	chatter.071b71de3f	.BOND_FEUDS[5].end.rivals[3][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		所以你輸。	|	
+492	chatter.3b0a12cad6	.BOND_FEUDS[5].end.rivals[3][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		所以你輸了。	|	
+493	chatter.3428faa0d5	.BOND_FEUDS[5].end.united[0][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		Bryan 站在樹下，一顆椰子和一顆榴槤同時砸中他。	|Bryan 企喺樹下面，一個椰子同一個榴槤同時跌中佢。	
+494	chatter.45c2f723f2	.BOND_FEUDS[5].end.united[0][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		Bryan 站在樹下，一個椰子和一個榴槤同時砸中他。	|	
+495	chatter.9f341a8802	.BOND_FEUDS[5].end.united[1][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		（記錄）椰子：一個包。	|	+1
+496	chatter.fe6e0fea90	.BOND_FEUDS[5].end.united[2][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		（記錄）榴槤：一百個窿。	|	
+497	chatter.eb0c41e255	.BOND_FEUDS[5].end.united[2][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		（記錄）榴槤：一百個洞。	|	
+498	chatter.a9b87e3ef6	.BOND_FEUDS[5].end.united[3][1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		……兄弟，這一球……算你們兩個進的。	|……兄弟，呢球……算你哋兩個入。	
+499	chatter.8913dfd0aa	.BOND_FEUDS[5].end.united[3][2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		……兄弟，這一球……算你們兩個進。	|	
+500	chatter.7beaadc54d	.BOND_FEUDS[5].rb	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]		小心頭上！	|小心頭頂！	
+501	chatter.01ae4c7af6	.BOND_FEUDS[5].s1.a.lines[0]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	阿福	椰子贏。從物理上說，重量就是正義。	|椰子贏。物理上講，重量就係正義。	
+502	chatter.060de272ac	.BOND_FEUDS[5].s1.a.lines[1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	B	（冷笑）你沒試過被貓山王打中。	|（冷笑）你未試過俾貓山王打中。	
+503	chatter.4acd1e59f2	.BOND_FEUDS[5].s1.b.lines[0]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	阿福	榴槤贏，它有刺。	|榴槤贏，佢有刺。	
+504	chatter.76ba1cc889	.BOND_FEUDS[5].s1.b.lines[1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	A	（指著自己頭上的包）我這個包，是十米高的尊嚴。	|（指住自己個包）我呢個包，係十米高嘅尊嚴。	
+505	chatter.15c5fb50e4	.BOND_FEUDS[5].s1.lines[0]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	A	椰子從十米高掉下來，力度是榴槤的三倍。	|椰子由十米高跌落嚟，力度係榴槤嘅三倍。	
+506	chatter.f510a45b4f	.BOND_FEUDS[5].s1.lines[1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	B	榴槤有刺。你頭上只有一個包，我頭上有一百個洞。	|榴槤有刺。你個頭得一個包，我個頭有一百個窿。	
+507	chatter.be73e8a251	.BOND_FEUDS[5].s1.lines[2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	A	椰子連殼帶水，殺完還能喝。	|椰子連殼帶水，殺完仲有得飲。	
+508	chatter.3be4858997	.BOND_FEUDS[5].s1.lines[3]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	B	榴槤殺完，還能吃，還比你貴。	|榴槤殺完，仲有得食，仲貴過你。	
+509	chatter.95615048c6	.BOND_FEUDS[5].s1.x.lines[0]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	Bryan	兄弟，我用籃球幫你們測：從十米丟下來，看看多痛。	|兄弟，我用籃球幫你哋試：由十米掉落嚟，睇吓幾痛。	
+510	chatter.208e999f49	.BOND_FEUDS[5].s1.x.lines[1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	旁白	Bryan 把球丟上天。球沒掉下來，因為卡在椰子樹上了。	|Bryan 將個波掉上天。個波冇跌返落嚟，因為卡咗喺椰樹度。	
+511	chatter.2677ed7600	.BOND_FEUDS[5].s2.a.lines[0]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	阿福	椰子那塊牌子掛高一點。	|椰子嗰個牌掛高啲。	
+512	chatter.22f68c6e78	.BOND_FEUDS[5].s2.b.lines[0]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	阿福	榴槤那塊牌子寫大一點。	|榴槤嗰個牌寫大啲。	
+513	chatter.98498930b7	.BOND_FEUDS[5].s2.lines[0]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	旁白	香蕉園多了兩塊告示牌。	|香蕉園多咗兩個告示牌。	
+514	chatter.9cde63c220	.BOND_FEUDS[5].s2.lines[1]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	A	「小心椰子，十米殺傷力」。	|	
+515	chatter.9ffc51bbf0	.BOND_FEUDS[5].s2.lines[2]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	B	「小心榴槤，一百個傷口」。	|	
+516	chatter.ee7f2349d6	.BOND_FEUDS[5].s2.x.lines[0]	[F5 fruit A=椰子砸死鬼=Coconut-Bonk Ghost B=榴槤砸死鬼=Durian-Bonk Ghost x=bryan]	Bryan	這次我站在樹下，親身體驗！	|今次我企喺樹下面，親身體驗！	
+517	chatter.853b391e40	.BOND_FEUDS[6].end.friends[0][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		兩隻鬼搵到分工：雷劈鬼負責大光燈，電死鬼負責手機叉電。	|	
+518	chatter.584c2ec2ea	.BOND_FEUDS[6].end.friends[0][2]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		兩隻鬼找到分工：雷劈鬼負責大燈，電死鬼負責手機充電。	|	
+519	chatter.93c3fcb8dc	.BOND_FEUDS[6].end.friends[1][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		一個負責夠勁。	|	
+520	chatter.2f97318a5f	.BOND_FEUDS[6].end.friends[1][2]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		一個負責夠力。	|	
+521	chatter.ec1f666004	.BOND_FEUDS[6].end.friends[2][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		一個負責夠穩定。	|	+1
+522	chatter.9fb305b508	.BOND_FEUDS[6].end.friends[3][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		你們是全村第一座發電廠。	|你哋係全村第一間發電廠。	
+523	chatter.76bc705f76	.BOND_FEUDS[6].end.friends[3][2]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		你們是全村第一間發電廠。	|	
+524	chatter.3b1e49be17	.BOND_FEUDS[6].end.rivals[0][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		他一開燈，我就打雷。	|佢一開燈，我就打雷。	+1
+525	chatter.351de0dbec	.BOND_FEUDS[6].end.rivals[1][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		他一打雷，我就跳電。	|佢一打雷，我就跳掣。	+1
+526	chatter.49fedcf551	.BOND_FEUDS[6].end.rivals[2][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		落魄村從此每晚都很亮，不過是一閃一閃的那種。	|落魄村從此晚晚都好光，不過係一閃一閃嗰種。	
+527	chatter.f095eaaffd	.BOND_FEUDS[6].end.rivals[2][2]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		落魄村從此每晚都很亮，只不過是一閃一閃的那種。	|	
+528	chatter.891ca06ace	.BOND_FEUDS[6].end.united[0][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		龐總辦公室的電錶，突然轉得飛快。	|龐總辦公室嘅電錶，突然轉得好快。	+1
+529	chatter.6c3d16f22e	.BOND_FEUDS[6].end.united[1][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		龐總，聽講你部冷氣好耗電。	|	
+530	chatter.67d9eb3864	.BOND_FEUDS[6].end.united[1][2]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		龐總，聽說你的冷氣很耗電。	|	
+531	chatter.b319c1a2ea	.BOND_FEUDS[6].end.united[2][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		我們幫你「供電」。	|我哋幫你「供電」。	+1
+532	chatter.7df00c760e	.BOND_FEUDS[6].end.united[3][1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		……（盯著燒壞的平板）時薪……可以談。	|……（望住爆咗嘅平板）時薪……可以傾。	
+533	chatter.77b446c9e8	.BOND_FEUDS[6].end.united[3][2]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		……（看著燒焦的平板）時薪……可以談。	|	
+534	chatter.146c466f53	.BOND_FEUDS[6].rb	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		我才是最有電的那個！	|我先係最有電嗰個！	
+535	chatter.5c4909121f	.BOND_FEUDS[6].s1.a.lines[0]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	阿福	雷劈鬼贏，天然能源。	|	
+536	chatter.8c22fac61b	.BOND_FEUDS[6].s1.a.lines[1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	B	天然？你只是不用繳錢而已。	|天然？你唔使交錢咋嘛。	
+537	chatter.b13516d5a9	.BOND_FEUDS[6].s1.b.lines[0]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	阿福	電死鬼贏，有帳單為證。	|電死鬼贏，有單據為證。	
+538	chatter.f2acb6e2a9	.BOND_FEUDS[6].s1.b.lines[1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	A	（撐開破傘）我的帳單在天上。	|（撐開爛遮）我嘅單據喺天上。	
+539	chatter.11f0252bee	.BOND_FEUDS[6].s1.lines[0]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	A	（頭頂冒煙）我被雷劈中，十億伏特。	|（頭頂冒煙）我俾雷劈中，十億伏特。	
+540	chatter.fb43563eba	.BOND_FEUDS[6].s1.lines[1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	B	（頭髮全炸）我被插座電到，兩百四十伏特。	|（頭髮爆晒）我俾插蘇電中，二百四十伏特。	
+541	chatter.f7ea0accbd	.BOND_FEUDS[6].s1.lines[2]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	A	所以我比你有電四百萬倍。	|	
+542	chatter.5158d9f603	.BOND_FEUDS[6].s1.lines[3]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	B	但你那一下只有一秒。我那一下，繳了一個月電費。	|但係你嗰下得一秒。我嗰下，交咗一個月電費。	
+543	chatter.b31a6b2d58	.BOND_FEUDS[6].s1.x.lines[0]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	龐總	好。從今天起，村裡所有電燈，由你們兩個負責供電。	|好。由今日起，村入面所有電燈，由你哋兩個負責供電。	
+544	chatter.f0b2530ec0	.BOND_FEUDS[6].s2.a.lines[0]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	阿福	雷劈鬼，你先頂著。	|雷劈鬼，你頂住先。	
+545	chatter.39dcbed4aa	.BOND_FEUDS[6].s2.b.lines[0]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	阿福	電死鬼，插座在那邊。	|電死鬼，插蘇喺嗰度。	
+546	chatter.b1377b0641	.BOND_FEUDS[6].s2.lines[0]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	旁白	某晚村裡停電。兩隻鬼同時衝出來。	|某晚村入面停電。兩隻鬼同時衝出嚟。	
+547	chatter.7eb6150dab	.BOND_FEUDS[6].s2.lines[1]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	A	我來！	|我嚟！	
+548	chatter.c49def1c48	.BOND_FEUDS[6].s2.lines[2]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	B	交給我！	|我嚟！	
+549	chatter.fd98d617c2	.BOND_FEUDS[6].s2.x.label	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]		龐總：兩個一起頂，按時薪計	|龐總：兩個一齊頂，按時薪計	
+550	chatter.061371e941	.BOND_FEUDS[6].s2.x.lines[0]	[F6 volt A=雷劈鬼=Lightning-Rod Ghost B=電死鬼=Short-Circuit Ghost x=boss]	龐總	供電時薪：零。因為是內部資源。	|供電時薪：零。因為係內部資源。	
+551	chatter.76181d2f02	.BOND_FEUDS[7].end.friends[0][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		嚇死鬼終於試著笑了。笑完，他把自己嚇了一跳。	|嚇死鬼終於試咗笑。笑完，佢自己俾自己嚇親。	
+552	chatter.6890531f6a	.BOND_FEUDS[7].end.friends[0][2]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		嚇死鬼終於試著笑了。笑完，他被自己嚇到了。	|	
+553	chatter.9e68d0b37a	.BOND_FEUDS[7].end.friends[1][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		哈哈哈！你笑起來好可愛！	|哈哈哈！你笑起上嚟好可愛！	+1
+554	chatter.4ccb8fce87	.BOND_FEUDS[7].end.friends[2][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		……（又彈了一下，但這次是笑著彈）	|……（又彈一次，但今次係笑住彈）	
+555	chatter.50f9c9f2f7	.BOND_FEUDS[7].end.friends[2][2]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		……（又跳一次，但這次是笑著跳）	|	
+556	chatter.00f4d92e1a	.BOND_FEUDS[7].end.friends[3][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		好。全村最吵的組合誕生了。	|好。全村最吵嘅組合誕生咗。	+1
+557	chatter.4e990816ec	.BOND_FEUDS[7].end.rivals[0][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		他一嚇，我就笑。	|佢一嚇，我就笑。	+1
+558	chatter.6f60256d15	.BOND_FEUDS[7].end.rivals[1][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		他一笑，我就嚇。	|佢一笑，我就嚇。	+1
+559	chatter.b80721708f	.BOND_FEUDS[7].end.rivals[2][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		村裡從此多了一台永動機。	|村入面從此多咗一部永動機。	+1
+560	chatter.5294fba8a3	.BOND_FEUDS[7].end.united[0][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		看到第一千頁，兩隻鬼終於沒笑，也沒怕。	|睇到第一千頁，兩隻鬼終於冇笑，亦冇驚。	
+561	chatter.4beb6dd8d1	.BOND_FEUDS[7].end.united[0][2]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		看到第一千頁，兩隻鬼終於不笑，也不怕了。	|	
+562	chatter.5385b8c8d2	.BOND_FEUDS[7].end.united[1][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		……他們寫得好悶。	|……佢哋寫得好悶。	+1
+563	chatter.80af211881	.BOND_FEUDS[7].end.united[2][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		……悶到我都不怕了。	|……悶到我唔驚。	
+564	chatter.fe4b381b80	.BOND_FEUDS[7].end.united[2][2]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		……悶到我不怕了。	|	
+565	chatter.24711b3bd4	.BOND_FEUDS[7].end.united[3][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		恭喜兩位，情緒管理成功～	|	+1
+566	chatter.a5f2e70dec	.BOND_FEUDS[7].end.united[4][1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		兩隻鬼從此一起坐在 HR 門口，面無表情，一直盯著冼小姐。冼小姐很怕。	|兩隻鬼從此一齊坐喺 HR 門口，面無表情，一直望住冼小姐。冼小姐好驚。	+1
+567	chatter.ea2c206828	.BOND_FEUDS[7].rb	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		哈哈哈——哇啊！	|哈哈哈——哇呀！	
+568	chatter.859a780a8d	.BOND_FEUDS[7].s1.a.lines[0]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	阿福	笑是好事，大家放輕鬆。	|笑係好事，大家放鬆啲。	
+569	chatter.ead21ef747	.BOND_FEUDS[7].s1.a.lines[1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	B	（彈到天花板上，跟天花姐打了個招呼）	|（彈到上咗天花板，同天花姐打個招呼）	
+570	chatter.47965691b4	.BOND_FEUDS[7].s1.b.lines[0]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	阿福	笑死鬼，你笑小聲一點。	|笑死鬼，你細聲啲笑。	
+571	chatter.7f68b970e7	.BOND_FEUDS[7].s1.b.lines[1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	A	（小小聲）嘻嘻嘻嘻嘻嘻……	|（細細聲）嘻嘻嘻嘻嘻嘻……	
+572	chatter.ac9290a035	.BOND_FEUDS[7].s1.b.lines[2]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	B	小聲更恐怖！！	|細聲仲恐怖！！	
+573	chatter.e1b2973e2d	.BOND_FEUDS[7].s1.lines[0]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	A	哈哈哈哈！你的頭髮好好笑！	|哈哈哈哈！你個頭髮好好笑！	
+574	chatter.a18bca9b69	.BOND_FEUDS[7].s1.lines[1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	B	（嚇得跳起來）你、你突然笑什麼啦！	|（嚇到彈起）你、你突然笑咩呀！	
+575	chatter.8f4be9f9ac	.BOND_FEUDS[7].s1.lines[2]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	A	哈哈哈！你跳起來那一下更好笑！	|哈哈哈！你彈起嗰下仲好笑！	
+576	chatter.742e695e67	.BOND_FEUDS[7].s1.lines[3]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	B	（又跳一次）你再笑我就再跳！	|（再彈一次）你再笑我就再彈！	
+577	chatter.eb9af03ede	.BOND_FEUDS[7].s1.lines[4]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	A	哈哈哈哈哈哈哈！	|	
+578	chatter.27279b3b66	.BOND_FEUDS[7].s1.x.label	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]		請冼小姐辦「情緒管理工作坊」	|	
+579	chatter.fc25807136	.BOND_FEUDS[7].s1.x.lines[0]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	冼小姐	親愛的同事～第一課：請兩位對望十秒，不准笑，不准怕。	|親愛嘅同事～第一課：請兩位對望十秒，唔准笑，唔准驚。	
+580	chatter.63e148d231	.BOND_FEUDS[7].s2.a.lines[0]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	阿福	嚇死鬼，你也試試看笑。	|嚇死鬼，你都試吓笑。	
+581	chatter.da2eb67a71	.BOND_FEUDS[7].s2.b.lines[0]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	阿福	笑死鬼，你在背後講笑話，就是嚇人。	|笑死鬼，你嚟背後講笑話，即係嚇人。	
+582	chatter.121bba4dc5	.BOND_FEUDS[7].s2.lines[0]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	旁白	第二天，笑死鬼在嚇死鬼背後講了個笑話。	|第二日，笑死鬼喺嚇死鬼背後講咗個笑話。	
+583	chatter.5b791924b7	.BOND_FEUDS[7].s2.lines[1]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	B	（嚇得跳起，頭髮全炸）	|（嚇到彈起，頭髮炸晒）	
+584	chatter.9fcd06a4ac	.BOND_FEUDS[7].s2.lines[2]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	A	哈哈哈哈！你又炸了！	|哈哈哈哈！你又炸咗！	
+585	chatter.8887600ff4	.BOND_FEUDS[7].s2.x.lines[0]	[F7 laugh_fear A=笑死鬼=笑死鬼 B=嚇死鬼=Scared-to-Death Ghost x=hr]	冼小姐	第二課：請兩位一起看這份員工手冊，三千頁。	|第二課：請兩位一齊睇呢份員工手冊，三千頁。	
+586	chatter.c063e26e50	.BOND_FEUDS[8].end.friends[0][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		兩隻鬼開了一家「恐怖形象顧問」公司。	|兩隻鬼開咗間「恐怖形象顧問」。	
+587	chatter.363fd7e135	.BOND_FEUDS[8].end.friends[0][2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		兩隻鬼開了一間「恐怖形象顧問」。	|	
+588	chatter.99e2a975cd	.BOND_FEUDS[8].end.friends[1][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		我負責口。	|	
+589	chatter.e40770b59e	.BOND_FEUDS[8].end.friends[1][2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		我負責嘴巴。	|	
+590	chatter.b81b67c5b2	.BOND_FEUDS[8].end.friends[2][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		我負責角。	|	+1
+591	chatter.4da4d78d3e	.BOND_FEUDS[8].end.friends[3][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		那客人呢？	|咁客人呢？	+1
+592	chatter.ca33db812e	.BOND_FEUDS[8].end.friends[5][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		全部嚇走晒。	|	
+593	chatter.b76e7d6a1d	.BOND_FEUDS[8].end.friends[5][2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		全部嚇跑了。	|	
+594	chatter.5f604e3ef6	.BOND_FEUDS[8].end.rivals[0][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		兩隻鬼到現在每晚都在村口對看，比誰先眨眼。	|兩隻鬼到而家每晚都喺村口對望，鬥邊個先眨眼。	
+595	chatter.b4b05ba662	.BOND_FEUDS[8].end.rivals[0][2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		兩隻鬼到現在每晚都在村口對望，比誰先眨眼。	|	
+596	chatter.e03cd6cf88	.BOND_FEUDS[8].end.rivals[1][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		你漂不漂亮？	|你靚唔靚？	
+597	chatter.791eec2b6b	.BOND_FEUDS[8].end.rivals[1][2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	A	你漂亮嗎？	|你靚唔靚？	+1
+598	chatter.a29067197c	.BOND_FEUDS[8].end.rivals[2][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		……為什麼你問我，不問她？！	|……點解你問我，唔問佢？！	+1
+599	chatter.2e08f5fdf2	.BOND_FEUDS[8].end.united[0][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		開票之後，兩隻鬼一齊行到 Bryan 面前。	|	
+600	chatter.455ad0c959	.BOND_FEUDS[8].end.united[0][2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		開票之後，兩隻鬼一起走到 Bryan 面前。	|	
+601	chatter.9bc1114022	.BOND_FEUDS[8].end.united[1][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		你，漂不漂亮？	|你，靚唔靚？	
+602	chatter.ec3e6d6f3b	.BOND_FEUDS[8].end.united[1][2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		你，漂亮嗎？	|	
+603	chatter.26ab17d742	.BOND_FEUDS[8].end.united[2][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		為什麼你有票我沒有？！	|點解你有票我冇？！	+1
+604	chatter.ce13a0bada	.BOND_FEUDS[8].end.united[3][1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		……兄弟，我棄權。	|	+1
+605	chatter.a6c82b9b85	.BOND_FEUDS[8].rb	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]		我才是最恐怖的！	|我先係最恐怖！	
+606	chatter.a7c062a7e1	.BOND_FEUDS[8].s1.a.lines[0]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	阿福	裂口女，她有懸念。	|裂口女，佢有懸念。	
+607	chatter.4d877e8b1d	.BOND_FEUDS[8].s1.a.lines[1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	B	（煙冒到村口都看得見）	|（冒煙冒到村口都見到）	
+608	chatter.ae2d0e6f78	.BOND_FEUDS[8].s1.b.lines[0]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	阿福	般若，她有角。	|般若，佢有角。	
+609	chatter.d7af79c625	.BOND_FEUDS[8].s1.b.lines[1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	A	（站在村口想：有角算不算漂亮）	|（企喺村口諗：有角算唔算靚）	
+610	chatter.abbe13e678	.BOND_FEUDS[8].s1.lines[0]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	A	（拿下口罩）我的嘴裂到耳朵。全村最恐怖的是我。	|（除口罩）我塊嘴裂到耳仔。全村最恐怖係我。	
+611	chatter.88649635c4	.BOND_FEUDS[8].s1.lines[1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	B	（冒煙）我頭上兩隻角，眼凸、牙尖。誰敢跟我比？	|（冒煙）我生兩隻角，眼凸、牙尖。邊個敢同我比？	
+612	chatter.2b473bcaec	.BOND_FEUDS[8].s1.lines[2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	A	恐怖是要有氣質的。你只是在生氣。	|恐怖係要有氣質。你淨係嬲。	
+613	chatter.f1bbc4f333	.BOND_FEUDS[8].s1.lines[3]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	B	你只會問人漂不漂亮！	|你淨係問人靚唔靚！	
+614	chatter.89c0b045ae	.BOND_FEUDS[8].s1.x.lines[0]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	Bryan	兄弟，這樣：誰嚇到我，我就投誰。	|兄弟，咁樣：邊個嚇到我，我就投邊個。	
+615	chatter.25a5baa6b7	.BOND_FEUDS[8].s1.x.lines[1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	旁白	兩隻鬼同時轉身。Bryan 嚇得球都掉了。	|兩隻鬼同時轉身。Bryan 嚇到個波都跌咗。	
+616	chatter.e15d1ec291	.BOND_FEUDS[8].s2.a.lines[0]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	阿福	我投裂口女。	|	
+617	chatter.28c2634b16	.BOND_FEUDS[8].s2.b.lines[0]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	阿福	我投般若。	|	
+618	chatter.9b782e61e5	.BOND_FEUDS[8].s2.lines[0]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	旁白	村裡辦了「全村最恐怖選舉」。	|村入面開咗「全村最恐怖選舉」。	
+619	chatter.4c81da93e7	.BOND_FEUDS[8].s2.lines[1]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	A	我的競選口號：「我漂亮嗎？」	|我嘅競選口號：「我靚唔靚？」	
+620	chatter.a25e1ef10d	.BOND_FEUDS[8].s2.lines[2]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	B	我的競選口號：「為什麼她有我沒有？！」	|我嘅競選口號：「點解佢有我冇？！」	
+621	chatter.b35e669616	.BOND_FEUDS[8].s2.x.lines[0]	[F8 face A=裂口女=Kuchisake-onna B=般若=Hannya x=bryan]	Bryan	開票結果：最恐怖的是……我自己，因為我的票數最多。	|開票結果：最恐怖係……我自己，因為我嘅票數最多。	
+622	chatter.cafd1457c1	.BOND_FEUDS[9].end.friends[0][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		兩隻鬼一個伸頸、一個伸脷，搭成全村第一條晾衫繩。	|	
+623	chatter.65407ddc82	.BOND_FEUDS[9].end.friends[0][2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		兩隻鬼一個伸脖子、一個伸舌頭，搭成全村第一條曬衣繩。	|	
+624	chatter.119b8680c0	.BOND_FEUDS[9].end.friends[1][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		（含糊）你件衫……滴緊水……	|	
+625	chatter.ee79f1238a	.BOND_FEUDS[9].end.friends[1][2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		（含糊）你的衣服……在滴水……	|	
+626	chatter.98b5aa4719	.BOND_FEUDS[9].end.friends[2][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		（在二樓）我聽不到！	|（喺二樓）我聽唔到！	+1
+627	chatter.0dd990cc58	.BOND_FEUDS[9].end.friends[3][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		……全村最長的溝通障礙。	|……全村最長嘅溝通障礙。	+1
+628	chatter.12e28d60cc	.BOND_FEUDS[9].end.rivals[0][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		兩隻鬼每日都要比一次，量完舌頭量條頸。	|	
+629	chatter.f55336d7a4	.BOND_FEUDS[9].end.rivals[0][2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		兩隻鬼每天都要比一次，量完舌頭量脖子。	|	
+630	chatter.c96336b69f	.BOND_FEUDS[9].end.rivals[1][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		今天我長高了一公分。	|今日我長咗一公分。	
+631	chatter.daebbf1ebe	.BOND_FEUDS[9].end.rivals[1][2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		今天我長了一公分。	|	
+632	chatter.ab220a41c6	.BOND_FEUDS[9].end.rivals[2][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		那我多伸長一公分。	|咁我伸多一公分。	
+633	chatter.2008cbf6fc	.BOND_FEUDS[9].end.rivals[2][2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		那我多伸一公分。	|	
+634	chatter.f9963f212d	.BOND_FEUDS[9].end.rivals[3][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		曬衣繩越來越長，長到隔壁村都用得上。	|晾衫繩越嚟越長，長到隔籬村都用得著。	+1
+635	chatter.792f34d8bb	.BOND_FEUDS[9].end.united[0][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		龐總那把尺，後來在他自己的椅子底下找到了——斷成兩截。	|龐總把尺，後來喺佢自己張櫈底搵返——斷咗兩截。	
+636	chatter.42dec5b609	.BOND_FEUDS[9].end.united[0][2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		龐總的尺，後來在他自己椅子底下找到——斷成兩截。	|	
+637	chatter.7cbe403e0d	.BOND_FEUDS[9].end.united[1][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		不關我事，我的舌頭是軟的。	|唔關我事，我條脷軟㗎。	+1
+638	chatter.86db6c662b	.BOND_FEUDS[9].end.united[2][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		不關我事，我的脖子在二樓。	|唔關我事，我條頸喺二樓。	+1
+639	chatter.a70f00489c	.BOND_FEUDS[9].end.united[3][1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		……（在平板上寫下）尺：已優化。	|……（喺平板寫低）尺：已優化。	
+640	chatter.cd7e3351bf	.BOND_FEUDS[9].end.united[3][2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]		……（在平板上記下）尺：已優化。	|	
+641	chatter.2e7be0c68d	.BOND_FEUDS[9].rb	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	A	我比你長！	|我長過你！	+1
+642	chatter.9565050d35	.BOND_FEUDS[9].s1.a.lines[0]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	阿福	舌頭贏，有實際用途。	|條脷贏，有實際用途。	
+643	chatter.08d923531c	.BOND_FEUDS[9].s1.a.lines[1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	B	（脖子縮回來，打了個結）	|（條頸伸返嚟，打咗個結）	
+644	chatter.25a8ac1b67	.BOND_FEUDS[9].s1.b.lines[0]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	阿福	脖子贏，視野廣。	|條頸贏，視野廣。	
+645	chatter.e5d4439a20	.BOND_FEUDS[9].s1.b.lines[1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	A	（舌頭捲起來）……好，我閉嘴。	|（條脷捲埋）……好，我收聲。	
+646	chatter.84ca2f9a9c	.BOND_FEUDS[9].s1.lines[0]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	A	（舌頭垂到胸口）全村最長的，是我的舌頭。	|（條舌垂到胸口）全村最長，係我條脷。	
+647	chatter.0e49794b4d	.BOND_FEUDS[9].s1.lines[1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	B	（脖子伸到二樓）不好意思，是我的脖子。	|（條頸伸到二樓）唔好意思，係我條頸。	
+648	chatter.2acec78f5d	.BOND_FEUDS[9].s1.lines[2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	A	舌頭有用，講話、吃冰淇淋、舔郵票。	|條脷有用，講嘢、食雪糕、舔郵票。	
+649	chatter.f8646e5a55	.BOND_FEUDS[9].s1.lines[3]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	B	脖子也有用，看演唱會不用排前面。	|條頸都有用，睇演唱會唔使排前面。	
+650	chatter.f1703fe156	.BOND_FEUDS[9].s1.x.lines[0]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	龐總	量度要用標準工具。（拿出一把尺）三十公分。	|量度要用標準工具。（拎出一把尺）三十公分。	
+651	chatter.f03d371ec6	.BOND_FEUDS[9].s1.x.lines[1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	旁白	兩隻鬼看著那把尺，沒出聲。	|兩隻鬼望住把尺，冇出聲。	
+652	chatter.0a734790f6	.BOND_FEUDS[9].s2.a.lines[0]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	阿福	用舌頭。	|用條脷。	
+653	chatter.0fd520b921	.BOND_FEUDS[9].s2.b.lines[0]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	阿福	用脖子。	|用條頸。	
+654	chatter.2ced3f7693	.BOND_FEUDS[9].s2.lines[0]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	旁白	曬衣竿不夠用。兩隻鬼同時自薦。	|晾衫竹唔夠用。兩隻鬼同時自薦。	
+655	chatter.dc796b1ff7	.BOND_FEUDS[9].s2.lines[1]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	A	曬在我舌頭上，帶一點濕氣，衣服不會皺。	|晾喺我條脷度，有返少少濕氣，衫唔會皺。	
+656	chatter.fb0927d9db	.BOND_FEUDS[9].s2.lines[2]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	B	曬在我脖子上，高一點，乾得快。	|晾喺我條頸度，高啲，曬得快。	
+657	chatter.50225933eb	.BOND_FEUDS[9].s2.x.lines[0]	[F9 long A=吊死鬼=Hanged Ghost B=轆轤首=Rokurokubi x=boss]	龐總	每曬一件衣服，計 0.1 個 KPI。	|每晾一件衫，計 0.1 個 KPI。	
+658	chatter.d77628bedb	.BOND_RECRUIT.baiwu.lines[0]	[R baiwu new=白無常=White Impermanence]	新	大家好！一見生財！以後村裡的帳由我管。	|大家好！一見生財！以後我負責管村嘅賬。	
+659	chatter.9728fbbbd0	.BOND_RECRUIT.baiwu.lines[1]	[R baiwu new=白無常=White Impermanence]	R	那黑無常呢？	|咁黑無常呢？	
+660	chatter.f3e761ef40	.BOND_RECRUIT.baiwu.lines[2]	[R baiwu new=白無常=White Impermanence]	新	他負責收數。	|佢負責收數。	
+661	chatter.f2719bfb4c	.BOND_RECRUIT.baiwu.lines[3]	[R baiwu new=白無常=White Impermanence]	R	收什麼數？	|收咩數？	
+662	chatter.db41a76afa	.BOND_RECRUIT.baiwu.lines[4]	[R baiwu new=白無常=White Impermanence]	新	我管的帳對不上，就由他去收。合作了幾千年，從來沒有對不上的帳。	|我管嘅賬對唔到，就由佢去收。合作咗幾千年，從來冇數對唔到。	
+663	chatter.face232837	.BOND_RECRUIT.eguiking.lines[0]	[R eguiking new=餓鬼王=餓鬼王]	旁白	餓鬼王帶著全部家當入村：一個碗、一雙筷子，還有一張寫著「免費」的紙牌。	|餓鬼王帶住全副家當入村：一個碗、一對筷子，同埋一張寫住「免費」嘅紙牌。	
+664	chatter.de33cf5929	.BOND_RECRUIT.eguiking.lines[1]	[R eguiking new=餓鬼王=餓鬼王]	R	這張紙牌做什麼用的？	|呢張紙牌做咩用？	
+665	chatter.0412e192d7	.BOND_RECRUIT.eguiking.lines[2]	[R eguiking new=餓鬼王=餓鬼王]	新	五百年來，看到這兩個字我才會停下來。	|五百年嚟，見到呢兩個字我先會停低。	
+666	chatter.131fbbc929	.BOND_RECRUIT.eguiking.lines[3]	[R eguiking new=餓鬼王=餓鬼王]	R	所以你一路走進來……	|所以你一路行入嚟……	
+667	chatter.f060d4f03c	.BOND_RECRUIT.eguiking.lines[4]	[R eguiking new=餓鬼王=餓鬼王]	新	是跟著這張紙牌走。我自己寫，自己舉，自己跟。	|係跟住呢張紙牌行。我自己寫，自己舉，自己跟。	
+668	chatter.040f66cf9b	.BOND_RECRUIT.heiwu.lines[0]	[R heiwu new=黑無常=Black Impermanence]	R	黑無常大人，你房間想要什麼家具？	|黑無常大人，你間房想要咩傢俬？	
+669	chatter.f0f771a71c	.BOND_RECRUIT.heiwu.lines[1]	[R heiwu new=黑無常=Black Impermanence]	新	椅子。	|櫈。	
+670	chatter.75c695c240	.BOND_RECRUIT.heiwu.lines[2]	[R heiwu new=黑無常=Black Impermanence]	R	還有呢？	|仲有呢？	
+671	chatter.637eb7a32d	.BOND_RECRUIT.heiwu.lines[3]	[R heiwu new=黑無常=Black Impermanence]	新	沒了。	|冇。	
+672	chatter.f5e7b537e2	.BOND_RECRUIT.heiwu.lines[4]	[R heiwu new=黑無常=Black Impermanence]	R	這麼簡單？	|咁簡單？	
+673	chatter.cc4aab2bc1	.BOND_RECRUIT.heiwu.lines[5]	[R heiwu new=黑無常=Black Impermanence]	新	有得選，就不叫無常了。	|有得揀，就唔叫無常。	
+674	chatter.904e2ab75f	.BOND_RECRUIT.laojiang.lines[0]	[R laojiang new=老殭=老殭]	R	大人，村口那道門檻有點高，你過得去嗎？	|大人，村口條門檻有啲高，你過唔過到？	
+675	chatter.829cfb57b6	.BOND_RECRUIT.laojiang.lines[1]	[R laojiang new=老殭=老殭]	新	本官跳過湘西、跳過廣西、跳過三個國家，區區門檻——	|	
+676	chatter.25fd6ba967	.BOND_RECRUIT.laojiang.lines[2]	[R laojiang new=老殭=老殭]	旁白	老殭一跳，額頭正中門楣。	|老殭一跳，額頭撞正門楣。	
+677	chatter.eeada396fb	.BOND_RECRUIT.laojiang.lines[3]	[R laojiang new=老殭=老殭]	新	（站定）……本官，是撞進來的。記下：落魄村，門口太矮。	|（企定）……本官，係撞入嚟嘅。記低：落魄村，門口太矮。	
+678	chatter.dfaf4579b1	.BOND_RECRUIT.mengpo.lines[0]	[R mengpo new=孟婆=?]	新	年輕人，老身今天開始在包子鋪幫忙。有什麼不懂，問我。	|後生仔，老身今日開始喺包子鋪幫手。有咩唔識，問我。	
+679	chatter.f8cddcc527	.BOND_RECRUIT.mengpo.lines[1]	[R mengpo new=孟婆=?]	R	孟婆，壽包的餡怎麼調？	|孟婆，壽包餡點調？	
+680	chatter.fd039368be	.BOND_RECRUIT.mengpo.lines[2]	[R mengpo new=孟婆=?]	新	先放鹽，再放糖，再放……（停了很久）你剛才問什麼？	|先落鹽，再落糖，再落……（停咗好耐）你頭先問咩？	
+681	chatter.65cfdecb2b	.BOND_RECRUIT.mengpo.lines[3]	[R mengpo new=孟婆=?]	R	我也忘了我問什麼。	|我都唔記得我問咩。	
+682	chatter.6df9acc59d	.BOND_RECRUIT.mengpo.lines[4]	[R mengpo new=孟婆=?]	新	那就對了。老身的廚房，每個都是這樣學成的。	|咁就啱喇。老身嘅廚房，個個都係咁學師嘅。	
+683	chatter.ad91d0e685	.BOND_RECRUIT.n30_aswang.lines[0]	[R n30_aswang new=Aswang=?]	新	（拍拍翅膀，嗅一嗅）這裡好香。誰在煮東西？	|（拍拍翼，嗅一嗅）呢度好香。邊個煮緊嘢？	
+684	chatter.32a9705c41	.BOND_RECRUIT.n30_aswang.lines[1]	[R n30_aswang new=Aswang=?]	R	包子鋪。	|	
+685	chatter.fe2f2a5e26	.BOND_RECRUIT.n30_aswang.lines[2]	[R n30_aswang new=Aswang=?]	新	我白天是人，晚上會變。你們不用怕。	|我日頭係人，夜晚會變。你哋唔使驚。	
+686	chatter.c36da7df92	.BOND_RECRUIT.n30_aswang.lines[3]	[R n30_aswang new=Aswang=?]	R	變成什麼？	|變咩？	
+687	chatter.5be9bbc5aa	.BOND_RECRUIT.n30_aswang.lines[4]	[R n30_aswang new=Aswang=?]	新	變餓。	|變肚餓。	
+688	chatter.d1cfb151e3	.BOND_RECRUIT.n30_baigujing.lines[0]	[R n30_baigujing new=白骨精=白骨精]	新	（掩嘴笑）各位，請問村裡有沒有一位姓唐的先生？	|（掩嘴笑）各位，請問村入面有冇一位姓唐嘅先生？	
+689	chatter.48e70dcd0d	.BOND_RECRUIT.n30_baigujing.lines[1]	[R n30_baigujing new=白骨精=白骨精]	R	有，街口賣糖水的唐伯。	|有，街口賣糖水嘅唐伯。	
+690	chatter.4805feebf0	.BOND_RECRUIT.n30_baigujing.lines[2]	[R n30_baigujing new=白骨精=白骨精]	新	他是不是細皮嫩肉？	|佢係咪細皮嫩肉？	
+691	chatter.d8b25f01ec	.BOND_RECRUIT.n30_baigujing.lines[3]	[R n30_baigujing new=白骨精=白骨精]	R	他全身榴槤味，腰還有風濕。	|佢成身榴槤味，條腰仲有風濕。	
+692	chatter.cd2e643c19	.BOND_RECRUIT.n30_baigujing.lines[4]	[R n30_baigujing new=白骨精=白骨精]	新	（嘆氣）算了。我追了一千年姓唐的，追到最後只剩一個賣糖水的。	|（嘆氣）算數。我追咗一千年姓唐嘅，追到嚟只剩一個賣糖水。	
+693	chatter.cfa799bc34	.BOND_RECRUIT.n30_banshee.lines[0]	[R n30_banshee new=Banshee=?]	小紙	溫馨提示：今晚新入村的 Banshee 姐姐會試音	|溫馨提示：今晚新入村嘅 Banshee 姐姐會試音	
+694	chatter.03669e023b	.BOND_RECRUIT.n30_banshee.lines[1]	[R n30_banshee new=Banshee=?]	天花姐	試什麼音？	|試咩音？	
+695	chatter.2847c8f703	.BOND_RECRUIT.n30_banshee.lines[2]	[R n30_banshee new=Banshee=?]	小紙	她說她一叫，就會有壞消息	|佢話佢一叫，就會有壞消息	
+696	chatter.4030452428	.BOND_RECRUIT.n30_banshee.lines[3]	[R n30_banshee new=Banshee=?]	旁白	Banshee：「啊——————！」	|	
+697	chatter.e0b93b5329	.BOND_RECRUIT.n30_banshee.lines[4]	[R n30_banshee new=Banshee=?]	餓鬼王	包子鋪的爐子燒壞了	|包子鋪個爐燒咗	
+698	chatter.13606a2718	.BOND_RECRUIT.n30_banshee.lines[5]	[R n30_banshee new=Banshee=?]	小紙	準到嚇死人	|準到嚇死	
+699	chatter.2633823731	.BOND_RECRUIT.n30_bunian.lines[0]	[R n30_bunian new=Orang Bunian=?]	小紙	各位，今天新入村的 Orang Bunian 已經報到	|各位，今日新入村嘅 Orang Bunian 已經報到	
+700	chatter.c2e2cb22b0	.BOND_RECRUIT.n30_bunian.lines[1]	[R n30_bunian new=Orang Bunian=?]	餓鬼王	他在哪裡？我沒見過他	|佢喺邊？我未見過佢	
+701	chatter.5652a5ded5	.BOND_RECRUIT.n30_bunian.lines[2]	[R n30_bunian new=Orang Bunian=?]	小紙	他就在你旁邊	|佢就喺你隔籬	
+702	chatter.30a1240e01	.BOND_RECRUIT.n30_bunian.lines[3]	[R n30_bunian new=Orang Bunian=?]	餓鬼王	那為什麼我少吃了兩個包	|咁點解我食少咗兩個包	
+703	chatter.88b4ed3578	.BOND_RECRUIT.n30_bunian.lines[4]	[R n30_bunian new=Orang Bunian=?]	旁白	Orang Bunian 已讀	|	
+704	chatter.a15a8e9970	.BOND_RECRUIT.n30_changgui.lines[0]	[R n30_changgui new=倀鬼=Tiger's Thrall]	新	大家好！我是倀鬼。你相信我，來落魄村是你們人生最正確的決定。	|大家好！我係倀鬼。你信我，嚟咗落魄村係你哋人生最正確嘅決定。	
+705	chatter.0bfca3fd82	.BOND_RECRUIT.n30_changgui.lines[1]	[R n30_changgui new=倀鬼=Tiger's Thrall]	R	我們本來就在這裡。	|我哋本身已經喺度。	
+706	chatter.35fa7ffd7c	.BOND_RECRUIT.n30_changgui.lines[2]	[R n30_changgui new=倀鬼=Tiger's Thrall]	新	那你們可以多拉兩個朋友進來。每拉一個，有佣金。	|咁你哋可以拉多兩個朋友入嚟。每拉一個，有佣金。	
+707	chatter.e89b84ac63	.BOND_RECRUIT.n30_changgui.lines[3]	[R n30_changgui new=倀鬼=Tiger's Thrall]	R	佣金是什麼？	|佣金係咩？	
+708	chatter.d770572cd1	.BOND_RECRUIT.n30_changgui.lines[4]	[R n30_changgui new=倀鬼=Tiger's Thrall]	新	（摸一摸身邊的小老虎）它不會咬你。	|（摸一摸身邊隻小老虎）佢唔會咬你。	
+709	chatter.fdc83efac4	.BOND_RECRUIT.n30_chehuo.lines[0]	[R n30_chehuo new=車禍鬼=車禍鬼]	系統	叮！車禍鬼已入村。本系統已為其登記交通工具：無。	|	
+710	chatter.e4568f3b19	.BOND_RECRUIT.n30_chehuo.lines[1]	[R n30_chehuo new=車禍鬼=車禍鬼]	阿福	為什麼不讓他開車？	|點解唔畀佢揸車？	
+711	chatter.8438f09c28	.BOND_RECRUIT.n30_chehuo.lines[2]	[R n30_chehuo new=車禍鬼=車禍鬼]	系統	親，他上一次開車的紀錄，暫時還沒結案呢。	|親，佢上一次揸車嘅紀錄，暫時未結案呢。	
+712	chatter.9211e894fa	.BOND_RECRUIT.n30_chengsi.lines[0]	[R n30_chengsi new=撐死鬼=All-You-Can-Eat Ghost]	新	（打個飽嗝）這裡是不是包吃？	|（打個飽嗝）呢度係咪包食？	
+713	chatter.9a14a48e0b	.BOND_RECRUIT.n30_chengsi.lines[1]	[R n30_chengsi new=撐死鬼=All-You-Can-Eat Ghost]	R	包，壽包任吃。	|包，壽包任食。	
+714	chatter.f422eff6da	.BOND_RECRUIT.n30_chengsi.lines[2]	[R n30_chengsi new=撐死鬼=All-You-Can-Eat Ghost]	新	任吃？	|任食？	
+715	chatter.ca10e7d74e	.BOND_RECRUIT.n30_chengsi.lines[3]	[R n30_chengsi new=撐死鬼=All-You-Can-Eat Ghost]	旁白	十分鐘後，包子鋪貼出告示：「即日起，壽包每隻鬼限兩個。」	|十分鐘後，包子鋪貼出告示：「即日起，壽包每鬼限兩個。」	
+716	chatter.19c525f4f0	.BOND_RECRUIT.n30_chengsi.lines[4]	[R n30_chengsi new=撐死鬼=All-You-Can-Eat Ghost]	新	（摸肚子）我去過那麼多間 buffet，第一次一進門就改規矩。	|（摸肚）我去過咁多間 buffet，第一次一入門就改規矩。	
+717	chatter.8f075a8d93	.BOND_RECRUIT.n30_chochin.lines[0]	[R n30_chochin new=提燈妖=Chochin-obake]	新	（火光一閃一閃）晚安。要不要我照你回家？	|（火光一閃一閃）晚安。要唔要我照你返屋企？	
+718	chatter.700eb28e5d	.BOND_RECRUIT.n30_chochin.lines[1]	[R n30_chochin new=提燈妖=Chochin-obake]	R	要！晚上的路很黑。	|要！夜晚條路好黑。	
+719	chatter.f84a72df32	.BOND_RECRUIT.n30_chochin.lines[2]	[R n30_chochin new=提燈妖=Chochin-obake]	新	（吐出舌頭）好，跟著舌頭走。	|（吐出條脷）好，跟住條脷行。	
+720	chatter.c17705ac7d	.BOND_RECRUIT.n30_chochin.lines[3]	[R n30_chochin new=提燈妖=Chochin-obake]	R	……我寧願黑一點。	|……我寧願黑。	
+721	chatter.d7908b2293	.BOND_RECRUIT.n30_churel.lines[0]	[R n30_churel new=Churel=?]	新	你好，我是 Churel。跟我來，我帶你參觀。	|你好，我係 Churel。跟住我嚟，我帶你參觀。	
+722	chatter.352039f58c	.BOND_RECRUIT.n30_churel.lines[1]	[R n30_churel new=Churel=?]	R	好啊。	|好呀。	
+723	chatter.508aa4ff1a	.BOND_RECRUIT.n30_churel.lines[2]	[R n30_churel new=Churel=?]	旁白	十分鐘後，兩隻鬼回到村口。	|十分鐘後，兩隻鬼返到村口。	
+724	chatter.1bbc8ce710	.BOND_RECRUIT.n30_churel.lines[3]	[R n30_churel new=Churel=?]	R	我們……怎麼又回來了？	|我哋……點解返咗嚟？	
+725	chatter.98d6c92443	.BOND_RECRUIT.n30_churel.lines[4]	[R n30_churel new=Churel=?]	新	不好意思，我的腳是反的。我帶你走的每一步，都是往後。	|唔好意思，我對腳係倒轉嘅。我帶你行嘅每一步，都係向後。	
+726	chatter.1714b5da1a	.BOND_RECRUIT.n30_daji.lines[0]	[R n30_daji new=打機猝死鬼=Rage-Quit Ghost]	新	（狂按手把）等一下，打完這局再進村！	|（狂按手掣）等等，打埋呢局先入村！	
+727	chatter.3fec2c85b9	.BOND_RECRUIT.n30_daji.lines[1]	[R n30_daji new=打機猝死鬼=Rage-Quit Ghost]	R	你打了多久？	|你打咗幾耐？	
+728	chatter.74f7b1f8a2	.BOND_RECRUIT.n30_daji.lines[2]	[R n30_daji new=打機猝死鬼=Rage-Quit Ghost]	新	從網咖那晚開始，一直打到現在。	|由網吧嗰晚開始，一直打到而家。	
+729	chatter.a8d1420386	.BOND_RECRUIT.n30_daji.lines[3]	[R n30_daji new=打機猝死鬼=Rage-Quit Ghost]	R	那贏了沒？	|咁贏咗未？	
+730	chatter.3fcaf75526	.BOND_RECRUIT.n30_daji.lines[4]	[R n30_daji new=打機猝死鬼=Rage-Quit Ghost]	新	還沒。我隊友全部不在線，已經 AFK 三年了。	|未。我隊友全部都唔喺線，已經 AFK 咗三年。	
+731	chatter.f53c460772	.BOND_RECRUIT.n30_daji.lines[5]	[R n30_daji new=打機猝死鬼=Rage-Quit Ghost]	R	……他們也都……	|……佢哋都係……	
+732	chatter.4f503c4dee	.BOND_RECRUIT.n30_daji.lines[6]	[R n30_daji new=打機猝死鬼=Rage-Quit Ghost]	新	不是。他們只是去上班了。	|唔係。佢哋只係返咗工。	
+733	chatter.b789009f01	.BOND_RECRUIT.n30_danxiao.lines[0]	[R n30_danxiao new=膽小鬼=Scaredy Ghost]	新	請、請問這裡是不是……落魄村？	|請、請問呢度係咪……落魄村？	
+734	chatter.389a6bf6a6	.BOND_RECRUIT.n30_danxiao.lines[1]	[R n30_danxiao new=膽小鬼=Scaredy Ghost]	R	是啊，歡迎！	|係呀，歡迎！	
+735	chatter.fcec18f549	.BOND_RECRUIT.n30_danxiao.lines[2]	[R n30_danxiao new=膽小鬼=Scaredy Ghost]	新	（嚇得跳起來）哇！！有鬼啊！！	|（嚇到彈起）哇！！有鬼呀！！	
+736	chatter.bb98a50523	.BOND_RECRUIT.n30_danxiao.lines[3]	[R n30_danxiao new=膽小鬼=Scaredy Ghost]	R	你自己也是鬼啊。	|你自己都係鬼喎。	
+737	chatter.026d1398c2	.BOND_RECRUIT.n30_danxiao.lines[4]	[R n30_danxiao new=膽小鬼=Scaredy Ghost]	新	所以我才不敢照鏡子。	|所以我先唔敢照鏡。	
+738	chatter.97635507b6	.BOND_RECRUIT.n30_diansi.lines[0]	[R n30_diansi new=電死鬼=Short-Circuit Ghost]	新	（頭髮全炸開）請問……這裡插座在哪裡？	|（頭髮爆晒）請問……呢度插蘇喺邊？	
+739	chatter.02c0fda6f5	.BOND_RECRUIT.n30_diansi.lines[1]	[R n30_diansi new=電死鬼=Short-Circuit Ghost]	R	你要插座做什麼？	|你要插蘇做咩？	
+740	chatter.9dfbdd728a	.BOND_RECRUIT.n30_diansi.lines[2]	[R n30_diansi new=電死鬼=Short-Circuit Ghost]	新	習慣。我一進屋就要找插座，就像你們一進屋就找 Wi-Fi。	|習慣。我一入屋就要搵插蘇，好似你哋一入屋就搵 Wi-Fi。	
+741	chatter.2ba3ff98e3	.BOND_RECRUIT.n30_diansi.lines[3]	[R n30_diansi new=電死鬼=Short-Circuit Ghost]	R	然後呢？	|之後呢？	
+742	chatter.aeeeed870c	.BOND_RECRUIT.n30_diansi.lines[4]	[R n30_diansi new=電死鬼=Short-Circuit Ghost]	新	（頭髮又炸一次）然後就是這個樣子。	|（頭髮再爆一次）之後就係呢個樣。	
+743	chatter.e2c30ba0e8	.BOND_RECRUIT.n30_diaosi.lines[0]	[R n30_diaosi new=吊死鬼=Hanged Ghost]	新	（舌頭垂到胸口）大噶好，偶系……吊……吊扯鬼。	|（條舌垂到胸口）大噶好，偶係……吊……吊扯鬼。	
+744	chatter.8639118518	.BOND_RECRUIT.n30_diaosi.lines[1]	[R n30_diaosi new=吊死鬼=Hanged Ghost]	R	……你說什麼？	|……你講咩？	
+745	chatter.7794b2fe7c	.BOND_RECRUIT.n30_diaosi.lines[2]	[R n30_diaosi new=吊死鬼=Hanged Ghost]	新	（把舌頭捲回嘴裡）大家好，我是吊死鬼。舌頭太長，說話要捲著才清楚。	|（將條舌捲返入口）大家好，我係吊死鬼。條脷太長，講嘢要捲住先清楚。	
+746	chatter.0ef123b1a5	.BOND_RECRUIT.n30_diaosi.lines[3]	[R n30_diaosi new=吊死鬼=Hanged Ghost]	R	那吃東西怎麼辦？	|咁食嘢點算？	
+747	chatter.9d6ffaba24	.BOND_RECRUIT.n30_diaosi.lines[4]	[R n30_diaosi new=吊死鬼=Hanged Ghost]	新	吃冰淇淋最方便，不用拿。	|食雪糕最方便，唔使拎。	
+748	chatter.5829d457b1	.BOND_RECRUIT.n30_dongsi.lines[0]	[R n30_dongsi new=凍死鬼=Frostbite Ghost]	新	（發著抖）這、這裡好冷……	|（震震下）呢、呢度好凍……	
+749	chatter.5dc91088a3	.BOND_RECRUIT.n30_dongsi.lines[1]	[R n30_dongsi new=凍死鬼=Frostbite Ghost]	R	現在三十四度。	|而家三十四度。	
+750	chatter.6677a2fd9c	.BOND_RECRUIT.n30_dongsi.lines[2]	[R n30_dongsi new=凍死鬼=Frostbite Ghost]	新	我、我知道……我在日本凍死的，所以我身體以為它還在日本……	|我、我知……我喺日本凍死，所以我身體以為佢仲喺日本……	
+751	chatter.91a0725fd6	.BOND_RECRUIT.n30_dongsi.lines[3]	[R n30_dongsi new=凍死鬼=Frostbite Ghost]	R	那你想住哪裡？	|咁你想住邊？	
+752	chatter.07ed5558e7	.BOND_RECRUIT.n30_dongsi.lines[4]	[R n30_dongsi new=凍死鬼=Frostbite Ghost]	新	有沒有火爐？	|有冇火爐？	
+753	chatter.876f47f33e	.BOND_RECRUIT.n30_dongsi.lines[5]	[R n30_dongsi new=凍死鬼=Frostbite Ghost]	R	化寶爐。	|	
+754	chatter.ebe631d3fb	.BOND_RECRUIT.n30_dongsi.lines[6]	[R n30_dongsi new=凍死鬼=Frostbite Ghost]	新	（坐過去）……終於像回到家了。	|（坐埋去）……終於似返屋企。	
+755	chatter.aef327879a	.BOND_RECRUIT.n30_dugui.lines[0]	[R n30_dugui new=賭鬼=賭鬼]	龐總	入職 KPI：每天為村子賺滿一百冥幣。	|入職 KPI：每日為村賺夠一百冥幣。	
+756	chatter.0bbfcb6118	.BOND_RECRUIT.n30_dugui.lines[1]	[R n30_dugui new=賭鬼=賭鬼]	新	沒問題！給我本錢一百，我一晚變一千！	|冇問題！畀我本錢一百，我一晚變一千！	
+757	chatter.c128c98937	.BOND_RECRUIT.n30_dugui.lines[2]	[R n30_dugui new=賭鬼=賭鬼]	龐總	你上一份工作的業績呢？	|你上一份工嘅業績呢？	
+758	chatter.e3de164e3d	.BOND_RECRUIT.n30_dugui.lines[3]	[R n30_dugui new=賭鬼=賭鬼]	新	從一千變一百。	|由一千變一百。	
+759	chatter.eceb2e2160	.BOND_RECRUIT.n30_dugui.lines[4]	[R n30_dugui new=賭鬼=賭鬼]	龐總	（在平板上記下）方向是對的，只是反了。	|（喺平板寫低）方向啱，只係倒轉咗。	
+760	chatter.dab7891a02	.BOND_RECRUIT.n30_gashadokuro.lines[0]	[R n30_gashadokuro new=餓者髑髏=Gashadokuro]	旁白	餓者髑髏入村，頭卡在牌坊上。	|餓者髑髏入村，個頭卡咗喺牌坊度。	
+761	chatter.2d7a69e5eb	.BOND_RECRUIT.n30_gashadokuro.lines[1]	[R n30_gashadokuro new=餓者髑髏=Gashadokuro]	新	（喀喀）不……不好意思，可以把牌坊拆了嗎？	|（喀喀）唔……唔該，可唔可以拆咗個牌坊？	
+762	chatter.b658f79407	.BOND_RECRUIT.n30_gashadokuro.lines[2]	[R n30_gashadokuro new=餓者髑髏=Gashadokuro]	R	不行，牌坊是村子的門面。	|唔得，牌坊係村嘅門面。	
+763	chatter.434adc75c2	.BOND_RECRUIT.n30_gashadokuro.lines[3]	[R n30_gashadokuro new=餓者髑髏=Gashadokuro]	新	那我住門口。	|咁我喺門口住。	
+764	chatter.bd52630a80	.BOND_RECRUIT.n30_gashadokuro.lines[4]	[R n30_gashadokuro new=餓者髑髏=Gashadokuro]	R	你像一座山那麼大，住門口？	|你成座山咁大，住門口？	
+765	chatter.c8600f4739	.BOND_RECRUIT.n30_gashadokuro.lines[5]	[R n30_gashadokuro new=餓者髑髏=Gashadokuro]	新	對。以後有人問落魄村在哪裡，你就說：「看到一副骨頭就到了。」	|係。以後有人問落魄村喺邊，你話：「見到一副骨頭就到。」	
+766	chatter.3974fee9ff	.BOND_RECRUIT.n30_genderuwo.lines[0]	[R n30_genderuwo new=Genderuwo=?]	新	吼！（搥胸）	|	
+767	chatter.831cdf5912	.BOND_RECRUIT.n30_genderuwo.lines[1]	[R n30_genderuwo new=Genderuwo=?]	R	歡迎！你住樹屋還是平房？	|歡迎！你住樹屋定平房？	
+768	chatter.e552b5f5b6	.BOND_RECRUIT.n30_genderuwo.lines[2]	[R n30_genderuwo new=Genderuwo=?]	新	吼。	|	
+769	chatter.8cb9e6dd33	.BOND_RECRUIT.n30_genderuwo.lines[3]	[R n30_genderuwo new=Genderuwo=?]	R	那吃飯還是吃粥？	|咁食飯定食粥？	
+770	chatter.927979dbe6	.BOND_RECRUIT.n30_genderuwo.lines[4]	[R n30_genderuwo new=Genderuwo=?]	新	吼！	|	+1
+771	chatter.e781c70afd	.BOND_RECRUIT.n30_genderuwo.lines[5]	[R n30_genderuwo new=Genderuwo=?]	R	（轉頭）阿福，牠選了香蕉。	|（轉頭）阿福，佢揀咗香蕉。	
+772	chatter.fab609ee84	.BOND_RECRUIT.n30_genderuwo.lines[6]	[R n30_genderuwo new=Genderuwo=?]	阿福	你怎麼知道？	|你點知？	
+773	chatter.27ec4271a5	.BOND_RECRUIT.n30_genderuwo.lines[7]	[R n30_genderuwo new=Genderuwo=?]	R	因為牠把你的拖鞋藏起來，換了一根香蕉進去。	|因為佢收埋咗你隻拖鞋，換咗條蕉入去。	
+774	chatter.23bb0e9874	.BOND_RECRUIT.n30_guhangui.lines[0]	[R n30_guhangui new=孤寒鬼=孤寒鬼]	R	入村有一份紅包給你！	|入村有份利是俾你！	
+775	chatter.61ace5b8c6	.BOND_RECRUIT.n30_guhangui.lines[1]	[R n30_guhangui new=孤寒鬼=孤寒鬼]	新	（打開，數一數）……兩塊。	|（打開，數一數）……兩蚊。	
+776	chatter.dca1359388	.BOND_RECRUIT.n30_guhangui.lines[2]	[R n30_guhangui new=孤寒鬼=孤寒鬼]	R	嫌少？	|	
+777	chatter.368a747cf4	.BOND_RECRUIT.n30_guhangui.lines[3]	[R n30_guhangui new=孤寒鬼=孤寒鬼]	新	不是。我在想這個紅包袋多少錢，可不可以退給你換多一塊。	|唔係。我諗緊個利是封幾錢，可唔可以退返俾你換多一蚊。	
+778	chatter.b52fd0a5fc	.BOND_RECRUIT.n30_guixinniang.lines[0]	[R n30_guixinniang new=鬼新娘=Ghost Bride]	冼小姐	親愛的同事～請填婚姻狀況。	|親愛嘅同事～請填婚姻狀況。	
+779	chatter.dfee9d1ae7	.BOND_RECRUIT.n30_guixinniang.lines[1]	[R n30_guixinniang new=鬼新娘=Ghost Bride]	新	（整一整紅蓋頭）在等。	|（整一整紅蓋頭）等緊。	
+780	chatter.74fa1ff2f8	.BOND_RECRUIT.n30_guixinniang.lines[3]	[R n30_guixinniang new=鬼新娘=Ghost Bride]	新	三十年。	|	
+781	chatter.e2c2e210be	.BOND_RECRUIT.n30_guixinniang.lines[4]	[R n30_guixinniang new=鬼新娘=Ghost Bride]	冼小姐	那我寫「已婚」，對象：不明，預計到達時間：不明。	|咁我寫「已婚」，對象：未知，預計到達時間：未知。	
+782	chatter.7a800f28f8	.BOND_RECRUIT.n30_guixinniang.lines[5]	[R n30_guixinniang new=鬼新娘=Ghost Bride]	新	你們 HR 真會寫。	|你哋 HR 好識寫。	
+783	chatter.5e9764988c	.BOND_RECRUIT.n30_guixinniang.lines[6]	[R n30_guixinniang new=鬼新娘=Ghost Bride]	冼小姐	我們寫公司前景也是這樣寫。	|我哋寫公司前景都係咁寫。	
+784	chatter.e63022b369	.BOND_RECRUIT.n30_hanba.lines[0]	[R n30_hanba new=旱魃=Hanba]	新	（搧風）好熱……你們村有沒有冷氣？	|（搧風）好熱……你哋村有冇冷氣？	
+785	chatter.7aad83069c	.BOND_RECRUIT.n30_hanba.lines[1]	[R n30_hanba new=旱魃=Hanba]	R	沒有，不過有糯米田，很涼。	|冇，不過有糯米田，好涼。	
+786	chatter.1f3cfb825f	.BOND_RECRUIT.n30_hanba.lines[2]	[R n30_hanba new=旱魃=Hanba]	旁白	旱魃走過糯米田。糯米田立刻乾透了。	|旱魃行過糯米田。糯米田即刻乾晒。	
+787	chatter.e3c8c9a79c	.BOND_RECRUIT.n30_hanba.lines[3]	[R n30_hanba new=旱魃=Hanba]	新	……現在沒那麼涼了。	|……而家冇咁涼喇。	
+788	chatter.6bc69e6bf5	.BOND_RECRUIT.n30_hanba.lines[4]	[R n30_hanba new=旱魃=Hanba]	R	（看著那塊田）你知不知道你是全村最貴的住客？	|（望住塊田）你知唔知你係全村最貴嘅住客？	
+789	chatter.d96ad021db	.BOND_RECRUIT.n30_hannya.lines[0]	[R n30_hannya new=般若=Hannya]	新	（冒煙）為什麼她有新衣服，我沒有？！	|（冒煙）點解佢有新衫，我冇？！	
+790	chatter.ed854ebe58	.BOND_RECRUIT.n30_hannya.lines[1]	[R n30_hannya new=般若=Hannya]	R	你說誰？	|你講邊個？	
+791	chatter.a372d4945a	.BOND_RECRUIT.n30_hannya.lines[3]	[R n30_hannya new=般若=Hannya]	R	我是紙紮的，衣服是畫上去的。	|我係紙紮嘅，件衫係畫上去。	
+792	chatter.629d873d9d	.BOND_RECRUIT.n30_hannya.lines[4]	[R n30_hannya new=般若=Hannya]	新	（冒得更兇）……你連衣服都不用買！	|（冒得更加勁）……你連衫都唔使買！	
+793	chatter.a2bde869f8	.BOND_RECRUIT.n30_hantugalah.lines[0]	[R n30_hantugalah new=Hantu Galah=?]	旁白	Hantu Galah 入村，頭比村口牌坊還高。	|Hantu Galah 入村，個頭比村口牌坊仲高。	
+794	chatter.ad04685078	.BOND_RECRUIT.n30_hantugalah.lines[1]	[R n30_hantugalah new=Hantu Galah=?]	R	（抬頭）哇，好高！	|（岳高頭）嘩，好高！	
+795	chatter.5fc92f2632	.BOND_RECRUIT.n30_hantugalah.lines[2]	[R n30_hantugalah new=Hantu Galah=?]	新	不要看——你看，又高了。	|唔好望——你睇，又高咗。	
+796	chatter.59cf8e2716	.BOND_RECRUIT.n30_hantugalah.lines[3]	[R n30_hantugalah new=Hantu Galah=?]	R	那我不看。	|咁我唔望。	
+797	chatter.0d70f47e1b	.BOND_RECRUIT.n30_hantugalah.lines[4]	[R n30_hantugalah new=Hantu Galah=?]	新	謝謝。（矮回一點）你是我入村以後，第一個肯放過我的。	|多謝。（矮返少少）你係我入村之後，第一個肯放過我嘅。	
+798	chatter.bb4fcf67d6	.BOND_RECRUIT.n30_hanturaya.lines[0]	[R n30_hanturaya new=Hantu Raya=?]	龐總	入職 KPI：跟其他員工一樣，每天打卡一次。	|入職 KPI：同其他員工一樣，每日打卡一次。	
+799	chatter.82d7211f27	.BOND_RECRUIT.n30_hanturaya.lines[1]	[R n30_hanturaya new=Hantu Raya=?]	新	主人叫我做什麼，我就做什麼。我可以扮成任何人去打卡。	|主人叫我做咩，我就做咩。我可以扮成任何人去打卡。	
+800	chatter.702b459452	.BOND_RECRUIT.n30_hanturaya.lines[2]	[R n30_hanturaya new=Hantu Raya=?]	龐總	……任何人？	|	
+801	chatter.2c200be099	.BOND_RECRUIT.n30_hanturaya.lines[3]	[R n30_hanturaya new=Hantu Raya=?]	新	包括你。	|	+1
+802	chatter.8a85936ab0	.BOND_RECRUIT.n30_hanturaya.lines[4]	[R n30_hanturaya new=Hantu Raya=?]	龐總	（收起平板）你的 KPI 從今天起，是不准打卡。	|（收埋平板）你嘅 KPI 由今日起，係唔准打卡。	
+803	chatter.b666fb4275	.BOND_RECRUIT.n30_jenglot.lines[1]	[R n30_jenglot new=Jenglot=?]	R	你的頭髮比身體長三倍欸。	|你頭髮比你個身長三倍喎。	
+804	chatter.6841c8f046	.BOND_RECRUIT.n30_jenglot.lines[2]	[R n30_jenglot new=Jenglot=?]	新	對。所以我洗一次頭，要預留兩天。	|係。所以我洗一次頭，要預兩日。	
+805	chatter.9fa5b460c0	.BOND_RECRUIT.n30_jenglot.lines[3]	[R n30_jenglot new=Jenglot=?]	R	那為什麼不剪短一點？	|咁點解唔剪短啲？	
+806	chatter.cb3768ec1c	.BOND_RECRUIT.n30_jenglot.lines[4]	[R n30_jenglot new=Jenglot=?]	新	剪了，我就只剩一個身體。沒有頭髮的我，跟一根樹枝沒分別。	|剪咗，我就得返一個身。冇頭髮嘅我，同一條樹枝冇分別。	
+807	chatter.de714bb505	.BOND_RECRUIT.n30_jerangkung.lines[0]	[R n30_jerangkung new=Hantu Jerangkung=?]	新	（骨頭喀喀響）大家好。請問哪裡可以做 gym？	|（骨頭喀喀響）大家好。請問邊度有得做 gym？	
+808	chatter.cb29459468	.BOND_RECRUIT.n30_jerangkung.lines[1]	[R n30_jerangkung new=Hantu Jerangkung=?]	R	你只剩骨頭，做 gym 練什麼？	|你淨係得骨，做 gym 練咩？	
+809	chatter.e291610e63	.BOND_RECRUIT.n30_jerangkung.lines[2]	[R n30_jerangkung new=Hantu Jerangkung=?]	新	練骨質密度。	|	
+810	chatter.9291c9ee2e	.BOND_RECRUIT.n30_jerangkung.lines[3]	[R n30_jerangkung new=Hantu Jerangkung=?]	R	……有效嗎？	|……有冇效？	
+811	chatter.722057778e	.BOND_RECRUIT.n30_jerangkung.lines[4]	[R n30_jerangkung new=Hantu Jerangkung=?]	新	有。上個月我摔倒，斷的那根是隔壁那隻的。	|有。上個月我跌親，斷咗嗰條係隔籬嗰隻。	
+812	chatter.2cec0b1096	.BOND_RECRUIT.n30_jiugui.lines[0]	[R n30_jiugui new=酒鬼=Drunk Ghost]	新	（打個酒嗝）這裡有得喝嗎？	|（打個酒嗝）呢度有冇得飲？	
+813	chatter.c1b92f8898	.BOND_RECRUIT.n30_jiugui.lines[1]	[R n30_jiugui new=酒鬼=Drunk Ghost]	R	有湯。	|	
+814	chatter.068392f766	.BOND_RECRUIT.n30_jiugui.lines[2]	[R n30_jiugui new=酒鬼=Drunk Ghost]	新	什麼湯？	|咩湯？	+1
+815	chatter.0accf2bc21	.BOND_RECRUIT.n30_jiugui.lines[3]	[R n30_jiugui new=酒鬼=Drunk Ghost]	R	喝完會忘記事情的那種。	|飲完會唔記得嘢嗰種。	
+816	chatter.7dd55479ef	.BOND_RECRUIT.n30_jiugui.lines[4]	[R n30_jiugui new=酒鬼=Drunk Ghost]	新	（雙眼發光）……跟我喝了一輩子的那種一樣。	|（雙眼發光）……同我飲咗一世嗰種一樣。	
+817	chatter.c49fc5e936	.BOND_RECRUIT.n30_kappa.lines[0]	[R n30_kappa new=河童=Kappa]	新	（鞠一個九十度的躬）初次見面，請多多指教！	|（鞠個九十度躬）初次見面，請多多指教！	
+818	chatter.0f879ed8d7	.BOND_RECRUIT.n30_kappa.lines[1]	[R n30_kappa new=河童=Kappa]	旁白	河童頭頂那碟水，嘩啦一聲全倒在地上。	|河童頭頂碟水，嘩啦一聲倒晒落地。	
+819	chatter.69be77747e	.BOND_RECRUIT.n30_kappa.lines[2]	[R n30_kappa new=河童=Kappa]	新	（全身發軟）……我的力量……全在那碟水裡……	|（軟晒）……我嘅力量……全部喺嗰碟水……	
+820	chatter.8ba0a2df1c	.BOND_RECRUIT.n30_kappa.lines[3]	[R n30_kappa new=河童=Kappa]	R	那你以後怎麼打招呼？	|咁你以後打招呼點算？	
+821	chatter.105c8b464e	.BOND_RECRUIT.n30_kappa.lines[4]	[R n30_kappa new=河童=Kappa]	新	揮手。我學了三百年禮貌，今天才知道禮貌會要命。	|揮手。我已經學咗三百年禮貌，今日先知禮貌會死。	
+822	chatter.13137b398c	.BOND_RECRUIT.n30_kasaobake.lines[0]	[R n30_kasaobake new=唐傘妖=Kasa-obake]	新	（單腳跳進來）下雨了沒？下雨了沒？	|（單腳跳入嚟）落雨未？落雨未？	
+823	chatter.9084174664	.BOND_RECRUIT.n30_kasaobake.lines[1]	[R n30_kasaobake new=唐傘妖=Kasa-obake]	R	還沒啊。	|未呀。	
+824	chatter.96708448bb	.BOND_RECRUIT.n30_kasaobake.lines[2]	[R n30_kasaobake new=唐傘妖=Kasa-obake]	新	（很失望）那我入村有什麼用……	|（好失望）咁我入村有咩用……	
+825	chatter.d193d2d375	.BOND_RECRUIT.n30_kasaobake.lines[3]	[R n30_kasaobake new=唐傘妖=Kasa-obake]	R	晴天也有用啊，遮太陽。	|晴天都有用㗎，遮太陽。	
+826	chatter.60172ac688	.BOND_RECRUIT.n30_kasaobake.lines[4]	[R n30_kasaobake new=唐傘妖=Kasa-obake]	新	（轉一圈）我這輩子第一次，被人當成陽傘這麼尊重。	|（轉一個圈）我呢世人第一次，俾人當太陽傘咁尊重。	
+827	chatter.45d76b3ade	.BOND_RECRUIT.n30_kuchisake.lines[0]	[R n30_kuchisake new=裂口女=Kuchisake-onna]	新	（戴著口罩）請問……我漂亮嗎？	|（戴住口罩）請問……我靚唔靚？	
+828	chatter.47382fd66f	.BOND_RECRUIT.n30_kuchisake.lines[1]	[R n30_kuchisake new=裂口女=Kuchisake-onna]	R	還好啦。	|麻麻地。	
+829	chatter.d315f8cba9	.BOND_RECRUIT.n30_kuchisake.lines[3]	[R n30_kuchisake new=裂口女=Kuchisake-onna]	旁白	裂口女站在村口，想了一整晚。	|裂口女企喺村口，諗咗成晚。	
+830	chatter.de8fefa4ef	.BOND_RECRUIT.n30_kuchisake.lines[4]	[R n30_kuchisake new=裂口女=Kuchisake-onna]	R	（第二天早上）她還在？	|（第二朝）佢仲喺度？	
+831	chatter.d35d9ee182	.BOND_RECRUIT.n30_kuchisake.lines[5]	[R n30_kuchisake new=裂口女=Kuchisake-onna]	阿福	她說晚點才進村。她要想清楚「還好啦」是不是稱讚。	|佢話等陣先入村。佢要諗清楚「麻麻地」係咪讚。	
+832	chatter.b4d5200c82	.BOND_RECRUIT.n30_leipi.lines[0]	[R n30_leipi new=雷劈鬼=Lightning-Rod Ghost]	新	（撐著破傘）今天會不會打雷？	|（撐住爛遮）今日會唔會行雷？	
+833	chatter.933a11c5ef	.BOND_RECRUIT.n30_leipi.lines[1]	[R n30_leipi new=雷劈鬼=Lightning-Rod Ghost]	R	天氣預報說會。	|天氣報告話會。	
+834	chatter.0ac28daaf8	.BOND_RECRUIT.n30_leipi.lines[2]	[R n30_leipi new=雷劈鬼=Lightning-Rod Ghost]	新	那我進屋躲一下。	|咁我入屋避一避。	
+835	chatter.f765b5cd74	.BOND_RECRUIT.n30_leipi.lines[3]	[R n30_leipi new=雷劈鬼=Lightning-Rod Ghost]	R	進屋就進屋，為什麼還要撐著傘？	|入屋就入屋，點解要撐住支遮？	
+836	chatter.c4e4dea271	.BOND_RECRUIT.n30_leipi.lines[4]	[R n30_leipi new=雷劈鬼=Lightning-Rod Ghost]	新	這把傘不是擋雨的。是告訴雷：「我已經有一把了，不用再送。」	|支遮唔係擋雨。係話俾雷聽：「我已經有一支，你唔使再送。」	
+837	chatter.eabea95af6	.BOND_RECRUIT.n30_liulian.lines[0]	[R n30_liulian new=榴槤砸死鬼=Durian-Bonk Ghost]	新	（抱著一顆榴槤）你們好！帶了伴手禮——貓山王！	|（攬住個榴槤）你哋好！帶咗手信——貓山王！	
+838	chatter.ecd81e4e8f	.BOND_RECRUIT.n30_liulian.lines[1]	[R n30_liulian new=榴槤砸死鬼=Durian-Bonk Ghost]	R	你不是被榴槤砸死的嗎？	|你唔係俾榴槤砸死㗎咩？	
+839	chatter.529a169919	.BOND_RECRUIT.n30_liulian.lines[2]	[R n30_liulian new=榴槤砸死鬼=Durian-Bonk Ghost]	新	是啊。	|係呀。	+1
+840	chatter.90293361b8	.BOND_RECRUIT.n30_liulian.lines[3]	[R n30_liulian new=榴槤砸死鬼=Durian-Bonk Ghost]	R	那你還抱著它？	|咁你仲攬住佢？	
+841	chatter.8c700cfdd1	.BOND_RECRUIT.n30_liulian.lines[4]	[R n30_liulian new=榴槤砸死鬼=Durian-Bonk Ghost]	新	殺我的那個是 D24。這個是貓山王，不同品種。	|殺我嗰個係 D24。呢個係貓山王，唔同牌子。	
+842	chatter.4397a2690f	.BOND_RECRUIT.n30_maenak.lines[0]	[R n30_maenak new=Mae Nak=?]	新	（哼歌）我在門口等老公下班。	|（哼歌）我喺門口等我老公收工。	
+843	chatter.70d8e96d87	.BOND_RECRUIT.n30_maenak.lines[1]	[R n30_maenak new=Mae Nak=?]	R	你老公幾點下班？	|你老公幾點收工？	+2
+844	chatter.1b74a154e0	.BOND_RECRUIT.n30_maenak.lines[2]	[R n30_maenak new=Mae Nak=?]	新	他說今晚 OT。	|佢話今晚 OT。	
+845	chatter.b98fecdb78	.BOND_RECRUIT.n30_maenak.lines[3]	[R n30_maenak new=Mae Nak=?]	R	你等了多久？	|你等咗幾耐？	
+846	chatter.907c8138e6	.BOND_RECRUIT.n30_maenak.lines[4]	[R n30_maenak new=Mae Nak=?]	新	一百多年。	|一百幾年。	
+847	chatter.beb161421f	.BOND_RECRUIT.n30_maenak.lines[5]	[R n30_maenak new=Mae Nak=?]	R	……他公司 OT 也太多了。	|……佢公司都幾大 OT。	
+848	chatter.e46406040f	.BOND_RECRUIT.n30_maoshi.lines[0]	[R n30_maoshi new=冒失鬼=Klutz Ghost]	旁白	冒失鬼入村十秒：踢翻一個壽包、撞倒一塊棺材板、踩爛一棵稻苗。	|冒失鬼入村十秒：踢跌一個壽包、撞倒一塊棺材板、踩爛一棵禾苗。	
+849	chatter.cf9bf6082d	.BOND_RECRUIT.n30_maoshi.lines[1]	[R n30_maoshi new=冒失鬼=Klutz Ghost]	新	對不起！對不起！我不是故意的！	|唔好意思！唔好意思！我唔係故意㗎！	
+850	chatter.ed7a62a621	.BOND_RECRUIT.n30_maoshi.lines[2]	[R n30_maoshi new=冒失鬼=Klutz Ghost]	R	沒事，先坐下喝杯茶。	|冇事，坐低飲杯茶先。	
+851	chatter.24622f0f15	.BOND_RECRUIT.n30_maoshi.lines[3]	[R n30_maoshi new=冒失鬼=Klutz Ghost]	新	好！（坐下）	|好！（坐低）	
+852	chatter.1fba4ce593	.BOND_RECRUIT.n30_maoshi.lines[4]	[R n30_maoshi new=冒失鬼=Klutz Ghost]	旁白	那張椅子是紙紮的。	|張櫈係紙紮嘅。	
+853	chatter.4b685ad35e	.BOND_RECRUIT.n30_nopperabo.lines[0]	[R n30_nopperabo new=無臉鬼=Nopperabo]	冼小姐	親愛的同事～請看鏡頭，拍工作證照片。	|親愛嘅同事～請望住鏡頭，影工作證相。	
+854	chatter.369498f6ca	.BOND_RECRUIT.n30_nopperabo.lines[1]	[R n30_nopperabo new=無臉鬼=Nopperabo]	新	（整一整領帶）我在看。	|（整一整條呔）我望緊。	
+855	chatter.c4e6ea1a0c	.BOND_RECRUIT.n30_nopperabo.lines[2]	[R n30_nopperabo new=無臉鬼=Nopperabo]	冼小姐	笑一笑。	|	
+856	chatter.8b249b4090	.BOND_RECRUIT.n30_nopperabo.lines[3]	[R n30_nopperabo new=無臉鬼=Nopperabo]	新	在笑。	|笑緊。	
+857	chatter.b79620393f	.BOND_RECRUIT.n30_nopperabo.lines[4]	[R n30_nopperabo new=無臉鬼=Nopperabo]	冼小姐	……好。（蓋印）合格。你是我見過最專業的員工：不管公司發生什麼事，都面不改色。	|……好。（蓋印）合格。你係我見過最專業嘅員工：無論公司發生咩事，都面不改色。	
+858	chatter.bbef9bd3a9	.BOND_RECRUIT.n30_pelesit.lines[1]	[R n30_pelesit new=Pelesit=?]	R	牠說什麼？	|佢講咩？	
+859	chatter.843e52303c	.BOND_RECRUIT.n30_pelesit.lines[2]	[R n30_pelesit new=Pelesit=?]	阿福	我想牠是說「你好」。	|我諗佢話「你好」。	
+860	chatter.e606a22117	.BOND_RECRUIT.n30_pelesit.lines[3]	[R n30_pelesit new=Pelesit=?]	新	唧唧唧唧唧唧唧唧唧唧！	|	
+861	chatter.e714ece62b	.BOND_RECRUIT.n30_pelesit.lines[4]	[R n30_pelesit new=Pelesit=?]	阿福	……這句應該是牠的入職合約。	|……呢句應該係佢嘅入職合約。	
+862	chatter.62bf14ac49	.BOND_RECRUIT.n30_phiam.lines[0]	[R n30_phiam new=Phi Am=?]	新	（打個哈欠）大家好，我是 Phi Am。專業：坐在別人胸口上。	|（打個哈欠）大家好，我係 Phi Am。專業：坐喺人哋個心口。	
+863	chatter.5f562ec1b2	.BOND_RECRUIT.n30_phiam.lines[1]	[R n30_phiam new=Phi Am=?]	R	那你怎麼一臉這麼累？	|咁點解你個樣咁攰？	
+864	chatter.a89719cba7	.BOND_RECRUIT.n30_phiam.lines[2]	[R n30_phiam new=Phi Am=?]	新	因為現在的人都睡不著，每個滑手機滑到三點。我坐在他胸口等他睡，等到我自己睡著了。	|因為而家啲人都瞓唔著，個個碌手機碌到三點。我坐喺佢心口等佢瞓，等到我自己瞓著咗。	
+865	chatter.7172d03d87	.BOND_RECRUIT.n30_polong.lines[0]	[R n30_polong new=Polong=?]	新	（從瓶口探出頭）誰捧著我？要捧穩啊！	|（喺瓶口探個頭）邊個捧我？要捧穩呀！	
+866	chatter.a28a8335d8	.BOND_RECRUIT.n30_polong.lines[1]	[R n30_polong new=Polong=?]	R	我捧著。你要去哪裡？	|我捧住。你去邊？	
+867	chatter.574dc000b7	.BOND_RECRUIT.n30_polong.lines[2]	[R n30_polong new=Polong=?]	新	我去巡村。	|	
+868	chatter.f58def44df	.BOND_RECRUIT.n30_polong.lines[3]	[R n30_polong new=Polong=?]	R	那到底是你巡村，還是我巡村？	|咁你係巡村，定係我巡村？	
+869	chatter.50df8bd59f	.BOND_RECRUIT.n30_polong.lines[4]	[R n30_polong new=Polong=?]	新	你走，我看。這叫做 management。	|你行，我睇。呢個叫做 management。	
+870	chatter.ff3959bf13	.BOND_RECRUIT.n30_qionggui.lines[0]	[R n30_qionggui new=窮鬼=窮鬼]	新	（翻出兩個空口袋）大家好，我是窮鬼。入村有見面禮嗎？	|（翻出兩個空口袋）大家好，我係窮鬼。入村有冇見面禮？	
+871	chatter.c2b06c9dcf	.BOND_RECRUIT.n30_qionggui.lines[1]	[R n30_qionggui new=窮鬼=窮鬼]	R	有，一個壽包。	|	
+872	chatter.dc25f2b09d	.BOND_RECRUIT.n30_qionggui.lines[2]	[R n30_qionggui new=窮鬼=窮鬼]	新	（馬上收起來）好。那我回送你一份見面禮。	|（即刻收埋）好。咁我送返你一份見面禮。	
+873	chatter.e96bba95b2	.BOND_RECRUIT.n30_qionggui.lines[3]	[R n30_qionggui new=窮鬼=窮鬼]	R	是什麼？	|咩嚟？	+1
+874	chatter.ff454c2cc2	.BOND_RECRUIT.n30_qionggui.lines[4]	[R n30_qionggui new=窮鬼=窮鬼]	新	（翻開口袋，飛出一隻飛蛾）我最後的資產，你好好保管。	|（翻開口袋，飛出一隻飛蛾）我最後嘅資產，你好好保管。	
+875	chatter.6d35b35864	.BOND_RECRUIT.n30_rokurokubi.lines[0]	[R n30_rokurokubi new=轆轤首=Rokurokubi]	新	（打個哈欠）大家好，我是轆轤首。我晚上睡覺，脖子會到處跑。	|（打個哈欠）大家好，我係轆轤首。我夜晚瞓覺，條頸會周圍去。	
+876	chatter.f21d3dfa25	.BOND_RECRUIT.n30_rokurokubi.lines[1]	[R n30_rokurokubi new=轆轤首=Rokurokubi]	R	跑去哪裡？	|去邊？	
+877	chatter.96cc97da14	.BOND_RECRUIT.n30_rokurokubi.lines[2]	[R n30_rokurokubi new=轆轤首=Rokurokubi]	新	上個禮拜，我醒來發現頭在隔壁村，還幫人看了半套劇。	|上個禮拜，我醒返發覺個頭喺隔籬村，仲幫人睇咗半套劇。	
+878	chatter.8e292c81e3	.BOND_RECRUIT.n30_rokurokubi.lines[3]	[R n30_rokurokubi new=轆轤首=Rokurokubi]	R	那你身體呢？	|咁你個身呢？	
+879	chatter.39bcf4fa43	.BOND_RECRUIT.n30_rokurokubi.lines[4]	[R n30_rokurokubi new=轆轤首=Rokurokubi]	新	在這裡等大結局。	|喺度等追大結局。	
+880	chatter.5243d88335	.BOND_RECRUIT.n30_shanxiao.lines[0]	[R n30_shanxiao new=山魈=山魈]	主播	陰間新聞台快訊：落魄村今日迎來一位單腳住客——山魈。	|	
+881	chatter.85e57cb5d8	.BOND_RECRUIT.n30_shanxiao.lines[1]	[R n30_shanxiao new=山魈=山魈]	主播	山魈表示，牠最怕爆竹，希望全村過年不要放。	|山魈表示，佢最怕爆竹，希望全村過年唔好燒。	
+882	chatter.e285787463	.BOND_RECRUIT.n30_shanxiao.lines[2]	[R n30_shanxiao new=山魈=山魈]	主播	村民回應：本村過年從來不放爆竹，因為沒人捨得買。	|村民回應：本村過年從來冇燒爆竹，因為冇人捨得買。	
+883	chatter.9c4865405e	.BOND_RECRUIT.n30_shanxiao.lines[3]	[R n30_shanxiao new=山魈=山魈]	主播	雙方一拍即合。以上。	|	
+884	chatter.52d0b24b61	.BOND_RECRUIT.n30_shedu.lines[0]	[R n30_shedu new=蛇咬鬼=Snakebite Ghost]	新	大家好！這位是我朋友。	|大家好！呢位係我朋友。	
+885	chatter.fe8f54c150	.BOND_RECRUIT.n30_shedu.lines[1]	[R n30_shedu new=蛇咬鬼=Snakebite Ghost]	R	哪一位？	|邊位？	
+886	chatter.eeb4b1f23f	.BOND_RECRUIT.n30_shedu.lines[2]	[R n30_shedu new=蛇咬鬼=Snakebite Ghost]	新	（舉起手，那條蛇還咬著他）牠。	|（舉起手，條蛇仲咬住佢）佢。	
+887	chatter.0bc225316a	.BOND_RECRUIT.n30_shedu.lines[3]	[R n30_shedu new=蛇咬鬼=Snakebite Ghost]	R	牠咬著你耶！	|佢咬住你喎！	
+888	chatter.fd7cb0d076	.BOND_RECRUIT.n30_shedu.lines[4]	[R n30_shedu new=蛇咬鬼=Snakebite Ghost]	新	對。牠不鬆口，我又甩不掉，那就當朋友咯。很多友情都是這樣開始的。	|係。佢唔放口，我又甩唔甩，咁咪做朋友囉。好多友情都係咁開始。	
+889	chatter.e862f326ea	.BOND_RECRUIT.n30_shidu.lines[0]	[R n30_shidu new=食物中毒鬼=Food-Poisoning Ghost]	新	大家好！我是食物中毒鬼！請問……	|大家好！我係食物中毒鬼！請問……	
+890	chatter.be738a7508	.BOND_RECRUIT.n30_shidu.lines[1]	[R n30_shidu new=食物中毒鬼=Food-Poisoning Ghost]	R	廁所在左邊。	|廁所喺左邊。	
+891	chatter.218801d162	.BOND_RECRUIT.n30_shidu.lines[2]	[R n30_shidu new=食物中毒鬼=Food-Poisoning Ghost]	新	你怎麼知道我要問什麼？	|你點知我想問咩？	
+892	chatter.761f752581	.BOND_RECRUIT.n30_shidu.lines[3]	[R n30_shidu new=食物中毒鬼=Food-Poisoning Ghost]	R	你的臉已經問了三次。	|你個樣已經問咗三次。	
+893	chatter.cea045f7d7	.BOND_RECRUIT.n30_taozhai.lines[0]	[R n30_taozhai new=討債鬼=討債鬼]	討債鬼	你好，我是新入村的討債鬼。請問群組裡哪位是陳大福？	|你好，我係新入村嘅討債鬼。請問群組入面邊位係陳大福？	
+894	chatter.3e28f05a87	.BOND_RECRUIT.n30_taozhai.lines[1]	[R n30_taozhai new=討債鬼=討債鬼]	阿福	……我	|	
+895	chatter.4f92dd8b1a	.BOND_RECRUIT.n30_taozhai.lines[2]	[R n30_taozhai new=討債鬼=討債鬼]	討債鬼	你好陳先生，你生前信用卡還欠四千二	|你好陳生，你生前張信用卡仲欠四千二	
+896	chatter.acd2101f27	.BOND_RECRUIT.n30_taozhai.lines[3]	[R n30_taozhai new=討債鬼=討債鬼]	小紙	歡迎新朋友！	|	
+897	chatter.96035b2048	.BOND_RECRUIT.n30_taozhai.lines[4]	[R n30_taozhai new=討債鬼=討債鬼]	討債鬼	小紙小姐你好，你的紙紮單據上個月到期	|小紙小姐你好，你張紙紮單據上個月到期	
+898	chatter.8a4c3b8bfe	.BOND_RECRUIT.n30_taozhai.lines[5]	[R n30_taozhai new=討債鬼=討債鬼]	旁白	群組成員減少了五位	|	
+899	chatter.1d2e1cbd98	.BOND_RECRUIT.n30_tikbalang.lines[0]	[R n30_tikbalang new=Tikbalang=?]	新	（抽一口雪茄）兄弟，這裡哪條路去冥街？	|（抽一口雪茄）兄弟，呢度邊條路去冥街？	
+900	chatter.7a20b0df3e	.BOND_RECRUIT.n30_tikbalang.lines[1]	[R n30_tikbalang new=Tikbalang=?]	R	你是馬頭，不是很會認路嗎？	|你係馬頭，唔係識路㗎咩？	
+901	chatter.7dfbdc76c2	.BOND_RECRUIT.n30_tikbalang.lines[2]	[R n30_tikbalang new=Tikbalang=?]	新	我是專門讓人迷路的那種。	|我係專門令人蕩失路嗰種。	
+902	chatter.8bd93f625e	.BOND_RECRUIT.n30_tikbalang.lines[3]	[R n30_tikbalang new=Tikbalang=?]	R	那你自己呢？	|咁你自己呢？	
+903	chatter.dd664e19b7	.BOND_RECRUIT.n30_tikbalang.lines[4]	[R n30_tikbalang new=Tikbalang=?]	新	（踏一踏蹄）所以我才問你。	|（踏一踏蹄）所以我先問你。	
+904	chatter.0903fa9fda	.BOND_RECRUIT.n30_vetala.lines[0]	[R n30_vetala new=Vetala=?]	新	（倒吊在樹枝上）入村之前，請先回答我一道謎題。	|（倒吊喺樹枝）入村之前，請先答我一條謎題。	
+905	chatter.3b2153c3b9	.BOND_RECRUIT.n30_vetala.lines[1]	[R n30_vetala new=Vetala=?]	R	是你入村，不是我們入村耶。	|係你入村，唔係我哋入村喎。	
+906	chatter.6dacbda882	.BOND_RECRUIT.n30_vetala.lines[3]	[R n30_vetala new=Vetala=?]	新	那我問：什麼東西越幫越忙？	|咁我問：乜嘢嘢越幫越忙？	
+907	chatter.cc2523b268	.BOND_RECRUIT.n30_vetala.lines[4]	[R n30_vetala new=Vetala=?]	R	你。	|	+2
+908	chatter.72ad93aa41	.BOND_RECRUIT.n30_vetala.lines[5]	[R n30_vetala new=Vetala=?]	新	（點頭）答對了。歡迎入村。	|（點頭）答啱。歡迎入村。	
+909	chatter.fe21d24a1b	.BOND_RECRUIT.n30_wutou.lines[0]	[R n30_wutou new=無頭鬼=無頭鬼]	新	（雙手捧著頭）你好，我是無頭鬼。	|（雙手捧住個頭）你好，我係無頭鬼。	
+910	chatter.e336d4445a	.BOND_RECRUIT.n30_wutou.lines[1]	[R n30_wutou new=無頭鬼=無頭鬼]	R	那你的頭在哪裡？	|咁你個頭喺邊？	
+911	chatter.c488f9dd3c	.BOND_RECRUIT.n30_wutou.lines[2]	[R n30_wutou new=無頭鬼=無頭鬼]	新	在我手上。	|喺我手度。	
+912	chatter.3053ae4a4e	.BOND_RECRUIT.n30_wutou.lines[3]	[R n30_wutou new=無頭鬼=無頭鬼]	R	那為什麼叫無頭鬼？	|咁點解叫無頭鬼？	
+913	chatter.b2c934fe2c	.BOND_RECRUIT.n30_wutou.lines[4]	[R n30_wutou new=無頭鬼=無頭鬼]	新	因為它不在應該在的位置。你們打工仔也一樣，頭在這裡，心不在。	|因為佢唔喺應該喺嘅位置。你哋打工仔都一樣，個頭喺度，個心唔喺。	
+914	chatter.a1639aa2f4	.BOND_RECRUIT.n30_xiangcai.lines[0]	[R n30_xiangcai new=大象踩扁鬼=Elephant-Flattened Ghost]	小紙	各位，今天新入村的大象踩扁鬼報到	|各位，今日新入村嘅大象踩扁鬼報到	
+915	chatter.866acbb15b	.BOND_RECRUIT.n30_xiangcai.lines[1]	[R n30_xiangcai new=大象踩扁鬼=Elephant-Flattened Ghost]	餓鬼王	他在哪裡？	|佢喺邊？	
+916	chatter.aafed2d48e	.BOND_RECRUIT.n30_xiangcai.lines[2]	[R n30_xiangcai new=大象踩扁鬼=Elephant-Flattened Ghost]	小紙	在你門縫下面	|喺你門縫下面	
+917	chatter.d8cdfe6275	.BOND_RECRUIT.n30_xiangcai.lines[3]	[R n30_xiangcai new=大象踩扁鬼=Elephant-Flattened Ghost]	餓鬼王	我以為是外賣單	|我以為係外賣單	
+918	chatter.850af51aa0	.BOND_RECRUIT.n30_xiangcai.lines[4]	[R n30_xiangcai new=大象踩扁鬼=Elephant-Flattened Ghost]	大象踩扁鬼	不好意思，我現在很薄，可以讓我先吹口氣嗎	|唔好意思，我依家好薄，可唔可以畀我吹返啖氣先	
+919	chatter.b6c7850b47	.BOND_RECRUIT.n30_xiangcai.lines[5]	[R n30_xiangcai new=大象踩扁鬼=Elephant-Flattened Ghost]	旁白	餓鬼王 已將「大象踩扁鬼」設為群組頭像	|	
+920	chatter.d9a5e5e3e8	.BOND_RECRUIT.n30_xiaosi.lines[0]	[R n30_xiaosi new=笑死鬼=笑死鬼]	R	歡迎你來落魄村！	|歡迎你嚟落魄村！	
+921	chatter.b1694b3d8c	.BOND_RECRUIT.n30_xiaosi.lines[1]	[R n30_xiaosi new=笑死鬼=笑死鬼]	新	哈哈哈哈哈哈！	|	
+922	chatter.47ac745488	.BOND_RECRUIT.n30_xiaosi.lines[2]	[R n30_xiaosi new=笑死鬼=笑死鬼]	R	……我還沒講笑話。	|……我仲未講笑話。	
+923	chatter.209d6260c0	.BOND_RECRUIT.n30_xiaosi.lines[3]	[R n30_xiaosi new=笑死鬼=笑死鬼]	新	哈哈哈哈哈！你說「落魄」！哈哈哈哈，這裡真的好落魄！	|哈哈哈哈哈！你話「落魄」！哈哈哈哈，呢度真係好落魄！	
+924	chatter.c5c05a7988	.BOND_RECRUIT.n30_xiaosi.lines[4]	[R n30_xiaosi new=笑死鬼=笑死鬼]	R	（小小聲）阿福，他是不是笑死的那隻？	|（細細聲）阿福，佢係咪笑死嗰隻？	
+925	chatter.63e461d074	.BOND_RECRUIT.n30_xiaosi.lines[5]	[R n30_xiaosi new=笑死鬼=笑死鬼]	阿福	是。現在我們知道為什麼了。	|係。而家我哋知道點解喇。	
+926	chatter.4613926fe6	.BOND_RECRUIT.n30_xiasi.lines[0]	[R n30_xiasi new=嚇死鬼=Scared-to-Death Ghost]	新	（站在村口不敢進）裡面……裡面有沒有鬼？	|（企喺村口唔敢入）入面……入面有冇鬼？	
+927	chatter.c9cb5c1686	.BOND_RECRUIT.n30_xiasi.lines[1]	[R n30_xiasi new=嚇死鬼=Scared-to-Death Ghost]	R	有，整條村都是。	|有，成條村都係。	
+928	chatter.28123c1e08	.BOND_RECRUIT.n30_xiasi.lines[2]	[R n30_xiasi new=嚇死鬼=Scared-to-Death Ghost]	新	（嚇得頭髮全炸開）	|（嚇到頭髮炸晒）	
+929	chatter.8b10320ae8	.BOND_RECRUIT.n30_xiasi.lines[4]	[R n30_xiasi new=嚇死鬼=Scared-to-Death Ghost]	新	（又炸一次）	|（再炸一次）	
+930	chatter.1341a6a5ce	.BOND_RECRUIT.n30_yangui.lines[0]	[R n30_yangui new=煙鬼=Chain-Smoker Ghost]	冼小姐	親愛的同事～本村全面禁菸，違者記警告信。	|親愛嘅同事～本村全面禁煙，違者記警告信。	
+931	chatter.c8dcc3beac	.BOND_RECRUIT.n30_yangui.lines[1]	[R n30_yangui new=煙鬼=Chain-Smoker Ghost]	新	（咳咳）冼小姐，我不是在抽菸。我是鬼，我本身就是一陣煙。	|（咳咳）冼小姐，我唔係食煙。我係鬼，我本身就係一陣煙。	
+932	chatter.59395afc75	.BOND_RECRUIT.n30_yangui.lines[2]	[R n30_yangui new=煙鬼=Chain-Smoker Ghost]	冼小姐	……（翻手冊）	|	
+933	chatter.1aab37c5a6	.BOND_RECRUIT.n30_yangui.lines[3]	[R n30_yangui new=煙鬼=Chain-Smoker Ghost]	冼小姐	那根據手冊，你不可以在室內出現。	|咁根據手冊，你唔可以喺室內出現。	
+934	chatter.6ab6941728	.BOND_RECRUIT.n30_yecha.lines[0]	[R n30_yecha new=夜叉=Yaksha]	新	（秀肌肉）我是夜叉！青面獠牙！看到我的人，都會嚇到——	|（秀肌肉）我係夜叉！青面獠牙！見到我嘅人，都會嚇到——	
+935	chatter.805a1b9f18	.BOND_RECRUIT.n30_yecha.lines[1]	[R n30_yecha new=夜叉=Yaksha]	R	叉燒包要不要？	|叉燒包要唔要？	
+936	chatter.32059062fa	.BOND_RECRUIT.n30_yecha.lines[2]	[R n30_yecha new=夜叉=Yaksha]	新	……要。	|	
+937	chatter.53911b87c9	.BOND_RECRUIT.n30_yecha.lines[3]	[R n30_yecha new=夜叉=Yaksha]	旁白	夜叉入村學會的第一件事：原來「叉」字是可以吃的。	|夜叉入村第一件事：學識咗「叉」字原來係可以食嘅。	
+938	chatter.7b82795bd7	.BOND_RECRUIT.n30_yesi.lines[0]	[R n30_yesi new=噎死鬼=Choked-on-Dinner Ghost]	R	入村第一餐，煮了湯圓給你！	|入村第一餐，煮咗湯圓俾你！	
+939	chatter.f2f96ebc40	.BOND_RECRUIT.n30_yesi.lines[1]	[R n30_yesi new=噎死鬼=Choked-on-Dinner Ghost]	新	（很感動）……嗯……嗯……（指著喉嚨）	|（好感動）……唔……唔……（指住喉嚨）	
+940	chatter.fb53ac637d	.BOND_RECRUIT.n30_yesi.lines[2]	[R n30_yesi new=噎死鬼=Choked-on-Dinner Ghost]	R	他感動到說不出話。	|佢感動到講唔出嘢。	
+941	chatter.e0ee9c1a6e	.BOND_RECRUIT.n30_yesi.lines[3]	[R n30_yesi new=噎死鬼=Choked-on-Dinner Ghost]	新	（吞下去）不是感動！你怎麼可以給我吃湯圓！	|（吞落）唔係感動！你點可以俾我食湯圓！	
+942	chatter.f14f3446b1	.BOND_RECRUIT.n30_yesi.lines[4]	[R n30_yesi new=噎死鬼=Choked-on-Dinner Ghost]	R	那你想吃什麼？	|咁你想食咩？	
+943	chatter.c8b58352ff	.BOND_RECRUIT.n30_yesi.lines[5]	[R n30_yesi new=噎死鬼=Choked-on-Dinner Ghost]	新	……（又夾一顆）湯圓。	|……（又夾一粒）湯圓。	
+944	chatter.79c837f96b	.BOND_RECRUIT.n30_yezi.lines[0]	[R n30_yezi new=椰子砸死鬼=Coconut-Bonk Ghost]	新	（緊張地看天）你們村有沒有椰子樹？	|（緊張咁望天）你哋村有冇椰樹？	
+945	chatter.ee1eb0a04c	.BOND_RECRUIT.n30_yezi.lines[1]	[R n30_yezi new=椰子砸死鬼=Coconut-Bonk Ghost]	R	沒有，只有槐樹。	|冇，得槐樹。	
+946	chatter.727565a8d9	.BOND_RECRUIT.n30_yezi.lines[2]	[R n30_yezi new=椰子砸死鬼=Coconut-Bonk Ghost]	新	（鬆一口氣）好。	|	
+947	chatter.057c0047c6	.BOND_RECRUIT.n30_yezi.lines[3]	[R n30_yezi new=椰子砸死鬼=Coconut-Bonk Ghost]	R	不過香蕉園有香蕉。	|不過香蕉園就有香蕉。	
+948	chatter.bf15891c5a	.BOND_RECRUIT.n30_yezi.lines[4]	[R n30_yezi new=椰子砸死鬼=Coconut-Bonk Ghost]	新	香蕉掉下來會痛嗎？	|香蕉跌落嚟會唔會痛？	
+949	chatter.4e47b0af0a	.BOND_RECRUIT.n30_yezi.lines[6]	[R n30_yezi new=椰子砸死鬼=Coconut-Bonk Ghost]	新	那我住香蕉園。我這輩子學到一件事：選樹，要選果實小的。	|咁我住香蕉園。我呢世人學到一樣嘢：揀樹，要揀果細嘅。	
+950	chatter.828b4ac852	.BOND_RECRUIT.n30_yukionna.lines[0]	[R n30_yukionna new=雪女=Yuki-onna]	新	（呵一口冷氣）這裡……好熱。	|（呵一口冷氣）呢度……好熱。	
+951	chatter.81c1eb1337	.BOND_RECRUIT.n30_yukionna.lines[1]	[R n30_yukionna new=雪女=Yuki-onna]	R	我們這裡是馬來西亞嘛，全年夏天。	|我哋馬來西亞嚟㗎嘛，全年夏天。	
+952	chatter.957c25ef5c	.BOND_RECRUIT.n30_yukionna.lines[2]	[R n30_yukionna new=雪女=Yuki-onna]	新	那我住哪裡？	|咁我住邊？	
+953	chatter.73395ca512	.BOND_RECRUIT.n30_yukionna.lines[3]	[R n30_yukionna new=雪女=Yuki-onna]	R	包子鋪的冰箱。	|包子鋪個雪櫃。	
+954	chatter.19f2bbe555	.BOND_RECRUIT.n30_yukionna.lines[4]	[R n30_yukionna new=雪女=Yuki-onna]	新	（走進去，探出頭來）……我終於明白為什麼你們的壽包這麼硬。	|（入咗去，探個頭出嚟）……我終於明白點解你哋啲壽包咁硬。	
+955	chatter.5aa9467b64	.BOND_RECRUIT.n30_zhongshu.lines[0]	[R n30_zhongshu new=中暑鬼=Heatstroke Ghost]	新	（擦汗）好熱……有沒有冰檸檬茶？少甜去冰。	|（抹汗）好熱……有冇凍檸茶？少甜走冰。	
+956	chatter.2f24e879ea	.BOND_RECRUIT.n30_zhongshu.lines[1]	[R n30_zhongshu new=中暑鬼=Heatstroke Ghost]	R	去冰怎麼叫冰檸檬茶？	|走冰點叫凍檸茶？	
+957	chatter.36489bb5b7	.BOND_RECRUIT.n30_zhongshu.lines[2]	[R n30_zhongshu new=中暑鬼=Heatstroke Ghost]	新	因為我一拿上手，冰就全融了。我已經習慣了，去冰比較誠實。	|因為我一攞上手，冰就溶晒。我已經習慣咗，走冰比較誠實。	
+958	chatter.0756c30730	.BOND_RECRUIT.n30_zipai.lines[0]	[R n30_zipai new=自拍跌死鬼=Selfie-Fall Ghost]	新	等等！入村之前先拍張照！	|等等！入村之前影張相先！	
+959	chatter.15a7ffeeb4	.BOND_RECRUIT.n30_zipai.lines[1]	[R n30_zipai new=自拍跌死鬼=Selfie-Fall Ghost]	R	小心你後面——	|	
+960	chatter.3e787daf47	.BOND_RECRUIT.n30_zipai.lines[2]	[R n30_zipai new=自拍跌死鬼=Selfie-Fall Ghost]	新	我知道，我退後一點，角度比較好看。	|我知，我會退後少少，個角度靚啲。	
+961	chatter.07c3d8d29a	.BOND_RECRUIT.n30_zipai.lines[3]	[R n30_zipai new=自拍跌死鬼=Selfie-Fall Ghost]	旁白	他退後一步，跌進糯米田。	|佢退後一步，跌落糯米田。	
+962	chatter.039730dbc2	.BOND_RECRUIT.n30_zipai.lines[4]	[R n30_zipai new=自拍跌死鬼=Selfie-Fall Ghost]	新	（爬起來，看照片）……可是照片很美。	|（爬返起身，睇相）……但係張相好靚。	
+963	chatter.86eecad22a	.BOND_RECRUIT.penanggal.lines[0]	[R penanggal new=Penanggal=?]	冼小姐	親愛的同事～入職要拍工作證照片。麻煩頭跟身體一起入鏡。	|親愛嘅同事～入職要影工作證相。麻煩頭同身一齊入鏡。	
+964	chatter.f3cc763129	.BOND_RECRUIT.penanggal.lines[1]	[R penanggal new=Penanggal=?]	新	我的頭今晚出去巡村了，身體在家。	|我個頭今晚出咗去巡村，身喺屋企。	
+965	chatter.b1ad260db8	.BOND_RECRUIT.penanggal.lines[2]	[R penanggal new=Penanggal=?]	冼小姐	那就分開兩張，一式兩份。頭那張貼工作證，身體那張貼打卡機。	|咁就分開兩張，一式兩份。頭嗰張貼工作證，身嗰張貼打卡機。	
+966	chatter.bce5349692	.BOND_RECRUIT.penanggal.lines[3]	[R penanggal new=Penanggal=?]	新	為什麼身體要貼打卡機？	|點解身要貼打卡機？	
+967	chatter.41976b79a6	.BOND_RECRUIT.penanggal.lines[4]	[R penanggal new=Penanggal=?]	冼小姐	因為來上班的，通常都不是那顆頭。	|因為返工嗰個，通常都唔係個頭。	
+968	chatter.5c73b829ec	.BOND_RECRUIT.pocong.lines[0]	[R pocong new=Pocong=?]	R	歡迎！你想住哪一間？	|歡迎！你想住邊間屋？	
+969	chatter.0c0d125a03	.BOND_RECRUIT.pocong.lines[1]	[R pocong new=Pocong=?]	新	樓下那間。	|樓下嗰間。	
+970	chatter.bad19e9d3e	.BOND_RECRUIT.pocong.lines[3]	[R pocong new=Pocong=?]	新	我上下樓梯，要跳二十四下。	|我上落樓梯，要跳二十四下。	
+971	chatter.972f0636cb	.BOND_RECRUIT.pontianak.lines[0]	[R pontianak new=Pontianak=?]	小紙	各位，Pontianak 姐姐今晚搬進香蕉園，請大家晚上出入小心	|各位，Pontianak 姐姐今晚搬入香蕉園，請大家夜晚出入小心	
+972	chatter.7b52ed740d	.BOND_RECRUIT.pontianak.lines[1]	[R pontianak new=Pontianak=?]	餓鬼王	她笑的時候，越遠越小聲還是越近越小聲？	|佢笑嗰陣，越遠越細聲定越近越細聲？	
+973	chatter.024e4d326e	.BOND_RECRUIT.pontianak.lines[2]	[R pontianak new=Pontianak=?]	小紙	越遠越大聲	|	
+974	chatter.80f031a639	.BOND_RECRUIT.pontianak.lines[3]	[R pontianak new=Pontianak=?]	餓鬼王	那我現在聽到她在很遠的地方笑	|咁我而家聽到佢喺好遠笑	
+975	chatter.8845dbba56	.BOND_RECRUIT.pontianak.lines[4]	[R pontianak new=Pontianak=?]	旁白	餓鬼王 已離開群組	|	
+976	chatter.35a5b510b6	.BOND_RECRUIT.tianhua.lines[0]	[R tianhua new=天花姐=天花姐]	R	天花姐，你的房間我們特地整理好了，有床有被。	|天花姐，你間房我哋特登執好咗，有床有被。	
+977	chatter.2d9cbb111e	.BOND_RECRUIT.tianhua.lines[1]	[R tianhua new=天花姐=天花姐]	新	謝謝……不過可以把床黏到天花板上嗎？	|多謝……不過可唔可以將張床黐上天花板？	
+978	chatter.207ecda165	.BOND_RECRUIT.tianhua.lines[2]	[R tianhua new=天花姐=天花姐]	R	那怎麼睡？	|咁點瞓？	
+979	chatter.81351233e0	.BOND_RECRUIT.tianhua.lines[3]	[R tianhua new=天花姐=天花姐]	新	我睡了二十年天花板，一落地就頭暈。你們睡地上那種，我管它叫「倒吊」。	|我瞓咗二十年天花板，一落地就頭暈。你哋落地嗰種，我叫佢做「倒吊」。	
+980	chatter.2a77e602f8	.BOND_RECRUIT.toyol.lines[0]	[R toyol new=Toyol=?]	系統	叮！倉庫管理員 Toyol 已上任。本系統已自動將倉庫失竊率由 100% 更新為 0%。	|	
+981	chatter.2a9611a9ae	.BOND_RECRUIT.toyol.lines[1]	[R toyol new=Toyol=?]	阿福	這麼快就沒人偷了？	|咁快就冇人偷？	
+982	chatter.21368584f8	.BOND_RECRUIT.toyol.lines[2]	[R toyol new=Toyol=?]	系統	是的親。因為小偷已經轉正為員工，偷竊已重新分類為「內部調撥」呢。	|	
+983	chatter.7caead35e6	.BOND_RECRUIT.xiaozhi.lines[0]	[R xiaozhi new=小紙=?]	新	少爺，我幫你整理好房間了！你的 report 我分了類：沒做的、做緊的、還有你打算假裝沒看到的。	|少爺，我幫你執好屋喇！你啲 report 我分咗類：未做、做緊、同埋你諗住扮冇睇過嘅。	
+984	chatter.0b82fed7b2	.BOND_RECRUIT.xiaozhi.lines[1]	[R xiaozhi new=小紙=?]	阿福	第三疊為什麼最高？	|第三疊點解最高？	
+985	chatter.4a1ab2c1f6	.BOND_RECRUIT.xiaozhi.lines[2]	[R xiaozhi new=小紙=?]	新	因為最誠實。	|	
+986	chatter.904cd4c5cf	.CHAT_DATA.arch.egui[0].lines[0]			今天的壽包：外皮七分，內餡八分，情感十分。	|今日嘅壽包：外皮 seven out of ten，內餡 eight，感情 ten。	
+987	chatter.ed894d6713	.CHAT_DATA.arch.egui[0].lines[1]			我開了個美食部落格，叫「餓到死也要說」。	|我開咗個食評 blog，叫「餓到死都要講」。	
+988	chatter.589267c56f	.CHAT_DATA.arch.egui[0].lines[2]			這個包的口感很鬆軟，後味有一點……紙味。	|呢個包嘅 texture 好 fluffy，aftertaste 有少少……紙味。	
+989	chatter.80e0779918	.CHAT_DATA.arch.egui[0].lines[3]			我每樣東西只吃得下一口。所以我的食評是一口評。	|我每樣嘢淨係食得一啖。所以我嘅食評係一啖評。	
+990	chatter.2a1c83548b	.CHAT_DATA.arch.egui[0].lines[4]			米其林三星？陰間沒有。我自己發：一星是「能吃」，三星是「還有嗎」。	|米芝蓮三星？陰間冇。我自己發：一星係「食得」，三星係「仲有冇」。	
+991	chatter.d0e24297a8	.CHAT_DATA.arch.egui[0].lines[5]			擺盤很重要。你的包子摺得好醜，扣一分。	|Presentation 好緊要。你個包摺得好醜，扣一分。	
+992	chatter.862ef59d67	.CHAT_DATA.arch.egui[0].lines[6][0]			贏了！今晚慶功宴我負責 food review！	|贏咗！今晚慶功宴我負責 food review！	
+993	chatter.61f7526eaf	.CHAT_DATA.arch.egui[0].lines[6][1]			贏了！今晚慶功宴我負責寫食評！	|	
+994	chatter.51b7180224	.CHAT_DATA.arch.egui[0].lines[7][0]			輸了……我需要 comfort food。	|輸咗……我需要 comfort food。	
+995	chatter.213f54ef05	.CHAT_DATA.arch.egui[0].lines[7][1]			輸了……我需要療癒食物。	|	
+996	chatter.72f204d55f	.CHAT_DATA.arch.egui[0].lines[8][0]			龐總請大家吃的外賣，我給了兩顆星。他不知道我是在評食物還是在評他。	|龐總請食嘅外賣，我畀咗兩星。佢唔知我係講食物定講佢。	
+997	chatter.df72693099	.CHAT_DATA.arch.egui[0].lines[8][1]			龐總請吃的外賣，我給了兩星。他不知道我是在評食物還是評他。	|	
+998	chatter.34d7419b06	.CHAT_DATA.arch.egui[0].lines[9][0]			{N}進村？他有沒有推薦的餐廳？	|{N}入村？佢有冇推介餐廳？	
+999	chatter.0e2aa8791d	.CHAT_DATA.arch.egui[0].lines[9][1]			{N}進村了？他有沒有推薦的餐廳？	|	
+1000	chatter.be17757831	.CHAT_DATA.arch.egui[1].lines[0][0]			吃不完別倒掉，給我。	|食唔晒唔好倒，畀我。	
+1001	chatter.b186b1836a	.CHAT_DATA.arch.egui[1].lines[0][1]			吃不完不要倒，給我。	|	
+1002	chatter.12ab917e96	.CHAT_DATA.arch.egui[1].lines[1]			我吃包子從外面吃到裡面，最後吃包子紙。	|我食包會由外面食到入面，最後食張包紙。	
+1003	chatter.e142b9ec0e	.CHAT_DATA.arch.egui[1].lines[2]			一粒米都不能浪費。我數過，今天浪費了三粒。是誰？	|一粒米都唔可以嘥。我數過，今日嘥咗三粒。邊個？	
+1004	chatter.9a4765e035	.CHAT_DATA.arch.egui[1].lines[3]			我撿到半個包子，好開心。另外半個是誰吃剩的？我想謝謝他。	|我執到半個包，好開心。另外半個係邊個食剩？我想多謝佢。	
+1005	chatter.2e02d0ba32	.CHAT_DATA.arch.egui[1].lines[4]			吃 buffet 不要拿太多。拿了就要吃完。我一般拿一粒。	|食 buffet 唔好拎太多。拎咗就要食晒。我一般拎一粒。	
+1006	chatter.47131011c1	.CHAT_DATA.arch.egui[1].lines[5]			我的錢全拿來買米。米很貴，所以不用花錢買別的。	|我嘅錢全部用嚟買米。米貴，我唔使錢買其他嘢。	
+1007	chatter.cdf65d0222	.CHAT_DATA.arch.egui[1].lines[6][0]			包子鋪的碎包子皮，我全部收起來了。可以做成「碎碎包子皮餐」。	|包子鋪啲包皮碎，我全部收咗。可以整成「包皮碎碎餐」。	
+1008	chatter.943d0f44ce	.CHAT_DATA.arch.egui[1].lines[6][1]			包子鋪的碎包皮，我全收了。可以做成「碎包皮套餐」。	|	
+1009	chatter.3a78c6b722	.CHAT_DATA.arch.egui[1].lines[7][0]			贏了！慶功宴吃剩的留給我。	|贏咗！慶功宴食剩嘅留畀我。	+1
+1010	chatter.025e24b6a1	.CHAT_DATA.arch.egui[1].lines[8][0]			輸了……沒關係，起碼沒浪費食物。	|輸咗……唔緊要，起碼冇嘥嘢食。	
+1011	chatter.329665d5ca	.CHAT_DATA.arch.egui[1].lines[8][1]			輸了……沒關係，至少沒浪費食物。	|	
+1012	chatter.09c5ab57c9	.CHAT_DATA.arch.egui[1].lines[9][0]			冼小姐話員工餐食剩要倒。我話：你倒，我接。	|	
+1013	chatter.81fe7d55b6	.CHAT_DATA.arch.egui[1].lines[9][1]			冼小姐說員工餐吃剩要倒。我說：你倒，我接。	|	
+1014	chatter.bf5815ffa1	.CHAT_DATA.arch.egui[2].lines[0]			我的夢想是當廚師。可惜我嚐不到味道，喉嚨太細。	|我嘅夢想係做廚師。可惜我嘗唔到味，條喉太細。	
+1015	chatter.66fb017796	.CHAT_DATA.arch.egui[2].lines[1]			我研發了新菜色：「一粒米炒飯」。份量剛剛好。	|我研發咗新菜式：「一粒米炒飯」。份量啱啱好。	
+1016	chatter.7227061c4a	.CHAT_DATA.arch.egui[2].lines[2]			孟婆是我的偶像。她煮湯一千年，我煮了……一粒米。	|孟婆係我偶像。佢煮湯一千年，我煮咗……一粒米。	
+1017	chatter.bcbe7f1c20	.CHAT_DATA.arch.egui[2].lines[3]			我切洋蔥不會哭。餓鬼沒有眼淚，全拿去流口水了。	|我切洋蔥唔會喊。餓鬼冇眼淚，全部攞去流口水。	
+1018	chatter.cfba08f611	.CHAT_DATA.arch.egui[2].lines[4]			我的刀工很好，可以把一粒米切成十份。	|我嘅刀工好好，可以將一粒米切成十份。	
+1019	chatter.9c9a9826bd	.CHAT_DATA.arch.egui[2].lines[5]			我開了個烹飪頻道。每集都是我煮完，看著，吃不下。	|我開咗個煮食頻道。每集都係我煮完，望住，食唔落。	
+1020	chatter.6f446257f0	.CHAT_DATA.arch.egui[2].lines[6][0]			包子鋪！終於！我等這一天等了五十年！	|包子鋪！終於！我等呢日等咗五十年！	+1
+1021	chatter.d98a941ee8	.CHAT_DATA.arch.egui[2].lines[7][0]			贏了！我煮一頓飯慶祝！大家吃，我看。	|贏咗！我煮餐慶祝！大家食，我睇。	
+1022	chatter.aff712007a	.CHAT_DATA.arch.egui[2].lines[7][1]			贏了！我煮頓飯慶祝！大家吃，我看。	|	
+1023	chatter.83ebd5bcf4	.CHAT_DATA.arch.egui[2].lines[8][0]			{N}進村？我煮了一碗迎新粥。他喝了一口就說好。我好感動。	|{N}入村？我煮咗碗迎新粥。佢飲咗一啖就讚好。我好感動。	
+1024	chatter.a462dd2ddc	.CHAT_DATA.arch.egui[2].lines[8][1]			{N}進村了？我煮了碗迎新粥。他喝了一口就說好吃。我好感動。	|	
+1025	chatter.10fe55c8e8	.CHAT_DATA.arch.egui[2].lines[9][0]			夜晚我會偷偷試新菜。試完個廚房好似打完仗。	|	
+1026	chatter.a5864af021	.CHAT_DATA.arch.egui[2].lines[9][1]			晚上我會偷偷試新菜。試完廚房像打完仗。	|	
+1027	chatter.a22a5523d1	.CHAT_DATA.arch.egui[3].lines[0]			我在減肥。……我只剩一副骨頭了，還要減。習慣了。	|我減緊肥。……我淨係得副骨，都要減。習慣咗。	
+1028	chatter.21ad30ca37	.CHAT_DATA.arch.egui[3].lines[1]			今天吃了半粒米，超標了。	|今日食咗半粒米，超標。	
+1029	chatter.992fe94fd4	.CHAT_DATA.arch.egui[3].lines[2]			我在算卡路里。一粒米三卡。我今天吃了九卡。罪惡。	|我數緊卡路里。一粒米三卡。我今日食咗九卡。罪惡。	
+1030	chatter.d68fd589e8	.CHAT_DATA.arch.egui[3].lines[3]			我肚子很大，但裡面是空氣。空氣有卡路里嗎？	|我個肚好大，但係入面係空氣。空氣有冇卡路里？	
+1031	chatter.448c6dc804	.CHAT_DATA.arch.egui[3].lines[4]			我在 Gambargram 看到別人吃大餐。我只按讚，不吃。	|我喺 Gambargram 見到啲人食大餐。我淨係 like，唔食。	
+1032	chatter.b3cc12389c	.CHAT_DATA.arch.egui[3].lines[5]			有人叫我「多吃點」。我好感動，但不行。	|有人叫我「食多啲」。我好感動，但係唔得。	
+1033	chatter.67fa2729fb	.CHAT_DATA.arch.egui[3].lines[6][0]			包子鋪？試吃也要算卡路里的！	|包子鋪？試食都要計卡路里㗎！	+1
+1034	chatter.52f987868a	.CHAT_DATA.arch.egui[3].lines[7][0]			贏了！今天是 cheat day！我吃一顆糖！	|贏咗！今日 cheat day！我食一粒糖！	
+1035	chatter.d9c76e3418	.CHAT_DATA.arch.egui[3].lines[7][1]			贏了！今天是放縱日！我吃一顆糖！	|	
+1036	chatter.5ded567818	.CHAT_DATA.arch.egui[3].lines[8][0]			輸了……壓力好大，好想吃……不行，忍住。	|輸咗……壓力大，好想食……唔得，忍住。	+1
+1037	chatter.be43a2e187	.CHAT_DATA.arch.egui[3].lines[9][0]			宵夜？不行不行。……（盯著看）不行。	|宵夜？唔得唔得。……（望住）唔得。	
+1038	chatter.367b6cb8e5	.CHAT_DATA.arch.egui[3].lines[9][1]			宵夜？不行不行。……（盯著）不行。	|	
+1039	chatter.6f3d49780d	.CHAT_DATA.arch.egui[4].lines[0]			十二點了！宵夜時間！	|十二點喇！宵夜時間！	
+1040	chatter.06dcfc4602	.CHAT_DATA.arch.egui[4].lines[1]			正餐是前菜，宵夜才是主菜。	|正餐係前菜，宵夜先係主菜。	
+1041	chatter.89b2690e9c	.CHAT_DATA.arch.egui[4].lines[2]			我知道全陰間哪家宵夜開最晚。答案：全部。因為我們沒有白天。	|我知全陰間邊間宵夜開到最夜。答案：所有。因為我哋冇日頭。	
+1042	chatter.119f1c93bf	.CHAT_DATA.arch.egui[4].lines[3]			我的生理時鐘：晚上十二點餓，三點餓，五點餓。	|我嘅生物時鐘：夜晚十二點肚餓，三點肚餓，五點肚餓。	
+1043	chatter.57ab6b0665	.CHAT_DATA.arch.egui[4].lines[4]			炒粿條、肉骨茶、雲吞麵……我吃不到，但聞得到。聞也算吃。	|炒粿條、肉骨茶、雲吞麵……我食唔到，但係我聞得到。聞都係食。	
+1044	chatter.ad3cce776b	.CHAT_DATA.arch.egui[4].lines[5]			白天我都在睡。等宵夜。	|日頭我都瞓緊。等宵夜。	
+1045	chatter.bbf965be81	.CHAT_DATA.arch.egui[4].lines[6][0]			是時候了。誰去吃宵夜？	|係時候喇。邊個去宵夜？	
+1046	chatter.789d93adfa	.CHAT_DATA.arch.egui[4].lines[6][1]			時候到了。誰要去吃宵夜？	|	
+1047	chatter.30871559a5	.CHAT_DATA.arch.egui[4].lines[7][0]			天光喇……今晚又有宵夜。我開始期待。	|	
+1048	chatter.7432403754	.CHAT_DATA.arch.egui[4].lines[7][1]			天亮了……今晚又有宵夜。我開始期待了。	|	
+1049	chatter.7b3cb4f9c4	.CHAT_DATA.arch.egui[4].lines[8][0]			贏了！宵夜我請！……開玩笑的，你請。	|贏咗！宵夜我請！……講笑，你請。	
+1050	chatter.abe8393089	.CHAT_DATA.arch.egui[4].lines[8][1]			贏了！宵夜我請！……開玩笑，你請。	|	
+1051	chatter.08bb7d3fc9	.CHAT_DATA.arch.egui[4].lines[9][0]			{N}入村？今晚宵夜加一位。	|	
+1052	chatter.19c7303c94	.CHAT_DATA.arch.egui[4].lines[9][1]			{N}進村了？今晚宵夜加一位。	|	
+1053	chatter.1af1f4c6a1	.CHAT_DATA.arch.egui[5].lines[0]			我吃素。所以我餓得更有原則。	|我食齋。所以我餓得更加有原則。	
+1054	chatter.00aa430377	.CHAT_DATA.arch.egui[5].lines[1]			你的包子是什麼餡？豬肉？……我看著就好。	|你個包係咩餡？豬肉？……我睇住就算。	
+1055	chatter.9a8e7aa352	.CHAT_DATA.arch.egui[5].lines[2]			我最喜歡的食物：菜包。第二：菜包。沒有第三。	|我最鍾意嘅嘢食：菜包。第二：菜包。冇第三。	
+1056	chatter.27b914e6de	.CHAT_DATA.arch.egui[5].lines[3]			我吃素不是為了健康，是因為菜最容易吞下喉嚨。	|我食齋唔係為咗健康，係因為菜最容易吞落喉。	
+1057	chatter.9c59103f61	.CHAT_DATA.arch.egui[5].lines[4]			有人說素菜沒味道。我說：餓到我這樣，什麼都有味道。	|有人話齋菜冇味。我話：餓到我咁，乜都有味。	
+1058	chatter.e4a7a3c8f8	.CHAT_DATA.arch.egui[5].lines[5]			豆腐是我的好朋友。軟、滑、好吞。	|豆腐係我嘅好朋友。軟、滑、易吞。	
+1059	chatter.81e4c3a806	.CHAT_DATA.arch.egui[5].lines[6][0]			糯米田好！米是素的！	|糯米田好！米係齋！	+1
+1060	chatter.a12c709e15	.CHAT_DATA.arch.egui[5].lines[7][0]			贏了！我吃一盤素炒米粉慶祝！一條米粉。	|贏咗！我食碟齋炒米慶祝！一條米粉。	+1
+1061	chatter.af76dd6d1a	.CHAT_DATA.arch.egui[5].lines[8][0]			輸了……我要吃點青菜冷靜一下。	|輸咗……我要食啲菜冷靜吓。	
+1062	chatter.ad149fe9e1	.CHAT_DATA.arch.egui[5].lines[8][1]			輸了……我要吃點菜冷靜一下。	|	
+1063	chatter.d966e7e8d2	.CHAT_DATA.arch.egui[5].lines[9][0]			{N}進村？他吃不吃素？不吃也無所謂，我不會強迫推銷。……一點點而已。	|{N}入村？佢食唔食齋？唔食都冇所謂，我唔會硬銷。……少少。	
+1064	chatter.7fd0ad64c1	.CHAT_DATA.arch.egui[5].lines[9][1]			{N}進村了？他吃不吃素？不吃也沒關係，我不會推銷。……一點點。	|	
+1065	chatter.9970a747f5	.CHAT_DATA.arch.egui[6].lines[0]			你知道嗎，包子是諸葛亮發明的？我吃過第一個。……沒有，我聞過。	|你知唔知，包子係諸葛亮發明嘅？我食過第一個。……冇，我聞過。	
+1066	chatter.0010985fb2	.CHAT_DATA.arch.egui[6].lines[1]			叉燒包源自廣州。我餓了五百年，見證了它的誕生。	|叉燒包源自廣州。我餓咗五百年，見證咗佢嘅誕生。	
+1067	chatter.7ae3de4db7	.CHAT_DATA.arch.egui[6].lines[2]			宋朝的湯圓、明朝的月餅、清朝的點心……我全都聞過。	|宋朝嘅湯圓、明朝嘅月餅、清朝嘅點心……我全部聞過。	
+1068	chatter.2673c97d4d	.CHAT_DATA.arch.egui[6].lines[3]			我寫了一本書：《五百年食物史：一個餓鬼的觀察》。沒出版社肯出。	|我寫咗本書：《五百年食物史：一個餓鬼嘅觀察》。冇出版社肯出。	
+1069	chatter.002045a9b2	.CHAT_DATA.arch.egui[6].lines[4]			你們吃東西太快，不尊重歷史。慢慢吃，每一口都是文化。	|你哋食嘢太快，冇尊重歷史。慢慢食，每一啖都係文化。	
+1070	chatter.68b59bfdec	.CHAT_DATA.arch.egui[6].lines[5]			椰漿飯的參巴是哪一年開始加江魚仔的？我在研究。	|Nasi lemak 嘅 sambal 係邊年開始加江魚仔？我研究緊。	
+1071	chatter.cb650821d3	.CHAT_DATA.arch.egui[6].lines[6][0]			包子鋪？我會把每個包子的歷史寫在包子紙上。	|包子鋪？我會將每個包嘅歷史寫喺包紙度。	+1
+1072	chatter.95a37f833c	.CHAT_DATA.arch.egui[6].lines[7][0]			贏了！就像公元一二〇〇年那場宴席一樣開心！	|贏咗！好似公元一二〇〇年嗰場宴席咁開心！	
+1073	chatter.a21cd13fd4	.CHAT_DATA.arch.egui[6].lines[7][1]			贏了！像公元一二〇〇年那場宴席一樣開心！	|	
+1074	chatter.be67874e3c	.CHAT_DATA.arch.egui[6].lines[8][0]			輸了。歷史告訴我：先吃飽再想。	|輸咗。歷史話我知：食飽先再諗。	+1
+1075	chatter.1f6e0c28dd	.CHAT_DATA.arch.egui[6].lines[9][0]			{N}進村？他那個年代吃什麼？我要訪問他。	|{N}入村？佢嗰個年代食咩？我要訪問佢。	
+1076	chatter.72d23d8b3a	.CHAT_DATA.arch.egui[6].lines[9][1]			{N}進村了？他那個年代吃什麼？我要訪問他。	|	
+1077	chatter.5c7db2b21d	.CHAT_DATA.arch.egui[7].lines[0]			餓，是一種生活態度。	|餓，係一種生活態度。	
+1078	chatter.fa381ca7ab	.CHAT_DATA.arch.egui[7].lines[1]			我餓到看到包子都不動。不是不想，是沒力。	|我餓到見到包子都唔郁。唔係唔想，係冇力。	
+1079	chatter.46e727578c	.CHAT_DATA.arch.egui[7].lines[2]			人家追求吃飽。我已經超越了飽。	|人哋追求飽。我已經超越咗飽。	
+1080	chatter.64a74a8824	.CHAT_DATA.arch.egui[7].lines[3]			一粒米裡面，有整個宇宙。我在看。	|一粒米入面，有成個宇宙。我喺度睇緊。	
+1081	chatter.77c4127ed2	.CHAT_DATA.arch.egui[7].lines[4]			吃，不吃，都一樣。……你手上的包子可以給我嗎？	|食，唔食，都係一樣。……你手上個包可唔可以畀我？	
+1082	chatter.c0f6c21dfd	.CHAT_DATA.arch.egui[7].lines[5]			空肚子，就是放空。我很會放空。……開玩笑，我好餓。	|空肚，即係放空。我好識放空。……講笑，我好肚餓。	
+1083	chatter.a164f4e8ff	.CHAT_DATA.arch.egui[7].lines[6][0]			夜深人靜，肚叫聲特別清楚。好似打鼓。	|	
+1084	chatter.a7e897f2cd	.CHAT_DATA.arch.egui[7].lines[6][1]			夜深人靜，肚子叫聲特別清楚。像在打鼓。	|	
+1085	chatter.e4d893c8f0	.CHAT_DATA.arch.egui[7].lines[7][0]			勝負如浮雲。……今晚有沒有加菜？	|勝負如浮雲。……今晚有冇加餸？	+1
+1086	chatter.dcf5d00bbd	.CHAT_DATA.arch.egui[7].lines[8][0]			輸贏都是空。肚子也是空的。	|輸贏都係空。肚都係空。	
+1087	chatter.bce6af4e4f	.CHAT_DATA.arch.egui[7].lines[8][1]			輸贏都是空。肚子也是空。	|	
+1088	chatter.d576e10bc3	.CHAT_DATA.arch.egui[7].lines[9][0]			龐總問我有沒有目標。我說：沒有目標，就沒有失望。他好像想通了。	|龐總問我有冇目標。我話：冇目標，就冇失望。佢好似諗通咗。	+1
+1089	chatter.72dc841b10	.CHAT_DATA.arch.shuigui[0].lines[0]			來，吸氣，閉氣，下水！……你們怎麼沒人下來？	|嚟，吸氣，閉氣，落水！……你哋點解冇人落？	
+1090	chatter.668f9591d6	.CHAT_DATA.arch.shuigui[0].lines[1]			我教游泳教了五十年。學生全畢業了，只有我留在池底。	|我教游水教咗五十年。學生全部畢業，只有我留咗喺池底。	
+1091	chatter.5ac5af66e0	.CHAT_DATA.arch.shuigui[0].lines[2]			自由式、仰式、蛙式、蝶式。我還會第五式：浮屍式。	|自由式、背泳、蛙式、蝶式。我仲識第五式：浮屍式。	
+1092	chatter.597a33058d	.CHAT_DATA.arch.shuigui[0].lines[3]			游泳最重要是不要怕。我就是太不怕，所以現在在這裡。	|游水最緊要係唔好驚。我就係太唔驚，所以而家喺度。	
+1093	chatter.eee36a44cf	.CHAT_DATA.arch.shuigui[0].lines[4]			學員說我的手很冰。我說是池水冰。其實是我。	|學員話我啲手好凍。我話係池水凍。其實係我。	
+1094	chatter.f2b975d789	.CHAT_DATA.arch.shuigui[0].lines[5]			我吹哨子不用嘴，用泡泡。	|我吹銀雞唔使口，用泡泡。	
+1095	chatter.7d581a0daf	.CHAT_DATA.arch.shuigui[0].lines[6][0]			糯米田有水！可以開班！……水得三寸深。	|	
+1096	chatter.4d70ff5444	.CHAT_DATA.arch.shuigui[0].lines[6][1]			糯米田有水！可以開班！……水只有三寸深。	|	
+1097	chatter.f1b89c2ea3	.CHAT_DATA.arch.shuigui[0].lines[7][0]			贏了！大家一起跳進河裡慶祝！……別真的跳。	|贏咗！大家一齊跳落河慶祝！……唔好真係跳。	
+1098	chatter.bd3c30bd42	.CHAT_DATA.arch.shuigui[0].lines[7][1]			贏了！大家一起跳河慶祝！……不要真的跳。	|	
+1099	chatter.8003ae543e	.CHAT_DATA.arch.shuigui[0].lines[8][0]			輸了。沒問題，學游泳也是這樣，嗆幾口水就會了。	|輸咗。冇問題，游水都係咁，嗆幾啖水就識。	
+1100	chatter.4fc8e3112c	.CHAT_DATA.arch.shuigui[0].lines[8][1]			輸了。沒問題，游泳也是這樣，嗆幾口水就會了。	|	
+1101	chatter.cdaa0662e9	.CHAT_DATA.arch.shuigui[0].lines[9][0]			{N}進村？他會不會游泳？不會？我免費教。……他跑了。	|{N}入村？佢識唔識游水？唔識？我免費教。……佢走咗。	
+1102	chatter.0bcc7ae661	.CHAT_DATA.arch.shuigui[0].lines[9][1]			{N}進村了？他會不會游泳？不會？我免費教。……他跑了。	|	
+1103	chatter.6a96e6cf7f	.CHAT_DATA.arch.shuigui[1].lines[0]			我不能乾。乾了就會變成很普通的鬼。	|我唔可以乾。乾咗我就會變做一個好普通嘅鬼。	
+1104	chatter.6dba0894ef	.CHAT_DATA.arch.shuigui[1].lines[1]			今天太陽好大……誰有水？給我一桶。	|今日好大太陽……邊個有水？畀我一桶。	
+1105	chatter.39159b0390	.CHAT_DATA.arch.shuigui[1].lines[2]			我出門要帶兩瓶水。不是喝，是淋。	|我出門要帶兩支水。唔係飲，係淋。	
+1106	chatter.76c48507b4	.CHAT_DATA.arch.shuigui[1].lines[3]			旱魃走過，我馬上跳進井裡。	|旱魃行過，我即刻跳落井。	
+1107	chatter.d5b821c2dc	.CHAT_DATA.arch.shuigui[1].lines[4]			我最喜歡的天氣：大雨。第二喜歡：小雨。最討厭：晴天。	|我最鍾意嘅天氣：大雨。第二鍾意：細雨。最憎：天晴。	
+1108	chatter.43b4e5ceb1	.CHAT_DATA.arch.shuigui[1].lines[5]			有人借我一條毛巾。我很有禮貌地拒絕了。	|有人借我條毛巾。我好禮貌咁拒絕咗。	
+1109	chatter.a47af59197	.CHAT_DATA.arch.shuigui[1].lines[6][0]			早上有露水！我在草地上滾了兩圈。	|朝早有露水！我喺草地度碌咗兩個圈。	+1
+1110	chatter.0c5bfc4d81	.CHAT_DATA.arch.shuigui[1].lines[7][0]			伐木場好乾……我可不可以帶個水桶去？	|伐木場好乾……我可唔可以帶個水桶？	
+1111	chatter.a202b1e402	.CHAT_DATA.arch.shuigui[1].lines[7][1]			伐木場好乾……我可以帶個水桶嗎？	|	
+1112	chatter.20e60955e4	.CHAT_DATA.arch.shuigui[1].lines[8][0]			贏了！我往自己身上淋一桶水慶祝！	|贏咗！我淋自己一桶水慶祝！	
+1113	chatter.283aedf25c	.CHAT_DATA.arch.shuigui[1].lines[8][1]			贏了！我淋自己一桶水慶祝！	|	
+1114	chatter.53a97180f7	.CHAT_DATA.arch.shuigui[1].lines[9][0]			{N}進村？他是不是旱魃？不是？好，我出來了。	|{N}入村？佢係咪旱魃？唔係？好，我出嚟。	
+1115	chatter.5e3939c531	.CHAT_DATA.arch.shuigui[1].lines[9][1]			{N}進村了？他是不是旱魃？不是？好，我出來了。	|	
+1116	chatter.a640bdac08	.CHAT_DATA.arch.shuigui[2].lines[0]			Hi，我是 Executive Search 的。你有沒有興趣當我的替身？	|Hi，我係 Executive Search 嘅。你有冇興趣做我嘅替身？	
+1117	chatter.48434e189f	.CHAT_DATA.arch.shuigui[2].lines[1]			福利很好：河景、永久居留、不用上班。	|Package 好好：河邊景、永久居留、唔使返工。	
+1118	chatter.67ed8e85ab	.CHAT_DATA.arch.shuigui[2].lines[2]			找替身越來越難了。現在的人都不下水，只在家滑手機。	|搵替身越嚟越難。而家啲人唔落水，淨係喺屋企碌手機。	
+1119	chatter.6be8e589eb	.CHAT_DATA.arch.shuigui[2].lines[3]			我開了個 LinkedOut。標題：「Looking for my replacement」。	|我開咗個 LinkedOut。Headline：「Looking for my replacement」。	
+1120	chatter.57486674d6	.CHAT_DATA.arch.shuigui[2].lines[4]			面試第一題：你會不會游泳？會？……Sorry，你資格過高。	|面試問題一：你識唔識游水？識？……Sorry，你 overqualified。	
+1121	chatter.55fd0e9280	.CHAT_DATA.arch.shuigui[2].lines[5]			我跟冼小姐談過合作。她說 HR 不做這類獵頭。	|我同冼小姐傾過合作。佢話 HR 唔做呢類 headhunting。	
+1122	chatter.16dccdb909	.CHAT_DATA.arch.shuigui[2].lines[6][0]			冼小姐說我的「招聘手法不道德」。我改名叫「實習計劃」。她更生氣了。	|冼小姐話我「招聘手法唔道德」。我改咗做「實習計劃」。佢更加嬲。	
+1123	chatter.019644ff24	.CHAT_DATA.arch.shuigui[2].lines[6][1]			冼小姐說我的「招聘手法不道德」。我改成「實習計畫」。她更生氣了。	|	
+1124	chatter.407b772370	.CHAT_DATA.arch.shuigui[2].lines[7][0]			{N}進村？他有沒有興趣 career switch？	|{N}入村？佢有冇興趣 career switch？	
+1125	chatter.2742ff3584	.CHAT_DATA.arch.shuigui[2].lines[7][1]			{N}進村了？他有沒有興趣轉職？	|	
+1126	chatter.f14829afa3	.CHAT_DATA.arch.shuigui[2].lines[8][0]			贏了！Good teamwork！我要把你們全部 shortlist。	|贏咗！Good teamwork！我要將你哋全部 shortlist。	
+1127	chatter.ce33187f0e	.CHAT_DATA.arch.shuigui[2].lines[8][1]			贏了！Good teamwork！我要把你們全部列入名單。	|	
+1128	chatter.36f510afaf	.CHAT_DATA.arch.shuigui[2].lines[9][0]			輸了。沒問題，we'll keep your CV on file。	|輸咗。冇問題，we'll keep your CV on file。	
+1129	chatter.cca7fb8158	.CHAT_DATA.arch.shuigui[2].lines[9][1]			輸了。沒問題，我們會保留你的履歷。	|	
+1130	chatter.8764dc546c	.CHAT_DATA.arch.shuigui[3].lines[0]			我在水底住這麼久，魚我全都叫得出名字。	|我喺水底住咗咁耐，啲魚我全部叫得出名。	
+1131	chatter.b6d235c89f	.CHAT_DATA.arch.shuigui[3].lines[1]			這條是紅衫魚，那條是金鯧。牠們都是我的鄰居。	|呢條係紅衫魚，嗰條係金鯧。佢哋都係我鄰居。	
+1132	chatter.d733214582	.CHAT_DATA.arch.shuigui[3].lines[2]			我不吃海鮮。吃鄰居不好。	|我唔食海鮮。食鄰居唔好。	
+1133	chatter.bb02f8ad94	.CHAT_DATA.arch.shuigui[3].lines[3]			有人問我哪裡的蝦最新鮮。我說：我家。他不敢去。	|有人問我邊度啲蝦最新鮮。我話：我屋企。佢唔敢去。	
+1134	chatter.da9b8ad3ec	.CHAT_DATA.arch.shuigui[3].lines[4]			我跟河童很熟。他頭上的盤子，我借來養金魚。	|我同河童好熟。佢頭頂個盤，我借過嚟養金魚。	
+1135	chatter.bc9036b77f	.CHAT_DATA.arch.shuigui[3].lines[5]			我會說魚語。一句都用不上。	|我會講魚語。一句都冇用。	
+1136	chatter.bdeaec36be	.CHAT_DATA.arch.shuigui[3].lines[6][0]			包子鋪可不可以做魚包？……我收回，我不吃鄰居。	|包子鋪可唔可以做魚包？……我收返，我唔食鄰居。	
+1137	chatter.6a1bdd958f	.CHAT_DATA.arch.shuigui[3].lines[6][1]			包子鋪可以做魚包嗎？……我收回，我不吃鄰居。	|	
+1138	chatter.e9cf3165c9	.CHAT_DATA.arch.shuigui[3].lines[7][0]			贏了！我請大家吃……魚丸。不對，豆腐。	|贏咗！我請大家食……魚蛋。唔係，豆腐。	+1
+1139	chatter.6f317ba684	.CHAT_DATA.arch.shuigui[3].lines[8][0]			輸了……我回水底跟魚聊聊天。	|輸咗……我返水底同啲魚傾吓偈。	+1
+1140	chatter.5ff97bba0f	.CHAT_DATA.arch.shuigui[3].lines[9][0]			{N}進村？他喜不喜歡吃魚？我要介紹一些朋友給他認識——不是吃的那種。	|{N}入村？佢鍾唔鍾意食魚？我要介紹啲朋友畀佢識——唔係食嗰種。	
+1141	chatter.5883a010a0	.CHAT_DATA.arch.shuigui[3].lines[9][1]			{N}進村了？他喜不喜歡吃魚？我要介紹朋友給他——不是吃的那種。	|	
+1142	chatter.326e50f9fc	.CHAT_DATA.arch.shuigui[4].lines[0]			下雨了……雨是天哭的眼淚，我是落地的雨。	|落雨喇……雨係天喊嘅眼淚，我係落咗地嘅雨。	
+1143	chatter.6fb98dc5c5	.CHAT_DATA.arch.shuigui[4].lines[1]			每一滴雨，都是一個故事。今天有好多故事。	|每一滴雨，都係一個故事。今日有好多故事。	
+1144	chatter.8617e5df67	.CHAT_DATA.arch.shuigui[4].lines[2]			我頭髮總是濕的。不是因為我是水鬼，是因為我浪漫。	|我啲頭髮成日濕。唔係因為我係水鬼，係因為我浪漫。	
+1145	chatter.50c8ad7ade	.CHAT_DATA.arch.shuigui[4].lines[3]			我跟唐傘妖去雨中散步。他遮著我，我遮著他的心。	|我同唐傘妖去咗雨中散步。佢遮住我，我遮住佢個心。	
+1146	chatter.746f9e91c2	.CHAT_DATA.arch.shuigui[4].lines[4]			有人說我在滴水。我說：我在流淚，為這個世界。	|有人話我滴水。我話：我係喺流淚，為咗呢個世界。	

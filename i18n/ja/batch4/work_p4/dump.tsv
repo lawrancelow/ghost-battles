@@ -1,0 +1,838 @@
+0	chatter.8d85b3abf9	eguiking[19].0	hr	冼小姐說員工餐要申請。我五百年前就申請了，到現在還沒批。
+1	chatter.3820bed5e1	eguiking[19].1	hr	冼小姐說員工餐要申請。我五百年前就申請了，還沒批。
+2	chatter.d941071a55	eguiking[4]		我吃一粒米要兩個鐘頭。不是我慢，是米太大。
+3	chatter.a27dbb1a13	eguiking[6]		我最討厭人說「隨便吃點」。隨便在哪裡？有得吃嗎？
+4	chatter.f5e4fc7c86	eguiking[7]		人家說「民以食為天」。我的天，五百年沒開過。
+5	chatter.b25cf18660	eguiking[8]		我聞得出哪間屋今晚煮什麼。三號屋：煎魚，煎焦了。
+6	chatter.2969c7742a	eguiking[9].0	夜	夜晚肚餓特別大聲，我個肚叫，成條村都醒。
+7	chatter.c5ada0b9c9	eguiking[9].1	夜	晚上肚子餓特別大聲，我肚子一叫，全村都醒了。
+8	chatter.569ff32fc0	heiwu[0]		天下太平，因為大家都死了。
+9	chatter.f67070d404	heiwu[10].0	p:camp	操練陰兵，我只說一句：「走」。他們走了三十年。
+10	chatter.5afb870949	heiwu[10].1	p:camp	練陰兵，我一句：「走」。他們走了三十年。
+11	chatter.6b6b496441	heiwu[12].0	lose	輸。……下次。
+12	chatter.90fb34d31c	heiwu[12].1	lose	輸了。……下次。
+13	chatter.f61db5bec7	heiwu[13].0	new	{N}？……登記了沒有？
+14	chatter.3fdcce9574	heiwu[13].1	new	{N}？……登記了嗎？
+15	chatter.503278c35b	heiwu[14].0	boss	龐總跟我說了一個小時。我回了一個字：「嗯」。他說我很有領導才能。
+16	chatter.be9e569105	heiwu[14].1	boss	龐總跟我講了一個鐘頭。我回了一個字：「嗯」。他說我很有領導才能。
+17	chatter.b58ee34255	heiwu[15].0	rival	Bryan 叫我「小黑」。我看了他一眼。他之後改叫我「黑哥」。
+18	chatter.57c1ee4d9c	heiwu[15].1	rival	Bryan 叫我「小黑」。我看了他一眼。他之後叫我「黑哥」。
+19	chatter.e80f1bf74a	heiwu[16].0	arc:heiwu:1	我今天說了三句話。	REFS=2
+20	chatter.b9772a32a4	heiwu[17].0	arc:heiwu:2	老白說我最近話很多，問我是不是有心事。	REFS=2
+21	chatter.d200c25964	heiwu[18].0	arc:heiwu:3	……沒有。今天恢復成一句。
+22	chatter.07ec3c3337	heiwu[18].1	arc:heiwu:3	……沒有。今天回到一句。
+23	chatter.30054eb9f2	heiwu[19].0	hr	冼小姐叫我參加「溝通技巧工作坊」。我參加了，沒出聲，拿到了證書。
+24	chatter.99c9116943	heiwu[19].1	hr	冼小姐叫我參加「溝通技巧工作坊」。我去了，沒出聲，拿了證書。
+25	chatter.dee2e0271a	heiwu[1]		我勾魂從不遲到，比輕快鐵還準時。
+26	chatter.ec295f2477	heiwu[20].0	mid	我的鎖鏈現在拿來晾衣服。公家發的，要物盡其用。
+27	chatter.329776d432	heiwu[20].1	mid	我的鎖鏈現在拿來曬衣服。公家發的，要用盡。
+28	chatter.056095f632	heiwu[3]		……嗯。	REFS=2
+29	chatter.1e4673ee1f	heiwu[4]		話少不代表沒話說。代表說完你會怕。
+30	chatter.a7d42d6534	heiwu[5]		老白講十句，我講一句。我那句通常是「走」。
+31	chatter.5ed6c8141c	heiwu[6]		我不笑，不是不開心。是臉沒這個功能。
+32	chatter.55760d586c	heiwu[7]		押送最重要：不要走得比犯人快，他會以為你在趕。
+33	chatter.dba3ddaa05	heiwu[8]		有人問我做這行多久了。我說：比你們所有人的命加起來還久。
+34	chatter.b9be147582	heiwu[9].0	夜	……夜。返工。
+35	chatter.36b8530f6f	heiwu[9].1	夜	……晚上。上班。
+36	chatter.d7640a6aea	laojiang[10].0	晨	天亮了，本官要回棺材了。不是睡覺，是避太陽。
+37	chatter.c2a7044c19	laojiang[10].1	晨	天亮了，本官要回棺材。不是睡覺，是避太陽。
+38	chatter.ee58a4fc45	laojiang[11].0	p:plank	棺材板要揀厚，本官瞓過，本官知。
+39	chatter.1aa01c74a4	laojiang[11].1	p:plank	棺材板要選厚的，本官睡過，本官知道。
+40	chatter.f7de24c55d	laojiang[12].0	p:rice	……本官怎麼會在糯米田？誰排的班？	REFS=2
+41	chatter.f91adc8680	laojiang[13].0	win	凱旋！本官要寫奏摺。……寫畀邊個呢？
+42	chatter.9486b0bc60	laojiang[13].1	win	凱旋！本官要寫奏摺。……寫給誰呢？
+43	chatter.a006415233	laojiang[14].0	lose	兵家勝敗乃常事。本官兩百年前都輸過，輸畀道士。
+44	chatter.18de0ccf80	laojiang[14].1	lose	勝敗乃兵家常事。本官兩百年前也輸過，輸給道士。
+45	chatter.ceba34c0c7	laojiang[15].0	new	{N}進村？叫他來拜見本官。不用跪，本官自己也跪不下去。
+46	chatter.491e2f307d	laojiang[15].1	new	{N}進村了？叫他來拜見本官。不用跪，本官也跪不了。
+47	chatter.fbeedfd447	laojiang[16].0	boss	龐總話要「扁平化管理」。本官塊面已經夠扁。
+48	chatter.ed29d4700e	laojiang[16].1	boss	龐總說要「扁平化管理」。本官的臉已經夠扁了。
+49	chatter.8fa6ee1cba	laojiang[17].0	arc:lj:1	本官決定學瑜伽。	REFS=2
+50	chatter.a11d4fd73d	laojiang[18].0	arc:lj:2	瑜伽老師叫本官彎腰。本官彎了——整個人倒下去。	REFS=2
+51	chatter.15048d7c85	laojiang[19].0	arc:lj:3	老師改教本官「平板支撐」。本官撐了三天，還沒起來，冠軍。
+52	chatter.d3b106b590	laojiang[19].1	arc:lj:3	老師改教本官「平板支撐」。本官撐了三天還沒起來，冠軍。
+53	chatter.859a16dc53	laojiang[20].0	hr	冼小姐說本官的官位「不獲承認」。大清都沒了，本官怎會不知道。	REFS=2
+54	chatter.3e535a4093	laojiang[2]		兩百年沒睡過好覺。棺材太硬，枕頭是磚。
+55	chatter.3608708bb6	laojiang[4]		本官七品。七品就是……大概你們的 senior executive。
+56	chatter.b5b2e69633	laojiang[5]		本官跳了兩百年，膝蓋已經過了保固期。
+57	chatter.f27397bb69	laojiang[6]		年輕人，走路要兩隻腳一起，這樣才有官威。
+58	chatter.bc2cc3f179	laojiang[7]		本官不吃糯米。不是不喜歡，是有醫生證明。
+59	chatter.754f02d523	laojiang[8]		本官最恨樓梯。發明樓梯的人，一定沒當過殭屍。
+60	chatter.67bed03037	laojiang[9].0	夜	月光這麼好，本官想跳出去散散步。用跳的。
+61	chatter.7faa525096	laojiang[9].1	夜	月光這麼好，本官想跳出去散步。跳步。
+62	chatter.15da34e94b	mengpo[0]		我的湯有三種口味：原味、忘記、還有忘記剛才說什麼。
+63	chatter.33de16e32b	mengpo[10].0	晨	朝早第一鑊包，老身一定親手蒸。第二鑊開始，交畀小紙。
+64	chatter.db3bb00e63	mengpo[10].1	晨	早上第一鍋包子，老身一定親手蒸。第二鍋起交給小紙。
+65	chatter.677d0d9df7	mengpo[11].0	p:bun	包子餡要七分肥三分瘦。人也一樣，太瘦不好吃。	REFS=2
+66	chatter.3af516070e	mengpo[12].0	win	贏了？老身煮碗糖水，慶祝一下。吃完就忘了輸過。
+67	chatter.f08ff24704	mengpo[12].1	win	贏了？老身煮碗糖水慶祝。吃完就忘了輸過。
+68	chatter.1225ce01ba	mengpo[13].0	lose	輸了？喝碗湯吧。喝完你連打過都忘了。	REFS=2
+69	chatter.c412a55821	mengpo[14].0	new	{N}來了？老身先記住他的名字……（停了很久）他叫什麼名字？	REFS=2
+70	chatter.c2a1a59f1c	mengpo[15].0	hr	冼小姐叫老身交健康報告。老身交了，但不記得交了沒有。
+71	chatter.9c5d61507d	mengpo[15].1	hr	冼小姐叫老身交健康報告。老身交了，但忘了有沒有交。
+72	chatter.ff32342aba	mengpo[16].0	arc:mengpo:1	老身開了一個 Mukabuku。
+73	chatter.bbd91fe4a3	mengpo[16].1	arc:mengpo:1	老身開了個 Mukabuku。
+74	chatter.1e3efe64b4	mengpo[17].0	arc:mengpo:2	老身忘了密碼，又開了第二個。
+75	chatter.fbad84e599	mengpo[17].1	arc:mengpo:2	老身忘了密碼，開了第二個。
+76	chatter.412ea85d75	mengpo[18].0	arc:mengpo:3	老身現在有十七個 Mukabuku，全部都 add 了自己當朋友。
+77	chatter.cffad0e11a	mengpo[18].1	arc:mengpo:3	老身現在有十七個 Mukabuku，全都互加自己好友。
+78	chatter.742383fbd6	mengpo[19].0	boss	龐總說要「記住公司的願景」。老身真的做不到。	REFS=2
+79	chatter.bab86bb8c6	mengpo[1]		一千年沒放假，連自己幾歲都忘了。職業病。
+80	chatter.f05197147f	mengpo[20].0	rival	Bryan 喝了老身一碗湯，之後就忘了自己欠人錢。他很開心。
+81	chatter.a353ca69bf	mengpo[20].1	rival	Bryan 喝了老身一碗湯，然後忘了自己欠錢。他很開心。
+82	chatter.d5577f8750	mengpo[2]		包子要趁熱吃，跟人生一樣，冷了就沒了。
+83	chatter.fb26a06f12	mengpo[3]		年輕人，少喝點拉茶，多喝點湯。
+84	chatter.1ebe2acc60	mengpo[4]		老身煮湯一千年，沒人說過難喝。因為喝完他們都忘了。
+85	chatter.460ebddaf6	mengpo[5]		少吃點鹽，老身說了一千年，沒人記得。
+86	chatter.3ca43803cb	mengpo[6]		你們年輕人總說「記得哦」。老身這輩子都在幫人忘記。
+87	chatter.3e347a04ba	mengpo[7]		老身退休後開始記事。第一件記住的：退休金還沒發。
+88	chatter.1194dffabb	mengpo[8]		湯不要滾太久，人也一樣。
+89	chatter.3956609558	mengpo[9].0	夜	天晚了，喝碗熱湯再睡。放心，這碗是普通的湯。
+90	chatter.a3f435783c	mengpo[9].1	夜	很晚了，喝碗熱湯再睡。放心，這碗是普通的湯。
+91	chatter.221ea594d4	n30_aswang[0]		白天我是普通人啦。
+92	chatter.428d98f622	n30_aswang[10].0	晨	天光喇，我要變返人樣去開檔。邊個見到我對鞋？
+93	chatter.b9fe4ef19f	n30_aswang[10].1	晨	天亮了，我要變回人樣去開攤。誰看到我的鞋？
+94	chatter.cbf9558b9b	n30_aswang[11].0	win	贏了！我拍翅膀慶祝！小心頭髮。	REFS=2
+95	chatter.2389727df6	n30_aswang[12].0	lose	輸了……我變回人的樣子冷靜一下。人的樣子比較冷靜。
+96	chatter.363440ac35	n30_aswang[12].1	lose	輸了……我變回人樣冷靜一下。人樣比較冷靜。
+97	chatter.5f0029b8e6	n30_aswang[13].0	new	{N}進村？他是白天款還是晚上款？
+98	chatter.e49867d1ba	n30_aswang[13].1	new	{N}進村了？他是白天款還是晚上款？
+99	chatter.cf762b5f20	n30_aswang[14].0	boss	龐總說要有「一致性」。我做不到，我白天跟晚上不一樣。
+100	chatter.614d6d9c5c	n30_aswang[14].1	boss	龐總說要「一致性」。我做不到，我日夜不一樣。
+101	chatter.6f4b6b11dc	n30_aswang[15].0	arc:aswang:1	我想參加選美。	REFS=2
+102	chatter.1ec56c5638	n30_aswang[16].0	arc:aswang:2	評判問我日頭定夜晚出賽。我話兩樣都得。
+103	chatter.4ef1922364	n30_aswang[16].1	arc:aswang:2	評審問我白天還是晚上參賽。我說兩樣都可以。
+104	chatter.ce79eb17e0	n30_aswang[17].0	arc:aswang:3	我白天得了「最佳親和力獎」，晚上得了「最佳特技獎」。兩座獎盃。
+105	chatter.7b817353db	n30_aswang[17].1	arc:aswang:3	我白天拿了「最佳親和力」，晚上拿了「最佳特效」。兩座獎盃。
+106	chatter.22b53b40cd	n30_aswang[18].0	hr	冼小姐要我交證件照。我交了兩張，一張白天，一張晚上。她選了白天那張。
+107	chatter.81cc6ff800	n30_aswang[18].1	hr	冼小姐要我的證件照。我交了兩張，一張白天，一張晚上。她選了白天。
+108	chatter.a40a604be0	n30_aswang[19].0	rival	Bryan 晚上撞見我，嚇得球都掉了。第二天他說是他嚇到我。
+109	chatter.63e5afe232	n30_aswang[19].1	rival	Bryan 晚上撞見我，嚇得球都掉了。第二天他說是他嚇我。
+110	chatter.8917bc15ff	n30_aswang[1]		白天我賣菜，晚上我……也賣菜，不過菜會怕。
+111	chatter.a95c2fcdb1	n30_aswang[2]		我變身要十分鐘。最麻煩是變回來，要找回鞋子。
+112	chatter.2874b7fe8d	n30_aswang[3]		我一入夜就變樣，所以從不接晚上的 Zoom-bie。
+113	chatter.5fa5578a5b	n30_aswang[4]		我的翅膀很大，但曬衣服不方便。
+114	chatter.fc6672428f	n30_aswang[5]		人家說我是雙面人。我說：我是日夜班人。
+115	chatter.9ffaeb555c	n30_aswang[6]		我的鼻子很靈，哪家煮什麼我一聞就知道。餓鬼王跟我開了個群組。
+116	chatter.999db46fd7	n30_aswang[7]		我最怕大蒜。所以不去夜市的燒烤攤。
+117	chatter.b5c2ce8e32	n30_aswang[8]		白天我很有禮貌，晚上……我也很有禮貌，只是變大隻了。
+118	chatter.0ae2981537	n30_aswang[9].0	夜	天黑了。別看我，我在換衣服——換身體。
+119	chatter.c9d715fa08	n30_aswang[9].1	夜	晚上了。不要看我，我在換衣服——在換身體。
+120	chatter.1f5b836c6d	n30_baigujing[0]		人家只是想喝一點唐伯的糖水嘛。
+121	chatter.41dd2fc7c3	n30_baigujing[10].0	p:bun	包子鋪？好，我變成阿婆的樣子，客人會比較相信。
+122	chatter.2aedcba9b3	n30_baigujing[10].1	p:bun	包子鋪？好，我變成阿婆的樣子，客人會比較信。
+123	chatter.17387e1a03	n30_baigujing[11].0	win	贏了！我要變身拍張漂亮照片紀念！
+124	chatter.3df7f6ace1	n30_baigujing[11].1	win	贏了！我要變身拍張美照紀念！
+125	chatter.37cce3df87	n30_baigujing[12].0	lose	輸了……沒關係，我換張臉，就沒人認得是我輸了。
+126	chatter.393f842e0a	n30_baigujing[12].1	lose	輸了……沒關係，我變個樣，就沒人認得是我輸的。
+127	chatter.263fb1ad3f	n30_baigujing[13].0	new	{N}進村？她漂亮還是我漂亮？……別回答，我知道。
+128	chatter.7836640526	n30_baigujing[13].1	new	{N}進村了？他漂亮還是我漂亮？……不用回答，我知道。
+129	chatter.955071b4e5	n30_baigujing[14].0	hr	冼小姐說證件照要跟本人一樣。我變了十次，她說十次都不像。	REFS=2
+130	chatter.ba6f67a58d	n30_baigujing[15].0	arc:bgj:1	我開了一個美妝頻道。
+131	chatter.f26d3123fe	n30_baigujing[15].1	arc:bgj:1	我開了個美妝頻道。
+132	chatter.048339c047	n30_baigujing[16].0	arc:bgj:2	第一集教「怎樣遮骨」。三個 like，全都是我自己按的。
+133	chatter.949fe6cf90	n30_baigujing[16].1	arc:bgj:2	第一集教「怎麼遮骨頭」。三個讚，全是我自己按的。
+134	chatter.27c8c96a7a	n30_baigujing[17].0	arc:bgj:3	第二集教「怎樣露骨」。爆紅。原來大家想看的是真實。
+135	chatter.a94aca8ce9	n30_baigujing[17].1	arc:bgj:3	第二集教「怎麼露骨頭」。爆紅。原來大家想看的是真實。
+136	chatter.7e1b5c8566	n30_baigujing[18].0	boss	龐總說我要「做回自己」。我問他：哪個自己？我有十幾個。	REFS=2
+137	chatter.84166f6acc	n30_baigujing[19].0	rival	Bryan 稱讚我漂亮。我馬上知道他有事要求我。
+138	chatter.86502b6a88	n30_baigujing[19].1	rival	Bryan 誇我漂亮。我馬上知道他有事要求我。
+139	chatter.1b66626c9d	n30_baigujing[1]		我每天照鏡子三個鐘頭。兩小時看骨頭，一小時看妝。
+140	chatter.6aabfc9816	n30_baigujing[2]		我不用減肥，我只剩骨頭了。
+141	chatter.ce9d304ae1	n30_baigujing[3]		我變身很厲害：變少女、變阿婆、變阿伯。最難是變「普通人」。
+142	chatter.c495a566d8	n30_baigujing[4]		我的骨頭會發光，晚上不用開燈。
+143	chatter.45804a60cf	n30_baigujing[5]		化妝最難是畫顴骨。我的顴骨太突出了。
+144	chatter.9d2883c9d7	n30_baigujing[6]		人家說我是妖。我說：我叫「精」，有執照的。
+145	chatter.25a7b8521c	n30_baigujing[7]		我喜歡拍照，但相機只拍得到我的骨頭。濾鏡也救不了。
+146	chatter.445142af67	n30_baigujing[8]		我最怕「X 光機」。它會說真話。
+147	chatter.862ccbb651	n30_baigujing[9].0	夜	晚上我的骨頭特別白，是我最上鏡的時候。	REFS=2
+148	chatter.41df1ba45e	n30_banshee[10].0	晨	早上我叫大家起床，不用鬧鐘。	REFS=2
+149	chatter.d274f694e8	n30_banshee[11].0	win	贏了！啊————！（開心的那種）	REFS=2
+150	chatter.1f9b3c3992	n30_banshee[12].0	lose	輸了……啊——！（不開心的那種）	REFS=2
+151	chatter.ba7b249140	n30_banshee[13].0	new	{N}進村了！我大聲歡迎他！……他摀著耳朵跑了。	REFS=2
+152	chatter.e4716e122a	n30_banshee[14].0	boss	龐總說開會要「發聲」。我發了。他之後再也沒叫我開會。
+153	chatter.c4d57aa74d	n30_banshee[14].1	boss	龐總說開會要「發聲」。我發了。之後他再也沒叫我開會。
+154	chatter.eaa14aeb9a	n30_banshee[15].0	arc:banshee:1	我想做圖書館管理員。
+155	chatter.d2ecf7184a	n30_banshee[15].1	arc:banshee:1	我想當圖書館管理員。
+156	chatter.4c906c8673	n30_banshee[16].0	arc:banshee:2	第一天我叫人「請保持安靜」。三排書架倒了。	REFS=2
+157	chatter.e13bd4f453	n30_banshee[17].0	arc:banshee:3	現在我當圖書館的火災警報器。很適合。
+158	chatter.20da565f30	n30_banshee[17].1	arc:banshee:3	現在我當圖書館的火災警鈴。很適合。
+159	chatter.8501164e29	n30_banshee[18].0	hr	冼小姐說我噪音超標，要戴口罩上班。我戴了，口罩飛走了。	REFS=2
+160	chatter.fbb91258f9	n30_banshee[19].0	rival	Bryan 在我耳邊說人閒話。我回了一聲「是嗎？」他聾了三天。
+161	chatter.06c8bf841f	n30_banshee[19].1	rival	Bryan 在我耳邊說閒話。我回了一聲「是嗎？」他聾了三天。
+162	chatter.6f1adffca6	n30_banshee[1]		我一開口，全村都要摀住耳朵。
+163	chatter.4f44e7012f	n30_banshee[2]		我是報喪女妖。現在沒喪可以報，我改報天氣。
+164	chatter.8614034205	n30_banshee[3]		我的梳子是銀的，別借。上次借給 Jenglot，梳齒全斷了。
+165	chatter.b6de36e167	n30_banshee[4]		我哭起來很大聲。但我其實很少傷心，只是嗓門大。
+166	chatter.e167f99028	n30_banshee[5]		有人請我當 KTV 主唱。他們第二天裝了隔音板。
+167	chatter.99f80c8b48	n30_banshee[6]		我梳頭要梳一百下。我會大聲數。
+168	chatter.292870899d	n30_banshee[7]		我說悄悄話，隔壁村都聽得到。
+169	chatter.4fde43b97e	n30_banshee[8]		我最怕圖書館。
+170	chatter.ae73914e6b	n30_banshee[9].0	夜	今晚好安靜……啊——！不好意思，打了個噴嚏。
+171	chatter.883a3c6a7d	n30_banshee[9].1	夜	今晚好安靜……啊——！不好意思，打噴嚏。
+172	chatter.041e053071	n30_bunian[10].0	p:wood	我砍了三棵樹。你數數看。……你數不到，因為你看不到我。	REFS=2
+173	chatter.3e386c4f9a	n30_bunian[11].0	win	贏了！我在你旁邊拍手。你聽不到？我拍得很用力。
+174	chatter.f3aed85453	n30_bunian[11].1	win	贏了！我在你旁邊鼓掌。你聽不到？我拍得很用力。
+175	chatter.2d90ace683	n30_bunian[12].0	lose	輸了……沒有人看到我哭。也好。
+176	chatter.b0351829bb	n30_bunian[12].1	lose	輸了……沒人看到我哭。也好。
+177	chatter.b65f1e58e1	n30_bunian[13].0	new	{N}進村？我已經跟他打過招呼了。他不知道。
+178	chatter.55d61516f4	n30_bunian[13].1	new	{N}進村了？我已經跟他打過招呼。他不知道。
+179	chatter.076e94faac	n30_bunian[14].0	boss	龐總點名，沒點到我。我已經連續缺席三個月，沒被扣薪水。
+180	chatter.a66ea5f9b5	n30_bunian[14].1	boss	龐總點名，沒點到我。我已經連續缺席三個月，沒扣薪水。
+181	chatter.ed407d82f1	n30_bunian[15].0	arc:bunian:1	我決定畀人見到我。
+182	chatter.df1513510f	n30_bunian[15].1	arc:bunian:1	我決定讓別人看到我。
+183	chatter.7210e5d144	n30_bunian[16].0	arc:bunian:2	我站在村口，大家都走過去，沒有人停下來。
+184	chatter.671394a900	n30_bunian[16].1	arc:bunian:2	我站在村口，大家都走過去，沒人停下來。
+185	chatter.48e0295f39	n30_bunian[17].0	arc:bunian:3	原來大家早就看得見我了。他們只是不理我。就像回到人間上班一樣。
+186	chatter.5ec05280d0	n30_bunian[17].1	arc:bunian:3	原來大家看得到我了。他們只是不理我。好像回到人間上班一樣。
+187	chatter.472d94aabb	n30_bunian[18].0	hr	冼小姐說我缺席太多次。我說我一直都在。她說「證據呢？」我說：你的椅子是不是暖暖的？
+188	chatter.3656004dc8	n30_bunian[18].1	hr	冼小姐說我缺席太多。我說我一直都在。她說「證據呢？」我說：你的椅子是不是暖的？
+189	chatter.e33579893a	n30_bunian[19].0	rival	Bryan 說人閒話，說到我身上。他不知道我就站在他後面。我記下來了。
+190	chatter.ef2f2cc2e7	n30_bunian[19].1	rival	Bryan 說閒話，說到我頭上。他不知道我站在他後面。我記下來了。
+191	chatter.c27f0810cb	n30_bunian[1]		我砍完一棵樹，沒人看見我。所以沒人誇我。
+192	chatter.1aa51482ef	n30_bunian[2]		我住在森林裡，房子你們看不到。所以我從來沒收過門牌稅單。
+193	chatter.b6022541c2	n30_bunian[3]		你們說我壞話，我都聽得到。我就在你旁邊。
+194	chatter.f401fdc02e	n30_bunian[4]		我最慘：開會沒人知道我出席了。
+195	chatter.a64a3ff5a5	n30_bunian[5]		我拍照從來都是空白。相機很誠實。
+196	chatter.3c9df1ea9b	n30_bunian[6]		人家叫我「精靈」。我不是會飛那種，是隱形那種。
+197	chatter.ea3675bb3e	n30_bunian[7]		排隊我一定排第一，因為沒人看到我。
+198	chatter.cd75384117	n30_bunian[8]		我送禮物給人，別人以為是自己忘了買過。
+199	chatter.32f455c0d7	n30_bunian[9].0	夜	晚上我會在樹林裡唱歌。如果你聽到了，那就是我。
+200	chatter.3ba4cd8912	n30_bunian[9].1	夜	晚上我會在樹林裡唱歌。如果你聽到，那就是我。
+201	chatter.0d33f2badc	n30_changgui[10].0	p:boss	當工頭？我不習慣，我一向是當工頭的工頭的助理。
+202	chatter.8886262c3d	n30_changgui[10].1	p:boss	當工頭？我不習慣，我一直是工頭的工頭的助理。
+203	chatter.4fe23af485	n30_changgui[11].0	win	贏了！老大，你真的好厲害！……我習慣這樣說了。
+204	chatter.35f2c85f50	n30_changgui[11].1	win	贏了！老大，你真厲害！……我習慣這樣說了。
+205	chatter.80b5eba0c6	n30_changgui[12].0	lose	輸了……不是老大的錯，是我帶錯路。
+206	chatter.b7077afa47	n30_changgui[12].1	lose	輸了……不是老大的錯，是我開錯路。
+207	chatter.64b93745c8	n30_changgui[13].0	new	{N}進村？老大，要不要我帶他參觀？
+208	chatter.5ab33bc4a9	n30_changgui[13].1	new	{N}進村了？老大，要不要我帶他參觀？
+209	chatter.510c76aa0d	n30_changgui[14].0	boss	龐總一來，我條件反射地走到他後面。我要戒掉。
+210	chatter.69efb56e6b	n30_changgui[14].1	boss	龐總一來，我條件反射走到他後面。我要戒掉。
+211	chatter.5b04624a04	n30_changgui[15].0	arc:changgui:1	我決定不再跟著別人。	REFS=2
+212	chatter.a78acbd35d	n30_changgui[16].0	arc:changgui:2	不跟人的第一天，我在村口站了一整天，不知道該去哪裡。
+213	chatter.f05e351f6b	n30_changgui[16].1	arc:changgui:2	不跟人的第一天，我在村口站了一整天，不知道去哪裡。
+214	chatter.28e1fa5f21	n30_changgui[17].0	arc:changgui:3	第二天我跟著自己的影子走。進步了。	REFS=2
+215	chatter.3ffc053a1e	n30_changgui[18].0	hr	冼小姐問我的職業目標。我說：找個好老闆跟。她說這不算目標。
+216	chatter.ec7b01a6b4	n30_changgui[18].1	hr	冼小姐問我職涯目標。我說：找個好老闆跟。她說這不算目標。
+217	chatter.57a5f3c77f	n30_changgui[19].0	rival	Bryan 叫我當他的跟班。我差點就答應了，好險。
+218	chatter.d143d4bfea	n30_changgui[19].1	rival	Bryan 叫我當他的跟班。我差點答應，好險。
+219	chatter.9579ee928e	n30_changgui[1]		我當老虎的助理三百年，牠從來沒幫我加薪。
+220	chatter.37601be8f4	n30_changgui[2]		老虎不肯上班，我自己頂上。我現在連老虎的工作也做了。
+221	chatter.52e1cb33b5	n30_changgui[3]		「為虎作倀」不是我想的，是 job description 寫的。
+222	chatter.db38338429	n30_changgui[4]		我很習慣幫人開路。今天幫餓鬼王開了條路去包子鋪。
+223	chatter.fb0838c00d	n30_changgui[5]		我老闆沒說謝謝。但老虎也不會說話，我原諒牠。
+224	chatter.9aaea9177f	n30_changgui[6]		我最會擦鞋。以前擦老虎爪，現在擦龐總的鞋。
+225	chatter.bdd18708f9	n30_changgui[7]		人家說我沒有自我。我有，在老虎肚子裡。
+226	chatter.e30c0bf332	n30_changgui[8]		我開了個分享會，講怎樣當個好倀鬼。沒人來，除了 Bryan。
+227	chatter.ef44a69013	n30_changgui[9].0	夜	晚上我會幫大家看門。習慣了幫人把風。	REFS=2
+228	chatter.386c48135b	n30_chehuo[0]		叭叭！借過借過！
+229	chatter.f5763416a0	n30_chehuo[10].0	p:store	倉庫送貨？交畀我！……慢慢送。
+230	chatter.ed37056451	n30_chehuo[10].1	p:store	倉庫送貨？交給我！……慢慢送。
+231	chatter.d40e5af0de	n30_chehuo[11].0	win	贏了！叭叭！我按一聲喇叭慶祝。
+232	chatter.f183d5515b	n30_chehuo[11].1	win	贏了！叭叭！我按一聲慶祝。
+233	chatter.fbae4f4aff	n30_chehuo[12].0	lose	輸了……我要停車休息一下。	REFS=2
+234	chatter.65da1d959a	n30_chehuo[13].0	new	{N}進村？他有沒有駕照？沒有？好，慢慢走。
+235	chatter.c69a1e39a2	n30_chehuo[13].1	new	{N}進村了？他有沒有駕照？沒有？好，慢慢走。
+236	chatter.3b22594108	n30_chehuo[14].0	boss	龐總說工作要「加速」。我馬上說：不要！慢慢來！	REFS=2
+237	chatter.078da35245	n30_chehuo[15].0	arc:chehuo:1	我考緊紙紮車牌。
+238	chatter.5008b95424	n30_chehuo[15].1	arc:chehuo:1	我在考紙紮駕照。
+239	chatter.41b94df6c6	n30_chehuo[16].0	arc:chehuo:2	筆試滿分。路考的考官叫我開快一點，我拒絕了。
+240	chatter.c6c9415785	n30_chehuo[16].1	arc:chehuo:2	筆試滿分。路考考官叫我開快一點，我拒絕了。
+241	chatter.5b840bb67b	n30_chehuo[17].0	arc:chehuo:3	我拿到駕照了。全陰間最慢的司機。我很自豪。	REFS=2
+242	chatter.7fc993ed14	n30_chehuo[18].0	hr	冼小姐說我上班時間一定要戴安全帽。我一直都有戴。她說「好，記一個優點」。
+243	chatter.94b4c435a6	n30_chehuo[18].1	hr	冼小姐說我上班一定要戴安全帽。我一直都有戴。她說「好，記一個優點」。
+244	chatter.5bcb7fe071	n30_chehuo[19].0	rival	Bryan 闖紅燈。我在後面大喊：「你會後悔的！我有經驗！」
+245	chatter.f373976fea	n30_chehuo[19].1	rival	Bryan 闖紅燈。我在後面大喊：「你會後悔！我有經驗！」
+246	chatter.df627cafed	n30_chehuo[1]		過馬路一定看三次。死了以後才學會。
+247	chatter.b3c95d320c	n30_chehuo[2]		我的安全帽裂了，但我照戴。習慣了。
+248	chatter.9d31a1f8e9	n30_chehuo[3]		我的人生很快。死得也很快。
+249	chatter.6f1f051046	n30_chehuo[4]		我生前送外賣，限時三十分鐘。我只用十五分鐘就到了陰間。
+250	chatter.f010486fa3	n30_chehuo[5]		我的後照鏡還在，所以常常看著後面。
+251	chatter.bc1ff1266b	n30_chehuo[6]		我現在走路都會打方向燈。
+252	chatter.ca00dcf9a1	n30_chehuo[7]		有人叫我「飆仔」。我說：我飛過，是因為撞車。
+253	chatter.b757d6269e	n30_chehuo[8]		我最喜歡的路：直路。最怕：大型圓環。
+254	chatter.4b07c909f1	n30_chehuo[9].0	夜	晚上的路很安靜，我會出去兜風——用走的。安全第一。
+255	chatter.cc1b2b38fd	n30_chehuo[9].1	夜	晚上路很安靜，我會出去兜風——用走的。安全第一。
+256	chatter.01493a7647	n30_chengsi[0]		還有甜點沒吃！
+257	chatter.9bdb95b6f5	n30_chengsi[10].0	p:bun	包子鋪？我保證不偷吃。……我保證不偷吃太多。	REFS=2
+258	chatter.be6b91ecc8	n30_chengsi[11].0	win	贏了！慶功宴！我負責清盤子！
+259	chatter.408c2aa826	n30_chengsi[11].1	win	贏了！慶功宴！我負責清盤！
+260	chatter.2140199208	n30_chengsi[12].0	lose	輸了？先吃點東西，吃完再傷心。
+261	chatter.a14c9c274a	n30_chengsi[12].1	lose	輸了？先吃點東西，吃完再難過。
+262	chatter.6aaeea3b46	n30_chengsi[13].0	new	{N}入村？迎新宴幾時開？
+263	chatter.eca9cea3eb	n30_chengsi[13].1	new	{N}進村了？迎新宴什麼時候開？
+264	chatter.49e421d25f	n30_chengsi[14].0	boss	龐總說要「消化」新資訊。我只聽到「消化」。	REFS=2
+265	chatter.bbcaf6da1a	n30_chengsi[15].0	arc:chengsi:1	我決定節食。	REFS=2
+266	chatter.d8c56fdca2	n30_chengsi[16].0	arc:chengsi:2	節食第一天：我吃了十個包子，比平時少了二十個。
+267	chatter.7aa4a1a20b	n30_chengsi[16].1	arc:chengsi:2	節食第一天：我吃了十個包子，比平時少二十個。
+268	chatter.53e7a0758a	n30_chengsi[17].0	arc:chengsi:3	節食第二天：我吃了三十個，把昨天的補回來。節食完成。
+269	chatter.72f8fb8087	n30_chengsi[17].1	arc:chengsi:3	節食第二天：我吃了三十個，補回昨天的。節食完成。
+270	chatter.4b8f88997a	n30_chengsi[18].0	hr	冼小姐說員工餐每人兩個包子。我交了一份申請：「特殊體質」。
+271	chatter.3c627c4f5b	n30_chengsi[18].1	hr	冼小姐說員工餐每人兩個包子。我交了申請：「特殊體質」。
+272	chatter.e274082e0c	n30_chengsi[19].0	rival	Bryan 說他食量很大。我跟他比，他吃到第五個包子就投降了。我吃到第五十個才開胃。
+273	chatter.e6216f4ad0	n30_chengsi[19].1	rival	Bryan 說他食量大。我跟他比，他第五個包子就投降。我第五十個才開胃。
+274	chatter.ba311f977f	n30_chengsi[1]		包子鋪我一個人吃了一半。另一半是我明天的。
+275	chatter.80da4af64c	n30_chengsi[2]		我吃 buffet 撐死的。最後一盤是甜點。我不後悔。
+276	chatter.5588f0e85a	n30_chengsi[3]		人家說「吃到飽」。我說「吃到沒」。
+277	chatter.e767f39149	n30_chengsi[4]		我的皮帶已經沒洞可以再扣了。
+278	chatter.1ecd489f42	n30_chengsi[5]		我最喜歡的三個字：吃到飽。最不喜歡：限時。
+279	chatter.2b5e26dbfd	n30_chengsi[6]		我吃飯不用菜單，我點：「全部。」
+280	chatter.fd7a0e3f89	n30_chengsi[7]		我跟餓鬼王是兩個極端。他吃不下，我停不了。
+281	chatter.88b5ec743b	n30_chengsi[8]		吃東西是藝術。我是藝術家，作品是空盤。
+282	chatter.c449c07676	n30_chengsi[9].0	夜	宵夜時間！邊個去？我請……你畀錢。
+283	chatter.46b4071619	n30_chengsi[9].1	夜	宵夜時間！誰要去？我請……你付錢。
+284	chatter.63d2c7ec97	n30_chochin[10].0	晨	天光喇，我可以熄燈休息。我其實好驚光，好諷刺。
+285	chatter.3f412edcc6	n30_chochin[10].1	晨	天亮了，我可以熄燈休息。我其實很怕光，很諷刺。
+286	chatter.052970a943	n30_chochin[11].0	win	贏了！我閃三下慶祝！	REFS=3
+287	chatter.c236e06d77	n30_chochin[12].0	lose	輸了……我暗了一點。	REFS=2
+288	chatter.618d3a0e14	n30_chochin[13].0	new	{N}進村？我照著他走進來，免得他撞到門。
+289	chatter.aff5a6c05a	n30_chochin[13].1	new	{N}進村了？我照著他走進來，免得他撞到門。
+290	chatter.184b5ecb93	n30_chochin[14].0	boss	龐總說要「照亮前路」。我照了，他說太暗。我盡力了。	REFS=2
+291	chatter.cfe3826a67	n30_chochin[15].0	arc:chochin:1	我想換個新燈罩。	REFS=2
+292	chatter.9b5e363c3c	n30_chochin[16].0	arc:chochin:2	紙紮鋪話新燈罩要訂。三個月。
+293	chatter.a2d61b13d4	n30_chochin[16].1	arc:chochin:2	紙紮店說新燈罩要訂。三個月。
+294	chatter.a8ab636800	n30_chochin[17].0	arc:chochin:3	小紙幫我補了燈罩，用的是他自己的衣服。他現在沒衣服穿，但我很亮。
+295	chatter.afb4d645ab	n30_chochin[17].1	arc:chochin:3	小紙用她的衣服幫我補了燈罩。她現在沒衣服穿，但我好亮。
+296	chatter.33258f7b01	n30_chochin[18].0	hr	冼小姐說我屬於「明火」，要放在指定位置。我現在在廁所門口。很多人感謝我。
+297	chatter.95138127df	n30_chochin[18].1	hr	冼小姐說我屬於「明火」，要放在指定位置。我現在在廁所門口。很多人謝我。
+298	chatter.3b6f8833e5	n30_chochin[19].0	rival	Bryan 在黑暗中說人閒話，我照向他。他馬上閉嘴了。
+299	chatter.0689f38ebf	n30_chochin[19].1	rival	Bryan 在黑暗中說閒話，我照著他。他馬上閉嘴。
+300	chatter.cb322606a5	n30_chochin[1]		夜市沒電，全靠我照著。電費全免。
+301	chatter.638786ae82	n30_chochin[2]		我嘴張這麼大，不是想吃你，是我燈罩破了。
+302	chatter.86ee3f6089	n30_chochin[3]		我的舌頭很長，是燈芯。
+303	chatter.b82e5a1dc6	n30_chochin[4]		我最怕的東西：大風和大雨。跟唐傘妖當朋友後，我少怕一樣。
+304	chatter.5ff385411a	n30_chochin[5]		中秋節是我的主場，其他日子我是配角。
+305	chatter.3bc8433dd1	n30_chochin[6]		我照得不夠亮，但很有氣氛。
+306	chatter.85b0b0e213	n30_chochin[7]		有人想把我換成 LED 燈。我一整晚沒睡。
+307	chatter.5fb5540f34	n30_chochin[8]		我照著人走路，他們從不謝我，只謝月光。
+308	chatter.daa169dc85	n30_chochin[9].0	夜	夜喇，我開工。邊個要照？
+309	chatter.69fcddc44a	n30_chochin[9].1	夜	晚上了，我上班了。誰要照？
+310	chatter.7b72a5e19f	n30_churel[10].0	p:rice	割稻很好，我走到哪裡，稻子就往反方向倒。很有藝術感。
+311	chatter.56623f2e8a	n30_churel[10].1	p:rice	割稻好，我走到哪，稻子就往反方向倒。很有藝術感。
+312	chatter.0adea8838a	n30_churel[11].0	win	贏了！我往前跑……其實是往後跑。反正都是慶祝。
+313	chatter.d7df8916e9	n30_churel[11].1	win	贏了！我往前跑……其實是往後跑。都是慶祝。
+314	chatter.9aa9f13aa3	n30_churel[12].0	lose	輸了？我退後兩步……其實是往前。冷靜一下。	REFS=2
+315	chatter.b0a87dc860	n30_churel[13].0	new	{N}進村？我去接他。你們別跟著我的腳印走。
+316	chatter.11f203549a	n30_churel[13].1	new	{N}進村了？我去接他。你們不要跟著我的腳印。
+317	chatter.64dfeabf63	n30_churel[14].0	boss	龐總說「向前看」。我做不到，我只會往後走著向前。
+318	chatter.5867e64fc0	n30_churel[14].1	boss	龐總說「向前看」。我做不到，我只會往後走向前。
+319	chatter.9f717968e6	n30_churel[15].0	arc:churel:1	我報名了步操隊。
+320	chatter.eae5ef2c80	n30_churel[15].1	arc:churel:1	我參加了步操隊。
+321	chatter.730e8a56d6	n30_churel[16].0	arc:churel:2	教官話「向前走」，成隊向前，我向後。
+322	chatter.89ba04a977	n30_churel[16].1	arc:churel:2	教官喊「向前走」，全隊往前，我往後。
+323	chatter.a49c8958ce	n30_churel[17].0	arc:churel:3	教官說我是隊裡最有個性的。他把我調去當隊尾——其實是隊頭。
+324	chatter.9b22675603	n30_churel[17].1	arc:churel:3	教官說我是隊裡最有個性的。他把我調去隊尾——其實是隊頭。
+325	chatter.6a095785d0	n30_churel[18].0	hr	冼小姐話打卡要「入」同「出」。我打「入」，機顯示「出」。
+326	chatter.cf6fa57b08	n30_churel[18].1	hr	冼小姐說打卡要打「進」和「出」。我打「進」，機器顯示「出」。
+327	chatter.8b61783d01	n30_churel[19].0	rival	Bryan 跟著我的腳印，想找我藏起來的東西。他走出了村口。
+328	chatter.284fa77378	n30_churel[19].1	rival	Bryan 跟著我的腳印想找我藏的東西。他走出了村口。
+329	chatter.018e366151	n30_churel[1]		我的腳是反的。我往前走，腳印指向後面。
+330	chatter.c09b8cb19c	n30_churel[2]		別人追我，跟著腳印走，結果走回家了。
+331	chatter.69f2b31653	n30_churel[3]		我穿鞋要反著穿，穿正就走不了。
+332	chatter.c5dfcdbb3b	n30_churel[4]		跳舞我最厲害：月球漫步。我天生就會。
+333	chatter.481714b049	n30_churel[5]		我長頭髮遮住臉，因為不想讓人知道我在看哪個方向。
+334	chatter.d5d45de2f7	n30_churel[6]		我去哪裡都會遲到。因為我要想清楚哪邊是前面。
+335	chatter.4152658dcd	n30_churel[7]		我跟 Tikbalang 一起逛街。我們兩個都不知道自己在哪裡。很開心。
+336	chatter.e3b26f00d3	n30_churel[8]		運動鞋廣告說「向前走」。我一雙都沒買。
+337	chatter.4be775f8dc	n30_churel[9].0	夜	晚上出去散步，我的腳印把巡夜的陰兵嚇壞了。
+338	chatter.2a0e445348	n30_churel[9].1	夜	晚上出去散步，我的腳印嚇到巡夜的陰兵。
+339	chatter.a60cd7a36a	n30_daji[10].0	p:wood	斬柴好似刷素材。我最叻刷素材。
+340	chatter.107c28b3cc	n30_daji[10].1	p:wood	砍柴就像刷素材。我最會刷素材。
+341	chatter.c24312cb4d	n30_daji[11].0	win	Victory！MVP 是我！……是嗎？	REFS=2
+342	chatter.e30e659781	n30_daji[12].0	lose	Defeat……不關我事，是隊友的問題。
+343	chatter.1307b7ef28	n30_daji[12].1	lose	Defeat……不關我的事，是隊友。
+344	chatter.a9a57e8b22	n30_daji[13].0	new	{N}進村？新隊友！他打什麼位置？
+345	chatter.a79b4352a5	n30_daji[13].1	new	{N}進村了？新隊友！他打什麼位置？
+346	chatter.e96e051762	n30_daji[14].0	boss	龐總分派任務。我問他：「有沒有獎勵？經驗值多少？」
+347	chatter.f21fb9be12	n30_daji[14].1	boss	龐總佈置任務。我問他：「有沒有獎勵？經驗值多少？」
+348	chatter.ab6626d876	n30_daji[15].0	arc:daji:1	我決定戒機。
+349	chatter.3cd867594f	n30_daji[15].1	arc:daji:1	我決定戒遊戲。
+350	chatter.20b15c497a	n30_daji[16].0	arc:daji:2	戒遊戲第一天，我把伐木當成打遊戲，砍了四十棵。	REFS=2
+351	chatter.97dbe5f945	n30_daji[17].0	arc:daji:3	阿福說我是全村伐木王。我還以為是成就解鎖。
+352	chatter.5d163c8d7d	n30_daji[17].1	arc:daji:3	阿福說我是全村伐木王。我還以為是解鎖了成就。
+353	chatter.f3c93f6880	n30_daji[18].0	hr	冼小姐說上班不准打遊戲。我說我沒打，我是在「測試軟體」。她問什麼軟體。我說：人生。	REFS=2
+354	chatter.a4253ca4aa	n30_daji[19].0	rival	Bryan 說我打遊戲很爛。我跟他 1v1，他輸了。他說是我的機子 lag。
+355	chatter.9564039966	n30_daji[19].1	rival	Bryan 說我打遊戲很爛。我跟他 1v1，他輸了。他說是我電腦 lag。
+356	chatter.f4bc25acf2	n30_daji[1]		我在網咖通宵了三天。第四天我升級了——升天。
+357	chatter.50627ed64b	n30_daji[2]		派我上班？先問有沒有 Wi-Fi？
+358	chatter.7b123b26a1	n30_daji[3]		我的排位是鑽石。我的人生是青銅。
+359	chatter.061eeca1c6	n30_daji[4]		我死的時候，最後一句話是「等這局打完」。
+360	chatter.d96ba4848c	n30_daji[5]		我跟人打招呼都說「GG」。
+361	chatter.8b5d83669b	n30_daji[6]		我看什麼都有血條。龐總的血條很長。
+362	chatter.a441749d98	n30_daji[7]		我手指很快，一秒十下。拿來包包子不錯。
+363	chatter.479bc4b713	n30_daji[8]		我隊友常常掛機。死了以後，我才知道掛機是什麼感覺。
+364	chatter.8e97b5f70c	n30_daji[9].0	夜	晚上？晚上才是黃金時間。白天是 loading。
+365	chatter.92ddd19561	n30_daji[9].1	夜	晚上？晚上才是黃金時段。白天是 loading。
+366	chatter.3630ed1da8	n30_danxiao[0]		你、你不要嚇我啦……
+367	chatter.e6bf91ffd7	n30_danxiao[10].0	p:store	倉庫好暗……我可不可以帶提燈妖一起上班？
+368	chatter.d077655cdf	n30_danxiao[10].1	p:store	倉庫好暗……我可以帶提燈妖一起上班嗎？
+369	chatter.9d159fb982	n30_danxiao[11].0	win	贏、贏了？真的？我剛才閉著眼睛，沒看到。
+370	chatter.a7459f4a34	n30_danxiao[11].1	win	贏、贏了？真的？我剛才閉著眼，沒看到。
+371	chatter.82b1b634aa	n30_danxiao[12].0	lose	輸了……我早就知道。我一直都很怕。	REFS=2
+372	chatter.916cb5560b	n30_danxiao[13].0	new	{N}進村？他、他兇不兇？
+373	chatter.5cb72a6ca5	n30_danxiao[13].1	new	{N}進村了？他、他兇不兇？
+374	chatter.4b28e20b8d	n30_danxiao[14].0	boss	龐總走過來，我躲進了棺材鋪。龐總以為我請了病假。
+375	chatter.18792dcb6e	n30_danxiao[14].1	boss	龐總走過來，我躲進了棺材鋪。龐總以為我請病假。
+376	chatter.e17faf8ecc	n30_danxiao[15].0	arc:danxiao:1	我決定訓練膽量：每晚望窗外一分鐘。
+377	chatter.0da8a60165	n30_danxiao[15].1	arc:danxiao:1	我決定練膽：每晚看窗外一分鐘。
+378	chatter.f9de4c1196	n30_danxiao[16].0	arc:danxiao:2	第一晚看到轆轤首的頭飛過去。我暈倒了。
+379	chatter.b23f5a83ec	n30_danxiao[16].1	arc:danxiao:2	第一晚看到轆轤首的頭飄過。我暈了。
+380	chatter.102c0c6c10	n30_danxiao[17].0	arc:danxiao:3	第二晚我拉埋窗簾望。進度良好。
+381	chatter.5630b58ef2	n30_danxiao[17].1	arc:danxiao:3	第二晚我拉上窗簾再看。進度良好。
+382	chatter.a8ca50307c	n30_danxiao[18].0	hr	冼小姐叫我參加「勇氣工作坊」。工作坊在墳場舉辦。我沒去。
+383	chatter.d21c476c66	n30_danxiao[18].1	hr	冼小姐叫我參加「勇氣工作坊」。工作坊在墳場辦。我沒去。
+384	chatter.30218ce3f2	n30_danxiao[19].0	rival	Bryan 在我背後大叫一聲。我沒事，他的球倒是掉了。
+385	chatter.09390c219d	n30_danxiao[19].1	rival	Bryan 在我背後大叫一聲。我沒事，他的球掉了。
+386	chatter.3abc7228c5	n30_danxiao[1]		我自己是鬼，但我很怕鬼。
+387	chatter.dfdbcae0b0	n30_danxiao[2]		我晚上不敢自己去廁所，要叫笑死鬼陪我。他笑得我更怕。
+388	chatter.1a4f16f4dc	n30_danxiao[3]		照鏡子的時候，我會先閉上眼睛。
+389	chatter.e7448d85fe	n30_danxiao[4]		有人拍我肩膀，我嚇得飄上樹。原來是一片葉子。
+390	chatter.73e7a9c678	n30_danxiao[5]		我最怕三樣東西：黑、安靜，還有人說「你後面……」。
+391	chatter.128d263afa	n30_danxiao[6]		鬼故事我聽不得，因為裡面的鬼好像我認識的。
+392	chatter.5ec748d525	n30_danxiao[7]		我每天早上第一件事：確認自己還在不在。
+393	chatter.d2f1d364b5	n30_danxiao[8]		人家說膽小如鼠。我問過老鼠，牠說牠膽子比我大。
+394	chatter.b966da27e1	n30_danxiao[9].0	夜	天、天黑了……誰關了燈？我？哦，是我。
+395	chatter.4c93b3fd1e	n30_danxiao[9].1	夜	晚、晚上了……誰關的燈？我？哦，是我。
+396	chatter.536d4c724a	n30_diansi[10].0	p:store	倉庫的燈壞了？我站在那裡就行了。
+397	chatter.2e9485f113	n30_diansi[10].1	p:store	倉庫的燈壞了？我站在那裡就好。
+398	chatter.ef9b1a1e2f	n30_diansi[12].0	lose	輸了……我跳電了。	REFS=2
+399	chatter.5e836cc8a5	n30_diansi[13].0	new	{N}進村？我跟他握手——不行，我揮揮手就好。
+400	chatter.2f33d50755	n30_diansi[13].1	new	{N}進村了？我跟他握手——不行，揮手就好。
+401	chatter.1a007152c8	n30_diansi[14].0	boss	龐總的平板沒電。我幫他充了。他的平板現在會自己開機。	REFS=2
+402	chatter.0b78016983	n30_diansi[15].0	arc:diansi:1	我想做電工。
+403	chatter.410082543a	n30_diansi[15].1	arc:diansi:1	我想當電工。
+404	chatter.405b3ec33c	n30_diansi[16].0	arc:diansi:2	師傅叫我先關電源。我很認真地關了。我學會了。
+405	chatter.4f73c2359d	n30_diansi[16].1	arc:diansi:2	師傅叫我先關總開關。我很認真地關了。我學會了。
+406	chatter.ece7161b5d	n30_diansi[17].0	arc:diansi:3	之後我成了全村最安全的電工。因為我知道不安全是什麼感覺。
+407	chatter.fd56b7038d	n30_diansi[17].1	arc:diansi:3	後來我成了全村最安全的電工。因為我知道不安全是什麼感覺。
+408	chatter.2386073542	n30_diansi[18].0	hr	冼小姐要我做職安示範。我示範了「不要這樣做」。效果很好。	REFS=2
+409	chatter.81512c096f	n30_diansi[19].0	rival	Bryan 借我的手幫他的手機充電。我充了，他的手機現在每天自己 send 訊息給冼小姐。
+410	chatter.a50c2c59b8	n30_diansi[19].1	rival	Bryan 借我的手幫手機充電。我充了，他的手機現在每天自己發訊息給冼小姐。
+411	chatter.e571cc8b75	n30_diansi[1]		我一靠近插座就渾身不對勁。好像見到前任。
+412	chatter.eb4ffd54c3	n30_diansi[2]		我頭髮炸了以後，不用吹，它自己站著。
+413	chatter.7ff2c24229	n30_diansi[3]		我生前幫家裡換燈泡，沒關總開關。
+414	chatter.cf56bc9205	n30_diansi[4]		我的手機不用充電，我摸一下就好。
+415	chatter.e8aa01ab07	n30_diansi[5]		有人跟我握手，他頭髮也會豎起來。
+416	chatter.5225450290	n30_diansi[6]		我最怕下雨。水和電，你懂的。
+417	chatter.c79bf314ef	n30_diansi[7]		我閃一閃是正常的。不用報修。
+418	chatter.c29b973497	n30_diansi[8]		我跟雷劈鬼比誰的電大。他十億伏，我兩百四十。但我有持續性。
+419	chatter.9028efb41a	n30_diansi[9].0	夜	晚上停電？別怕，有我。……我的意思是，別碰我。
+420	chatter.b08d14dbbd	n30_diansi[9].1	夜	晚上停電？不用怕，我來。……我是說，不要碰我。
+421	chatter.325531070d	n30_diaosi[0]		我的舌頭比我的命還長，講話常常咬到。
+422	chatter.58a83d5f3a	n30_diaosi[10].0	p:bun	我包包子很快，舌頭幫忙黏包口。……別問衛不衛生。
+423	chatter.eabbddcd23	n30_diaosi[10].1	p:bun	我包包子很快，舌頭幫忙黏包口。……不要問衛不衛生。
+424	chatter.eaf4158147	n30_diaosi[11].0	win	贏了！我伸出舌頭比個勝利手勢！	REFS=2
+425	chatter.8d58aaf560	n30_diaosi[12].0	lose	輸了……沒關係，我的舌頭也常常輸給牙齒。	REFS=2
+426	chatter.6ee30d60fe	n30_diaosi[13].0	new	{N}進村？我跟他打招呼：「歡……歡噫……」唉，又咬到了。
+427	chatter.0cc2699827	n30_diaosi[13].1	new	{N}進村了？我跟他打招呼：「歡……歡噫……」唉，又咬到。
+428	chatter.25527f6ee1	n30_diaosi[14].0	boss	龐總叫我「講重點」。我講了，他聽不懂。所以我沒有重點。
+429	chatter.5bda86e163	n30_diaosi[14].1	boss	龐總叫我「講重點」。我講了，他聽不懂。所以我沒重點。
+430	chatter.530737803d	n30_diaosi[15].0	arc:diaosi:1	我報名了演講班。
+431	chatter.adfcb2c7ee	n30_diaosi[15].1	arc:diaosi:1	我報了演講班。
+432	chatter.82323a5ca0	n30_diaosi[16].0	arc:diaosi:2	老師說我咬字不清。我說我咬的不是字，是舌頭。	REFS=2
+433	chatter.a9f1184e3e	n30_diaosi[17].0	arc:diaosi:3	我畢業了。老師說我「很有感染力」——他被我的口水噴到了。	REFS=2
+434	chatter.1b02674c44	n30_diaosi[18].0	hr	冼小姐說我的舌頭影響公司形象。我把它收進圍巾裡。	REFS=2
+435	chatter.006890db59	n30_diaosi[19].0	rival	Bryan 學我伸脷，扭親條筋。
+436	chatter.9ee1bd0be7	n30_diaosi[19].1	rival	Bryan 學我伸舌頭，抽筋了。
+437	chatter.4d1376c37e	n30_diaosi[1]		吃冰棒我最厲害，一舔就舔完。
+438	chatter.732b1c01d0	n30_diaosi[2]		我講話不清楚，不是口齒不好，是舌頭太有個性。
+439	chatter.3f3d909325	n30_diaosi[3]		我舔郵票的速度，全村第一。
+440	chatter.3d939e4ca7	n30_diaosi[4]		你們聽不懂我說什麼，沒關係，我自己也不太懂。
+441	chatter.541d3282c0	n30_diaosi[5]		我的舌頭可以當領帶用。上班很方便。
+442	chatter.9fa59576ef	n30_diaosi[6]		我喝湯不用湯匙。
+443	chatter.bb7b4ef99c	n30_diaosi[7]		有人叫我「少說兩句」。我很想，但舌頭不聽話。
+444	chatter.2320eeecf5	n30_diaosi[8]		我跟轆轤首比長。她脖子長，我舌頭長。她贏了。我不服。
+445	chatter.e04374cfb3	n30_diaosi[9].0	夜	晚上睡覺，舌頭要摺好放在枕頭旁邊。
+446	chatter.074abcfa64	n30_diaosi[9].1	夜	晚上睡覺，舌頭要摺好放在枕頭邊。
+447	chatter.3297c5b565	n30_dongsi[10].0	晨	早上太陽出來，我終於覺得暖一點了。中暑鬼已經跑去躲了。
+448	chatter.edea0c7375	n30_dongsi[10].1	晨	早上太陽出來，我終於覺得暖一點。中暑鬼已經跑去躲了。
+449	chatter.ec077fc376	n30_dongsi[11].0	win	贏了！好！我……哈啾！……慶祝。	REFS=2
+450	chatter.c6df3aea67	n30_dongsi[12].0	lose	輸了……我更冷了。	REFS=2
+451	chatter.144b685fe8	n30_dongsi[13].0	new	{N}進村？他暖不暖？我想借他的外套。
+452	chatter.1b2617ccb6	n30_dongsi[13].1	new	{N}進村了？他暖不暖？我想借他的外套。
+453	chatter.e2a2b88094	n30_dongsi[14].0	boss	龐總說「冷靜」。我已經很冷了，不用再靜。	REFS=2
+454	chatter.efb1d45925	n30_dongsi[15].0	arc:dongsi:1	旱魃送了一台電風扇給我。	REFS=2
+455	chatter.f995301b6d	n30_dongsi[16].0	arc:dongsi:2	電風扇吹出來的是熱風！我第一次感動到哭。
+456	chatter.6707175e7c	n30_dongsi[16].1	arc:dongsi:2	電風扇吹出來是熱風！我第一次感動到哭。
+457	chatter.f069e4e2fc	n30_dongsi[17].0	arc:dongsi:3	現在我和旱魃是好朋友。我站在他旁邊，他站在雪女旁邊。我們三個是全村最舒服的三角。
+458	chatter.cd3eb7ec85	n30_dongsi[17].1	arc:dongsi:3	現在我跟旱魃是好朋友。我站她旁邊，她站雪女旁邊。我們三個是全村最舒服的三角。
+459	chatter.062f553ee6	n30_dongsi[18].0	hr	冼小姐說公司冷氣固定二十二度。我裹了三條毯子來上班。
+460	chatter.d16faa88d4	n30_dongsi[18].1	hr	冼小姐說公司冷氣固定二十二度。我裹了三條毯子上班。
+461	chatter.fe27bc9d26	n30_dongsi[19].0	rival	Bryan 把冷氣開到最強。我跟他講道理。他不聽。我一個噴嚏打在他身上。他關掉了。
+462	chatter.67879034fe	n30_dongsi[19].1	rival	Bryan 把冷氣開到最大。我跟他講道理。他不聽。我打了個噴嚏在他身上。他關了。
+463	chatter.bb51cde595	n30_dongsi[1]		我永遠披著一條毯子。我跟毯子已經合為一體了。
+464	chatter.dafc459c39	n30_dongsi[2]		我在冷氣房睡著了，然後沒醒來。
+465	chatter.106c65e12c	n30_dongsi[3]		我最喜歡的地方：化寶爐旁邊。
+466	chatter.2a102f63bb	n30_dongsi[4]		馬來西亞這麼熱，我還是覺得冷。不是天氣，是內心。
+467	chatter.edad60958c	n30_dongsi[5]		我喝東西一定要熱的。熱咖啡、熱奶茶、熱水。熱水最好，因為最便宜。
+468	chatter.84bfd62b76	n30_dongsi[6]		我跟雪女站在一起，是全村最冷的角落。我不敢走開，因為她會難過。
+469	chatter.06671dd990	n30_dongsi[7]		我的冬天是一整年。
+470	chatter.89b6c77357	n30_dongsi[8]		有人說「冷到」。我是「冷死」。程度不一樣。
+471	chatter.688881a9fc	n30_dongsi[9].0	夜	晚上更冷了……哈啾！誰開了窗？
+472	chatter.c93b10d7db	n30_dongsi[9].1	夜	晚上更冷……哈啾！誰開了窗？
+473	chatter.5bfb304eeb	n30_dugui[10].0	p:store	派我管倉庫？你確定？我只是說說，我很老實的。	REFS=2
+474	chatter.2526e41a8d	n30_dugui[11].0	win	贏了！我就說嘛！我押了我們贏！……押了什麼？別問。
+475	chatter.a2101eacfa	n30_dugui[11].1	win	贏了！我就說吧！我押我們贏！……押了什麼？別問。
+476	chatter.2a971ce501	n30_dugui[12].0	lose	輸了？沒事，下一場我押雙倍。	REFS=2
+477	chatter.d0fbfc3c6e	n30_dugui[13].0	new	{N}進村？他會不會玩大老二？
+478	chatter.f3570d32f1	n30_dugui[13].1	new	{N}進村了？他會不會玩鋤大D？
+479	chatter.3c0755d3a2	n30_dugui[14].0	boss	龐總說 KPI 達標有獎金。我已經想好要押在哪裡了。
+480	chatter.4db1091564	n30_dugui[14].1	boss	龐總說 KPI 達標有獎金。我已經想好押在哪裡了。
+481	chatter.057aac82f6	n30_dugui[15].0	arc:dugui:1	我話戒賭。
+482	chatter.a545408d2a	n30_dugui[15].1	arc:dugui:1	我說要戒賭。
+483	chatter.0ed5fd886e	n30_dugui[16].0	arc:dugui:2	村裡開了盤，賭我戒不戒得掉。
+484	chatter.824e6576b2	n30_dugui[16].1	arc:dugui:2	村裡開了盤口，賭我戒不戒得了。
+485	chatter.d46312f6df	n30_dugui[17].0	arc:dugui:3	我押了自己戒不掉。贏了。
+486	chatter.02eef5c055	n30_dugui[17].1	arc:dugui:3	我押自己戒不掉。贏了。
+487	chatter.23d3bf3733	n30_dugui[18].0	hr	冼小姐說預支薪水要寫原因。我寫：「機會不等人」。	REFS=2
+488	chatter.05daedb1dd	n30_dugui[19].0	rival	Bryan 跟我賭他投不投得進三分球。他投進了，我輸了。他又說是我幫他傳的球。
+489	chatter.ea203f848a	n30_dugui[19].1	rival	Bryan 跟我賭他進不進三分球。他進了，我輸了。他又說是我傳的球。
+490	chatter.9cbcd960bb	n30_dugui[1]		我輸到只剩一條短褲。短褲也是借來的。
+491	chatter.e89c93a2b7	n30_dugui[2]		我不是賭，我是投資機率。
+492	chatter.7d32dc61c0	n30_dugui[3]		人生就像擲骰子：擲到六是好運，擲到一……再擲一次。
+493	chatter.9bb3b33804	n30_dugui[4]		我有一套系統，包贏。系統叫做「下次」。
+494	chatter.7b7b083ed9	n30_dugui[5]		我的幸運數字是八。我今天輸了八萬。
+495	chatter.4ffe3425d1	n30_dugui[6]		人家說十賭九輸。我每次都是那一次……那九次。
+496	chatter.18ab7f5009	n30_dugui[7]		我看到鳥飛，都會賭牠往左飛還是往右飛。
+497	chatter.677d1b8c71	n30_dugui[8]		我不怕輸，我怕停。
+498	chatter.50d361e071	n30_dugui[9].0	夜	晚上的運氣特別好。昨晚也是這樣說的。
+499	chatter.cc92bc3731	n30_dugui[9].1	夜	晚上運氣特別好。昨晚也是這麼說的。
+500	chatter.30140f7dc5	n30_gashadokuro[10].0	p:wood	劈柴？我一隻手就能折斷整棵樹。不過要先問問樹願不願意。
+501	chatter.1977751347	n30_gashadokuro[10].1	p:wood	砍柴？我一隻手折斷整棵樹。不過要先問樹願不願意。
+502	chatter.dfe9fcfbfe	n30_gashadokuro[11].0	win	贏了……可以吃東西了嗎？	REFS=2
+503	chatter.69fb4b8b22	n30_gashadokuro[12].0	lose	輸了……好餓……這兩件事沒有關係，但都是真的。
+504	chatter.9c809d894f	n30_gashadokuro[12].1	lose	輸了……好餓……兩件事沒關係，但都是真的。
+505	chatter.29560ecfb9	n30_gashadokuro[13].0	new	{N}進村？……他好小一隻。我不會吃他的。我保證。
+506	chatter.602a59a523	n30_gashadokuro[13].1	new	{N}進村了？……他好小隻。我不會吃他。我保證。
+507	chatter.ede1b4fd80	n30_gashadokuro[14].0	boss	龐總說要「消化資源」。我很想，但是我沒有胃。
+508	chatter.5a1fdc16f7	n30_gashadokuro[14].1	boss	龐總說要「消化資源」。我很想，但我沒有胃。
+509	chatter.4d4228d34b	n30_gashadokuro[15].0	arc:gasha:1	撐死鬼教我點樣食飽。
+510	chatter.8a785db9db	n30_gashadokuro[15].1	arc:gasha:1	撐死鬼教我怎樣吃飽。
+511	chatter.022674bd5c	n30_gashadokuro[16].0	arc:gasha:2	他叫我吃慢一點。我吃慢一點，東西就慢慢從骨頭縫裡掉出來。
+512	chatter.23b3c81983	n30_gashadokuro[16].1	arc:gasha:2	他叫我吃慢一點。我吃慢一點，東西慢慢掉出來。
+513	chatter.8923a74e0a	n30_gashadokuro[17].0	arc:gasha:3	我們發明了新吃法：我吃，他接住，我再吃。很環保。
+514	chatter.b422084067	n30_gashadokuro[17].1	arc:gasha:3	我們發明了新吃法：我吃，他接住，再吃。很環保。
+515	chatter.9a4ffd4135	n30_gashadokuro[18].0	hr	冼小姐要我填員工餐申請。她看到份量之後，改成了「特殊個案」。
+516	chatter.0a026c79ce	n30_gashadokuro[18].1	hr	冼小姐要我填員工餐申請。她看到份量後，改成「特殊個案」。
+517	chatter.74f8cb2adf	n30_gashadokuro[19].0	rival	Bryan 請我吃飯想收買我。我吃掉了他整整一個月的薪水。他再也沒請過我。
+518	chatter.68c00fe620	n30_gashadokuro[19].1	rival	Bryan 請我吃飯想收買我。我吃掉了他一整個月的薪水。他再也沒請過我。
+519	chatter.a68e3a1480	n30_gashadokuro[1]		我一餐要吃光整間包子鋪。所以包子鋪現在有防盜網。
+520	chatter.cf38f6ec38	n30_gashadokuro[2]		我是用很多副骨頭拼成的。有些骨頭晚上會聊天。
+521	chatter.d9d97a9d21	n30_gashadokuro[3]		我很大，但我很害羞。
+522	chatter.39ead742bd	n30_gashadokuro[4]		我坐下前要先通知，免得壓到人。
+523	chatter.822e71f8b9	n30_gashadokuro[5]		我的骨頭很多，所以我的身分證要用一本冊子。
+524	chatter.7a705de3dd	n30_gashadokuro[6]		有人說我是「巨人」。我說：我只是骨架大。
+525	chatter.eadf43801a	n30_gashadokuro[7]		我跟餓鬼王同病相憐，他喉嚨細，我沒喉嚨。
+526	chatter.2368f4158e	n30_gashadokuro[8]		我吃完東西會掉出來。因為我沒有肚子。
+527	chatter.8fea0eb50f	n30_gashadokuro[9].0	夜	晚上我喀喀喀地走過，大家以為在打雷。別怕，是我肚子餓。
+528	chatter.6c2ba2ec59	n30_gashadokuro[9].1	夜	晚上我喀喀聲走過，大家以為打雷。不用怕，是我肚子餓。
+529	chatter.a1d5d99631	n30_genderuwo[10].0	p:wood	劈柴很好！我一手折斷一棵！……啊，不是折，是劈。
+530	chatter.fb1253ebaa	n30_genderuwo[10].1	p:wood	砍柴好！我一手折一棵！……啊，不是折，是砍。
+531	chatter.558564eccc	n30_genderuwo[11].0	win	贏了！吼！（捶胸口）	REFS=2
+532	chatter.520565c2d6	n30_genderuwo[12].0	lose	輸了……我躲在樹頂冷靜一下。
+533	chatter.1eb3359fa1	n30_genderuwo[12].1	lose	輸了……我躲到樹頂冷靜。
+534	chatter.04a5d21f05	n30_genderuwo[13].0	new	{N}進村？我送他一隻拖鞋當見面禮。……是他自己那隻。
+535	chatter.f0942423b3	n30_genderuwo[13].1	new	{N}進村了？我送他一隻拖鞋當見面禮。……是他自己的那隻。
+536	chatter.b13e96f9a9	n30_genderuwo[14].0	boss	龐總來巡視，我把他的鞋藏起來了。他單腳走遍了整個村。山魈很開心。
+537	chatter.bf343da913	n30_genderuwo[14].1	boss	龐總來巡視，我藏了他的鞋。他單腳走了整個村子。山魈好開心。
+538	chatter.fe192dce4b	n30_genderuwo[15].0	arc:gend:1	大家話我收埋太多拖鞋。
+539	chatter.1e33ddd37e	n30_genderuwo[15].1	arc:gend:1	大家說我藏了太多拖鞋。
+540	chatter.b193fffd35	n30_genderuwo[16].0	arc:gend:2	我決定還回去。但是我忘了哪隻是誰的。
+541	chatter.de6106fc36	n30_genderuwo[16].1	arc:gend:2	我決定還回去。但我忘了哪隻是誰的。
+542	chatter.40be9d650c	n30_genderuwo[17].0	arc:gend:3	我開了一個拖鞋失物招領處。生意比包子鋪還好。	REFS=2
+543	chatter.294e33184b	n30_genderuwo[18].0	hr	冼小姐說我一定要穿衣服上班。我穿了一件背心。她說：「……也算吧。」
+544	chatter.0cb6541aa4	n30_genderuwo[18].1	hr	冼小姐說我一定要穿衣服上班。我穿了件背心。她說：「……也算。」
+545	chatter.86c1143e66	n30_genderuwo[19].0	rival	Bryan 的球鞋在我這裡。他找了一整天。我還沒決定要不要還。	REFS=2
+546	chatter.9b9e2a1336	n30_genderuwo[1]		我喜歡捉弄人，常常藏別人的拖鞋。今天藏了二十隻。
+547	chatter.f8484957f2	n30_genderuwo[2]		我毛很多，所以不用穿衣服。冼小姐不同意。
+548	chatter.553d7a11b7	n30_genderuwo[3]		我笑起來很大聲，但我很害羞。
+549	chatter.47f96b7f02	n30_genderuwo[4]		我住在大樹上，跟 Pontianak 當鄰居。她笑我也笑，整晚很熱鬧。
+550	chatter.326b40403f	n30_genderuwo[5]		我梳毛要梳一早上。所以常常遲到。
+551	chatter.4803c443c6	n30_genderuwo[6]		我扮人很厲害，但尾巴會露出來。
+552	chatter.4de27ac87e	n30_genderuwo[7]		有人送了一串香蕉給我。我很感動，吃完才想起要道謝。
+553	chatter.56bddb2a86	n30_genderuwo[8]		別人看到我喊「大猩猩」。我其實是鬼，比猩猩高級。
+554	chatter.5e3630039b	n30_genderuwo[9].0	夜	晚上我在樹頂看星星。我數到第三顆就睡著了。
+555	chatter.b3afc13e89	n30_genderuwo[9].1	夜	晚上我在樹頂看星星。數到第三顆就睡著了。
+556	chatter.caa5ec5e1c	n30_guhangui[0]		算清楚，一毛都不能少。
+557	chatter.1aaab974b6	n30_guhangui[10].0	p:store	倉庫交給我，我保證一粒米都不會少——也不會出貨。
+558	chatter.96a8b311b2	n30_guhangui[10].1	p:store	倉庫交給我，保證一粒米都不會少——也不會出貨。
+559	chatter.298d5eb5ef	n30_guhangui[11].0	win	贏了？慶功宴誰付錢？……我只是問問。	REFS=2
+560	chatter.e0788cc8bc	n30_guhangui[12].0	lose	輸了？醫藥費誰出？別看著我。
+561	chatter.16fecceb87	n30_guhangui[12].1	lose	輸了？醫藥費誰出？不要看我。
+562	chatter.7f18f08df7	n30_guhangui[13].0	new	{N}進村？他有沒有帶伴手禮？沒有？……也好，省了。
+563	chatter.b918beb883	n30_guhangui[13].1	new	{N}進村了？他有沒有帶伴手禮？沒有？……也好，省了。
+564	chatter.85e0aaf964	n30_guhangui[14].0	boss	龐總話要削減成本。我好感動，終於有人明白我。
+565	chatter.eb77f15600	n30_guhangui[14].1	boss	龐總說要削減成本。我很感動，終於有人懂我了。
+566	chatter.51033b432b	n30_guhangui[15].0	arc:guhan:1	我上個月掉了一枚銅錢。
+567	chatter.307174d4f2	n30_guhangui[15].1	arc:guhan:1	我上個月掉了一個銅錢。
+568	chatter.445712d9e1	n30_guhangui[16].0	arc:guhan:2	我找了一整個月。我看到窮鬼整天盯著他的枕頭。
+569	chatter.f3eba425ae	n30_guhangui[16].1	arc:guhan:2	我找了一整個月。我看到窮鬼常常盯著他的枕頭。
+570	chatter.1dcde0b4ee	n30_guhangui[17].0	arc:guhan:3	我決定不追究了。因為追究要花錢。
+571	chatter.c5c01b1980	n30_guhangui[17].1	arc:guhan:3	我決定不追究。因為追究要花錢。
+572	chatter.fd3767d58e	n30_guhangui[18].0	hr	冼小姐說公司聚餐要分攤費用。我請了病假。
+573	chatter.9c7781e791	n30_guhangui[18].1	hr	冼小姐說公司聚餐要湊錢。我請了病假。
+574	chatter.4ab57633f1	n30_guhangui[19].0	rival	Bryan 請大家喝咖啡。我喝了三杯，因為不用錢。	REFS=2
+575	chatter.d35825d368	n30_guhangui[1]		每個銅錢我都要咬一口驗真假。我的牙比銅錢還值錢。
+576	chatter.602d66f0ae	n30_guhangui[2]		請吃飯？好啊，你請。
+577	chatter.2498b47a16	n30_guhangui[3]		我沒開燈，因為我記得家裡的東西放在哪裡。
+578	chatter.56faaae760	n30_guhangui[4]		我的算盤是傳家寶。傳了三代，我還沒買過新的。
+579	chatter.70b3b1a89d	n30_guhangui[5]		人家說錢買不到快樂。我同意，所以我不花錢。
+580	chatter.ad9d0f0e3b	n30_guhangui[6]		我吃包子連包子底的紙都吃。紙也有營養。
+581	chatter.80aa057239	n30_guhangui[7]		有人借我錢，我會馬上還。他不會借第二次，很正常。
+582	chatter.b34cd7b2df	n30_guhangui[8]		燒給我的冥幣，我全存起來。地府銀行利息很低，但也是利息。
+583	chatter.9e41815fbb	n30_guhangui[9].0	夜	晚上我數錢，數完再數一次，確保它們沒有偷偷生出小錢來。
+584	chatter.334b69c5af	n30_guhangui[9].1	夜	晚上我數錢，數完再數一次，確保它沒偷偷變少。
+585	chatter.433e28f109	n30_guixinniang[10].0	p:bun	包壽包很好，跟我嫁妝裡的喜餅差不多。都是沒人吃。
+586	chatter.7f65bf2b21	n30_guixinniang[10].1	p:bun	包壽包很好，跟我嫁妝的喜餅差不多。都沒人吃。
+587	chatter.ec952eceb3	n30_guixinniang[11].0	win	贏了！我掀起一點蓋頭看看……好！放下來。	REFS=2
+588	chatter.67f20efc8f	n30_guixinniang[12].0	lose	輸了？沒事，我等習慣了，下次再來。	REFS=2
+589	chatter.9ec4eafa97	n30_guixinniang[13].0	new	{N}進村？……不是他。繼續等。
+590	chatter.bb0e56d06e	n30_guixinniang[13].1	new	{N}進村了？……不是他。繼續等。
+591	chatter.d43f61f518	n30_guixinniang[14].0	hr	冼小姐問我的婚姻狀況。我回答：已婚，等待中。她不知道該勾哪一格。
+592	chatter.cf810d1e8b	n30_guixinniang[14].1	hr	冼小姐問我婚姻狀況。我答：已婚，在等。她不知道該勾哪一格。
+593	chatter.01d3c1508e	n30_guixinniang[15].0	arc:gxn:1	我在村口裝了一個門鈴。	REFS=2
+594	chatter.57d52d5f81	n30_guixinniang[16].0	arc:gxn:2	門鈴響了！……是 Bryan 按錯了。	REFS=2
+595	chatter.42a0b08906	n30_guixinniang[17].0	arc:gxn:3	我把門鈴改成「請勿按錯」。今天早上沒人按，我好失望。
+596	chatter.5da330cf42	n30_guixinniang[17].1	arc:gxn:3	我把門鈴改成「請勿按錯」。今早沒人按，我好失望。
+597	chatter.0b160363dd	n30_guixinniang[18].0	boss	龐總問我在等誰，是不是客戶。我說：是，終身客戶。	REFS=2
+598	chatter.460c9b6e26	n30_guixinniang[19].0	rival	Bryan 說他可以幫我找老公。我拒絕了。我不想多等一個。
+599	chatter.210c13d834	n30_guixinniang[19].1	rival	Bryan 說他可以幫我找老公。我拒絕了。我不想再多等一個。
+600	chatter.e819003a91	n30_guixinniang[1]		我每晚在村口等，不知道在等誰。等到都成了習慣。
+601	chatter.2d2182c126	n30_guixinniang[2]		我的紅蓋頭很重，因為裡面住了一隻蜘蛛。
+602	chatter.6153b1303e	n30_guixinniang[3]		我嫁妝有十二箱，全是紙紮的。最實用的是紙紮冰箱。
+603	chatter.696c18aa78	n30_guixinniang[4]		別人問我什麼時候結婚。我已經結了，他還沒來。
+604	chatter.dbf71c5317	n30_guixinniang[5]		我的喜帖發了一百年，還沒發完。
+605	chatter.b5422e0158	n30_guixinniang[6]		蓋著頭走路很危險，我撞了三次門。不是我的錯，是門的位置不吉利。
+606	chatter.3e8b46e004	n30_guixinniang[7]		我最討厭人說「你也該嫁了」。我已經過了一百年。
+607	chatter.2dcf8ed069	n30_guixinniang[8]		我的裙子是大紅色，所以我不用擦胭脂。
+608	chatter.4a3077f4d7	n30_guixinniang[9].0	夜	子時了，我出去等。你們不用等我。	REFS=2
+609	chatter.242824ade4	n30_hanba[10].0	p:rice	派我去糯米田？……你確定？	REFS=2
+610	chatter.9eb2b5b135	n30_hanba[11].0	win	贏了！熱烈慶祝！……我說的「熱烈」是真的熱。	REFS=2
+611	chatter.44001532c5	n30_hanba[12].0	lose	輸了，我需要冷靜。但是我冷不下來。
+612	chatter.41533c3fd5	n30_hanba[12].1	lose	輸了，我需要冷靜。但我冷不下來。
+613	chatter.74a8e26a34	n30_hanba[13].0	new	{N}進村？他怕不怕熱？……我晚點再去打招呼。
+614	chatter.225972aeec	n30_hanba[13].1	new	{N}進村了？他怕不怕熱？……我晚點再去打招呼。
+615	chatter.efb148fb3e	n30_hanba[14].0	boss	龐總說 KPI 要「熱起來」。我做到了，他的襯衫全濕了。	REFS=2
+616	chatter.4290cfac9b	n30_hanba[15].0	arc:hanba:1	我買了一台電風扇。	REFS=2
+617	chatter.cd410cac89	n30_hanba[16].0	arc:hanba:2	電風扇吹出來的是熱風。	REFS=2
+618	chatter.68595c876c	n30_hanba[17].0	arc:hanba:3	我把電風扇送給了凍死鬼。他很感動，我也很感動。	REFS=2
+619	chatter.3eec90a0db	n30_hanba[18].0	hr	冼小姐說辦公室冷氣不夠涼，叫我坐遠一點。我坐到門外去了。
+620	chatter.fce7a8d797	n30_hanba[18].1	hr	冼小姐說辦公室冷氣不夠冷，叫我坐遠一點。我坐到了門外。
+621	chatter.0f9e4b8009	n30_hanba[19].0	rival	Bryan 站在我旁邊說人閒話，說到一半，他的髮蠟融化了。
+622	chatter.1ea4257cab	n30_hanba[19].1	rival	Bryan 站在我旁邊說閒話，說到一半，他的髮蠟融了。
+623	chatter.ce551aa964	n30_hanba[1]		我一走過，糯米田就乾了。我不是故意的。
+624	chatter.e08821a385	n30_hanba[2]		人家說「求雨」，我是反面教材。
+625	chatter.0d04a65599	n30_hanba[3]		我最想做的工作：冰淇淋店。我最不該做的工作：冰淇淋店。
+626	chatter.7e20118122	n30_hanba[4]		我出門不用帶傘，因為一定不會下雨。
+627	chatter.c019bbe014	n30_hanba[5]		曬衣服找我，十分鐘乾。曬魚乾找我，五分鐘。
+628	chatter.53e2875b30	n30_hanba[6]		我喝水很快。不是我口渴，是水自己蒸發了。
+629	chatter.aa51c6f1fa	n30_hanba[7]		我跟雪女合不來。不是性格，是溫度。
+630	chatter.dae5f86aad	n30_hanba[8]		有人說我「熱情」。我其實很內向，只是體溫高。
+631	chatter.751c10abae	n30_hanba[9].0	夜	晚上涼一點，我終於可以出來走走。……其實從來沒涼過，是我想太多了。
+632	chatter.a0fbab6bc8	n30_hanba[9].1	夜	晚上涼一點，我終於可以出來走走。……其實沒涼，是我想多了。
+633	chatter.a84864fa59	n30_hannya[10].0	p:bun	包子鋪？為什麼小紙的包子摺得比我漂亮？！……（冒煙）	REFS=2
+634	chatter.3a8de0578a	n30_hannya[11].0	win	贏了！……但是為什麼拿 MVP 的是他們不是我？！
+635	chatter.ff0cc32d1e	n30_hannya[11].1	win	贏了！……但為什麼他們拿 MVP 不是我？！
+636	chatter.1474af429c	n30_hannya[12].0	lose	輸了。至少對方沒有得寸進尺……他們有？！
+637	chatter.f2016ddc12	n30_hannya[12].1	lose	輸了。至少對方沒得寸進尺……他們有？！
+638	chatter.8a04f89f11	n30_hannya[13].0	new	{N}進村？他的衣服在哪裡買的？！
+639	chatter.bd5752c65c	n30_hannya[13].1	new	{N}進村了？他的衣服哪裡買的？！
+640	chatter.9014d5a529	n30_hannya[14].0	boss	龐總稱讚了無臉鬼。（冒煙）為什麼不稱讚我？我有臉的！
+641	chatter.db50d7daf4	n30_hannya[14].1	boss	龐總誇了無臉鬼。（冒煙）為什麼不誇我？我有臉的！
+642	chatter.6a892b182c	n30_hannya[15].0	arc:hannya:1	我決定修心養性。
+643	chatter.5dd45ebd43	n30_hannya[15].1	arc:hannya:1	我決定修身養性。
+644	chatter.1ccaa293c6	n30_hannya[16].0	arc:hannya:2	我學打坐。隔籬嗰個坐得好過我。（冒煙）
+645	chatter.53ed1f1264	n30_hannya[16].1	arc:hannya:2	我學打坐。旁邊那個坐得比我好。（冒煙）
+646	chatter.6c1205caf8	n30_hannya[17].0	arc:hannya:3	我改學嫉妒自己。今天的我嫉妒昨天的我，所以進步了。
+647	chatter.82f355e8db	n30_hannya[17].1	arc:hannya:3	我改成嫉妒自己。今天的我嫉妒昨天的我，所以進步了。
+648	chatter.98ac87e05c	n30_hannya[18].0	hr	冼小姐說職場要有「正向思維」。我想了一會兒：她憑什麼那麼正向？！
+649	chatter.89323cd5a8	n30_hannya[18].1	hr	冼小姐說職場要「正向思維」。我想了一下：為什麼她這麼正向？！
+650	chatter.4a538d26dd	n30_hannya[19].0	rival	Bryan 拿了一個「最佳員工獎」。我冒了一整晚的煙，全村以為失火了。
+651	chatter.0fc5dd11d5	n30_hannya[19].1	rival	Bryan 拿了「最佳員工」。我冒了一整晚的煙，全村以為失火了。
+652	chatter.e86fb9abfc	n30_hannya[1]		看到別人有新衣服，我頭就會冒煙。
+653	chatter.1cacc09516	n30_hannya[2]		我的兩隻角是嫉妒長出來的。每嫉妒一次，就長一公分。
+654	chatter.312c955aa7	n30_hannya[3]		我很努力不嫉妒別人。我嫉妒那些不用努力就不嫉妒的人。
+655	chatter.1efb3ff699	n30_hannya[4]		我的面具很有名，但大家只記得面具，不記得我。我嫉妒面具。
+656	chatter.e48ddee9f4	n30_hannya[5]		我冷靜下來是很溫柔的。只是我很少冷靜。
+657	chatter.c10792cd6f	n30_hannya[6]		我的煙是有顏色的：綠色是嫉妒，紅色是生氣，紫色是兩樣都有。
+658	chatter.377a2958a4	n30_hannya[7]		人家說我小氣。我只是對比較很敏感。
+659	chatter.5c00eb312d	n30_hannya[8]		我不喜歡看朋友圈。全都是別人過得比我好。
+660	chatter.3944a0a2dc	n30_hannya[9].0	夜	晚上沒人發新照片，我終於可以休息了。
+661	chatter.3d68feb4cc	n30_hannya[9].1	夜	晚上沒人發新照片，我終於可以休息。
+662	chatter.0e680a84a1	n30_hantugalah[0]		你在看什麼？往上看一點。
+663	chatter.5f6fd8ea6f	n30_hantugalah[10].0	p:store	倉庫最高嗰格，交畀我。最低嗰格，交畀 Toyol。
+664	chatter.e8ace88191	n30_hantugalah[10].1	p:store	倉庫最高那格交給我。最低那格交給 Toyol。
+665	chatter.386ed3761b	n30_hantugalah[11].0	win	贏了！我把手伸高，跟天空打個招呼！
+666	chatter.8a65f60d24	n30_hantugalah[11].1	win	贏了！我把手伸高，跟天打個招呼！
+667	chatter.57a5fb8353	n30_hantugalah[12].0	lose	輸了……我縮小一點，冷靜一下。	REFS=2
+668	chatter.f37dd74486	n30_hantugalah[13].0	new	{N}進村？我從上面看到他了。他頭頂有一粒飯。
+669	chatter.56b814f18b	n30_hantugalah[13].1	new	{N}進村了？我從上面看到他了。他頭頂有一粒飯。
+670	chatter.0bf7e7ab76	n30_hantugalah[14].0	boss	龐總叫我「向上管理」。我已經好上。
+671	chatter.5efedb1209	n30_hantugalah[14].1	boss	龐總叫我「向上管理」。我已經很上面了。
+672	chatter.3333896d05	n30_hantugalah[15].0	arc:galah:1	有人叫我參加籃球隊。	REFS=2
+673	chatter.226e3a4414	n30_hantugalah[16].0	arc:galah:2	我一伸手就進球。教練說太容易了，沒有觀賞性。
+674	chatter.d3e5b5f8b2	n30_hantugalah[16].1	arc:galah:2	我一伸手就進球。教練說太容易，沒觀賞性。
+675	chatter.5d25878242	n30_hantugalah[17].0	arc:galah:3	現在我當籃球架。全隊最重要的隊員。	REFS=2
+676	chatter.2f70296554	n30_hantugalah[18].0	hr	冼小姐要我量身高填表。表格只有三格可以寫數字，我寫不下。
+677	chatter.1c64850b63	n30_hantugalah[18].1	hr	冼小姐要我量身高填表。表格只有三格寫數字，我寫不下。
+678	chatter.5d3f77e4d8	n30_hantugalah[19].0	rival	Bryan 說他比我高。他站上了一張椅子。我看了他一眼，他就變矮了。
+679	chatter.558ebdc842	n30_hantugalah[19].1	rival	Bryan 說他比我高。他站上了椅子。我看了他一眼，他就矮了。
+680	chatter.7b5c3f15c5	n30_hantugalah[1]		倉庫最高那格我一伸手就拿到。最低那格我要跪下來。
+681	chatter.da5e158c18	n30_hantugalah[2]		我進屋要彎腰，出屋也要彎腰。我的腰比我還辛苦。
+682	chatter.34e3b9a9bf	n30_hantugalah[3]		你越看我，我越高。所以不要看。
+683	chatter.d9bc96ec63	n30_hantugalah[4]		我曬衣服不用竹竿，我自己就是竹竿。
+684	chatter.d717bb4a43	n30_hantugalah[5]		我看演唱會不用擠前面。站最後都看得到。後面的人就看不到了。
+685	chatter.72552a458a	n30_hantugalah[6]		我跟天花姐很熟，我們在天花板見面。
+686	chatter.95a3cc8ea3	n30_hantugalah[7]		我量身高的時候，尺不夠長，要接三把。
+687	chatter.8e855bf8c4	n30_hantugalah[8]		小時候我很矮。後來有人看了我一眼。
+688	chatter.024ae41f9b	n30_hantugalah[9].0	夜	晚上我站在村口，幫大家看遠一點。	REFS=2
+689	chatter.e6fe27dcfd	n30_hanturaya[10].0	p:boss	當工頭？我可以變成你的工人，一個當三個用。
+690	chatter.f4c816b304	n30_hanturaya[10].1	p:boss	當工頭？我可以扮成你的工人，一個頂三個。
+691	chatter.ba78265aab	n30_hanturaya[11].0	win	主人贏了！我也贏了！……我是不是應該這樣說？
+692	chatter.83dbc8ff68	n30_hanturaya[11].1	win	主人贏了！我也贏了！……我應該這樣說嗎？
+693	chatter.a25e72744a	n30_hanturaya[12].0	lose	輸了……主人，我可以變成你，去跟對方道歉。
+694	chatter.3f41bc698e	n30_hanturaya[12].1	lose	輸了……主人，我可以扮成你，去跟對方道歉。
+695	chatter.3e2235d5f3	n30_hanturaya[13].0	new	{N}進村？他需不需要替工？
+696	chatter.7da834627e	n30_hanturaya[13].1	new	{N}進村了？他需不需要代班？
+697	chatter.dd32081ccd	n30_hanturaya[14].0	boss	龐總問我是不是本人。我說我是本人的影子。他說：「也算吧。」
+698	chatter.ff896ff356	n30_hanturaya[14].1	boss	龐總問我是不是本人。我說我是本人的影子。他說：「也算。」
+699	chatter.b993d78080	n30_hanturaya[15].0	arc:raya:1	阿福叫我放一日假。
+700	chatter.9c91f0bc6c	n30_hanturaya[15].1	arc:raya:1	阿福叫我放一天假。
+701	chatter.6ad7a1a8c3	n30_hanturaya[16].0	arc:raya:2	我不會放假。我變成阿福的樣子去放假。
+702	chatter.58e91e4129	n30_hanturaya[16].1	arc:raya:2	我不會放假。我扮成阿福去放假。
+703	chatter.5ad4c3a266	n30_hanturaya[17].0	arc:raya:3	結果村民以為阿福曠工，阿福被冼小姐警告了。對不起。
+704	chatter.7d68dd0080	n30_hanturaya[17].1	arc:raya:3	結果村民以為阿福曠工，阿福被冼小姐警告。對不起。
+705	chatter.3645dcb214	n30_hanturaya[18].0	hr	冼小姐說我和主人要分開簽兩份合約。我簽了兩份，用兩種筆跡。
+706	chatter.4a7a0585b6	n30_hanturaya[18].1	hr	冼小姐說我跟主人要分開兩份合約。我簽了兩份，用兩種筆跡。
+707	chatter.3220021cdc	n30_hanturaya[19].0	rival	Bryan 叫我變成他去開會，他去打球。我拒絕了。我不替沒良心的人做事。
+708	chatter.e5f1913d1f	n30_hanturaya[19].1	rival	Bryan 叫我扮成他去開會，他去打球。我拒絕了。我不替沒良心的人。
+709	chatter.6a5014badc	n30_hanturaya[1]		我扮成主人去上班，所以打卡記錄很亂。
+710	chatter.9eb71775a0	n30_hanturaya[2]		我是一個大黑影，最怕開燈。
+711	chatter.e10e16bc57	n30_hanturaya[3]		我主人退休了，我沒有。我還在做他的工作。
+712	chatter.6edac0d24b	n30_hanturaya[4]		我可以變成你的樣子去開會。你在家睡覺就好。……要不要試試？
+713	chatter.ae88416d36	n30_hanturaya[5]		別人請代班要付錢。我是免費代班，所以沒人感激我。
+714	chatter.a8f1c7963a	n30_hanturaya[6]		中午太陽最大，我會縮到最小。像在放午休。
+715	chatter.3eadf7a39a	n30_hanturaya[7]		我最怕的問題：「你自己想怎樣？」
+716	chatter.f04adc48e6	n30_hanturaya[8]		我替一個人上了十年班。他老闆說他「近年很穩定」。
+717	chatter.4780332ba1	n30_hanturaya[9].0	夜	晚上是我最大的時候。我大到把整條村都遮住了。對不起。
+718	chatter.6cbe3df344	n30_hanturaya[9].1	夜	晚上是我最大的時候。我大到遮住整個村子。對不起。
+719	chatter.84ea7c9714	n30_jenglot[10].0	p:wood	劈柴？我的頭髮會勾到樹枝。我要帶把梳子去。
+720	chatter.47d0c15d5d	n30_jenglot[10].1	p:wood	砍柴？我的頭髮會勾到樹枝。我要帶梳子。
+721	chatter.169990a2cc	n30_jenglot[11].0	win	贏了！嘶！（甩頭髮）	REFS=2
+722	chatter.2de0415cf6	n30_jenglot[12].0	lose	輸了……我的頭髮都垂下來了。
+723	chatter.60f8e45609	n30_jenglot[12].1	lose	輸了……我的頭髮也垂下來了。
+724	chatter.c0bbbfbb42	n30_jenglot[13].0	new	{N}進村？他用什麼牌子的洗髮精？
+725	chatter.238ad804d5	n30_jenglot[13].1	new	{N}進村了？他用什麼牌子的洗髮精？
+726	chatter.775c3b0855	n30_jenglot[14].0	boss	龐總說要「梳理流程」。我借了一把梳子給他。	REFS=2
+727	chatter.e0dd186d39	n30_jenglot[15].0	arc:jenglot:1	我想試新髮型。	REFS=2
+728	chatter.f6ccdaab5d	n30_jenglot[16].0	arc:jenglot:2	髮型屋話要預約三日。因為要剪三日。
+729	chatter.d99eeb7d21	n30_jenglot[16].1	arc:jenglot:2	髮廊說要預約三天。因為要剪三天。
+730	chatter.f7697e84d1	n30_jenglot[17].0	arc:jenglot:3	最後我綁了一條辮子。辮子比村口那條路還長。
+731	chatter.ace12508a1	n30_jenglot[17].1	arc:jenglot:3	最後我綁了條辮子。辮子比村口那條路還長。
+732	chatter.0d4ddb5a0a	n30_jenglot[18].0	hr	冼小姐說頭髮不能拖地，有職安問題。我把它繞在脖子上，像一條圍巾。
+733	chatter.888ca96682	n30_jenglot[18].1	hr	冼小姐說頭髮不能拖地，職安問題。我捲在脖子上，像條圍巾。
+734	chatter.7d8f9a38dc	n30_jenglot[19].0	rival	Bryan 踩到我的頭髮摔倒了。他說是我絆他的。
+735	chatter.b758c11015	n30_jenglot[19].1	rival	Bryan 踩到我的頭髮摔倒。他說是我絆他的。
+736	chatter.765697c587	n30_jenglot[1]		我的頭髮比身體長三倍。洗頭要洗一整晚。
+737	chatter.98379807e9	n30_jenglot[2]		我的指甲很長，但不用做美甲，它自己會捲。
+738	chatter.cc5aebd233	n30_jenglot[3]		我是乾屍，所以不怕熱。旱魃跟我很聊得來。
+739	chatter.f728f9d8d0	n30_jenglot[4]		我小小一隻，別人以為我是玩偶。有個小朋友想帶我回家。
+740	chatter.03683b66bd	n30_jenglot[5]		我最討厭人說「剪短一點吧」。你剪你自己啦。
+741	chatter.6895aa9898	n30_jenglot[6]		護髮素我一次用一整瓶。
+742	chatter.dd2ee141c6	n30_jenglot[7]		我走路要拉著頭髮，像拖婚紗。
+743	chatter.40433cc9b1	n30_jenglot[8]		有人想買我回去供奉。我說我不接受供奉，我接受洗髮精。
+744	chatter.8afcd91a2c	n30_jenglot[9].0	夜	晚上我的頭髮會自己動。別怕，它們只是在伸懶腰。
+745	chatter.713b4e4c32	n30_jenglot[9].1	夜	晚上我的頭髮會自己動。不用怕，它們只是伸懶腰。
+746	chatter.82e3ca885e	n30_jerangkung[0]		喀喀……等我把手裝回去。
+747	chatter.dfa1021267	n30_jerangkung[10].0	p:plank	做棺材板？我很有興趣。我還沒有過自己的棺材。
+748	chatter.148aad073c	n30_jerangkung[10].1	p:plank	做棺材板？我很有興趣。我還沒有自己的棺材。
+749	chatter.a8c851b39d	n30_jerangkung[11].0	win	贏了！我跳一支骷髏舞慶祝！喀喀喀喀！	REFS=2
+750	chatter.6ee11330ee	n30_jerangkung[12].0	lose	輸了……我全身骨頭都散了。字面上的意思。	REFS=2
+751	chatter.55cef65194	n30_jerangkung[13].0	new	{N}進村？我跟他握手。……他拿著我的手跑了。
+752	chatter.8d4c4ff84e	n30_jerangkung[13].1	new	{N}進村了？我跟他握手。……他拿著我的手走了。
+753	chatter.77ee91ff2c	n30_jerangkung[14].0	boss	龐總話要「精簡架構」。我已經精簡到淨低骨架。
+754	chatter.ad6f35b27d	n30_jerangkung[14].1	boss	龐總說要「精簡架構」。我已經精簡到只剩骨架了。
+755	chatter.2f90351d03	n30_jerangkung[15].0	arc:jkg:1	我少了一根肋骨。	REFS=2
+756	chatter.0897602aa4	n30_jerangkung[16].0	arc:jkg:2	原來那根肋骨被河童拿去當筷子了。
+757	chatter.5d839fa8df	n30_jerangkung[16].1	arc:jkg:2	原來那根肋骨被河童拿去當筷子。
+758	chatter.74b1c0dedd	n30_jerangkung[17].0	arc:jkg:3	河童還給我了，還幫我洗乾淨。我現在有一根特別白的肋骨。	REFS=2
+759	chatter.0266646ea7	n30_jerangkung[18].0	hr	冼小姐要我做身體檢查。醫生看完 X 光，說：「跟正常的一樣。」
+760	chatter.0382139738	n30_jerangkung[18].1	hr	冼小姐要我做健康檢查。醫生看完 X 光說：「跟正常一樣。」
+761	chatter.307a4e8262	n30_jerangkung[19].0	rival	Bryan 借了我的骨頭當鼓棒。還回來的時候多了一根。我也不知道是誰的。
+762	chatter.1450fb981b	n30_jerangkung[19].1	rival	Bryan 借了我一根骨頭當鼓棒。還回來時多了一根。我也不知道是誰的。
+763	chatter.7d1f5d1374	n30_jerangkung[1]		我走路常常掉骨頭，要自己撿回來。今天漏撿了一根。
+764	chatter.5ef6f9b334	n30_jerangkung[2]		我沒有肉，所以不怕瘦。
+765	chatter.9b3d6ccb95	n30_jerangkung[3]		我最喜歡的音樂：木琴。因為很像我自己。
+766	chatter.de15db6bba	n30_jerangkung[4]		晚上走路很吵，喀喀聲。狗以為有人敲門。
+767	chatter.04181de847	n30_jerangkung[5]		我的骨頭有兩百零六根。我數過，有幾天只有兩百零五根。
+768	chatter.4afaaa467a	n30_jerangkung[6]		有隻狗咬了我一根骨頭跑掉。我追了牠三條街。
+769	chatter.7496bf796c	n30_jerangkung[7]		我跳骷髏舞，觀眾說很有節奏感。因為我自己就是打擊樂器。
+770	chatter.d2c5508e08	n30_jerangkung[8]		人家說「瘦到見骨」。我是「骨到見瘦」。
+771	chatter.026d14b6a8	n30_jerangkung[9].0	夜	夜晚月光照住我，我會發白光。好靚，好恐怖。
+772	chatter.40670240ba	n30_jerangkung[9].1	夜	晚上月光照著我，我會發白光。很美，很恐怖。
+773	chatter.844007ab26	n30_jiugui[0]		嗝～再喝一杯再說啦！
+774	chatter.90a5d50fe0	n30_jiugui[10].0	p:rice	糯米田很好，糯米可以釀酒。我想了一整個早上。
+775	chatter.e00e0a3e80	n30_jiugui[10].1	p:rice	糯米田很好，糯米可以釀酒。我想了一早上。
+776	chatter.9c9f6ab5b5	n30_jiugui[11].0	win	贏了！乾杯！嗝～	REFS=2
+777	chatter.3d39522ecd	n30_jiugui[12].0	lose	輸了？喝一杯，就忘了。孟婆說她的湯也是這個原理。
+778	chatter.0499ad3e3a	n30_jiugui[12].1	lose	輸了？喝一杯就忘了。孟婆說她的湯也是這原理。
+779	chatter.d37a814df7	n30_jiugui[13].0	new	{N}進村？今晚喝兩杯，歡迎他！
+780	chatter.77c9ad48a9	n30_jiugui[13].1	new	{N}進村了？今晚喝兩杯，歡迎他！
+781	chatter.1e69c4070a	n30_jiugui[14].0	boss	龐總說上班不准喝酒。我說我沒喝，我只是抱著。	REFS=2
+782	chatter.af866145bb	n30_jiugui[15].0	arc:jiugui:1	我決定少喝點酒，改喝茶。
+783	chatter.9b0042e22e	n30_jiugui[15].1	arc:jiugui:1	我決定少喝一點，改喝茶。
+784	chatter.ad098a0056	n30_jiugui[16].0	arc:jiugui:2	喝茶很好，我已經喝了十杯。有點醉。
+785	chatter.0fee83cbd8	n30_jiugui[16].1	arc:jiugui:2	喝茶很好，我已經喝了十杯。有點醉了。
+786	chatter.658e19da9a	n30_jiugui[17].0	arc:jiugui:3	原來我的茶壺裡裝的是酒。誰放的？哦，是我。
+787	chatter.5294ec3e36	n30_jiugui[17].1	arc:jiugui:3	原來我茶壺裡裝的是酒。誰放的？哦，是我。
+788	chatter.2f5d6801cf	n30_jiugui[18].0	hr	冼小姐問我有沒有酗酒問題。我回答：沒問題，酒很夠。
+789	chatter.272547564f	n30_jiugui[18].1	hr	冼小姐問我有沒有酗酒問題。我答：沒問題，酒很夠。
+790	chatter.d894433c5e	n30_jiugui[19].0	rival	Bryan 請我喝酒，想跟我打聽八卦。我全喝光了，然後全忘光了。
+791	chatter.207b67dd8d	n30_jiugui[19].1	rival	Bryan 請我喝酒，想問我八卦。我喝光了，然後全忘了。
+792	chatter.82fb21c437	n30_jiugui[1]		我不是醉，是我臉天生就紅。
+793	chatter.b9635d6c31	n30_jiugui[2]		我抱酒罈比抱命還緊。命已經沒了，所以抱緊酒罈。
+794	chatter.c7ba2d29b4	n30_jiugui[3]		人家酒後吐真言。我酒後吐酒。
+795	chatter.3eef0a862f	n30_jiugui[4]		我喝了一千杯，只記得第一杯。後面的都是它的兄弟。
+796	chatter.3a232d2c8e	n30_jiugui[5]		我最喜歡的運動：舉杯。
+797	chatter.6a73fda8c6	n30_jiugui[6]		我不會游泳，但我會泡。泡酒那種。
+798	chatter.d49451bc7f	n30_jiugui[7]		喝酒不開車。我很守規矩，死了也沒開過。
+799	chatter.a09f229363	n30_jiugui[8]		別人問我喝多少。我說：不多，一罈。
+800	chatter.7a992d06de	n30_jiugui[9].0	夜	夜深人靜，最適合對月喝酒。月亮不喝，我幫它喝。	REFS=2
+801	chatter.d39b89ac2c	n30_kappa[0]		有沒有小黃瓜？
+802	chatter.8511713dac	n30_kappa[10].0	p:rice	糯米田很好，有水。不過沒有小黃瓜。可不可以種一點？
+803	chatter.267179f330	n30_kappa[10].1	p:rice	糯米田很好，有水。不過沒有小黃瓜。可以種一點嗎？
+804	chatter.5f9ae7b7dc	n30_kappa[11].0	win	贏了！我吃一根小黃瓜慶祝。兩根。
+805	chatter.a3997ccec8	n30_kappa[11].1	win	贏了！我吃一條小黃瓜慶祝。兩條。
+806	chatter.1e6b0f88b9	n30_kappa[12].0	lose	輸了……我頭上的盤子乾了一點。誰有水？
+807	chatter.943fe3e5fa	n30_kappa[12].1	lose	輸了……我的盤子乾了一點。誰有水？
+808	chatter.c0e9f7e56a	n30_kappa[13].0	new	{N}進村？他有沒有帶小黃瓜？
+809	chatter.3110c94efe	n30_kappa[13].1	new	{N}進村了？他有沒有帶小黃瓜？
+810	chatter.eeb936545d	n30_kappa[14].0	boss	龐總向我鞠躬。我回禮鞠躬，頭上盤子的水全倒進了他的鞋子裡。
+811	chatter.43da149a85	n30_kappa[14].1	boss	龐總跟我鞠躬。我回禮，盤子的水全倒在他鞋上。
+812	chatter.cd141dae89	n30_kappa[15].0	arc:kappa:1	我在屋後種了小黃瓜。	REFS=2
+813	chatter.d6bf589380	n30_kappa[16].0	arc:kappa:2	小黃瓜長得很好。旱魃走過去了一次。
+814	chatter.6d4adc78b4	n30_kappa[16].1	arc:kappa:2	小黃瓜長得很好。旱魃走過了一次。
+815	chatter.d7f73640d4	n30_kappa[17].0	arc:kappa:3	而家我有一園青瓜乾。原來都好好食。
+816	chatter.40ae842ec3	n30_kappa[17].1	arc:kappa:3	現在我有一園小黃瓜乾。原來也很好吃。
+817	chatter.db98a09c90	n30_kappa[18].0	hr	冼小姐要我上班時脫帽。我說這不是帽子，是器官。
+818	chatter.869bf5a072	n30_kappa[18].1	hr	冼小姐要我工作時脫帽。我說這不是帽子，是器官。
+819	chatter.f3650b8a59	n30_kappa[19].0	rival	Bryan 偷了我的小黃瓜。我追了他三條街，他掉進了河裡。我救了他，我很專業。
+820	chatter.5b924a61bf	n30_kappa[19].1	rival	Bryan 偷了我的小黃瓜。我追了他三條街，他掉進河裡。我救了他，我很專業。
+821	chatter.9595d0634a	n30_kappa[1]		我下班要吃三條小黃瓜。不是貪吃，是充電。
+822	chatter.4a05cdc8da	n30_kappa[2]		我頭上的盤子不能乾，乾了就沒力。所以我最怕鞠躬，水會倒光……很矛盾。
+823	chatter.18c8064dd2	n30_kappa[3]		別人跟我鞠躬，我一定要回禮。所以我跟人保持距離。
+824	chatter.db2b3cfd32	n30_kappa[4]		我游泳很快，但不喜歡游泳池。氯太重了。
+825	chatter.15bdec914a	n30_kappa[5]		我最喜歡的壽司：小黃瓜卷。第二喜歡：小黃瓜卷。
+826	chatter.a1c6e29581	n30_kappa[6]		我的殼不是背包，不要問我借地方放東西。
+827	chatter.f966722261	n30_kappa[7]		我跟水鬼是同行。他找替身，我找小黃瓜。
+828	chatter.847affa6ea	n30_kappa[8]		下雨天我最開心，盤子自動加水。
+829	chatter.64be0ae268	n30_kappa[9].0	夜	夜晚我去河邊浸吓，充充電。
+830	chatter.360bf3811d	n30_kappa[9].1	夜	晚上我去河邊泡一泡，充充電。
+831	chatter.5c2c8fb9b9	n30_kasaobake[10].0	p:rice	糯米田需要水，我幫它們把雨擋住了。……不是這樣嗎？
+832	chatter.78fd5d8272	n30_kasaobake[10].1	p:rice	糯米田要水，我幫它們遮住了。……不是這樣嗎？
+833	chatter.590b6d5b38	n30_kasaobake[11].0	win	贏了！我轉個圈慶祝！水濺得你一身都是。
+834	chatter.a67deaffa1	n30_kasaobake[11].1	win	贏了！我轉一圈慶祝！水濺你一身。
+835	chatter.1cb6b4fb51	n30_kasaobake[12].0	lose	輸了……我把自己收起來，站在牆角。	REFS=2
+836	chatter.5b8f5cb1d7	n30_kasaobake[13].0	new	{N}進村？他有沒有傘？沒有？好！我有工作了！
+837	chatter.67053239d9	n30_kasaobake[13].1	new	{N}進村了？他有沒有傘？沒有？好！我有工作了！

@@ -1,0 +1,150 @@
+0	Ms. Sinn says staff meals need an application. I applied five hundred years ago. Still not approved.
+1	^
+2	It takes me two hours to eat one grain of rice. I'm not slow. The rice is big.
+3	What I hate most is people saying "just grab whatever." Where is "whatever"? Do they have food?
+4	They say food is the people's whole world. My world's been closed for five hundred years.
+5	I can smell what every house is cooking tonight. House Three: fried fish. Burnt.
+6	My stomach growls extra loud at night. One rumble and the whole village wakes up.
+7	^
+8	Peace Under Heaven. Because everyone's dead.
+9	Drilling the ghost troops, I give one order: "Move." They've been moving for thirty years.
+10	^
+11	Lost. ...Next time.
+12	^
+13	{N}? ...Registered yet?
+14	^
+15	Boss Pong talked at me for an hour. I replied with one word: "Mm." He said I show real leadership.
+16	^
+17	Bryan called me "Impy." I looked at him. Once. Now he calls me "sir."
+18	^
+19	I said three sentences today.
+20	Old White says I've been chatty lately. Asked if something's on my mind.
+21	...No. Back to one sentence today.
+22	^
+23	Ms. Sinn sent me to a "Communication Skills Workshop." I went. Said nothing. Got the certificate.
+24	^
+25	I've never been late for a soul pickup. More punctual than the LRT.
+26	My chains are a clothesline now. Government issue. Waste not.
+27	^
+28	...Mm.
+29	Saying little doesn't mean I have nothing to say. It means once I say it, you'll be scared.
+30	Old White says ten lines, I say one. Mine is usually "Move."
+31	I don't smile. Not because I'm unhappy. My face just doesn't have that feature.
+32	First rule of escort duty: never walk faster than the prisoner. He'll think you're in a hurry.
+33	People ask how long I've been in this line of work. I say: longer than all your lives put together.
+34	...Night. Work.
+35	^
+36	Daybreak. This official must return to the coffin. Not to sleep. To avoid the sun.
+37	^
+38	Pick thick coffin boards. This official has slept on them. This official knows.
+39	^
+40	...Why is this official in the sticky rice paddy? Who made this schedule?
+41	Victory! This official shall write a report to the throne. ...Addressed to whom, though?
+42	^
+43	Win some, lose some—such is war. This official lost once too, two hundred years ago. To a Taoist priest.
+44	^
+45	{N} has joined the village? Have them come pay respects to this official. No need to kneel. This official can't kneel either.
+46	^
+47	Boss Pong wants "flat management." This official's face is already flat enough.
+48	^
+49	This official has decided to take up yoga.
+50	The yoga teacher told this official to bend at the waist. This official bent—and the whole body toppled over.
+51	So the teacher switched this official to planks. Three days in, still not up. Champion.
+52	^
+53	According to Ms. Sinn, this official's rank is "not recognized." The Qing Dynasty is gone. This official is well aware.
+54	Two hundred years without a good night's sleep. The coffin's too hard, and the pillow is a brick.
+55	This official is seventh rank. Seventh rank is... roughly your senior executive.
+56	This official has hopped for two hundred years. These knees are long out of warranty.
+57	Young man, walk with both feet together. That is how one carries official dignity.
+58	This official does not eat sticky rice. Not out of dislike. There is a doctor's note.
+59	This official hates stairs above all. Whoever invented stairs was never a jiangshi.
+60	Such fine moonlight. This official would like to go out for a stroll. A hopping stroll.
+61	^
+62	My soup comes in three flavors: original, forgotten, and forgot-what-I-just-said.
+63	The first batch of buns every morning, this old woman steams by hand. From the second batch on, Paige takes over.
+64	^
+65	Bun filling should be seventy percent fat, thirty percent lean. Same with people. Too skinny, and they don't taste good.
+66	We won? This old woman will make a bowl of sweet soup to celebrate. Eat it and you'll forget we ever lost.
+67	^
+68	We lost? Have a bowl of soup. Afterward you won't even remember there was a fight.
+69	{N} is here? Let this old woman memorize the name first... (a long pause) What was the name again?
+70	Ms. Sinn asked this old woman for a health report. I handed it in. But I can't remember if I handed it in.
+71	^
+72	This old woman has opened a Mukabuku account.
+73	^
+74	This old woman forgot the password. So I opened a second one.
+75	^
+76	This old woman now has seventeen Mukabuku accounts. They've all friended each other.
+77	^
+78	Boss Pong says to "remember the company vision." This old woman truly cannot.
+79	A thousand years without a day off. I've forgotten how old I am. Occupational hazard.
+80	Bryan drank a bowl of my soup and forgot he owed people money. He's very happy.
+81	^
+82	Eat buns while they're hot. Like life—once it goes cold, it's gone.
+83	Young man, less teh tarik, more soup.
+84	A thousand years of soup, and no one has ever said it tasted bad. Because after one sip, they forget.
+85	Go easy on the salt. This old woman has said it for a thousand years. Nobody remembers.
+86	You young people always say "don't forget!" This old woman has spent a whole life helping people forget.
+87	After retiring, this old woman started remembering things. The first thing I remembered: my pension still hasn't come through.
+88	Don't let soup boil too long. Same goes for people.
+89	It's late. Have a bowl of hot soup before bed. Don't worry, this one is just ordinary soup.
+90	^
+91	By day I'm a perfectly normal person, okay?
+92	Sun's up. Time to turn back into a person and open my stall. Has anyone seen my shoes?
+93	^
+94	We won! I'll flap my wings to celebrate! Mind your hair.
+95	We lost... I'll switch back to human form and calm down. Human form is calmer.
+96	^
+97	{N} moved in? Are they the day model or the night model?
+98	^
+99	Boss Pong wants "consistency." Can't do it. I'm one thing by day and another by night.
+100	^
+101	I want to enter a beauty pageant.
+102	The judges asked if I'd compete in the day round or the night round. I said I can do both.
+103	^
+104	By day I won "Most Approachable." By night I won "Best Stunt Work." Two trophies.
+105	By day I won "Most Approachable." By night I won "Best Special Effects." Two trophies.
+106	Ms. Sinn needed an ID photo. I gave her two: one by day, one by night. She picked the day one.
+107	^
+108	Bryan ran into me one night and dropped his ball in fright. Next day he said he was the one who scared me.
+109	^
+110	By day I sell vegetables. By night I... also sell vegetables, but the vegetables are scared.
+111	Transforming takes me ten minutes. The worst part is changing back—I have to find my shoes.
+112	I change shape after dark, so I never take evening Zoom-bie calls.
+113	My wings are huge. Makes hanging laundry a real pain.
+114	People call me two-faced. I say: I work the day shift and the night shift.
+115	My nose is sharp. One sniff and I know what's for dinner in every house. The Hungry Ghost King started a group chat with me.
+116	Garlic scares me most. So I steer clear of the barbecue stalls at the night market.
+117	By day I'm very polite. By night... I'm still very polite. Just bigger.
+118	It's dark now. Don't look, I'm changing—changing bodies.
+119	^
+120	I just want a little of Uncle Tong's sweet soup, that's all~
+121	The Bun Shop? Sure. I'll turn into a sweet old granny. Customers trust grannies more.
+122	^
+123	We won! Time to transform and take a gorgeous victory photo!
+124	^
+125	We lost... It's fine. I'll swap faces, and nobody will know it was me who lost.
+126	^
+127	Ooh, {N} is new here? Who's prettier, them or me? ...Don't answer. I know.
+128	^
+129	Ms. Sinn wants an ID photo that looks like me. I transformed ten times. She said none of them did.
+130	I started a beauty channel.
+131	^
+132	Episode one: "How to Cover Your Bones." Three likes. All of them mine.
+133	^
+134	Episode two: "Bare to the Bone." It went viral. Turns out people want the real thing.
+135	^
+136	Boss Pong told me to "be myself." I asked him: which one? I've got a dozen.
+137	Bryan told me I looked pretty. I knew right away he wanted something.
+138	^
+139	I spend three hours a day in front of the mirror. Two checking my bones, one on my makeup.
+140	I don't need to diet. I'm already down to the bone.
+141	I'm a master of disguise: young girl, old granny, old uncle. The hardest one? "Ordinary person."
+142	My bones glow, so I never need the lights on at night.
+143	The hardest part of makeup is contouring. My cheekbones stick out too much.
+144	People call me a monster. Excuse me, the title is "Demon." It's on my license.
+145	I love taking photos, but the camera only picks up my bones. No filter can fix that.
+146	What scares me most is the X-ray machine. It tells the truth.
+147	At night my bones are extra white. That's when I'm most photogenic.
+148	I wake everyone up every morning. Who needs an alarm clock?
+149	We won! AAAAAH! (The happy kind.)

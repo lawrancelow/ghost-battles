@@ -1,0 +1,151 @@
+150	We lost... AAAAAH! (The unhappy kind.)
+151	{N} is here! I gave them a big, loud welcome! ...They ran off covering their ears.
+152	Boss Pong says everyone should "make their voice heard" in meetings. I did. He hasn't invited me to a meeting since.
+153	^
+154	I want to be a librarian.
+155	^
+156	Day one, I told everyone, "Please keep quiet." Three bookshelves fell over.
+157	Now I'm the library's fire alarm. Perfect fit.
+158	^
+159	Ms. Sinn measured my noise: over the limit. Now I have to wear a mask at work. I wore one. It blew away.
+160	Bryan whispered some gossip in my ear. I answered, "Oh, really?" He was deaf for three days.
+161	^
+162	Whenever I open my mouth, the whole village covers its ears.
+163	I'm a banshee—I wail when someone's about to die. Nobody's dying lately, so now I do the weather.
+164	My comb is silver. Don't ask to borrow it. Last time I lent it to Jenglot, every tooth snapped.
+165	I cry very loudly. But I'm rarely actually sad. I'm just loud.
+166	Someone asked me to be lead singer at their karaoke night. The next day they put in soundproofing.
+167	I brush my hair a hundred strokes. I count them out loud.
+168	When I whisper, the next village over can hear it.
+169	The place I fear most: the library.
+170	So quiet tonight... AAAAAH! Sorry, I sneezed.
+171	^
+172	I chopped down three trees. Go on, count them. ...You can't, because you can't see me.
+173	We won! I'm clapping right next to you. Can't hear it? I'm clapping really hard.
+174	^
+175	We lost... Nobody saw me cry. Just as well.
+176	^
+177	{N} moved in? I already said hello. They have no idea.
+178	^
+179	Boss Pong took attendance and skipped me. I've been absent three months straight. Not docked a cent.
+180	^
+181	I've decided to let people see me.
+182	^
+183	I stood at the village entrance. Everyone walked past. Nobody stopped.
+184	^
+185	Turns out everyone could see me all along. They were just ignoring me. Like being back at work in the living world.
+186	^
+187	Ms. Sinn says I've missed too many days. I said I've been here the whole time. She said, "Proof?" I said: is your chair warm?
+188	^
+189	Bryan was gossiping and got around to me. He didn't know I was standing right behind him. I took notes.
+190	^
+191	I chopped down a whole tree, but nobody saw me do it. So nobody praised me.
+192	I live in the forest, in a house you can't see. So I've never once gotten a property tax bill.
+193	Every bad thing you say about me, I hear. I'm right beside you.
+194	The worst part of my life: nobody ever knows I showed up to the meeting.
+195	My photos always come out blank. Cameras are honest.
+196	People call me a fairy. Not the flying kind. The invisible kind.
+197	I'm always first in line, because nobody can see me.
+198	When I give people presents, they think they bought them themselves and forgot.
+199	At night I sing in the woods. If you hear it, that's me.
+200	^
+201	Foreman? I'm not used to that. I've always been the assistant to the foreman's foreman.
+202	^
+203	We won! Boss, you're amazing! ...Sorry, force of habit.
+204	^
+205	We lost... It's not your fault, boss. I led us the wrong way.
+206	^
+207	{N} has joined us? Boss, want me to give them the tour?
+208	^
+209	Whenever Boss Pong shows up, I automatically fall in step behind him. I need to kick that habit.
+210	^
+211	I've decided to stop following people.
+212	First day of not following anyone: I stood at the village entrance all day. No idea where to go.
+213	^
+214	Day two, I followed my own shadow. Progress.
+215	Ms. Sinn asked about my career goals. I said: find a good boss to follow. She said that doesn't count as a goal.
+216	^
+217	Bryan asked me to be his sidekick. I almost said yes. Close call.
+218	^
+219	Three hundred years as the tiger's assistant, and it never once gave me a raise.
+220	The tiger stopped coming to work, so I covered for it. Now I do the tiger's job too.
+221	"Leads prey to the tiger" wasn't my idea. It's in the job description.
+222	I'm used to clearing the way for others. Today I cleared one for the Hungry Ghost King, straight to the Bun Shop.
+223	My boss never says thank you. Then again, tigers can't talk. I forgive it.
+224	I'm an expert shoe-shiner. I used to polish the tiger's claws. Now I polish Boss Pong's shoes.
+225	People say I have no sense of self. I do. It's inside the tiger.
+226	I held a sharing session on how to be a good Tiger's Thrall. Nobody came, except Bryan.
+227	At night I watch the gate for everyone. I'm used to keeping lookout.
+228	Beep beep! Coming through, coming through!
+229	Warehouse deliveries? Leave it to me! ...I'll deliver them slowly.
+230	^
+231	We won! Beep beep! One honk to celebrate.
+232	^
+233	We lost... I need to pull over and rest.
+234	{N} is new in town? Got a license? No? Okay, walk slowly.
+235	^
+236	Boss Pong wants us to "accelerate." I said right away: No! Take it slow!
+237	I'm taking my paper driving test.
+238	^
+239	Perfect score on the written test. On the road test, the examiner told me to go faster. I refused.
+240	^
+241	I got my license. Slowest driver in the Underworld. I'm very proud.
+242	Ms. Sinn's rule: helmets on at work. I always wear one. She said, "Good. One point in your favor."
+243	^
+244	Bryan ran a red light. I yelled after him: "You'll regret it! I speak from experience!"
+245	^
+246	Look both ways three times before crossing. I only learned that after I died.
+247	My helmet's cracked, but I still wear it. Habit.
+248	I lived fast. Died fast too.
+249	When I was alive I delivered food, thirty minutes or less. I made it to the Underworld in fifteen.
+250	My rearview mirror's still attached, so I'm always looking back.
+251	I use my turn signal even when I'm walking now.
+252	People used to call me "Speedy." I said: I only went flying because I crashed.
+253	Favorite road: a straight one. Most feared: a big roundabout.
+254	The roads are quiet at night, so I go out for a cruise—on foot. Safety first.
+255	^
+256	There's still dessert!
+257	The Bun Shop? I promise I won't sneak any. ...I promise I won't sneak too many.
+258	We won! Victory feast! I'm on plate-clearing duty!
+259	^
+260	We lost? Eat something first. Be sad after.
+261	^
+262	{N} just moved in? When's the welcome banquet?
+263	^
+264	Boss Pong says we need to "digest" the new information. All I heard was "digest."
+265	I've decided to go on a diet.
+266	Diet, day one: I ate ten buns. Twenty fewer than usual.
+267	^
+268	Diet, day two: I ate thirty, to make up for yesterday. Diet complete.
+269	^
+270	Staff meals are two buns per person, says Ms. Sinn. I filed a request: "special constitution."
+271	^
+272	Bryan says he's a big eater. So we had a contest. He gave up at bun number five. I was just working up an appetite at fifty.
+273	^
+274	I ate half the Bun Shop by myself. The other half is for tomorrow.
+275	I ate myself to death at a buffet. The last plate was dessert. No regrets.
+276	Other people say "all you can eat." I say "all they've got."
+277	My belt has run out of holes.
+278	My three favorite words: all you can eat. Least favorite: time limit.
+279	I don't need a menu. I order "everything."
+280	The Hungry Ghost King and I are opposite extremes. He can't get food down. I can't stop.
+281	Eating is an art. I'm the artist. My works are empty plates.
+282	Late-night supper! Who's in? My treat... you're paying.
+283	^
+284	Sun's up, so I can turn off my light and rest. Truth is, I'm scared of light. Ironic, huh?
+285	^
+286	We won! I'll flash three times to celebrate!
+287	We lost... I've gone a bit dim.
+288	{N} is coming in? I'll light their way so they don't walk into the door.
+289	^
+290	Boss Pong asked me to "light the way forward." I did. He said it was too dim. I did my best.
+291	I want a new paper shade.
+292	The paper shop says a new shade has to be special-ordered. Three months.
+293	^
+294	Paige patched my shade with her own clothes. Now she has nothing to wear, but I'm nice and bright.
+295	^
+296	Ms. Sinn classified me as an "open flame" that has to stay in a designated spot. Now I'm outside the bathroom. Lots of people thank me.
+297	^
+298	Bryan was gossiping in the dark, so I shone right on him. He shut up immediately.
+299	^
+300	The night market has no power. It all runs on me. Zero electric bill.
