@@ -1,0 +1,67 @@
+##
+    b4p1 chatter.e0aa083bc6 我生前最怕星期一。現在沒有星期一了，只有頭七。 | Alive, I dreaded Mondays. Now there are no Mondays. Just the Seventh Day.
+    b4p3 chatter.7ae6f22280 我生前最怕星期一。現在沒有星期一，只有頭七。 | When I was alive, I dreaded Mondays. Now there are no Mondays. Just the Seventh Day.
+##
+    b4p1 chatter.167c51a032 風油不是香水。是我的薪水。 | Medicated oil isn't my perfume. It's my salary.
+    b4p6 chatter.0f80e109f7 風油不是香水，是我的薪水。 | Medicated oil isn't my perfume. It's my paycheck.
+##
+    b4p1 chatter.f846efe197 唧唧！唧唧唧！ | Chirp chirp! Chirp chirp chirp!
+    b2 quest.550b08bfe9 唧唧唧唧唧！ | Chirp chirp chirp chirp chirp!
+##
+    b4p2 chatter.d0e0918f55 你走開一點！ | Keep your distance!
+    b4p3 chatter.f5079db14b 你走開一點。 | Move away a bit.
+##
+    b4p2 chatter.d45a546e59 不要抬頭！ | Don't look up!
+    b3p4 story.78ae0bdcd4 不要抬頭 | Don't Look Up
+##
+    b4p2 chatter.e806069391 租傘送光？ | Rent an umbrella, get the light free?
+    b4p3 chatter.1d27e3b674 租傘送光。 | Rent an umbrella, get a light free.
+##
+    b4p2 chatter.a11e2244c3 ……租光送傘？ | ...Rent the light, get the umbrella free?
+    b4p3 chatter.220f684c52 租光送傘。 | Rent a light, get an umbrella free.
+##
+    b4p2 chatter.a1f2d72424 ……二十二度。 | ...Twenty-two degrees.
+    b4p3 chatter.bb5ea6f8b3 二十二度。 | Twenty-two degrees.
+##
+    b4p2 chatter.2caec24c41 香蕉園沒有榴槤樹的。 | There aren't any durian trees in the Banana Plantation.
+    b4p2 chatter.f2f503bcb5 香蕉園沒有榴槤樹啊。 | There aren't any durian trees in the Banana Plantation.
+    b4p3 chatter.916cfc64c8 香蕉園沒有榴槤樹。 | There are no durian trees in the banana plantation.
+##
+    b4p2 chatter.791eec2b6b 你漂亮嗎？ | Are you pretty?
+    b4p2 chatter.ec3e6d6f3b 你，漂亮嗎？ | You. Are you pretty?
+    b4p3 chatter.b52cb3c132 「你漂亮嗎？」 | "Am I pretty?"
+##
+    b4p2 chatter.8639118518 ……你說什麼？ | ...What did you say?
+    b4p6 chatter.2f760b48eb 你說什麼？ | Say what?
+##
+    b4p2 chatter.fab609ee84 你怎麼知道？ | How do you know?
+    b3p1 story.e9be964984 ……你怎麼知道？ | ...How do you know?
+##
+    b4p2 chatter.024e4d326e 越遠越大聲 | Louder the farther away she is
+    b3p1 story.c9072eee4d ……越遠越大聲。 | ...Louder as I get farther.
+##
+    b4p4 chatter.221ea594d4 白天我是普通人啦。 | By day I'm a perfectly normal person, okay?
+    b2 quest.9db7c89a26 白天我是普通人的。 | I'm a normal person during the day, you know.
+##
+    b4p4 chatter.844007ab26 嗝～再喝一杯再說啦！ | Hic~ One more drink, then we'll talk!
+    b3pb story.ccda26075f 嗝～再喝一杯再說！ | Hic~ One more drink, then we talk!
+##
+    b4p6 chatter.7f0701cd99 唧唧唧唧！ | Chirp-chirp-chirp-chirp!
+    b3pb story.48e644de07 唧！唧唧唧！ | Chirp! Chirp chirp chirp!
+##
+    b4p6 chatter.1200456f9f 我……我還沒吃夠本…… | I... I haven't gotten my money's worth yet...
+    b3p3 story.6621874e49 我……我還沒吃夠本。 | I... I haven't gotten my money's worth yet.
+##
+    b3p1 story.4f6135bf0c 一見生財。 | "Fortune at First Sight."
+    b3p4 story.cacffc7fd9 一見生財嘛。 | "Fortune at First Sight," sir.
+##
+    b3p2 story.9a58a6ded5 ……我就知道。 | ...I knew it.
+    b2 quest.eb7335543e ……我就知道！ | ...I knew it!
+##
+    b3p3 story.10c49d8f6f 兩點四十七分 | 2:47
+    b3p4 story.375a336797 兩點四十七分。 | Two forty-seven.
+##
+    b3p4 fem.287d0fd970 ……你是哪位？ | ...And you are?
+    b3pb story.0f3f4b689b 你是哪位？ | And you are?
+    b2 quest.dac8d0dbc0 ……你是哪位？ | ...And you are?
+21

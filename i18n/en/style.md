@@ -1,4 +1,4 @@
-# 《過勞鬼大作戰》英文文風指引 (EN Style Guide) v2 — 2026-11-30
+# 《過勞鬼大作戰》英文文風指引 (EN Style Guide) v3 — 2026-12-02（第四批統一補 §9 自稱／稱呼表）
 
 > 給英文翻譯和英文審稿共用。以繁中/簡中欄為準，粵語欄參考語氣同節奏。
 > 原則：要寫得像英語母語編劇寫的喜劇，不是翻譯腔。
@@ -62,3 +62,29 @@
 4. 術語跟 glossary 一致嗎？
 5. 有沒有中文語序殘留（"This kind of…", "Is it that…"）？
 6. UI 長度夠位嗎？
+
+## 9. 自稱／稱呼表（第三、四批累積，統籌 12-02）
+> 同一角色全庫用同一套自稱同稱呼；新批次照跟。女主版（fem）稱呼見最右欄。
+
+| 角色 | 自稱 | 叫阿福（男主） | 叫阿福（女主） | 備註 |
+|---|---|---|---|---|
+| 系統 SYSTEM | the System | dear（每句最多一個，句尾 ~） | dear | 「親」 |
+| 小紙 Paige | I（簡單字） | Young Master | Miss | 叫媽媽 Madam；底本寫死「少爺」嘅句，女主版程序組要換 Miss（D30） |
+| 老殭 Old Jiangshi | **this official**（第三人稱，全條唔用 I／me／him 指自己） | 直稱／young one | 同左 | |
+| 孟婆 Meng Po | **this old woman**（可夾 I／me） | **Young one**／Youngster | Young lady（fem 句）／Young one | 「年輕人」唔分性別一律 Young one |
+| 清朝老學究（殭屍） | **this old scholar**（第三人稱） | — | — | 後生＝you youngsters |
+| 殭屍兵 | this humble student（拜見村長時） | Village Chief | 同左 | |
+| 其他長輩（窯工鬼、雜貨店伯、婆婆鬼、漁夫鬼、守墓伯、天花姐等） | I | **Young one** | Young lady（有 fem 句時）／Young one | 勿用 Young man |
+| 黑無常 | I（極短句、無感嘆號） | — | — | 叫白無常 **Old White**；被 Bryan 叫 "Impy" |
+| 白無常 | I（話多） | — | — | 叫黑無常 **Old Black**；講者標註寫全名 (White Impermanence)／(Black Impermanence) |
+| Bryan | I | **Bro**（複數 Bros；Bro 係 Bryan 專屬） | **Scholar**（「同學」） | 叫黑無常 "Impy" |
+| 餓鬼王 | I | **Brother** | — | D27 |
+| 其他叫「兄弟」嘅鬼 | I | Brother／buddy（拍膊頭鬼 Hey, buddy.） | — | 原文英文 bro 嘅（衝浪水鬼、投資殭屍）改 Dude；DJ 遊魂 Yo |
+| 倀鬼 Tiger's Thrall | I | Boss | Boss | 擦鞋＝bootlicker |
+| Hantu Raya | I | Master | — | |
+| 輝哥 Brother Fai | I | pal／handsome（女主 gorgeous） | | 見 §2 |
+| 冼小姐 Ms. Sinn | I | Dear colleague~（群發 Dear colleagues~） | 同左 | |
+| 龐總 Boss Pong | I／we（集團） | 官腔，直呼 Ah Fook | 同左 | 口號 We are one big family |
+| 黃總 Boss Wong | I | — | — | 福報＝privilege |
+| 白骨精 | I | — | — | 自稱 Demon（"the title is 'Demon.' It's on my license."） |
+| 新鬼 {N} | — | — | — | 第三人稱一律 they／them |
