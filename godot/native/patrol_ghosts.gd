@@ -7,6 +7,20 @@ const H_ZH := "他其實很懶，整天看地上；越多人看他就越高，�
 
 static var D := {}
 
+# [p85] 五隻巡邏鬼網格骨架（原圖變形：頭、身、鬼尾、手；漂浮走法）。n30_rigs.run 之後叫（MeshAnim 要先載入）
+static func rigs() -> void:
+	if not (D.get("RIG") is Dictionary): return
+	var MAg = J.G.get("MeshAnim")
+	if MAg == null: return
+	var RIG = J.gp(MAg, "RIG")
+	if not (RIG is Dictionary): return
+	var NR = load("res://native/n30_rigs.gd")
+	for k in D.RIG:
+		var d = D.RIG[k]; var R = J.mc(MAg, "mk", [d.rig])
+		var dd = d
+		R["tweak"] = func(_t, a): NR.tweak(dd, a[0], a[1] if a.size() > 1 and a[1] is Dictionary else {}); return null
+		RIG[k] = R
+
 static func hook() -> void:
 	var SPR = J.G.get("SPR"); var SRC = J.G.get("PT_IMG_SRC"); var ART = J.G.get("ART")
 	if SPR == null or SRC == null or ART == null or not J.t(J.gp(ART, "CHAR_H")): return
@@ -34,5 +48,6 @@ func run(_env) -> void:
 	var LANG = J.G.get("LANG")
 	if LANG != null: J.mc(LANG, "add", [ZH])
 	hook()
+	rigs()   # [p85] MeshAnim 已載入就即刻登記（未載入由 n30_rigs.run 再叫）
 	J.G["PG_GHOSTS"] = {"keys": D.keys.duplicate(), "hook": func(_t, _a): hook(); return null}
 	preload("res://game/newghost/ng_data.gd").install()   # [newghost] 新名鬼 26＋牛頭馬面＋大魔王＋新雜兵＋合體技（data/nat/newghost.json）

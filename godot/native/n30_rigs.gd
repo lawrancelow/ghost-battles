@@ -117,6 +117,7 @@ func run(_env) -> void:
 		if J.t(d.get("nr")): NR[id] = 1.0
 		CH[id] = d.h
 		if J.t(d.get("solid")): SO[id] = 1.0
+	load("res://native/patrol_ghosts.gd").rigs()   # [p85] 巡邏鬼骨架
 	J.G["N30"] = {
 		"DEF": DEF, "IDS": ids(),
 		"body": func(_t, a): return body(J.str(J.arg(a, 0))),
