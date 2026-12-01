@@ -4,6 +4,7 @@
 
 ## 背景、老闆已定規矩
 先讀 /home/claude/ghost-battles/i18n/REVIEW_BRIEF_b1.md 嘅「遊戲背景」「老闆已定」兩節（全部照守）。
+**再讀 /home/claude/ghost-battles/i18n/DECISIONS_20261201.md（老闆 12-01 最新定案，優先於 glossary／style 舊寫法）。**
 
 ## 你要讀
 1. `<語言>/glossary.md`、`<語言>/style.md`：術語、文風（必須跟）。

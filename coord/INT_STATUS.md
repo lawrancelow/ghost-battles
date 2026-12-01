@@ -315,3 +315,11 @@
 - 五隻巡邏鬼（推磨鬼、被賣鬼、聻、前女友鬼、二房東）戰鬥網格骨架：data/nat/patrol_ghosts.json "RIG"（漂浮走法、鬼尾、手），native/patrol_ghosts.gd rigs()（n30_rigs.run 之後登記）。加入片段照用 p84 立繪整身演出（core MeshAnim 要 Spr 清單，巡邏鬼圖唔喺清單，唔郁）。
 - 測試 p85pg_test.gd（12 項＋3 倍解像度截圖：setup/ed56big.sh）。驗收：男女一條龍 0 錯（男主 GB_BQ 真建造時間）、打包自檢 34 項、full SE 0、回歸 4 項全過。
 - 第 3 章 Tehlah 紙紮電動轎圖示（art/r20/mvi_c3_tehlah.png）仍喺審查表 r20_tehlah 等老闆揀；揀咗先上架 st_c3_tehlah。
+
+## 2026-12-01 16:34 補丁 87 已上線（main f54bdc7；源 6f187b3＝hotfix60＝p78）
+- 真 BGM 37 首（老闆 BGM 驗收清單通過，Mac ~/Desktop/BGM_Studio/outputs/approved）：core/bgm.gd＋data/bgm.json，assets/bgm/*.ogg（loudnorm −18 LUFS、vorbis q1，共 28MB）。村莊按章歌單（播完交叉淡入、唔重複），戰鬥 15 首、關卡 boss 打王 2 首、回陽間嚇人 3 首（jsgen/scare.gd 改 setMode scare；jsgen/battle.gd boss 關 setMode boss）；劇情／辦公室照舊合成。設置→支援加 MiniMax-Music3 註明。測試 p87bgm_test.gd（13 項）。
+- 第 3 章 Tehlah 紙紮電動轎上架；長臂凍檸茶→長臂凍青檸茶；Mae Nak 凍茶圖示／攤位果片改青檸綠（只改色），商品改凍青檸茶。
+- 驗收：男女一條龍 0 錯（男主 GB_BQ）、自檢 34、full SE 0、回歸 bgm／market／bq／joss 全過。
+- ⚠ 補丁大小 101,139,840 bytes（上限 100MiB＝104,857,600），下個補丁可能超：要考慮出新底包。
+- 英日韓第二批翻譯＋獨立審稿已完成（i18n/*/batch2/quest.json、review_b2.md），審稿拍板項未整理入清單。
+- 清單待老闆：v87 驗收 3 項、d_skin3 皮膚 v3。
