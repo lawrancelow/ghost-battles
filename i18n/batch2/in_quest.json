@@ -1,0 +1,10036 @@
+[
+{
+"key": "quest.79a4c95078",
+"zh": "砍樹與收割速度大幅提升",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.2.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.8518cb53aa",
+"zh": "被系統誇獎時，有機會掉落寶箱",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.3.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.f5069def99",
+"zh": "可以任命鬼怪替你打工",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.4.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.dc0ad02d73",
+"zh": "移動速度提升；解鎖嚇人訓練班",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.5.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.5524fcf468",
+"zh": "解鎖化寶爐，定時燒出冥幣",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.6.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.458cd9b3a9",
+"zh": "鬼怪等級上限提升到 30",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.7.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.c629a9fb7f",
+"zh": "倉庫可升到更高等級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.9.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.e5df119fed",
+"zh": "在鬼宅擺鬼節宴，招來稀有雜鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.12.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.d0f69decfa",
+"zh": "鬼怪等級上限提升到 40",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.15.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.2e8c773b59",
+"zh": "特定鬼怪同時出陣，可發動合體技",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.LEVEL_UNLOCKS.17.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.39f0c1b811",
+"zh": "膽小鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_danxiao.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_danxiao[2]",
+"ctx": "key=n30_danxiao"
+}
+]
+},
+{
+"key": "quest.b00c0e8c50",
+"zh": "冒失鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_maoshi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_maoshi[2]",
+"ctx": "key=n30_maoshi"
+}
+]
+},
+{
+"key": "quest.bf62d4cf13",
+"zh": "煙鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_yangui.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_yangui[2]",
+"ctx": "key=n30_yangui"
+}
+]
+},
+{
+"key": "quest.72d1b1fd80",
+"zh": "酒鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_jiugui.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_jiugui[2]",
+"ctx": "key=n30_jiugui"
+}
+]
+},
+{
+"key": "quest.6c07b5b95a",
+"zh": "賭鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_dugui.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_dugui[2]",
+"ctx": "key=n30_dugui"
+}
+]
+},
+{
+"key": "quest.3833a7e51d",
+"zh": "討債鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_taozhai.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_taozhai[2]",
+"ctx": "key=n30_taozhai"
+}
+]
+},
+{
+"key": "quest.732427a9fa",
+"zh": "吊死鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_diaosi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_diaosi[2]",
+"ctx": "key=n30_diaosi"
+}
+]
+},
+{
+"key": "quest.89977234be",
+"zh": "無頭鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_wutou.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_wutou[2]",
+"ctx": "key=n30_wutou"
+}
+]
+},
+{
+"key": "quest.f160d5667e",
+"zh": "白骨精",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_baigujing.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_baigujing[2]",
+"ctx": "key=n30_baigujing"
+}
+]
+},
+{
+"key": "quest.4d79abe875",
+"zh": "山魈",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_shanxiao.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_shanxiao[2]",
+"ctx": "key=n30_shanxiao"
+}
+]
+},
+{
+"key": "quest.0c93c27add",
+"zh": "夜叉",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_yecha.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_yecha[2]",
+"ctx": "key=n30_yecha"
+}
+]
+},
+{
+"key": "quest.d4eff4de16",
+"zh": "旱魃",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_hanba.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_hanba[2]",
+"ctx": "key=n30_hanba"
+}
+]
+},
+{
+"key": "quest.28d7ad92c4",
+"zh": "唐傘妖",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_kasaobake.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_kasaobake[2]",
+"ctx": "key=n30_kasaobake"
+}
+]
+},
+{
+"key": "quest.5cea188130",
+"zh": "提燈妖",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_chochin.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_chochin[2]",
+"ctx": "key=n30_chochin"
+}
+]
+},
+{
+"key": "quest.b416581541",
+"zh": "河童",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_kappa.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_kappa[2]",
+"ctx": "key=n30_kappa"
+}
+]
+},
+{
+"key": "quest.f53e18fada",
+"zh": "無臉鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_nopperabo.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_nopperabo[2]",
+"ctx": "key=n30_nopperabo"
+}
+]
+},
+{
+"key": "quest.daa2aea44f",
+"zh": "轆轤首",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_rokurokubi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_rokurokubi[2]",
+"ctx": "key=n30_rokurokubi"
+}
+]
+},
+{
+"key": "quest.b9a0cdd4d7",
+"zh": "雪女",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_yukionna.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_yukionna[2]",
+"ctx": "key=n30_yukionna"
+}
+]
+},
+{
+"key": "quest.7d5c5a5a9e",
+"zh": "般若",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_hannya.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_hannya[2]",
+"ctx": "key=n30_hannya"
+}
+]
+},
+{
+"key": "quest.06172a7687",
+"zh": "餓者髑髏",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_gashadokuro.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_gashadokuro[2]",
+"ctx": "key=n30_gashadokuro"
+}
+]
+},
+{
+"key": "quest.6f88b3d4ac",
+"zh": "自拍跌死鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_zipai.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_zipai[2]",
+"ctx": "key=n30_zipai"
+}
+]
+},
+{
+"key": "quest.f28d133e05",
+"zh": "噎死鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_yesi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_yesi[2]",
+"ctx": "key=n30_yesi"
+}
+]
+},
+{
+"key": "quest.66aee9b7b3",
+"zh": "食物中毒鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_shidu.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_shidu[2]",
+"ctx": "key=n30_shidu"
+}
+]
+},
+{
+"key": "quest.031cc1f0c2",
+"zh": "打機猝死鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_daji.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_daji[2]",
+"ctx": "key=n30_daji"
+}
+]
+},
+{
+"key": "quest.78d36723c8",
+"zh": "椰子砸死鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_yezi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_yezi[2]",
+"ctx": "key=n30_yezi"
+}
+]
+},
+{
+"key": "quest.102c39182d",
+"zh": "榴槤砸死鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_liulian.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_liulian[2]",
+"ctx": "key=n30_liulian"
+}
+]
+},
+{
+"key": "quest.2bf22cf349",
+"zh": "中暑鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_zhongshu.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_zhongshu[2]",
+"ctx": "key=n30_zhongshu"
+}
+]
+},
+{
+"key": "quest.5f53e62929",
+"zh": "撐死鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_chengsi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_chengsi[2]",
+"ctx": "key=n30_chengsi"
+}
+]
+},
+{
+"key": "quest.043a1834dd",
+"zh": "蛇咬鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_shedu.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_shedu[2]",
+"ctx": "key=n30_shedu"
+}
+]
+},
+{
+"key": "quest.a18120a4c3",
+"zh": "電死鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_diansi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_diansi[2]",
+"ctx": "key=n30_diansi"
+}
+]
+},
+{
+"key": "quest.9c7212ed1b",
+"zh": "凍死鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_dongsi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_dongsi[2]",
+"ctx": "key=n30_dongsi"
+}
+]
+},
+{
+"key": "quest.6815269404",
+"zh": "雷劈鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_leipi.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_leipi[2]",
+"ctx": "key=n30_leipi"
+}
+]
+},
+{
+"key": "quest.72994455e5",
+"zh": "大象踩扁鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.n30_xiangcai.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.n30_xiangcai[2]",
+"ctx": "key=n30_xiangcai"
+}
+]
+},
+{
+"key": "quest.edf7c7910b",
+"zh": "推磨鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.pg_tuimo.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.pg_tuimo[2]",
+"ctx": "key=pg_tuimo"
+}
+]
+},
+{
+"key": "quest.2c4c40a510",
+"zh": "被賣鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.pg_songding.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.pg_songding[2]",
+"ctx": "key=pg_songding"
+}
+]
+},
+{
+"key": "quest.1c2a9ee49e",
+"zh": "聻",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.pg_ji.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.pg_ji[2]",
+"ctx": "key=pg_ji"
+}
+]
+},
+{
+"key": "quest.ce0ab19720",
+"zh": "前女友鬼",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.pg_ex.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.pg_ex[2]",
+"ctx": "key=pg_ex"
+}
+]
+},
+{
+"key": "quest.aef9e18d3a",
+"zh": "二房東",
+"yue": "",
+"flags": [
+"dict_key"
+],
+"refs": [
+{
+"at": "data/core.json:.GHOSTS.pg_landlady.name",
+"ctx": "key=name"
+},
+{
+"at": "data/core.json:.ENEMY_T.pg_landlady[2]",
+"ctx": "key=pg_landlady"
+}
+]
+},
+{
+"key": "quest.8f828f0dc5",
+"zh": "砍倒 3 棵槐樹",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[0].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.49f088aab4",
+"zh": "收割 3 次糯米",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[1].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.fac8257c15",
+"zh": "建造棺材鋪",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[2].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[2].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.9c278af8b6",
+"zh": "在棺材鋪親手做 3 次棺材板",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[3].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[3].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.4cdfbe2d27",
+"zh": "建造包子鋪",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[4].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[4].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.5f3d10fb87",
+"zh": "在包子鋪親手包 3 次壽包",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[5].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[5].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.2d16fbaa3d",
+"zh": "升到 3 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[6].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[6].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.386dc6f2f5",
+"zh": "夜班巡陰：第一章 1-1",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[7].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[7].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.a5d44661d6",
+"zh": "升到 4 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[8].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[8].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.012f06d7f6",
+"zh": "任命一位鬼怪去打工",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[9].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[9].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.92868ac56f",
+"zh": "夜班巡陰：第一章 1-2",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[10].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[10].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.0f032367db",
+"zh": "下班後去冥街夜市逛逛",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[11].text",
+"ctx": "key=text"
+},
+{
+"at": "native/guide.gd:88",
+"ctx": "{\"after\": \"1-2\", \"q\": {\"t\": \"visit\", \"place\": \"street\", \"text\": \"下班後去冥街夜市逛逛\", \"go\": \"gate\", \"r\": {\"exp\": 40.0, \"coins\": 60.0}, \"onStart\": [\"q_street\"]}},"
+}
+]
+},
+{
+"key": "quest.f1eec474d7",
+"zh": "把伐木場升到 2 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[12].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[11].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.9a36943d84",
+"zh": "把任一鬼怪升到 6 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[13].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[12].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.1b057fa387",
+"zh": "擊敗餓鬼王",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[14].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[13].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.b0cc777295",
+"zh": "去亂葬崗找無名墳",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[15].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.6162cab58e",
+"zh": "建造招魂台",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[16].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[14].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.2a216e1e61",
+"zh": "在招魂台招 1 隻雜鬼",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[17].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[15].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.7a195ab54f",
+"zh": "建造民宅（增加雜鬼名額）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[18].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[16].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.ac3c352d6c",
+"zh": "讓 3 位鬼怪同時打工",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[19].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[17].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.5b2057b61b",
+"zh": "升到 5 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[20].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[18].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.a6d8369ec3",
+"zh": "建造嚇人訓練班",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[21].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[19].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.95c7b9ec28",
+"zh": "派鬼怪去嚇人訓練班，練到一隻鬼嚇功 Lv2",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[22].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[20].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.94f6b89a87",
+"zh": "建造倉庫（提高存放上限）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[23].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[21].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.7a8368dca4",
+"zh": "把棺材鋪升到 3 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[24].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[22].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.7843abd172",
+"zh": "把包子鋪升到 3 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[25].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[23].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.ae8b6a25d5",
+"zh": "夜班巡陰：第二章 2-1",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[26].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[24].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.0f9e08a5f3",
+"zh": "建造化寶爐",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[27].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[25].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.af9fd215c4",
+"zh": "夜班巡陰：第二章 2-2",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[28].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[26].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.af3067b7d0",
+"zh": "把倉庫升到 3 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[29].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[27].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.1215a36319",
+"zh": "抓住 Toyol",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[30].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[28].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.01f6b702b9",
+"zh": "把鬼宅升到 4 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[31].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[29].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.32d0f6a08d",
+"zh": "夜班巡陰：第三章 3-1",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[32].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[30].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.6bde971ca6",
+"zh": "把民宅升到 3 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[33].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[31].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.d9fe3fee84",
+"zh": "夜班巡陰：第三章 3-2",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[34].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[32].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.c452368ded",
+"zh": "收服老殭",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[35].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[33].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.48fee2ff22",
+"zh": "把棺材鋪升到 5 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[36].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[34].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.43d835791a",
+"zh": "夜班巡陰：第四章 4-1",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[37].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[35].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.db4d22ec2e",
+"zh": "把任一鬼怪升到 15 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[38].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[36].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.2c9312f2a5",
+"zh": "夜班巡陰：第四章 4-2",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[39].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[37].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.1aa0af64bc",
+"zh": "為 Pontianak 釘上那根釘",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[40].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[38].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.4a6ba900eb",
+"zh": "把鬼宅升到 6 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[41].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[39].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.558dc09655",
+"zh": "夜班巡陰：第五章 5-1",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[42].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[40].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.eb6996427b",
+"zh": "解開 Pocong 的結",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[43].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[41].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.af2e510833",
+"zh": "在鬼宅擺一次鬼節宴",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[44].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[42].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.ce49eb3cb9",
+"zh": "送 Penanggal 回家",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[45].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[43].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.60b1a73cfa",
+"zh": "把鬼宅升到 8 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[46].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[44].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.a8baa148eb",
+"zh": "夜班巡陰：第六章 6-1",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[47].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[45].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.7125a3188c",
+"zh": "打贏黑白無常",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[48].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[46].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.efd4dab7e2",
+"zh": "把任一鬼怪升到 25 級",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[49].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[47].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.3b7603bb3c",
+"zh": "上頂樓，見黃總",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/core.json:.QUESTS[50].text",
+"ctx": "key=text"
+},
+{
+"at": "data/nat/data.json:.QUESTS[48].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.455cc523cc",
+"zh": "親手包 10 次壽包",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.8ca4c5d8f6",
+"zh": "親手做 10 次棺材板",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.5cb1aac403",
+"zh": "親手砍 8 棵槐樹",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[2].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.038487f986",
+"zh": "親手收割 8 次糯米",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[3].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.8bb1ea6d57",
+"zh": "開 2 個寶箱",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[4].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.d5ac63c823",
+"zh": "招 2 隻雜鬼（招魂台或巡陰收編都算）",
+"yue": "招 2 隻雜鬼（招魂台或者巡陰收編都計）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[5].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.46dcfb49c1",
+"zh": "幫鬼怪升級 3 次",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[6].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.bf80f6094e",
+"zh": "出發夜班巡陰 1 次",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[7].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.a87cbc84a3",
+"zh": "巡陰時擊倒 30 隻遊魂",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[8].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.151e2ae352",
+"zh": "巡陰時擊倒 60 隻遊魂",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[9].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.f6bee01806",
+"zh": "巡陰時收編 2 隻",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[10].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.8e6a12397f",
+"zh": "送 15 隻遊魂去投胎",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[11].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.287ec15af7",
+"zh": "巡陰時去茶水間休息一次",
+"yue": "巡陰時去茶水間歇一次",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[12].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.c802fc1f6b",
+"zh": "擊倒 1 隻釘子戶",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[13].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.bb72633510",
+"zh": "巡陰時挖到 1 次埋著的東西",
+"yue": "巡陰時挖到 1 次埋咗嘅嘢",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[14].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.24cf476109",
+"zh": "巡陰時發現 1 個新地標",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[15].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.6fa0515ca3",
+"zh": "用衝刺撞中敵人 10 次",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[16].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.351c5c0629",
+"zh": "巡陰時畫 2 次大餅",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[17].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.6a6ad8416e",
+"zh": "讓帶隊主管放 5 次技能",
+"yue": "叫帶隊主管放 5 次技能",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[18].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.4aca3ea3bc",
+"zh": "巡陰一次，阿福沒倒下就收工（至少擊倒 10 隻）",
+"yue": "巡陰一次，阿福冇倒低就收工（最少擊倒 10 隻）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily[19].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.179b84bb82",
+"zh": "親愛的同事～今天的工作已經派好了。做不完也沒關係，明天會繼續派。",
+"yue": "親愛嘅同事～今日嘅工作已經派好喇。做唔完都唔緊要，聽日會繼續派。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[0]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.aab38b26ca",
+"zh": "親愛的同事～根據手冊第 7 條，日常任務是自願性質。根據第 8 條，不做要寫檢討。",
+"yue": "親愛嘅同事～根據手冊第 7 條，日常任務係自願性質。根據第 8 條，唔做要寫檢討。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[1]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.320d308da9",
+"zh": "早安～我們陰間沒有早上，但禮貌要有。今天的任務在這裡。",
+"yue": "早晨～我哋陰間冇早晨，但係禮貌要有。今日嘅任務喺度。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[2]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.28440b23a4",
+"zh": "溫馨提示：全部完成有全勤獎。全勤獎的定義，請參閱手冊第 1288 頁。",
+"yue": "溫馨提示：完成晒全部，有全勤獎。全勤獎嘅定義，請參閱手冊第 1288 頁。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[3]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.e822f03d32",
+"zh": "今天的任務份量，是按照你昨天的表現調整過。你昨天很努力，所以今天多了。",
+"yue": "今日嘅任務份量，係按照你琴日嘅表現調整過。你琴日好努力，所以今日多咗。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[4]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.1755d063ef",
+"zh": "親愛的同事～請在今天之內完成。陰間的「今天」，由我說了算。",
+"yue": "親愛嘅同事～請喺今日之內完成。陰間嘅「今日」，係由我話事。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[5]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.e2112dd6de",
+"zh": "表格一式三份，任務一式四個。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[6]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.73f3c6c04f",
+"zh": "龐總叫我跟你說：他很欣賞你。他叫我寫下來，以後有需要可以拿出來用。",
+"yue": "龐總叫我同你講：佢好欣賞你。佢叫我寫低，以後有需要可以拎出嚟用。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[7]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.99500b8121",
+"zh": "我昨晚在 HR 部加班到天亮。沒關係，我本來就不用睡。",
+"yue": "我昨晚喺 HR 部加班到天光。冇所謂，我本身都唔使瞓。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[8]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.63816b4383",
+"zh": "根據最新政策，日常任務完成後，會有一個「滿意度調查」。調查是強制性的。",
+"yue": "根據最新政策，日常任務完成之後，會有一個「滿意度調查」。調查係強制性嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[9]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.7fd14cf6db",
+"zh": "你知道為什麼叫「日常」任務嗎？因為你天天都要做，做到變成日常。",
+"yue": "你知唔知點解叫「日常」任務？因為你日日都要做，做到變成日常。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[10]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.ca13f06b97",
+"zh": "Bryan 的部門已經做完今天的任務。我不是催你，我只是陳述事實。",
+"yue": "Bryan 嘅部門已經做完今日嘅任務。我唔係催你，我只係陳述事實。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[11]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.e512ceb572",
+"zh": "親愛的同事～你今天看起來很累。手冊沒說不准累，但手冊說不准表現出來。",
+"yue": "親愛嘅同事～你今日個樣好攰。手冊冇話唔准攰，但係手冊話唔准表現出嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[12]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.4f6af25741",
+"zh": "今天的任務我挑了很久。其實是系統隨機抽的，但我覺得說成我挑的，會比較有人情味。",
+"yue": "今日嘅任務我揀咗好耐。其實係系統隨機抽嘅，但係我覺得講成我揀，會比較有人情味。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[13]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.0376f52eb1",
+"zh": "溫馨提示：連續七天全勤，有紫箱。斷了一天，要從頭算起。就像人生一樣。",
+"yue": "溫馨提示：連續七日全勤，有紫箱。斷咗一日，要由頭計過。好似人生咁。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[14]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.061e798850",
+"zh": "你的打卡紀錄我看過了。很整齊，整齊得像是假的。",
+"yue": "你嘅打卡紀錄我睇過喇。好整齊，整齊到似係假嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[15]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.6ce065e3d0",
+"zh": "親愛的同事～部門士氣調查結果出來了：你的部門說你人很好。我已經記下，這是一個風險。",
+"yue": "親愛嘅同事～部門士氣調查結果出咗：你嘅部門話你好好人。我已經記低，呢個係一個風險。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[16]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.3cc645085c",
+"zh": "我今天帶了新的文件夾。綠色是表揚，紅色是警告。我只帶了紅色的。",
+"yue": "我今日帶咗新文件夾嚟。綠色嗰個係表揚，紅色嗰個係警告。我只帶咗紅色。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[17]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.0a029f5e72",
+"zh": "做完記得按「領取」。不按的話，獎勵會自動捐給集團福利基金。基金暫時還沒成立。",
+"yue": "做完記得撳「領取」。唔撳嘅話，獎勵會自動捐俾集團福利基金。基金暫時未成立。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[18]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.b4339b7a5b",
+"zh": "今天是陰間員工關懷日。關懷內容：今天的任務。",
+"yue": "今日係陰間員工關懷日。關懷內容：今日嘅任務。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[19]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.9ec7120294",
+"zh": "我不是來催你的。我是來提醒你，我會再來催你。",
+"yue": "我唔係嚟催你。我係嚟提醒你，我會再嚟催你。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[20]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.0084417a7e",
+"zh": "你部門有隻鬼說想請假。我說可以，填完這四十頁就行。",
+"yue": "你部門有隻鬼話想請假。我話可以，填完呢四十頁就得。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[21]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.0a9ca33b0b",
+"zh": "根據手冊，HR 不能和員工做朋友。所以我跟你說話的時候，請把我當成一份文件。",
+"yue": "根據手冊，HR 唔可以同員工做朋友。所以我同你講嘢嘅時候，請當我係一份文件。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[22]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.229dfbf05e",
+"zh": "今天的任務比較輕鬆。我不是說你可以輕鬆。",
+"yue": "今日任務比較輕鬆。我唔係話你可以輕鬆。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[23]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.919afa77f5",
+"zh": "你知道 HR 是什麼意思嗎？Human Resource。我們沒有 Human，所以只有 Resource。",
+"yue": "你知唔知 HR 係咩意思？Human Resource。我哋冇 Human，所以只係 Resource。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[24]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.f499949876",
+"zh": "昨天你完成了全部任務。集團很開心，決定今天每樣加一點點。",
+"yue": "琴日你完成晒全部任務。集團好開心，決定今日每樣加多少少。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[25]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.596c3f7450",
+"zh": "我知道你想問什麼：不做會怎樣？不會怎樣。只是你的名字會出現在一份沒人會看的報告裡。我會看。",
+"yue": "我知你想問乜：唔做會點？唔會點。只係你個名會出現喺一份唔會有人睇嘅報告度。我會睇。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[26]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.df39a15d13",
+"zh": "親愛的同事～今天落魄村天氣：陰。明天：陰。之後三百年：陰。",
+"yue": "親愛嘅同事～今日落魄村天氣：陰。聽日：陰。之後三百年：陰。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[27]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.a5b98037c1",
+"zh": "手冊第 404 條：找不到的東西，一律當作你遺失。",
+"yue": "手冊第 404 條：搵唔到嘅嘢，一律當你遺失。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[28]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.0eea3b71b4",
+"zh": "我今天的指甲是新做的，所以派任務會派得慢一點。你可以利用這段時間開始做事。",
+"yue": "我今日嘅指甲係新整嘅，所以今日派任務會派得慢少少。你可以利用呢段時間開始做嘢。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[29]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.b50624dd28",
+"zh": "陰間的加班費，是用好評計算。好評的匯率，由集團每天公佈。今天是零。",
+"yue": "陰間嘅加班費，係用好評計。好評嘅匯率，由集團每日公佈。今日係零。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[30]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.b18aad7a86",
+"zh": "你部門的小紙交了一封請假信，理由是「怕火」。我已經批了，因為今天沒有火。",
+"yue": "你部門小紙交咗份請假信，理由係「怕火」。我已經批咗，因為今日冇火。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[31]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.6cce704296",
+"zh": "溫馨提示：日常任務不能轉讓、不能退款、不能拒絕。可以完成。",
+"yue": "溫馨提示：日常任務唔可以轉讓、唔可以退款、唔可以拒絕。可以完成。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[32]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.f6e8ced626",
+"zh": "老殭大人說他不做日常任務，因為「大清沒有這條規矩」。我已經幫他補了一條。",
+"yue": "老殭大人話佢唔做日常任務，因為「大清冇呢條規矩」。我已經幫佢補咗一條。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[33]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.cfbef94125",
+"zh": "親愛的同事～你的笑容是公司資產。請不要隨便使用。",
+"yue": "親愛嘅同事～你嘅笑容係公司資產。請唔好隨便用。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[34]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.9e119b76f8",
+"zh": "今天的任務已經蓋好印章。印章是新的，所以蓋得特別用力。",
+"yue": "今日嘅任務已經用印章蓋好。印章係新嘅，所以蓋得特別大力。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[35]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.4e6c8b31a9",
+"zh": "我們 HR 部最近引入了 AI。它第一份報告說我表格太多。我已經叫它填表申訴。",
+"yue": "我哋 HR 部最近引入咗 AI。佢第一份報告話我太多表格。我已經叫佢填表申訴。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[36]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.ec504fc175",
+"zh": "你知道全地府最開心的鬼是誰嗎？是我。因為我是派任務的那個。",
+"yue": "你知唔知全地府最開心嘅鬼係邊個？係我。因為我係派任務嗰個。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[37]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.f0de23042b",
+"zh": "Toyol 問我任務獎勵可不可以先摸一下。我說可以，摸完記得交回來。",
+"yue": "Toyol 問我任務獎勵可唔可以摸一下先。我話可以，摸完記得交返。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[38]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.f8d5c88757",
+"zh": "今天的任務，祝你好運。HR 不應該說這句，所以你當我沒說。",
+"yue": "今日嘅任務，祝你好運。HR 唔應該講呢句，所以你當我冇講。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.daily_hr[39]",
+"ctx": "key=daily_hr"
+}
+]
+},
+{
+"key": "quest.b5a767ec59",
+"zh": "新入職的窮鬼想預支薪水。",
+"yue": "新入職嘅窮鬼想預支人工。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[0].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.8668bce5cf",
+"zh": "借 50 冥幣給窮鬼",
+"yue": "借 50 冥幣俾窮鬼",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[0].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.5eeaec55a9",
+"zh": "拿下老磚窯（打贏討債鬼）",
+"yue": "拿下老磚窰（打贏討債鬼）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[0].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.4656e94108",
+"zh": "老磚窯的窯工鬼，三十年燒不出一塊磚。",
+"yue": "老磚窰嘅窰工鬼，三十年燒唔到一塊磚。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[1].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.328f8ca7b1",
+"zh": "送 30 槐木去熄火窯口",
+"yue": "送 30 槐木去熄火窰口",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[1].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.e32c482821",
+"zh": "打走偷火種的餓鬼",
+"yue": "打走偷火種嘅餓鬼",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[1].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.f0081d6bfd",
+"zh": "後巷一群餓鬼，守著一籠隔夜包子。",
+"yue": "後巷一班餓鬼，守住一籠隔夜包。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[2].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.948da4d704",
+"zh": "送 20 個新鮮壽包給後巷的餓鬼",
+"yue": "送 20 個新鮮壽包俾後巷班餓鬼",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[2].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.a6ad0d18c9",
+"zh": "打贏餓鬼王，叫他回後巷",
+"yue": "打贏餓鬼王，叫佢返去後巷",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[2].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.32ad39a6e4",
+"zh": "大宅會計要找回三張不見的收據。",
+"yue": "大宅會計要搵返三張唔見咗嘅收據。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[3].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.ff970a72cc",
+"zh": "去後巷垃圾站找收據",
+"yue": "去後巷垃圾站搵收據",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[3].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.9e12872396",
+"zh": "去大宅後廚找收據",
+"yue": "去大宅後廚搵收據",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[3].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.c033aed560",
+"zh": "去空米缸房找收據",
+"yue": "去空米缸房搵收據",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[3].steps[2].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.10ac622b5f",
+"zh": "亂葬崗北一整片沒有名字的碑。",
+"yue": "亂葬崗北一整片冇名嘅碑。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[4].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.a3e3ed19a5",
+"zh": "拿下亂葬崗北（推磨鬼、賭鬼）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[4].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.6ce04cee58",
+"zh": "Pelesit 一直唧唧叫，只有小紙聽得懂。",
+"yue": "Pelesit 一直唧，淨係小紙聽得明。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[5].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.8b9e7efbc7",
+"zh": "唧！唧唧！唧唧唧唧！",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[5].start.lines[0][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.5668187410",
+"zh": "拿下椰林深處（Hantu Raya、Polong）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[5].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.99e7de8ab6",
+"zh": "村口雜貨店老闆的錢罐不見了。",
+"yue": "村口雜貨店老闆嘅錢罌唔見咗。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[6].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.bc85b34b6a",
+"zh": "打走村裡的小鬼（6 隻）",
+"yue": "打走甘榜嘅小鬼（6 隻）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[6].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.363a5dcbf7",
+"zh": "去 Toyol 老窩找「偷回來的錢罐」",
+"yue": "去 Toyol 老窩搵「偷返嚟嘅錢罌」",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[6].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.f8d3f33b62",
+"zh": "高腳屋下面，有個婆婆坐在鞦韆上等人。",
+"yue": "高腳屋下面，有個婆婆坐喺鞦韆度等人。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[7].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.7d9b032442",
+"zh": "在高腳屋下面四處找找（屋底舊沙發）",
+"yue": "喺高腳屋下面四圍搵吓（屋底舊沙發）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[7].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.d80af4387c",
+"zh": "割膠工人鬼，死了也照樣上凌晨三點的班。",
+"yue": "割膠工人鬼，死咗都照返凌晨三點更。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[8].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.7b9cc56d2c",
+"zh": "拿下舊膠園（Hantu Galah、Jenglot）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[8].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.9496bf9977",
+"zh": "去「一排膠汁杯」看看",
+"yue": "去「一排膠汁杯」睇吓",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[8].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.c4f37a60ca",
+"zh": "老榴槤園有一座榴槤殼山，還有一陣很濃的味道。",
+"yue": "老榴槤園有一座榴槤殼山，仲有一陣好濃嘅味。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[9].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.be948327a8",
+"zh": "出錢辦榴槤會",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[9].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.cd2b496ced",
+"zh": "驛站告示板貼著一張尋人啟事，找的是趕屍匠本人。",
+"yue": "驛站告示板貼住一張尋人啟事，搵嘅係趕屍匠本人。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[10].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.72863e4779",
+"zh": "跟著線索：掉下的草鞋",
+"yue": "跟住線索：掉低嘅草鞋",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[10].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.422b0baac8",
+"zh": "跟著線索：渡口茶寮",
+"yue": "跟住線索：渡口茶寮",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[10].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.09cbf00fe1",
+"zh": "跟著線索：熄了的火堆（採藥人山洞，要找暗路）",
+"yue": "跟住線索：熄咗嘅火堆（採藥人山洞，要搵暗路）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[10].steps[2].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.267e2e69e8",
+"zh": "無頭鬼說，他的頭一輩子都只看得到地上。",
+"yue": "無頭鬼話，佢個頭一世都只係睇到地下。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[11].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.56c8f4d4b5",
+"zh": "帶無頭鬼去霧中石凳（霧谷，要找暗路）",
+"yue": "帶無頭鬼去霧中石凳（霧谷，要搵暗路）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[11].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.0c2787c19a",
+"zh": "荒廢客棧住著一隻被人賣去當羊的鬼。",
+"yue": "荒廢客棧住住一隻俾人賣咗做羊嘅鬼。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[12].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.aa09985453",
+"zh": "拿下荒廢客棧（被賣鬼、白骨精）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[12].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.8e0a3e5155",
+"zh": "幫被賣鬼付清房租",
+"yue": "幫被賣鬼找清房租",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[12].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.0484019d85",
+"zh": "斷橋渡口的擺渡鬼，竹筏常被殭屍跳到散架。",
+"yue": "斷橋渡口嘅擺渡鬼，竹筏成日俾殭屍跳到散。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[13].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.b7fa415063",
+"zh": "送 40 塊棺材板去修竹筏",
+"yue": "送 40 塊棺材板去整竹筏",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[13].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.f1760f02e0",
+"zh": "打走亂跳上竹筏的殭屍（8 隻）",
+"yue": "打走亂跳上竹筏嘅殭屍（8 隻）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[13].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.253d8f079c",
+"zh": "阿福答應過老殭，要做一張站著也能睡的床。",
+"yue": "阿福答應過老殭，要整一張企住都瞓得嘅床。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[14].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.4b56cbaa47",
+"zh": "送 80 塊棺材板給老殭",
+"yue": "送 80 塊棺材板俾老殭",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[14].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.be2448e243",
+"zh": "Mae Nak 每晚都在河邊問：他下班了沒？",
+"yue": "Mae Nak 每晚都喺河邊問：佢收工未？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[15].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.df87c4afb8",
+"zh": "去河邊高腳亭看看",
+"yue": "去河邊高腳亭睇吓",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[15].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.87418bf7f6",
+"zh": "前女友鬼要阿福好好回她一次。",
+"yue": "前女友鬼要阿福好好回佢一次。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[16].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.0b817a87ed",
+"zh": "去舊水閘看水位尺",
+"yue": "去舊水閘睇水位尺",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[16].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.4b746ca934",
+"zh": "螢火蟲越來越少，有水鬼專吃牠們。",
+"yue": "螢火蟲越嚟越少，有水鬼專食佢哋。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[17].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.d630f8a537",
+"zh": "打走吃螢火蟲的水鬼（8 隻）",
+"yue": "打走食螢火蟲嘅水鬼（8 隻）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[17].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.cc6298517f",
+"zh": "最大的那棵香蕉樹下，有一隻紅鞋。",
+"yue": "最大嗰棵香蕉樹下面，有一隻紅鞋。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[18].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.9734a30331",
+"zh": "把紅鞋帶回村給 Pontianak（擺一次鬼節宴，請她坐上位）",
+"yue": "將紅鞋帶返村俾 Pontianak（擺一次鬼節宴，請佢坐上位）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[18].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.2d7f01c074",
+"zh": "斷了的碼頭，有隻苦力鬼在等一艘不會來的船。",
+"yue": "斷咗嘅碼頭，有隻苦力鬼等一艘唔會嚟嘅船。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[19].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.81c28594cb",
+"zh": "去貨箱山找寫著他名字的箱子",
+"yue": "去貨箱山搵寫住佢個名嘅箱",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[19].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.6860d59ec1",
+"zh": "自拍跌死鬼想拍一張「完美」的照片。",
+"yue": "自拍跌死鬼想影一張「完美」嘅相。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[20].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.5f1c65ee8b",
+"zh": "帶自拍跌死鬼上舊組屋天台（天台水缸）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[20].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.88a4bfd23f",
+"zh": "二房東要去舊組屋收租，她說有個房客拖了很久。",
+"yue": "二房東要去舊組屋收租，佢話有個租客拖咗好耐。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[21].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.677f16416b",
+"zh": "去舊組屋：停了的電梯",
+"yue": "去舊組屋：停咗嘅升降機",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[21].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.a2c550a6ee",
+"zh": "去舊組屋：走廊鞋架",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[21].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.57a41129fd",
+"zh": "打電動猝死鬼想打完最後一局。",
+"yue": "打機猝死鬼想打完最後一局。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[22].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.9cec11070e",
+"zh": "巡陰時擊倒 40 隻遊魂（陪他練手感）",
+"yue": "巡陰時擊倒 40 隻遊魂（陪佢練手感）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[22].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.377368bf54",
+"zh": "十字路口有個宵夜攤，老闆說今晚沒米。",
+"yue": "十字路口有個宵夜檔，老闆話今晚冇米。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[23].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.340971fb37",
+"zh": "送 60 糯米和 30 壽包去宵夜攤",
+"yue": "送 60 糯米同 30 壽包去宵夜檔",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[23].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.80503ef15a",
+"zh": "舊戲院的售票窗，還有人在賣票。",
+"yue": "舊戲院嘅售票窗，仲有人賣緊飛。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[24].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.571ba80493",
+"zh": "去看爛海報牆",
+"yue": "去睇爛海報牆",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[24].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.2b3d0f3cfc",
+"zh": "唐傘妖想有人撐著它出門一次。",
+"yue": "唐傘妖想有人撐住佢出一次街。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[25].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.ae2879f497",
+"zh": "撐著唐傘妖上員工天台（煙頭花盆）",
+"yue": "撐住唐傘妖上員工天台（煙頭花盆）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[25].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.29bea1f08b",
+"zh": "聻淡到冼小姐每次點名都記他缺席。",
+"yue": "聻淡到冼小姐每次點名都記佢缺席。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[26].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.3cc79cdadb",
+"zh": "陪聻去打卡機打卡",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[26].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.71a4d0e2bf",
+"zh": "般若一直問：為什麼他有我沒有？",
+"yue": "般若一直問：點解佢有我冇？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[27].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.cc67b44d44",
+"zh": "去看歷任董事油畫",
+"yue": "去睇歷任董事油畫",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[27].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.8998401998",
+"zh": "地庫機房有一台伺服器，日日夜夜都在響。",
+"yue": "地庫機房有一部伺服器，日日夜夜都喺度響。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[28].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.1b64926669",
+"zh": "幫系統換一個新風扇",
+"yue": "幫系統換個新風扇",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[28].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.8e2e10078f",
+"zh": "員工休息室的咖啡機，插頭被人拔了。",
+"yue": "員工休息室嘅咖啡機，插頭俾人拔咗。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[29].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.0c28bff9fd",
+"zh": "去睡袋堆看看",
+"yue": "去睡袋堆睇吓",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[29].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.fde649dc3e",
+"zh": "蓋 Sir 說要過三關才批。",
+"yue": "蓋Sir 話要過三關先批。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[30].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.9a394569a7",
+"zh": "請龐總簽在職證明：回陽間完成 3 晚夜班",
+"yue": "攞龐總簽在職證明：回陽間完成 3 晚夜班",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[30].steps[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.bdc8b977be",
+"zh": "交筆試費 888 冥幣",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[30].steps[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.5ef7215ac7",
+"zh": "實地考察：回陽間總共嚇走 6 個人",
+"yue": "實地考察：回陽間合共嚇走 6 個人",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.side[30].steps[2].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.69ea7eda32",
+"zh": "小心！這裡很多遊魂，女生別走那麼前，讓我來。",
+"yue": "小心！呢度好多遊魂，女仔唔好行咁前，等我嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[0][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.dac8d0dbc0",
+"zh": "……你是哪位？",
+"yue": "……你係邊位？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[1][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.076c309eb9",
+"zh": "我叫 Bryan！隔壁夜冷村村長，兼你的護花使者。（「啪」一聲撐開一把黑色大傘）夜露重，女生要遮著。",
+"yue": "我叫 Bryan！隔籬夜冷村村長，兼你嘅護花使者。（「啪」一聲撐開把黑色大遮）夜露重，女仔要遮住。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[2][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.6dc309694c",
+"zh": "今晚沒下雨。",
+"yue": "今晚冇落雨。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[3][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.4feb365fb3",
+"zh": "這叫 gentleman。",
+"yue": "呢個叫 gentleman。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[4][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.db19c8839d",
+"zh": "你剛才躲在樹後面。",
+"yue": "你頭先企喺棵樹後面。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[5][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.160ae702e3",
+"zh": "那叫戰略性保護。我已經報上去了：夜冷村村長全程護送，女同學安全完成任務。",
+"yue": "嗰個叫戰略性保護。我已經報咗上去：夜冷村村長全程護送，女同學安全完成任務。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[6][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.a7937a6085",
+"zh": "我的出席表寫著：你到場時間——戰鬥結束後兩分鐘。",
+"yue": "我嘅出席表寫住：你到場時間——戰鬥結束後兩分鐘。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[7][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.6195f75f08",
+"zh": "……出席表？你連這個都有記？",
+"yue": "……出席表？你連呢樣都有記？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[8][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.879107d83f",
+"zh": "我做分組報告的時候，專記誰沒出席。",
+"yue": "我做分組報告，專記邊個冇出席。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[9][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.023854e60e",
+"zh": "（低頭在皮面本子上寫了兩行）沒關係！我不計較的，真的。",
+"yue": "（低頭喺本皮簿度寫咗兩行）冇所謂！我唔計較嘅，真係。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[10][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.207f200c79",
+"zh": "有空來夜冷村！有什麼粗重的事，交給我——我幫你找人做。",
+"yue": "得閒過嚟夜冷村！有咩粗重嘢，交俾我——我幫你搵人做。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].story.lines_f[11][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.87c1edab58",
+"zh": "第一頁\n阿福：\n2019年3月\n沒等我就開飯。\n我不計較。",
+"yue": "第一頁\n阿福：\n2019年3月\n冇等我就開飯。\n我唔計較。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].diary.t",
+"ctx": "key=t"
+}
+]
+},
+{
+"key": "quest.40100b3264",
+"zh": "第一頁\n新同學（女）：\n叫她小心，\n她說不用。\n還記我遲到。\n我不計較。",
+"yue": "第一頁\n新同學（女）：\n叫佢小心，\n佢話唔使。\n仲記我遲到。\n我唔計較。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[1].diary.t_f",
+"ctx": "key=t_f"
+}
+]
+},
+{
+"key": "quest.18e07551b2",
+"zh": "同學！聽說你倉庫被偷？女生遇到這種事一定很害怕，我特地帶了束花來慰問。",
+"yue": "同學！聽講你倉庫俾人偷？女仔遇到呢啲事一定好驚，我專登帶咗束花嚟慰問。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[6].story.lines_f[0][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.073089df51",
+"zh": "我沒怕。我列了一張失物清單。",
+"yue": "我冇驚。我列咗張失物清單。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[6].story.lines_f[1][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.16eca93c2b",
+"zh": "第二頁\n阿福：\n我的早安，\n他沒回，\n共1,024次。\n我不計較。",
+"yue": "第二頁\n阿福：\n我嘅早晨，\n佢冇覆，\n共1,024次。\n我唔計較。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[6].diary.t",
+"ctx": "key=t"
+}
+]
+},
+{
+"key": "quest.56dc754dfe",
+"zh": "第三頁\n阿福的紙人：\n當眾說我糯米\n成本兩個冥幣。\n是品牌價值！",
+"yue": "第三頁\n阿福個紙公仔：\n當眾講我糯米\n成本兩個冥幣。\n係品牌價值！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[8].diary.t",
+"ctx": "key=t"
+}
+]
+},
+{
+"key": "quest.1d0d59ccf5",
+"zh": "第四頁\n香蕉園：\n今晚沒事發生。\n（不准問）",
+"yue": "第四頁\n香蕉園：\n今晚冇事發生。\n（唔准問）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[12].diary.t",
+"ctx": "key=t"
+}
+]
+},
+{
+"key": "quest.708b382061",
+"zh": "工單 #4473",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[14].story.lines[0][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.816aecfcb7",
+"zh": "事件：巡邏區巴士站，凌晨三點有巴士到站。司機沒有頭。乘客全部沒買票。系統建議：向乘客追收車費。",
+"yue": "事件：巡邏區巴士站，凌晨三點有巴士到站。司機冇頭。乘客全部冇買飛。系統建議：向乘客追收車費。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[14].story.lines[0][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.8fd0820ffa",
+"zh": "工單 #4474",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[14].story.lines[1][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.a475f20847",
+"zh": "事件：舊組屋電梯自己上下。每層都停，每層都沒人。系統建議：向電梯收取加班費。",
+"yue": "事件：舊組屋升降機自己上落。每層都停，每層都冇人。系統建議：向升降機收取加班費。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[14].story.lines[1][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.b6a06fb171",
+"zh": "工單 #4475",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[14].story.lines[2][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.8a7b2b2d5e",
+"zh": "事件：陳大福先生於上週拒絕系統建議 47 次。系統建議：好好反省。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[14].story.lines[2][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.087ef9b4b2",
+"zh": "第五頁\nPocong：\n叫我綁結。\n我很忙，\n要打球。",
+"yue": "第五頁\nPocong：\n叫我綁結。\n我好忙，\n要打波。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[15].diary.t",
+"ctx": "key=t"
+}
+]
+},
+{
+"key": "quest.e83bf66f77",
+"zh": "同學！你也來總部？我剛升職，現在是集團業務總監！",
+"yue": "同學！你都嚟總部？我啱啱升咗職，而家係集團業務總監！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[18].story.lines_f[0][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.1a40b5dc18",
+"zh": "Bryan 今年業績很好。他說你每一場仗，都是他在後面保護。",
+"yue": "Bryan 今年業績好好。佢話你每一場仗，都係佢喺後面保護。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[18].story.lines_f[1][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.4b0772f25d",
+"zh": "龐總，我有三張單，還有一份出席紀錄表。",
+"yue": "龐總，我有三張單，同埋一份出席紀錄表。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[18].story.lines_f[2][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.e70e9d58d3",
+"zh": "三張單：餓鬼王大宅向夜冷村買米，市價三倍。經手人：Bryan。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[18].story.lines_f[3][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.550515d6f2",
+"zh": "出席表：他「保護」我的每一場仗，到場時間平均是戰鬥結束後兩分鐘。",
+"yue": "出席表：佢「保護」我嘅每一場仗，到場時間平均係戰鬥結束後兩分鐘。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[18].story.lines_f[4][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.6d0e2add1e",
+"zh": "……陰間也會塞車的！",
+"yue": "……陰間都會塞車㗎！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[18].story.lines_f[5][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.c4dffa3490",
+"zh": "第六頁\n阿福：\n拿單出來。\n……\n我不計較的，\n真的。",
+"yue": "第六頁\n阿福：\n攞單出嚟。\n……\n我唔計較嘅，\n真係。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[18].diary.t",
+"ctx": "key=t"
+}
+]
+},
+{
+"key": "quest.a1d31315be",
+"zh": "第六頁\n新同學：\n拿出席表出來。\n……\n我不計較的，\n真的。",
+"yue": "第六頁\n新同學：\n攞出席表出嚟。\n……\n我唔計較嘅，\n真係。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[18].diary.t_f",
+"ctx": "key=t_f"
+}
+]
+},
+{
+"key": "quest.234ff0611d",
+"zh": "最後一頁\n欠阿福：\n好多。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[19].diary.t",
+"ctx": "key=t"
+}
+]
+},
+{
+"key": "quest.5e959d7a58",
+"zh": "（字寫得很小，好像不想被人看到。）",
+"yue": "（字寫得好細，好似唔想俾人睇到。）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[19].diary.say",
+"ctx": "key=say"
+}
+]
+},
+{
+"key": "quest.82a44a3845",
+"zh": "意見 #0012",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[0][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.69b3512b3c",
+"zh": "落魄村 4.9 星。扣 0.1 星，因為壽包太好吃，吃完捨不得投胎。——遊魂（匿名）",
+"yue": "落魄村 4.9 星。扣 0.1 星，因為壽包太好食，食完唔捨得投胎。——遊魂（匿名）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[0][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.f0e8cb659c",
+"zh": "意見 #0047",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[1][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.18cf38e1a2",
+"zh": "棺材板品質一流，躺下去第一次不想起來。不過款式跟我爺爺那副一模一樣。——殭屍（湘西團）",
+"yue": "棺材板質素一流，瞓落去第一次唔想起身。不過款式同我阿爺嗰副一模一樣。——殭屍（湘西團）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[1][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.7c72b9da03",
+"zh": "意見 #0103",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[2][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.308814c199",
+"zh": "東西都看膩了，有沒有新潮貨？上個月燒下來的是唐裝，這個月又是唐裝。我想穿 hoodie。——潮鬼",
+"yue": "啲貨睇厭晒，有冇新潮貨？上個月燒落嚟係唐裝衫，今個月又係唐裝衫。我想著 hoodie。——潮鬼",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[2][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.04886a30f3",
+"zh": "意見 #0158",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[3][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.8061a8f902",
+"zh": "你們賣的紙紮手機還是有按鍵的那種。我在陽間的時候就已經沒人用了。——伯伯鬼",
+"yue": "你哋賣嘅紙紮手機仲係有掣嗰款。我喺陽間嗰陣都已經冇人用。——伯伯鬼",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[3][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.2df476577a",
+"zh": "意見 #0201",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[4][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.a891fc5798",
+"zh": "整條村什麼都好，就是沒東西可以拍照打卡。——八卦餓鬼",
+"yue": "成條村乜都好，就係冇嘢影得相打卡。——八卦餓鬼",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[20].story.lines[4][1]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.40b0fd43a7",
+"zh": "（抱著一個大盒子，撥了撥頭髮）同學！女生當老闆很辛苦，排隊這種粗活交給我。我特地給你帶了份禮物。",
+"yue": "（攬住個大盒，撥一撥頭髮）同學！女仔做老闆好辛苦，排隊呢啲粗重嘢交俾我。我專登帶咗份禮物俾你。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[0][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.7c072a330e",
+"zh": "我不用排。這家店是我的。",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[1][1][0]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.789e7f39e6",
+"zh": "我不用排。這家店是我的。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[1][1][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.d48190e32e",
+"zh": "……那就當開張賀禮！Lui Chair，最新款，夜冷村獨家代理。",
+"yue": "……咁就當係開張賀禮！Lui Chair，最新款，夜冷村獨家代理。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[2][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.63fc9838ac",
+"zh": "L、U、I、C、H、A、I、R。多了一個 i。還有，縫線每吋只有四針，正版是八針。我查過資料。",
+"yue": "L、U、I、C、H、A、I、R。多咗個 i。仲有，縫線每吋得四針，正版係八針。我睇過資料。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[3][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.9e028d7b82",
+"zh": "那個 i 是 innovation！四針是……省下四針，環保！",
+"yue": "嗰個 i 係 innovation！四針係……慳返四針，環保！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[4][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.8d51867a76",
+"zh": "大小姐，他那個包有四條腿。",
+"yue": "大小姐，佢個袋有四隻腳。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[5][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.814f142f6d",
+"zh": "呵呵呵……他送你一張凳子？",
+"yue": "呵呵呵……佢送你一張櫈？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[8][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.1f38e89dcb",
+"zh": "同學，我申請了三次許可證。蓋 Sir 說我那份在職證明……是我自己簽的。",
+"yue": "同學，我申請咗三次許可證。蓋Sir 話我份在職證明……係我自己簽嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].story.lines_f[11][1]",
+"ctx": "key=lines_f"
+}
+]
+},
+{
+"key": "quest.35f4b42343",
+"zh": "第八頁\n冥牌坊：\n說我 Lui Chair\n是仿冒。\n是致敬！\n（那張凳子被天花姐\n拿走了。）",
+"yue": "第八頁\n冥牌坊：\n話我 Lui Chair\n係翻版。\n係致敬！\n（張櫈俾天花姐\n攞咗。）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].diary.t",
+"ctx": "key=t"
+}
+]
+},
+{
+"key": "quest.5e7eb3cda8",
+"zh": "第八頁\n同學：\n當眾數我針步。\n四針跟八針\n有什麼分別！",
+"yue": "第八頁\n同學：\n當眾數我針步。\n四針同八針\n有咩分別！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.beats[24].diary.t_f",
+"ctx": "key=t_f"
+}
+]
+},
+{
+"key": "quest.e59cbacced",
+"zh": "第一區：發現 8 個地標",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[0].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.df222c478b",
+"zh": "第一區：拿下 3 個地頭",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[1].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.68232b094f",
+"zh": "第一區：開通 3 個地鐵站（含起點）",
+"yue": "第一區：開通 3 個地鐵站（連起點）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[2].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.3f8fabde60",
+"zh": "第一區：找到 2 條暗路",
+"yue": "第一區：搵到 2 條暗路",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[3].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.b217700cff",
+"zh": "第一區：撿到 2 張典籍殘頁",
+"yue": "第一區：拾到 2 張典籍殘頁",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[4].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.eaf93c4ba9",
+"zh": "第二區：發現 8 個地標",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[5].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.8e8d34308a",
+"zh": "第二區：拿下 3 個地頭",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[6].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.db3cca1a8c",
+"zh": "第二區：開通 3 個地鐵站（含起點）",
+"yue": "第二區：開通 3 個地鐵站（連起點）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[7].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.4cb2b7a118",
+"zh": "第二區：找到 2 條暗路",
+"yue": "第二區：搵到 2 條暗路",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[8].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.ff328a96de",
+"zh": "第二區：撿到 2 張典籍殘頁",
+"yue": "第二區：拾到 2 張典籍殘頁",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[9].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.2d5d1ff8ad",
+"zh": "第三區：發現 8 個地標",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[10].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.d4d5dcf616",
+"zh": "第三區：拿下 3 個地頭",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[11].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.cb8a0b44f1",
+"zh": "第三區：開通 3 個地鐵站（含起點）",
+"yue": "第三區：開通 3 個地鐵站（連起點）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[12].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.08db3b1fef",
+"zh": "第三區：找到 2 條暗路",
+"yue": "第三區：搵到 2 條暗路",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[13].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.dcfb1a8d71",
+"zh": "第三區：撿到 2 張典籍殘頁",
+"yue": "第三區：拾到 2 張典籍殘頁",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[14].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.51a3bbf4d1",
+"zh": "第四區：發現 8 個地標",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[15].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.e86706a1c4",
+"zh": "第四區：拿下 3 個地頭",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[16].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.29d51c1027",
+"zh": "第四區：開通 3 個地鐵站（含起點）",
+"yue": "第四區：開通 3 個地鐵站（連起點）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[17].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.617acaebb9",
+"zh": "第四區：找到 2 條暗路",
+"yue": "第四區：搵到 2 條暗路",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[18].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.ccb7e2f9f8",
+"zh": "第四區：撿到 2 張典籍殘頁",
+"yue": "第四區：拾到 2 張典籍殘頁",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[19].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.de9e27373a",
+"zh": "第五區：發現 8 個地標",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[20].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.879efb00ef",
+"zh": "第五區：拿下 3 個地頭",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[21].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.b320d84629",
+"zh": "第五區：開通 3 個地鐵站（含起點）",
+"yue": "第五區：開通 3 個地鐵站（連起點）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[22].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.5ada868446",
+"zh": "第五區：找到 2 條暗路",
+"yue": "第五區：搵到 2 條暗路",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[23].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.8c37e1f658",
+"zh": "第五區：撿到 2 張典籍殘頁",
+"yue": "第五區：拾到 2 張典籍殘頁",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[24].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.503d5a619a",
+"zh": "第六區：發現 8 個地標",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[25].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.c5198b1709",
+"zh": "第六區：拿下 3 個地頭",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[26].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.35f3e332a1",
+"zh": "第六區：開通 3 個地鐵站（含起點）",
+"yue": "第六區：開通 3 個地鐵站（連起點）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[27].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.4adc114ae7",
+"zh": "第六區：找到 2 條暗路",
+"yue": "第六區：搵到 2 條暗路",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[28].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.e5d7e7f115",
+"zh": "第六區：撿到 2 張典籍殘頁",
+"yue": "第六區：拾到 2 張典籍殘頁",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.goals[29].text",
+"ctx": "key=text"
+}
+]
+},
+{
+"key": "quest.2f3fc51316",
+"zh": "你真的肯收我？我身上連一個銅板都沒有。",
+"yue": "你真係肯收我？我身上連一個銅板都冇。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_qionggui[0][1]",
+"ctx": "key=n30_qionggui"
+}
+]
+},
+{
+"key": "quest.059e28f5b6",
+"zh": "我們村不看身家。",
+"yue": "我哋村唔睇身家。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_qionggui[1][1]",
+"ctx": "key=n30_qionggui"
+}
+]
+},
+{
+"key": "quest.2b7d3591b3",
+"zh": "每年年初，人們都燒紙船送我走。你是第一個叫我留下的。",
+"yue": "每年年初，啲人都燒紙紮船送我走。你係第一個叫我留低嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_qionggui[2][1]",
+"ctx": "key=n30_qionggui"
+}
+]
+},
+{
+"key": "quest.d4c30bd4b4",
+"zh": "叮！警告：收留窮鬼，可能會讓村莊財政……",
+"yue": "叮！警告：收留窮鬼，可能會令村莊財政……",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_qionggui[3][1]",
+"ctx": "key=n30_qionggui"
+}
+]
+},
+{
+"key": "quest.681d790a1d",
+"zh": "我生前已經窮過，不怕。",
+"yue": "我生前已經窮過，唔怕。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_qionggui[4][1]",
+"ctx": "key=n30_qionggui"
+}
+]
+},
+{
+"key": "quest.031a9ecaa8",
+"zh": "你、你不要走那麼近……我會怕……",
+"yue": "你、你唔好行咁近……我會驚……",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_danxiao[0][1]",
+"ctx": "key=n30_danxiao"
+}
+]
+},
+{
+"key": "quest.d635782d2b",
+"zh": "你是鬼耶。",
+"yue": "你係鬼喎。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_danxiao[1][1]",
+"ctx": "key=n30_danxiao"
+}
+]
+},
+{
+"key": "quest.58751425ac",
+"zh": "所以我才怕！我最怕的就是鬼！我每晚都不敢照鏡子！",
+"yue": "所以我先驚！我最驚就係鬼！我晚晚都唔敢照鏡！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_danxiao[2][1]",
+"ctx": "key=n30_danxiao"
+}
+]
+},
+{
+"key": "quest.5e18dfc0ca",
+"zh": "少爺，我們村有很多鬼。",
+"yue": "少爺，我哋村有好多鬼。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_danxiao[3][1]",
+"ctx": "key=n30_danxiao"
+}
+]
+},
+{
+"key": "quest.206e4c0cf5",
+"zh": "……那我閉著眼睛走進去。",
+"yue": "……咁我閉埋眼行入去。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_danxiao[4][1]",
+"ctx": "key=n30_danxiao"
+}
+]
+},
+{
+"key": "quest.3d558dab0c",
+"zh": "對不起！對不起！我不是故意撞你的！",
+"yue": "唔好意思！唔好意思！我唔係故意撞你㗎！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maoshi[0][1]",
+"ctx": "key=n30_maoshi"
+}
+]
+},
+{
+"key": "quest.dd9f340c40",
+"zh": "你撞了我三次。",
+"yue": "你撞咗我三次。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maoshi[1][1]",
+"ctx": "key=n30_maoshi"
+}
+]
+},
+{
+"key": "quest.398dfa0ca1",
+"zh": "第四次會好一點……（摔倒）",
+"yue": "第四次會好啲……（跌低）",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maoshi[2][1]",
+"ctx": "key=n30_maoshi"
+}
+]
+},
+{
+"key": "quest.c5df2a08ff",
+"zh": "少爺，他摔倒的時候，手上的包子沒掉。",
+"yue": "少爺，佢跌低嗰陣，手上個包冇跌。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maoshi[3][1]",
+"ctx": "key=n30_maoshi"
+}
+]
+},
+{
+"key": "quest.79ac6f1081",
+"zh": "……好。包子鋪缺人。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maoshi[4][1]",
+"ctx": "key=n30_maoshi"
+}
+]
+},
+{
+"key": "quest.201f378680",
+"zh": "咳咳……老闆，你們村……咳……准不准抽菸？",
+"yue": "咳咳……老闆，你哋村……咳……准唔准食煙？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yangui[0][1]",
+"ctx": "key=n30_yangui"
+}
+]
+},
+{
+"key": "quest.91fffd4966",
+"zh": "不准。",
+"yue": "唔准。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yangui[1][1]",
+"ctx": "key=n30_yangui"
+}
+]
+},
+{
+"key": "quest.721feec314",
+"zh": "咳……那我戒。我死了之後一直想戒，但沒人叫我戒。",
+"yue": "咳……咁我戒。我死咗之後一直想戒，但係冇人叫我戒。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yangui[2][1]",
+"ctx": "key=n30_yangui"
+}
+]
+},
+{
+"key": "quest.b4ffa2c93c",
+"zh": "現在有人叫你了。",
+"yue": "而家有人叫你。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yangui[3][1]",
+"ctx": "key=n30_yangui"
+}
+]
+},
+{
+"key": "quest.e723f2145d",
+"zh": "（把最後一根菸收進口袋）……咳。好。",
+"yue": "（將最後一支煙收入袋）……咳。好。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yangui[4][1]",
+"ctx": "key=n30_yangui"
+}
+]
+},
+{
+"key": "quest.3099627f7c",
+"zh": "嗝～年輕人，先喝一杯再說！",
+"yue": "嗝～後生仔，飲杯先講！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jiugui[0][1]",
+"ctx": "key=n30_jiugui"
+}
+]
+},
+{
+"key": "quest.7c8fe03795",
+"zh": "我不喝。我生前應酬喝到胃出血。",
+"yue": "我唔飲。我生前應酬飲到胃出血。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jiugui[1][1]",
+"ctx": "key=n30_jiugui"
+}
+]
+},
+{
+"key": "quest.bf0149d303",
+"zh": "……那你喝茶，我喝酒。我們碰杯，不碰胃。",
+"yue": "……咁你飲茶，我飲酒。我哋碰杯，唔碰胃。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jiugui[2][1]",
+"ctx": "key=n30_jiugui"
+}
+]
+},
+{
+"key": "quest.786931f2c2",
+"zh": "少爺，他的酒壺裡面是水。",
+"yue": "少爺，佢個酒壺入面係水。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jiugui[3][1]",
+"ctx": "key=n30_jiugui"
+}
+]
+},
+{
+"key": "quest.2aeac56740",
+"zh": "噓！我戒了十年，不要告訴別人！",
+"yue": "噓！我戒咗十年，唔好話俾人知！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jiugui[4][1]",
+"ctx": "key=n30_jiugui"
+}
+]
+},
+{
+"key": "quest.bfc7395bb4",
+"zh": "老闆，我跟你賭一局：我贏，你收我；我輸，你也收我。",
+"yue": "老闆，我同你賭一鋪：我贏，你收我；我輸，你都收我。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dugui[0][1]",
+"ctx": "key=n30_dugui"
+}
+]
+},
+{
+"key": "quest.79ad6a285d",
+"zh": "你是不是輸慣了？",
+"yue": "你係咪輸慣咗？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dugui[1][1]",
+"ctx": "key=n30_dugui"
+}
+]
+},
+{
+"key": "quest.67f5c6a5d3",
+"zh": "所以我想了一個怎樣都不會輸的賭法。",
+"yue": "所以我諗咗個點都唔會輸嘅賭法。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dugui[2][1]",
+"ctx": "key=n30_dugui"
+}
+]
+},
+{
+"key": "quest.89eeea193d",
+"zh": "……收你。不過倉庫鑰匙不給你。",
+"yue": "……收你。不過倉庫鎖匙唔俾你。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dugui[3][1]",
+"ctx": "key=n30_dugui"
+}
+]
+},
+{
+"key": "quest.85c8743381",
+"zh": "合理。我自己都不信自己。",
+"yue": "合理。我自己都唔信自己。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dugui[4][1]",
+"ctx": "key=n30_dugui"
+}
+]
+},
+{
+"key": "quest.f476a0ddfb",
+"zh": "收我可以，薪水怎麼算？包不包吃？包不包住？",
+"yue": "收我可以，人工點計？包唔包食？包唔包住？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[0][1]",
+"ctx": "key=n30_guhangui"
+}
+]
+},
+{
+"key": "quest.28f64120ed",
+"zh": "包吃包住，沒有薪水。",
+"yue": "包食包住，冇人工。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[1][1]",
+"ctx": "key=n30_guhangui"
+}
+]
+},
+{
+"key": "quest.15297932b1",
+"zh": "……也就是我不用付錢？",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[2][1][0]",
+"ctx": "key=n30_guhangui"
+}
+]
+},
+{
+"key": "quest.2faa621df1",
+"zh": "……也就是我不用付錢？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[2][1][1]",
+"ctx": "key=n30_guhangui"
+}
+]
+},
+{
+"key": "quest.5c5450262b",
+"zh": "不用。",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[3][1][0]",
+"ctx": "key=n30_guhangui"
+}
+]
+},
+{
+"key": "quest.ca942de3ac",
+"zh": "不用。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[3][1][1]",
+"ctx": "key=n30_guhangui"
+}
+]
+},
+{
+"key": "quest.dfc0131233",
+"zh": "成交！這是我三百年來見過最划算的工作！",
+"yue": "成交！呢份係我三百年嚟見過最抵嘅工！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guhangui[4][1]",
+"ctx": "key=n30_guhangui"
+}
+]
+},
+{
+"key": "quest.5ec402de19",
+"zh": "我沒欠你錢。",
+"yue": "我冇欠你錢。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_taozhai[1][1]",
+"ctx": "key=n30_taozhai"
+}
+]
+},
+{
+"key": "quest.ef8f3ddfba",
+"zh": "我知道。我只是習慣這樣打招呼。",
+"yue": "我知。我只係習慣咗咁打招呼。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_taozhai[2][1]",
+"ctx": "key=n30_taozhai"
+}
+]
+},
+{
+"key": "quest.05b3465428",
+"zh": "我追了三百年債。沒一個人肯還，所以我沒一天可以下班。",
+"yue": "我追咗三百年數。冇一個人肯還，所以我冇一日可以收工。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_taozhai[3][1]",
+"ctx": "key=n30_taozhai"
+}
+]
+},
+{
+"key": "quest.22132e2e94",
+"zh": "來我們村收帳。村裡欠的，都是壽包。",
+"yue": "嚟我哋村收數。村入面欠嘅，都係壽包。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_taozhai[4][1]",
+"ctx": "key=n30_taozhai"
+}
+]
+},
+{
+"key": "quest.80141889ca",
+"zh": "……不要碰那條繩子。",
+"yue": "……唔好掂條繩。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diaosi[0][1]",
+"ctx": "key=n30_diaosi"
+}
+]
+},
+{
+"key": "quest.01063ee3e4",
+"zh": "我不碰。我只想問你，你是不是很累？",
+"yue": "我唔掂。我淨係想問你，你係咪好攰？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diaosi[1][1]",
+"ctx": "key=n30_diaosi"
+}
+]
+},
+{
+"key": "quest.e694dfd5de",
+"zh": "……很久沒人問了。",
+"yue": "……好耐冇人問。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diaosi[2][1]",
+"ctx": "key=n30_diaosi"
+}
+]
+},
+{
+"key": "quest.38d0e52049",
+"zh": "我們村沒有人會再逼你。你可以慢慢來。",
+"yue": "我哋村冇人會再逼你。你可以慢慢嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diaosi[3][1]",
+"ctx": "key=n30_diaosi"
+}
+]
+},
+{
+"key": "quest.a0915b5be0",
+"zh": "（把繩子摺好，交給阿福）……先幫我收著。",
+"yue": "（將條繩摺好，交咗俾阿福）……幫我收住先。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diaosi[4][1]",
+"ctx": "key=n30_diaosi"
+}
+]
+},
+{
+"key": "quest.a14c82b1a5",
+"zh": "看到了。它在看著我。",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_wutou[1][1][0]",
+"ctx": "key=n30_wutou"
+}
+]
+},
+{
+"key": "quest.4ffda8368b",
+"zh": "看到了。它在看著我。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_wutou[1][1][1]",
+"ctx": "key=n30_wutou"
+}
+]
+},
+{
+"key": "quest.f927973e41",
+"zh": "它喜歡你。它很少喜歡人。",
+"yue": "佢鍾意你。佢好少鍾意人。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_wutou[2][1]",
+"ctx": "key=n30_wutou"
+}
+]
+},
+{
+"key": "quest.3b86db51c0",
+"zh": "少爺，他的手好累。我做個籃子給他放頭好不好？",
+"yue": "少爺，佢對手好攰。我整個籃俾佢擺個頭好唔好？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_wutou[3][1]",
+"ctx": "key=n30_wutou"
+}
+]
+},
+{
+"key": "quest.6b257e3434",
+"zh": "……一個籃子。我一百年都沒想過。",
+"yue": "……一個籃。我一百年都冇諗過。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_wutou[4][1]",
+"ctx": "key=n30_wutou"
+}
+]
+},
+{
+"key": "quest.ff5aa59ecf",
+"zh": "老大！誰是老大？我要跟老大！",
+"yue": "大佬！邊個係大佬？我要跟大佬！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_changgui[0][1]",
+"ctx": "key=n30_changgui"
+}
+]
+},
+{
+"key": "quest.d603873cda",
+"zh": "我們村沒有老大。",
+"yue": "我哋村冇大佬。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_changgui[1][1]",
+"ctx": "key=n30_changgui"
+}
+]
+},
+{
+"key": "quest.86d7325a1d",
+"zh": "……沒有老大？那我幫誰帶路？",
+"yue": "……冇大佬？咁我幫邊個帶路？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_changgui[2][1]",
+"ctx": "key=n30_changgui"
+}
+]
+},
+{
+"key": "quest.eed23f54e1",
+"zh": "幫自己。你想去哪，就帶自己去哪。",
+"yue": "幫自己。你想去邊，就帶自己去邊。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_changgui[3][1]",
+"ctx": "key=n30_changgui"
+}
+]
+},
+{
+"key": "quest.854c62d5e1",
+"zh": "（站在原地很久）……我不知道自己想去哪。",
+"yue": "（企喺原地好耐）……我唔知自己想去邊。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_changgui[4][1]",
+"ctx": "key=n30_changgui"
+}
+]
+},
+{
+"key": "quest.6bdf1388a1",
+"zh": "沒關係，回村慢慢想。",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_changgui[5][1][0]",
+"ctx": "key=n30_changgui"
+}
+]
+},
+{
+"key": "quest.4ca7e87004",
+"zh": "沒關係，回村慢慢想。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_changgui[5][1][1]",
+"ctx": "key=n30_changgui"
+}
+]
+},
+{
+"key": "quest.b959b33b21",
+"zh": "良辰吉時，你也來了。",
+"yue": "良辰吉時，你都嚟埋啦。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guixinniang[0][1]",
+"ctx": "key=n30_guixinniang"
+}
+]
+},
+{
+"key": "quest.d298af67bb",
+"zh": "我不是來結婚的。",
+"yue": "我唔係嚟結婚。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guixinniang[1][1]",
+"ctx": "key=n30_guixinniang"
+}
+]
+},
+{
+"key": "quest.eb61ce5c67",
+"zh": "我知道。他們硬把我嫁給一個我沒見過的人。我只想問，有沒有地方可以拿下蓋頭？",
+"yue": "我知。佢哋夾硬將我嫁咗俾一個我未見過嘅人。我淨係想問，有冇地方可以除低蓋頭？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guixinniang[2][1]",
+"ctx": "key=n30_guixinniang"
+}
+]
+},
+{
+"key": "quest.6ff630355a",
+"zh": "我們村。",
+"yue": "我哋村。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guixinniang[3][1]",
+"ctx": "key=n30_guixinniang"
+}
+]
+},
+{
+"key": "quest.f8eb3130de",
+"zh": "（掀開蓋頭，第一次看到月光）……原來今晚這麼亮。",
+"yue": "（揭開蓋頭，第一次見到月光）……原來今晚咁光。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_guixinniang[4][1]",
+"ctx": "key=n30_guixinniang"
+}
+]
+},
+{
+"key": "quest.bef2e7623a",
+"zh": "人家變了三次樣子，你都認得出來？",
+"yue": "人哋變咗三次樣，你都認得出？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_baigujing[0][1]",
+"ctx": "key=n30_baigujing"
+}
+]
+},
+{
+"key": "quest.c17f7a1b92",
+"zh": "認不出。不過我們村不管你本來是什麼樣子。",
+"yue": "認唔出。不過我哋村唔理你本來係咩樣。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_baigujing[1][1]",
+"ctx": "key=n30_baigujing"
+}
+]
+},
+{
+"key": "quest.50dda76ede",
+"zh": "那有什麼吃的？",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_baigujing[2][1][0]",
+"ctx": "key=n30_baigujing"
+}
+]
+},
+{
+"key": "quest.407dc4718a",
+"zh": "那有什麼吃的？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_baigujing[2][1][1]",
+"ctx": "key=n30_baigujing"
+}
+]
+},
+{
+"key": "quest.c679e215cb",
+"zh": "有壽包，有榴槤，有餓鬼王吃剩的。",
+"yue": "有壽包，有榴槤，有餓鬼王食剩嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_baigujing[3][1]",
+"ctx": "key=n30_baigujing"
+}
+]
+},
+{
+"key": "quest.65eaf01dcb",
+"zh": "……我瘦到只剩骨頭，其實也是因為沒東西吃。好吧，壽包。",
+"yue": "……我瘦到得返骨，其實都係因為冇嘢食。好啦，壽包。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_baigujing[4][1]",
+"ctx": "key=n30_baigujing"
+}
+]
+},
+{
+"key": "quest.a2050f15df",
+"zh": "不要放鞭炮呀！",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shanxiao[0][1][1]",
+"ctx": "key=n30_shanxiao"
+}
+]
+},
+{
+"key": "quest.cc4d6f8a2a",
+"zh": "沒人放。",
+"yue": "冇人燒。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shanxiao[1][1]",
+"ctx": "key=n30_shanxiao"
+}
+]
+},
+{
+"key": "quest.5abe804e1b",
+"zh": "每年新年，整座山都是鞭炮聲。我只有一隻腳，跑都跑不快。",
+"yue": "每年新年，成座山都係爆竹聲。我得一隻腳，走都走唔快。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shanxiao[2][1]",
+"ctx": "key=n30_shanxiao"
+}
+]
+},
+{
+"key": "quest.d1a0d9753f",
+"zh": "我們村新年不放鞭炮，改成吃火鍋。",
+"yue": "我哋村新年唔燒爆竹，改為打邊爐。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shanxiao[3][1]",
+"ctx": "key=n30_shanxiao"
+}
+]
+},
+{
+"key": "quest.f53b7c8251",
+"zh": "……吃火鍋？（單腳跳了兩下）好！",
+"yue": "……打邊爐？（單腳跳咗兩下）好！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shanxiao[4][1]",
+"ctx": "key=n30_shanxiao"
+}
+]
+},
+{
+"key": "quest.15a94209ac",
+"zh": "誰敢越過我這把叉？",
+"yue": "邊個夠膽過我條叉？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yecha[0][1]",
+"ctx": "key=n30_yecha"
+}
+]
+},
+{
+"key": "quest.95d1bfdbfc",
+"zh": "我。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yecha[1][1]",
+"ctx": "key=n30_yecha"
+}
+]
+},
+{
+"key": "quest.63deef52b1",
+"zh": "……你真的走過來了。",
+"yue": "……你真係行過嚟喎。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yecha[2][1]",
+"ctx": "key=n30_yecha"
+}
+]
+},
+{
+"key": "quest.73b24e6145",
+"zh": "你守了多久？",
+"yue": "你守咗幾耐？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yecha[3][1]",
+"ctx": "key=n30_yecha"
+}
+]
+},
+{
+"key": "quest.e6a6f82c84",
+"zh": "不記得了。沒人叫我下班，我就一直守。",
+"yue": "唔記得。冇人叫我收工，我就一直守。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yecha[4][1]",
+"ctx": "key=n30_yecha"
+}
+]
+},
+{
+"key": "quest.0d5a3b62e2",
+"zh": "現在叫你了。下班，回村守夜，有輪班。",
+"yue": "而家叫你。收工，返村守夜，有輪更。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yecha[5][1]",
+"ctx": "key=n30_yecha"
+}
+]
+},
+{
+"key": "quest.d869f04239",
+"zh": "好熱……有沒有凍檸檬茶？",
+"yue": "好熱……有冇凍檸茶？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanba[0][1]",
+"ctx": "key=n30_hanba"
+}
+]
+},
+{
+"key": "quest.599d5ae566",
+"zh": "你走到哪，哪裡就乾。",
+"yue": "你行到邊，邊度就乾。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanba[1][1]",
+"ctx": "key=n30_hanba"
+}
+]
+},
+{
+"key": "quest.b18d2e64c4",
+"zh": "所以我沒有朋友。人人看到我都關門。",
+"yue": "所以我冇朋友。人人見我都閂門。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanba[2][1]",
+"ctx": "key=n30_hanba"
+}
+]
+},
+{
+"key": "quest.e164c270f6",
+"zh": "少爺，我們可以叫他幫忙曬糯米。",
+"yue": "少爺，我哋可以叫佢幫手曬糯米。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanba[3][1]",
+"ctx": "key=n30_hanba"
+}
+]
+},
+{
+"key": "quest.6ba981d9a6",
+"zh": "……曬米？有人要我幫忙？",
+"yue": "……曬米？有人要我幫手？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanba[4][1]",
+"ctx": "key=n30_hanba"
+}
+]
+},
+{
+"key": "quest.2afebb5334",
+"zh": "唧！唧唧！",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_pelesit[0][1]",
+"ctx": "key=n30_pelesit"
+}
+]
+},
+{
+"key": "quest.d24aff8edc",
+"zh": "他說：他以前的主人總是派他出去害人，他其實只想唱歌。",
+"yue": "佢話：佢以前個主人成日派佢出去搞人，佢其實淨係想唱歌。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_pelesit[1][1]",
+"ctx": "key=n30_pelesit"
+}
+]
+},
+{
+"key": "quest.4ebfddb959",
+"zh": "我們村晚上很安靜，正適合唱歌。",
+"yue": "我哋村夜晚好靜，啱晒唱歌。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_pelesit[2][1]",
+"ctx": "key=n30_pelesit"
+}
+]
+},
+{
+"key": "quest.550b08bfe9",
+"zh": "唧唧唧唧唧！",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_pelesit[3][1]",
+"ctx": "key=n30_pelesit"
+}
+]
+},
+{
+"key": "quest.75cf788de9",
+"zh": "他說：成交。",
+"yue": "佢話：成交。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_pelesit[4][1]",
+"ctx": "key=n30_pelesit"
+}
+]
+},
+{
+"key": "quest.90ab005bde",
+"zh": "捧穩瓶子呀，不要打破！",
+"yue": "捧穩個樽呀，唔好打爛！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_polong[0][1]",
+"ctx": "key=n30_polong"
+}
+]
+},
+{
+"key": "quest.6e74001d5c",
+"zh": "你可以出來的。",
+"yue": "你可以出嚟㗎。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_polong[1][1]",
+"ctx": "key=n30_polong"
+}
+]
+},
+{
+"key": "quest.debc94ebce",
+"zh": "出來？……我在瓶子裡住了幾十年，外面好大，我怕。",
+"yue": "出嚟？……我喺樽入面住咗幾十年，出面好大，我驚。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_polong[2][1]",
+"ctx": "key=n30_polong"
+}
+]
+},
+{
+"key": "quest.0507b68504",
+"zh": "那連瓶子一起帶回村。你想出來再出來。",
+"yue": "咁連個樽一齊帶返村。你想出嚟先出嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_polong[3][1]",
+"ctx": "key=n30_polong"
+}
+]
+},
+{
+"key": "quest.d97bc3a5ea",
+"zh": "……你不會用手指的血餵我？",
+"yue": "……你唔會用手指血餵我？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_polong[4][1]",
+"ctx": "key=n30_polong"
+}
+]
+},
+{
+"key": "quest.09f71cef36",
+"zh": "我們村餵壽包。",
+"yue": "我哋村餵壽包。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_polong[5][1]",
+"ctx": "key=n30_polong"
+}
+]
+},
+{
+"key": "quest.683f281c65",
+"zh": "我不碰。不過你的頭髮都拖到地上，會絆倒。",
+"yue": "我唔掂。不過你啲頭髮拖晒落地，會絆親。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jenglot[1][1]",
+"ctx": "key=n30_jenglot"
+}
+]
+},
+{
+"key": "quest.26dee64a5b",
+"zh": "……沒有人幫我梳過。",
+"yue": "……冇人幫我梳過。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jenglot[2][1]",
+"ctx": "key=n30_jenglot"
+}
+]
+},
+{
+"key": "quest.64ff6803a8",
+"zh": "我會梳。我梳過很多紙紮娃娃。",
+"yue": "我識梳。我梳過好多紙紮公仔。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jenglot[3][1]",
+"ctx": "key=n30_jenglot"
+}
+]
+},
+{
+"key": "quest.469fe681f9",
+"zh": "（坐下，乖乖讓小紙梳頭）……輕一點。",
+"yue": "（坐低，乖乖俾小紙梳頭）……輕手啲。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jenglot[4][1]",
+"ctx": "key=n30_jenglot"
+}
+]
+},
+{
+"key": "quest.05fe7239dd",
+"zh": "（抬頭）……好高。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hantugalah[1][1]",
+"ctx": "key=n30_hantugalah"
+}
+]
+},
+{
+"key": "quest.eb411436d4",
+"zh": "我高到沒房子住得下，沒門走得進去。一輩子都站在外面。",
+"yue": "我高到冇屋住得落，冇門行得入。成世都企喺出面。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hantugalah[2][1]",
+"ctx": "key=n30_hantugalah"
+}
+]
+},
+{
+"key": "quest.3b6b40585f",
+"zh": "我們村的鬼宅沒有屋頂。",
+"yue": "我哋村鬼宅冇屋頂。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hantugalah[3][1]",
+"ctx": "key=n30_hantugalah"
+}
+]
+},
+{
+"key": "quest.b81037974a",
+"zh": "……沒有屋頂？那我終於可以進屋了。",
+"yue": "……冇屋頂？咁我終於可以入屋喇。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hantugalah[4][1]",
+"ctx": "key=n30_hantugalah"
+}
+]
+},
+{
+"key": "quest.ccb498e1c4",
+"zh": "喀喀……等我把手裝回去先。",
+"yue": "喀喀……等我裝返隻手先。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jerangkung[0][1]",
+"ctx": "key=n30_jerangkung"
+}
+]
+},
+{
+"key": "quest.690c51d5b0",
+"zh": "你常常掉骨頭？",
+"yue": "你成日甩骨？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jerangkung[1][1]",
+"ctx": "key=n30_jerangkung"
+}
+]
+},
+{
+"key": "quest.9b503ad07f",
+"zh": "一走快就掉。我現在左手是別人的，右腳是一隻雞的。",
+"yue": "一行快啲就甩。我而家左手係人哋嘅，右腳係隻雞嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jerangkung[2][1]",
+"ctx": "key=n30_jerangkung"
+}
+]
+},
+{
+"key": "quest.26630c915d",
+"zh": "少爺，我們可以用膠水。",
+"yue": "少爺，我哋可以用膠水。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jerangkung[3][1]",
+"ctx": "key=n30_jerangkung"
+}
+]
+},
+{
+"key": "quest.532c82fe8b",
+"zh": "……膠水？我散了一百年，原來一支膠水就搞定？",
+"yue": "……膠水？我散咗一百年，原來一枝膠水就搞掂？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_jerangkung[4][1]",
+"ctx": "key=n30_jerangkung"
+}
+]
+},
+{
+"key": "quest.00819e8354",
+"zh": "你看不到我，但我一直在這裡。",
+"yue": "你睇唔到我，但我一直喺度。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_bunian[0][1]",
+"ctx": "key=n30_bunian"
+}
+]
+},
+{
+"key": "quest.e6d99ad1a9",
+"zh": "你在哪？",
+"yue": "你喺邊？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_bunian[1][1]",
+"ctx": "key=n30_bunian"
+}
+]
+},
+{
+"key": "quest.0328c67482",
+"zh": "在你旁邊。我跟著你巡了三晚。",
+"yue": "喺你隔籬。我跟住你巡咗三晚。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_bunian[2][1]",
+"ctx": "key=n30_bunian"
+}
+]
+},
+{
+"key": "quest.08989312ad",
+"zh": "為什麼不出聲？",
+"yue": "點解唔出聲？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_bunian[3][1]",
+"ctx": "key=n30_bunian"
+}
+]
+},
+{
+"key": "quest.b7dde05b62",
+"zh": "因為從來沒人問我想不想進村。你是第一個問「你在哪」的人。",
+"yue": "因為冇人問過我想唔想入村。你係第一個問「你喺邊」嘅人。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_bunian[4][1]",
+"ctx": "key=n30_bunian"
+}
+]
+},
+{
+"key": "quest.7443eeae5a",
+"zh": "你的主人呢？",
+"yue": "你主人呢？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanturaya[1][1]",
+"ctx": "key=n30_hanturaya"
+}
+]
+},
+{
+"key": "quest.1efab651fa",
+"zh": "死了。他死前想把我傳給別人，沒人肯要。",
+"yue": "死咗。佢死之前想將我傳俾人，冇人肯要。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanturaya[2][1]",
+"ctx": "key=n30_hanturaya"
+}
+]
+},
+{
+"key": "quest.a2afabeb78",
+"zh": "我們村沒有主人，只有同事。",
+"yue": "我哋村冇主人，只有同事。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanturaya[3][1]",
+"ctx": "key=n30_hanturaya"
+}
+]
+},
+{
+"key": "quest.0b217687bf",
+"zh": "……同事？那沒人叫我做事的時候，我做什麼？",
+"yue": "……同事？咁冇人叫我做嘢嘅時候，我做咩？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanturaya[4][1]",
+"ctx": "key=n30_hanturaya"
+}
+]
+},
+{
+"key": "quest.a9558d75eb",
+"zh": "休息。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hanturaya[5][1]",
+"ctx": "key=n30_hanturaya"
+}
+]
+},
+{
+"key": "quest.01a10729eb",
+"zh": "是餓鬼王。",
+"yue": "係餓鬼王。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_genderuwo[1][1]",
+"ctx": "key=n30_genderuwo"
+}
+]
+},
+{
+"key": "quest.eb7335543e",
+"zh": "……我就知道！",
+"yue": "……我就知！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_genderuwo[2][1]",
+"ctx": "key=n30_genderuwo"
+}
+]
+},
+{
+"key": "quest.05d95b3412",
+"zh": "回村，我賠你一串。",
+"yue": "返村，我賠你一梳。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_genderuwo[3][1]",
+"ctx": "key=n30_genderuwo"
+}
+]
+},
+{
+"key": "quest.a393bb88c7",
+"zh": "一串？……（抓頭）你是好人。全身的毛都說你是好人。",
+"yue": "一梳？……（搔頭）你係好人。全身毛都話你係好人。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_genderuwo[4][1]",
+"ctx": "key=n30_genderuwo"
+}
+]
+},
+{
+"key": "quest.b8fdaaed30",
+"zh": "借個胸口坐一下而已，不用那麼怕。",
+"yue": "借個胸口坐吓啫，唔使咁驚。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_phiam[0][1]",
+"ctx": "key=n30_phiam"
+}
+]
+},
+{
+"key": "quest.4dd9ad74b2",
+"zh": "你整晚坐在人家胸口，人家怎麼睡？",
+"yue": "你成晚坐人哋心口，人哋點瞓？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_phiam[1][1]",
+"ctx": "key=n30_phiam"
+}
+]
+},
+{
+"key": "quest.568022ddf9",
+"zh": "我也不想。不過我沒有椅子。",
+"yue": "我都唔想。不過我冇凳。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_phiam[2][1]",
+"ctx": "key=n30_phiam"
+}
+]
+},
+{
+"key": "quest.9315c2aa1a",
+"zh": "……我們村有椅子。",
+"yue": "……我哋村有凳。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_phiam[3][1]",
+"ctx": "key=n30_phiam"
+}
+]
+},
+{
+"key": "quest.634d63b80c",
+"zh": "真的？有靠背那種？",
+"yue": "真係？有靠背嗰種？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_phiam[4][1]",
+"ctx": "key=n30_phiam"
+}
+]
+},
+{
+"key": "quest.0bf12cbf43",
+"zh": "你的腳為什麼是反的？",
+"yue": "你對腳點解係反嘅？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_churel[1][1]",
+"ctx": "key=n30_churel"
+}
+]
+},
+{
+"key": "quest.e52d175168",
+"zh": "我死的時候，好想回家。可是我越走，離家越遠。",
+"yue": "我死嗰陣，好想返屋企。但係我越行，離屋企越遠。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_churel[2][1]",
+"ctx": "key=n30_churel"
+}
+]
+},
+{
+"key": "quest.3d027da138",
+"zh": "那往反方向走，不就回到家了？",
+"yue": "咁行反方向，咪返到屋企？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_churel[3][1]",
+"ctx": "key=n30_churel"
+}
+]
+},
+{
+"key": "quest.4d24905356",
+"zh": "……（想了很久）……你為什麼不早點說？",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_churel[4][1][0]",
+"ctx": "key=n30_churel"
+}
+]
+},
+{
+"key": "quest.a42a9aaf69",
+"zh": "……（想了很久）……你為什麼不早點說？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_churel[4][1][1]",
+"ctx": "key=n30_churel"
+}
+]
+},
+{
+"key": "quest.e2757cb5c4",
+"zh": "你是不是常常帶人迷路？",
+"yue": "你係咪成日帶人蕩失路？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_tikbalang[1][1]",
+"ctx": "key=n30_tikbalang"
+}
+]
+},
+{
+"key": "quest.eb4bbd48d7",
+"zh": "不是我想。我的腿太長，走一步，別人要走十步，他們跟不上就迷路了。",
+"yue": "唔係我想。我對腳太長，行一步，人哋要行十步，佢哋跟唔上就蕩失。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_tikbalang[2][1]",
+"ctx": "key=n30_tikbalang"
+}
+]
+},
+{
+"key": "quest.6dc6a3e02a",
+"zh": "回村，我教你走慢一點。",
+"yue": "返村，我教你行慢啲。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_tikbalang[3][1]",
+"ctx": "key=n30_tikbalang"
+}
+]
+},
+{
+"key": "quest.474cb0130d",
+"zh": "走慢一點？……我從來沒試過。",
+"yue": "行慢啲？……我從來冇試過。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_tikbalang[4][1]",
+"ctx": "key=n30_tikbalang"
+}
+]
+},
+{
+"key": "quest.1cc0a3d99e",
+"zh": "他早就下班了。",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maenak[1][1][0]",
+"ctx": "key=n30_maenak"
+}
+]
+},
+{
+"key": "quest.7e1bc3794e",
+"zh": "他早就下班了。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maenak[1][1][1]",
+"ctx": "key=n30_maenak"
+}
+]
+},
+{
+"key": "quest.73f2ee0922",
+"zh": "那他為什麼不回來？",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maenak[2][1][0]",
+"ctx": "key=n30_maenak"
+}
+]
+},
+{
+"key": "quest.19c824e6dc",
+"zh": "那他為什麼不回來？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maenak[2][1][1]",
+"ctx": "key=n30_maenak"
+}
+]
+},
+{
+"key": "quest.1bde0918e1",
+"zh": "我不知道。不過我們村，每個人下班都會回來吃飯。",
+"yue": "我唔知。不過我哋村，個個收工都會返嚟食飯。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maenak[3][1]",
+"ctx": "key=n30_maenak"
+}
+]
+},
+{
+"key": "quest.8bf5e3539f",
+"zh": "……我可以幫你們煮。煮好，等你們回來。",
+"yue": "……我可以幫你哋煮。煮好，等你哋返。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_maenak[4][1]",
+"ctx": "key=n30_maenak"
+}
+]
+},
+{
+"key": "quest.9db7c89a26",
+"zh": "白天我是普通人的。",
+"yue": "日頭我係普通人嚟㗎。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_aswang[0][1]",
+"ctx": "key=n30_aswang"
+}
+]
+},
+{
+"key": "quest.021aa269f5",
+"zh": "陰間沒有白天。",
+"yue": "陰間冇日頭。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_aswang[1][1]",
+"ctx": "key=n30_aswang"
+}
+]
+},
+{
+"key": "quest.cf454a1d23",
+"zh": "……那我一直都是晚上的樣子？",
+"yue": "……咁我一直都係夜晚個樣？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_aswang[2][1]",
+"ctx": "key=n30_aswang"
+}
+]
+},
+{
+"key": "quest.427848edc4",
+"zh": "你晚上的樣子也挺好看的。",
+"yue": "你夜晚個樣都幾好睇。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_aswang[3][1]",
+"ctx": "key=n30_aswang"
+}
+]
+},
+{
+"key": "quest.63eaa0e37d",
+"zh": "（第一次不用變回白天的樣子）……謝謝。",
+"yue": "（第一次唔使變返日頭個樣）……多謝。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_aswang[4][1]",
+"ctx": "key=n30_aswang"
+}
+]
+},
+{
+"key": "quest.b38e408f35",
+"zh": "先猜猜：什麼東西越洗越髒？",
+"yue": "估吓先：乜嘢越洗越污糟？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_vetala[0][1]",
+"ctx": "key=n30_vetala"
+}
+]
+},
+{
+"key": "quest.ee1f124a6a",
+"zh": "水。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_vetala[1][1]",
+"ctx": "key=n30_vetala"
+}
+]
+},
+{
+"key": "quest.4161906d93",
+"zh": "我生前公司茶水間那塊抹布。",
+"yue": "我生前公司茶水間嗰塊抹枱布。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_vetala[3][1]",
+"ctx": "key=n30_vetala"
+}
+]
+},
+{
+"key": "quest.cb27b257c5",
+"zh": "（從樹上掉下來）……一千年來第一個猜中的。我跟你。",
+"yue": "（從樹上跌咗落嚟）……一千年嚟第一個估中嘅。我跟你。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_vetala[4][1]",
+"ctx": "key=n30_vetala"
+}
+]
+},
+{
+"key": "quest.bb160d6a3c",
+"zh": "你一叫，就有人死？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_banshee[1][1]",
+"ctx": "key=n30_banshee"
+}
+]
+},
+{
+"key": "quest.bc85ad02d6",
+"zh": "不是我叫了才有人死，是有人快死了我才叫。我是報信，不是兇手。",
+"yue": "唔係我叫咗先有人死，係有人就快死我先叫。我係報信，唔係兇手。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_banshee[2][1]",
+"ctx": "key=n30_banshee"
+}
+]
+},
+{
+"key": "quest.30a821af4e",
+"zh": "我們村每個都死了。你叫不叫都沒差。",
+"yue": "我哋村個個都死咗。你叫唔叫都冇所謂。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_banshee[3][1]",
+"ctx": "key=n30_banshee"
+}
+]
+},
+{
+"key": "quest.2023764946",
+"zh": "……那我終於可以唱歌，不用報喪了？",
+"yue": "……咁我終於可以唱歌，唔使報喪？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_banshee[4][1]",
+"ctx": "key=n30_banshee"
+}
+]
+},
+{
+"key": "quest.0ecdb711e8",
+"zh": "下雨了！帶我出門吧！",
+"yue": "落雨喇！帶埋我出街啦！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kasaobake[0][1]",
+"ctx": "key=n30_kasaobake"
+}
+]
+},
+{
+"key": "quest.bf2f5a697c",
+"zh": "你是不是被人丟了？",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kasaobake[1][1][0]",
+"ctx": "key=n30_kasaobake"
+}
+]
+},
+{
+"key": "quest.ee08317ab4",
+"zh": "你是不是被人丟了？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kasaobake[1][1][1]",
+"ctx": "key=n30_kasaobake"
+}
+]
+},
+{
+"key": "quest.d1c61f625a",
+"zh": "我是被遺忘了。遺忘和不要是不一樣的！",
+"yue": "我俾人遺留咗。遺留同唔要唔同㗎！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kasaobake[2][1]",
+"ctx": "key=n30_kasaobake"
+}
+]
+},
+{
+"key": "quest.c50b431ce3",
+"zh": "好，遺忘。我們村有傘架。",
+"yue": "好，遺留。我哋村有傘架。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kasaobake[3][1]",
+"ctx": "key=n30_kasaobake"
+}
+]
+},
+{
+"key": "quest.c2d6abf258",
+"zh": "傘架！（單腳跳了三下）我有家了！",
+"yue": "傘架！（單腳跳咗三下）我有屋企喇！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kasaobake[4][1]",
+"ctx": "key=n30_kasaobake"
+}
+]
+},
+{
+"key": "quest.be98c2c361",
+"zh": "你破了一個洞。",
+"yue": "你破咗個窿。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chochin[1][1]",
+"ctx": "key=n30_chochin"
+}
+]
+},
+{
+"key": "quest.7d6055d5f7",
+"zh": "所以我的嘴很大。不過我還照得亮。",
+"yue": "所以我把口好大。不過我仲照得光。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chochin[2][1]",
+"ctx": "key=n30_chochin"
+}
+]
+},
+{
+"key": "quest.8b85da68e4",
+"zh": "我們村晚上很黑。",
+"yue": "我哋村夜晚好黑。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chochin[3][1]",
+"ctx": "key=n30_chochin"
+}
+]
+},
+{
+"key": "quest.6af74018de",
+"zh": "那我正合適。我照著你們回家。",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chochin[4][1][0]",
+"ctx": "key=n30_chochin"
+}
+]
+},
+{
+"key": "quest.67b7892428",
+"zh": "那我正合適。我照著你們回家。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chochin[4][1][1]",
+"ctx": "key=n30_chochin"
+}
+]
+},
+{
+"key": "quest.0d06ef82b2",
+"zh": "有沒有青瓜？",
+"yue": "有冇青瓜呀？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kappa[0][1]",
+"ctx": "key=n30_kappa"
+}
+]
+},
+{
+"key": "quest.995f934fd0",
+"zh": "有糯米，有壽包。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kappa[1][1]",
+"ctx": "key=n30_kappa"
+}
+]
+},
+{
+"key": "quest.1d0f2aa352",
+"zh": "……青瓜呢？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kappa[2][1]",
+"ctx": "key=n30_kappa"
+}
+]
+},
+{
+"key": "quest.3afc16486d",
+"zh": "我們可以在糯米田旁邊種。",
+"yue": "我哋可以喺糯米田旁邊種。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kappa[3][1]",
+"ctx": "key=n30_kappa"
+}
+]
+},
+{
+"key": "quest.50e8ce006a",
+"zh": "（頭頂的碟子立刻濕了）你們是好人！我幫你們澆水！",
+"yue": "（頭頂個碟即刻濕咗）你哋係好人！我幫你哋淋水！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kappa[4][1]",
+"ctx": "key=n30_kappa"
+}
+]
+},
+{
+"key": "quest.6ab9a89fcd",
+"zh": "我的樣子是不是很普通？",
+"yue": "我個樣係咪好普通？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_nopperabo[0][1]",
+"ctx": "key=n30_nopperabo"
+}
+]
+},
+{
+"key": "quest.150cb1b1ac",
+"zh": "你沒有臉。",
+"yue": "你冇樣。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_nopperabo[1][1]",
+"ctx": "key=n30_nopperabo"
+}
+]
+},
+{
+"key": "quest.f44c012d94",
+"zh": "所以我上班十年，沒一個同事記得我。",
+"yue": "所以我返工十年，冇一個同事記得我。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_nopperabo[2][1]",
+"ctx": "key=n30_nopperabo"
+}
+]
+},
+{
+"key": "quest.8418da1be2",
+"zh": "我幫你畫一個？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_nopperabo[3][1]",
+"ctx": "key=n30_nopperabo"
+}
+]
+},
+{
+"key": "quest.240e5ba1c0",
+"zh": "……畫一個笑的。我生前沒時間笑。",
+"yue": "……畫一個笑嘅。我生前唔夠時間笑。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_nopperabo[4][1]",
+"ctx": "key=n30_nopperabo"
+}
+]
+},
+{
+"key": "quest.54f0c58ec1",
+"zh": "它伸到哪去了？",
+"yue": "佢伸咗去邊？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_rokurokubi[1][1]",
+"ctx": "key=n30_rokurokubi"
+}
+]
+},
+{
+"key": "quest.87f7e51e48",
+"zh": "隔壁家。它總是伸去看別人家的電視。",
+"yue": "隔籬屋。佢成日伸去睇人哋屋企嘅電視。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_rokurokubi[2][1]",
+"ctx": "key=n30_rokurokubi"
+}
+]
+},
+{
+"key": "quest.f4cd0d2245",
+"zh": "我們村沒有電視。",
+"yue": "我哋村冇電視。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_rokurokubi[3][1]",
+"ctx": "key=n30_rokurokubi"
+}
+]
+},
+{
+"key": "quest.af1272b049",
+"zh": "……那它可能終於肯睡了。",
+"yue": "……咁佢可能終於肯瞓。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_rokurokubi[4][1]",
+"ctx": "key=n30_rokurokubi"
+}
+]
+},
+{
+"key": "quest.2dfbee34ad",
+"zh": "我漂不漂亮？",
+"yue": "我靚唔靚？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kuchisake[0][1]",
+"ctx": "key=n30_kuchisake"
+}
+]
+},
+{
+"key": "quest.676432ddff",
+"zh": "你問了多少人？",
+"yue": "你問咗幾多個人？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kuchisake[1][1]",
+"ctx": "key=n30_kuchisake"
+}
+]
+},
+{
+"key": "quest.cf3d99056d",
+"zh": "四十幾年，幾萬個。他們說漂亮也死，說不漂亮也死。",
+"yue": "四十幾年，幾萬個。佢哋答靚又死，答唔靚又死。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kuchisake[2][1]",
+"ctx": "key=n30_kuchisake"
+}
+]
+},
+{
+"key": "quest.02272ced2f",
+"zh": "我回答：你想怎麼回答都可以。",
+"yue": "我答：你想點答都得。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kuchisake[3][1]",
+"ctx": "key=n30_kuchisake"
+}
+]
+},
+{
+"key": "quest.0f04d2520b",
+"zh": "……（拿下口罩）沒人這樣回答過。",
+"yue": "……（除低口罩）冇人咁答過。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_kuchisake[4][1]",
+"ctx": "key=n30_kuchisake"
+}
+]
+},
+{
+"key": "quest.0a484f1e3b",
+"zh": "……好冷。",
+"yue": "……好凍。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yukionna[1][1]",
+"ctx": "key=n30_yukionna"
+}
+]
+},
+{
+"key": "quest.a261289f9e",
+"zh": "對不起。我一說話就下雪。",
+"yue": "對唔住。我一講嘢就落雪。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yukionna[2][1]",
+"ctx": "key=n30_yukionna"
+}
+]
+},
+{
+"key": "quest.16f6e61fd7",
+"zh": "少爺，夏天我們可以請她進倉庫，壽包不會壞。",
+"yue": "少爺，夏天我哋可以請佢入倉庫，啲壽包唔會壞。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yukionna[3][1]",
+"ctx": "key=n30_yukionna"
+}
+]
+},
+{
+"key": "quest.28dfa32b02",
+"zh": "……有人覺得我有用？（一陣暖風吹過）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yukionna[4][1]",
+"ctx": "key=n30_yukionna"
+}
+]
+},
+{
+"key": "quest.618cb73869",
+"zh": "你想要什麼？",
+"yue": "你想要乜？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hannya[1][1]",
+"ctx": "key=n30_hannya"
+}
+]
+},
+{
+"key": "quest.37b65d0214",
+"zh": "……我不知道。我只知道別人有。",
+"yue": "……我唔知。我淨係知人哋有。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hannya[2][1]",
+"ctx": "key=n30_hannya"
+}
+]
+},
+{
+"key": "quest.ef90ac75c0",
+"zh": "回村住一陣子，想到自己要什麼，再告訴我。",
+"yue": "返村住一排，諗到自己想要乜，再話我知。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hannya[3][1]",
+"ctx": "key=n30_hannya"
+}
+]
+},
+{
+"key": "quest.0aff98e5e7",
+"zh": "（雙角慢慢縮小了一點）……好。",
+"yue": "（雙角慢慢縮細咗少少）……好。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_hannya[4][1]",
+"ctx": "key=n30_hannya"
+}
+]
+},
+{
+"key": "quest.cfd556cbbe",
+"zh": "……我們是很多個人。",
+"yue": "……我哋係好多個人。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_gashadokuro[0][1]",
+"ctx": "key=n30_gashadokuro"
+}
+]
+},
+{
+"key": "quest.b4c10a17fa",
+"zh": "多少個？",
+"yue": "幾多個？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_gashadokuro[1][1]",
+"ctx": "key=n30_gashadokuro"
+}
+]
+},
+{
+"key": "quest.73ff27ce9b",
+"zh": "數不完。沒人幫我們下葬，所以我們拼在一起，至少不孤單。",
+"yue": "數唔晒。冇人幫我哋落葬，所以我哋砌埋一齊，至少唔孤單。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_gashadokuro[2][1]",
+"ctx": "key=n30_gashadokuro"
+}
+]
+},
+{
+"key": "quest.b56be1f928",
+"zh": "我們村有地方。每一個都有位置。",
+"yue": "我哋村有地方。每一個都有位。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_gashadokuro[3][1]",
+"ctx": "key=n30_gashadokuro"
+}
+]
+},
+{
+"key": "quest.6e660adb58",
+"zh": "（巨大的骨架慢慢跪下）……每一個？",
+"yue": "（巨大的骨架慢慢跪低）……每一個？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_gashadokuro[4][1]",
+"ctx": "key=n30_gashadokuro"
+}
+]
+},
+{
+"key": "quest.f5d6868ee7",
+"zh": "你拍了幾張？",
+"yue": "你影咗幾多張？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zipai[1][1]",
+"ctx": "key=n30_zipai"
+}
+]
+},
+{
+"key": "quest.ab2271cccf",
+"zh": "今晚？三百張。沒有一張有我，因為鬼拍不到。",
+"yue": "今晚？三百張。冇一張有我，因為鬼影唔到。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zipai[2][1]",
+"ctx": "key=n30_zipai"
+}
+]
+},
+{
+"key": "quest.fdf9fda02a",
+"zh": "那你還拍？",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zipai[3][1][0]",
+"ctx": "key=n30_zipai"
+}
+]
+},
+{
+"key": "quest.14096052e0",
+"zh": "那你還拍？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zipai[3][1][1]",
+"ctx": "key=n30_zipai"
+}
+]
+},
+{
+"key": "quest.b85326536b",
+"zh": "習慣了。進你的村之後，我試試拍別人。",
+"yue": "習慣咗。入你村之後，我試吓影其他人。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zipai[4][1]",
+"ctx": "key=n30_zipai"
+}
+]
+},
+{
+"key": "quest.00cd89a365",
+"zh": "哈哈哈……對不起……哈哈……我停不下來……",
+"yue": "哈哈哈……對唔住……哈哈……我停唔到……",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiaosi[0][1]",
+"ctx": "key=n30_xiaosi"
+}
+]
+},
+{
+"key": "quest.4d214855b7",
+"zh": "你笑了多久？",
+"yue": "你笑咗幾耐？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiaosi[1][1]",
+"ctx": "key=n30_xiaosi"
+}
+]
+},
+{
+"key": "quest.967974d19f",
+"zh": "從那場脫口秀……哈……笑到現在……",
+"yue": "由嗰場棟篤笑……哈……笑到而家……",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiaosi[2][1]",
+"ctx": "key=n30_xiaosi"
+}
+]
+},
+{
+"key": "quest.c05f8c77c1",
+"zh": "那場很好笑？",
+"yue": "嗰場好好笑？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiaosi[3][1]",
+"ctx": "key=n30_xiaosi"
+}
+]
+},
+{
+"key": "quest.0d288deeeb",
+"zh": "其實……哈……很無聊。我是怕冷場才笑的。",
+"yue": "其實……哈……好悶。我係驚冷場先笑。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiaosi[4][1]",
+"ctx": "key=n30_xiaosi"
+}
+]
+},
+{
+"key": "quest.3bfbfd5243",
+"zh": "叮！檢測到員工情緒穩定正面。建議派去前台。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiaosi[5][1]",
+"ctx": "key=n30_xiaosi"
+}
+]
+},
+{
+"key": "quest.eefa88f3a7",
+"zh": "（指著喉嚨）……嗯！嗯嗯！",
+"yue": "（指住喉嚨）……嗯！嗯嗯！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yesi[0][1]",
+"ctx": "key=n30_yesi"
+}
+]
+},
+{
+"key": "quest.91734b9bb5",
+"zh": "少爺，他說：不要給他湯圓。",
+"yue": "少爺，佢話：唔好俾湯圓佢。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yesi[1][1]",
+"ctx": "key=n30_yesi"
+}
+]
+},
+{
+"key": "quest.0cbf423dee",
+"zh": "我們村沒有湯圓。",
+"yue": "我哋村冇湯圓。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yesi[2][1]",
+"ctx": "key=n30_yesi"
+}
+]
+},
+{
+"key": "quest.b970eb2e02",
+"zh": "（鬆了一口氣）……嗯。",
+"yue": "（鬆咗一口氣）……嗯。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yesi[3][1]",
+"ctx": "key=n30_yesi"
+}
+]
+},
+{
+"key": "quest.32183fec09",
+"zh": "他說：那冬至怎麼過？",
+"yue": "佢話：咁冬至點過？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yesi[4][1]",
+"ctx": "key=n30_yesi"
+}
+]
+},
+{
+"key": "quest.04b12b6c4c",
+"zh": "老闆，你們村……有沒有廁所？",
+"yue": "老闆，你哋村……有冇廁所？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shidu[0][1]",
+"ctx": "key=n30_shidu"
+}
+]
+},
+{
+"key": "quest.0ae9918dbf",
+"zh": "有。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shidu[1][1]",
+"ctx": "key=n30_shidu"
+}
+]
+},
+{
+"key": "quest.5fae312e4a",
+"zh": "近不近？",
+"yue": "近唔近？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shidu[2][1]",
+"ctx": "key=n30_shidu"
+}
+]
+},
+{
+"key": "quest.ed689e1718",
+"zh": "就在包子鋪隔壁。",
+"yue": "就喺包子鋪隔籬。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shidu[3][1]",
+"ctx": "key=n30_shidu"
+}
+]
+},
+{
+"key": "quest.f42efc23ed",
+"zh": "好。我收編。我不能再在離廁所太遠的地方工作。",
+"yue": "好。我收編。我唔可以再喺離廁所太遠嘅地方做嘢。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shidu[4][1]",
+"ctx": "key=n30_shidu"
+}
+]
+},
+{
+"key": "quest.6f8d0b04a6",
+"zh": "你知道自己死了嗎？",
+"yue": "你知唔知自己死咗？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_daji[1][1]",
+"ctx": "key=n30_daji"
+}
+]
+},
+{
+"key": "quest.fbd211ab6d",
+"zh": "知道。不過我那局還沒打完。",
+"yue": "知。不過我嗰局未打完。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_daji[2][1]",
+"ctx": "key=n30_daji"
+}
+]
+},
+{
+"key": "quest.3088001254",
+"zh": "我們村沒有網吧。",
+"yue": "我哋村冇網吧。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_daji[3][1]",
+"ctx": "key=n30_daji"
+}
+]
+},
+{
+"key": "quest.7b36d9d586",
+"zh": "……沒有網吧？那我……可能睡得著？",
+"yue": "……冇網吧？咁我……可能會瞓得著？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_daji[4][1]",
+"ctx": "key=n30_daji"
+}
+]
+},
+{
+"key": "quest.285172f8fd",
+"zh": "哇！！！……哦，是人。",
+"yue": "嘩！！！……哦，係人。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiasi[0][1]",
+"ctx": "key=n30_xiasi"
+}
+]
+},
+{
+"key": "quest.e8846b3e7e",
+"zh": "我是鬼。",
+"yue": "我係鬼。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiasi[1][1]",
+"ctx": "key=n30_xiasi"
+}
+]
+},
+{
+"key": "quest.66b3aff270",
+"zh": "嘩！！！",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiasi[2][1][0]",
+"ctx": "key=n30_xiasi"
+}
+]
+},
+{
+"key": "quest.8b14debf46",
+"zh": "哇！！！",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiasi[2][1][1]",
+"ctx": "key=n30_xiasi"
+}
+]
+},
+{
+"key": "quest.13c22bc3fc",
+"zh": "少爺，他連自己的影子都怕。",
+"yue": "少爺，佢連自己影子都驚。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiasi[3][1]",
+"ctx": "key=n30_xiasi"
+}
+]
+},
+{
+"key": "quest.ddab1074d2",
+"zh": "……回村，我叫貓不要跳上你肩膀。",
+"yue": "……返村，我叫隻貓唔好跳上你膊頭。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiasi[4][1]",
+"ctx": "key=n30_xiasi"
+}
+]
+},
+{
+"key": "quest.637556797f",
+"zh": "你們村有貓？！哇！！！",
+"yue": "你哋村有貓？！嘩！！！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiasi[5][1]",
+"ctx": "key=n30_xiasi"
+}
+]
+},
+{
+"key": "quest.ef67456574",
+"zh": "叭叭！借過！我還有三單沒送！",
+"yue": "叭叭！借借！我仲有三單未送！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chehuo[0][1]",
+"ctx": "key=n30_chehuo"
+}
+]
+},
+{
+"key": "quest.a201038c4a",
+"zh": "你已經……送不到了。",
+"yue": "你已經……送唔到喇。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chehuo[1][1]",
+"ctx": "key=n30_chehuo"
+}
+]
+},
+{
+"key": "quest.8ed1640c90",
+"zh": "我知道。不過單上寫著「三十分鐘內送到」，遲了要扣錢。",
+"yue": "我知。不過張單寫住「三十分鐘內送到」，遲咗要扣錢。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chehuo[2][1]",
+"ctx": "key=n30_chehuo"
+}
+]
+},
+{
+"key": "quest.6c5b99208a",
+"zh": "我們村沒有時限。你慢慢走，走到為止。",
+"yue": "我哋村冇時限。你慢慢行，行到為止。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chehuo[3][1]",
+"ctx": "key=n30_chehuo"
+}
+]
+},
+{
+"key": "quest.f2005cb843",
+"zh": "（拿下裂開的安全帽）……慢慢走。我很久沒聽過這四個字了。",
+"yue": "（除低裂咗嘅安全帽）……慢慢行。我好耐冇聽過呢四個字。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chehuo[4][1]",
+"ctx": "key=n30_chehuo"
+}
+]
+},
+{
+"key": "quest.3eeb381e79",
+"zh": "咦？我睡了多久？",
+"yue": "咦？我瞓咗幾耐？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yezi[0][1]",
+"ctx": "key=n30_yezi"
+}
+]
+},
+{
+"key": "quest.4d63171bbc",
+"zh": "應該很久了。",
+"yue": "應該好耐。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yezi[1][1]",
+"ctx": "key=n30_yezi"
+}
+]
+},
+{
+"key": "quest.61a59b9516",
+"zh": "難怪這麼有精神。你們村有沒有樹蔭？",
+"yue": "難怪咁精神。你哋村有冇樹蔭？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yezi[2][1]",
+"ctx": "key=n30_yezi"
+}
+]
+},
+{
+"key": "quest.db87b2fd68",
+"zh": "有槐樹。槐樹不會掉椰子。",
+"yue": "有槐樹。槐樹唔會跌椰子。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yezi[3][1]",
+"ctx": "key=n30_yezi"
+}
+]
+},
+{
+"key": "quest.9a80944032",
+"zh": "好！我要那棵最矮的。",
+"yue": "好！我要嗰棵最矮嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_yezi[4][1]",
+"ctx": "key=n30_yezi"
+}
+]
+},
+{
+"key": "quest.5a88b24e78",
+"zh": "我等了一整季，終於等到它掉下來。",
+"yue": "我等咗成季，終於等到佢跌落嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_liulian[0][1]",
+"ctx": "key=n30_liulian"
+}
+]
+},
+{
+"key": "quest.998b387d91",
+"zh": "……然後呢？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_liulian[1][1]",
+"ctx": "key=n30_liulian"
+}
+]
+},
+{
+"key": "quest.29830c7d70",
+"zh": "然後我沒吃到。",
+"yue": "然後我冇食到。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_liulian[2][1]",
+"ctx": "key=n30_liulian"
+}
+]
+},
+{
+"key": "quest.80e1a4cf72",
+"zh": "我們村有榴槤會。",
+"yue": "我哋村有榴槤會。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_liulian[3][1]",
+"ctx": "key=n30_liulian"
+}
+]
+},
+{
+"key": "quest.c892743030",
+"zh": "（滿臉的刺孔都在發亮）帶路！",
+"yue": "（成塊面嘅刺孔都發亮）帶路！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_liulian[4][1]",
+"ctx": "key=n30_liulian"
+}
+]
+},
+{
+"key": "quest.e3460bb4a6",
+"zh": "你排什麼隊排到中暑？",
+"yue": "你排咩隊排到中暑？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zhongshu[1][1]",
+"ctx": "key=n30_zhongshu"
+}
+]
+},
+{
+"key": "quest.4941ca695b",
+"zh": "限量球鞋。我排第一百個，他們只有九十九雙。",
+"yue": "限量波鞋。我排第一百個，佢哋得九十九對。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zhongshu[2][1]",
+"ctx": "key=n30_zhongshu"
+}
+]
+},
+{
+"key": "quest.2e8ad29d50",
+"zh": "我們村不用排隊。",
+"yue": "我哋村唔使排隊。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zhongshu[3][1]",
+"ctx": "key=n30_zhongshu"
+}
+]
+},
+{
+"key": "quest.d7d9641755",
+"zh": "不用排？……那怎麼分誰先？",
+"yue": "唔使排？……咁點分邊個先？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zhongshu[4][1]",
+"ctx": "key=n30_zhongshu"
+}
+]
+},
+{
+"key": "quest.9eee866a2b",
+"zh": "誰餓誰先。",
+"yue": "邊個餓邊個先。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_zhongshu[5][1]",
+"ctx": "key=n30_zhongshu"
+}
+]
+},
+{
+"key": "quest.41f815dcee",
+"zh": "（打了個嗝）……我還有最後一盤沒吃。",
+"yue": "（打咗個嗝）……我仲有最後一碟未食。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chengsi[0][1]",
+"ctx": "key=n30_chengsi"
+}
+]
+},
+{
+"key": "quest.29c6ff03ec",
+"zh": "你已經吃了幾盤？",
+"yue": "你已經食咗幾多碟？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chengsi[1][1]",
+"ctx": "key=n30_chengsi"
+}
+]
+},
+{
+"key": "quest.6eca379f85",
+"zh": "四十七盤。吃回本才走。",
+"yue": "四十七碟。食夠本先走。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chengsi[2][1]",
+"ctx": "key=n30_chengsi"
+}
+]
+},
+{
+"key": "quest.673e10954a",
+"zh": "我們村吃飯不用錢，所以不用吃回本。",
+"yue": "我哋村食飯唔使錢，所以唔使食夠本。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chengsi[3][1]",
+"ctx": "key=n30_chengsi"
+}
+]
+},
+{
+"key": "quest.88eb7559c9",
+"zh": "……不用吃回本？那我吃飽就能停了？",
+"yue": "……唔使食夠本？咁我食到飽就停得？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chengsi[4][1]",
+"ctx": "key=n30_chengsi"
+}
+]
+},
+{
+"key": "quest.82fb33b01d",
+"zh": "得。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_chengsi[5][1][0]",
+"ctx": "key=n30_chengsi"
+}
+]
+},
+{
+"key": "quest.4a939aa89b",
+"zh": "別管那條蛇，牠不肯鬆口。",
+"yue": "唔好理條蛇，佢唔肯放口。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shedu[0][1]",
+"ctx": "key=n30_shedu"
+}
+]
+},
+{
+"key": "quest.5e62b5b342",
+"zh": "牠咬了你多久？",
+"yue": "佢咬咗你幾耐？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shedu[1][1]",
+"ctx": "key=n30_shedu"
+}
+]
+},
+{
+"key": "quest.a1d3858e6c",
+"zh": "十年。我和牠已經有感情了。",
+"yue": "十年。我同佢已經有感情。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shedu[2][1]",
+"ctx": "key=n30_shedu"
+}
+]
+},
+{
+"key": "quest.af5ac487c7",
+"zh": "少爺，那條蛇在點頭。",
+"yue": "少爺，條蛇點頭。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shedu[3][1]",
+"ctx": "key=n30_shedu"
+}
+]
+},
+{
+"key": "quest.e7ae744b9e",
+"zh": "……兩個一起收。",
+"yue": "……兩個一齊收。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_shedu[4][1]",
+"ctx": "key=n30_shedu"
+}
+]
+},
+{
+"key": "quest.86c9ac7115",
+"zh": "（頭髮劈哩啪啦地響）你好！",
+"yue": "（頭髮霹靂啪嘞咁響）你好！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diansi[0][1]",
+"ctx": "key=n30_diansi"
+}
+]
+},
+{
+"key": "quest.0d6a000e95",
+"zh": "你的頭髮還有電？",
+"yue": "你個頭髮仲有電？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diansi[1][1]",
+"ctx": "key=n30_diansi"
+}
+]
+},
+{
+"key": "quest.3f3b16041b",
+"zh": "有。所以我不能碰水，一碰就閃。",
+"yue": "有。所以我唔可以掂水，一掂就閃。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diansi[2][1]",
+"ctx": "key=n30_diansi"
+}
+]
+},
+{
+"key": "quest.8001478d4e",
+"zh": "少爺，晚上可以叫他站在村口當路燈。",
+"yue": "少爺，夜晚可以叫佢企喺村口做路燈。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diansi[3][1]",
+"ctx": "key=n30_diansi"
+}
+]
+},
+{
+"key": "quest.e864d3ad9f",
+"zh": "路燈？……我一輩子都想有人需要我發光。",
+"yue": "路燈？……我成世都想有人需要我發光。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_diansi[4][1]",
+"ctx": "key=n30_diansi"
+}
+]
+},
+{
+"key": "quest.0d79b7604b",
+"zh": "（牙齒打顫）好……好冷……",
+"yue": "（牙關打震）好……好凍……",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dongsi[0][1]",
+"ctx": "key=n30_dongsi"
+}
+]
+},
+{
+"key": "quest.11603b9d93",
+"zh": "你穿拖鞋短褲去看雪？",
+"yue": "你著拖鞋短褲去睇雪？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dongsi[1][1]",
+"ctx": "key=n30_dongsi"
+}
+]
+},
+{
+"key": "quest.33f618ef33",
+"zh": "我以為雪是暖的……電視裡的人玩得好開心……",
+"yue": "我以為雪係暖嘅……電視入面啲人玩到好開心……",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dongsi[2][1]",
+"ctx": "key=n30_dongsi"
+}
+]
+},
+{
+"key": "quest.96e83b6622",
+"zh": "回村，我們有暖爐。",
+"yue": "返村，我哋有暖爐。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dongsi[3][1]",
+"ctx": "key=n30_dongsi"
+}
+]
+},
+{
+"key": "quest.f94e21290d",
+"zh": "……化寶爐也算？",
+"yue": "……化寶爐都算？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_dongsi[4][1]",
+"ctx": "key=n30_dongsi"
+}
+]
+},
+{
+"key": "quest.98a5b87023",
+"zh": "（冒煙）不要站太近，我還有一點電。",
+"yue": "（冒煙）唔好企咁近，我仲有少少電。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_leipi[0][1]",
+"ctx": "key=n30_leipi"
+}
+]
+},
+{
+"key": "quest.06b5fb2c0f",
+"zh": "你在山頂舉鐵骨傘拍照？",
+"yue": "你喺山頂舉鐵骨遮影相？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_leipi[1][1]",
+"ctx": "key=n30_leipi"
+}
+]
+},
+{
+"key": "quest.87b08e4e55",
+"zh": "那張照片很漂亮。閃電剛好在我頭頂。",
+"yue": "嗰張相好靚。閃電啱啱喺我頭頂。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_leipi[2][1]",
+"ctx": "key=n30_leipi"
+}
+]
+},
+{
+"key": "quest.37aafb555c",
+"zh": "……代價很大。",
+"yue": "……代價好大。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_leipi[3][1]",
+"ctx": "key=n30_leipi"
+}
+]
+},
+{
+"key": "quest.fd17c7b2ea",
+"zh": "值得。下次我會站遠一點。",
+"yue": "值得。下次我會企遠啲。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_leipi[4][1]",
+"ctx": "key=n30_leipi"
+}
+]
+},
+{
+"key": "quest.b63b520efa",
+"zh": "（平平地貼在地上）你好。不要踩到我。",
+"yue": "（平平地貼喺地下）你好。唔好踩我。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiangcai[0][1]",
+"ctx": "key=n30_xiangcai"
+}
+]
+},
+{
+"key": "quest.4b1b4496be",
+"zh": "你……可以站起來嗎？",
+"yue": "你……可以起身嗎？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiangcai[1][1]",
+"ctx": "key=n30_xiangcai"
+}
+]
+},
+{
+"key": "quest.68eec8f6c6",
+"zh": "可以，不過一陣風吹來我就飛走了。",
+"yue": "可以，不過一陣風吹嚟我就飛走。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiangcai[2][1]",
+"ctx": "key=n30_xiangcai"
+}
+]
+},
+{
+"key": "quest.cbeae3d291",
+"zh": "少爺，我們可以把他夾在書裡。",
+"yue": "少爺，我哋可以將佢夾喺書度。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiangcai[3][1]",
+"ctx": "key=n30_xiangcai"
+}
+]
+},
+{
+"key": "quest.29a8c25128",
+"zh": "好！夾在字典裡，我想多學點字。",
+"yue": "好！夾喺字典度，我想學多啲字。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.n30_xiangcai[4][1]",
+"ctx": "key=n30_xiangcai"
+}
+]
+},
+{
+"key": "quest.6db1977470",
+"zh": "我推了一整晚磨，他們說是「老天爺幫忙」。",
+"yue": "我推咗成晚磨，佢哋話係「老天爺幫手」。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_tuimo[0][1]",
+"ctx": "key=pg_tuimo"
+}
+]
+},
+{
+"key": "quest.9302b771b7",
+"zh": "我們村不會。你做的，就寫你的名字。",
+"yue": "我哋村唔會。你做嘅，就寫你個名。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_tuimo[1][1]",
+"ctx": "key=pg_tuimo"
+}
+]
+},
+{
+"key": "quest.8dd63cf3cf",
+"zh": "……寫我的名字？",
+"yue": "……寫我個名？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_tuimo[2][1]",
+"ctx": "key=pg_tuimo"
+}
+]
+},
+{
+"key": "quest.1f3fe75685",
+"zh": "少爺已經叫我做了個名牌。",
+"yue": "少爺已經叫我整咗個名牌。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_tuimo[3][1]",
+"ctx": "key=pg_tuimo"
+}
+]
+},
+{
+"key": "quest.d1e4799fec",
+"zh": "（雙手接過名牌，像接住一粒米那樣小心）……我的名字。",
+"yue": "（雙手接過名牌，好似接住一粒米咁小心）……我嘅名。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_tuimo[4][1]",
+"ctx": "key=pg_tuimo"
+}
+]
+},
+{
+"key": "quest.101f7c8fd0",
+"zh": "你……不會把我賣掉吧？",
+"yue": "你……唔會將我賣咗吖嘛？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_songding[0][1]",
+"ctx": "key=pg_songding"
+}
+]
+},
+{
+"key": "quest.b189889a84",
+"zh": "上一個說不會的，叫宋定伯。",
+"yue": "上一個話唔會嘅，叫宋定伯。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_songding[2][1]",
+"ctx": "key=pg_songding"
+}
+]
+},
+{
+"key": "quest.20d841edd2",
+"zh": "我叫陳大福。我生前被人賣了一輩子，我知道那是什麼感覺。",
+"yue": "我叫陳大福。我生前畀人賣咗成世，我知道係咩感覺。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_songding[3][1]",
+"ctx": "key=pg_songding"
+}
+]
+},
+{
+"key": "quest.a9c7fb69bd",
+"zh": "……好。我信你。不過不要叫我變羊。",
+"yue": "……好。我信你。不過唔好叫我變羊。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_songding[4][1]",
+"ctx": "key=pg_songding"
+}
+]
+},
+{
+"key": "quest.3a10d97b7b",
+"zh": "你……看得到我？",
+"yue": "你……見到我？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ji[0][1]",
+"ctx": "key=pg_ji"
+}
+]
+},
+{
+"key": "quest.2c3763bdfc",
+"zh": "看得到一點點。很淡。",
+"yue": "見到少少。好淡。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ji[1][1]",
+"ctx": "key=pg_ji"
+}
+]
+},
+{
+"key": "quest.6b4b70634d",
+"zh": "我做人死了變鬼，做鬼又死了變聻。下一份工作是什麼，沒人告訴我。",
+"yue": "我做人死咗變鬼，做鬼又死咗變聻。下一份工係乜，冇人話我知。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ji[2][1]",
+"ctx": "key=pg_ji"
+}
+]
+},
+{
+"key": "quest.9fc8d35b05",
+"zh": "下一份工作是在我們村喘口氣。",
+"yue": "下一份工係喺我哋村唞氣。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ji[3][1]",
+"ctx": "key=pg_ji"
+}
+]
+},
+{
+"key": "quest.dc542b2b7c",
+"zh": "……喘口氣，算不算一份工作？",
+"yue": "……唞氣，算唔算一份工？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ji[4][1]",
+"ctx": "key=pg_ji"
+}
+]
+},
+{
+"key": "quest.a73c5cbd58",
+"zh": "算。全職。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ji[5][1]",
+"ctx": "key=pg_ji"
+}
+]
+},
+{
+"key": "quest.8d59e94c21",
+"zh": "你們男人，每個都回「哦」。",
+"yue": "你哋男人，個個都回「哦」。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ex[0][1]",
+"ctx": "key=pg_ex"
+}
+]
+},
+{
+"key": "quest.7e2f6deaab",
+"zh": "……我不會。",
+"yue": "……我唔會。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ex[1][1]",
+"ctx": "key=pg_ex"
+}
+]
+},
+{
+"key": "quest.0c1e1b554f",
+"zh": "證明給我看。我問你：你今天吃飯了沒？",
+"yue": "證明俾我睇。我問你：你今日食咗飯未？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ex[2][1]",
+"ctx": "key=pg_ex"
+}
+]
+},
+{
+"key": "quest.31bf25c183",
+"zh": "吃了。吃了媽媽燒下來的飯盒。你呢？",
+"yue": "食咗。食咗媽燒落嚟嘅飯盒。你呢？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ex[3][1]",
+"ctx": "key=pg_ex"
+}
+]
+},
+{
+"key": "quest.9d3f4b0a85",
+"zh": "……七年來，第一次有人反問我。好，我跟你回村。",
+"yue": "……七年嚟，第一次有人反問我。好，我跟你返村。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_ex[4][1]",
+"ctx": "key=pg_ex"
+}
+]
+},
+{
+"key": "quest.9e4033464b",
+"zh": "你們村一間屋住幾個？",
+"yue": "你哋村一間屋住幾多個？",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_landlady[0][1]",
+"ctx": "key=pg_landlady"
+}
+]
+},
+{
+"key": "quest.39231e50a6",
+"zh": "一個。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_landlady[1][1]",
+"ctx": "key=pg_landlady"
+}
+]
+},
+{
+"key": "quest.941a291854",
+"zh": "一個？太浪費了！我可以幫你隔成十間！",
+"yue": "一個？太浪費！我可以幫你劏做十間！",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_landlady[2][1]",
+"ctx": "key=pg_landlady"
+}
+]
+},
+{
+"key": "quest.3b4c044ed1",
+"zh": "不用。每隻鬼都有自己一間。",
+"yue": "唔使。每隻鬼都有自己一間。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_landlady[3][1]",
+"ctx": "key=pg_landlady"
+}
+]
+},
+{
+"key": "quest.62a70cb690",
+"zh": "……（很久沒出聲）……我自己都沒住過一整間的屋子。",
+"yue": "……（好耐冇出聲）……我自己都冇住過一間成間嘅屋。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_landlady[4][1]",
+"ctx": "key=pg_landlady"
+}
+]
+},
+{
+"key": "quest.31545bbab2",
+"zh": "現在就住。",
+"yue": "而家住。",
+"flags": [],
+"refs": [
+{
+"at": "data/quests.json:.recruit.pg_landlady[5][1]",
+"ctx": "key=pg_landlady"
+}
+]
+},
+{
+"key": "quest.9e1f5dd8c3",
+"zh": "每做 n 件 out 扣一次 in；工作台每轉出 out(lv) 件，扣 in × out(lv) ÷ n；不夠一輪就等材料",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/nat/chain.json:.RULES.recipe",
+"ctx": "key=recipe"
+}
+]
+},
+{
+"key": "quest.934a38c253",
+"zh": "每個鬼每分鐘 rate × (1 + 0.15 × (建築等級 − 1))",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.RULES.gather",
+"ctx": "key=gather"
+}
+]
+},
+{
+"key": "quest.4c99ae5ceb",
+"zh": "每個鬼每批 time ÷ (1 + 0.10 × (建築等級 − 1)) 秒",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.RULES.workshop",
+"ctx": "key=workshop"
+}
+]
+},
+{
+"key": "quest.69cef998dd",
+"zh": "ci：移動村要到第幾張地圖（從 0 起算）才能建造；cost：建造建築需要的材料",
+"yue": "",
+"flags": [
+"yue_only"
+],
+"refs": [
+{
+"at": "data/nat/chain.json:.RULES.unlock",
+"ctx": "key=unlock"
+}
+]
+},
+{
+"key": "quest.e8106521fb",
+"zh": "伐木場的鬼砍下來的槐樹，年輪數下去會數到自己死的那一年。",
+"yue": "伐木場啲鬼斬落嚟嘅槐樹，年輪數落去會數到自己死嗰年。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_wood.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.65b463b870",
+"zh": "糯米田收下來的，每一粒都黏著一點不肯走的東西。",
+"yue": "糯米田收落嚟，粒粒都黐住少少唔肯走嘅嘢。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_rice.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.293b4c3e97",
+"zh": "明明是枯井，桶吊上來永遠有半桶水；另外半桶是什麼，別看。",
+"yue": "明明係枯井，桶吊上嚟永遠半桶水；另外半桶係乜，唔好望。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_wellwater.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.cc9566875a",
+"zh": "後山的竹子夜裡會自己動，砍的時候要說一句「不好意思」。",
+"yue": "後山啲竹夜晚會自己郁，斬嗰陣要講句「唔好意思」。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_bamboo.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.93ead53502",
+"zh": "椰林的椰子專挑有鬼經過時才掉，被砸中的那個負責撿回來。",
+"yue": "椰林啲椰子專揀有鬼行過先跌，跌中嗰個會負責拎返嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_coconut.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.9d7215eaf5",
+"zh": "雞啼前割下來的白色膠汁，聞起來有點像早餐，別試。",
+"yue": "雞啼前割落嚟嘅白膠汁，聞落有啲似早餐，唔好試。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_latex.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.d8e2b5efc1",
+"zh": "霧谷的茶樹只在霧最大時才肯發芽，採的人得摸著來。",
+"yue": "霧谷啲茶樹淨係喺最大霧嗰陣先肯出芽，摘嗰個要摸住嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_tealeaf.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.7d1d3e9edc",
+"zh": "古道邊的稻草，怎麼曬都是濕的，因為有人整晚在上面哭。",
+"yue": "古道邊啲禾稈草，曬極都係濕，因為有人成晚喺上面喊。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_straw.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.8eb380832d",
+"zh": "香蕉園的蕉葉，半夜會自己捲起來；要趁大樹下那位不在才好剪。",
+"yue": "香蕉園啲蕉葉，半夜自己捲埋；要趁大樹下嗰位唔喺度先好剪。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_bananaleaf.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.86b6902516",
+"zh": "河口網上來的魚，每條都會說「放我回去」，但沒人教過牠們說話。",
+"yue": "河口罾上嚟嘅魚，條條都識講「放我返去」，但冇人學過佢哋講嘢。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_fish.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.1cd292ccf6",
+"zh": "橋底撿的舊報紙，頭條永遠是十年前那宗意外，體育版倒是很新。",
+"yue": "橋底執嘅舊報紙，頭條永遠係十年前嗰單意外，體育版就好新。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_newspaper.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.476b5a8f72",
+"zh": "地庫機房的影印機吐出來的碳粉，黑到能映出你背後站著什麼。",
+"yue": "地庫機房啲影印機吐出嚟嘅碳粉，黑到可以映到你後面企住乜。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_toner.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.36e9773adf",
+"zh": "槐木刨成板，刨的時候木板會自己翻身，等你刨另一面。",
+"yue": "槐木刨成板，刨嗰陣塊板會自己轉身，等你刨埋另一面。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_plank.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.a7e2e2cd9a",
+"zh": "包子鋪做的白麵包，正常得很不正常——在陰間，正常才是最怪的。",
+"yue": "包子鋪出嘅白麵包，正常到好唔正常——喺陰間，正常就係最怪。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_bao.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.81c4d1b007",
+"zh": "後山竹加枯井水撈出來的紙，透光看有一個人影，每張都不一樣。",
+"yue": "後山竹加枯井水撈出嚟嘅紙，透光睇有個人影，每張都唔同。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_paper.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.59c7cc09df",
+"zh": "後山竹劈開做篾，是紙紮的骨架；劈得太細會聽到它喊痛。",
+"yue": "後山竹破開做篾，係紙紮嘅骨；破得太幼會聽到佢喊痛。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_strip.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.0226b9816d",
+"zh": "椰肉刨絲擠出來的漿，擠的那隻手不是人手，不過很乾淨。",
+"yue": "椰肉刨絲揸出嚟嘅漿，揸嗰隻手唔係人手，不過好乾淨。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_cocomilk.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.3787ffe9bc",
+"zh": "膠汁壓平曬乾的膠片，曬的時候會自己捲起來，像在睡覺。",
+"yue": "膠汁壓平曬乾嘅膠片，曬嗰陣會自己捲埋，好似瞓緊覺。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_rubbersheet.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.09230fb402",
+"zh": "稻草搓成的繩子，每條都打了一個結，沒人承認是自己打的。",
+"yue": "禾稈草搓成嘅繩，條條都打咗個結，冇人認係自己打。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_rope.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.435ec969b8",
+"zh": "舊報紙泡枯井水打成漿，捏得出任何形狀，頭條的字還看得到。",
+"yue": "舊報紙浸枯井水打成漿，搓得出任何形狀，頭條字仲睇得到。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_pulp.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.a43985c67c",
+"zh": "碳粉兌枯井水，攪勻就是影印墨；印出來的字會自己排隊。",
+"yue": "碳粉開枯井水，搞勻就係影印墨；印出嚟嘅字會自己排隊。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_ink.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.7198846157",
+"zh": "普通包子放進蒸籠，吊死鬼用他那條長舌頭一個個揉圓；蒸籠底下一群孤魂一起嘆氣，那口氣就是蒸氣。",
+"yue": "普通包子放入蒸籠，吊死鬼用條長脷逐個搓圓；蒸籠底一班孤魂齊齊嘆氣，嗰啲氣就係蒸氣。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_shoubao.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_shoubao.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.5d23b28743",
+"zh": "窮鬼把一張竹紙剪成兩件，每件都有補丁，他堅持說那是設計。",
+"yue": "窮鬼將一張竹紙剪開做兩件，件件都有補丁，佢堅持話係設計。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_zhishan.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_zhishan.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.55eabbbfff",
+"zh": "一桶枯井水吊到井底，吊上來就變成兩碗豆漿——別問井底是誰在磨。",
+"yue": "一桶枯井水吊落井底，吊上嚟就變兩碗豆漿——唔好問井底係邊個磨。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_douhua.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_douhua.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.d8aa665b1e",
+"zh": "後巷的石磨自己在轉，磨好的糯米包住從壽包挖出來的蓮蓉；推磨的那位你看不見，但每出一顆他都會問：「好不好吃？」",
+"yue": "後巷盤石磨自己轉，磨糯米包住由壽包挖出嚟嘅蓮蓉；推磨嗰個你睇唔到，但每粒出爐佢都會問：「好唔好食？」",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_nuomici.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_nuomici.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.3f63433205",
+"zh": "老磚窯的火是餓鬼肚子餓時的怨氣，把棺材板烘乾拼成床，再鋪一件紙衣當床單；負責試睡的是上一位客人。",
+"yue": "老磚窰嘅火係餓鬼肚餓嗰陣嘅怨氣，烘乾棺材板拼成床，再鋪件紙衫做床單；負責試瞓嘅係上一手客。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_guancaichuang.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_guancaichuang.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.309ab117cd",
+"zh": "後山竹子劈開做骨架、竹紙糊面，一份料做兩個燈籠；燈芯是一團怕黑的鬼火——它怕到發光，所以越夜越亮。",
+"yue": "後山竹破開做骨、竹紙糊面，一份料出兩個燈籠；燈芯係一團怕黑嘅鬼火——佢驚到發光，所以越夜越光。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_denglong.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_denglong.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.15879f37f8",
+"zh": "一根扁擔挑兩頭：一頭一碗井底豆花，一頭掛一個鬼火燈籠；挑擔鬼走到哪賣到哪，走了一百年都沒走出這條村。",
+"yue": "一條擔挑兩頭：一頭一碗井底豆腐花，一頭吊個鬼火燈籠；挑擔鬼行到邊賣到邊，行咗一百年都未行得出條村。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_tiaodan.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_tiaodan.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.0e16bf71de",
+"zh": "椰子砸死鬼親手挑殼，一個殼燒兩塊炭；他說從樹頂掉下來的那顆最好燒——他記得那個重量。",
+"yue": "椰子砸死鬼親手揀殼，一個殼燒兩舊炭；佢話由樹頂跌落嚟嗰個最好燒——佢記得個重量。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_yeketan.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_yeketan.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.03659c7004",
+"zh": "生膠片熔掉，倒進 Genderuwo 藏起來的那堆拖鞋模裡，一片出兩隻，不過每隻都只有單隻。",
+"yue": "生膠片熔咗倒落 Genderuwo 收埋嗰堆拖鞋模度，一塊出兩隻，不過隻隻都係單隻。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_tuoxie.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_tuoxie.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.bda1096de4",
+"zh": "竹篾是半夜自己會動的那些晾衣竹，用椰殼炭烘乾再編；編好了它們還在動，包子會自己翻身——鬼們還愛把它戴在頭上當頭盔。",
+"yue": "竹篾係半夜自己郁嗰啲晾衫竹，椰殼炭烘乾再織；織好咗都仲郁，啲包會自己反身——啲鬼仲鍾意戴喺頭做頭盔。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_zhulong.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_zhulong.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.a9a989e891",
+"zh": "榴槤砸死鬼站在樹下，把一隻膠拖鞋扔上去，砸中他頭的那顆才算一級貨；那隻拖鞋從此就不見了。",
+"yue": "榴槤砸死鬼企喺樹下，掟隻膠拖鞋上去，跌啱佢個頭嗰個先算一級貨；隻拖鞋就從此冇咗。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_liulian.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_liulian.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.48cf1ccbff",
+"zh": "椰漿和糯米下鍋，兩塊椰殼炭慢火煮出兩盤；飯熟的那一刻整片田的稻子會一起彎腰。",
+"yue": "椰漿同糯米落鍋，兩舊椰殼炭慢火煮兩碟；飯熟嗰下成塊田啲禾會一齊彎腰。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_yejiangfan.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_yejiangfan.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.c4df680bb1",
+"zh": "山魈用一條草繩編兩隻草鞋，不過他只有一隻腳，所以兩隻都是左腳。",
+"yue": "山魈用一條草繩織兩隻草鞋，不過佢得一隻腳，所以兩隻都係左腳。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_caoxie.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_caoxie.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.4ffe584822",
+"zh": "霧谷茶葉加枯井水，再把霧谷的霧收進茶壺；沖出來的茶喝完會忘了自己走到哪裡。",
+"yue": "霧谷茶葉加枯井水，再將霧谷啲霧收埋落茶壺；沖出嚟嘅茶飲完會唔記得自己行到邊。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_wucha.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_wucha.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.e629086db5",
+"zh": "義莊後院的舊棺材板，旱魃走過一趟就全曬乾了，釘上把手就是盾牌——連木蟲都不敢住。",
+"yue": "義莊後院啲舊棺材板，旱魃行過一轉就曬乾晒，釘返個柄就係盾——連木蟲都唔敢住。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_jiuban.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_jiuban.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.857b3860fb",
+"zh": "鬼新娘在客棧二樓用二手棺材板做轎底、草繩紮骨架、紙衣剪成花；紮好一頂就望一會兒窗外，再拆掉重紮。",
+"yue": "鬼新娘喺客棧二樓用二手棺材板做轎底、草繩紮骨、紙衫剪花；紮好一頂就望一陣窗外，再拆返重紮。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_huajiao.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_huajiao.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.6232b1dafe",
+"zh": "用霧谷茶當墨，在竹紙上照著屍隊一隻隻畫；畫得太像，他們自己看了反而認不出自己。",
+"yue": "用霧谷茶做墨，喺竹紙上照住屍隊逐隻畫；畫得太似，佢哋自己睇完都唔認得自己。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_xunren.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_xunren.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.cb7370786e",
+"zh": "兩隻單腳草鞋（湊起來才夠一雙）加一壺霧谷茶綁在一起就是趕路包；走古道的鬼人手一份，走了三百年，每個都還說「快到了」。",
+"yue": "兩隻單腳草鞋（湊埋先夠一對）加一壺霧谷茶綁埋就係趕路包；行古道嘅鬼人手一份，行咗三百年，個個都仲話「就快到喇」。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_ganlu.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_ganlu.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.a98de190a8",
+"zh": "蕉葉半夜會自己捲起來，塞一把糯米進去它就捲得更緊，一張捲兩條；要趁大樹下那位不在才好去烤。",
+"yue": "蕉葉半夜自己捲埋，塞把糯米入去佢就捲得更實，一張捲兩條；要趁大樹下嗰位唔喺度先好去烤。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_jiaoye.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_jiaoye.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.3aa3b885de",
+"zh": "河口魚放到河童頭頂的盤子上，盤裡本來就有鹽，曬一晚就鹹了；記得常幫他澆水，盤子一乾他就沒力。",
+"yue": "河口魚擺上河童頭頂個碟，碟入面本身有鹽，曬一晚就鹹；記得成日幫佢淋水，碟一乾佢就冇力。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_xianyu.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_xianyu.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.9835a7a9e6",
+"zh": "霧谷茶葉沖枯井水；檸檬掉到高腳屋底下，Mae Nak 把手伸長兩丈撿上來，所以每杯都是剛撿的。",
+"yue": "霧谷茶葉沖枯井水；檸檬跌咗落高腳屋底，Mae Nak 隻手伸長兩丈執返上嚟，所以杯杯都係啱啱執嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_ningmengcha.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_ningmeng.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.2c4fd059e8",
+"zh": "Vetala 倒掛在紅樹林裡，用竹紙印鈔、兩條鹹魚當秤砣算匯率；倒著看，所以常常算反——今晚算你賺到。",
+"yue": "Vetala 倒吊喺紅樹林，用竹紙印鈔、兩條鹹魚做秤砣計匯率；倒住睇，所以成日計反咗——今晚你着數。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_duihuan.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_duihuan.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.eea3b71517",
+"zh": "一片生膠片包住竹紙能吹兩個；吹氣的那位在水底，每吹一個要喝一杯凍檸茶才夠力氣，你只聽到他說「放心，不會沉」。",
+"yue": "一塊生膠片包竹紙吹得兩個；吹氣嗰個喺水底，每吹一個要飲杯凍檸茶先夠氣，你淨係聽到佢講「放心，唔會沉」。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_jiushengquan.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_jiushengquan.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.2e2ab38469",
+"zh": "要一份冥鏹匯兌加一個救生圈才肯開票；Banshee 一邊哭一邊寫，寫到「回程」那一格就停了筆。",
+"yue": "要一份冥鏹匯兌加一個救生圈先肯出飛；Banshee 一路喊一路寫，寫到「回程」嗰格就停咗筆。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_chuanpiao.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_chuanpiao.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.2430ff5369",
+"zh": "一團報紙漿捏兩個外賣盒，每盒塞一個普通包子，由車禍鬼送；綠燈還沒亮他就到了——因為他根本沒停過。",
+"yue": "一團報紙漿搓兩個外賣盒，每盒塞個普通包子，車禍鬼送；綠燈都未轉佢已經到——因為佢根本冇停過。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_waimai.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_waimai.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.5884bd03a5",
+"zh": "報紙漿倒模，一團做兩支；電死鬼一握就充滿電，螢幕上那隻眼是出廠設定，關不掉。",
+"yue": "報紙漿倒模，一團出兩部；電死鬼一揸就叉滿電，屏幕嗰隻眼係出廠設定，熄唔到。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_ifon.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_ifon.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.a7a6e2d52d",
+"zh": "拆開紙紮外賣的盒子做錶面，竹篾削成指針；每隻都停在下午三點——中暑鬼排隊排到的那一刻。",
+"yue": "拆開紙紮外賣個盒做錶面，竹篾削指針；隻隻停喺下晝三點——中暑鬼排隊排到嗰陣。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_mingbiao.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_mingbiao.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.c5c5dcfa9a",
+"zh": "舊報紙捲成車身、報紙漿補洞，車頭插一支 iFon 當獨眼車燈；頭條還是十年前那宗意外，引擎聲是橋底一群遊魂一起學「嗚——」。",
+"yue": "舊報紙捲車身、報紙漿補窿，車頭插部 iFon 做獨眼車燈；頭條仲係十年前嗰單意外，引擎聲係橋底一班遊魂齊齊扮「嗚——」。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_paoche.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_paoche.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.3bd1b172d8",
+"zh": "Penanggal 下班泡過頭的那缸醋，每瓶用一個壽包做醋種；濾三次渣才裝瓶，她說多了一份滄桑味。",
+"yue": "Penanggal 收工浸完個頭嗰缸醋，每樽用一個壽包做醋種；隔三次渣先入樽，佢話多咗份滄桑味。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_shougongcu.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_shougongcu.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.67a1cb8fae",
+"zh": "開著紙紮跑車去、戴著停擺的紙紮手錶才進得了場；座位表永遠是滿的，進去卻只有你一個——其他位子是留給之前沒看完的那些。",
+"yue": "揸紙紮跑車去、戴住停咗嘅紙紮手錶先入得場；座位表永遠滿，入到去得你一個——其他位係留畀之前未睇完嗰啲。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_xifei.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_xifei.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.ff70241d83",
+"zh": "一輛紙紮跑車停在戲院門口不熄火，引擎蓋熱到冒煙；一把糯米倒上去自己爆開，再淋一瓶收工醋，一次出兩桶——戲院說是限定口味，其實是沒人敢退。",
+"yue": "一架紙紮跑車停喺戲院門口唔熄匙，車頭蓋熱到冒煙；一兜糯米倒落去自己爆，再淋一樽收工醋，一次出兩桶——戲院話係限定口味，其實係冇人夠膽退。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_baogu.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_baogu.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.8f31676b44",
+"zh": "枯井水熬糯米做湯底，熬了一千年；去糖就是去掉生前的甜，少冰就是少一點記性，冰是雪女呵出來的。",
+"yue": "枯井水煲糯米做湯底，煲咗一千年；走甜即係走晒生前啲甜，少冰即係少啲記性，冰由雪女呵出嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_mengpotang.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_mengpotang.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.ca65443de2",
+"zh": "把一件紙衣放上影印機當原稿，加墨一印就是三套，不用量身——進了集團，每個人都是同一個身形。",
+"yue": "將一件紙衫擺上影印機做原稿，加墨一印就三套，唔使度身——入得集團，個個都係同一個身形。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_xizhuang.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_xizhuang.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.d1d1baeb96",
+"zh": "唐傘妖把紙衣倒過來，兩隻袖子加衣身剪開就是三條單褲管紙褲；他說：「一條褲管就夠了，多出來那條是浪費。」",
+"yue": "唐傘妖將紙衫倒轉，兩隻袖加件身剪開就係三條單褲管紙褲；佢話：「一條褲管夠喇，多出嗰條係浪費。」",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_zhiku.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_zhiku.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.9f388050f6",
+"zh": "竹紙印墨一式三份；填表前要喝一口孟婆湯，填完就忘了填過，所以永遠要再填；凍死鬼在檔案室當冷氣，每張一印出來就結霜。",
+"yue": "竹紙印墨一式三份；填之前要飲啖孟婆湯，填完唔記得填過，所以永遠要再填；凍死鬼喺檔案室做冷氣，張張一印出嚟就結霜。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_biaoge.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_biaoge.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.6443296ded",
+"zh": "燈罩用竹篾紮骨架，燈芯是一份一式三份表格；提燈妖吃一份表就亮一格，戴在頭上照到天亮。",
+"yue": "燈罩用竹篾紮骨，燈芯係一份一式三份表格；提燈妖食一份表就光多一格，戴喺頭照到天光。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_jiabandeng.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_jiabandeng.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.051f3a7cd0",
+"zh": "棺材板做底、紙西裝做椅背、紙褲做扶手；不管你怎麼調，一靠下去就自動彈回「躺平」那一格。",
+"yue": "棺材板做底、紙西裝做椅背、紙褲做扶手；你點較都好，一挨落去就自動彈返去「瞓直」嗰格。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_tangyi.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_tangyi.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.00d849d226",
+"zh": "一份一式三份表格摺成一張卡，要穿著一件紙西裝才打得了卡——打完那個鐘連西裝都吃掉；那個鐘永遠快五分鐘，一打就說你遲到，所以人人都得再打。",
+"yue": "一份一式三份表格摺做一張咭，要著住件紙西裝先打得卡——打完個鐘連件西裝都食埋；個鐘永遠快五分鐘，一打就話你遲到，所以人人都要再打。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_daka.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_daka.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.c4b2477607",
+"zh": "後院的竹、柴、繩、板，哪樣夠就紮哪樣；攤主說：「兵器不分好壞，最要緊有人肯拿。」買了的遊魂不走，直接去報名打惡鬼。",
+"yue": "後院竹、柴、繩、板，邊樣夠就紮邊樣；檔主話：「兵器唔分好壞，最緊要有人肯揸。」買咗嘅遊魂唔走，直接去報名打惡鬼。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.MATS.m_bingqi.how",
+"ctx": "key=how"
+},
+{
+"at": "data/nat/outpost.json:.STATIONS.st_bingqi.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.4362d3279f",
+"zh": "鬼斧砍樹，樹砍完會自己站回去——所以這裡永遠有得砍。",
+"yue": "鬼斧斬樹，樹斬完會自己企返起身——所以呢度永遠有得斬。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_wood.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.8e6cd5021c",
+"zh": "稻草人負責收割，他說自己守了這塊田一百年，終於有工作了。",
+"yue": "稻草人負責收割，佢話自己守咗呢塊田一百年，終於有工開。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_rice.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.eda97fa207",
+"zh": "搖轆轤時要數拍子，漏數一下，井底會有個聲音替你數完。",
+"yue": "搖轆轤嗰陣要數拍子，數漏一下，井底會有把聲幫你數埋。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_well.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.c906b2b8b0",
+"zh": "竹林裡老有人叫你的名字，別回應，回應了他會叫你幫忙砍。",
+"yue": "竹林入面成日有人叫你個名，唔好應，應咗佢會叫你幫手斬。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_bamboo.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.e9615a63f3",
+"zh": "派一隻鬼站在椰樹下等就行——他早就習慣了。",
+"yue": "派隻鬼企喺椰樹下等就得——佢早就習慣咗。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_coco.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.ac4c01ff9c",
+"zh": "割膠鬼凌晨三點開工，他說這樣才有上班的感覺。",
+"yue": "割膠鬼凌晨三點開工，佢話咁先叫有返工嘅感覺。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_latex.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.606fbfa206",
+"zh": "採茶鬼在霧裡唱歌，唱錯一句就找不到出口。",
+"yue": "採茶鬼喺霧入面唱歌，唱錯一句就搵唔返出口。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_tea.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.ba773e8606",
+"zh": "稻草人自己拆身上的草給你，他說反正也沒有鳥來。",
+"yue": "稻草人自己拆自己啲草畀你，佢話反正冇雀嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_straw.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.d386af1d0a",
+"zh": "剪葉要剪大樹附近那些，因為遠一點的早就被剪光了。",
+"yue": "剪葉要剪大樹附近嗰啲，因為遠啲嗰啲已經俾人剪晒。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_banana.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.3fbfb042ee",
+"zh": "水鬼幫忙下網，他不要工錢，只問你能不能留下來陪他。",
+"yue": "水鬼幫手落罾，佢唔要人工，只係問你可唔可以留低陪佢。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_fish.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.dbdb8e5f56",
+"zh": "收破爛的鬼秤報紙用自己的頭當秤砣，所以重量永遠準。",
+"yue": "收買佬鬼秤報紙用自己個頭做秤砣，所以斤兩永遠啱。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_newspaper.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.c054e690e0",
+"zh": "影印機每晚自己印一千張白紙，碳粉就是從這些白紙上刮回來的。",
+"yue": "影印機每晚自己印一千張白紙，碳粉就係由呢啲白紙度刮返落嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.GATHER.b_toner.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.7a4ba2d032",
+"zh": "棺材店的鬼一邊鋸一邊量你身材，別怕，那是職業病。",
+"yue": "棺材佬鬼一邊鋸一邊度你身材，唔使驚，佢職業病。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_plank.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.5c38c7472d",
+"zh": "糯米磨粉揉成包子，收口要捏十八摺，少捏一摺包子會哭。",
+"yue": "糯米磨粉搓成包，摺口要摺十八摺，摺少一摺個包會喊。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_bun.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.741212a7b1",
+"zh": "撈紙鬼把竹漿撈上竹簾，他說撈得多了，連自己都能撈回來。",
+"yue": "撈紙鬼將竹漿撈上竹簾，佢話撈得多，連自己都撈得返上嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_paper.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.21ac0b8ae0",
+"zh": "紮作鬼一刀劈四條，他說以前紮給別人，現在終於紮給自己用。",
+"yue": "紮作鬼一刀破四條，佢話以前紮人哋，而家終於紮自己用嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_strip.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.3de523b67c",
+"zh": "刨椰凳上坐著一隻手很長的鬼，一邊刨一邊伸手去隔壁村多偷一顆。",
+"yue": "刨椰凳坐住一隻好長手嘅鬼，一邊刨一邊伸手去隔籬村偷多個。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_cocomilk.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.62bb3fc5f0",
+"zh": "壓膠機由兩隻吊死鬼一起吊著拉，他們說這樣才算有點運動。",
+"yue": "壓膠機由兩隻吊死鬼一齊吊住拉，佢哋話咁先有啲運動。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_rubbersheet.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.47ad11f25f",
+"zh": "長髮鬼把自己的頭髮摻進去搓，她說這樣才夠韌。",
+"yue": "長頭髮鬼將啲頭髮溝埋落去搓，佢話咁先夠韌。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_rope.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.86ac46b33e",
+"zh": "打漿的是淹死鬼，他說這輩子總算有一次在水裡作主。",
+"yue": "打漿嗰個係淹死鬼，佢話成世人終於有一次喺水入面做主。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_pulp.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.71e0eef1f7",
+"zh": "攪墨鬼攪了一千年，他說不是為了錢，是因為一停下來就會冷。",
+"yue": "攪墨鬼攪咗一千年，佢話唔係為錢，係因為停低會凍。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.WORKSHOPS.b_ink.how",
+"ctx": "key=how"
+}
+]
+},
+{
+"key": "quest.a6e02296ba",
+"zh": "吃一碗豆花，回復 30% 生命；井底那位說不用客氣。",
+"yue": "食碗豆腐花，回 30% 血；井底嗰位話唔使客氣。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.BATTLE_ITEMS.m_douhua.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.46f6ddc648",
+"zh": "扔一塊椰殼炭過去，敵人燒三回合，每回合扣 8% 生命。",
+"yue": "掟舊椰殼炭過去，敵人燒足三回合，每回合扣 8% 血。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.BATTLE_ITEMS.m_yeketan.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.9b13d11c56",
+"zh": "請敵人喝杯霧谷茶，他忘了自己在瞄哪裡，命中率降 40%（兩回合）。",
+"yue": "請敵人飲杯霧谷茶，佢唔記得自己瞄緊邊，命中跌 40%（兩回合）。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.BATTLE_ITEMS.m_wucha.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.a6db292240",
+"zh": "鹹魚翻身：倒下的隊友重新站起，帶 30% 生命。",
+"yue": "鹹魚翻身：倒低咗嘅隊友企返起身，帶 30% 血。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.BATTLE_ITEMS.m_xianyu.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.a67ccf6987",
+"zh": "潑一身收工醋，敵人酸到縮水，防禦降 30%（三回合）。",
+"yue": "淋一身收工醋，敵人酸到縮水，防禦跌 30%（三回合）。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.BATTLE_ITEMS.m_shougongcu.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.7295f4278f",
+"zh": "請他喝碗孟婆湯（去糖少冰），他忘了要出手，停一回合。",
+"yue": "請佢飲碗孟婆湯（走甜少冰），佢唔記得要出手，停一回合。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.BATTLE_ITEMS.m_mengpotang.desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.a024578354",
+"zh": "一級原料",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.tier1",
+"ctx": "key=tier1"
+}
+]
+},
+{
+"key": "quest.53c7fbe16b",
+"zh": "二級半成品",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.tier2",
+"ctx": "key=tier2"
+}
+]
+},
+{
+"key": "quest.d4c86d4cd0",
+"zh": "三級貨",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.tier3",
+"ctx": "key=tier3"
+},
+{
+"at": "game/outpost/chain_panel.gd:26",
+"ctx": "const TIER_N := {1: [\"原料\", \"原料\"], 2: [\"半成品\", \"半成品\"], 3: [\"三級貨\", \"三級貨\"], 4: [\"四級貨\", \"四級貨\"], 5: [\"頂級貨\", \"頂級貨\"]}"
+}
+]
+},
+{
+"key": "quest.185c636439",
+"zh": "四級貨",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.tier4",
+"ctx": "key=tier4"
+},
+{
+"at": "game/outpost/chain_panel.gd:26",
+"ctx": "const TIER_N := {1: [\"原料\", \"原料\"], 2: [\"半成品\", \"半成品\"], 3: [\"三級貨\", \"三級貨\"], 4: [\"四級貨\", \"四級貨\"], 5: [\"頂級貨\", \"頂級貨\"]}"
+}
+]
+},
+{
+"key": "quest.be93dd0478",
+"zh": "五級貨",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.tier5",
+"ctx": "key=tier5"
+}
+]
+},
+{
+"key": "quest.caf7b74d06",
+"zh": "所需材料",
+"yue": "要料",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.need",
+"ctx": "key=need"
+}
+]
+},
+{
+"key": "quest.bee43c86b1",
+"zh": "產出",
+"yue": "出貨",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.makes",
+"ctx": "key=makes"
+}
+]
+},
+{
+"key": "quest.2fa9654884",
+"zh": "缺料！等待：",
+"yue": "斷料！等緊：",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.no_mat",
+"ctx": "key=no_mat"
+}
+]
+},
+{
+"key": "quest.e74a5353a4",
+"zh": "後院採集",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.gather",
+"ctx": "key=gather"
+}
+]
+},
+{
+"key": "quest.718f73d750",
+"zh": "後院加工",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.workshop",
+"ctx": "key=workshop"
+}
+]
+},
+{
+"key": "quest.c9ccc22585",
+"zh": "隨村台",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.carry",
+"ctx": "key=carry"
+},
+{
+"at": "game/outpost/chain_panel.gd:369",
+"ctx": "if is_carry(str(mk.id)): suf = \"（%s）\" % S(\"carry\", \"隨村台\", \"隨村台\")"
+}
+]
+},
+{
+"key": "quest.46361ced95",
+"zh": "跟著紙紮大屋一起抬，每張地圖都在",
+"yue": "跟住紙紮大屋一齊抬，每張圖都喺度",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.carry_tip",
+"ctx": "key=carry_tip"
+}
+]
+},
+{
+"key": "quest.ed5255ebe6",
+"zh": "抵達第 %d 張地圖才能建造",
+"yue": "去到第 %d 張圖先起得",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.unlock_map",
+"ctx": "key=unlock_map"
+}
+]
+},
+{
+"key": "quest.42ab1f3d02",
+"zh": "紙紮裝備",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.gear",
+"ctx": "key=gear"
+},
+{
+"at": "game/outpost/chain_panel.gd:400",
+"ctx": "nr.add_child(_tag(S(\"gear\", \"紙紮裝備\", \"紙紮裝備\") + (\"·\" + sln if sln != \"\" else \"\"), Color(\"#3f6fa8\")))"
+}
+]
+},
+{
+"key": "quest.49c654b438",
+"zh": "買了的鬼會留下當義勇軍，幫忙守村",
+"yue": "買咗嘅鬼會留低做義勇軍，幫手守村",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.gear_tip",
+"ctx": "key=gear_tip"
+},
+{
+"at": "game/outpost/chain_panel.gd:427",
+"ctx": "v.add_child(_wl(S(\"cp_gear\", \"裝備：攻 +%s　防 +%s　血 +%s\", \"裝備：攻 +%s　防 +%s　血 +%s\") % [qty(J.num(gd.get(\"atk\", 0))), qty(J.num(gd.get(\"def\", 0))), qty(J.num(gd.get(\"hp"
+}
+]
+},
+{
+"key": "quest.b3fe4cde72",
+"zh": "戰鬥道具",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.battle_item",
+"ctx": "key=battle_item"
+},
+{
+"at": "game/outpost/chain_panel.gd:401",
+"ctx": "if is_item(mid): nr.add_child(_tag(S(\"battle_item\", \"戰鬥道具\", \"戰鬥道具\"), Color(\"#7a4ab0\")))"
+}
+]
+},
+{
+"key": "quest.29ddf7a44f",
+"zh": "身體",
+"yue": "身",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.slot_body",
+"ctx": "key=slot_body"
+},
+{
+"at": "game/outpost/chain_panel.gd:27",
+"ctx": "const SLOT_N := {\"body\": [\"身\", \"身體\"], \"legs\": [\"腳\", \"腿腳\"], \"head\": [\"頭\", \"頭部\"], \"hand\": [\"手\", \"手持\"], \"shield\": [\"盾\", \"盾牌\"]}"
+}
+]
+},
+{
+"key": "quest.3443729509",
+"zh": "腿腳",
+"yue": "腳",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.slot_legs",
+"ctx": "key=slot_legs"
+},
+{
+"at": "game/outpost/chain_panel.gd:27",
+"ctx": "const SLOT_N := {\"body\": [\"身\", \"身體\"], \"legs\": [\"腳\", \"腿腳\"], \"head\": [\"頭\", \"頭部\"], \"hand\": [\"手\", \"手持\"], \"shield\": [\"盾\", \"盾牌\"]}"
+}
+]
+},
+{
+"key": "quest.9f9029fad0",
+"zh": "頭部",
+"yue": "頭",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.slot_head",
+"ctx": "key=slot_head"
+},
+{
+"at": "game/outpost/chain_panel.gd:27",
+"ctx": "const SLOT_N := {\"body\": [\"身\", \"身體\"], \"legs\": [\"腳\", \"腿腳\"], \"head\": [\"頭\", \"頭部\"], \"hand\": [\"手\", \"手持\"], \"shield\": [\"盾\", \"盾牌\"]}"
+}
+]
+},
+{
+"key": "quest.736b78d209",
+"zh": "手持",
+"yue": "手",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.slot_hand",
+"ctx": "key=slot_hand"
+},
+{
+"at": "game/outpost/chain_panel.gd:27",
+"ctx": "const SLOT_N := {\"body\": [\"身\", \"身體\"], \"legs\": [\"腳\", \"腿腳\"], \"head\": [\"頭\", \"頭部\"], \"hand\": [\"手\", \"手持\"], \"shield\": [\"盾\", \"盾牌\"]}"
+}
+]
+},
+{
+"key": "quest.fa4cd6dd01",
+"zh": "盾牌",
+"yue": "盾",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/chain.json:.STRINGS.slot_shield",
+"ctx": "key=slot_shield"
+},
+{
+"at": "game/outpost/chain_panel.gd:27",
+"ctx": "const SLOT_N := {\"body\": [\"身\", \"身體\"], \"legs\": [\"腳\", \"腿腳\"], \"head\": [\"頭\", \"頭部\"], \"hand\": [\"手\", \"手持\"], \"shield\": [\"盾\", \"盾牌\"]}"
+}
+]
+},
+{
+"key": "quest.5c9e7aebc0",
+"zh": "陳不辦",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.maps.0.gates[0].boss_n",
+"ctx": "key=boss_n"
+}
+]
+},
+{
+"key": "quest.9d5f4b71ad",
+"zh": "何大睡",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.maps.0.gates[1].boss_n",
+"ctx": "key=boss_n"
+}
+]
+},
+{
+"key": "quest.ad0d3cfa50",
+"zh": "錢不漏",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.maps.0.gates[2].boss_n",
+"ctx": "key=boss_n"
+}
+]
+},
+{
+"key": "quest.14b512298c",
+"zh": "Dato' 冥",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.maps.0.gates[3].boss_n",
+"ctx": "key=boss_n"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_open.lines[2][0]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.743503c614",
+"zh": "糯婆",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.maps.0.gates[4].boss_n",
+"ctx": "key=boss_n"
+}
+]
+},
+{
+"key": "quest.0ca51fab32",
+"zh": "賄賂失敗（送錯人、送錯東西）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_bribe_fail.title",
+"ctx": "key=title"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_chen_bribe_fail.title",
+"ctx": "key=title"
+}
+]
+},
+{
+"key": "quest.1e6fad026d",
+"zh": "被老闆抓包（反轉：被吵醒反而 KPI 減半）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_he_caught.title",
+"ctx": "key=title"
+}
+]
+},
+{
+"key": "quest.6055daf150",
+"zh": "被老闆抓包（反轉：抓到的是他自己收錢）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_qian_caught.title",
+"ctx": "key=title"
+}
+]
+},
+{
+"key": "quest.8ffe6e5da7",
+"zh": "（遞名片，名片長得拖到地上）叫我 Dato' 就好。我很平易近人。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_open.lines[2][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_open.lines[2][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.f96017efc5",
+"zh": "牌照的 KPI：酒館要有三隻名鬼簽約，並且開工。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_open.lines[4][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_open.lines[4][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.342724987f",
+"zh": "（眼眶濕了）……第十個銜頭。我等這一刻，等了兩百年。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[2][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[2][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.4f0384406e",
+"zh": "牌照，先發臨時的。三隻名鬼的 KPI，延期到下一更。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[4][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[4][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.3b0ee1f5f7",
+"zh": "延期，等於尊重。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[6][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[6][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.2daf47ac55",
+"zh": "……象？",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_fail.lines[2][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_fail.lines[2][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.f29a0b12ae",
+"zh": "（拂袖）企業象，不是本 Dato' 的身分。KPI 加一隻名鬼。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_fail.lines[5][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_bribe_fail.lines[5][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.3ec1a01949",
+"zh": "被老闆抓包（反轉：被抓的是上級）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.title",
+"ctx": "key=title"
+}
+]
+},
+{
+"key": "quest.e11332d5f1",
+"zh": "（慌）龐、龐總！這是……民間自發的！",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.lines[2][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.lines[2][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.519dc0cb3f",
+"zh": "可是那是我的第十個——",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.lines[4][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.lines[4][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.ce064ce229",
+"zh": "……你得替我再做一塊。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.lines[7][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.lines[7][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.4b256c6b93",
+"zh": "做了，就達標。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.lines[9][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_caught.lines[9][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.513a3c76ec",
+"zh": "三隻名鬼已經開工。本 Dato' 宣佈：陰間酒館，正式發牌！",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_pass.lines[0][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_pass.lines[0][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.9e84022640",
+"zh": "一百年前，我還沒有這個銜頭。",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_pass.lines[2][1]",
+"ctx": "key=lines"
+},
+{
+"at": "data/nat/kpi.json:.scenes.kpi_dato_pass.lines[2][2]",
+"ctx": "key=lines"
+}
+]
+},
+{
+"key": "quest.c48be04c7a",
+"zh": "被老闆抓包（反轉：「再驗一次」無限循環）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/kpi.json:.scenes.kpi_nuo_caught.title",
+"ctx": "key=title"
+}
+]
+},
+{
+"key": "quest.9ccd8c0121",
+"zh": "陰間第一流行款。全陰間只有三個，現在多了你這個。",
+"yue": "陰間第一流行款。全陰間得三個，而家多咗你嗰個。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.lc_bag.say",
+"ctx": "key=say"
+}
+]
+},
+{
+"key": "quest.d598f54c9b",
+"zh": "Hellmès Burnkin 鉑金包",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.burnkin.n",
+"ctx": "key=n"
+}
+]
+},
+{
+"key": "quest.856cfd2323",
+"zh": "燒出來的鉑金包，邊邊還有一點焦。焦才是正貨。",
+"yue": "燒出嚟嘅鉑金包，邊位仲有少少燶。燶先係正貨。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.burnkin.say",
+"ctx": "key=say"
+}
+]
+},
+{
+"key": "quest.79ca990701",
+"zh": "四號，夠衰，女鬼最喜歡。噴一下，整條街都知道你來了。",
+"yue": "四號，夠衰，女鬼最鍾意。噴一下，成條街知你到咗。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.no4.say",
+"ctx": "key=say"
+}
+]
+},
+{
+"key": "quest.b274e1cdd0",
+"zh": "錶面永遠停在兩點四十七。鬼沒有腳，但是有手，所以照戴。",
+"yue": "錶面永遠停喺兩點四十七。鬼冇腳，但係有手，所以照戴。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.rolegs.say",
+"ctx": "key=say"
+}
+]
+},
+{
+"key": "quest.618b228fcb",
+"zh": "拆開才知道是哪一款。隱藏款，連鬼都會打架。",
+"yue": "拆開先知係咩款。隱藏款，連鬼都會打交。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.laboo.say",
+"ctx": "key=say"
+}
+]
+},
+{
+"key": "quest.4e795847f0",
+"zh": "孟婆湯專用。排隊搶顏色，搶到的永遠不是你想要的那個。",
+"yue": "孟婆湯專用。排隊搶顏色，搶到嗰隻永遠唔係你想要嗰隻。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.standly.say",
+"ctx": "key=say"
+}
+]
+},
+{
+"key": "quest.3f8ba2bf91",
+"zh": "iFon 17 Pro Max（紙紮）",
+"yue": "",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.ifon17.n",
+"ctx": "key=n"
+}
+]
+},
+{
+"key": "quest.bdcc685ce7",
+"zh": "一出新款，舊款馬上沒鬼要。後面三個鏡頭是畫上去的。",
+"yue": "一出新款，舊款即刻冇鬼要。後面三個鏡頭係畫上去嘅。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.GOODS.ifon17.say",
+"ctx": "key=say"
+}
+]
+},
+{
+"key": "quest.4c896b3396",
+"zh": "加班仔阿Ken：他連睡覺都沒時間。嚇走他，他媽會叫他燒東西給你壓驚。",
+"yue": "加班仔阿Ken：佢連瞓都冇時間，你嚇走佢，佢媽會叫佢燒嘢俾你壓驚。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.JOBS[0].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.7e98287b23",
+"zh": "陳總秘書美美：最怕掉妝和手機見鬼。嚇走她，她會請師傅，順便燒她最喜歡的牌子。",
+"yue": "陳總秘書美美：最怕甩妝同手機見鬼。嚇走佢，佢會請師傅，順便燒佢最鍾意嘅牌子。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.JOBS[1].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.17138dbb0d",
+"zh": "IT 小晴：什麼都說是 bug。嚇到她承認不是 bug，她就會燒盲盒下來。",
+"yue": "IT 小晴：乜都話係 bug。嚇到佢承認唔係 bug，佢就會燒盲盒落嚟。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.JOBS[2].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.362547b922",
+"zh": "清潔安娣：燈和聲音都嚇不到她，要用臉和氣息。嚇得走她，她兒子會燒個潮杯給你。",
+"yue": "清潔安娣：燈同聲都嚇唔到佢，要用面同氣。嚇得走佢，佢個仔會燒個潮杯俾你。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.JOBS[3].desc",
+"ctx": "key=desc"
+}
+]
+},
+{
+"key": "quest.696e6d92b2",
+"zh": "新老闆陳總：抱著水晶球，什麼都說是風水。嚇走他，他會請師傅，再燒大禮求你放過公司。",
+"yue": "新老闆陳總：抱住水晶球，乜都話係風水。嚇走佢，佢會請師傅，再燒大禮求你放過間公司。",
+"flags": [],
+"refs": [
+{
+"at": "data/nat/offer_jobs.json:.JOBS[4].desc",
+"ctx": "key=desc"
+}
+]
+}
+]

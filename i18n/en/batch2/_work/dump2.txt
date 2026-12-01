@@ -1,0 +1,2413 @@
+#0 79a4c95078 [core.json:.LEVEL_UNLOCKS.2.desc|key=desc]
+Z: 砍樹與收割速度大幅提升
+#1 8518cb53aa [core.json:.LEVEL_UNLOCKS.3.desc|key=desc]
+Z: 被系統誇獎時，有機會掉落寶箱
+#2 f5069def99 [core.json:.LEVEL_UNLOCKS.4.desc|key=desc]
+Z: 可以任命鬼怪替你打工
+#3 dc0ad02d73 [core.json:.LEVEL_UNLOCKS.5.desc|key=desc]
+Z: 移動速度提升；解鎖嚇人訓練班
+N: 嚇人訓練班=Scare School
+#4 5524fcf468 [core.json:.LEVEL_UNLOCKS.6.desc|key=desc]
+Z: 解鎖化寶爐，定時燒出冥幣
+#5 458cd9b3a9 [core.json:.LEVEL_UNLOCKS.7.desc|key=desc]
+Z: 鬼怪等級上限提升到 30
+#6 c629a9fb7f [core.json:.LEVEL_UNLOCKS.9.desc|key=desc]
+Z: 倉庫可升到更高等級
+N: 倉庫=Warehouse
+#7 e5df119fed [core.json:.LEVEL_UNLOCKS.12.desc|key=desc]
+Z: 在鬼宅擺鬼節宴，招來稀有雜鬼
+N: 鬼節宴=Ghost Festival Feast | 鬼宅=Haunted House
+#8 d0f69decfa [core.json:.LEVEL_UNLOCKS.15.desc|key=desc]
+Z: 鬼怪等級上限提升到 40
+#9 2e8c773b59 [core.json:.LEVEL_UNLOCKS.17.desc|key=desc]
+Z: 特定鬼怪同時出陣，可發動合體技
+N: 合體技=Combo Skill
+#10 39f0c1b811 [core.json:.GHOSTS.n30_danxiao.name|key=name;core.json:.ENEMY_T.n30_danxiao[2]|key=n30_danxiao]
+Z: 膽小鬼
+N: 小鬼=Imp
+#11 b00c0e8c50 [core.json:.GHOSTS.n30_maoshi.name|key=name;core.json:.ENEMY_T.n30_maoshi[2]|key=n30_maoshi]
+Z: 冒失鬼
+#12 bf62d4cf13 [core.json:.GHOSTS.n30_yangui.name|key=name;core.json:.ENEMY_T.n30_yangui[2]|key=n30_yangui]
+Z: 煙鬼
+#13 72d1b1fd80 [core.json:.GHOSTS.n30_jiugui.name|key=name;core.json:.ENEMY_T.n30_jiugui[2]|key=n30_jiugui]
+Z: 酒鬼
+#14 6c07b5b95a [core.json:.GHOSTS.n30_dugui.name|key=name;core.json:.ENEMY_T.n30_dugui[2]|key=n30_dugui] F:dict_key
+Z: 賭鬼
+#15 3833a7e51d [core.json:.GHOSTS.n30_taozhai.name|key=name;core.json:.ENEMY_T.n30_taozhai[2]|key=n30_taozhai] F:dict_key
+Z: 討債鬼
+#16 732427a9fa [core.json:.GHOSTS.n30_diaosi.name|key=name;core.json:.ENEMY_T.n30_diaosi[2]|key=n30_diaosi]
+Z: 吊死鬼
+#17 89977234be [core.json:.GHOSTS.n30_wutou.name|key=name;core.json:.ENEMY_T.n30_wutou[2]|key=n30_wutou] F:dict_key
+Z: 無頭鬼
+#18 f160d5667e [core.json:.GHOSTS.n30_baigujing.name|key=name;core.json:.ENEMY_T.n30_baigujing[2]|key=n30_baigujing] F:dict_key
+Z: 白骨精
+#19 4d79abe875 [core.json:.GHOSTS.n30_shanxiao.name|key=name;core.json:.ENEMY_T.n30_shanxiao[2]|key=n30_shanxiao] F:dict_key
+Z: 山魈
+#20 0c93c27add [core.json:.GHOSTS.n30_yecha.name|key=name;core.json:.ENEMY_T.n30_yecha[2]|key=n30_yecha]
+Z: 夜叉
+#21 d4eff4de16 [core.json:.GHOSTS.n30_hanba.name|key=name;core.json:.ENEMY_T.n30_hanba[2]|key=n30_hanba]
+Z: 旱魃
+#22 28d7ad92c4 [core.json:.GHOSTS.n30_kasaobake.name|key=name;core.json:.ENEMY_T.n30_kasaobake[2]|key=n30_kasaobake] F:dict_key
+Z: 唐傘妖
+#23 5cea188130 [core.json:.GHOSTS.n30_chochin.name|key=name;core.json:.ENEMY_T.n30_chochin[2]|key=n30_chochin]
+Z: 提燈妖
+#24 b416581541 [core.json:.GHOSTS.n30_kappa.name|key=name;core.json:.ENEMY_T.n30_kappa[2]|key=n30_kappa]
+Z: 河童
+#25 f53e18fada [core.json:.GHOSTS.n30_nopperabo.name|key=name;core.json:.ENEMY_T.n30_nopperabo[2]|key=n30_nopperabo] F:dict_key
+Z: 無臉鬼
+#26 daa2aea44f [core.json:.GHOSTS.n30_rokurokubi.name|key=name;core.json:.ENEMY_T.n30_rokurokubi[2]|key=n30_rokurokubi] F:dict_key
+Z: 轆轤首
+#27 b9a0cdd4d7 [core.json:.GHOSTS.n30_yukionna.name|key=name;core.json:.ENEMY_T.n30_yukionna[2]|key=n30_yukionna]
+Z: 雪女
+#28 7d5c5a5a9e [core.json:.GHOSTS.n30_hannya.name|key=name;core.json:.ENEMY_T.n30_hannya[2]|key=n30_hannya] F:dict_key
+Z: 般若
+#29 06172a7687 [core.json:.GHOSTS.n30_gashadokuro.name|key=name;core.json:.ENEMY_T.n30_gashadokuro[2]|key=n30_gashadokuro]
+Z: 餓者髑髏
+#30 6f88b3d4ac [core.json:.GHOSTS.n30_zipai.name|key=name;core.json:.ENEMY_T.n30_zipai[2]|key=n30_zipai] F:dict_key
+Z: 自拍跌死鬼
+#31 f28d133e05 [core.json:.GHOSTS.n30_yesi.name|key=name;core.json:.ENEMY_T.n30_yesi[2]|key=n30_yesi]
+Z: 噎死鬼
+#32 66aee9b7b3 [core.json:.GHOSTS.n30_shidu.name|key=name;core.json:.ENEMY_T.n30_shidu[2]|key=n30_shidu]
+Z: 食物中毒鬼
+#33 031cc1f0c2 [core.json:.GHOSTS.n30_daji.name|key=name;core.json:.ENEMY_T.n30_daji[2]|key=n30_daji] F:dict_key
+Z: 打機猝死鬼
+#34 78d36723c8 [core.json:.GHOSTS.n30_yezi.name|key=name;core.json:.ENEMY_T.n30_yezi[2]|key=n30_yezi]
+Z: 椰子砸死鬼
+N: 椰子=Coconut
+#35 102c39182d [core.json:.GHOSTS.n30_liulian.name|key=name;core.json:.ENEMY_T.n30_liulian[2]|key=n30_liulian]
+Z: 榴槤砸死鬼
+N: 榴槤=Durian
+#36 2bf22cf349 [core.json:.GHOSTS.n30_zhongshu.name|key=name;core.json:.ENEMY_T.n30_zhongshu[2]|key=n30_zhongshu] F:dict_key
+Z: 中暑鬼
+#37 5f53e62929 [core.json:.GHOSTS.n30_chengsi.name|key=name;core.json:.ENEMY_T.n30_chengsi[2]|key=n30_chengsi]
+Z: 撐死鬼
+#38 043a1834dd [core.json:.GHOSTS.n30_shedu.name|key=name;core.json:.ENEMY_T.n30_shedu[2]|key=n30_shedu]
+Z: 蛇咬鬼
+#39 a18120a4c3 [core.json:.GHOSTS.n30_diansi.name|key=name;core.json:.ENEMY_T.n30_diansi[2]|key=n30_diansi]
+Z: 電死鬼
+#40 9c7212ed1b [core.json:.GHOSTS.n30_dongsi.name|key=name;core.json:.ENEMY_T.n30_dongsi[2]|key=n30_dongsi]
+Z: 凍死鬼
+#41 6815269404 [core.json:.GHOSTS.n30_leipi.name|key=name;core.json:.ENEMY_T.n30_leipi[2]|key=n30_leipi]
+Z: 雷劈鬼
+#42 72994455e5 [core.json:.GHOSTS.n30_xiangcai.name|key=name;core.json:.ENEMY_T.n30_xiangcai[2]|key=n30_xiangcai]
+Z: 大象踩扁鬼
+#43 edf7c7910b [core.json:.GHOSTS.pg_tuimo.name|key=name;core.json:.ENEMY_T.pg_tuimo[2]|key=pg_tuimo] F:dict_key
+Z: 推磨鬼
+#44 2c4c40a510 [core.json:.GHOSTS.pg_songding.name|key=name;core.json:.ENEMY_T.pg_songding[2]|key=pg_songding] F:dict_key
+Z: 被賣鬼
+#45 1c2a9ee49e [core.json:.GHOSTS.pg_ji.name|key=name;core.json:.ENEMY_T.pg_ji[2]|key=pg_ji] F:dict_key
+Z: 聻
+#46 ce0ab19720 [core.json:.GHOSTS.pg_ex.name|key=name;core.json:.ENEMY_T.pg_ex[2]|key=pg_ex] F:dict_key
+Z: 前女友鬼
+#47 aef9e18d3a [core.json:.GHOSTS.pg_landlady.name|key=name;core.json:.ENEMY_T.pg_landlady[2]|key=pg_landlady] F:dict_key
+Z: 二房東
+#48 8f828f0dc5 [core.json:.QUESTS[0].text|key=text;nat/data.json:.QUESTS[0].text|key=text]
+Z: 砍倒 3 棵槐樹
+#49 49f088aab4 [core.json:.QUESTS[1].text|key=text;nat/data.json:.QUESTS[1].text|key=text]
+Z: 收割 3 次糯米
+N: 糯米=Sticky Rice
+#50 fac8257c15 [core.json:.QUESTS[2].text|key=text;nat/data.json:.QUESTS[2].text|key=text]
+Z: 建造棺材鋪
+N: 棺材鋪=Coffin Shop
+#51 9c278af8b6 [core.json:.QUESTS[3].text|key=text;nat/data.json:.QUESTS[3].text|key=text]
+Z: 在棺材鋪親手做 3 次棺材板
+N: 棺材鋪=Coffin Shop | 棺材板=Coffin Boards
+#52 4cdfbe2d27 [core.json:.QUESTS[4].text|key=text;nat/data.json:.QUESTS[4].text|key=text]
+Z: 建造包子鋪
+N: 包子鋪=Bun Shop
+#53 5f3d10fb87 [core.json:.QUESTS[5].text|key=text;nat/data.json:.QUESTS[5].text|key=text]
+Z: 在包子鋪親手包 3 次壽包
+N: 包子鋪=Bun Shop | 壽包=Longevity Buns
+#54 2d16fbaa3d [core.json:.QUESTS[6].text|key=text;nat/data.json:.QUESTS[6].text|key=text]
+Z: 升到 3 級
+#55 386dc6f2f5 [core.json:.QUESTS[7].text|key=text;nat/data.json:.QUESTS[7].text|key=text]
+Z: 夜班巡陰：第一章 1-1
+N: 夜班=Night Shift
+#56 a5d44661d6 [core.json:.QUESTS[8].text|key=text;nat/data.json:.QUESTS[8].text|key=text]
+Z: 升到 4 級
+#57 012f06d7f6 [core.json:.QUESTS[9].text|key=text;nat/data.json:.QUESTS[9].text|key=text]
+Z: 任命一位鬼怪去打工
+#58 92868ac56f [core.json:.QUESTS[10].text|key=text;nat/data.json:.QUESTS[10].text|key=text]
+Z: 夜班巡陰：第一章 1-2
+N: 夜班=Night Shift
+#59 0f032367db [core.json:.QUESTS[11].text|key=text;native/guide.gd:88|{"after": "1-2", "q": {"t": "visit", "place": "street", "text": "下班後去冥街夜市逛逛", "go": "gate", "r": {"exp": 40.0, "coins": 60.0}, "onStart": ["q_street"]}},]
+Z: 下班後去冥街夜市逛逛
+N: 夜市=Night Market
+#60 f1eec474d7 [core.json:.QUESTS[12].text|key=text;nat/data.json:.QUESTS[11].text|key=text]
+Z: 把伐木場升到 2 級
+N: 伐木場=Lumber Yard
+#61 9a36943d84 [core.json:.QUESTS[13].text|key=text;nat/data.json:.QUESTS[12].text|key=text]
+Z: 把任一鬼怪升到 6 級
+#62 1b057fa387 [core.json:.QUESTS[14].text|key=text;nat/data.json:.QUESTS[13].text|key=text]
+Z: 擊敗餓鬼王
+N: 餓鬼=Hungry Ghost
+#63 b0cc777295 [core.json:.QUESTS[15].text|key=text]
+Z: 去亂葬崗找無名墳
+#64 6162cab58e [core.json:.QUESTS[16].text|key=text;nat/data.json:.QUESTS[14].text|key=text]
+Z: 建造招魂台
+N: 招魂台=Summoning Altar
+#65 2a216e1e61 [core.json:.QUESTS[17].text|key=text;nat/data.json:.QUESTS[15].text|key=text]
+Z: 在招魂台招 1 隻雜鬼
+N: 招魂台=Summoning Altar
+#66 7a195ab54f [core.json:.QUESTS[18].text|key=text;nat/data.json:.QUESTS[16].text|key=text]
+Z: 建造民宅（增加雜鬼名額）
+N: 民宅=Cottage
+#67 ac3c352d6c [core.json:.QUESTS[19].text|key=text;nat/data.json:.QUESTS[17].text|key=text]
+Z: 讓 3 位鬼怪同時打工
+#68 5b2057b61b [core.json:.QUESTS[20].text|key=text;nat/data.json:.QUESTS[18].text|key=text]
+Z: 升到 5 級
+#69 a6d8369ec3 [core.json:.QUESTS[21].text|key=text;nat/data.json:.QUESTS[19].text|key=text]
+Z: 建造嚇人訓練班
+N: 嚇人訓練班=Scare School
+#70 95c7b9ec28 [core.json:.QUESTS[22].text|key=text;nat/data.json:.QUESTS[20].text|key=text]
+Z: 派鬼怪去嚇人訓練班，練到一隻鬼嚇功 Lv2
+N: 嚇人訓練班=Scare School
+#71 94f6b89a87 [core.json:.QUESTS[23].text|key=text;nat/data.json:.QUESTS[21].text|key=text]
+Z: 建造倉庫（提高存放上限）
+N: 倉庫=Warehouse
+#72 7a8368dca4 [core.json:.QUESTS[24].text|key=text;nat/data.json:.QUESTS[22].text|key=text]
+Z: 把棺材鋪升到 3 級
+N: 棺材鋪=Coffin Shop
+#73 7843abd172 [core.json:.QUESTS[25].text|key=text;nat/data.json:.QUESTS[23].text|key=text]
+Z: 把包子鋪升到 3 級
+N: 包子鋪=Bun Shop
+#74 ae8b6a25d5 [core.json:.QUESTS[26].text|key=text;nat/data.json:.QUESTS[24].text|key=text]
+Z: 夜班巡陰：第二章 2-1
+N: 夜班=Night Shift
+#75 0f9e08a5f3 [core.json:.QUESTS[27].text|key=text;nat/data.json:.QUESTS[25].text|key=text]
+Z: 建造化寶爐
+#76 af9fd215c4 [core.json:.QUESTS[28].text|key=text;nat/data.json:.QUESTS[26].text|key=text]
+Z: 夜班巡陰：第二章 2-2
+N: 夜班=Night Shift
+#77 af3067b7d0 [core.json:.QUESTS[29].text|key=text;nat/data.json:.QUESTS[27].text|key=text]
+Z: 把倉庫升到 3 級
+N: 倉庫=Warehouse
+#78 1215a36319 [core.json:.QUESTS[30].text|key=text;nat/data.json:.QUESTS[28].text|key=text]
+Z: 抓住 Toyol
+#79 01f6b702b9 [core.json:.QUESTS[31].text|key=text;nat/data.json:.QUESTS[29].text|key=text]
+Z: 把鬼宅升到 4 級
+N: 鬼宅=Haunted House
+#80 32d0f6a08d [core.json:.QUESTS[32].text|key=text;nat/data.json:.QUESTS[30].text|key=text]
+Z: 夜班巡陰：第三章 3-1
+N: 夜班=Night Shift
+#81 6bde971ca6 [core.json:.QUESTS[33].text|key=text;nat/data.json:.QUESTS[31].text|key=text]
+Z: 把民宅升到 3 級
+N: 民宅=Cottage
+#82 d9fe3fee84 [core.json:.QUESTS[34].text|key=text;nat/data.json:.QUESTS[32].text|key=text]
+Z: 夜班巡陰：第三章 3-2
+N: 夜班=Night Shift
+#83 c452368ded [core.json:.QUESTS[35].text|key=text;nat/data.json:.QUESTS[33].text|key=text]
+Z: 收服老殭
+#84 48fee2ff22 [core.json:.QUESTS[36].text|key=text;nat/data.json:.QUESTS[34].text|key=text]
+Z: 把棺材鋪升到 5 級
+N: 棺材鋪=Coffin Shop
+#85 43d835791a [core.json:.QUESTS[37].text|key=text;nat/data.json:.QUESTS[35].text|key=text]
+Z: 夜班巡陰：第四章 4-1
+N: 夜班=Night Shift
+#86 db4d22ec2e [core.json:.QUESTS[38].text|key=text;nat/data.json:.QUESTS[36].text|key=text]
+Z: 把任一鬼怪升到 15 級
+#87 2c9312f2a5 [core.json:.QUESTS[39].text|key=text;nat/data.json:.QUESTS[37].text|key=text]
+Z: 夜班巡陰：第四章 4-2
+N: 夜班=Night Shift
+#88 1aa0af64bc [core.json:.QUESTS[40].text|key=text;nat/data.json:.QUESTS[38].text|key=text]
+Z: 為 Pontianak 釘上那根釘
+#89 4a6ba900eb [core.json:.QUESTS[41].text|key=text;nat/data.json:.QUESTS[39].text|key=text]
+Z: 把鬼宅升到 6 級
+N: 鬼宅=Haunted House
+#90 558dc09655 [core.json:.QUESTS[42].text|key=text;nat/data.json:.QUESTS[40].text|key=text]
+Z: 夜班巡陰：第五章 5-1
+N: 夜班=Night Shift
+#91 eb6996427b [core.json:.QUESTS[43].text|key=text;nat/data.json:.QUESTS[41].text|key=text]
+Z: 解開 Pocong 的結
+#92 af2e510833 [core.json:.QUESTS[44].text|key=text;nat/data.json:.QUESTS[42].text|key=text]
+Z: 在鬼宅擺一次鬼節宴
+N: 鬼節宴=Ghost Festival Feast | 鬼宅=Haunted House
+#93 ce49eb3cb9 [core.json:.QUESTS[45].text|key=text;nat/data.json:.QUESTS[43].text|key=text]
+Z: 送 Penanggal 回家
+#94 60b1a73cfa [core.json:.QUESTS[46].text|key=text;nat/data.json:.QUESTS[44].text|key=text]
+Z: 把鬼宅升到 8 級
+N: 鬼宅=Haunted House
+#95 a8baa148eb [core.json:.QUESTS[47].text|key=text;nat/data.json:.QUESTS[45].text|key=text]
+Z: 夜班巡陰：第六章 6-1
+N: 夜班=Night Shift
+#96 7125a3188c [core.json:.QUESTS[48].text|key=text;nat/data.json:.QUESTS[46].text|key=text]
+Z: 打贏黑白無常
+N: 黑白無常=Black and White Impermanence
+#97 efd4dab7e2 [core.json:.QUESTS[49].text|key=text;nat/data.json:.QUESTS[47].text|key=text]
+Z: 把任一鬼怪升到 25 級
+#98 3b7603bb3c [core.json:.QUESTS[50].text|key=text;nat/data.json:.QUESTS[48].text|key=text]
+Z: 上頂樓，見黃總
+#99 455cc523cc [quests.json:.daily[0].text|key=text]
+Z: 親手包 10 次壽包
+N: 壽包=Longevity Buns
+#100 8ca4c5d8f6 [quests.json:.daily[1].text|key=text]
+Z: 親手做 10 次棺材板
+N: 棺材板=Coffin Boards
+#101 5cb1aac403 [quests.json:.daily[2].text|key=text]
+Z: 親手砍 8 棵槐樹
+#102 038487f986 [quests.json:.daily[3].text|key=text]
+Z: 親手收割 8 次糯米
+N: 糯米=Sticky Rice
+#103 8bb1ea6d57 [quests.json:.daily[4].text|key=text]
+Z: 開 2 個寶箱
+#104 d5ac63c823 [quests.json:.daily[5].text|key=text]
+Z: 招 2 隻雜鬼（招魂台或巡陰收編都算）
+Y: 招 2 隻雜鬼（招魂台或者巡陰收編都計）
+N: 招魂台=Summoning Altar
+#105 46dcfb49c1 [quests.json:.daily[6].text|key=text]
+Z: 幫鬼怪升級 3 次
+#106 bf80f6094e [quests.json:.daily[7].text|key=text]
+Z: 出發夜班巡陰 1 次
+N: 夜班=Night Shift
+#107 a87cbc84a3 [quests.json:.daily[8].text|key=text]
+Z: 巡陰時擊倒 30 隻遊魂
+N: 遊魂=Wandering Soul
+#108 151e2ae352 [quests.json:.daily[9].text|key=text]
+Z: 巡陰時擊倒 60 隻遊魂
+N: 遊魂=Wandering Soul
+#109 f6bee01806 [quests.json:.daily[10].text|key=text]
+Z: 巡陰時收編 2 隻
+#110 8e6a12397f [quests.json:.daily[11].text|key=text]
+Z: 送 15 隻遊魂去投胎
+N: 遊魂=Wandering Soul
+#111 287ec15af7 [quests.json:.daily[12].text|key=text]
+Z: 巡陰時去茶水間休息一次
+Y: 巡陰時去茶水間歇一次
+N: 茶水間=Pantry
+#112 c802fc1f6b [quests.json:.daily[13].text|key=text]
+Z: 擊倒 1 隻釘子戶
+#113 bb72633510 [quests.json:.daily[14].text|key=text]
+Z: 巡陰時挖到 1 次埋著的東西
+Y: 巡陰時挖到 1 次埋咗嘅嘢
+#114 24cf476109 [quests.json:.daily[15].text|key=text]
+Z: 巡陰時發現 1 個新地標
+#115 6fa0515ca3 [quests.json:.daily[16].text|key=text]
+Z: 用衝刺撞中敵人 10 次
+#116 351c5c0629 [quests.json:.daily[17].text|key=text]
+Z: 巡陰時畫 2 次大餅
+#117 6a6ad8416e [quests.json:.daily[18].text|key=text]
+Z: 讓帶隊主管放 5 次技能
+Y: 叫帶隊主管放 5 次技能
+#118 4aca3ea3bc [quests.json:.daily[19].text|key=text]
+Z: 巡陰一次，阿福沒倒下就收工（至少擊倒 10 隻）
+Y: 巡陰一次，阿福冇倒低就收工（最少擊倒 10 隻）
+#119 179b84bb82 [quests.json:.daily_hr[0]|key=daily_hr]
+Z: 親愛的同事～今天的工作已經派好了。做不完也沒關係，明天會繼續派。
+Y: 親愛嘅同事～今日嘅工作已經派好喇。做唔完都唔緊要，聽日會繼續派。
+#120 aab38b26ca [quests.json:.daily_hr[1]|key=daily_hr]
+Z: 親愛的同事～根據手冊第 7 條，日常任務是自願性質。根據第 8 條，不做要寫檢討。
+Y: 親愛嘅同事～根據手冊第 7 條，日常任務係自願性質。根據第 8 條，唔做要寫檢討。
+#121 320d308da9 [quests.json:.daily_hr[2]|key=daily_hr]
+Z: 早安～我們陰間沒有早上，但禮貌要有。今天的任務在這裡。
+Y: 早晨～我哋陰間冇早晨，但係禮貌要有。今日嘅任務喺度。
+#122 28440b23a4 [quests.json:.daily_hr[3]|key=daily_hr]
+Z: 溫馨提示：全部完成有全勤獎。全勤獎的定義，請參閱手冊第 1288 頁。
+Y: 溫馨提示：完成晒全部，有全勤獎。全勤獎嘅定義，請參閱手冊第 1288 頁。
+#123 e822f03d32 [quests.json:.daily_hr[4]|key=daily_hr]
+Z: 今天的任務份量，是按照你昨天的表現調整過。你昨天很努力，所以今天多了。
+Y: 今日嘅任務份量，係按照你琴日嘅表現調整過。你琴日好努力，所以今日多咗。
+#124 1755d063ef [quests.json:.daily_hr[5]|key=daily_hr]
+Z: 親愛的同事～請在今天之內完成。陰間的「今天」，由我說了算。
+Y: 親愛嘅同事～請喺今日之內完成。陰間嘅「今日」，係由我話事。
+#125 e2112dd6de [quests.json:.daily_hr[6]|key=daily_hr]
+Z: 表格一式三份，任務一式四個。
+#126 73f3c6c04f [quests.json:.daily_hr[7]|key=daily_hr]
+Z: 龐總叫我跟你說：他很欣賞你。他叫我寫下來，以後有需要可以拿出來用。
+Y: 龐總叫我同你講：佢好欣賞你。佢叫我寫低，以後有需要可以拎出嚟用。
+#127 99500b8121 [quests.json:.daily_hr[8]|key=daily_hr]
+Z: 我昨晚在 HR 部加班到天亮。沒關係，我本來就不用睡。
+Y: 我昨晚喺 HR 部加班到天光。冇所謂，我本身都唔使瞓。
+#128 63816b4383 [quests.json:.daily_hr[9]|key=daily_hr]
+Z: 根據最新政策，日常任務完成後，會有一個「滿意度調查」。調查是強制性的。
+Y: 根據最新政策，日常任務完成之後，會有一個「滿意度調查」。調查係強制性嘅。
+#129 7fd14cf6db [quests.json:.daily_hr[10]|key=daily_hr]
+Z: 你知道為什麼叫「日常」任務嗎？因為你天天都要做，做到變成日常。
+Y: 你知唔知點解叫「日常」任務？因為你日日都要做，做到變成日常。
+#130 ca13f06b97 [quests.json:.daily_hr[11]|key=daily_hr]
+Z: Bryan 的部門已經做完今天的任務。我不是催你，我只是陳述事實。
+Y: Bryan 嘅部門已經做完今日嘅任務。我唔係催你，我只係陳述事實。
+#131 e512ceb572 [quests.json:.daily_hr[12]|key=daily_hr]
+Z: 親愛的同事～你今天看起來很累。手冊沒說不准累，但手冊說不准表現出來。
+Y: 親愛嘅同事～你今日個樣好攰。手冊冇話唔准攰，但係手冊話唔准表現出嚟。
+#132 4f6af25741 [quests.json:.daily_hr[13]|key=daily_hr]
+Z: 今天的任務我挑了很久。其實是系統隨機抽的，但我覺得說成我挑的，會比較有人情味。
+Y: 今日嘅任務我揀咗好耐。其實係系統隨機抽嘅，但係我覺得講成我揀，會比較有人情味。
+#133 0376f52eb1 [quests.json:.daily_hr[14]|key=daily_hr]
+Z: 溫馨提示：連續七天全勤，有紫箱。斷了一天，要從頭算起。就像人生一樣。
+Y: 溫馨提示：連續七日全勤，有紫箱。斷咗一日，要由頭計過。好似人生咁。
+#134 061e798850 [quests.json:.daily_hr[15]|key=daily_hr]
+Z: 你的打卡紀錄我看過了。很整齊，整齊得像是假的。
+Y: 你嘅打卡紀錄我睇過喇。好整齊，整齊到似係假嘅。
+#135 6ce065e3d0 [quests.json:.daily_hr[16]|key=daily_hr]
+Z: 親愛的同事～部門士氣調查結果出來了：你的部門說你人很好。我已經記下，這是一個風險。
+Y: 親愛嘅同事～部門士氣調查結果出咗：你嘅部門話你好好人。我已經記低，呢個係一個風險。
+#136 3cc645085c [quests.json:.daily_hr[17]|key=daily_hr]
+Z: 我今天帶了新的文件夾。綠色是表揚，紅色是警告。我只帶了紅色的。
+Y: 我今日帶咗新文件夾嚟。綠色嗰個係表揚，紅色嗰個係警告。我只帶咗紅色。
+#137 0a029f5e72 [quests.json:.daily_hr[18]|key=daily_hr]
+Z: 做完記得按「領取」。不按的話，獎勵會自動捐給集團福利基金。基金暫時還沒成立。
+Y: 做完記得撳「領取」。唔撳嘅話，獎勵會自動捐俾集團福利基金。基金暫時未成立。
+#138 b4339b7a5b [quests.json:.daily_hr[19]|key=daily_hr]
+Z: 今天是陰間員工關懷日。關懷內容：今天的任務。
+Y: 今日係陰間員工關懷日。關懷內容：今日嘅任務。
+#139 9ec7120294 [quests.json:.daily_hr[20]|key=daily_hr]
+Z: 我不是來催你的。我是來提醒你，我會再來催你。
+Y: 我唔係嚟催你。我係嚟提醒你，我會再嚟催你。
+#140 0084417a7e [quests.json:.daily_hr[21]|key=daily_hr]
+Z: 你部門有隻鬼說想請假。我說可以，填完這四十頁就行。
+Y: 你部門有隻鬼話想請假。我話可以，填完呢四十頁就得。
+#141 0a9ca33b0b [quests.json:.daily_hr[22]|key=daily_hr]
+Z: 根據手冊，HR 不能和員工做朋友。所以我跟你說話的時候，請把我當成一份文件。
+Y: 根據手冊，HR 唔可以同員工做朋友。所以我同你講嘢嘅時候，請當我係一份文件。
+#142 229dfbf05e [quests.json:.daily_hr[23]|key=daily_hr]
+Z: 今天的任務比較輕鬆。我不是說你可以輕鬆。
+Y: 今日任務比較輕鬆。我唔係話你可以輕鬆。
+#143 919afa77f5 [quests.json:.daily_hr[24]|key=daily_hr]
+Z: 你知道 HR 是什麼意思嗎？Human Resource。我們沒有 Human，所以只有 Resource。
+Y: 你知唔知 HR 係咩意思？Human Resource。我哋冇 Human，所以只係 Resource。
+#144 f499949876 [quests.json:.daily_hr[25]|key=daily_hr]
+Z: 昨天你完成了全部任務。集團很開心，決定今天每樣加一點點。
+Y: 琴日你完成晒全部任務。集團好開心，決定今日每樣加多少少。
+#145 596c3f7450 [quests.json:.daily_hr[26]|key=daily_hr]
+Z: 我知道你想問什麼：不做會怎樣？不會怎樣。只是你的名字會出現在一份沒人會看的報告裡。我會看。
+Y: 我知你想問乜：唔做會點？唔會點。只係你個名會出現喺一份唔會有人睇嘅報告度。我會睇。
+#146 df39a15d13 [quests.json:.daily_hr[27]|key=daily_hr]
+Z: 親愛的同事～今天落魄村天氣：陰。明天：陰。之後三百年：陰。
+Y: 親愛嘅同事～今日落魄村天氣：陰。聽日：陰。之後三百年：陰。
+#147 a5b98037c1 [quests.json:.daily_hr[28]|key=daily_hr]
+Z: 手冊第 404 條：找不到的東西，一律當作你遺失。
+Y: 手冊第 404 條：搵唔到嘅嘢，一律當你遺失。
+#148 0eea3b71b4 [quests.json:.daily_hr[29]|key=daily_hr]
+Z: 我今天的指甲是新做的，所以派任務會派得慢一點。你可以利用這段時間開始做事。
+Y: 我今日嘅指甲係新整嘅，所以今日派任務會派得慢少少。你可以利用呢段時間開始做嘢。
+#149 b50624dd28 [quests.json:.daily_hr[30]|key=daily_hr]
+Z: 陰間的加班費，是用好評計算。好評的匯率，由集團每天公佈。今天是零。
+Y: 陰間嘅加班費，係用好評計。好評嘅匯率，由集團每日公佈。今日係零。
+#150 b18aad7a86 [quests.json:.daily_hr[31]|key=daily_hr]
+Z: 你部門的小紙交了一封請假信，理由是「怕火」。我已經批了，因為今天沒有火。
+Y: 你部門小紙交咗份請假信，理由係「怕火」。我已經批咗，因為今日冇火。
+#151 6cce704296 [quests.json:.daily_hr[32]|key=daily_hr]
+Z: 溫馨提示：日常任務不能轉讓、不能退款、不能拒絕。可以完成。
+Y: 溫馨提示：日常任務唔可以轉讓、唔可以退款、唔可以拒絕。可以完成。
+#152 f6e8ced626 [quests.json:.daily_hr[33]|key=daily_hr]
+Z: 老殭大人說他不做日常任務，因為「大清沒有這條規矩」。我已經幫他補了一條。
+Y: 老殭大人話佢唔做日常任務，因為「大清冇呢條規矩」。我已經幫佢補咗一條。
+#153 cfbef94125 [quests.json:.daily_hr[34]|key=daily_hr]
+Z: 親愛的同事～你的笑容是公司資產。請不要隨便使用。
+Y: 親愛嘅同事～你嘅笑容係公司資產。請唔好隨便用。
+#154 9e119b76f8 [quests.json:.daily_hr[35]|key=daily_hr]
+Z: 今天的任務已經蓋好印章。印章是新的，所以蓋得特別用力。
+Y: 今日嘅任務已經用印章蓋好。印章係新嘅，所以蓋得特別大力。
+#155 4e6c8b31a9 [quests.json:.daily_hr[36]|key=daily_hr]
+Z: 我們 HR 部最近引入了 AI。它第一份報告說我表格太多。我已經叫它填表申訴。
+Y: 我哋 HR 部最近引入咗 AI。佢第一份報告話我太多表格。我已經叫佢填表申訴。
+#156 ec504fc175 [quests.json:.daily_hr[37]|key=daily_hr]
+Z: 你知道全地府最開心的鬼是誰嗎？是我。因為我是派任務的那個。
+Y: 你知唔知全地府最開心嘅鬼係邊個？係我。因為我係派任務嗰個。
+#157 f0de23042b [quests.json:.daily_hr[38]|key=daily_hr]
+Z: Toyol 問我任務獎勵可不可以先摸一下。我說可以，摸完記得交回來。
+Y: Toyol 問我任務獎勵可唔可以摸一下先。我話可以，摸完記得交返。
+#158 f8d5c88757 [quests.json:.daily_hr[39]|key=daily_hr]
+Z: 今天的任務，祝你好運。HR 不應該說這句，所以你當我沒說。
+Y: 今日嘅任務，祝你好運。HR 唔應該講呢句，所以你當我冇講。
+#159 b5a767ec59 [quests.json:.side[0].desc|key=desc]
+Z: 新入職的窮鬼想預支薪水。
+Y: 新入職嘅窮鬼想預支人工。
+#160 8668bce5cf [quests.json:.side[0].steps[0].text|key=text]
+Z: 借 50 冥幣給窮鬼
+Y: 借 50 冥幣俾窮鬼
+#161 5eeaec55a9 [quests.json:.side[0].steps[1].text|key=text]
+Z: 拿下老磚窯（打贏討債鬼）
+Y: 拿下老磚窰（打贏討債鬼）
+#162 4656e94108 [quests.json:.side[1].desc|key=desc]
+Z: 老磚窯的窯工鬼，三十年燒不出一塊磚。
+Y: 老磚窰嘅窰工鬼，三十年燒唔到一塊磚。
+#163 328f8ca7b1 [quests.json:.side[1].steps[0].text|key=text]
+Z: 送 30 槐木去熄火窯口
+Y: 送 30 槐木去熄火窰口
+N: 熄火窯口=The Cold Kiln | 槐木=Pagoda Wood
+#164 e32c482821 [quests.json:.side[1].steps[1].text|key=text]
+Z: 打走偷火種的餓鬼
+Y: 打走偷火種嘅餓鬼
+N: 餓鬼=Hungry Ghost
+#165 f0081d6bfd [quests.json:.side[2].desc|key=desc]
+Z: 後巷一群餓鬼，守著一籠隔夜包子。
+Y: 後巷一班餓鬼，守住一籠隔夜包。
+N: 餓鬼=Hungry Ghost | 後巷=Back Alley
+#166 948da4d704 [quests.json:.side[2].steps[0].text|key=text]
+Z: 送 20 個新鮮壽包給後巷的餓鬼
+Y: 送 20 個新鮮壽包俾後巷班餓鬼
+N: 餓鬼=Hungry Ghost | 壽包=Longevity Buns | 後巷=Back Alley
+#167 a6ad0d18c9 [quests.json:.side[2].steps[1].text|key=text]
+Z: 打贏餓鬼王，叫他回後巷
+Y: 打贏餓鬼王，叫佢返去後巷
+N: 餓鬼=Hungry Ghost | 後巷=Back Alley
+#168 32ad39a6e4 [quests.json:.side[3].desc|key=desc]
+Z: 大宅會計要找回三張不見的收據。
+Y: 大宅會計要搵返三張唔見咗嘅收據。
+#169 ff970a72cc [quests.json:.side[3].steps[0].text|key=text]
+Z: 去後巷垃圾站找收據
+Y: 去後巷垃圾站搵收據
+N: 後巷=Back Alley
+#170 9e12872396 [quests.json:.side[3].steps[1].text|key=text]
+Z: 去大宅後廚找收據
+Y: 去大宅後廚搵收據
+N: 後廚=Back Kitchen
+#171 c033aed560 [quests.json:.side[3].steps[2].text|key=text]
+Z: 去空米缸房找收據
+Y: 去空米缸房搵收據
+#172 10ac622b5f [quests.json:.side[4].desc|key=desc]
+Z: 亂葬崗北一整片沒有名字的碑。
+Y: 亂葬崗北一整片冇名嘅碑。
+#173 a3e3ed19a5 [quests.json:.side[4].steps[0].text|key=text]
+Z: 拿下亂葬崗北（推磨鬼、賭鬼）
+#174 6ce04cee58 [quests.json:.side[5].desc|key=desc]
+Z: Pelesit 一直唧唧叫，只有小紙聽得懂。
+Y: Pelesit 一直唧，淨係小紙聽得明。
+#175 8b9e7efbc7 <<Pelesit>> [quests.json:.side[5].start.lines[0][1]|key=lines]
+Z: 唧！唧唧！唧唧唧唧！
+N: 唧唧唧=Chirp Chirp Chirp
+#176 5668187410 [quests.json:.side[5].steps[0].text|key=text]
+Z: 拿下椰林深處（Hantu Raya、Polong）
+N: 深處=Deep Wilds
+#177 99e7de8ab6 [quests.json:.side[6].desc|key=desc]
+Z: 村口雜貨店老闆的錢罐不見了。
+Y: 村口雜貨店老闆嘅錢罌唔見咗。
+N: 老闆=Boss
+#178 bc85b34b6a [quests.json:.side[6].steps[0].text|key=text]
+Z: 打走村裡的小鬼（6 隻）
+Y: 打走甘榜嘅小鬼（6 隻）
+N: 小鬼=Imp
+#179 363a5dcbf7 [quests.json:.side[6].steps[1].text|key=text]
+Z: 去 Toyol 老窩找「偷回來的錢罐」
+Y: 去 Toyol 老窩搵「偷返嚟嘅錢罌」
+#180 f8d3f33b62 [quests.json:.side[7].desc|key=desc]
+Z: 高腳屋下面，有個婆婆坐在鞦韆上等人。
+Y: 高腳屋下面，有個婆婆坐喺鞦韆度等人。
+N: 高腳屋下=Under the Stilt House | 婆婆=Granny
+#181 7d9b032442 [quests.json:.side[7].steps[0].text|key=text]
+Z: 在高腳屋下面四處找找（屋底舊沙發）
+Y: 喺高腳屋下面四圍搵吓（屋底舊沙發）
+N: 高腳屋下=Under the Stilt House
+#182 d80af4387c [quests.json:.side[8].desc|key=desc]
+Z: 割膠工人鬼，死了也照樣上凌晨三點的班。
+Y: 割膠工人鬼，死咗都照返凌晨三點更。
+#183 7b9cc56d2c [quests.json:.side[8].steps[0].text|key=text]
+Z: 拿下舊膠園（Hantu Galah、Jenglot）
+N: 膠園=Rubber Estate
+#184 9496bf9977 [quests.json:.side[8].steps[1].text|key=text]
+Z: 去「一排膠汁杯」看看
+Y: 去「一排膠汁杯」睇吓
+N: 膠汁=Latex
+#185 c4f37a60ca [quests.json:.side[9].desc|key=desc]
+Z: 老榴槤園有一座榴槤殼山，還有一陣很濃的味道。
+Y: 老榴槤園有一座榴槤殼山，仲有一陣好濃嘅味。
+N: 榴槤殼山=Mountain of Durian Husks | 榴槤=Durian
+#186 be948327a8 [quests.json:.side[9].steps[0].text|key=text]
+Z: 出錢辦榴槤會
+N: 榴槤=Durian
+#187 cd2b496ced [quests.json:.side[10].desc|key=desc]
+Z: 驛站告示板貼著一張尋人啟事，找的是趕屍匠本人。
+Y: 驛站告示板貼住一張尋人啟事，搵嘅係趕屍匠本人。
+N: 告示板=Notice Board
+#188 72863e4779 [quests.json:.side[10].steps[0].text|key=text]
+Z: 跟著線索：掉下的草鞋
+Y: 跟住線索：掉低嘅草鞋
+N: 草鞋=Straw Sandals
+#189 422b0baac8 [quests.json:.side[10].steps[1].text|key=text]
+Z: 跟著線索：渡口茶寮
+Y: 跟住線索：渡口茶寮
+#190 09cbf00fe1 [quests.json:.side[10].steps[2].text|key=text]
+Z: 跟著線索：熄了的火堆（採藥人山洞，要找暗路）
+Y: 跟住線索：熄咗嘅火堆（採藥人山洞，要搵暗路）
+#191 267e2e69e8 [quests.json:.side[11].desc|key=desc]
+Z: 無頭鬼說，他的頭一輩子都只看得到地上。
+Y: 無頭鬼話，佢個頭一世都只係睇到地下。
+#192 56c8f4d4b5 [quests.json:.side[11].steps[0].text|key=text]
+Z: 帶無頭鬼去霧中石凳（霧谷，要找暗路）
+Y: 帶無頭鬼去霧中石凳（霧谷，要搵暗路）
+#193 0c2787c19a [quests.json:.side[12].desc|key=desc]
+Z: 荒廢客棧住著一隻被人賣去當羊的鬼。
+Y: 荒廢客棧住住一隻俾人賣咗做羊嘅鬼。
+#194 aa09985453 [quests.json:.side[12].steps[0].text|key=text]
+Z: 拿下荒廢客棧（被賣鬼、白骨精）
+#195 8e0a3e5155 [quests.json:.side[12].steps[1].text|key=text]
+Z: 幫被賣鬼付清房租
+Y: 幫被賣鬼找清房租
+#196 0484019d85 [quests.json:.side[13].desc|key=desc]
+Z: 斷橋渡口的擺渡鬼，竹筏常被殭屍跳到散架。
+Y: 斷橋渡口嘅擺渡鬼，竹筏成日俾殭屍跳到散。
+#197 b7fa415063 [quests.json:.side[13].steps[0].text|key=text]
+Z: 送 40 塊棺材板去修竹筏
+Y: 送 40 塊棺材板去整竹筏
+N: 棺材板=Coffin Boards
+#198 f1760f02e0 [quests.json:.side[13].steps[1].text|key=text]
+Z: 打走亂跳上竹筏的殭屍（8 隻）
+Y: 打走亂跳上竹筏嘅殭屍（8 隻）
+#199 253d8f079c [quests.json:.side[14].desc|key=desc]
+Z: 阿福答應過老殭，要做一張站著也能睡的床。
+Y: 阿福答應過老殭，要整一張企住都瞓得嘅床。
+N: 站著也能睡的床=A Bed You Can Sleep In Standing Up
+#200 4b56cbaa47 [quests.json:.side[14].steps[0].text|key=text]
+Z: 送 80 塊棺材板給老殭
+Y: 送 80 塊棺材板俾老殭
+N: 棺材板=Coffin Boards
+#201 be2448e243 [quests.json:.side[15].desc|key=desc]
+Z: Mae Nak 每晚都在河邊問：他下班了沒？
+Y: Mae Nak 每晚都喺河邊問：佢收工未？
+N: 下班了沒=Off Work Yet? | 河邊=Riverside
+#202 df87c4afb8 [quests.json:.side[15].steps[0].text|key=text]
+Z: 去河邊高腳亭看看
+Y: 去河邊高腳亭睇吓
+N: 河邊=Riverside
+#203 87418bf7f6 [quests.json:.side[16].desc|key=desc]
+Z: 前女友鬼要阿福好好回她一次。
+Y: 前女友鬼要阿福好好回佢一次。
+#204 0b817a87ed [quests.json:.side[16].steps[0].text|key=text]
+Z: 去舊水閘看水位尺
+Y: 去舊水閘睇水位尺
+#205 4b746ca934 [quests.json:.side[17].desc|key=desc]
+Z: 螢火蟲越來越少，有水鬼專吃牠們。
+Y: 螢火蟲越嚟越少，有水鬼專食佢哋。
+N: 水鬼=Water Ghost
+#206 d630f8a537 [quests.json:.side[17].steps[0].text|key=text]
+Z: 打走吃螢火蟲的水鬼（8 隻）
+Y: 打走食螢火蟲嘅水鬼（8 隻）
+N: 水鬼=Water Ghost
+#207 cc6298517f [quests.json:.side[18].desc|key=desc]
+Z: 最大的那棵香蕉樹下，有一隻紅鞋。
+Y: 最大嗰棵香蕉樹下面，有一隻紅鞋。
+N: 香蕉樹=Banana Tree
+#208 9734a30331 [quests.json:.side[18].steps[0].text|key=text]
+Z: 把紅鞋帶回村給 Pontianak（擺一次鬼節宴，請她坐上位）
+Y: 將紅鞋帶返村俾 Pontianak（擺一次鬼節宴，請佢坐上位）
+N: 鬼節宴=Ghost Festival Feast
+#209 2d7f01c074 [quests.json:.side[19].desc|key=desc]
+Z: 斷了的碼頭，有隻苦力鬼在等一艘不會來的船。
+Y: 斷咗嘅碼頭，有隻苦力鬼等一艘唔會嚟嘅船。
+#210 81c28594cb [quests.json:.side[19].steps[0].text|key=text]
+Z: 去貨箱山找寫著他名字的箱子
+Y: 去貨箱山搵寫住佢個名嘅箱
+#211 6860d59ec1 [quests.json:.side[20].desc|key=desc]
+Z: 自拍跌死鬼想拍一張「完美」的照片。
+Y: 自拍跌死鬼想影一張「完美」嘅相。
+#212 5f1c65ee8b [quests.json:.side[20].steps[0].text|key=text]
+Z: 帶自拍跌死鬼上舊組屋天台（天台水缸）
+N: 組屋=Flats
+#213 88a4bfd23f [quests.json:.side[21].desc|key=desc]
+Z: 二房東要去舊組屋收租，她說有個房客拖了很久。
+Y: 二房東要去舊組屋收租，佢話有個租客拖咗好耐。
+N: 組屋=Flats
+#214 677f16416b [quests.json:.side[21].steps[0].text|key=text]
+Z: 去舊組屋：停了的電梯
+Y: 去舊組屋：停咗嘅升降機
+N: 組屋=Flats
+#215 a2c550a6ee [quests.json:.side[21].steps[1].text|key=text]
+Z: 去舊組屋：走廊鞋架
+N: 組屋=Flats
+#216 57a41129fd [quests.json:.side[22].desc|key=desc]
+Z: 打電動猝死鬼想打完最後一局。
+Y: 打機猝死鬼想打完最後一局。
+#217 9cec11070e [quests.json:.side[22].steps[0].text|key=text]
+Z: 巡陰時擊倒 40 隻遊魂（陪他練手感）
+Y: 巡陰時擊倒 40 隻遊魂（陪佢練手感）
+N: 遊魂=Wandering Soul
+#218 377368bf54 [quests.json:.side[23].desc|key=desc]
+Z: 十字路口有個宵夜攤，老闆說今晚沒米。
+Y: 十字路口有個宵夜檔，老闆話今晚冇米。
+N: 老闆=Boss | 宵夜=Supper
+#219 340971fb37 [quests.json:.side[23].steps[0].text|key=text]
+Z: 送 60 糯米和 30 壽包去宵夜攤
+Y: 送 60 糯米同 30 壽包去宵夜檔
+N: 糯米=Sticky Rice | 壽包=Longevity Buns | 宵夜=Supper
+#220 80503ef15a [quests.json:.side[24].desc|key=desc]
+Z: 舊戲院的售票窗，還有人在賣票。
+Y: 舊戲院嘅售票窗，仲有人賣緊飛。
+#221 571ba80493 [quests.json:.side[24].steps[0].text|key=text]
+Z: 去看爛海報牆
+Y: 去睇爛海報牆
+#222 2b3d0f3cfc [quests.json:.side[25].desc|key=desc]
+Z: 唐傘妖想有人撐著它出門一次。
+Y: 唐傘妖想有人撐住佢出一次街。
+#223 ae2879f497 [quests.json:.side[25].steps[0].text|key=text]
+Z: 撐著唐傘妖上員工天台（煙頭花盆）
+Y: 撐住唐傘妖上員工天台（煙頭花盆）
+#224 29bea1f08b [quests.json:.side[26].desc|key=desc]
+Z: 聻淡到冼小姐每次點名都記他缺席。
+Y: 聻淡到冼小姐每次點名都記佢缺席。
+#225 3cc79cdadb [quests.json:.side[26].steps[0].text|key=text]
+Z: 陪聻去打卡機打卡
+#226 71a4d0e2bf [quests.json:.side[27].desc|key=desc]
+Z: 般若一直問：為什麼他有我沒有？
+Y: 般若一直問：點解佢有我冇？
+#227 cc67b44d44 [quests.json:.side[27].steps[0].text|key=text]
+Z: 去看歷任董事油畫
+Y: 去睇歷任董事油畫
+#228 8998401998 [quests.json:.side[28].desc|key=desc]
+Z: 地庫機房有一台伺服器，日日夜夜都在響。
+Y: 地庫機房有一部伺服器，日日夜夜都喺度響。
+#229 1b64926669 [quests.json:.side[28].steps[0].text|key=text]
+Z: 幫系統換一個新風扇
+Y: 幫系統換個新風扇
+N: 風扇=Fan
+#230 8e2e10078f [quests.json:.side[29].desc|key=desc]
+Z: 員工休息室的咖啡機，插頭被人拔了。
+Y: 員工休息室嘅咖啡機，插頭俾人拔咗。
+#231 0c28bff9fd [quests.json:.side[29].steps[0].text|key=text]
+Z: 去睡袋堆看看
+Y: 去睡袋堆睇吓
+#232 fde649dc3e [quests.json:.side[30].desc|key=desc]
+Z: 蓋 Sir 說要過三關才批。
+Y: 蓋Sir 話要過三關先批。
+#233 9a394569a7 [quests.json:.side[30].steps[0].text|key=text]
+Z: 請龐總簽在職證明：回陽間完成 3 晚夜班
+Y: 攞龐總簽在職證明：回陽間完成 3 晚夜班
+N: 夜班=Night Shift
+#234 bdc8b977be [quests.json:.side[30].steps[1].text|key=text]
+Z: 交筆試費 888 冥幣
+#235 5ef7215ac7 [quests.json:.side[30].steps[2].text|key=text]
+Z: 實地考察：回陽間總共嚇走 6 個人
+Y: 實地考察：回陽間合共嚇走 6 個人
+#236 69ea7eda32 <<Bryan>> [quests.json:.beats[1].story.lines_f[0][1]|key=lines_f]
+Z: 小心！這裡很多遊魂，女生別走那麼前，讓我來。
+Y: 小心！呢度好多遊魂，女仔唔好行咁前，等我嚟。
+N: 遊魂=Wandering Soul
+#237 dac8d0dbc0 <<阿福>> [quests.json:.beats[1].story.lines_f[1][1]|key=lines_f]
+Z: ……你是哪位？
+Y: ……你係邊位？
+#238 076c309eb9 <<Bryan>> [quests.json:.beats[1].story.lines_f[2][1]|key=lines_f]
+Z: 我叫 Bryan！隔壁夜冷村村長，兼你的護花使者。（「啪」一聲撐開一把黑色大傘）夜露重，女生要遮著。
+Y: 我叫 Bryan！隔籬夜冷村村長，兼你嘅護花使者。（「啪」一聲撐開把黑色大遮）夜露重，女仔要遮住。
+N: 大傘=Big Umbrella
+#239 6dc309694c <<阿福>> [quests.json:.beats[1].story.lines_f[3][1]|key=lines_f]
+Z: 今晚沒下雨。
+Y: 今晚冇落雨。
+#240 4feb365fb3 <<Bryan>> [quests.json:.beats[1].story.lines_f[4][1]|key=lines_f]
+Z: 這叫 gentleman。
+Y: 呢個叫 gentleman。
+#241 db19c8839d <<阿福>> [quests.json:.beats[1].story.lines_f[5][1]|key=lines_f]
+Z: 你剛才躲在樹後面。
+Y: 你頭先企喺棵樹後面。
+#242 160ae702e3 <<Bryan>> [quests.json:.beats[1].story.lines_f[6][1]|key=lines_f]
+Z: 那叫戰略性保護。我已經報上去了：夜冷村村長全程護送，女同學安全完成任務。
+Y: 嗰個叫戰略性保護。我已經報咗上去：夜冷村村長全程護送，女同學安全完成任務。
+#243 a7937a6085 <<阿福>> [quests.json:.beats[1].story.lines_f[7][1]|key=lines_f]
+Z: 我的出席表寫著：你到場時間——戰鬥結束後兩分鐘。
+Y: 我嘅出席表寫住：你到場時間——戰鬥結束後兩分鐘。
+N: 出席=Attendance
+#244 6195f75f08 <<Bryan>> [quests.json:.beats[1].story.lines_f[8][1]|key=lines_f]
+Z: ……出席表？你連這個都有記？
+Y: ……出席表？你連呢樣都有記？
+N: 出席=Attendance
+#245 879107d83f <<阿福>> [quests.json:.beats[1].story.lines_f[9][1]|key=lines_f]
+Z: 我做分組報告的時候，專記誰沒出席。
+Y: 我做分組報告，專記邊個冇出席。
+N: 出席=Attendance
+#246 023854e60e <<Bryan>> [quests.json:.beats[1].story.lines_f[10][1]|key=lines_f]
+Z: （低頭在皮面本子上寫了兩行）沒關係！我不計較的，真的。
+Y: （低頭喺本皮簿度寫咗兩行）冇所謂！我唔計較嘅，真係。
+#247 207f200c79 <<Bryan>> [quests.json:.beats[1].story.lines_f[11][1]|key=lines_f]
+Z: 有空來夜冷村！有什麼粗重的事，交給我——我幫你找人做。
+Y: 得閒過嚟夜冷村！有咩粗重嘢，交俾我——我幫你搵人做。
+#248 87c1edab58 [quests.json:.beats[1].diary.t|key=t]
+Z: 第一頁
+阿福：
+2019年3月
+沒等我就開飯。
+我不計較。
+Y: 第一頁
+阿福：
+2019年3月
+冇等我就開飯。
+我唔計較。
+#249 40100b3264 [quests.json:.beats[1].diary.t_f|key=t_f]
+Z: 第一頁
+新同學（女）：
+叫她小心，
+她說不用。
+還記我遲到。
+我不計較。
+Y: 第一頁
+新同學（女）：
+叫佢小心，
+佢話唔使。
+仲記我遲到。
+我唔計較。
+#250 18e07551b2 <<Bryan>> [quests.json:.beats[6].story.lines_f[0][1]|key=lines_f]
+Z: 同學！聽說你倉庫被偷？女生遇到這種事一定很害怕，我特地帶了束花來慰問。
+Y: 同學！聽講你倉庫俾人偷？女仔遇到呢啲事一定好驚，我專登帶咗束花嚟慰問。
+N: 倉庫=Warehouse
+#251 073089df51 <<阿福>> [quests.json:.beats[6].story.lines_f[1][1]|key=lines_f]
+Z: 我沒怕。我列了一張失物清單。
+Y: 我冇驚。我列咗張失物清單。
+N: 失物=Lost Property
+#252 16eca93c2b [quests.json:.beats[6].diary.t|key=t]
+Z: 第二頁
+阿福：
+我的早安，
+他沒回，
+共1,024次。
+我不計較。
+Y: 第二頁
+阿福：
+我嘅早晨，
+佢冇覆，
+共1,024次。
+我唔計較。
+#253 56dc754dfe [quests.json:.beats[8].diary.t|key=t]
+Z: 第三頁
+阿福的紙人：
+當眾說我糯米
+成本兩個冥幣。
+是品牌價值！
+Y: 第三頁
+阿福個紙公仔：
+當眾講我糯米
+成本兩個冥幣。
+係品牌價值！
+N: 糯米=Sticky Rice
+#254 1d0d59ccf5 [quests.json:.beats[12].diary.t|key=t]
+Z: 第四頁
+香蕉園：
+今晚沒事發生。
+（不准問）
+Y: 第四頁
+香蕉園：
+今晚冇事發生。
+（唔准問）
+N: 香蕉園=Banana Plantation
+#255 708b382061 [quests.json:.beats[14].story.lines[0][0]|key=lines]
+Z: 工單 #4473
+#256 816aecfcb7 <<工單 #4473>> [quests.json:.beats[14].story.lines[0][1]|key=lines]
+Z: 事件：巡邏區巴士站，凌晨三點有巴士到站。司機沒有頭。乘客全部沒買票。系統建議：向乘客追收車費。
+Y: 事件：巡邏區巴士站，凌晨三點有巴士到站。司機冇頭。乘客全部冇買飛。系統建議：向乘客追收車費。
+N: 巴士站=Bus Stop
+#257 8fd0820ffa [quests.json:.beats[14].story.lines[1][0]|key=lines]
+Z: 工單 #4474
+#258 a475f20847 <<工單 #4474>> [quests.json:.beats[14].story.lines[1][1]|key=lines]
+Z: 事件：舊組屋電梯自己上下。每層都停，每層都沒人。系統建議：向電梯收取加班費。
+Y: 事件：舊組屋升降機自己上落。每層都停，每層都冇人。系統建議：向升降機收取加班費。
+N: 組屋=Flats
+#259 b6a06fb171 [quests.json:.beats[14].story.lines[2][0]|key=lines]
+Z: 工單 #4475
+#260 8a7b2b2d5e <<工單 #4475>> [quests.json:.beats[14].story.lines[2][1]|key=lines]
+Z: 事件：陳大福先生於上週拒絕系統建議 47 次。系統建議：好好反省。
+#261 087ef9b4b2 [quests.json:.beats[15].diary.t|key=t]
+Z: 第五頁
+Pocong：
+叫我綁結。
+我很忙，
+要打球。
+Y: 第五頁
+Pocong：
+叫我綁結。
+我好忙，
+要打波。
+#262 e83bf66f77 <<Bryan>> [quests.json:.beats[18].story.lines_f[0][1]|key=lines_f]
+Z: 同學！你也來總部？我剛升職，現在是集團業務總監！
+Y: 同學！你都嚟總部？我啱啱升咗職，而家係集團業務總監！
+N: 總監=Director
+#263 1a40b5dc18 <<龐總>> [quests.json:.beats[18].story.lines_f[1][1]|key=lines_f]
+Z: Bryan 今年業績很好。他說你每一場仗，都是他在後面保護。
+Y: Bryan 今年業績好好。佢話你每一場仗，都係佢喺後面保護。
+#264 4b0772f25d <<阿福>> [quests.json:.beats[18].story.lines_f[2][1]|key=lines_f]
+Z: 龐總，我有三張單，還有一份出席紀錄表。
+Y: 龐總，我有三張單，同埋一份出席紀錄表。
+N: 出席=Attendance
+#265 e70e9d58d3 <<阿福>> [quests.json:.beats[18].story.lines_f[3][1]|key=lines_f]
+Z: 三張單：餓鬼王大宅向夜冷村買米，市價三倍。經手人：Bryan。
+N: 餓鬼=Hungry Ghost
+#266 550515d6f2 <<阿福>> [quests.json:.beats[18].story.lines_f[4][1]|key=lines_f]
+Z: 出席表：他「保護」我的每一場仗，到場時間平均是戰鬥結束後兩分鐘。
+Y: 出席表：佢「保護」我嘅每一場仗，到場時間平均係戰鬥結束後兩分鐘。
+N: 出席=Attendance
+#267 6d0e2add1e <<Bryan>> [quests.json:.beats[18].story.lines_f[5][1]|key=lines_f]
+Z: ……陰間也會塞車的！
+Y: ……陰間都會塞車㗎！
+#268 c4dffa3490 [quests.json:.beats[18].diary.t|key=t]
+Z: 第六頁
+阿福：
+拿單出來。
+……
+我不計較的，
+真的。
+Y: 第六頁
+阿福：
+攞單出嚟。
+……
+我唔計較嘅，
+真係。
+#269 a1d31315be [quests.json:.beats[18].diary.t_f|key=t_f]
+Z: 第六頁
+新同學：
+拿出席表出來。
+……
+我不計較的，
+真的。
+Y: 第六頁
+新同學：
+攞出席表出嚟。
+……
+我唔計較嘅，
+真係。
+N: 出席=Attendance
+#270 234ff0611d [quests.json:.beats[19].diary.t|key=t]
+Z: 最後一頁
+欠阿福：
+好多。
+#271 5e959d7a58 [quests.json:.beats[19].diary.say|key=say]
+Z: （字寫得很小，好像不想被人看到。）
+Y: （字寫得好細，好似唔想俾人睇到。）
+#272 82a44a3845 [quests.json:.beats[20].story.lines[0][0]|key=lines]
+Z: 意見 #0012
+#273 69b3512b3c <<意見 #0012>> [quests.json:.beats[20].story.lines[0][1]|key=lines]
+Z: 落魄村 4.9 星。扣 0.1 星，因為壽包太好吃，吃完捨不得投胎。——遊魂（匿名）
+Y: 落魄村 4.9 星。扣 0.1 星，因為壽包太好食，食完唔捨得投胎。——遊魂（匿名）
+N: 遊魂=Wandering Soul | 壽包=Longevity Buns
+#274 f0e8cb659c [quests.json:.beats[20].story.lines[1][0]|key=lines]
+Z: 意見 #0047
+#275 18cf38e1a2 <<意見 #0047>> [quests.json:.beats[20].story.lines[1][1]|key=lines]
+Z: 棺材板品質一流，躺下去第一次不想起來。不過款式跟我爺爺那副一模一樣。——殭屍（湘西團）
+Y: 棺材板質素一流，瞓落去第一次唔想起身。不過款式同我阿爺嗰副一模一樣。——殭屍（湘西團）
+N: 棺材板=Coffin Boards
+#276 7c72b9da03 [quests.json:.beats[20].story.lines[2][0]|key=lines]
+Z: 意見 #0103
+#277 308814c199 <<意見 #0103>> [quests.json:.beats[20].story.lines[2][1]|key=lines]
+Z: 東西都看膩了，有沒有新潮貨？上個月燒下來的是唐裝，這個月又是唐裝。我想穿 hoodie。——潮鬼
+Y: 啲貨睇厭晒，有冇新潮貨？上個月燒落嚟係唐裝衫，今個月又係唐裝衫。我想著 hoodie。——潮鬼
+#278 04886a30f3 [quests.json:.beats[20].story.lines[3][0]|key=lines]
+Z: 意見 #0158
+#279 8061a8f902 <<意見 #0158>> [quests.json:.beats[20].story.lines[3][1]|key=lines]
+Z: 你們賣的紙紮手機還是有按鍵的那種。我在陽間的時候就已經沒人用了。——伯伯鬼
+Y: 你哋賣嘅紙紮手機仲係有掣嗰款。我喺陽間嗰陣都已經冇人用。——伯伯鬼
+#280 2df476577a [quests.json:.beats[20].story.lines[4][0]|key=lines]
+Z: 意見 #0201
+#281 a891fc5798 <<意見 #0201>> [quests.json:.beats[20].story.lines[4][1]|key=lines]
+Z: 整條村什麼都好，就是沒東西可以拍照打卡。——八卦餓鬼
+Y: 成條村乜都好，就係冇嘢影得相打卡。——八卦餓鬼
+N: 餓鬼=Hungry Ghost
+#282 40b0fd43a7 <<Bryan>> [quests.json:.beats[24].story.lines_f[0][1]|key=lines_f]
+Z: （抱著一個大盒子，撥了撥頭髮）同學！女生當老闆很辛苦，排隊這種粗活交給我。我特地給你帶了份禮物。
+Y: （攬住個大盒，撥一撥頭髮）同學！女仔做老闆好辛苦，排隊呢啲粗重嘢交俾我。我專登帶咗份禮物俾你。
+N: 老闆=Boss | 排隊=Queueing
+#283 7c072a330e <<阿福>> [quests.json:.beats[24].story.lines_f[1][1][0]|key=lines_f] F:yue_only
+Z: 我不用排。這家店是我的。
+#284 789e7f39e6 <<我唔使排。間舖係我嘅。>> [quests.json:.beats[24].story.lines_f[1][1][1]|key=lines_f]
+Z: 我不用排。這家店是我的。
+#285 d48190e32e <<Bryan>> [quests.json:.beats[24].story.lines_f[2][1]|key=lines_f]
+Z: ……那就當開張賀禮！Lui Chair，最新款，夜冷村獨家代理。
+Y: ……咁就當係開張賀禮！Lui Chair，最新款，夜冷村獨家代理。
+#286 63fc9838ac <<阿福>> [quests.json:.beats[24].story.lines_f[3][1]|key=lines_f]
+Z: L、U、I、C、H、A、I、R。多了一個 i。還有，縫線每吋只有四針，正版是八針。我查過資料。
+Y: L、U、I、C、H、A、I、R。多咗個 i。仲有，縫線每吋得四針，正版係八針。我睇過資料。
+#287 9e028d7b82 <<Bryan>> [quests.json:.beats[24].story.lines_f[4][1]|key=lines_f]
+Z: 那個 i 是 innovation！四針是……省下四針，環保！
+Y: 嗰個 i 係 innovation！四針係……慳返四針，環保！
+#288 8d51867a76 <<小紙>> [quests.json:.beats[24].story.lines_f[5][1]|key=lines_f]
+Z: 大小姐，他那個包有四條腿。
+Y: 大小姐，佢個袋有四隻腳。
+#289 814f142f6d <<Pontianak>> [quests.json:.beats[24].story.lines_f[8][1]|key=lines_f]
+Z: 呵呵呵……他送你一張凳子？
+Y: 呵呵呵……佢送你一張櫈？
+#290 1f38e89dcb <<Bryan>> [quests.json:.beats[24].story.lines_f[11][1]|key=lines_f]
+Z: 同學，我申請了三次許可證。蓋 Sir 說我那份在職證明……是我自己簽的。
+Y: 同學，我申請咗三次許可證。蓋Sir 話我份在職證明……係我自己簽嘅。
+#291 35f4b42343 [quests.json:.beats[24].diary.t|key=t]
+Z: 第八頁
+冥牌坊：
+說我 Lui Chair
+是仿冒。
+是致敬！
+（那張凳子被天花姐
+拿走了。）
+Y: 第八頁
+冥牌坊：
+話我 Lui Chair
+係翻版。
+係致敬！
+（張櫈俾天花姐
+攞咗。）
+#292 5e7eb3cda8 [quests.json:.beats[24].diary.t_f|key=t_f]
+Z: 第八頁
+同學：
+當眾數我針步。
+四針跟八針
+有什麼分別！
+Y: 第八頁
+同學：
+當眾數我針步。
+四針同八針
+有咩分別！
+#293 e59cbacced [quests.json:.goals[0].text|key=text]
+Z: 第一區：發現 8 個地標
+#294 df222c478b [quests.json:.goals[1].text|key=text]
+Z: 第一區：拿下 3 個地頭
+#295 68232b094f [quests.json:.goals[2].text|key=text]
+Z: 第一區：開通 3 個地鐵站（含起點）
+Y: 第一區：開通 3 個地鐵站（連起點）
+#296 3f8fabde60 [quests.json:.goals[3].text|key=text]
+Z: 第一區：找到 2 條暗路
+Y: 第一區：搵到 2 條暗路
+#297 b217700cff [quests.json:.goals[4].text|key=text]
+Z: 第一區：撿到 2 張典籍殘頁
+Y: 第一區：拾到 2 張典籍殘頁
+#298 eaf93c4ba9 [quests.json:.goals[5].text|key=text]
+Z: 第二區：發現 8 個地標
+#299 8e8d34308a [quests.json:.goals[6].text|key=text]
+Z: 第二區：拿下 3 個地頭
+#300 db3cca1a8c [quests.json:.goals[7].text|key=text]
+Z: 第二區：開通 3 個地鐵站（含起點）
+Y: 第二區：開通 3 個地鐵站（連起點）
+#301 4cb2b7a118 [quests.json:.goals[8].text|key=text]
+Z: 第二區：找到 2 條暗路
+Y: 第二區：搵到 2 條暗路
+#302 ff328a96de [quests.json:.goals[9].text|key=text]
+Z: 第二區：撿到 2 張典籍殘頁
+Y: 第二區：拾到 2 張典籍殘頁
+#303 2d5d1ff8ad [quests.json:.goals[10].text|key=text]
+Z: 第三區：發現 8 個地標
+#304 d4d5dcf616 [quests.json:.goals[11].text|key=text]
+Z: 第三區：拿下 3 個地頭
+#305 cb8a0b44f1 [quests.json:.goals[12].text|key=text]
+Z: 第三區：開通 3 個地鐵站（含起點）
+Y: 第三區：開通 3 個地鐵站（連起點）
+#306 08db3b1fef [quests.json:.goals[13].text|key=text]
+Z: 第三區：找到 2 條暗路
+Y: 第三區：搵到 2 條暗路
+#307 dcfb1a8d71 [quests.json:.goals[14].text|key=text]
+Z: 第三區：撿到 2 張典籍殘頁
+Y: 第三區：拾到 2 張典籍殘頁
+#308 51a3bbf4d1 [quests.json:.goals[15].text|key=text]
+Z: 第四區：發現 8 個地標
+#309 e86706a1c4 [quests.json:.goals[16].text|key=text]
+Z: 第四區：拿下 3 個地頭
+#310 29d51c1027 [quests.json:.goals[17].text|key=text]
+Z: 第四區：開通 3 個地鐵站（含起點）
+Y: 第四區：開通 3 個地鐵站（連起點）
+#311 617acaebb9 [quests.json:.goals[18].text|key=text]
+Z: 第四區：找到 2 條暗路
+Y: 第四區：搵到 2 條暗路
+#312 ccb7e2f9f8 [quests.json:.goals[19].text|key=text]
+Z: 第四區：撿到 2 張典籍殘頁
+Y: 第四區：拾到 2 張典籍殘頁
+#313 de9e27373a [quests.json:.goals[20].text|key=text]
+Z: 第五區：發現 8 個地標
+#314 879efb00ef [quests.json:.goals[21].text|key=text]
+Z: 第五區：拿下 3 個地頭
+#315 b320d84629 [quests.json:.goals[22].text|key=text]
+Z: 第五區：開通 3 個地鐵站（含起點）
+Y: 第五區：開通 3 個地鐵站（連起點）
+#316 5ada868446 [quests.json:.goals[23].text|key=text]
+Z: 第五區：找到 2 條暗路
+Y: 第五區：搵到 2 條暗路
+#317 8c37e1f658 [quests.json:.goals[24].text|key=text]
+Z: 第五區：撿到 2 張典籍殘頁
+Y: 第五區：拾到 2 張典籍殘頁
+#318 503d5a619a [quests.json:.goals[25].text|key=text]
+Z: 第六區：發現 8 個地標
+#319 c5198b1709 [quests.json:.goals[26].text|key=text]
+Z: 第六區：拿下 3 個地頭
+#320 35f3e332a1 [quests.json:.goals[27].text|key=text]
+Z: 第六區：開通 3 個地鐵站（含起點）
+Y: 第六區：開通 3 個地鐵站（連起點）
+#321 4adc114ae7 [quests.json:.goals[28].text|key=text]
+Z: 第六區：找到 2 條暗路
+Y: 第六區：搵到 2 條暗路
+#322 e5d7e7f115 [quests.json:.goals[29].text|key=text]
+Z: 第六區：撿到 2 張典籍殘頁
+Y: 第六區：拾到 2 張典籍殘頁
+#323 2f3fc51316 <<窮鬼>> [quests.json:.recruit.n30_qionggui[0][1]|key=n30_qionggui]
+Z: 你真的肯收我？我身上連一個銅板都沒有。
+Y: 你真係肯收我？我身上連一個銅板都冇。
+#324 059e28f5b6 <<阿福>> [quests.json:.recruit.n30_qionggui[1][1]|key=n30_qionggui]
+Z: 我們村不看身家。
+Y: 我哋村唔睇身家。
+#325 2b7d3591b3 <<窮鬼>> [quests.json:.recruit.n30_qionggui[2][1]|key=n30_qionggui]
+Z: 每年年初，人們都燒紙船送我走。你是第一個叫我留下的。
+Y: 每年年初，啲人都燒紙紮船送我走。你係第一個叫我留低嘅。
+#326 d4c30bd4b4 <<系統>> [quests.json:.recruit.n30_qionggui[3][1]|key=n30_qionggui]
+Z: 叮！警告：收留窮鬼，可能會讓村莊財政……
+Y: 叮！警告：收留窮鬼，可能會令村莊財政……
+#327 681d790a1d <<阿福>> [quests.json:.recruit.n30_qionggui[4][1]|key=n30_qionggui]
+Z: 我生前已經窮過，不怕。
+Y: 我生前已經窮過，唔怕。
+#328 031a9ecaa8 <<膽小鬼>> [quests.json:.recruit.n30_danxiao[0][1]|key=n30_danxiao]
+Z: 你、你不要走那麼近……我會怕……
+Y: 你、你唔好行咁近……我會驚……
+#329 d635782d2b <<阿福>> [quests.json:.recruit.n30_danxiao[1][1]|key=n30_danxiao]
+Z: 你是鬼耶。
+Y: 你係鬼喎。
+#330 58751425ac <<膽小鬼>> [quests.json:.recruit.n30_danxiao[2][1]|key=n30_danxiao]
+Z: 所以我才怕！我最怕的就是鬼！我每晚都不敢照鏡子！
+Y: 所以我先驚！我最驚就係鬼！我晚晚都唔敢照鏡！
+#331 5e18dfc0ca <<小紙>> [quests.json:.recruit.n30_danxiao[3][1]|key=n30_danxiao]
+Z: 少爺，我們村有很多鬼。
+Y: 少爺，我哋村有好多鬼。
+#332 206e4c0cf5 <<膽小鬼>> [quests.json:.recruit.n30_danxiao[4][1]|key=n30_danxiao]
+Z: ……那我閉著眼睛走進去。
+Y: ……咁我閉埋眼行入去。
+#333 3d558dab0c <<冒失鬼>> [quests.json:.recruit.n30_maoshi[0][1]|key=n30_maoshi]
+Z: 對不起！對不起！我不是故意撞你的！
+Y: 唔好意思！唔好意思！我唔係故意撞你㗎！
+#334 dd9f340c40 <<阿福>> [quests.json:.recruit.n30_maoshi[1][1]|key=n30_maoshi]
+Z: 你撞了我三次。
+Y: 你撞咗我三次。
+#335 398dfa0ca1 <<冒失鬼>> [quests.json:.recruit.n30_maoshi[2][1]|key=n30_maoshi]
+Z: 第四次會好一點……（摔倒）
+Y: 第四次會好啲……（跌低）
+#336 c5df2a08ff <<小紙>> [quests.json:.recruit.n30_maoshi[3][1]|key=n30_maoshi]
+Z: 少爺，他摔倒的時候，手上的包子沒掉。
+Y: 少爺，佢跌低嗰陣，手上個包冇跌。
+#337 79ac6f1081 <<阿福>> [quests.json:.recruit.n30_maoshi[4][1]|key=n30_maoshi]
+Z: ……好。包子鋪缺人。
+N: 包子鋪=Bun Shop
+#338 201f378680 <<煙鬼>> [quests.json:.recruit.n30_yangui[0][1]|key=n30_yangui]
+Z: 咳咳……老闆，你們村……咳……准不准抽菸？
+Y: 咳咳……老闆，你哋村……咳……准唔准食煙？
+N: 老闆=Boss
+#339 91fffd4966 <<阿福>> [quests.json:.recruit.n30_yangui[1][1]|key=n30_yangui]
+Z: 不准。
+Y: 唔准。
+#340 721feec314 <<煙鬼>> [quests.json:.recruit.n30_yangui[2][1]|key=n30_yangui]
+Z: 咳……那我戒。我死了之後一直想戒，但沒人叫我戒。
+Y: 咳……咁我戒。我死咗之後一直想戒，但係冇人叫我戒。
+#341 b4ffa2c93c <<阿福>> [quests.json:.recruit.n30_yangui[3][1]|key=n30_yangui]
+Z: 現在有人叫你了。
+Y: 而家有人叫你。
+#342 e723f2145d <<煙鬼>> [quests.json:.recruit.n30_yangui[4][1]|key=n30_yangui]
+Z: （把最後一根菸收進口袋）……咳。好。
+Y: （將最後一支煙收入袋）……咳。好。
+#343 3099627f7c <<酒鬼>> [quests.json:.recruit.n30_jiugui[0][1]|key=n30_jiugui]
+Z: 嗝～年輕人，先喝一杯再說！
+Y: 嗝～後生仔，飲杯先講！
+#344 7c8fe03795 <<阿福>> [quests.json:.recruit.n30_jiugui[1][1]|key=n30_jiugui]
+Z: 我不喝。我生前應酬喝到胃出血。
+Y: 我唔飲。我生前應酬飲到胃出血。
+#345 bf0149d303 <<酒鬼>> [quests.json:.recruit.n30_jiugui[2][1]|key=n30_jiugui]
+Z: ……那你喝茶，我喝酒。我們碰杯，不碰胃。
+Y: ……咁你飲茶，我飲酒。我哋碰杯，唔碰胃。
+#346 786931f2c2 <<小紙>> [quests.json:.recruit.n30_jiugui[3][1]|key=n30_jiugui]
+Z: 少爺，他的酒壺裡面是水。
+Y: 少爺，佢個酒壺入面係水。
+#347 2aeac56740 <<酒鬼>> [quests.json:.recruit.n30_jiugui[4][1]|key=n30_jiugui]
+Z: 噓！我戒了十年，不要告訴別人！
+Y: 噓！我戒咗十年，唔好話俾人知！
+#348 bfc7395bb4 <<賭鬼>> [quests.json:.recruit.n30_dugui[0][1]|key=n30_dugui]
+Z: 老闆，我跟你賭一局：我贏，你收我；我輸，你也收我。
+Y: 老闆，我同你賭一鋪：我贏，你收我；我輸，你都收我。
+N: 老闆=Boss
+#349 79ad6a285d <<阿福>> [quests.json:.recruit.n30_dugui[1][1]|key=n30_dugui]
+Z: 你是不是輸慣了？
+Y: 你係咪輸慣咗？
+#350 67f5c6a5d3 <<賭鬼>> [quests.json:.recruit.n30_dugui[2][1]|key=n30_dugui]
+Z: 所以我想了一個怎樣都不會輸的賭法。
+Y: 所以我諗咗個點都唔會輸嘅賭法。
+#351 89eeea193d <<阿福>> [quests.json:.recruit.n30_dugui[3][1]|key=n30_dugui]
+Z: ……收你。不過倉庫鑰匙不給你。
+Y: ……收你。不過倉庫鎖匙唔俾你。
+N: 倉庫=Warehouse
+#352 85c8743381 <<賭鬼>> [quests.json:.recruit.n30_dugui[4][1]|key=n30_dugui]
+Z: 合理。我自己都不信自己。
+Y: 合理。我自己都唔信自己。
+#353 f476a0ddfb <<孤寒鬼>> [quests.json:.recruit.n30_guhangui[0][1]|key=n30_guhangui]
+Z: 收我可以，薪水怎麼算？包不包吃？包不包住？
+Y: 收我可以，人工點計？包唔包食？包唔包住？
+#354 28f64120ed <<阿福>> [quests.json:.recruit.n30_guhangui[1][1]|key=n30_guhangui]
+Z: 包吃包住，沒有薪水。
+Y: 包食包住，冇人工。
+#355 15297932b1 <<孤寒鬼>> [quests.json:.recruit.n30_guhangui[2][1][0]|key=n30_guhangui] F:yue_only
+Z: ……也就是我不用付錢？
+#356 2faa621df1 <<……即係我唔使俾錢？>> [quests.json:.recruit.n30_guhangui[2][1][1]|key=n30_guhangui]
+Z: ……也就是我不用付錢？
+#357 5c5450262b <<阿福>> [quests.json:.recruit.n30_guhangui[3][1][0]|key=n30_guhangui] F:yue_only
+Z: 不用。
+#358 ca942de3ac <<唔使。>> [quests.json:.recruit.n30_guhangui[3][1][1]|key=n30_guhangui]
+Z: 不用。
+#359 dfc0131233 <<孤寒鬼>> [quests.json:.recruit.n30_guhangui[4][1]|key=n30_guhangui]
+Z: 成交！這是我三百年來見過最划算的工作！
+Y: 成交！呢份係我三百年嚟見過最抵嘅工！
+#360 5ec402de19 <<阿福>> [quests.json:.recruit.n30_taozhai[1][1]|key=n30_taozhai]
+Z: 我沒欠你錢。
+Y: 我冇欠你錢。
+#361 ef8f3ddfba <<討債鬼>> [quests.json:.recruit.n30_taozhai[2][1]|key=n30_taozhai]
+Z: 我知道。我只是習慣這樣打招呼。
+Y: 我知。我只係習慣咗咁打招呼。
+#362 05b3465428 <<討債鬼>> [quests.json:.recruit.n30_taozhai[3][1]|key=n30_taozhai]
+Z: 我追了三百年債。沒一個人肯還，所以我沒一天可以下班。
+Y: 我追咗三百年數。冇一個人肯還，所以我冇一日可以收工。
+#363 22132e2e94 <<阿福>> [quests.json:.recruit.n30_taozhai[4][1]|key=n30_taozhai]
+Z: 來我們村收帳。村裡欠的，都是壽包。
+Y: 嚟我哋村收數。村入面欠嘅，都係壽包。
+N: 壽包=Longevity Buns
+#364 80141889ca <<吊死鬼>> [quests.json:.recruit.n30_diaosi[0][1]|key=n30_diaosi]
+Z: ……不要碰那條繩子。
+Y: ……唔好掂條繩。
+#365 01063ee3e4 <<阿福>> [quests.json:.recruit.n30_diaosi[1][1]|key=n30_diaosi]
+Z: 我不碰。我只想問你，你是不是很累？
+Y: 我唔掂。我淨係想問你，你係咪好攰？
+#366 e694dfd5de <<吊死鬼>> [quests.json:.recruit.n30_diaosi[2][1]|key=n30_diaosi]
+Z: ……很久沒人問了。
+Y: ……好耐冇人問。
+#367 38d0e52049 <<阿福>> [quests.json:.recruit.n30_diaosi[3][1]|key=n30_diaosi]
+Z: 我們村沒有人會再逼你。你可以慢慢來。
+Y: 我哋村冇人會再逼你。你可以慢慢嚟。
+#368 a0915b5be0 <<吊死鬼>> [quests.json:.recruit.n30_diaosi[4][1]|key=n30_diaosi]
+Z: （把繩子摺好，交給阿福）……先幫我收著。
+Y: （將條繩摺好，交咗俾阿福）……幫我收住先。
+#369 a14c82b1a5 <<阿福>> [quests.json:.recruit.n30_wutou[1][1][0]|key=n30_wutou] F:yue_only
+Z: 看到了。它在看著我。
+#370 4ffda8368b <<見到。佢喺度望住我。>> [quests.json:.recruit.n30_wutou[1][1][1]|key=n30_wutou]
+Z: 看到了。它在看著我。
+#371 f927973e41 <<無頭鬼>> [quests.json:.recruit.n30_wutou[2][1]|key=n30_wutou]
+Z: 它喜歡你。它很少喜歡人。
+Y: 佢鍾意你。佢好少鍾意人。
+#372 3b86db51c0 <<小紙>> [quests.json:.recruit.n30_wutou[3][1]|key=n30_wutou]
+Z: 少爺，他的手好累。我做個籃子給他放頭好不好？
+Y: 少爺，佢對手好攰。我整個籃俾佢擺個頭好唔好？
+#373 6b257e3434 <<無頭鬼>> [quests.json:.recruit.n30_wutou[4][1]|key=n30_wutou]
+Z: ……一個籃子。我一百年都沒想過。
+Y: ……一個籃。我一百年都冇諗過。
+#374 ff5aa59ecf <<倀鬼>> [quests.json:.recruit.n30_changgui[0][1]|key=n30_changgui]
+Z: 老大！誰是老大？我要跟老大！
+Y: 大佬！邊個係大佬？我要跟大佬！
+#375 d603873cda <<阿福>> [quests.json:.recruit.n30_changgui[1][1]|key=n30_changgui]
+Z: 我們村沒有老大。
+Y: 我哋村冇大佬。
+#376 86d7325a1d <<倀鬼>> [quests.json:.recruit.n30_changgui[2][1]|key=n30_changgui]
+Z: ……沒有老大？那我幫誰帶路？
+Y: ……冇大佬？咁我幫邊個帶路？
+#377 eed23f54e1 <<阿福>> [quests.json:.recruit.n30_changgui[3][1]|key=n30_changgui]
+Z: 幫自己。你想去哪，就帶自己去哪。
+Y: 幫自己。你想去邊，就帶自己去邊。
+#378 854c62d5e1 <<倀鬼>> [quests.json:.recruit.n30_changgui[4][1]|key=n30_changgui]
+Z: （站在原地很久）……我不知道自己想去哪。
+Y: （企喺原地好耐）……我唔知自己想去邊。
+#379 6bdf1388a1 <<阿福>> [quests.json:.recruit.n30_changgui[5][1][0]|key=n30_changgui] F:yue_only
+Z: 沒關係，回村慢慢想。
+#380 4ca7e87004 <<唔緊要，返村慢慢諗。>> [quests.json:.recruit.n30_changgui[5][1][1]|key=n30_changgui]
+Z: 沒關係，回村慢慢想。
+#381 b959b33b21 <<鬼新娘>> [quests.json:.recruit.n30_guixinniang[0][1]|key=n30_guixinniang]
+Z: 良辰吉時，你也來了。
+Y: 良辰吉時，你都嚟埋啦。
+#382 d298af67bb <<阿福>> [quests.json:.recruit.n30_guixinniang[1][1]|key=n30_guixinniang]
+Z: 我不是來結婚的。
+Y: 我唔係嚟結婚。
+#383 eb61ce5c67 <<鬼新娘>> [quests.json:.recruit.n30_guixinniang[2][1]|key=n30_guixinniang]
+Z: 我知道。他們硬把我嫁給一個我沒見過的人。我只想問，有沒有地方可以拿下蓋頭？
+Y: 我知。佢哋夾硬將我嫁咗俾一個我未見過嘅人。我淨係想問，有冇地方可以除低蓋頭？
+#384 6ff630355a <<阿福>> [quests.json:.recruit.n30_guixinniang[3][1]|key=n30_guixinniang]
+Z: 我們村。
+Y: 我哋村。
+#385 f8eb3130de <<鬼新娘>> [quests.json:.recruit.n30_guixinniang[4][1]|key=n30_guixinniang]
+Z: （掀開蓋頭，第一次看到月光）……原來今晚這麼亮。
+Y: （揭開蓋頭，第一次見到月光）……原來今晚咁光。
+#386 bef2e7623a <<白骨精>> [quests.json:.recruit.n30_baigujing[0][1]|key=n30_baigujing]
+Z: 人家變了三次樣子，你都認得出來？
+Y: 人哋變咗三次樣，你都認得出？
+#387 c17f7a1b92 <<阿福>> [quests.json:.recruit.n30_baigujing[1][1]|key=n30_baigujing]
+Z: 認不出。不過我們村不管你本來是什麼樣子。
+Y: 認唔出。不過我哋村唔理你本來係咩樣。
+#388 50dda76ede <<白骨精>> [quests.json:.recruit.n30_baigujing[2][1][0]|key=n30_baigujing] F:yue_only
+Z: 那有什麼吃的？
+#389 407dc4718a <<咁有乜嘢食？>> [quests.json:.recruit.n30_baigujing[2][1][1]|key=n30_baigujing]
+Z: 那有什麼吃的？
+#390 c679e215cb <<小紙>> [quests.json:.recruit.n30_baigujing[3][1]|key=n30_baigujing]
+Z: 有壽包，有榴槤，有餓鬼王吃剩的。
+Y: 有壽包，有榴槤，有餓鬼王食剩嘅。
+N: 餓鬼=Hungry Ghost | 壽包=Longevity Buns | 榴槤=Durian
+#391 65eaf01dcb <<白骨精>> [quests.json:.recruit.n30_baigujing[4][1]|key=n30_baigujing]
+Z: ……我瘦到只剩骨頭，其實也是因為沒東西吃。好吧，壽包。
+Y: ……我瘦到得返骨，其實都係因為冇嘢食。好啦，壽包。
+N: 壽包=Longevity Buns
+#392 a2050f15df <<唔好燒爆竹呀！>> [quests.json:.recruit.n30_shanxiao[0][1][1]|key=n30_shanxiao]
+Z: 不要放鞭炮呀！
+#393 cc4d6f8a2a <<阿福>> [quests.json:.recruit.n30_shanxiao[1][1]|key=n30_shanxiao]
+Z: 沒人放。
+Y: 冇人燒。
+#394 5abe804e1b <<山魈>> [quests.json:.recruit.n30_shanxiao[2][1]|key=n30_shanxiao]
+Z: 每年新年，整座山都是鞭炮聲。我只有一隻腳，跑都跑不快。
+Y: 每年新年，成座山都係爆竹聲。我得一隻腳，走都走唔快。
+#395 d1a0d9753f <<阿福>> [quests.json:.recruit.n30_shanxiao[3][1]|key=n30_shanxiao]
+Z: 我們村新年不放鞭炮，改成吃火鍋。
+Y: 我哋村新年唔燒爆竹，改為打邊爐。
+#396 f53b7c8251 <<山魈>> [quests.json:.recruit.n30_shanxiao[4][1]|key=n30_shanxiao]
+Z: ……吃火鍋？（單腳跳了兩下）好！
+Y: ……打邊爐？（單腳跳咗兩下）好！
+#397 15a94209ac <<夜叉>> [quests.json:.recruit.n30_yecha[0][1]|key=n30_yecha]
+Z: 誰敢越過我這把叉？
+Y: 邊個夠膽過我條叉？
+#398 95d1bfdbfc <<阿福>> [quests.json:.recruit.n30_yecha[1][1]|key=n30_yecha]
+Z: 我。
+#399 63deef52b1 <<夜叉>> [quests.json:.recruit.n30_yecha[2][1]|key=n30_yecha]
+Z: ……你真的走過來了。
+Y: ……你真係行過嚟喎。
+#400 73b24e6145 <<阿福>> [quests.json:.recruit.n30_yecha[3][1]|key=n30_yecha]
+Z: 你守了多久？
+Y: 你守咗幾耐？
+#401 e6a6f82c84 <<夜叉>> [quests.json:.recruit.n30_yecha[4][1]|key=n30_yecha]
+Z: 不記得了。沒人叫我下班，我就一直守。
+Y: 唔記得。冇人叫我收工，我就一直守。
+#402 0d5a3b62e2 <<阿福>> [quests.json:.recruit.n30_yecha[5][1]|key=n30_yecha]
+Z: 現在叫你了。下班，回村守夜，有輪班。
+Y: 而家叫你。收工，返村守夜，有輪更。
+#403 d869f04239 <<旱魃>> [quests.json:.recruit.n30_hanba[0][1]|key=n30_hanba]
+Z: 好熱……有沒有凍檸檬茶？
+Y: 好熱……有冇凍檸茶？
+#404 599d5ae566 <<阿福>> [quests.json:.recruit.n30_hanba[1][1]|key=n30_hanba]
+Z: 你走到哪，哪裡就乾。
+Y: 你行到邊，邊度就乾。
+#405 b18d2e64c4 <<旱魃>> [quests.json:.recruit.n30_hanba[2][1]|key=n30_hanba]
+Z: 所以我沒有朋友。人人看到我都關門。
+Y: 所以我冇朋友。人人見我都閂門。
+#406 e164c270f6 <<小紙>> [quests.json:.recruit.n30_hanba[3][1]|key=n30_hanba]
+Z: 少爺，我們可以叫他幫忙曬糯米。
+Y: 少爺，我哋可以叫佢幫手曬糯米。
+N: 糯米=Sticky Rice
+#407 6ba981d9a6 <<旱魃>> [quests.json:.recruit.n30_hanba[4][1]|key=n30_hanba]
+Z: ……曬米？有人要我幫忙？
+Y: ……曬米？有人要我幫手？
+#408 2afebb5334 <<Pelesit>> [quests.json:.recruit.n30_pelesit[0][1]|key=n30_pelesit]
+Z: 唧！唧唧！
+#409 d24aff8edc <<小紙>> [quests.json:.recruit.n30_pelesit[1][1]|key=n30_pelesit]
+Z: 他說：他以前的主人總是派他出去害人，他其實只想唱歌。
+Y: 佢話：佢以前個主人成日派佢出去搞人，佢其實淨係想唱歌。
+#410 4ebfddb959 <<阿福>> [quests.json:.recruit.n30_pelesit[2][1]|key=n30_pelesit]
+Z: 我們村晚上很安靜，正適合唱歌。
+Y: 我哋村夜晚好靜，啱晒唱歌。
+#411 550b08bfe9 <<Pelesit>> [quests.json:.recruit.n30_pelesit[3][1]|key=n30_pelesit]
+Z: 唧唧唧唧唧！
+N: 唧唧唧=Chirp Chirp Chirp
+#412 75cf788de9 <<小紙>> [quests.json:.recruit.n30_pelesit[4][1]|key=n30_pelesit]
+Z: 他說：成交。
+Y: 佢話：成交。
+#413 90ab005bde <<Polong>> [quests.json:.recruit.n30_polong[0][1]|key=n30_polong]
+Z: 捧穩瓶子呀，不要打破！
+Y: 捧穩個樽呀，唔好打爛！
+#414 6e74001d5c <<阿福>> [quests.json:.recruit.n30_polong[1][1]|key=n30_polong]
+Z: 你可以出來的。
+Y: 你可以出嚟㗎。
+#415 debc94ebce <<Polong>> [quests.json:.recruit.n30_polong[2][1]|key=n30_polong]
+Z: 出來？……我在瓶子裡住了幾十年，外面好大，我怕。
+Y: 出嚟？……我喺樽入面住咗幾十年，出面好大，我驚。
+#416 0507b68504 <<阿福>> [quests.json:.recruit.n30_polong[3][1]|key=n30_polong]
+Z: 那連瓶子一起帶回村。你想出來再出來。
+Y: 咁連個樽一齊帶返村。你想出嚟先出嚟。
+#417 d97bc3a5ea <<Polong>> [quests.json:.recruit.n30_polong[4][1]|key=n30_polong]
+Z: ……你不會用手指的血餵我？
+Y: ……你唔會用手指血餵我？
+#418 09f71cef36 <<阿福>> [quests.json:.recruit.n30_polong[5][1]|key=n30_polong]
+Z: 我們村餵壽包。
+Y: 我哋村餵壽包。
+N: 壽包=Longevity Buns
+#419 683f281c65 <<阿福>> [quests.json:.recruit.n30_jenglot[1][1]|key=n30_jenglot]
+Z: 我不碰。不過你的頭髮都拖到地上，會絆倒。
+Y: 我唔掂。不過你啲頭髮拖晒落地，會絆親。
+#420 26dee64a5b <<Jenglot>> [quests.json:.recruit.n30_jenglot[2][1]|key=n30_jenglot]
+Z: ……沒有人幫我梳過。
+Y: ……冇人幫我梳過。
+#421 64ff6803a8 <<小紙>> [quests.json:.recruit.n30_jenglot[3][1]|key=n30_jenglot]
+Z: 我會梳。我梳過很多紙紮娃娃。
+Y: 我識梳。我梳過好多紙紮公仔。
+#422 469fe681f9 <<Jenglot>> [quests.json:.recruit.n30_jenglot[4][1]|key=n30_jenglot]
+Z: （坐下，乖乖讓小紙梳頭）……輕一點。
+Y: （坐低，乖乖俾小紙梳頭）……輕手啲。
+#423 05fe7239dd <<阿福>> [quests.json:.recruit.n30_hantugalah[1][1]|key=n30_hantugalah]
+Z: （抬頭）……好高。
+#424 eb411436d4 <<Hantu Galah>> [quests.json:.recruit.n30_hantugalah[2][1]|key=n30_hantugalah]
+Z: 我高到沒房子住得下，沒門走得進去。一輩子都站在外面。
+Y: 我高到冇屋住得落，冇門行得入。成世都企喺出面。
+#425 3b6b40585f <<阿福>> [quests.json:.recruit.n30_hantugalah[3][1]|key=n30_hantugalah]
+Z: 我們村的鬼宅沒有屋頂。
+Y: 我哋村鬼宅冇屋頂。
+N: 鬼宅=Haunted House
+#426 b81037974a <<Hantu Galah>> [quests.json:.recruit.n30_hantugalah[4][1]|key=n30_hantugalah]
+Z: ……沒有屋頂？那我終於可以進屋了。
+Y: ……冇屋頂？咁我終於可以入屋喇。
+#427 ccb498e1c4 <<Hantu Jerangkung>> [quests.json:.recruit.n30_jerangkung[0][1]|key=n30_jerangkung]
+Z: 喀喀……等我把手裝回去先。
+Y: 喀喀……等我裝返隻手先。
+#428 690c51d5b0 <<阿福>> [quests.json:.recruit.n30_jerangkung[1][1]|key=n30_jerangkung]
+Z: 你常常掉骨頭？
+Y: 你成日甩骨？
+#429 9b503ad07f <<Hantu Jerangkung>> [quests.json:.recruit.n30_jerangkung[2][1]|key=n30_jerangkung]
+Z: 一走快就掉。我現在左手是別人的，右腳是一隻雞的。
+Y: 一行快啲就甩。我而家左手係人哋嘅，右腳係隻雞嘅。
+#430 26630c915d <<小紙>> [quests.json:.recruit.n30_jerangkung[3][1]|key=n30_jerangkung]
+Z: 少爺，我們可以用膠水。
+Y: 少爺，我哋可以用膠水。
+#431 532c82fe8b <<Hantu Jerangkung>> [quests.json:.recruit.n30_jerangkung[4][1]|key=n30_jerangkung]
+Z: ……膠水？我散了一百年，原來一支膠水就搞定？
+Y: ……膠水？我散咗一百年，原來一枝膠水就搞掂？
+#432 00819e8354 <<Orang Bunian>> [quests.json:.recruit.n30_bunian[0][1]|key=n30_bunian]
+Z: 你看不到我，但我一直在這裡。
+Y: 你睇唔到我，但我一直喺度。
+#433 e6d99ad1a9 <<阿福>> [quests.json:.recruit.n30_bunian[1][1]|key=n30_bunian]
+Z: 你在哪？
+Y: 你喺邊？
+#434 0328c67482 <<Orang Bunian>> [quests.json:.recruit.n30_bunian[2][1]|key=n30_bunian]
+Z: 在你旁邊。我跟著你巡了三晚。
+Y: 喺你隔籬。我跟住你巡咗三晚。
+#435 08989312ad <<阿福>> [quests.json:.recruit.n30_bunian[3][1]|key=n30_bunian]
+Z: 為什麼不出聲？
+Y: 點解唔出聲？
+#436 b7dde05b62 <<Orang Bunian>> [quests.json:.recruit.n30_bunian[4][1]|key=n30_bunian]
+Z: 因為從來沒人問我想不想進村。你是第一個問「你在哪」的人。
+Y: 因為冇人問過我想唔想入村。你係第一個問「你喺邊」嘅人。
+#437 7443eeae5a <<阿福>> [quests.json:.recruit.n30_hanturaya[1][1]|key=n30_hanturaya]
+Z: 你的主人呢？
+Y: 你主人呢？
+#438 1efab651fa <<Hantu Raya>> [quests.json:.recruit.n30_hanturaya[2][1]|key=n30_hanturaya]
+Z: 死了。他死前想把我傳給別人，沒人肯要。
+Y: 死咗。佢死之前想將我傳俾人，冇人肯要。
+#439 a2afabeb78 <<阿福>> [quests.json:.recruit.n30_hanturaya[3][1]|key=n30_hanturaya]
+Z: 我們村沒有主人，只有同事。
+Y: 我哋村冇主人，只有同事。
+#440 0b217687bf <<Hantu Raya>> [quests.json:.recruit.n30_hanturaya[4][1]|key=n30_hanturaya]
+Z: ……同事？那沒人叫我做事的時候，我做什麼？
+Y: ……同事？咁冇人叫我做嘢嘅時候，我做咩？
+#441 a9558d75eb <<阿福>> [quests.json:.recruit.n30_hanturaya[5][1]|key=n30_hanturaya]
+Z: 休息。
+#442 01a10729eb <<小紙>> [quests.json:.recruit.n30_genderuwo[1][1]|key=n30_genderuwo]
+Z: 是餓鬼王。
+Y: 係餓鬼王。
+N: 餓鬼=Hungry Ghost
+#443 eb7335543e <<Genderuwo>> [quests.json:.recruit.n30_genderuwo[2][1]|key=n30_genderuwo]
+Z: ……我就知道！
+Y: ……我就知！
+#444 05d95b3412 <<阿福>> [quests.json:.recruit.n30_genderuwo[3][1]|key=n30_genderuwo]
+Z: 回村，我賠你一串。
+Y: 返村，我賠你一梳。
+#445 a393bb88c7 <<Genderuwo>> [quests.json:.recruit.n30_genderuwo[4][1]|key=n30_genderuwo]
+Z: 一串？……（抓頭）你是好人。全身的毛都說你是好人。
+Y: 一梳？……（搔頭）你係好人。全身毛都話你係好人。
+#446 b8fdaaed30 <<Phi Am>> [quests.json:.recruit.n30_phiam[0][1]|key=n30_phiam]
+Z: 借個胸口坐一下而已，不用那麼怕。
+Y: 借個胸口坐吓啫，唔使咁驚。
+#447 4dd9ad74b2 <<阿福>> [quests.json:.recruit.n30_phiam[1][1]|key=n30_phiam]
+Z: 你整晚坐在人家胸口，人家怎麼睡？
+Y: 你成晚坐人哋心口，人哋點瞓？
+#448 568022ddf9 <<Phi Am>> [quests.json:.recruit.n30_phiam[2][1]|key=n30_phiam]
+Z: 我也不想。不過我沒有椅子。
+Y: 我都唔想。不過我冇凳。
+#449 9315c2aa1a <<阿福>> [quests.json:.recruit.n30_phiam[3][1]|key=n30_phiam]
+Z: ……我們村有椅子。
+Y: ……我哋村有凳。
+#450 634d63b80c <<Phi Am>> [quests.json:.recruit.n30_phiam[4][1]|key=n30_phiam]
+Z: 真的？有靠背那種？
+Y: 真係？有靠背嗰種？
+#451 0bf12cbf43 <<阿福>> [quests.json:.recruit.n30_churel[1][1]|key=n30_churel]
+Z: 你的腳為什麼是反的？
+Y: 你對腳點解係反嘅？
+#452 e52d175168 <<Churel>> [quests.json:.recruit.n30_churel[2][1]|key=n30_churel]
+Z: 我死的時候，好想回家。可是我越走，離家越遠。
+Y: 我死嗰陣，好想返屋企。但係我越行，離屋企越遠。
+#453 3d027da138 <<阿福>> [quests.json:.recruit.n30_churel[3][1]|key=n30_churel]
+Z: 那往反方向走，不就回到家了？
+Y: 咁行反方向，咪返到屋企？
+#454 4d24905356 <<Churel>> [quests.json:.recruit.n30_churel[4][1][0]|key=n30_churel] F:yue_only
+Z: ……（想了很久）……你為什麼不早點說？
+#455 a42a9aaf69 <<……（諗咗好耐）……你點解唔早啲講？>> [quests.json:.recruit.n30_churel[4][1][1]|key=n30_churel]
+Z: ……（想了很久）……你為什麼不早點說？
+#456 e2757cb5c4 <<阿福>> [quests.json:.recruit.n30_tikbalang[1][1]|key=n30_tikbalang]
+Z: 你是不是常常帶人迷路？
+Y: 你係咪成日帶人蕩失路？
+#457 eb4bbd48d7 <<Tikbalang>> [quests.json:.recruit.n30_tikbalang[2][1]|key=n30_tikbalang]
+Z: 不是我想。我的腿太長，走一步，別人要走十步，他們跟不上就迷路了。
+Y: 唔係我想。我對腳太長，行一步，人哋要行十步，佢哋跟唔上就蕩失。
+#458 6dc6a3e02a <<阿福>> [quests.json:.recruit.n30_tikbalang[3][1]|key=n30_tikbalang]
+Z: 回村，我教你走慢一點。
+Y: 返村，我教你行慢啲。
+#459 474cb0130d <<Tikbalang>> [quests.json:.recruit.n30_tikbalang[4][1]|key=n30_tikbalang]
+Z: 走慢一點？……我從來沒試過。
+Y: 行慢啲？……我從來冇試過。
+#460 1cc0a3d99e <<阿福>> [quests.json:.recruit.n30_maenak[1][1][0]|key=n30_maenak] F:yue_only
+Z: 他早就下班了。
+#461 7e1bc3794e <<佢收咗工好耐。>> [quests.json:.recruit.n30_maenak[1][1][1]|key=n30_maenak]
+Z: 他早就下班了。
+#462 73f2ee0922 <<Mae Nak>> [quests.json:.recruit.n30_maenak[2][1][0]|key=n30_maenak] F:yue_only
+Z: 那他為什麼不回來？
+#463 19c824e6dc <<咁佢點解唔返嚟？>> [quests.json:.recruit.n30_maenak[2][1][1]|key=n30_maenak]
+Z: 那他為什麼不回來？
+#464 1bde0918e1 <<阿福>> [quests.json:.recruit.n30_maenak[3][1]|key=n30_maenak]
+Z: 我不知道。不過我們村，每個人下班都會回來吃飯。
+Y: 我唔知。不過我哋村，個個收工都會返嚟食飯。
+#465 8bf5e3539f <<Mae Nak>> [quests.json:.recruit.n30_maenak[4][1]|key=n30_maenak]
+Z: ……我可以幫你們煮。煮好，等你們回來。
+Y: ……我可以幫你哋煮。煮好，等你哋返。
+#466 9db7c89a26 <<Aswang>> [quests.json:.recruit.n30_aswang[0][1]|key=n30_aswang]
+Z: 白天我是普通人的。
+Y: 日頭我係普通人嚟㗎。
+N: 普通=Common
+#467 021aa269f5 <<阿福>> [quests.json:.recruit.n30_aswang[1][1]|key=n30_aswang]
+Z: 陰間沒有白天。
+Y: 陰間冇日頭。
+#468 cf454a1d23 <<Aswang>> [quests.json:.recruit.n30_aswang[2][1]|key=n30_aswang]
+Z: ……那我一直都是晚上的樣子？
+Y: ……咁我一直都係夜晚個樣？
+#469 427848edc4 <<小紙>> [quests.json:.recruit.n30_aswang[3][1]|key=n30_aswang]
+Z: 你晚上的樣子也挺好看的。
+Y: 你夜晚個樣都幾好睇。
+#470 63eaa0e37d <<Aswang>> [quests.json:.recruit.n30_aswang[4][1]|key=n30_aswang]
+Z: （第一次不用變回白天的樣子）……謝謝。
+Y: （第一次唔使變返日頭個樣）……多謝。
+#471 b38e408f35 <<Vetala>> [quests.json:.recruit.n30_vetala[0][1]|key=n30_vetala]
+Z: 先猜猜：什麼東西越洗越髒？
+Y: 估吓先：乜嘢越洗越污糟？
+#472 ee1f124a6a <<阿福>> [quests.json:.recruit.n30_vetala[1][1]|key=n30_vetala]
+Z: 水。
+#473 4161906d93 <<阿福>> [quests.json:.recruit.n30_vetala[3][1]|key=n30_vetala]
+Z: 我生前公司茶水間那塊抹布。
+Y: 我生前公司茶水間嗰塊抹枱布。
+N: 茶水間=Pantry
+#474 cb27b257c5 <<Vetala>> [quests.json:.recruit.n30_vetala[4][1]|key=n30_vetala]
+Z: （從樹上掉下來）……一千年來第一個猜中的。我跟你。
+Y: （從樹上跌咗落嚟）……一千年嚟第一個估中嘅。我跟你。
+#475 bb160d6a3c <<阿福>> [quests.json:.recruit.n30_banshee[1][1]|key=n30_banshee]
+Z: 你一叫，就有人死？
+#476 bc85ad02d6 <<Banshee>> [quests.json:.recruit.n30_banshee[2][1]|key=n30_banshee]
+Z: 不是我叫了才有人死，是有人快死了我才叫。我是報信，不是兇手。
+Y: 唔係我叫咗先有人死，係有人就快死我先叫。我係報信，唔係兇手。
+#477 30a821af4e <<阿福>> [quests.json:.recruit.n30_banshee[3][1]|key=n30_banshee]
+Z: 我們村每個都死了。你叫不叫都沒差。
+Y: 我哋村個個都死咗。你叫唔叫都冇所謂。
+#478 2023764946 <<Banshee>> [quests.json:.recruit.n30_banshee[4][1]|key=n30_banshee]
+Z: ……那我終於可以唱歌，不用報喪了？
+Y: ……咁我終於可以唱歌，唔使報喪？
+#479 0ecdb711e8 <<唐傘妖>> [quests.json:.recruit.n30_kasaobake[0][1]|key=n30_kasaobake]
+Z: 下雨了！帶我出門吧！
+Y: 落雨喇！帶埋我出街啦！
+N: 帶我出門=Take Me Out
+#480 bf2f5a697c <<阿福>> [quests.json:.recruit.n30_kasaobake[1][1][0]|key=n30_kasaobake] F:yue_only
+Z: 你是不是被人丟了？
+#481 ee08317ab4 <<你係咪俾人唔要咗？>> [quests.json:.recruit.n30_kasaobake[1][1][1]|key=n30_kasaobake]
+Z: 你是不是被人丟了？
+#482 d1c61f625a <<唐傘妖>> [quests.json:.recruit.n30_kasaobake[2][1]|key=n30_kasaobake]
+Z: 我是被遺忘了。遺忘和不要是不一樣的！
+Y: 我俾人遺留咗。遺留同唔要唔同㗎！
+#483 c50b431ce3 <<阿福>> [quests.json:.recruit.n30_kasaobake[3][1]|key=n30_kasaobake]
+Z: 好，遺忘。我們村有傘架。
+Y: 好，遺留。我哋村有傘架。
+#484 c2d6abf258 <<唐傘妖>> [quests.json:.recruit.n30_kasaobake[4][1]|key=n30_kasaobake]
+Z: 傘架！（單腳跳了三下）我有家了！
+Y: 傘架！（單腳跳咗三下）我有屋企喇！
+#485 be98c2c361 <<阿福>> [quests.json:.recruit.n30_chochin[1][1]|key=n30_chochin]
+Z: 你破了一個洞。
+Y: 你破咗個窿。
+#486 7d6055d5f7 <<提燈妖>> [quests.json:.recruit.n30_chochin[2][1]|key=n30_chochin]
+Z: 所以我的嘴很大。不過我還照得亮。
+Y: 所以我把口好大。不過我仲照得光。
+#487 8b85da68e4 <<阿福>> [quests.json:.recruit.n30_chochin[3][1]|key=n30_chochin]
+Z: 我們村晚上很黑。
+Y: 我哋村夜晚好黑。
+#488 6af74018de <<提燈妖>> [quests.json:.recruit.n30_chochin[4][1][0]|key=n30_chochin] F:yue_only
+Z: 那我正合適。我照著你們回家。
+#489 67b7892428 <<咁我啱晒。我照住你哋返屋企。>> [quests.json:.recruit.n30_chochin[4][1][1]|key=n30_chochin]
+Z: 那我正合適。我照著你們回家。
+#490 0d06ef82b2 <<河童>> [quests.json:.recruit.n30_kappa[0][1]|key=n30_kappa]
+Z: 有沒有青瓜？
+Y: 有冇青瓜呀？
+#491 995f934fd0 <<阿福>> [quests.json:.recruit.n30_kappa[1][1]|key=n30_kappa]
+Z: 有糯米，有壽包。
+N: 糯米=Sticky Rice | 壽包=Longevity Buns
+#492 1d0f2aa352 <<河童>> [quests.json:.recruit.n30_kappa[2][1]|key=n30_kappa]
+Z: ……青瓜呢？
+#493 3afc16486d <<小紙>> [quests.json:.recruit.n30_kappa[3][1]|key=n30_kappa]
+Z: 我們可以在糯米田旁邊種。
+Y: 我哋可以喺糯米田旁邊種。
+N: 糯米田=Sticky Rice Paddy
+#494 50e8ce006a <<河童>> [quests.json:.recruit.n30_kappa[4][1]|key=n30_kappa]
+Z: （頭頂的碟子立刻濕了）你們是好人！我幫你們澆水！
+Y: （頭頂個碟即刻濕咗）你哋係好人！我幫你哋淋水！
+#495 6ab9a89fcd <<無臉鬼>> [quests.json:.recruit.n30_nopperabo[0][1]|key=n30_nopperabo]
+Z: 我的樣子是不是很普通？
+Y: 我個樣係咪好普通？
+N: 普通=Common
+#496 150cb1b1ac <<阿福>> [quests.json:.recruit.n30_nopperabo[1][1]|key=n30_nopperabo]
+Z: 你沒有臉。
+Y: 你冇樣。
+#497 f44c012d94 <<無臉鬼>> [quests.json:.recruit.n30_nopperabo[2][1]|key=n30_nopperabo]
+Z: 所以我上班十年，沒一個同事記得我。
+Y: 所以我返工十年，冇一個同事記得我。
+#498 8418da1be2 <<小紙>> [quests.json:.recruit.n30_nopperabo[3][1]|key=n30_nopperabo]
+Z: 我幫你畫一個？
+#499 240e5ba1c0 <<無臉鬼>> [quests.json:.recruit.n30_nopperabo[4][1]|key=n30_nopperabo]
+Z: ……畫一個笑的。我生前沒時間笑。
+Y: ……畫一個笑嘅。我生前唔夠時間笑。
+#500 54f0c58ec1 <<阿福>> [quests.json:.recruit.n30_rokurokubi[1][1]|key=n30_rokurokubi]
+Z: 它伸到哪去了？
+Y: 佢伸咗去邊？
+#501 87f7e51e48 <<轆轤首>> [quests.json:.recruit.n30_rokurokubi[2][1]|key=n30_rokurokubi]
+Z: 隔壁家。它總是伸去看別人家的電視。
+Y: 隔籬屋。佢成日伸去睇人哋屋企嘅電視。
+N: 電視=TV
+#502 f4cd0d2245 <<阿福>> [quests.json:.recruit.n30_rokurokubi[3][1]|key=n30_rokurokubi]
+Z: 我們村沒有電視。
+Y: 我哋村冇電視。
+N: 電視=TV
+#503 af1272b049 <<轆轤首>> [quests.json:.recruit.n30_rokurokubi[4][1]|key=n30_rokurokubi]
+Z: ……那它可能終於肯睡了。
+Y: ……咁佢可能終於肯瞓。
+#504 2dfbee34ad <<裂口女>> [quests.json:.recruit.n30_kuchisake[0][1]|key=n30_kuchisake]
+Z: 我漂不漂亮？
+Y: 我靚唔靚？
+#505 676432ddff <<阿福>> [quests.json:.recruit.n30_kuchisake[1][1]|key=n30_kuchisake]
+Z: 你問了多少人？
+Y: 你問咗幾多個人？
+#506 cf3d99056d <<裂口女>> [quests.json:.recruit.n30_kuchisake[2][1]|key=n30_kuchisake]
+Z: 四十幾年，幾萬個。他們說漂亮也死，說不漂亮也死。
+Y: 四十幾年，幾萬個。佢哋答靚又死，答唔靚又死。
+#507 02272ced2f <<阿福>> [quests.json:.recruit.n30_kuchisake[3][1]|key=n30_kuchisake]
+Z: 我回答：你想怎麼回答都可以。
+Y: 我答：你想點答都得。
+#508 0f04d2520b <<裂口女>> [quests.json:.recruit.n30_kuchisake[4][1]|key=n30_kuchisake]
+Z: ……（拿下口罩）沒人這樣回答過。
+Y: ……（除低口罩）冇人咁答過。
+#509 0a484f1e3b <<阿福>> [quests.json:.recruit.n30_yukionna[1][1]|key=n30_yukionna]
+Z: ……好冷。
+Y: ……好凍。
+#510 a261289f9e <<雪女>> [quests.json:.recruit.n30_yukionna[2][1]|key=n30_yukionna]
+Z: 對不起。我一說話就下雪。
+Y: 對唔住。我一講嘢就落雪。
+#511 16f6e61fd7 <<小紙>> [quests.json:.recruit.n30_yukionna[3][1]|key=n30_yukionna]
+Z: 少爺，夏天我們可以請她進倉庫，壽包不會壞。
+Y: 少爺，夏天我哋可以請佢入倉庫，啲壽包唔會壞。
+N: 倉庫=Warehouse | 壽包=Longevity Buns
+#512 28dfa32b02 <<雪女>> [quests.json:.recruit.n30_yukionna[4][1]|key=n30_yukionna]
+Z: ……有人覺得我有用？（一陣暖風吹過）
+#513 618cb73869 <<阿福>> [quests.json:.recruit.n30_hannya[1][1]|key=n30_hannya]
+Z: 你想要什麼？
+Y: 你想要乜？
+#514 37b65d0214 <<般若>> [quests.json:.recruit.n30_hannya[2][1]|key=n30_hannya]
+Z: ……我不知道。我只知道別人有。
+Y: ……我唔知。我淨係知人哋有。
+#515 ef90ac75c0 <<阿福>> [quests.json:.recruit.n30_hannya[3][1]|key=n30_hannya]
+Z: 回村住一陣子，想到自己要什麼，再告訴我。
+Y: 返村住一排，諗到自己想要乜，再話我知。
+#516 0aff98e5e7 <<般若>> [quests.json:.recruit.n30_hannya[4][1]|key=n30_hannya]
+Z: （雙角慢慢縮小了一點）……好。
+Y: （雙角慢慢縮細咗少少）……好。
+N: 雙角=Twin Horns
+#517 cfd556cbbe <<餓者髑髏>> [quests.json:.recruit.n30_gashadokuro[0][1]|key=n30_gashadokuro]
+Z: ……我們是很多個人。
+Y: ……我哋係好多個人。
+#518 b4c10a17fa <<阿福>> [quests.json:.recruit.n30_gashadokuro[1][1]|key=n30_gashadokuro]
+Z: 多少個？
+Y: 幾多個？
+#519 73ff27ce9b <<餓者髑髏>> [quests.json:.recruit.n30_gashadokuro[2][1]|key=n30_gashadokuro]
+Z: 數不完。沒人幫我們下葬，所以我們拼在一起，至少不孤單。
+Y: 數唔晒。冇人幫我哋落葬，所以我哋砌埋一齊，至少唔孤單。
+#520 b56be1f928 <<阿福>> [quests.json:.recruit.n30_gashadokuro[3][1]|key=n30_gashadokuro]
+Z: 我們村有地方。每一個都有位置。
+Y: 我哋村有地方。每一個都有位。
+#521 6e660adb58 <<餓者髑髏>> [quests.json:.recruit.n30_gashadokuro[4][1]|key=n30_gashadokuro]
+Z: （巨大的骨架慢慢跪下）……每一個？
+Y: （巨大的骨架慢慢跪低）……每一個？
+#522 f5d6868ee7 <<阿福>> [quests.json:.recruit.n30_zipai[1][1]|key=n30_zipai]
+Z: 你拍了幾張？
+Y: 你影咗幾多張？
+#523 ab2271cccf <<自拍跌死鬼>> [quests.json:.recruit.n30_zipai[2][1]|key=n30_zipai]
+Z: 今晚？三百張。沒有一張有我，因為鬼拍不到。
+Y: 今晚？三百張。冇一張有我，因為鬼影唔到。
+#524 fdf9fda02a <<阿福>> [quests.json:.recruit.n30_zipai[3][1][0]|key=n30_zipai] F:yue_only
+Z: 那你還拍？
+#525 14096052e0 <<咁你仲影？>> [quests.json:.recruit.n30_zipai[3][1][1]|key=n30_zipai]
+Z: 那你還拍？
+#526 b85326536b <<自拍跌死鬼>> [quests.json:.recruit.n30_zipai[4][1]|key=n30_zipai]
+Z: 習慣了。進你的村之後，我試試拍別人。
+Y: 習慣咗。入你村之後，我試吓影其他人。
+#527 00cd89a365 <<笑死鬼>> [quests.json:.recruit.n30_xiaosi[0][1]|key=n30_xiaosi]
+Z: 哈哈哈……對不起……哈哈……我停不下來……
+Y: 哈哈哈……對唔住……哈哈……我停唔到……
+#528 4d214855b7 <<阿福>> [quests.json:.recruit.n30_xiaosi[1][1]|key=n30_xiaosi]
+Z: 你笑了多久？
+Y: 你笑咗幾耐？
+#529 967974d19f <<笑死鬼>> [quests.json:.recruit.n30_xiaosi[2][1]|key=n30_xiaosi]
+Z: 從那場脫口秀……哈……笑到現在……
+Y: 由嗰場棟篤笑……哈……笑到而家……
+#530 c05f8c77c1 <<阿福>> [quests.json:.recruit.n30_xiaosi[3][1]|key=n30_xiaosi]
+Z: 那場很好笑？
+Y: 嗰場好好笑？
+#531 0d288deeeb <<笑死鬼>> [quests.json:.recruit.n30_xiaosi[4][1]|key=n30_xiaosi]
+Z: 其實……哈……很無聊。我是怕冷場才笑的。
+Y: 其實……哈……好悶。我係驚冷場先笑。
+#532 3bfbfd5243 <<系統>> [quests.json:.recruit.n30_xiaosi[5][1]|key=n30_xiaosi]
+Z: 叮！檢測到員工情緒穩定正面。建議派去前台。
+#533 eefa88f3a7 <<噎死鬼>> [quests.json:.recruit.n30_yesi[0][1]|key=n30_yesi]
+Z: （指著喉嚨）……嗯！嗯嗯！
+Y: （指住喉嚨）……嗯！嗯嗯！
+#534 91734b9bb5 <<小紙>> [quests.json:.recruit.n30_yesi[1][1]|key=n30_yesi]
+Z: 少爺，他說：不要給他湯圓。
+Y: 少爺，佢話：唔好俾湯圓佢。
+#535 0cbf423dee <<阿福>> [quests.json:.recruit.n30_yesi[2][1]|key=n30_yesi]
+Z: 我們村沒有湯圓。
+Y: 我哋村冇湯圓。
+#536 b970eb2e02 <<噎死鬼>> [quests.json:.recruit.n30_yesi[3][1]|key=n30_yesi]
+Z: （鬆了一口氣）……嗯。
+Y: （鬆咗一口氣）……嗯。
+#537 32183fec09 <<小紙>> [quests.json:.recruit.n30_yesi[4][1]|key=n30_yesi]
+Z: 他說：那冬至怎麼過？
+Y: 佢話：咁冬至點過？
+#538 04b12b6c4c <<食物中毒鬼>> [quests.json:.recruit.n30_shidu[0][1]|key=n30_shidu]
+Z: 老闆，你們村……有沒有廁所？
+Y: 老闆，你哋村……有冇廁所？
+N: 老闆=Boss
+#539 0ae9918dbf <<阿福>> [quests.json:.recruit.n30_shidu[1][1]|key=n30_shidu]
+Z: 有。
+#540 5fae312e4a <<食物中毒鬼>> [quests.json:.recruit.n30_shidu[2][1]|key=n30_shidu]
+Z: 近不近？
+Y: 近唔近？
+#541 ed689e1718 <<阿福>> [quests.json:.recruit.n30_shidu[3][1]|key=n30_shidu]
+Z: 就在包子鋪隔壁。
+Y: 就喺包子鋪隔籬。
+N: 包子鋪=Bun Shop
+#542 f42efc23ed <<食物中毒鬼>> [quests.json:.recruit.n30_shidu[4][1]|key=n30_shidu]
+Z: 好。我收編。我不能再在離廁所太遠的地方工作。
+Y: 好。我收編。我唔可以再喺離廁所太遠嘅地方做嘢。
+#543 6f8d0b04a6 <<阿福>> [quests.json:.recruit.n30_daji[1][1]|key=n30_daji]
+Z: 你知道自己死了嗎？
+Y: 你知唔知自己死咗？
+#544 fbd211ab6d <<打機猝死鬼>> [quests.json:.recruit.n30_daji[2][1]|key=n30_daji]
+Z: 知道。不過我那局還沒打完。
+Y: 知。不過我嗰局未打完。
+#545 3088001254 <<阿福>> [quests.json:.recruit.n30_daji[3][1]|key=n30_daji]
+Z: 我們村沒有網吧。
+Y: 我哋村冇網吧。
+#546 7b36d9d586 <<打機猝死鬼>> [quests.json:.recruit.n30_daji[4][1]|key=n30_daji]
+Z: ……沒有網吧？那我……可能睡得著？
+Y: ……冇網吧？咁我……可能會瞓得著？
+#547 285172f8fd <<嚇死鬼>> [quests.json:.recruit.n30_xiasi[0][1]|key=n30_xiasi]
+Z: 哇！！！……哦，是人。
+Y: 嘩！！！……哦，係人。
+#548 e8846b3e7e <<阿福>> [quests.json:.recruit.n30_xiasi[1][1]|key=n30_xiasi]
+Z: 我是鬼。
+Y: 我係鬼。
+#549 66b3aff270 <<嚇死鬼>> [quests.json:.recruit.n30_xiasi[2][1][0]|key=n30_xiasi]
+Z: 嘩！！！
+#550 8b14debf46 <<嘩！！！>> [quests.json:.recruit.n30_xiasi[2][1][1]|key=n30_xiasi]
+Z: 哇！！！
+#551 13c22bc3fc <<小紙>> [quests.json:.recruit.n30_xiasi[3][1]|key=n30_xiasi]
+Z: 少爺，他連自己的影子都怕。
+Y: 少爺，佢連自己影子都驚。
+#552 ddab1074d2 <<阿福>> [quests.json:.recruit.n30_xiasi[4][1]|key=n30_xiasi]
+Z: ……回村，我叫貓不要跳上你肩膀。
+Y: ……返村，我叫隻貓唔好跳上你膊頭。
+#553 637556797f <<嚇死鬼>> [quests.json:.recruit.n30_xiasi[5][1]|key=n30_xiasi]
+Z: 你們村有貓？！哇！！！
+Y: 你哋村有貓？！嘩！！！
+#554 ef67456574 <<車禍鬼>> [quests.json:.recruit.n30_chehuo[0][1]|key=n30_chehuo]
+Z: 叭叭！借過！我還有三單沒送！
+Y: 叭叭！借借！我仲有三單未送！
+#555 a201038c4a <<阿福>> [quests.json:.recruit.n30_chehuo[1][1]|key=n30_chehuo]
+Z: 你已經……送不到了。
+Y: 你已經……送唔到喇。
+#556 8ed1640c90 <<車禍鬼>> [quests.json:.recruit.n30_chehuo[2][1]|key=n30_chehuo]
+Z: 我知道。不過單上寫著「三十分鐘內送到」，遲了要扣錢。
+Y: 我知。不過張單寫住「三十分鐘內送到」，遲咗要扣錢。
+#557 6c5b99208a <<阿福>> [quests.json:.recruit.n30_chehuo[3][1]|key=n30_chehuo]
+Z: 我們村沒有時限。你慢慢走，走到為止。
+Y: 我哋村冇時限。你慢慢行，行到為止。
+#558 f2005cb843 <<車禍鬼>> [quests.json:.recruit.n30_chehuo[4][1]|key=n30_chehuo]
+Z: （拿下裂開的安全帽）……慢慢走。我很久沒聽過這四個字了。
+Y: （除低裂咗嘅安全帽）……慢慢行。我好耐冇聽過呢四個字。
+N: 安全帽=Safety Helmet
+#559 3eeb381e79 <<椰子砸死鬼>> [quests.json:.recruit.n30_yezi[0][1]|key=n30_yezi]
+Z: 咦？我睡了多久？
+Y: 咦？我瞓咗幾耐？
+#560 4d63171bbc <<阿福>> [quests.json:.recruit.n30_yezi[1][1]|key=n30_yezi]
+Z: 應該很久了。
+Y: 應該好耐。
+#561 61a59b9516 <<椰子砸死鬼>> [quests.json:.recruit.n30_yezi[2][1]|key=n30_yezi]
+Z: 難怪這麼有精神。你們村有沒有樹蔭？
+Y: 難怪咁精神。你哋村有冇樹蔭？
+#562 db87b2fd68 <<小紙>> [quests.json:.recruit.n30_yezi[3][1]|key=n30_yezi]
+Z: 有槐樹。槐樹不會掉椰子。
+Y: 有槐樹。槐樹唔會跌椰子。
+N: 椰子=Coconut
+#563 9a80944032 <<椰子砸死鬼>> [quests.json:.recruit.n30_yezi[4][1]|key=n30_yezi]
+Z: 好！我要那棵最矮的。
+Y: 好！我要嗰棵最矮嘅。
+#564 5a88b24e78 <<榴槤砸死鬼>> [quests.json:.recruit.n30_liulian[0][1]|key=n30_liulian]
+Z: 我等了一整季，終於等到它掉下來。
+Y: 我等咗成季，終於等到佢跌落嚟。
+#565 998b387d91 <<阿福>> [quests.json:.recruit.n30_liulian[1][1]|key=n30_liulian]
+Z: ……然後呢？
+#566 29830c7d70 <<榴槤砸死鬼>> [quests.json:.recruit.n30_liulian[2][1]|key=n30_liulian]
+Z: 然後我沒吃到。
+Y: 然後我冇食到。
+#567 80e1a4cf72 <<阿福>> [quests.json:.recruit.n30_liulian[3][1]|key=n30_liulian]
+Z: 我們村有榴槤會。
+Y: 我哋村有榴槤會。
+N: 榴槤=Durian
+#568 c892743030 <<榴槤砸死鬼>> [quests.json:.recruit.n30_liulian[4][1]|key=n30_liulian]
+Z: （滿臉的刺孔都在發亮）帶路！
+Y: （成塊面嘅刺孔都發亮）帶路！
+#569 e3460bb4a6 <<阿福>> [quests.json:.recruit.n30_zhongshu[1][1]|key=n30_zhongshu]
+Z: 你排什麼隊排到中暑？
+Y: 你排咩隊排到中暑？
+#570 4941ca695b <<中暑鬼>> [quests.json:.recruit.n30_zhongshu[2][1]|key=n30_zhongshu]
+Z: 限量球鞋。我排第一百個，他們只有九十九雙。
+Y: 限量波鞋。我排第一百個，佢哋得九十九對。
+#571 2e8ad29d50 <<阿福>> [quests.json:.recruit.n30_zhongshu[3][1]|key=n30_zhongshu]
+Z: 我們村不用排隊。
+Y: 我哋村唔使排隊。
+N: 排隊=Queueing
+#572 d7d9641755 <<中暑鬼>> [quests.json:.recruit.n30_zhongshu[4][1]|key=n30_zhongshu]
+Z: 不用排？……那怎麼分誰先？
+Y: 唔使排？……咁點分邊個先？
+#573 9eee866a2b <<阿福>> [quests.json:.recruit.n30_zhongshu[5][1]|key=n30_zhongshu]
+Z: 誰餓誰先。
+Y: 邊個餓邊個先。
+#574 41f815dcee <<撐死鬼>> [quests.json:.recruit.n30_chengsi[0][1]|key=n30_chengsi]
+Z: （打了個嗝）……我還有最後一盤沒吃。
+Y: （打咗個嗝）……我仲有最後一碟未食。
+#575 29c6ff03ec <<阿福>> [quests.json:.recruit.n30_chengsi[1][1]|key=n30_chengsi]
+Z: 你已經吃了幾盤？
+Y: 你已經食咗幾多碟？
+#576 6eca379f85 <<撐死鬼>> [quests.json:.recruit.n30_chengsi[2][1]|key=n30_chengsi]
+Z: 四十七盤。吃回本才走。
+Y: 四十七碟。食夠本先走。
+#577 673e10954a <<阿福>> [quests.json:.recruit.n30_chengsi[3][1]|key=n30_chengsi]
+Z: 我們村吃飯不用錢，所以不用吃回本。
+Y: 我哋村食飯唔使錢，所以唔使食夠本。
+#578 88eb7559c9 <<撐死鬼>> [quests.json:.recruit.n30_chengsi[4][1]|key=n30_chengsi]
+Z: ……不用吃回本？那我吃飽就能停了？
+Y: ……唔使食夠本？咁我食到飽就停得？
+#579 82fb33b01d <<阿福>> [quests.json:.recruit.n30_chengsi[5][1][0]|key=n30_chengsi]
+Z: 得。
+#580 4a939aa89b <<蛇咬鬼>> [quests.json:.recruit.n30_shedu[0][1]|key=n30_shedu]
+Z: 別管那條蛇，牠不肯鬆口。
+Y: 唔好理條蛇，佢唔肯放口。
+#581 5e62b5b342 <<阿福>> [quests.json:.recruit.n30_shedu[1][1]|key=n30_shedu]
+Z: 牠咬了你多久？
+Y: 佢咬咗你幾耐？
+#582 a1d3858e6c <<蛇咬鬼>> [quests.json:.recruit.n30_shedu[2][1]|key=n30_shedu]
+Z: 十年。我和牠已經有感情了。
+Y: 十年。我同佢已經有感情。
+#583 af5ac487c7 <<小紙>> [quests.json:.recruit.n30_shedu[3][1]|key=n30_shedu]
+Z: 少爺，那條蛇在點頭。
+Y: 少爺，條蛇點頭。
+#584 e7ae744b9e <<阿福>> [quests.json:.recruit.n30_shedu[4][1]|key=n30_shedu]
+Z: ……兩個一起收。
+Y: ……兩個一齊收。
+#585 86c9ac7115 <<電死鬼>> [quests.json:.recruit.n30_diansi[0][1]|key=n30_diansi]
+Z: （頭髮劈哩啪啦地響）你好！
+Y: （頭髮霹靂啪嘞咁響）你好！
+#586 0d6a000e95 <<阿福>> [quests.json:.recruit.n30_diansi[1][1]|key=n30_diansi]
+Z: 你的頭髮還有電？
+Y: 你個頭髮仲有電？
+#587 3f3b16041b <<電死鬼>> [quests.json:.recruit.n30_diansi[2][1]|key=n30_diansi]
+Z: 有。所以我不能碰水，一碰就閃。
+Y: 有。所以我唔可以掂水，一掂就閃。
+#588 8001478d4e <<小紙>> [quests.json:.recruit.n30_diansi[3][1]|key=n30_diansi]
+Z: 少爺，晚上可以叫他站在村口當路燈。
+Y: 少爺，夜晚可以叫佢企喺村口做路燈。
+#589 e864d3ad9f <<電死鬼>> [quests.json:.recruit.n30_diansi[4][1]|key=n30_diansi]
+Z: 路燈？……我一輩子都想有人需要我發光。
+Y: 路燈？……我成世都想有人需要我發光。
+N: 發光=Glow
+#590 0d79b7604b <<凍死鬼>> [quests.json:.recruit.n30_dongsi[0][1]|key=n30_dongsi]
+Z: （牙齒打顫）好……好冷……
+Y: （牙關打震）好……好凍……
+#591 11603b9d93 <<阿福>> [quests.json:.recruit.n30_dongsi[1][1]|key=n30_dongsi]
+Z: 你穿拖鞋短褲去看雪？
+Y: 你著拖鞋短褲去睇雪？
+N: 拖鞋短褲=Flip-Flops and Shorts
+#592 33f618ef33 <<凍死鬼>> [quests.json:.recruit.n30_dongsi[2][1]|key=n30_dongsi]
+Z: 我以為雪是暖的……電視裡的人玩得好開心……
+Y: 我以為雪係暖嘅……電視入面啲人玩到好開心……
+N: 電視=TV
+#593 96e83b6622 <<阿福>> [quests.json:.recruit.n30_dongsi[3][1]|key=n30_dongsi]
+Z: 回村，我們有暖爐。
+Y: 返村，我哋有暖爐。
+#594 f94e21290d <<凍死鬼>> [quests.json:.recruit.n30_dongsi[4][1]|key=n30_dongsi]
+Z: ……化寶爐也算？
+Y: ……化寶爐都算？
+#595 98a5b87023 <<雷劈鬼>> [quests.json:.recruit.n30_leipi[0][1]|key=n30_leipi]
+Z: （冒煙）不要站太近，我還有一點電。
+Y: （冒煙）唔好企咁近，我仲有少少電。
+#596 06b5fb2c0f <<阿福>> [quests.json:.recruit.n30_leipi[1][1]|key=n30_leipi]
+Z: 你在山頂舉鐵骨傘拍照？
+Y: 你喺山頂舉鐵骨遮影相？
+#597 87b08e4e55 <<雷劈鬼>> [quests.json:.recruit.n30_leipi[2][1]|key=n30_leipi]
+Z: 那張照片很漂亮。閃電剛好在我頭頂。
+Y: 嗰張相好靚。閃電啱啱喺我頭頂。
+#598 37aafb555c <<阿福>> [quests.json:.recruit.n30_leipi[3][1]|key=n30_leipi]
+Z: ……代價很大。
+Y: ……代價好大。
+#599 fd17c7b2ea <<雷劈鬼>> [quests.json:.recruit.n30_leipi[4][1]|key=n30_leipi]
+Z: 值得。下次我會站遠一點。
+Y: 值得。下次我會企遠啲。
+#600 b63b520efa <<大象踩扁鬼>> [quests.json:.recruit.n30_xiangcai[0][1]|key=n30_xiangcai]
+Z: （平平地貼在地上）你好。不要踩到我。
+Y: （平平地貼喺地下）你好。唔好踩我。
+#601 4b1b4496be <<阿福>> [quests.json:.recruit.n30_xiangcai[1][1]|key=n30_xiangcai]
+Z: 你……可以站起來嗎？
+Y: 你……可以起身嗎？
+#602 68eec8f6c6 <<大象踩扁鬼>> [quests.json:.recruit.n30_xiangcai[2][1]|key=n30_xiangcai]
+Z: 可以，不過一陣風吹來我就飛走了。
+Y: 可以，不過一陣風吹嚟我就飛走。
+#603 cbeae3d291 <<小紙>> [quests.json:.recruit.n30_xiangcai[3][1]|key=n30_xiangcai]
+Z: 少爺，我們可以把他夾在書裡。
+Y: 少爺，我哋可以將佢夾喺書度。
+#604 29a8c25128 <<大象踩扁鬼>> [quests.json:.recruit.n30_xiangcai[4][1]|key=n30_xiangcai]
+Z: 好！夾在字典裡，我想多學點字。
+Y: 好！夾喺字典度，我想學多啲字。
+#605 6db1977470 <<推磨鬼>> [quests.json:.recruit.pg_tuimo[0][1]|key=pg_tuimo]
+Z: 我推了一整晚磨，他們說是「老天爺幫忙」。
+Y: 我推咗成晚磨，佢哋話係「老天爺幫手」。
+#606 9302b771b7 <<阿福>> [quests.json:.recruit.pg_tuimo[1][1]|key=pg_tuimo]
+Z: 我們村不會。你做的，就寫你的名字。
+Y: 我哋村唔會。你做嘅，就寫你個名。
+#607 8dd63cf3cf <<推磨鬼>> [quests.json:.recruit.pg_tuimo[2][1]|key=pg_tuimo]
+Z: ……寫我的名字？
+Y: ……寫我個名？
+#608 1f3fe75685 <<小紙>> [quests.json:.recruit.pg_tuimo[3][1]|key=pg_tuimo]
+Z: 少爺已經叫我做了個名牌。
+Y: 少爺已經叫我整咗個名牌。
+#609 d1e4799fec <<推磨鬼>> [quests.json:.recruit.pg_tuimo[4][1]|key=pg_tuimo]
+Z: （雙手接過名牌，像接住一粒米那樣小心）……我的名字。
+Y: （雙手接過名牌，好似接住一粒米咁小心）……我嘅名。
+#610 101f7c8fd0 <<被賣鬼>> [quests.json:.recruit.pg_songding[0][1]|key=pg_songding]
+Z: 你……不會把我賣掉吧？
+Y: 你……唔會將我賣咗吖嘛？
+#611 b189889a84 <<被賣鬼>> [quests.json:.recruit.pg_songding[2][1]|key=pg_songding]
+Z: 上一個說不會的，叫宋定伯。
+Y: 上一個話唔會嘅，叫宋定伯。
+#612 20d841edd2 <<阿福>> [quests.json:.recruit.pg_songding[3][1]|key=pg_songding]
+Z: 我叫陳大福。我生前被人賣了一輩子，我知道那是什麼感覺。
+Y: 我叫陳大福。我生前畀人賣咗成世，我知道係咩感覺。
+#613 a9c7fb69bd <<被賣鬼>> [quests.json:.recruit.pg_songding[4][1]|key=pg_songding]
+Z: ……好。我信你。不過不要叫我變羊。
+Y: ……好。我信你。不過唔好叫我變羊。
+N: 變羊=Turn into a Sheep
+#614 3a10d97b7b <<聻>> [quests.json:.recruit.pg_ji[0][1]|key=pg_ji]
+Z: 你……看得到我？
+Y: 你……見到我？
+#615 2c3763bdfc <<阿福>> [quests.json:.recruit.pg_ji[1][1]|key=pg_ji]
+Z: 看得到一點點。很淡。
+Y: 見到少少。好淡。
+#616 6b4b70634d <<聻>> [quests.json:.recruit.pg_ji[2][1]|key=pg_ji]
+Z: 我做人死了變鬼，做鬼又死了變聻。下一份工作是什麼，沒人告訴我。
+Y: 我做人死咗變鬼，做鬼又死咗變聻。下一份工係乜，冇人話我知。
+#617 9fc8d35b05 <<阿福>> [quests.json:.recruit.pg_ji[3][1]|key=pg_ji]
+Z: 下一份工作是在我們村喘口氣。
+Y: 下一份工係喺我哋村唞氣。
+#618 dc542b2b7c <<聻>> [quests.json:.recruit.pg_ji[4][1]|key=pg_ji]
+Z: ……喘口氣，算不算一份工作？
+Y: ……唞氣，算唔算一份工？
+#619 a73c5cbd58 <<阿福>> [quests.json:.recruit.pg_ji[5][1]|key=pg_ji]
+Z: 算。全職。
+#620 8d59e94c21 <<前女友鬼>> [quests.json:.recruit.pg_ex[0][1]|key=pg_ex]
+Z: 你們男人，每個都回「哦」。
+Y: 你哋男人，個個都回「哦」。
+#621 7e2f6deaab <<阿福>> [quests.json:.recruit.pg_ex[1][1]|key=pg_ex]
+Z: ……我不會。
+Y: ……我唔會。
+#622 0c1e1b554f <<前女友鬼>> [quests.json:.recruit.pg_ex[2][1]|key=pg_ex]
+Z: 證明給我看。我問你：你今天吃飯了沒？
+Y: 證明俾我睇。我問你：你今日食咗飯未？
+#623 31bf25c183 <<阿福>> [quests.json:.recruit.pg_ex[3][1]|key=pg_ex]
+Z: 吃了。吃了媽媽燒下來的飯盒。你呢？
+Y: 食咗。食咗媽燒落嚟嘅飯盒。你呢？
+#624 9d3f4b0a85 <<前女友鬼>> [quests.json:.recruit.pg_ex[4][1]|key=pg_ex]
+Z: ……七年來，第一次有人反問我。好，我跟你回村。
+Y: ……七年嚟，第一次有人反問我。好，我跟你返村。
+#625 9e4033464b <<二房東>> [quests.json:.recruit.pg_landlady[0][1]|key=pg_landlady]
+Z: 你們村一間屋住幾個？
+Y: 你哋村一間屋住幾多個？
+#626 39231e50a6 <<阿福>> [quests.json:.recruit.pg_landlady[1][1]|key=pg_landlady]
+Z: 一個。
+#627 941a291854 <<二房東>> [quests.json:.recruit.pg_landlady[2][1]|key=pg_landlady]
+Z: 一個？太浪費了！我可以幫你隔成十間！
+Y: 一個？太浪費！我可以幫你劏做十間！
+#628 3b4c044ed1 <<阿福>> [quests.json:.recruit.pg_landlady[3][1]|key=pg_landlady]
+Z: 不用。每隻鬼都有自己一間。
+Y: 唔使。每隻鬼都有自己一間。
+#629 62a70cb690 <<二房東>> [quests.json:.recruit.pg_landlady[4][1]|key=pg_landlady]
+Z: ……（很久沒出聲）……我自己都沒住過一整間的屋子。
+Y: ……（好耐冇出聲）……我自己都冇住過一間成間嘅屋。
+#630 31545bbab2 <<阿福>> [quests.json:.recruit.pg_landlady[5][1]|key=pg_landlady]
+Z: 現在就住。
+Y: 而家住。
+#631 9e1f5dd8c3 [nat/chain.json:.RULES.recipe|key=recipe] F:yue_only
+Z: 每做 n 件 out 扣一次 in；工作台每轉出 out(lv) 件，扣 in × out(lv) ÷ n；不夠一輪就等材料
+#632 934a38c253 [nat/chain.json:.RULES.gather|key=gather]
+Z: 每個鬼每分鐘 rate × (1 + 0.15 × (建築等級 − 1))
+#633 4c99ae5ceb [nat/chain.json:.RULES.workshop|key=workshop]
+Z: 每個鬼每批 time ÷ (1 + 0.10 × (建築等級 − 1)) 秒
+#634 69cef998dd [nat/chain.json:.RULES.unlock|key=unlock] F:yue_only
+Z: ci：移動村要到第幾張地圖（從 0 起算）才能建造；cost：建造建築需要的材料
+#635 e8106521fb [nat/chain.json:.MATS.m_wood.how|key=how]
+Z: 伐木場的鬼砍下來的槐樹，年輪數下去會數到自己死的那一年。
+Y: 伐木場啲鬼斬落嚟嘅槐樹，年輪數落去會數到自己死嗰年。
+N: 伐木場=Lumber Yard
+#636 65b463b870 [nat/chain.json:.MATS.m_rice.how|key=how]
+Z: 糯米田收下來的，每一粒都黏著一點不肯走的東西。
+Y: 糯米田收落嚟，粒粒都黐住少少唔肯走嘅嘢。
+N: 糯米田=Sticky Rice Paddy
+#637 293b4c3e97 [nat/chain.json:.MATS.m_wellwater.how|key=how]
+Z: 明明是枯井，桶吊上來永遠有半桶水；另外半桶是什麼，別看。
+Y: 明明係枯井，桶吊上嚟永遠半桶水；另外半桶係乜，唔好望。
+#638 cc9566875a [nat/chain.json:.MATS.m_bamboo.how|key=how]
+Z: 後山的竹子夜裡會自己動，砍的時候要說一句「不好意思」。
+Y: 後山啲竹夜晚會自己郁，斬嗰陣要講句「唔好意思」。
+N: 竹子=Bamboo
+#639 93ead53502 [nat/chain.json:.MATS.m_coconut.how|key=how]
+Z: 椰林的椰子專挑有鬼經過時才掉，被砸中的那個負責撿回來。
+Y: 椰林啲椰子專揀有鬼行過先跌，跌中嗰個會負責拎返嚟。
+N: 椰子=Coconut
+#640 9d7215eaf5 [nat/chain.json:.MATS.m_latex.how|key=how]
+Z: 雞啼前割下來的白色膠汁，聞起來有點像早餐，別試。
+Y: 雞啼前割落嚟嘅白膠汁，聞落有啲似早餐，唔好試。
+N: 膠汁=Latex
+#641 d8e2b5efc1 [nat/chain.json:.MATS.m_tealeaf.how|key=how]
+Z: 霧谷的茶樹只在霧最大時才肯發芽，採的人得摸著來。
+Y: 霧谷啲茶樹淨係喺最大霧嗰陣先肯出芽，摘嗰個要摸住嚟。
+#642 7d1d3e9edc [nat/chain.json:.MATS.m_straw.how|key=how]
+Z: 古道邊的稻草，怎麼曬都是濕的，因為有人整晚在上面哭。
+Y: 古道邊啲禾稈草，曬極都係濕，因為有人成晚喺上面喊。
+#643 8eb380832d [nat/chain.json:.MATS.m_bananaleaf.how|key=how]
+Z: 香蕉園的蕉葉，半夜會自己捲起來；要趁大樹下那位不在才好剪。
+Y: 香蕉園啲蕉葉，半夜自己捲埋；要趁大樹下嗰位唔喺度先好剪。
+N: 香蕉園=Banana Plantation | 蕉葉=Banana Leaves
+#644 86b6902516 [nat/chain.json:.MATS.m_fish.how|key=how]
+Z: 河口網上來的魚，每條都會說「放我回去」，但沒人教過牠們說話。
+Y: 河口罾上嚟嘅魚，條條都識講「放我返去」，但冇人學過佢哋講嘢。
+#645 1cd292ccf6 [nat/chain.json:.MATS.m_newspaper.how|key=how]
+Z: 橋底撿的舊報紙，頭條永遠是十年前那宗意外，體育版倒是很新。
+Y: 橋底執嘅舊報紙，頭條永遠係十年前嗰單意外，體育版就好新。
+#646 476b5a8f72 [nat/chain.json:.MATS.m_toner.how|key=how]
+Z: 地庫機房的影印機吐出來的碳粉，黑到能映出你背後站著什麼。
+Y: 地庫機房啲影印機吐出嚟嘅碳粉，黑到可以映到你後面企住乜。
+N: 影印機=Photocopier | 碳粉=Toner Powder
+#647 36e9773adf [nat/chain.json:.MATS.m_plank.how|key=how]
+Z: 槐木刨成板，刨的時候木板會自己翻身，等你刨另一面。
+Y: 槐木刨成板，刨嗰陣塊板會自己轉身，等你刨埋另一面。
+N: 槐木=Pagoda Wood
+#648 a7e2e2cd9a [nat/chain.json:.MATS.m_bao.how|key=how]
+Z: 包子鋪做的白麵包，正常得很不正常——在陰間，正常才是最怪的。
+Y: 包子鋪出嘅白麵包，正常到好唔正常——喺陰間，正常就係最怪。
+N: 包子鋪=Bun Shop
+#649 81c4d1b007 [nat/chain.json:.MATS.m_paper.how|key=how]
+Z: 後山竹加枯井水撈出來的紙，透光看有一個人影，每張都不一樣。
+Y: 後山竹加枯井水撈出嚟嘅紙，透光睇有個人影，每張都唔同。
+N: 枯井水=Dry-Well Water | 後山竹=Back-Hill Bamboo
+#650 59c7cc09df [nat/chain.json:.MATS.m_strip.how|key=how]
+Z: 後山竹劈開做篾，是紙紮的骨架；劈得太細會聽到它喊痛。
+Y: 後山竹破開做篾，係紙紮嘅骨；破得太幼會聽到佢喊痛。
+N: 後山竹=Back-Hill Bamboo
+#651 0226b9816d [nat/chain.json:.MATS.m_cocomilk.how|key=how]
+Z: 椰肉刨絲擠出來的漿，擠的那隻手不是人手，不過很乾淨。
+Y: 椰肉刨絲揸出嚟嘅漿，揸嗰隻手唔係人手，不過好乾淨。
+#652 3787ffe9bc [nat/chain.json:.MATS.m_rubbersheet.how|key=how]
+Z: 膠汁壓平曬乾的膠片，曬的時候會自己捲起來，像在睡覺。
+Y: 膠汁壓平曬乾嘅膠片，曬嗰陣會自己捲埋，好似瞓緊覺。
+N: 膠汁=Latex
+#653 09230fb402 [nat/chain.json:.MATS.m_rope.how|key=how]
+Z: 稻草搓成的繩子，每條都打了一個結，沒人承認是自己打的。
+Y: 禾稈草搓成嘅繩，條條都打咗個結，冇人認係自己打。
+#654 435ec969b8 [nat/chain.json:.MATS.m_pulp.how|key=how]
+Z: 舊報紙泡枯井水打成漿，捏得出任何形狀，頭條的字還看得到。
+Y: 舊報紙浸枯井水打成漿，搓得出任何形狀，頭條字仲睇得到。
+N: 枯井水=Dry-Well Water
+#655 a43985c67c [nat/chain.json:.MATS.m_ink.how|key=how]
+Z: 碳粉兌枯井水，攪勻就是影印墨；印出來的字會自己排隊。
+Y: 碳粉開枯井水，搞勻就係影印墨；印出嚟嘅字會自己排隊。
+N: 枯井水=Dry-Well Water | 影印墨=Photocopier Ink | 碳粉=Toner Powder | 排隊=Queueing
+#656 7198846157 [nat/chain.json:.MATS.m_shoubao.how|key=how;nat/outpost.json:.STATIONS.st_shoubao.how|key=how]
+Z: 普通包子放進蒸籠，吊死鬼用他那條長舌頭一個個揉圓；蒸籠底下一群孤魂一起嘆氣，那口氣就是蒸氣。
+Y: 普通包子放入蒸籠，吊死鬼用條長脷逐個搓圓；蒸籠底一班孤魂齊齊嘆氣，嗰啲氣就係蒸氣。
+N: 普通包子=Plain Bun
+#657 5d23b28743 [nat/chain.json:.MATS.m_zhishan.how|key=how;nat/outpost.json:.STATIONS.st_zhishan.how|key=how]
+Z: 窮鬼把一張竹紙剪成兩件，每件都有補丁，他堅持說那是設計。
+Y: 窮鬼將一張竹紙剪開做兩件，件件都有補丁，佢堅持話係設計。
+N: 竹紙=Bamboo Paper
+#658 55eabbbfff [nat/chain.json:.MATS.m_douhua.how|key=how;nat/outpost.json:.STATIONS.st_douhua.how|key=how]
+Z: 一桶枯井水吊到井底，吊上來就變成兩碗豆漿——別問井底是誰在磨。
+Y: 一桶枯井水吊落井底，吊上嚟就變兩碗豆漿——唔好問井底係邊個磨。
+N: 枯井水=Dry-Well Water
+#659 d8aa665b1e [nat/chain.json:.MATS.m_nuomici.how|key=how;nat/outpost.json:.STATIONS.st_nuomici.how|key=how]
+Z: 後巷的石磨自己在轉，磨好的糯米包住從壽包挖出來的蓮蓉；推磨的那位你看不見，但每出一顆他都會問：「好不好吃？」
+Y: 後巷盤石磨自己轉，磨糯米包住由壽包挖出嚟嘅蓮蓉；推磨嗰個你睇唔到，但每粒出爐佢都會問：「好唔好食？」
+N: 糯米=Sticky Rice | 壽包=Longevity Buns | 後巷=Back Alley
+#660 3f63433205 [nat/chain.json:.MATS.m_guancaichuang.how|key=how;nat/outpost.json:.STATIONS.st_guancaichuang.how|key=how]
+Z: 老磚窯的火是餓鬼肚子餓時的怨氣，把棺材板烘乾拼成床，再鋪一件紙衣當床單；負責試睡的是上一位客人。
+Y: 老磚窰嘅火係餓鬼肚餓嗰陣嘅怨氣，烘乾棺材板拼成床，再鋪件紙衫做床單；負責試瞓嘅係上一手客。
+N: 棺材板=Coffin Boards | 餓鬼=Hungry Ghost | 紙衣=Paper Clothes
+#661 309ab117cd [nat/chain.json:.MATS.m_denglong.how|key=how;nat/outpost.json:.STATIONS.st_denglong.how|key=how]
+Z: 後山竹子劈開做骨架、竹紙糊面，一份料做兩個燈籠；燈芯是一團怕黑的鬼火——它怕到發光，所以越夜越亮。
+Y: 後山竹破開做骨、竹紙糊面，一份料出兩個燈籠；燈芯係一團怕黑嘅鬼火——佢驚到發光，所以越夜越光。
+N: 後山竹=Back-Hill Bamboo | 竹紙=Bamboo Paper | 發光=Glow
+#662 15879f37f8 [nat/chain.json:.MATS.m_tiaodan.how|key=how;nat/outpost.json:.STATIONS.st_tiaodan.how|key=how]
+Z: 一根扁擔挑兩頭：一頭一碗井底豆花，一頭掛一個鬼火燈籠；挑擔鬼走到哪賣到哪，走了一百年都沒走出這條村。
+Y: 一條擔挑兩頭：一頭一碗井底豆腐花，一頭吊個鬼火燈籠；挑擔鬼行到邊賣到邊，行咗一百年都未行得出條村。
+N: 井底豆花=Well-Bottom Tofu Pudding | 鬼火燈籠=Ghost-Fire Lantern
+#663 0e16bf71de [nat/chain.json:.MATS.m_yeketan.how|key=how;nat/outpost.json:.STATIONS.st_yeketan.how|key=how]
+Z: 椰子砸死鬼親手挑殼，一個殼燒兩塊炭；他說從樹頂掉下來的那顆最好燒——他記得那個重量。
+Y: 椰子砸死鬼親手揀殼，一個殼燒兩舊炭；佢話由樹頂跌落嚟嗰個最好燒——佢記得個重量。
+N: 椰子=Coconut
+#664 03659c7004 [nat/chain.json:.MATS.m_tuoxie.how|key=how;nat/outpost.json:.STATIONS.st_tuoxie.how|key=how]
+Z: 生膠片熔掉，倒進 Genderuwo 藏起來的那堆拖鞋模裡，一片出兩隻，不過每隻都只有單隻。
+Y: 生膠片熔咗倒落 Genderuwo 收埋嗰堆拖鞋模度，一塊出兩隻，不過隻隻都係單隻。
+N: 生膠片=Raw Rubber Sheet
+#665 bda1096de4 [nat/chain.json:.MATS.m_zhulong.how|key=how;nat/outpost.json:.STATIONS.st_zhulong.how|key=how]
+Z: 竹篾是半夜自己會動的那些晾衣竹，用椰殼炭烘乾再編；編好了它們還在動，包子會自己翻身——鬼們還愛把它戴在頭上當頭盔。
+Y: 竹篾係半夜自己郁嗰啲晾衫竹，椰殼炭烘乾再織；織好咗都仲郁，啲包會自己反身——啲鬼仲鍾意戴喺頭做頭盔。
+N: 椰殼炭=Coconut-Shell Charcoal | 竹篾=Bamboo Strips
+#666 a9a989e891 [nat/chain.json:.MATS.m_liulian.how|key=how;nat/outpost.json:.STATIONS.st_liulian.how|key=how]
+Z: 榴槤砸死鬼站在樹下，把一隻膠拖鞋扔上去，砸中他頭的那顆才算一級貨；那隻拖鞋從此就不見了。
+Y: 榴槤砸死鬼企喺樹下，掟隻膠拖鞋上去，跌啱佢個頭嗰個先算一級貨；隻拖鞋就從此冇咗。
+N: 膠拖鞋=Rubber Slippers | 榴槤=Durian
+#667 48cf1ccbff [nat/chain.json:.MATS.m_yejiangfan.how|key=how;nat/outpost.json:.STATIONS.st_yejiangfan.how|key=how]
+Z: 椰漿和糯米下鍋，兩塊椰殼炭慢火煮出兩盤；飯熟的那一刻整片田的稻子會一起彎腰。
+Y: 椰漿同糯米落鍋，兩舊椰殼炭慢火煮兩碟；飯熟嗰下成塊田啲禾會一齊彎腰。
+N: 椰殼炭=Coconut-Shell Charcoal | 糯米=Sticky Rice | 椰漿=Coconut Milk
+#668 c4df680bb1 [nat/chain.json:.MATS.m_caoxie.how|key=how;nat/outpost.json:.STATIONS.st_caoxie.how|key=how]
+Z: 山魈用一條草繩編兩隻草鞋，不過他只有一隻腳，所以兩隻都是左腳。
+Y: 山魈用一條草繩織兩隻草鞋，不過佢得一隻腳，所以兩隻都係左腳。
+N: 草繩=Straw Rope | 草鞋=Straw Sandals
+#669 4ffe584822 [nat/chain.json:.MATS.m_wucha.how|key=how;nat/outpost.json:.STATIONS.st_wucha.how|key=how]
+Z: 霧谷茶葉加枯井水，再把霧谷的霧收進茶壺；沖出來的茶喝完會忘了自己走到哪裡。
+Y: 霧谷茶葉加枯井水，再將霧谷啲霧收埋落茶壺；沖出嚟嘅茶飲完會唔記得自己行到邊。
+N: 霧谷茶葉=Misty Valley Tea Leaves | 枯井水=Dry-Well Water
+#670 e629086db5 [nat/chain.json:.MATS.m_jiuban.how|key=how;nat/outpost.json:.STATIONS.st_jiuban.how|key=how]
+Z: 義莊後院的舊棺材板，旱魃走過一趟就全曬乾了，釘上把手就是盾牌——連木蟲都不敢住。
+Y: 義莊後院啲舊棺材板，旱魃行過一轉就曬乾晒，釘返個柄就係盾——連木蟲都唔敢住。
+N: 棺材板=Coffin Boards
+#671 857b3860fb [nat/chain.json:.MATS.m_huajiao.how|key=how;nat/outpost.json:.STATIONS.st_huajiao.how|key=how]
+Z: 鬼新娘在客棧二樓用二手棺材板做轎底、草繩紮骨架、紙衣剪成花；紮好一頂就望一會兒窗外，再拆掉重紮。
+Y: 鬼新娘喺客棧二樓用二手棺材板做轎底、草繩紮骨、紙衫剪花；紮好一頂就望一陣窗外，再拆返重紮。
+N: 棺材板=Coffin Boards | 紙衣=Paper Clothes | 草繩=Straw Rope
+#672 6232b1dafe [nat/chain.json:.MATS.m_xunren.how|key=how;nat/outpost.json:.STATIONS.st_xunren.how|key=how]
+Z: 用霧谷茶當墨，在竹紙上照著屍隊一隻隻畫；畫得太像，他們自己看了反而認不出自己。
+Y: 用霧谷茶做墨，喺竹紙上照住屍隊逐隻畫；畫得太似，佢哋自己睇完都唔認得自己。
+N: 霧谷茶=Misty Valley Tea | 竹紙=Bamboo Paper
+#673 cb7370786e [nat/chain.json:.MATS.m_ganlu.how|key=how;nat/outpost.json:.STATIONS.st_ganlu.how|key=how]
+Z: 兩隻單腳草鞋（湊起來才夠一雙）加一壺霧谷茶綁在一起就是趕路包；走古道的鬼人手一份，走了三百年，每個都還說「快到了」。
+Y: 兩隻單腳草鞋（湊埋先夠一對）加一壺霧谷茶綁埋就係趕路包；行古道嘅鬼人手一份，行咗三百年，個個都仲話「就快到喇」。
+N: 單腳草鞋=One-Legged Straw Sandal | 霧谷茶=Misty Valley Tea | 趕路包=Travel Pack
+#674 a98de190a8 [nat/chain.json:.MATS.m_jiaoye.how|key=how;nat/outpost.json:.STATIONS.st_jiaoye.how|key=how]
+Z: 蕉葉半夜會自己捲起來，塞一把糯米進去它就捲得更緊，一張捲兩條；要趁大樹下那位不在才好去烤。
+Y: 蕉葉半夜自己捲埋，塞把糯米入去佢就捲得更實，一張捲兩條；要趁大樹下嗰位唔喺度先好去烤。
+N: 糯米=Sticky Rice | 蕉葉=Banana Leaves
+#675 3aa3b885de [nat/chain.json:.MATS.m_xianyu.how|key=how;nat/outpost.json:.STATIONS.st_xianyu.how|key=how]
+Z: 河口魚放到河童頭頂的盤子上，盤裡本來就有鹽，曬一晚就鹹了；記得常幫他澆水，盤子一乾他就沒力。
+Y: 河口魚擺上河童頭頂個碟，碟入面本身有鹽，曬一晚就鹹；記得成日幫佢淋水，碟一乾佢就冇力。
+N: 河口魚=Estuary Fish
+#676 9835a7a9e6 [nat/chain.json:.MATS.m_ningmengcha.how|key=how;nat/outpost.json:.STATIONS.st_ningmeng.how|key=how]
+Z: 霧谷茶葉沖枯井水；檸檬掉到高腳屋底下，Mae Nak 把手伸長兩丈撿上來，所以每杯都是剛撿的。
+Y: 霧谷茶葉沖枯井水；檸檬跌咗落高腳屋底，Mae Nak 隻手伸長兩丈執返上嚟，所以杯杯都係啱啱執嘅。
+N: 霧谷茶葉=Misty Valley Tea Leaves | 枯井水=Dry-Well Water
+#677 2c4fd059e8 [nat/chain.json:.MATS.m_duihuan.how|key=how;nat/outpost.json:.STATIONS.st_duihuan.how|key=how]
+Z: Vetala 倒掛在紅樹林裡，用竹紙印鈔、兩條鹹魚當秤砣算匯率；倒著看，所以常常算反——今晚算你賺到。
+Y: Vetala 倒吊喺紅樹林，用竹紙印鈔、兩條鹹魚做秤砣計匯率；倒住睇，所以成日計反咗——今晚你着數。
+N: 竹紙=Bamboo Paper | 鹹魚=Salted Fish
+#678 eea3b71517 [nat/chain.json:.MATS.m_jiushengquan.how|key=how;nat/outpost.json:.STATIONS.st_jiushengquan.how|key=how]
+Z: 一片生膠片包住竹紙能吹兩個；吹氣的那位在水底，每吹一個要喝一杯凍檸茶才夠力氣，你只聽到他說「放心，不會沉」。
+Y: 一塊生膠片包竹紙吹得兩個；吹氣嗰個喺水底，每吹一個要飲杯凍檸茶先夠氣，你淨係聽到佢講「放心，唔會沉」。
+N: 生膠片=Raw Rubber Sheet | 凍檸茶=Iced Lemon Tea | 竹紙=Bamboo Paper
+#679 2e2ab38469 [nat/chain.json:.MATS.m_chuanpiao.how|key=how;nat/outpost.json:.STATIONS.st_chuanpiao.how|key=how]
+Z: 要一份冥鏹匯兌加一個救生圈才肯開票；Banshee 一邊哭一邊寫，寫到「回程」那一格就停了筆。
+Y: 要一份冥鏹匯兌加一個救生圈先肯出飛；Banshee 一路喊一路寫，寫到「回程」嗰格就停咗筆。
+N: 冥鏹匯兌=Hell Money Exchange
+#680 2430ff5369 [nat/chain.json:.MATS.m_waimai.how|key=how;nat/outpost.json:.STATIONS.st_waimai.how|key=how]
+Z: 一團報紙漿捏兩個外賣盒，每盒塞一個普通包子，由車禍鬼送；綠燈還沒亮他就到了——因為他根本沒停過。
+Y: 一團報紙漿搓兩個外賣盒，每盒塞個普通包子，車禍鬼送；綠燈都未轉佢已經到——因為佢根本冇停過。
+N: 普通包子=Plain Bun | 報紙漿=Newspaper Pulp
+#681 5884bd03a5 [nat/chain.json:.MATS.m_ifon.how|key=how;nat/outpost.json:.STATIONS.st_ifon.how|key=how]
+Z: 報紙漿倒模，一團做兩支；電死鬼一握就充滿電，螢幕上那隻眼是出廠設定，關不掉。
+Y: 報紙漿倒模，一團出兩部；電死鬼一揸就叉滿電，屏幕嗰隻眼係出廠設定，熄唔到。
+N: 報紙漿=Newspaper Pulp
+#682 a7a6e2d52d [nat/chain.json:.MATS.m_mingbiao.how|key=how;nat/outpost.json:.STATIONS.st_mingbiao.how|key=how]
+Z: 拆開紙紮外賣的盒子做錶面，竹篾削成指針；每隻都停在下午三點——中暑鬼排隊排到的那一刻。
+Y: 拆開紙紮外賣個盒做錶面，竹篾削指針；隻隻停喺下晝三點——中暑鬼排隊排到嗰陣。
+N: 紙紮外賣=Paper Takeaway | 竹篾=Bamboo Strips | 排隊=Queueing
+#683 c5c5dcfa9a [nat/chain.json:.MATS.m_paoche.how|key=how;nat/outpost.json:.STATIONS.st_paoche.how|key=how]
+Z: 舊報紙捲成車身、報紙漿補洞，車頭插一支 iFon 當獨眼車燈；頭條還是十年前那宗意外，引擎聲是橋底一群遊魂一起學「嗚——」。
+Y: 舊報紙捲車身、報紙漿補窿，車頭插部 iFon 做獨眼車燈；頭條仲係十年前嗰單意外，引擎聲係橋底一班遊魂齊齊扮「嗚——」。
+N: 報紙漿=Newspaper Pulp | 遊魂=Wandering Soul | 車頭=Front of the Bus
+#684 3bd1b172d8 [nat/chain.json:.MATS.m_shougongcu.how|key=how;nat/outpost.json:.STATIONS.st_shougongcu.how|key=how]
+Z: Penanggal 下班泡過頭的那缸醋，每瓶用一個壽包做醋種；濾三次渣才裝瓶，她說多了一份滄桑味。
+Y: Penanggal 收工浸完個頭嗰缸醋，每樽用一個壽包做醋種；隔三次渣先入樽，佢話多咗份滄桑味。
+N: 壽包=Longevity Buns
+#685 67a1cb8fae [nat/chain.json:.MATS.m_xifei.how|key=how;nat/outpost.json:.STATIONS.st_xifei.how|key=how]
+Z: 開著紙紮跑車去、戴著停擺的紙紮手錶才進得了場；座位表永遠是滿的，進去卻只有你一個——其他位子是留給之前沒看完的那些。
+Y: 揸紙紮跑車去、戴住停咗嘅紙紮手錶先入得場；座位表永遠滿，入到去得你一個——其他位係留畀之前未睇完嗰啲。
+N: 紙紮手錶=Paper Wristwatch
+#686 ff70241d83 [nat/chain.json:.MATS.m_baogu.how|key=how;nat/outpost.json:.STATIONS.st_baogu.how|key=how]
+Z: 一輛紙紮跑車停在戲院門口不熄火，引擎蓋熱到冒煙；一把糯米倒上去自己爆開，再淋一瓶收工醋，一次出兩桶——戲院說是限定口味，其實是沒人敢退。
+Y: 一架紙紮跑車停喺戲院門口唔熄匙，車頭蓋熱到冒煙；一兜糯米倒落去自己爆，再淋一樽收工醋，一次出兩桶——戲院話係限定口味，其實係冇人夠膽退。
+N: 收工醋=Clock-Off Vinegar | 糯米=Sticky Rice
+#687 8f31676b44 [nat/chain.json:.MATS.m_mengpotang.how|key=how;nat/outpost.json:.STATIONS.st_mengpotang.how|key=how]
+Z: 枯井水熬糯米做湯底，熬了一千年；去糖就是去掉生前的甜，少冰就是少一點記性，冰是雪女呵出來的。
+Y: 枯井水煲糯米做湯底，煲咗一千年；走甜即係走晒生前啲甜，少冰即係少啲記性，冰由雪女呵出嚟。
+N: 枯井水=Dry-Well Water | 糯米=Sticky Rice
+#688 ca65443de2 [nat/chain.json:.MATS.m_xizhuang.how|key=how;nat/outpost.json:.STATIONS.st_xizhuang.how|key=how]
+Z: 把一件紙衣放上影印機當原稿，加墨一印就是三套，不用量身——進了集團，每個人都是同一個身形。
+Y: 將一件紙衫擺上影印機做原稿，加墨一印就三套，唔使度身——入得集團，個個都係同一個身形。
+N: 影印機=Photocopier | 紙衣=Paper Clothes
+#689 d1d1baeb96 [nat/chain.json:.MATS.m_zhiku.how|key=how;nat/outpost.json:.STATIONS.st_zhiku.how|key=how]
+Z: 唐傘妖把紙衣倒過來，兩隻袖子加衣身剪開就是三條單褲管紙褲；他說：「一條褲管就夠了，多出來那條是浪費。」
+Y: 唐傘妖將紙衫倒轉，兩隻袖加件身剪開就係三條單褲管紙褲；佢話：「一條褲管夠喇，多出嗰條係浪費。」
+N: 單褲管紙褲=One-Legged Paper Trousers | 紙衣=Paper Clothes
+#690 9f388050f6 [nat/chain.json:.MATS.m_biaoge.how|key=how;nat/outpost.json:.STATIONS.st_biaoge.how|key=how]
+Z: 竹紙印墨一式三份；填表前要喝一口孟婆湯，填完就忘了填過，所以永遠要再填；凍死鬼在檔案室當冷氣，每張一印出來就結霜。
+Y: 竹紙印墨一式三份；填之前要飲啖孟婆湯，填完唔記得填過，所以永遠要再填；凍死鬼喺檔案室做冷氣，張張一印出嚟就結霜。
+N: 檔案室=Archive Room | 竹紙=Bamboo Paper
+#691 6443296ded [nat/chain.json:.MATS.m_jiabandeng.how|key=how;nat/outpost.json:.STATIONS.st_jiabandeng.how|key=how]
+Z: 燈罩用竹篾紮骨架，燈芯是一份一式三份表格；提燈妖吃一份表就亮一格，戴在頭上照到天亮。
+Y: 燈罩用竹篾紮骨，燈芯係一份一式三份表格；提燈妖食一份表就光多一格，戴喺頭照到天光。
+N: 一式三份表格=Forms in Triplicate | 竹篾=Bamboo Strips
+#692 051f3a7cd0 [nat/chain.json:.MATS.m_tangyi.how|key=how;nat/outpost.json:.STATIONS.st_tangyi.how|key=how]
+Z: 棺材板做底、紙西裝做椅背、紙褲做扶手；不管你怎麼調，一靠下去就自動彈回「躺平」那一格。
+Y: 棺材板做底、紙西裝做椅背、紙褲做扶手；你點較都好，一挨落去就自動彈返去「瞓直」嗰格。
+N: 棺材板=Coffin Boards | 紙西裝=Paper Suit | 紙褲=Paper Trousers
+#693 00d849d226 [nat/chain.json:.MATS.m_daka.how|key=how;nat/outpost.json:.STATIONS.st_daka.how|key=how]
+Z: 一份一式三份表格摺成一張卡，要穿著一件紙西裝才打得了卡——打完那個鐘連西裝都吃掉；那個鐘永遠快五分鐘，一打就說你遲到，所以人人都得再打。
+Y: 一份一式三份表格摺做一張咭，要著住件紙西裝先打得卡——打完個鐘連件西裝都食埋；個鐘永遠快五分鐘，一打就話你遲到，所以人人都要再打。
+N: 一式三份表格=Forms in Triplicate | 紙西裝=Paper Suit
+#694 c4b2477607 [nat/chain.json:.MATS.m_bingqi.how|key=how;nat/outpost.json:.STATIONS.st_bingqi.how|key=how]
+Z: 後院的竹、柴、繩、板，哪樣夠就紮哪樣；攤主說：「兵器不分好壞，最要緊有人肯拿。」買了的遊魂不走，直接去報名打惡鬼。
+Y: 後院竹、柴、繩、板，邊樣夠就紮邊樣；檔主話：「兵器唔分好壞，最緊要有人肯揸。」買咗嘅遊魂唔走，直接去報名打惡鬼。
+N: 遊魂=Wandering Soul | 兵器=Weapons
+#695 4362d3279f [nat/chain.json:.GATHER.b_wood.how|key=how]
+Z: 鬼斧砍樹，樹砍完會自己站回去——所以這裡永遠有得砍。
+Y: 鬼斧斬樹，樹斬完會自己企返起身——所以呢度永遠有得斬。
+#696 8e6cd5021c [nat/chain.json:.GATHER.b_rice.how|key=how]
+Z: 稻草人負責收割，他說自己守了這塊田一百年，終於有工作了。
+Y: 稻草人負責收割，佢話自己守咗呢塊田一百年，終於有工開。
+#697 eda97fa207 [nat/chain.json:.GATHER.b_well.how|key=how]
+Z: 搖轆轤時要數拍子，漏數一下，井底會有個聲音替你數完。
+Y: 搖轆轤嗰陣要數拍子，數漏一下，井底會有把聲幫你數埋。
+#698 c906b2b8b0 [nat/chain.json:.GATHER.b_bamboo.how|key=how]
+Z: 竹林裡老有人叫你的名字，別回應，回應了他會叫你幫忙砍。
+Y: 竹林入面成日有人叫你個名，唔好應，應咗佢會叫你幫手斬。
+#699 e9615a63f3 [nat/chain.json:.GATHER.b_coco.how|key=how]
+Z: 派一隻鬼站在椰樹下等就行——他早就習慣了。
+Y: 派隻鬼企喺椰樹下等就得——佢早就習慣咗。
+N: 樹下等=Waiting Under the Tree
+#700 ac4c01ff9c [nat/chain.json:.GATHER.b_latex.how|key=how]
+Z: 割膠鬼凌晨三點開工，他說這樣才有上班的感覺。
+Y: 割膠鬼凌晨三點開工，佢話咁先叫有返工嘅感覺。
+#701 606fbfa206 [nat/chain.json:.GATHER.b_tea.how|key=how]
+Z: 採茶鬼在霧裡唱歌，唱錯一句就找不到出口。
+Y: 採茶鬼喺霧入面唱歌，唱錯一句就搵唔返出口。
+#702 ba773e8606 [nat/chain.json:.GATHER.b_straw.how|key=how]
+Z: 稻草人自己拆身上的草給你，他說反正也沒有鳥來。
+Y: 稻草人自己拆自己啲草畀你，佢話反正冇雀嚟。
+#703 d386af1d0a [nat/chain.json:.GATHER.b_banana.how|key=how]
+Z: 剪葉要剪大樹附近那些，因為遠一點的早就被剪光了。
+Y: 剪葉要剪大樹附近嗰啲，因為遠啲嗰啲已經俾人剪晒。
+#704 3fbfb042ee [nat/chain.json:.GATHER.b_fish.how|key=how]
+Z: 水鬼幫忙下網，他不要工錢，只問你能不能留下來陪他。
+Y: 水鬼幫手落罾，佢唔要人工，只係問你可唔可以留低陪佢。
+N: 水鬼=Water Ghost
+#705 dbdb8e5f56 [nat/chain.json:.GATHER.b_newspaper.how|key=how]
+Z: 收破爛的鬼秤報紙用自己的頭當秤砣，所以重量永遠準。
+Y: 收買佬鬼秤報紙用自己個頭做秤砣，所以斤兩永遠啱。
+#706 c054e690e0 [nat/chain.json:.GATHER.b_toner.how|key=how]
+Z: 影印機每晚自己印一千張白紙，碳粉就是從這些白紙上刮回來的。
+Y: 影印機每晚自己印一千張白紙，碳粉就係由呢啲白紙度刮返落嚟。
+N: 影印機=Photocopier | 碳粉=Toner Powder
+#707 7a4ba2d032 [nat/chain.json:.WORKSHOPS.b_plank.how|key=how]
+Z: 棺材店的鬼一邊鋸一邊量你身材，別怕，那是職業病。
+Y: 棺材佬鬼一邊鋸一邊度你身材，唔使驚，佢職業病。
+#708 5c38c7472d [nat/chain.json:.WORKSHOPS.b_bun.how|key=how]
+Z: 糯米磨粉揉成包子，收口要捏十八摺，少捏一摺包子會哭。
+Y: 糯米磨粉搓成包，摺口要摺十八摺，摺少一摺個包會喊。
+N: 糯米=Sticky Rice
+#709 741212a7b1 [nat/chain.json:.WORKSHOPS.b_paper.how|key=how]
+Z: 撈紙鬼把竹漿撈上竹簾，他說撈得多了，連自己都能撈回來。
+Y: 撈紙鬼將竹漿撈上竹簾，佢話撈得多，連自己都撈得返上嚟。
+#710 21ac0b8ae0 [nat/chain.json:.WORKSHOPS.b_strip.how|key=how]
+Z: 紮作鬼一刀劈四條，他說以前紮給別人，現在終於紮給自己用。
+Y: 紮作鬼一刀破四條，佢話以前紮人哋，而家終於紮自己用嘅。
+#711 3de523b67c [nat/chain.json:.WORKSHOPS.b_cocomilk.how|key=how]
+Z: 刨椰凳上坐著一隻手很長的鬼，一邊刨一邊伸手去隔壁村多偷一顆。
+Y: 刨椰凳坐住一隻好長手嘅鬼，一邊刨一邊伸手去隔籬村偷多個。
+#712 62bb3fc5f0 [nat/chain.json:.WORKSHOPS.b_rubbersheet.how|key=how]
+Z: 壓膠機由兩隻吊死鬼一起吊著拉，他們說這樣才算有點運動。
+Y: 壓膠機由兩隻吊死鬼一齊吊住拉，佢哋話咁先有啲運動。
+#713 47ad11f25f [nat/chain.json:.WORKSHOPS.b_rope.how|key=how]
+Z: 長髮鬼把自己的頭髮摻進去搓，她說這樣才夠韌。
+Y: 長頭髮鬼將啲頭髮溝埋落去搓，佢話咁先夠韌。
+#714 86ac46b33e [nat/chain.json:.WORKSHOPS.b_pulp.how|key=how]
+Z: 打漿的是淹死鬼，他說這輩子總算有一次在水裡作主。
+Y: 打漿嗰個係淹死鬼，佢話成世人終於有一次喺水入面做主。
+#715 71e0eef1f7 [nat/chain.json:.WORKSHOPS.b_ink.how|key=how]
+Z: 攪墨鬼攪了一千年，他說不是為了錢，是因為一停下來就會冷。
+Y: 攪墨鬼攪咗一千年，佢話唔係為錢，係因為停低會凍。
+#716 a6e02296ba [nat/chain.json:.BATTLE_ITEMS.m_douhua.desc|key=desc]
+Z: 吃一碗豆花，回復 30% 生命；井底那位說不用客氣。
+Y: 食碗豆腐花，回 30% 血；井底嗰位話唔使客氣。
+#717 46f6ddc648 [nat/chain.json:.BATTLE_ITEMS.m_yeketan.desc|key=desc]
+Z: 扔一塊椰殼炭過去，敵人燒三回合，每回合扣 8% 生命。
+Y: 掟舊椰殼炭過去，敵人燒足三回合，每回合扣 8% 血。
+N: 椰殼炭=Coconut-Shell Charcoal
+#718 9b13d11c56 [nat/chain.json:.BATTLE_ITEMS.m_wucha.desc|key=desc]
+Z: 請敵人喝杯霧谷茶，他忘了自己在瞄哪裡，命中率降 40%（兩回合）。
+Y: 請敵人飲杯霧谷茶，佢唔記得自己瞄緊邊，命中跌 40%（兩回合）。
+N: 霧谷茶=Misty Valley Tea
+#719 a6db292240 [nat/chain.json:.BATTLE_ITEMS.m_xianyu.desc|key=desc]
+Z: 鹹魚翻身：倒下的隊友重新站起，帶 30% 生命。
+Y: 鹹魚翻身：倒低咗嘅隊友企返起身，帶 30% 血。
+N: 鹹魚=Salted Fish
+#720 a67ccf6987 [nat/chain.json:.BATTLE_ITEMS.m_shougongcu.desc|key=desc]
+Z: 潑一身收工醋，敵人酸到縮水，防禦降 30%（三回合）。
+Y: 淋一身收工醋，敵人酸到縮水，防禦跌 30%（三回合）。
+N: 收工醋=Clock-Off Vinegar
+#721 7295f4278f [nat/chain.json:.BATTLE_ITEMS.m_mengpotang.desc|key=desc]
+Z: 請他喝碗孟婆湯（去糖少冰），他忘了要出手，停一回合。
+Y: 請佢飲碗孟婆湯（走甜少冰），佢唔記得要出手，停一回合。
+N: 孟婆湯（去糖少冰）=Meng Po Soup (No Sugar, Less Ice)
+#722 a024578354 [nat/chain.json:.STRINGS.tier1|key=tier1]
+Z: 一級原料
+#723 53c7fbe16b [nat/chain.json:.STRINGS.tier2|key=tier2]
+Z: 二級半成品
+#724 d4c86d4cd0 [nat/chain.json:.STRINGS.tier3|key=tier3;game/outpost/chain_panel.gd:26|const TIER_N := {1: ["原料", "原料"], 2: ["半成品", "半成品"], 3: ["三級貨", "三級貨"], 4: ["四級貨", "四級貨"], 5: ["頂級貨", "頂級貨"]}]
+Z: 三級貨
+#725 185c636439 [nat/chain.json:.STRINGS.tier4|key=tier4;game/outpost/chain_panel.gd:26|const TIER_N := {1: ["原料", "原料"], 2: ["半成品", "半成品"], 3: ["三級貨", "三級貨"], 4: ["四級貨", "四級貨"], 5: ["頂級貨", "頂級貨"]}]
+Z: 四級貨
+#726 be93dd0478 [nat/chain.json:.STRINGS.tier5|key=tier5]
+Z: 五級貨
+#727 caf7b74d06 [nat/chain.json:.STRINGS.need|key=need]
+Z: 所需材料
+Y: 要料
+#728 bee43c86b1 [nat/chain.json:.STRINGS.makes|key=makes]
+Z: 產出
+Y: 出貨
+#729 2fa9654884 [nat/chain.json:.STRINGS.no_mat|key=no_mat]
+Z: 缺料！等待：
+Y: 斷料！等緊：
+#730 e74a5353a4 [nat/chain.json:.STRINGS.gather|key=gather]
+Z: 後院採集
+#731 718f73d750 [nat/chain.json:.STRINGS.workshop|key=workshop]
+Z: 後院加工
+#732 c9ccc22585 [nat/chain.json:.STRINGS.carry|key=carry;game/outpost/chain_panel.gd:369|if is_carry(str(mk.id)): suf = "（%s）" % S("carry", "隨村台", "隨村台")]
+Z: 隨村台
+#733 46361ced95 [nat/chain.json:.STRINGS.carry_tip|key=carry_tip]
+Z: 跟著紙紮大屋一起抬，每張地圖都在
+Y: 跟住紙紮大屋一齊抬，每張圖都喺度
+N: 大屋=Big House
+#734 ed5255ebe6 [nat/chain.json:.STRINGS.unlock_map|key=unlock_map]
+Z: 抵達第 %d 張地圖才能建造
+Y: 去到第 %d 張圖先起得
+#735 42ab1f3d02 [nat/chain.json:.STRINGS.gear|key=gear;game/outpost/chain_panel.gd:400|nr.add_child(_tag(S("gear", "紙紮裝備", "紙紮裝備") + ("·" + sln if sln != "" else ""), Color("#3f6fa8")))]
+Z: 紙紮裝備
+#736 49c654b438 [nat/chain.json:.STRINGS.gear_tip|key=gear_tip;game/outpost/chain_panel.gd:427|v.add_child(_wl(S("cp_gear", "裝備：攻 +%s　防 +%s　血 +%s", "裝備：攻 +%s　防 +%s　血 +%s") % [qty(J.num(gd.get("atk", 0))), qty(J.num(gd.get("def", 0))), qty(J.num(gd.get("hp]
+Z: 買了的鬼會留下當義勇軍，幫忙守村
+Y: 買咗嘅鬼會留低做義勇軍，幫手守村
+#737 b3fe4cde72 [nat/chain.json:.STRINGS.battle_item|key=battle_item;game/outpost/chain_panel.gd:401|if is_item(mid): nr.add_child(_tag(S("battle_item", "戰鬥道具", "戰鬥道具"), Color("#7a4ab0")))]
+Z: 戰鬥道具
+#738 29ddf7a44f [nat/chain.json:.STRINGS.slot_body|key=slot_body;game/outpost/chain_panel.gd:27|const SLOT_N := {"body": ["身", "身體"], "legs": ["腳", "腿腳"], "head": ["頭", "頭部"], "hand": ["手", "手持"], "shield": ["盾", "盾牌"]}]
+Z: 身體
+Y: 身
+#739 3443729509 [nat/chain.json:.STRINGS.slot_legs|key=slot_legs;game/outpost/chain_panel.gd:27|const SLOT_N := {"body": ["身", "身體"], "legs": ["腳", "腿腳"], "head": ["頭", "頭部"], "hand": ["手", "手持"], "shield": ["盾", "盾牌"]}]
+Z: 腿腳
+Y: 腳
+#740 9f9029fad0 [nat/chain.json:.STRINGS.slot_head|key=slot_head;game/outpost/chain_panel.gd:27|const SLOT_N := {"body": ["身", "身體"], "legs": ["腳", "腿腳"], "head": ["頭", "頭部"], "hand": ["手", "手持"], "shield": ["盾", "盾牌"]}]
+Z: 頭部
+Y: 頭
+#741 736b78d209 [nat/chain.json:.STRINGS.slot_hand|key=slot_hand;game/outpost/chain_panel.gd:27|const SLOT_N := {"body": ["身", "身體"], "legs": ["腳", "腿腳"], "head": ["頭", "頭部"], "hand": ["手", "手持"], "shield": ["盾", "盾牌"]}]
+Z: 手持
+Y: 手
+#742 fa4cd6dd01 [nat/chain.json:.STRINGS.slot_shield|key=slot_shield;game/outpost/chain_panel.gd:27|const SLOT_N := {"body": ["身", "身體"], "legs": ["腳", "腿腳"], "head": ["頭", "頭部"], "hand": ["手", "手持"], "shield": ["盾", "盾牌"]}]
+Z: 盾牌
+Y: 盾
+#743 5c9e7aebc0 [nat/kpi.json:.maps.0.gates[0].boss_n|key=boss_n]
+Z: 陳不辦
+#744 9d5f4b71ad [nat/kpi.json:.maps.0.gates[1].boss_n|key=boss_n]
+Z: 何大睡
+#745 ad0d3cfa50 [nat/kpi.json:.maps.0.gates[2].boss_n|key=boss_n]
+Z: 錢不漏
+#746 14b512298c [nat/kpi.json:.maps.0.gates[3].boss_n|key=boss_n;nat/kpi.json:.scenes.kpi_dato_open.lines[2][0]|key=lines]
+Z: Dato' 冥
+#747 743503c614 [nat/kpi.json:.maps.0.gates[4].boss_n|key=boss_n]
+Z: 糯婆
+#748 0ca51fab32 [nat/kpi.json:.scenes.kpi_bribe_fail.title|key=title;nat/kpi.json:.scenes.kpi_chen_bribe_fail.title|key=title]
+Z: 賄賂失敗（送錯人、送錯東西）
+#749 1e6fad026d [nat/kpi.json:.scenes.kpi_he_caught.title|key=title]
+Z: 被老闆抓包（反轉：被吵醒反而 KPI 減半）
+N: 被老闆抓包=Caught by the Boss
+#750 6055daf150 [nat/kpi.json:.scenes.kpi_qian_caught.title|key=title]
+Z: 被老闆抓包（反轉：抓到的是他自己收錢）
+N: 被老闆抓包=Caught by the Boss
+#751 8ffe6e5da7 <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_open.lines[2][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_open.lines[2][2]|key=lines]
+Z: （遞名片，名片長得拖到地上）叫我 Dato' 就好。我很平易近人。
+#752 f96017efc5 <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_open.lines[4][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_open.lines[4][2]|key=lines]
+Z: 牌照的 KPI：酒館要有三隻名鬼簽約，並且開工。
+N: 名鬼簽約=Sign Famous Ghosts
+#753 342724987f <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[2][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[2][2]|key=lines]
+Z: （眼眶濕了）……第十個銜頭。我等這一刻，等了兩百年。
+#754 4f0384406e <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[4][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[4][2]|key=lines]
+Z: 牌照，先發臨時的。三隻名鬼的 KPI，延期到下一更。
+#755 3b0ee1f5f7 <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[6][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_bribe_ok.lines[6][2]|key=lines]
+Z: 延期，等於尊重。
+#756 2daf47ac55 <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_bribe_fail.lines[2][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_bribe_fail.lines[2][2]|key=lines]
+Z: ……象？
+#757 f29a0b12ae <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_bribe_fail.lines[5][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_bribe_fail.lines[5][2]|key=lines]
+Z: （拂袖）企業象，不是本 Dato' 的身分。KPI 加一隻名鬼。
+#758 3ec1a01949 [nat/kpi.json:.scenes.kpi_dato_caught.title|key=title]
+Z: 被老闆抓包（反轉：被抓的是上級）
+N: 被老闆抓包=Caught by the Boss
+#759 e11332d5f1 <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_caught.lines[2][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_caught.lines[2][2]|key=lines]
+Z: （慌）龐、龐總！這是……民間自發的！
+#760 519dc0cb3f <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_caught.lines[4][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_caught.lines[4][2]|key=lines]
+Z: 可是那是我的第十個——
+#761 ce064ce229 <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_caught.lines[7][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_caught.lines[7][2]|key=lines]
+Z: ……你得替我再做一塊。
+#762 4b256c6b93 <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_caught.lines[9][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_caught.lines[9][2]|key=lines]
+Z: 做了，就達標。
+N: 達標=Target Met
+#763 513a3c76ec <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_pass.lines[0][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_pass.lines[0][2]|key=lines]
+Z: 三隻名鬼已經開工。本 Dato' 宣佈：陰間酒館，正式發牌！
+#764 9e84022640 <<Dato' 冥>> [nat/kpi.json:.scenes.kpi_dato_pass.lines[2][1]|key=lines;nat/kpi.json:.scenes.kpi_dato_pass.lines[2][2]|key=lines]
+Z: 一百年前，我還沒有這個銜頭。
+#765 c48be04c7a [nat/kpi.json:.scenes.kpi_nuo_caught.title|key=title]
+Z: 被老闆抓包（反轉：「再驗一次」無限循環）
+N: 被老闆抓包=Caught by the Boss
+#766 9ccd8c0121 [nat/offer_jobs.json:.GOODS.lc_bag.say|key=say]
+Z: 陰間第一流行款。全陰間只有三個，現在多了你這個。
+Y: 陰間第一流行款。全陰間得三個，而家多咗你嗰個。
+#767 d598f54c9b [nat/offer_jobs.json:.GOODS.burnkin.n|key=n]
+Z: Hellmès Burnkin 鉑金包
+#768 856cfd2323 [nat/offer_jobs.json:.GOODS.burnkin.say|key=say]
+Z: 燒出來的鉑金包，邊邊還有一點焦。焦才是正貨。
+Y: 燒出嚟嘅鉑金包，邊位仲有少少燶。燶先係正貨。
+#769 79ca990701 [nat/offer_jobs.json:.GOODS.no4.say|key=say]
+Z: 四號，夠衰，女鬼最喜歡。噴一下，整條街都知道你來了。
+Y: 四號，夠衰，女鬼最鍾意。噴一下，成條街知你到咗。
+#770 b274e1cdd0 [nat/offer_jobs.json:.GOODS.rolegs.say|key=say]
+Z: 錶面永遠停在兩點四十七。鬼沒有腳，但是有手，所以照戴。
+Y: 錶面永遠停喺兩點四十七。鬼冇腳，但係有手，所以照戴。
+#771 618b228fcb [nat/offer_jobs.json:.GOODS.laboo.say|key=say]
+Z: 拆開才知道是哪一款。隱藏款，連鬼都會打架。
+Y: 拆開先知係咩款。隱藏款，連鬼都會打交。
+#772 4e795847f0 [nat/offer_jobs.json:.GOODS.standly.say|key=say]
+Z: 孟婆湯專用。排隊搶顏色，搶到的永遠不是你想要的那個。
+Y: 孟婆湯專用。排隊搶顏色，搶到嗰隻永遠唔係你想要嗰隻。
+N: 排隊=Queueing
+#773 3f8ba2bf91 [nat/offer_jobs.json:.GOODS.ifon17.n|key=n]
+Z: iFon 17 Pro Max（紙紮）
+#774 bdcc685ce7 [nat/offer_jobs.json:.GOODS.ifon17.say|key=say]
+Z: 一出新款，舊款馬上沒鬼要。後面三個鏡頭是畫上去的。
+Y: 一出新款，舊款即刻冇鬼要。後面三個鏡頭係畫上去嘅。
+#775 4c896b3396 [nat/offer_jobs.json:.JOBS[0].desc|key=desc]
+Z: 加班仔阿Ken：他連睡覺都沒時間。嚇走他，他媽會叫他燒東西給你壓驚。
+Y: 加班仔阿Ken：佢連瞓都冇時間，你嚇走佢，佢媽會叫佢燒嘢俾你壓驚。
+N: 阿Ken=Ah Ken | 加班仔=Overtime Guy
+#776 7e98287b23 [nat/offer_jobs.json:.JOBS[1].desc|key=desc]
+Z: 陳總秘書美美：最怕掉妝和手機見鬼。嚇走她，她會請師傅，順便燒她最喜歡的牌子。
+Y: 陳總秘書美美：最怕甩妝同手機見鬼。嚇走佢，佢會請師傅，順便燒佢最鍾意嘅牌子。
+N: 美美=Mei Mei | 陳總=Boss Chan
+#777 17138dbb0d [nat/offer_jobs.json:.JOBS[2].desc|key=desc]
+Z: IT 小晴：什麼都說是 bug。嚇到她承認不是 bug，她就會燒盲盒下來。
+Y: IT 小晴：乜都話係 bug。嚇到佢承認唔係 bug，佢就會燒盲盒落嚟。
+#778 362547b922 [nat/offer_jobs.json:.JOBS[3].desc|key=desc]
+Z: 清潔安娣：燈和聲音都嚇不到她，要用臉和氣息。嚇得走她，她兒子會燒個潮杯給你。
+Y: 清潔安娣：燈同聲都嚇唔到佢，要用面同氣。嚇得走佢，佢個仔會燒個潮杯俾你。
+N: 兒子=Son
+#779 696e6d92b2 [nat/offer_jobs.json:.JOBS[4].desc|key=desc]
+Z: 新老闆陳總：抱著水晶球，什麼都說是風水。嚇走他，他會請師傅，再燒大禮求你放過公司。
+Y: 新老闆陳總：抱住水晶球，乜都話係風水。嚇走佢，佢會請師傅，再燒大禮求你放過間公司。
+N: 老闆=Boss | 陳總=Boss Chan
