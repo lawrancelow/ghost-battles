@@ -352,6 +352,14 @@
    ],
    "icon": "mvi_c6_tehlah",
    "price": 375000000
+  },
+  "m_c3_tehlah": {
+   "n": [
+    "Tehlah 紙紮電動轎（不會跳）",
+    "Tehlah 紙紮電動轎（不會跳）"
+   ],
+   "icon": "mvi_c3_tehlah",
+   "price": 1125000
   }
  },
  "wants_like": {
@@ -398,7 +406,8 @@
   "m_c6_diaosheng": "m_jiabandeng",
   "m_c6_xiongzhang": "m_jiabandeng",
   "m_c6_luichar": "m_tangyi",
-  "m_c6_tehlah": "m_tangyi"
+  "m_c6_tehlah": "m_tangyi",
+  "m_c3_tehlah": "m_guancaichuang"
  },
  "ci": {
   "m_c1_huaihua": 0,
@@ -444,7 +453,8 @@
   "m_c6_diaosheng": 5,
   "m_c6_xiongzhang": 5,
   "m_c6_luichar": 5,
-  "m_c6_tehlah": 5
+  "m_c6_tehlah": 5,
+  "m_c3_tehlah": 2
  },
  "STATIONS": {
   "st_c2_banlan": {
@@ -2123,6 +2133,49 @@
     ],
     "c": "#e0a040"
    }
+  },
+  "st_c3_tehlah": {
+   "n": [
+    "Tehlah 紙紮電動轎檔",
+    "Tehlah 紙紮電動轎攤"
+   ],
+   "art": "mvs_c3_tehlah",
+   "good": "m_c3_tehlah",
+   "how": [
+    "抬轎唔使人，坐落去自己行——同屍隊唔同，佢唔使跳。",
+    "抬轎不用人，坐上去自己走——跟屍隊不一樣，它不用跳。"
+   ],
+   "base_time": 7,
+   "base_out": 1,
+   "unlock_cost": 33750000,
+   "up_cost0": 10125000,
+   "up_mul": 1.18,
+   "worker_slots": 3,
+   "miles": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200
+   ],
+   "anim": {
+    "fx": [
+     "drip",
+     "bob"
+    ],
+    "pts": [
+     [
+      0.35,
+      0.35
+     ],
+     [
+      0.5,
+      1.0
+     ]
+    ],
+    "c": "#e0a040"
+   }
   }
  },
  "maps_add": {
@@ -2158,7 +2211,8 @@
     "st_c3_huangfu"
    ],
    "lux": [
-    "st_c3_luichar"
+    "st_c3_luichar",
+    "st_c3_tehlah"
    ]
   },
   "3": {
