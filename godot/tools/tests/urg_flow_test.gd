@@ -254,6 +254,13 @@ func _collect_joss(t) -> void:
 func _afford(t, c: Dictionary) -> bool:
 	for k in c: if not await _earn(t, str(k), J.num(c[k])): return false
 	return J.t(J.cl(J.G.get("canPay"), null, [c]))
+const BQ = preload("res://game/build/bq.gd")   # [p85]
+func _bqwait(t, bid: String) -> void:   # 建造／升級中：等到完成（最多 3 分鐘）
+	var n := 0
+	while BQ.is_busy(bid) and n < 360:
+		await _w(t, 0.5); n += 1
+	if BQ.is_busy(bid): _issue("錯誤", "%s 建造／升級等咗 3 分鐘都未完成" % bid)
+
 func _do_blevel(t, q) -> String:
 	var b = str(q.b); var how = "建築卡「升級」"
 	var F = J.G.get("F")
@@ -263,7 +270,7 @@ func _do_blevel(t, q) -> String:
 		if b != "house" and J.num(_S().bld.get(b, 0)) >= J.num(_S().bld.get("house", 1)): tb = "house"; how = "先升鬼宅再升" + b
 		var c = J.mc(F, "upCost", [tb, J.num(_S().bld.get(tb, 0))])
 		if c is Dictionary and not await _afford(t, c): _issue("卡關", "升 %s 搵唔夠料 %s" % [tb, str(c)], last_shot); break
-		_bld(tb, "up"); await _w(t, 0.5); await _watch(t, _main(t))
+		_bld(tb, "up"); await _w(t, 0.5); await _bqwait(t, tb); await _watch(t, _main(t))
 	return how
 
 # 後段建築（舊主線「起 X」／考核要嘅建築）：清雜物 → 撳廢墟彈建築卡 →「建造」→ 搭棚
@@ -321,13 +328,15 @@ func _get_mat(t, m, key: String, need: float, depth := 0) -> bool:
 					continue
 				var uc = CB.up_cost(str(rq[1]), CB.lv(str(rq[1])))
 				for ck in uc: if not await _get_mat(t, m, str(ck), J.num(uc[ck]), depth + 1): return false
-				if not CB.upgrade(str(rq[1])): _issue("錯誤", "升唔到 %s（%s）" % [CB.bname(str(rq[1])), str(uc)]); return false
+				if not CB.upgrade(str(rq[1])) and not BQ.is_busy(str(rq[1])): _issue("錯誤", "升唔到 %s（%s）" % [CB.bname(str(rq[1])), str(uc)]); return false
+				await _bqwait(t, str(rq[1]))   # [p85] 升級要時間：等佢升完
 				_ev("玩家", "升 %s → Lv%d" % [CB.bname(str(rq[1])), CB.lv(str(rq[1]))])
 			if CB.zone_lock(bid) != "": _issue("錯誤", "升完仍然起唔到 %s：%s" % [CB.bname(bid), CB.zone_lock(bid)]); return false
 		var c = CB.build_cost(bid)
 		for ck in c:
 			if not await _get_mat(t, m, str(ck), J.num(c[ck]), depth + 1): return false
-		if not CB.build(bid): _issue("錯誤", "起唔到 %s（%s）" % [CB.bname(bid), str(c)]); return false
+		if not CB.build(bid) and not BQ.is_busy(bid): _issue("錯誤", "起唔到 %s（%s）" % [CB.bname(bid), str(c)]); return false
+		await _bqwait(t, bid)   # [p85] 建造要時間
 		_ev("玩家", "起 %s" % CB.bname(bid))
 		await _watch(t, m)
 	if CB.can_hand(bid) and CM.amt(key) < need:   # [p72] 玩家親手做（跟「前往」：有料就親手做）
@@ -373,7 +382,7 @@ func _up_house(t, m) -> bool:
 	var h0 = J.num(_S().bld.get("house", 1))
 	var c = J.mc(J.G.get("F"), "upCost", ["house", h0])
 	if c is Dictionary and not await _afford(t, c): _issue("卡關", "升鬼宅搵唔夠料 %s" % str(c), fn); return false
-	_bld("house", "up"); await _w(t, 0.5); await _watch(t, m)
+	_bld("house", "up"); await _w(t, 0.5); await _bqwait(t, "house"); await _watch(t, m)
 	if J.num(_S().bld.get("house", 1)) <= h0: _issue("錯誤", "升鬼宅失敗", fn); return false
 	_ev("玩家", "升 鬼宅 → Lv%d" % int(J.num(_S().bld.get("house", 1))))
 	return true
@@ -539,7 +548,7 @@ func all(t) -> void:
 						if CB.lv(p.key) < 1:
 							var c0 = CB.build_cost(p.key)
 							for ck in c0: await _get_mat(t, m, str(ck), J.num(c0[ck]))
-							if CB.build(p.key): _ev("玩家", "起 %s" % CB.bname(p.key))
+							if CB.build(p.key): await _bqwait(t, str(p.key)); _ev("玩家", "起 %s" % CB.bname(p.key))
 						var g = _free_ghost()
 						if g == null: g = await _get_ghost(t, m)
 						if g == null:
@@ -580,7 +589,7 @@ func all(t) -> void:
 				if not rest_seen.has(gid):
 					rest_seen[gid] = true
 					_ev("休息", "%s 休息期 %.0f 秒" % [gid, rl])
-					if gid == "A": _chk("%s 休息期約 3 分鐘" % gid, rl > 150.0 and rl <= 181.0, rl)
+					if gid == "A": _chk("%s 休息期約 3 分鐘" % gid, rl > (60.0 if OS.has_environment("GB_BQ") else 150.0) and rl <= 181.0, rl)   # [p85] GB_BQ：機械人等建造用咗休息期時間
 					else: _chk("%s 發展做齊後約 1 分鐘到" % gid, rl > 0.0 and rl <= 61.0, rl)
 				var tb = KG.target_b()
 				if tb != "" and not RB.is_open(tb):
