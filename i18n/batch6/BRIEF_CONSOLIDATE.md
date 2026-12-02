@@ -22,3 +22,9 @@ DECISIONS_20261201.md（34 條，最高權威）、`<語言>/glossary.md`、`sty
 
 ## 輸出
 `<語言>/batch6/CONSOLIDATE.md`（中文）：改咗乜、仲有乜要程序組處理。中文回覆統籌：改咗幾多條、核對結果、有冇真係要老闆拍板（盡量 0）。唔好用 Fable，唔好 git commit。
+
+## 審稿後補充（DECISIONS 35–36）
+- 先讀晒 6 份 review_p*.md 嘅「交統籌／跨 part」節，DECISIONS 36 已裁定嘅照做，其餘你判斷。
+- 各審稿員講某 part 仲未改嘅 D34 舊譯（Patrol、Ghost in the Building、幽霊ビル、この建物、이승 보초、빌딩 귀신、건물 속 귀신、영역 等）全部清走，包括 batch1 names_item、第三至五批。
+- 改工作檔（work_p*/）同 json 要一致，否則重跑 build 會蓋走；最穩陣係改完 json 再用你自己 consolidate_apply.py 記錄。
+- 亂葬崗依賴鎖（D36）：改完必跑 batch6/work_p4 嘅 gycheck，0 不符先算完成。
