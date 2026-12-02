@@ -6,6 +6,7 @@
   - APK：老闆 Mac `~/Desktop/GhostBattles/GhostBattles_v0.10.3.apk`，268,343,006 bytes，md5 5d38c4ee5d0775f8661a1743b506521f。
   - 簽名：release key SHA-256 **03c8b67a…**（同 0.10.2 一樣，覆蓋安裝、存檔保留）。keystore：老闆 Mac `~/Desktop/GhostBattles/Keys/GhostBattles_release.keystore`（密碼同目錄 INFO.txt，alias ghostbattles）。同目錄 `GhostBattles_debug.keystore`（bb26b868）係 0.10.1 舊 key，**唔好再用**。keystore 唔入 repo。
   - 老闆要親手裝 APK；之後出補丁要對 0.10.3（號碼由 92 起）。上線 0.10.3 補丁前確認老闆同太太部機已裝 0.10.3。
+- 驗收（0.10.3 打包版）：男女一條龍各 8/0、自檢 34、full_run SE 0。
 - 源碼：分支 **i18n**＝dc4a756（補丁 91 源，＝hotfix60＝p78）；**base0103**＝3ac360c（i18n＋版本 0.10.3＋base_0103 manifest＋README）。之後新工作由 base0103 開。
 - 補丁 89（BGM 細聲）、90（12 隻死因鬼無腳版）已喺 91 入面。
 
