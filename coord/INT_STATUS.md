@@ -350,3 +350,8 @@
 - 源 aa7e270（＝hotfix60＝p78）：老闆「所有背景音樂細聲啲，唔好壓過音效」→ prefs.gd MUSIC_TRIM 0.45（Music 音軌 ≈ −7dB，真 BGM＋合成氛圍都減；滑桿照用，舊存檔自動生效）。
 - 驗收：男女一條龍 8/0、自檢 34、full SE 0、回歸 bgm 13/13、market 144/144、bq 32/32、joss 76/76、settings 16/16。
 - main c6bd427；md5 bab03de1841264f7dccf88c5ca79a493；大小 101,126,176（上限 104,857,600）。
+
+## 2026-12-02 12:2x 多語言接入
+- 第一期完成（wt/i18n 分支 i18n：cba7dff、0104eec）：語言表 brotli、DB.loc 六語、N/L/Lf 查表、TranslationServer／Ctx／DOM 顯示層、Noto SC/JP/KR 子集、設置「語言」六掣、i18n_test；繁中粵語 243,660 行逐字節不變；回歸全過。報告 i18n/PROG1_REPORT.md。
+- 補丁大小：全部入補丁會 115MB 超限 → 統籌定「語言包按需下載」，唔出新底包（唔使老闆重裝 APK）。
+- 第二期四組並行：A 基建收尾（語言包、共用 key、launch、圖上字）wt/i18n；B native 大檔 wt/i18n_b；C native 其餘＋亂葬崗公平 wt/i18n_c；D game/ui wt/i18n_d。brief：i18n/BRIEF_PROG2.md。新模板句由翻譯組另譯審。
