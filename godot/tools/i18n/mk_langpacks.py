@@ -17,7 +17,7 @@
 """
 import os, re, sys, json, hashlib, subprocess, shutil, argparse
 
-PACK_LOCS = ['zh_Hans', 'ja', 'ko']
+PACK_LOCS = ['zh_Hans', 'ja', 'ko', 'en']   # [統籌 12-02] 英文都改下載：補丁超上限
 HERE = os.path.dirname(os.path.abspath(__file__))
 PCK_PY = os.path.join(HERE, '..', 'update', 'pck.py')
 MAKE_PCK = os.path.join(HERE, '..', 'update', 'make_pck.gd')
@@ -38,7 +38,12 @@ def imported_paths(remap_file):
     return set(re.findall(r'path(?:\.[a-z0-9_]+)?="(res://\.godot/imported/[^"]+)"', s))
 
 
+ALL = '*'   # index 每個語言包都放一份（外語先用到）
+
+
 def loc_of(res):
+    if res == 'res://data/i18n/index.json.br': return ALL
+    if res.startswith('res://fonts/i18n/latin/'): return 'en'
     for loc in PACK_LOCS:
         if res == 'res://data/i18n/%s.json.br' % loc: return loc
         if res.startswith('res://fonts/i18n/%s/' % loc): return loc
@@ -85,7 +90,9 @@ def main():
         lang = {l: [] for l in PACK_LOCS}; patch = []
         for res, path in lst:
             loc = loc_of(res) or imp_loc.get(res)
-            (lang[loc] if loc else patch).append([res, path])
+            if loc == ALL:
+                for l in PACK_LOCS: lang[l].append([res, path])
+            else: (lang[loc] if loc else patch).append([res, path])
         # 語言包
         info = {}
         for loc in PACK_LOCS:

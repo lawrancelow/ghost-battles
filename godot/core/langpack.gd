@@ -12,7 +12,7 @@ extends Node
 
 const DIR := "user://lang"
 const DEFAULT_URL := "https://lawrancelow.github.io/ghost-battles/godot-update/version.json"
-const PACK_LOCS := ["zh_Hans", "ja", "ko"]
+const PACK_LOCS := ["zh_Hans", "ja", "ko", "en"]   # [統籌 12-02] 英文都改下載（補丁上限）
 
 signal done(loc: String, ok: bool)
 
