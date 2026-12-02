@@ -498,12 +498,17 @@ func _build_top() -> void:
 	var grid = GridContainer.new(); grid.columns = 2; grid.add_theme_constant_override("h_separation", 6); grid.add_theme_constant_override("v_separation", 4)
 	grid.anchor_right = 1; grid.offset_left = 76; grid.offset_top = 36; grid.offset_right = -64; grid.add_theme_constant_override("v_separation", 5); top.add_child(grid)
 	var allb = UIKit.btn("全部\n資源", "", true); allb.name = "AllResBtn"; allb.anchor_left = 1; allb.anchor_right = 1; allb.offset_left = -58; allb.offset_right = -9; allb.offset_top = 36; allb.offset_bottom = 96
-	allb.add_theme_font_size_override("font_size", 12); allb.pressed.connect(func(): open_store("", "")); top.add_child(allb)
+	allb.add_theme_font_size_override("font_size", 12); allb.pressed.connect(func(): open_store("", "")); top.add_child(allb); UIKit.fit(allb, 0.7)   # [i18n] 外語字長縮字
 	# [settings] 頂欄右上：設置（原本嘅「聲／靜」開關搬入設置面板）
 	var snd = UIKit.btn("設置", "", true); snd.name = "SetBtn"; snd.anchor_left = 1; snd.anchor_right = 1; snd.offset_left = -48; snd.offset_right = -9; snd.offset_top = 5; snd.offset_bottom = 31; snd.add_theme_font_size_override("font_size", 12)
 	var gt = load("res://ui/title/title_view.gd").tex("ico_gear")
 	if gt != null: snd.text = ""; snd.icon = gt; snd.expand_icon = true; snd.offset_left = -38; snd.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	snd.pressed.connect(func(): open_settings(false, true)); top.add_child(snd)
+	if snd.text != "":   # [i18n] 冇齒輪圖時：外語掣闊少少（中文照舊 -48）＋縮字；切語言即時跟
+		UIKit.fit(snd, 0.6)
+		var setw = func(_l):
+			if is_instance_valid(snd): snd.offset_left = -70.0 if LocF.on() else -48.0
+		setw.call(""); DB.loc_changed.connect(setw)
 	var help = {"wood": "槐木：村長親手砍樹，或派鬼怪去[b]伐木場[/b]伐木。", "rice": "糯米：村長親手收割，或派鬼怪去[b]糯米田[/b]割稻。", "planks": "棺材板：在[b]棺材鋪[/b]把 2 槐木做成 1 板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。", "buns": "壽包：在[b]包子鋪[/b]把 2 糯米包成 1 個（智力高的鬼包得快）。綠箱也會開出。用來升級 Lv10 以上鬼怪、出擊口糧。（Lv10 前升級改用普通包子＋冥幣）", "coins": "冥幣：打關卡、開紫箱、賣貨。Toyol 管倉庫時也會「撿到」冥幣。", "troops": "陰兵：村裡的遊魂見你有地盤，自願加入。[b]民宅[/b]越高級來得越快、上限越高。"}   # [joss] 化寶爐唔再燒冥幣
 	for k in ["wood", "rice", "coins", "troops"]:
 		var cell = PanelContainer.new(); cell.custom_minimum_size = Vector2(0, 26); cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -581,6 +586,8 @@ func _jset(k: String, v: float) -> void:
 # [juice] 戰力總值（頂欄好評條左上；升咗就滾＋彈）
 var power_lbl: Label = null
 var _jpow := -1
+var _jpow_hooked := false   # [i18n] 切語言：戰力字要即刻重砌（唔係要等數值變）
+func _jpow_reset() -> void: _jpow = -1; _jpow_t = -9.0
 var _jpow_t := 0.0
 func _jpower() -> void:
 	if power_lbl == null or not is_instance_valid(power_lbl): return
@@ -588,7 +595,10 @@ func _jpower() -> void:
 	if nowt - _jpow_t < 0.25 and _jpow >= 0: return
 	_jpow_t = nowt
 	var p = JU.power_total()
-	var fmt = func(x: float) -> String: return "戰力 %s" % G.fmt(round(x))
+	if not _jpow_hooked:
+		_jpow_hooked = true
+		DB.loc_changed.connect(func(_l): _jpow_reset())
+	var fmt = func(x: float) -> String: return LocF.f("戰力 %s", [G.fmt(round(x))])
 	if _jpow < 0 or not JU.on(): power_lbl.text = fmt.call(p)
 	elif p > _jpow:
 		JU.roll(power_lbl, p, fmt, 0.6); JU.pop(power_lbl, 1.2)
@@ -805,6 +815,7 @@ func toast_avoid() -> void:
 	if absf(toasts.offset_bottom - ob) > 0.5: toasts.offset_bottom = ob
 
 func _unify_qtext(s: String) -> String:
+	if LocF.on(): return s   # [i18n] 外語：MVB.quest_text 已出整句譯文（唔對譯文做中文 replace）
 	return s.trim_prefix("營地：").replace("營地或者生產台", "村子或者過勞鬼市集")
 
 # [unify] 合一地圖：村子分頁頂段嵌入大排檔區（原村子位置全部唔變）；mv_on 一律開（生產鏈／戰鬥／橋接層都靠佢）
@@ -1157,7 +1168,7 @@ func open_roster() -> void:
 func _render_roster() -> void:
 	_clear_body()
 	var S = G.S; var D = DB.D
-	_p("升級鬼怪：Lv10 前冥幣＋普通包子，Lv10 起壽包＋冥幣。等級上限 %d。雜鬼名額 %d/%d　壽包 %s" % [G.ghostCap(), G.fodderCount(), G.rosterCap(), G.fmt(S.res.buns)])
+	_p(LocF.f("升級鬼怪：Lv10 前冥幣＋普通包子，Lv10 起壽包＋冥幣。等級上限 %d。雜鬼名額 %d/%d　壽包 %s", [G.ghostCap(), G.fodderCount(), G.rosterCap(), G.fmt(S.res.buns)]))
 	var order: Array = S.ghosts.duplicate()
 	order.sort_custom(func(a, b):
 		if a.k == "afu": return true
@@ -1173,18 +1184,21 @@ func _render_roster() -> void:
 		hb.add_child(UIKit.portrait(g.k, 60))
 		var gd: Dictionary = D.GHOSTS.get(g.k, {})
 		var txt = "[b]%s[/b] [color=#9c2219]%s[/color] [b]Lv%d[/b] %s\n[font_size=12]%s力 %d　智 %d　武 %d　%s[/font_size]\n[font_size=12][color=#2e5d55]【%s】%s[/color][/font_size]" % [DB.N(g.name), g.q, lv, ("[bgcolor=#c2362b][color=#fff] %s [/color][/bgcolor]" % tag) if tag else "", (DB.N(gd.title) + "　") if gd.has("title") else "", G.stat(g, 0), G.stat(g, 1), G.stat(g, 2), "遠程" if d.get("range") == "ranged" else "近戰", sk.name, sk.desc]
+		if LocF.on():   # [i18n] 外語：用整句模板＋逐段譯（中文照上面原樣）
+			txt = LocF.tpl("[b]%s[/b] [color=#9c2219]%s[/color] [b]Lv%d[/b] %s\n[font_size=12]%s力 %d　智 %d　武 %d　%s[/font_size]\n[font_size=12][color=#2e5d55]【%s】%s[/color][/font_size]") % [LocF.s(g.name), LocF.qual(g.q), lv, ("[bgcolor=#c2362b][color=#fff] %s [/color][/bgcolor]" % LocF.s(tag)) if tag else "", (LocF.s(gd.title) + LocF.p("　")) if gd.has("title") else "", G.stat(g, 0), G.stat(g, 1), G.stat(g, 2), LocF.disp("遠程") if d.get("range") == "ranged" else LocF.s("近戰"), LocF.s(sk.name), LocF.s(sk.desc)]
 		if gd.has("trait"): txt += "\n[font_size=12][color=#6e5838]%s[/color][/font_size]" % DB.L(gd.trait)
-		txt += "\n[font_size=12]%s[/font_size]" % (("打工：" + D.POSTS[g.post].name) if g.get("post") != null and D.POSTS.has(g.post) else ("村長本人" if g.k == "afu" else "閒著"))
+		if LocF.on(): txt += "\n[font_size=12]%s[/font_size]" % ((LocF.s("打工：") + LocF.s(D.POSTS[g.post].name)) if g.get("post") != null and D.POSTS.has(g.post) else (LocF.s("村長本人") if g.k == "afu" else LocF.disp("閒著")))
+		else: txt += "\n[font_size=12]%s[/font_size]" % (("打工：" + D.POSTS[g.post].name) if g.get("post") != null and D.POSTS.has(g.post) else ("村長本人" if g.k == "afu" else "閒著"))
 		var info = UIKit.rich(DB.N(txt), 14, UIKit.INKTXT); info.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(info)   # [femfix] 女主：名、稱號（過勞死學霸）照改
 		var act = VBoxContainer.new(); hb.add_child(act)
-		if g.k == "afu": act.add_child(UIKit.label("隨村長\n等級成長", 11, UIKit.INKDIM))
+		if g.k == "afu": act.add_child(UIKit.fit(UIKit.label("隨村長\n等級成長", 11, UIKit.INKDIM), 0.6))
 		elif lv < G.ghostCap():
 			var NG = load("res://native/game.gd"); var pp = NG.lv_pay(float(lv))   # [ux] 前期冥幣＋普通包子，Lv10 起壽包
 			act.add_child(_act(UIKit.btn("升級\n" + NG.pay_plain(pp).replace("＋", "\n"), "gold", true), func():
 				var c = G.lvCost(int(g.lv)); var p2 = NG.lv_pay(float(g.lv))
 				if not NG.can_pay(p2): return
 				NG.pay(p2); g.spent = float(g.spent) + c; g.lv = int(g.lv) + 1; G.gainExp(2); G.quest_check(); G.save(); refresh(); _render_roster(), NG.can_pay(pp)))
-		else: act.add_child(UIKit.label("已達上限", 11, UIKit.INKDIM))
+		else: act.add_child(UIKit.fit(UIKit.label("已達上限", 11, UIKit.INKDIM), 0.6))
 		if g.q != "名" and g.q != "主":
 			var rb = UIKit.btn("送去投胎", "ghost", true); act.add_child(rb)
 			rb.pressed.connect(func():
@@ -1231,9 +1245,9 @@ func open_story() -> void:
 	sheet_body.add_child(UIKit.hsep())
 	var setb = UIKit.btn("設置（聲音、畫面、劇情、存檔）", "gold"); setb.name = "OpenSettings"; sheet_body.add_child(setb)   # [settings] 語言、存檔碼等搬入設置面板
 	setb.pressed.connect(func(): open_settings(false, true))
-	var mvb = UIKit.btn("村子畫面：" + ("移動村（過勞鬼市集）" if mv_on() else "舊村子"), "ghost"); mvb.visible = not UNIFY; sheet_body.add_child(mvb)   # [unify] 合一地圖：唔再切換
-	mvb.pressed.connect(func(): set_mv(not mv_on()); mvb.text = "村子畫面：" + ("移動村（過勞鬼市集）" if mv_on() else "舊村子"))
-	_p("[font_size=11]Godot 版 %s（對應網頁版 %s）[/font_size]" % [ProjectSettings.get_setting("application/config/version", "dev"), D.get("GAME_VER", "")], 11)
+	var mvb = UIKit.btn(LocF.s("村子畫面：") + LocF.s("移動村（過勞鬼市集）" if mv_on() else "舊村子"), "ghost"); mvb.visible = not UNIFY; sheet_body.add_child(mvb)   # [unify] 合一地圖：唔再切換
+	mvb.pressed.connect(func(): set_mv(not mv_on()); mvb.text = LocF.s("村子畫面：") + LocF.s("移動村（過勞鬼市集）" if mv_on() else "舊村子"))
+	_p(LocF.f("[font_size=11]Godot 版 %s（對應網頁版 %s）[/font_size]", [ProjectSettings.get_setting("application/config/version", "dev"), D.get("GAME_VER", "")]), 11)
 
 # ---------------- 標題畫面 ----------------
 func _show_title(fresh: bool) -> void:

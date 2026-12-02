@@ -235,11 +235,11 @@ static func card_desc(bid: String) -> String:
 		if sv.size():
 			var nm = []
 			for m in sv: nm.append(M.name(m))
-			o.append("[color=#c2362b]" + L("斷料！等緊：%s", "缺料！等待：%s") % "、".join(nm) + "[/color]")
+			o.append("[color=#c2362b]" + L("斷料！等緊：%s", "缺料！等待：%s") % LocF.join(nm) + "[/color]")
 		var mo = main_out(bid)
 		o.append(L("存貨：%s %s　每崗產量 ×%.1f　崗位 %d", "庫存：%s %s　每崗產量 ×%.1f　崗位 %d") % [M.name(mo), _q(floor(M.amt(mo))), mult(bid), slots(bid)])
-		if can_hand(bid): o.append(L("可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [["力", "智", "武"][CE.stat_i(bid)]])   # [p72] 老闆：所有物品玩家都能自己做，派鬼係自動化
-		else: o.append(L("一定要派鬼先有產出；每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "必須派鬼才有產出；每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [["力", "智", "武"][CE.stat_i(bid)]])   # 老闆定案
+		if can_hand(bid): o.append(L("可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [LocF.s(["力", "智", "武"][CE.stat_i(bid)])])   # [p72] 老闆：所有物品玩家都能自己做，派鬼係自動化
+		else: o.append(L("一定要派鬼先有產出；每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "必須派鬼才有產出；每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [LocF.s(["力", "智", "武"][CE.stat_i(bid)])])   # 老闆定案
 	else:
 		var u = need_ci(bid)
 		var zl = zone_lock(bid)   # [zone]
@@ -272,7 +272,7 @@ static func _users(mid: String) -> String:
 		var r = R[sid]
 		if r is Dictionary and r.get("in") is Dictionary and r["in"].has(mid): n += 1
 	if n > 0: o.append(L("移動村 %d 個台", "移動村 %d 個台") % n)
-	return "、".join(o.slice(0, 5))
+	return LocF.join(o.slice(0, 5))
 
 # 舊建築（伐木場、糯米田、棺材鋪、包子鋪）建築卡效果：換新材料名（包子鋪出普通包子）
 static func old_effect(id: String, html: bool) -> String:
@@ -364,7 +364,7 @@ static func hand_info(bid: String) -> Dictionary:
 	for k in ins(bid):
 		if _amt(str(k)) < J.num(ins(bid)[k]) - 1e-6: lack.append("%s ×%s" % [_nm(str(k)), _q(J.num(ins(bid)[k]) - _amt(str(k)))])
 	return {"recipe": L("每份：%s → %s", "每份：%s → %s") % [_list(ins(bid)), _list(outs(bid))], "can": hand_n(bid),
-		"lack": (L("缺料：%s（先去採／做）", "缺料：%s（先去採集／製作）") % "、".join(lack)) if lack.size() else ""}
+		"lack": (L("缺料：%s（先去採／做）", "缺料：%s（先去採集／製作）") % LocF.join(lack)) if lack.size() else ""}
 static func hand(bid: String, n := 1) -> int:   # 回實際做咗幾份
 	if lv(bid) < 1 or not can_hand(bid): return 0
 	var done := 0

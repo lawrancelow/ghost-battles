@@ -128,7 +128,7 @@ func rebuild(keep := true) -> void:
 func _yield_names(y: Dictionary) -> String:
 	var RN = {"buns": "壽包", "planks": "棺材板", "coins": "冥幣"}; var o = []
 	for it in y: o.append(RN.get(it, it))
-	return "、".join(o)
+	return LocF.join(o)
 
 # ---------------- 補給線 ----------------
 func _supply_card() -> void:
@@ -185,7 +185,7 @@ func _store_card() -> void:
 	_stock_row(v, "棺材板", J.num(m.stock.planks), cap, Color("#8a6a4a"))
 	var y = Gr.yield_of(ci); var parts = []
 	for it in y: parts.append("%s +%s" % [{"buns": "壽包", "planks": "棺材板", "coins": "冥幣"}[it], fmt(y[it])])
-	v.add_child(_wl(T("駐守產量（每晚）：", "駐守產量（每晚）：") + ("，".join(parts) if parts.size() else T("未有鬼駐守", "還沒有鬼駐守")), 16, INK, 700))
+	v.add_child(_wl(T("駐守產量（每晚）：", "駐守產量（每晚）：") + (LocF.join(parts, "，") if parts.size() else T("未有鬼駐守", "還沒有鬼駐守")), 16, INK, 700))
 	var gp = Gr.guard_pow(ci); var nd = Gr.guard_need(ci); var tr = Gr.theft_rate(ci)
 	v.add_child(_wl(T("守夜防守 %s／要 %s：每晚俾孤魂偷 %s%%", "守夜防守 %s／需要 %s：每晚被孤魂偷 %s%%") % [fmt(gp), fmt(nd), str(snappedf(tr * 100.0, 0.1))], 15, GREEN if tr <= 0 else RED))
 	_up_btn(v, "store")

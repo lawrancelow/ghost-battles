@@ -266,7 +266,7 @@ func give(r: Dictionary) -> String:
 		if k == "exp": gainExp(r.exp); parts.append("好評 +%d" % int(r.exp))
 		elif k == "chest": S.chests[r.chest] = int(S.chests[r.chest]) + 1; parts.append({"g": "綠箱", "b": "藍箱", "p": "紫箱"}[r.chest] + " ×1")
 		else: S.res[k] = float(S.res.get(k, 0)) + float(r[k]); parts.append("%s +%s" % [D("RES_NAMES")[k], fmt(r[k])])
-	return "，".join(parts)
+	return LocF.join(parts, "，")
 func gainExp(n: float, _silent := false) -> void:
 	if js_mode: jcall("gainExp", [n]); return
 	S.exp = float(S.exp) + n; var up = false
@@ -410,7 +410,7 @@ func offline_gain() -> void:
 		if d > 0: parts.append("%s +%s" % [D("RES_NAMES")[k], fmt(d)])
 	S.last = now_ms()
 	if parts.size():
-		story_req.emit({"style": "sys", "lines": [["系統", "親，你離開了 %d 小時 %d 分鐘。鬼怪們沒有偷懶哦～（最多計 8 小時）" % [int(sec / 3600), int(fmod(sec, 3600) / 60)]], ["旁白", "離線收益：" + "，".join(parts)]]}, Callable())
+		story_req.emit({"style": "sys", "lines": [["系統", "親，你離開了 %d 小時 %d 分鐘。鬼怪們沒有偷懶哦～（最多計 8 小時）" % [int(sec / 3600), int(fmod(sec, 3600) / 60)]], ["旁白", "離線收益：" + LocF.join(parts, "，")]]}, Callable())
 
 
 # ---------------- 開機麵包屑（閃退診斷） ----------------

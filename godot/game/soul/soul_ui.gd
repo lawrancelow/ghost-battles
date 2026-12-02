@@ -187,7 +187,7 @@ static func _where(k: String) -> String:
 		var e = x.e
 		o.append(L("第%d章 Lv.%d %s（%s）", "第%d章 Lv.%d %s（%s）") % [int(e.c) + 1, int(e.lv), load("res://game/zone/zone_data.gd").T(load("res://game/sortie/so_data.gd").RING_NAME[SOUL.ri(e.ring)]), L("主", "主") if x.pri else L("副", "副")])
 		if o.size() >= 3: break
-	return "、".join(o)
+	return LocF.join(o)
 static func _go_camp(k: String) -> Dictionary:
 	var ZD = load("res://game/zone/zone_data.gd")
 	if not ZD.on(): return {}
@@ -348,7 +348,7 @@ static func card_rows(vb: VBoxContainer, d) -> void:
 		if J.t(d.get("partner")): tail = L("　魂魄 → 散魂 ×%d", "　魂魄 → 散魂 ×%d") % int(SOUL.PV[str(d.pin)])
 		elif J.t(d.get("owned")): tail = L("　升職魂魄 %d/%d", "　升職魂魄 %d/%d") % [int(d.have), int(d.need)]
 		else: tail = L("　魂魄 %d/%d", "　魂魄 %d/%d") % [int(d.have), int(d.need)]
-		lab.call(L("駐守：%s（%s）", "駐守：%s（%s）") % [str(d.name), str(d.pin)] + tail, 16, Color("#f4e2ff"))
+		lab.call(L("駐守：%s（%s）", "駐守：%s（%s）") % [LocF.s(str(d.name)), LocF.pin(str(d.pin))] + tail, 16, Color("#f4e2ff"))
 	if J.t(d.get("live")) and not J.t(d.get("v2")):
 		var l2 = L("每次 %s", "每次 %s") % str(d.get("per", ""))
 		if int(d.get("first", 0)) > 0: l2 += L("　首勝 +%d", "　首勝 +%d") % int(d.first)

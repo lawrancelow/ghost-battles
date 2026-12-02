@@ -188,7 +188,9 @@ static func sweep_zones() -> Array:   # 可以清剿嘅野外區（呢張圖、�
 static func zone_name(zid: String) -> String:
 	var z = ZD.zone(zid)
 	if z.is_empty(): return zid
-	return str(DB.N(ZD.T(z.get("n", [zid, zid])))).trim_prefix("野外區").strip_edges().trim_prefix("　").strip_edges()
+	var nm = str(DB.N(ZD.T(z.get("n", [zid, zid])))).trim_prefix("野外區").strip_edges().trim_prefix("　").strip_edges()
+	if LocF.on(): nm = nm.trim_prefix(LocF.s("野外區")).strip_edges().trim_prefix(":").trim_prefix("：").trim_prefix("・").trim_prefix("　").strip_edges()   # [i18n] 外語區名前綴（Wild Zone: …）
+	return nm
 static func set_sweep(zid: String, n: int) -> int:
 	var a = st()
 	if a == null: return 0

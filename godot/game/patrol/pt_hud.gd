@@ -134,8 +134,10 @@ func _round_btn(label: String, d: float, big: bool, f: Callable) -> PtDraw:
 				else: poly.append(Vector2(p.x, y0))
 			c.draw_colored_polygon(poly, Color(0, 0, 0, 0.6))
 		c.draw_arc(cen, r - 1, 0, TAU, 48, Color("#7dd3fc") if big else Color("#c8402c"), 2, true)
-		var fnt = UIKit.font("serif", 900); var tw = fnt.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
-		c.draw_string(fnt, Vector2(r - tw / 2, r + 5), label, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color("#ffe9c0", 0.55 if st.cd > 0 else 1.0))
+		var lab = LocF.s(label); var fs = 14   # [i18n] 外語字長：縮字到放得入個圓（中文唔會觸發）
+		var fnt = UIKit.font("serif", 900); var tw = fnt.get_string_size(lab, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+		while tw > d - 6 and fs > 8: fs -= 1; tw = fnt.get_string_size(lab, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+		c.draw_string(fnt, Vector2(r - tw / 2, r + 5 - (14 - fs) * 0.35), lab, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color("#ffe9c0", 0.55 if st.cd > 0 else 1.0))
 	var hit = Control.new(); hit.size = Vector2(d, d); hit.mouse_filter = Control.MOUSE_FILTER_STOP
 	hit.gui_input.connect(func(e): if e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT: f.call(); accept_event())
 	n.add_child(hit)
@@ -187,7 +189,7 @@ func refresh_leads() -> void:
 				for f in run.foes: if f.hp > 0: fl.append(f)
 				var tg = run.nearest(uu, fl, 300)
 				if tg != null and uu.act == null: run.start_attack(uu, tg, true)
-			else: run.jm("Fx", "toast", ["%s：嚇氣未滿" % uu.name]))
+			else: run.jm("Fx", "toast", [LocF.f("%s：嚇氣未滿", [uu.name])]))
 		leads_box.add_child(b); lead_btns[uu] = [b, dr, pt]
 
 # ---------------- 每幀 ----------------
@@ -207,20 +209,20 @@ func frame() -> void:
 func update_hud() -> void:
 	var p = run.st(); var mn = J.num(p.min); var ph = run.N.PH[run.phase(mn)]
 	var z = run.MAP.zone_at(run.L.x, run.L.y)
-	ttl.text = "第%s區・%s" % [PtRun.CN[run.ci], run.CHAPTERS[run.ci].name]
-	zone_l.text = "地頭・%s%s" % [run.N.TNAME[run.ci][run.MAP.ter_of(z)], "（已拿下）" if run.king_done(run.MAP.ter_of(z)) else ""]
+	ttl.text = LocF.f("第%s區・%s", [LocF.cn_num(PtRun.CN, run.ci), run.CHAPTERS[run.ci].name])
+	zone_l.text = LocF.f("地頭・%s%s", [run.N.TNAME[run.ci][run.MAP.ter_of(z)], LocF.s("（已拿下）") if run.king_done(run.MAP.ter_of(z)) else ""])
 	clock_l.text = "%02d:%02d" % [int(mn / 60), int(fmod(mn, 60))]; ph_l.text = J.str(ph.n); ph_l.tooltip_text = J.str(ph.d)
 	var crew = 0; var crew_all = 0
 	for u in run.units:
 		if u.role == "crew":
 			crew_all += 1
 			if u.hp > 0: crew += 1
-	var s = "冥幣 %s　壽包 %s　" % [run.fmt(run.S.res.coins), run.fmt(run.S.res.buns)]
-	for f in run.FAC: s += "[color=%s]%s %s[/color]　" % [run.FAC[f].col, run.FAC[f].mat, run.fmt(p.mats[f])]
-	s += "部門 %d/%d" % [crew, crew_all]
-	if run.streak > 4: s += "　[color=#ffd84a]連巡 ×%.2f[/color]" % (1 + minf(1, run.streak * 0.01))
+	var s = LocF.f("冥幣 %s　壽包 %s　", [run.fmt(run.S.res.coins), run.fmt(run.S.res.buns)])
+	for f in run.FAC: s += "[color=%s]%s %s[/color]　" % [run.FAC[f].col, LocF.s(run.FAC[f].mat), run.fmt(p.mats[f])]
+	s += LocF.f("部門 %d/%d", [crew, crew_all])
+	if run.streak > 4: s += LocF.f("　[color=#ffd84a]連巡 ×%.2f[/color]", [1 + minf(1, run.streak * 0.01)])
 	res_l.text = s
-	auto_b.text = "技能：手動" if p.get("autoSk") == false else "技能：自動"
+	auto_b.text = LocF.s("技能：手動" if p.get("autoSk") == false else "技能：自動")
 	_layout_auto()
 
 func _layout_auto() -> void:
@@ -263,13 +265,13 @@ func down_show(v: PtU, I: Dictionary) -> void:
 		var tg = PanelContainer.new(); tg.add_theme_stylebox_override("panel", UIKit.sb(Color("#7a1a10"), 3, Color(0, 0, 0, 0), 0, Vector4(5, 1, 5, 1)))
 		tg.add_child(_lbl("釘子戶", 11, Color.WHITE)); tg.size_flags_vertical = Control.SIZE_SHRINK_CENTER; nm.add_child(tg)
 	var fc = Color(J.str(f.col)).darkened(0.35)
-	nb.add_child(_lbl("%s・靈體不穩" % f.name, 12, fc, "sans", 800))
+	nb.add_child(_lbl(LocF.f("%s・靈體不穩", [f.name]), 12, fc, "sans", 800))
 	down_bar_bg = ColorRect.new(); down_bar_bg.color = Color(0, 0, 0, 0.12); down_bar_bg.custom_minimum_size = Vector2(0, 3); vb.add_child(down_bar_bg)
 	down_bar = ColorRect.new(); down_bar.color = Color("#c8402c"); down_bar.size = Vector2(0, 3); down_bar_bg.add_child(down_bar)
 	var bb = HBoxContainer.new(); bb.add_theme_constant_override("separation", 8); vb.add_child(bb)
-	var b1 = _two_line_btn("送去投胎", "冥幣＋%s" % f.mat, ""); b1.pressed.connect(func(): run.resolve_down(v, "soul")); bb.add_child(b1)
-	var sub = ("壽包 %d%s" % [I.cost, "・對症" if I.fear else ""]) if I.ok else I.why
-	var b2 = _two_line_btn("遞合約 %s" % (("%d%%" % I.ch) if I.has("ch") else ""), sub, "gold"); b2.disabled = not I.ok; b2.pressed.connect(func(): run.resolve_down(v, "sign")); bb.add_child(b2)
+	var b1 = _two_line_btn("送去投胎", LocF.f("冥幣＋%s", [f.mat]), ""); b1.pressed.connect(func(): run.resolve_down(v, "soul")); bb.add_child(b1)
+	var sub = LocF.f("壽包 %d%s", [I.cost, LocF.s("・對症") if I.fear else ""]) if I.ok else I.why
+	var b2 = _two_line_btn(LocF.f("遞合約 %s", [("%d%%" % I.ch) if I.has("ch") else ""]), sub, "gold"); b2.disabled = not I.ok; b2.pressed.connect(func(): run.resolve_down(v, "sign")); bb.add_child(b2)
 	down_p.visible = true; act_p.visible = false
 	_place_bottom.call_deferred()
 
@@ -294,13 +296,13 @@ func end_show(died: bool, quip: String, l: Dictionary) -> void:
 	if died:
 		var qp = PanelContainer.new(); qp.add_theme_stylebox_override("panel", UIKit.sb(Color(0, 0, 0, 0.05), 4, Color(0, 0, 0, 0), 0, Vector4(7, 7, 7, 7)))
 		var ql = _lbl(quip, 13.5, Color("#5a3a2a")); ql.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; qp.add_child(ql); vb.add_child(qp)
-	var lines = ["擊倒 %d　收編 %d" % [l.kills, l.rec], "冥幣 +%s　好評 +%s" % [run.fmt(l.coins), run.fmt(l.exp)]]
+	var lines = [LocF.f("擊倒 %d　收編 %d", [l.kills, l.rec]), LocF.f("冥幣 +%s　好評 +%s", [run.fmt(l.coins), run.fmt(l.exp)])]
 	for s in lines: var lb = _lbl(s, 14, UIKit.INKTXT); lb.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; vb.add_child(lb)
 	var mats = ""
-	for f in run.FAC: mats += "[color=%s]%s +%d[/color]　" % [Color(J.str(run.FAC[f].col)).darkened(0.35).to_html(false), run.FAC[f].mat, l[f]]
+	for f in run.FAC: mats += "[color=%s]%s +%d[/color]　" % [Color(J.str(run.FAC[f].col)).darkened(0.35).to_html(false), LocF.s(run.FAC[f].mat), l[f]]
 	var ml = UIKit.rich("[center]" + mats.strip_edges() + "[/center]", 14, UIKit.INKTXT); vb.add_child(ml)
-	if l.buns: var bl = _lbl("合約工資：壽包 -%d" % l.buns, 14, UIKit.INKTXT); bl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; vb.add_child(bl)
-	var dl = _lbl(("材料和冥幣全部保留。" if died else "") + "部門回村休息，過勞會慢慢恢復。", 12.5, UIKit.INKDIM); dl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; dl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; vb.add_child(dl)
+	if l.buns: var bl = _lbl(LocF.f("合約工資：壽包 -%d", [l.buns]), 14, UIKit.INKTXT); bl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; vb.add_child(bl)
+	var dl = _lbl((LocF.s("材料和冥幣全部保留。") if died else "") + LocF.s("部門回村休息，過勞會慢慢恢復。"), 12.5, UIKit.INKDIM); dl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; dl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; vb.add_child(dl)
 	var ok = UIKit.btn("返村", "gold"); ok.pressed.connect(func(): run.close_run()); vb.add_child(ok)
 
 # ---------------- 搖桿 ----------------
@@ -414,14 +416,14 @@ func open_map() -> void:
 	var vb = VBoxContainer.new(); vb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); vb.offset_left = 8; vb.offset_right = -8; vb.offset_top = 8; vb.offset_bottom = -8; map_p.add_child(vb)
 	var hd = HBoxContainer.new(); hd.add_theme_constant_override("separation", 8); vb.add_child(hd)
 	var tv = VBoxContainer.new(); tv.size_flags_horizontal = Control.SIZE_EXPAND_FILL; tv.add_theme_constant_override("separation", 0); hd.add_child(tv)
-	tv.add_child(_lbl("第%s區・%s" % [PtRun.CN[run.ci], run.CHAPTERS[run.ci].name], 16, Color("#f0e4c8"), "sans", 900))
+	tv.add_child(_lbl(LocF.f("第%s區・%s", [LocF.cn_num(PtRun.CN, run.ci), run.CHAPTERS[run.ci].name]), 16, Color("#f0e4c8"), "sans", 900))
 	var rs = run.reg_st(); var kn = 0
 	for tt in 9: if run.king_done(tt): kn += 1
-	var st = _lbl("地頭 %d/9　地標 %d/%d　殘頁 %d/%d　寶藏 %d/16　暗路 %d/5" % [kn, rs.lm.size(), run.N.LMNAME[run.ci].size(), rs.pg.size(), run.page_ghosts().size(), rs.ca.size(), rs.sg.size()], 12, Color("#ccbbbb"))
+	var st = _lbl(LocF.f("地頭 %d/9　地標 %d/%d　殘頁 %d/%d　寶藏 %d/16　暗路 %d/5", [kn, rs.lm.size(), run.N.LMNAME[run.ci].size(), rs.pg.size(), run.page_ghosts().size(), rs.ca.size(), rs.sg.size()]), 12, Color("#ccbbbb"))
 	st.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; tv.add_child(st)
 	var bk = UIKit.btn("返回", "", true); bk.size_flags_vertical = Control.SIZE_SHRINK_CENTER; bk.pressed.connect(close_map); hd.add_child(bk)
 	var sc = ScrollContainer.new(); sc.size_flags_vertical = Control.SIZE_EXPAND_FILL; vb.add_child(sc)
-	var key = UIKit.rich("[color=#ff4a6a]■[/color]主線　[color=#c77dff]■[/color]地頭王　[color=#7dffc0]■[/color]秘境／暗路　[color=#e8d29a]■[/color]地標　[color=#3fa36a]■[/color]地鐵站　[color=#ffd69a]■[/color]茶水間", 12, Color("#ccbbbb")); vb.add_child(key)
+	var key = UIKit.rich(LocF.s("[color=#ff4a6a]■[/color]主線　[color=#c77dff]■[/color]地頭王　[color=#7dffc0]■[/color]秘境／暗路　[color=#e8d29a]■[/color]地標　[color=#3fa36a]■[/color]地鐵站　[color=#ffd69a]■[/color]茶水間"), 12, Color("#ccbbbb")); vb.add_child(key)
 	await get_tree().process_frame
 	if map_p == null: return
 	var box = sc.size; var k0 = maxf(box.y / run.MAP.WH, box.x / run.MAP.WW)

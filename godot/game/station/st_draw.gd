@@ -139,7 +139,7 @@ static func draw(c: Ctx, Tf: Dictionary) -> void:
 			var L0 = DEV.puzzle[str(sz)].lv[lv - 1]; smul = J.mc(Tf, "staffMul", [p]); var mx = n(L0[1]) * n(smul.hp)
 			var solved = n(p.get("solved", 0)); var kk = 1 - solved / n(L0[4]) if solved > 0 else maxf(0, n(p.ph)) / mx
 			c.fillStyle = rgba(0, 0, 0, 0.7); c.fillRect(x0, y0 + ch - 9 * U, cw, 7 * U); c.fillStyle = Color("#6a6a7a") if solved > 0 else Color("#c084ff"); c.fillRect(x0, y0 + ch - 9 * U, cw * kk, 7 * U)
-			var tx2 = T("重置 %d秒" % ceili(solved), "重置 %d秒" % ceili(solved)) if solved > 0 else "%d/%d" % [maxi(0, roundi(n(p.ph))), roundi(mx)]
+			var tx2 = LocF.t("重置 %d秒", "重置 %d秒", [ceili(solved)]) if solved > 0 else "%d/%d" % [maxi(0, roundi(n(p.ph))), roundi(mx)]
 			txt(c, tx2, x, y0 + ch - 12 * U, "bold %spx sans-serif" % (10 * U), Color("#bbbbbb") if solved > 0 else Color("#f0dcff"), Color.BLACK, 3)
 		elif role != "aura" and role != "slow" and not J.t(p.get("win")) and p.get("anim") == null:
 			var L0 = DEV[role][str(sz)].lv[lv - 1]; smul = J.mc(Tf, "staffMul", [p])

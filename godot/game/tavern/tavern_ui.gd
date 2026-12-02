@@ -50,8 +50,8 @@ static func panel(body: Control, refresh: Callable) -> void:
 			1: hungry.append(str(g.name))
 			2: strike.append(str(g.name))
 	var tx = T("[b]夜宵[/b]　開工嘅酒館鬼 %d 隻，每更食普通包子 %d 個（每小時約 %d 個）　存貨 %d", "[b]宵夜[/b]　開工的酒館鬼 %d 隻，每更吃普通包子 %d 個（每小時約 %d 個）　存貨 %d") % [eat.size(), int(TV.meal_cost()), int(TV.per_hour_bao()), int(M.amt("m_bao"))]
-	if strike.size(): tx += "\n[color=#c2362b]" + T("罷工：", "罷工：") + "、".join(strike) + "[/color]"
-	if hungry.size(): tx += "\n[color=#b5651d]" + T("肚餓（產量減半）：", "肚子餓（產量減半）：") + "、".join(hungry) + "[/color]"
+	if strike.size(): tx += "\n[color=#c2362b]" + T("罷工：", "罷工：") + LocF.join(strike) + "[/color]"
+	if hungry.size(): tx += "\n[color=#b5651d]" + T("肚餓（產量減半）：", "肚子餓（產量減半）：") + LocF.join(hungry) + "[/color]"
 	if strike.is_empty() and hungry.is_empty() and eat.size(): tx += "\n[color=#4a6a3a]" + T("全部食飽，安心開工。", "全部吃飽，安心開工。") + "[/color]"
 	var row = HBoxContainer.new(); row.add_theme_constant_override("separation", 8); body.add_child(row)
 	var rl = _rich(tx, 13); rl.size_flags_horizontal = Control.SIZE_EXPAND_FILL; row.add_child(rl)

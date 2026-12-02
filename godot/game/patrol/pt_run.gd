@@ -434,17 +434,17 @@ func king_win(tt: int) -> void:
 			for f in FAC: var n = 6 + ci * 3; loot[f] += n; st().mats[f] = J.num(st().mats[f]) + n
 	snd("win"); spr("fx_scream", L.x, L.y - 40, {"s0": 0.4, "s1": 2.2, "life": 0.8}); spr("fx_gold", L.x, L.y - 60, {"s0": 0.4, "s1": 0.9, "life": 1.0}); flash_a = 0.4
 	var tn = J.str(N.TNAME[ci][tt])
-	jm("Fx", "banner", ["秘境寶物到手：%s！" % tn if d.get("guard") else "拿下地頭：%s！" % tn])
+	jm("Fx", "banner", [LocF.f("秘境寶物到手：%s！", [tn]) if d.get("guard") else LocF.f("拿下地頭：%s！", [tn])])
 	J.cl(N.emit, null, ["king", {"ci": float(ci), "t": float(tt)}])
-	jm("Fx", "toast", ["地頭王擊破：冥幣 +%d，好評 +%d%s。相連的閘口開了。" % [rew.coins, rew.exp, ("，%s箱 ×1" % ("紫" if d.get("big") else "藍")) if first else ""]])
+	jm("Fx", "toast", [LocF.f("地頭王擊破：冥幣 +%d，好評 +%d%s。相連的閘口開了。", [rew.coins, rew.exp, LocF.box_n("紫" if d.get("big") else "藍", 1, "，%s箱 ×1") if first else ""])])
 	for k in [d.get("big"), d.get("small")]:
 		if k == null or not GHOSTS.has(k) or GHOSTS[k].get("q") != "名": continue
 		var owned = false
 		for g in S.ghosts: if g.k == k: owned = true
 		if owned: continue
 		var G = GHOSTS[k]; var kk = k
-		var sc = QX.recruit_scene(k, [["旁白", [ "%s輸咗地頭，決定跟你返落魄村。" % G.name, "%s輸了地頭，決定跟你回落魄村。" % G.name]]])
-		if sc == null: sc = {"style": "narr", "lines": [["旁白", "%s：「%s」" % [G.name, J.str(jc("L", [G.get("say", "")]))]], ["旁白", T("%s輸咗地頭，決定跟你返落魄村。" % G.name, "%s輸了地頭，決定跟你回落魄村。" % G.name)]]}
+		var sc = QX.recruit_scene(k, [["旁白", LocF.pair("%s輸咗地頭，決定跟你返落魄村。", "%s輸了地頭，決定跟你回落魄村。", [G.name])]])
+		if sc == null: sc = {"style": "narr", "lines": [["旁白", "%s：「%s」" % [G.name, J.str(jc("L", [G.get("say", "")]))]], ["旁白", LocF.t("%s輸咗地頭，決定跟你返落魄村。", "%s輸了地頭，決定跟你回落魄村。", [G.name])]]}
 		jm("Story", "queue", [sc, func(_t, _a): jc("joinGhost", [kk]); save()])
 	persist(); save(); jm("UI", "refresh")
 
@@ -455,7 +455,7 @@ func spawn_bryan(z: int) -> void:
 	var p = zone_p(z) + 0.6; var pool = fod_of(); var arr = []
 	var b = foe("npc_rival", p, {"hp": 2.6, "atk": 1.2}, {"bryan": true}); b.name = "Bryan"; b.fac = "yuan"; b.rng = 44; b.s = 0.62; b.x = x; b.y = y; b.hx = x; b.hy = y; arr.append(b)
 	for i in 4:
-		var k = pool[int(floor(randf() * pool.size()))]; var e = foe(k, p, {"hp": 1.3, "atk": 1.1}, {"bryan": true}); e.name = "夜冷村" + e.name
+		var k = pool[int(floor(randf() * pool.size()))]; var e = foe(k, p, {"hp": 1.3, "atk": 1.1}, {"bryan": true}); e.name = LocF.s("夜冷村") + LocF.s(e.name)
 		e.x = x + cos(i * 1.6) * 60; e.y = y + sin(i * 1.6) * 40; e.hx = e.x; e.hy = e.y; arr.append(e)
 	for e in arr: _add_foe(e)
 	bryan = arr
@@ -572,19 +572,19 @@ func update(dt: float) -> void:
 	if last_ter != t_now:
 		last_ter = t_now
 		var d = king_def(t_now); var kn = ""
-		if MAP.TMAIN.has(t_now): kn = "主線・%s" % CHAPTERS[ci].stages[MAP.TMAIN[t_now]].name
+		if MAP.TMAIN.has(t_now): kn = LocF.f("主線・%s", [CHAPTERS[ci].stages[MAP.TMAIN[t_now]].name])
 		elif d != null:
 			var nm = []
 			for k in [d.get("big"), d.get("small")]: if k != null: nm.append(J.str(GHOSTS[k].name) if GHOSTS.has(k) else J.str(k))
-			kn = "、".join(nm)
-		var s = "<b>%s：%s</b>" % ["秘境" if MAP.TSECRET.has(t_now) else "地頭", N.TNAME[ci][t_now]]
-		if king_done(t_now): s += "　（已拿下）"
-		elif kn != "": s += "　" + ("" if MAP.TMAIN.has(t_now) else ("守寶鬼：" if d and d.get("guard") else "地頭王：")) + kn
+			kn = LocF.join(nm) if not LocF.on() else LocF.join(nm.map(func(x): return LocF.s(x)))
+		var s = "<b>%s%s%s</b>" % [LocF.s("秘境" if MAP.TSECRET.has(t_now) else "地頭"), LocF.p("："), LocF.s(N.TNAME[ci][t_now])]
+		if king_done(t_now): s += LocF.s("　（已拿下）")
+		elif kn != "": s += "　" + ("" if MAP.TMAIN.has(t_now) else LocF.s("守寶鬼：" if d and d.get("guard") else "地頭王：")) + kn
 		msg(s, 3)
 	if not zone_seen.has(z):
 		zone_seen[z] = 1; var ek = elite_of_zone(z)
 		if ek != null and not J.t(jm("N30W", "owned", [ek])):
-			later(2.5, func(): msg("新面孔出沒：<b>%s</b>（%s）" % [GHOSTS[ek].name, GHOSTS[ek].get("title", "")], 3))
+			later(2.5, func(): msg(LocF.f("新面孔出沒：<b>%s</b>（%s）", [GHOSTS[ek].name, GHOSTS[ek].get("title", "")]), 3))
 	for zz in near: spawn_zone(zz)
 	if t > near_t:
 		near_t = t + 0.5; near = []
@@ -616,13 +616,13 @@ func update(dt: float) -> void:
 		var sid = sid_of(ci, si); var stg = CHAPTERS[ci].stages[si]; var gp = MAP.guard_pos(si); var d = Vector2(gp.x - L.x, gp.y - L.y).length()
 		if J.t(S.cleared.get(sid)) or d > 300: continue
 		if J.num(S.lv) < J.num(stg.req):
-			if t - req_msg > 6: req_msg = t; msg("<b>%s</b>：需村長 Lv%d（建議鬼力 %s）。先回村升級再來。" % [stg.name, int(J.num(stg.req)), J.str(jm("GP", "stageNeed", [stg, sid]))], 4)
+			if t - req_msg > 6: req_msg = t; msg(LocF.f("<b>%s</b>：需村長 Lv%d（建議鬼力 %s）。先回村升級再來。", [stg.name, int(J.num(stg.req)), J.str(jm("GP", "stageNeed", [stg, sid]))]), 4)
 			continue
 		if stg.get("before") != null and not J.t(S.seen.get(stg.before)) and not before_q:
 			before_q = true; jm("Story", "queue", [stg.before, func(_t, _a): before_q = false]); return
 		if guards.get(si) != null and not guards[si].is_empty() and not guards[si][0].awake:
 			for e in guards[si]: e.awake = true
-			msg("<b>%s</b>：「%s」" % [stg.name, "總監親自當值。" if si == 2 else "主管當值，閒人勿進。"], 2.5); shake = 6
+			msg(LocF.f("<b>%s</b>：「%s」", [stg.name, "總監親自當值。" if si == 2 else "主管當值，閒人勿進。"]), 2.5); shake = 6
 	var party = []
 	for u in units: if u.hp > 0 and not u.gone: party.append(u)
 	var foes_a = []
@@ -640,7 +640,7 @@ func update(dt: float) -> void:
 			u.dead_t += dt
 			if u.role == "lead" and u.dead_t > 25:
 				u.hp = u.maxhp * 0.6; u.dead_t = 0; u.x = L.x; u.y = L.y; u.vx = 0; u.vy = 0
-				fx_text(u.x, u.y - 50, "歸隊！", Color("#9ff")); spr("fx_beam", u.x, u.y + 6, {"s0": 0.3, "s1": 0.4, "sx": 0.7, "life": 0.8, "anchor": 0.95})
+				fx_text(u.x, u.y - 50, LocF.s("歸隊！"), Color("#9ff")); spr("fx_beam", u.x, u.y + 6, {"s0": 0.3, "s1": 0.4, "sx": 0.7, "life": 0.8, "anchor": 0.95})
 				fx.append({"kind": "ring", "x": u.x, "y": u.y, "t": 0.0, "life": 0.5, "col": Color("#9ff"), "r": 60.0})
 			continue
 		if u.leader:
@@ -654,7 +654,7 @@ func update(dt: float) -> void:
 		if u.role == "crew" and u.in_fight:
 			u.g.fat = minf(100, J.num(u.g.get("fat", 0)) + dt * 0.5)
 			if J.num(u.g.fat) >= 100 and not u.sick:
-				u.sick = true; u.hp = 0; u.dead_t = 0; fx_text(u.x, u.y - 40, "請病假", Color("#fca")); msg("%s 過勞，請病假回村。" % u.name, 2.5); continue
+				u.sick = true; u.hp = 0; u.dead_t = 0; fx_text(u.x, u.y - 40, LocF.s("請病假"), Color("#fca")); msg(LocF.f("%s 過勞，請病假回村。", [u.name]), 2.5); continue
 			if J.num(u.g.fat) >= 70 and not u.tired: u.tired = true; u.atk *= 0.7
 		if u.act != null: tick_act(u, dt); approach_v(u, 0, 0, dt); integrate(u, dt); continue
 		var tg2 = nearest(u, foes_a, 240)
@@ -767,8 +767,8 @@ func update(dt: float) -> void:
 		if b.hp > 0:
 			for u in units:
 				if u.role == "crew" and u.hp > 0 and J.num(u.g.get("fat", 0)) >= 75 and Vector2(u.x - b.x, u.y - b.y).length() < 220:
-					u.g.poached = 1.0; u.hp = 0; u.dead_t = 9; u.gone = true; fx_text(u.x, u.y - 40, "跳槽！", Color("#f88"))
-					msg(T("Bryan：「%s，嚟我度，我哋冇 KPI 㗎。」%s跟咗 Bryan 走。" % [u.name, u.name], "Bryan：「%s，來我這邊，我們沒有 KPI 的。」%s跟 Bryan 走了。" % [u.name, u.name]), 4)
+					u.g.poached = 1.0; u.hp = 0; u.dead_t = 9; u.gone = true; fx_text(u.x, u.y - 40, LocF.s("跳槽！"), Color("#f88"))
+					msg(LocF.t("Bryan：「%s，嚟我度，我哋冇 KPI 㗎。」%s跟咗 Bryan 走。", "Bryan：「%s，來我這邊，我們沒有 KPI 的。」%s跟 Bryan 走了。", [u.name, u.name]), 4)
 		var all_down = true
 		for e in bryan: if e.hp > 0 or e.down > 0: all_down = false
 		if all_down:
@@ -777,7 +777,7 @@ func update(dt: float) -> void:
 			for g in S.ghosts: if J.t(g.get("poached")): back.append(g)
 			var names = []
 			for g in back: g.erase("poached"); names.append(J.str(g.name))
-			if back.size(): msg(T("打贏 Bryan 部門！%s 返嚟咗：「其實佢嗰邊都有 KPI……」" % "、".join(names), "打贏 Bryan 部門！%s 回來了：「其實他那邊也有 KPI……」" % "、".join(names)), 5)
+			if back.size(): msg(LocF.t("打贏 Bryan 部門！%s 返嚟咗：「其實佢嗰邊都有 KPI……」", "打贏 Bryan 部門！%s 回來了：「其實他那邊也有 KPI……」", [LocF.join(names) if not LocF.on() else LocF.join(names.map(func(x): return LocF.s(x)))]), 5)
 			else: msg(T("打贏 Bryan 部門！Bryan：「今次唔計，我啱啱熱緊身。」", "打贏 Bryan 部門！Bryan：「這次不算，我剛在熱身。」"), 5)
 			gain({"coins": round(40 + 30 * zone_p(z)), "exp": 20})
 	var keep2 = []
@@ -790,7 +790,7 @@ func update(dt: float) -> void:
 		for e in ot: if not ((e.hp <= 0 or e.fled) and not e.down > 0): all_ot = false
 		if all_ot:
 			ot = null; S.chests.p = J.num(S.chests.p) + 1; gain({"coins": round(80 + 60 * zone_p(9)), "exp": 30})
-			jm("Fx", "toast", ["通宵加班房搞定！紫箱 ×1"]); msg(T("加班鬼：「多謝你哋……我終於可以收工。」佢瞓咗。", "加班鬼：「謝謝你們……我終於可以下班了。」他睡著了。"), 3)
+			jm("Fx", "toast", [LocF.s("通宵加班房搞定！紫箱 ×1")]); msg(T("加班鬼：「多謝你哋……我終於可以收工。」佢瞓咗。", "加班鬼：「謝謝你們……我終於可以下班了。」他睡著了。"), 3)
 	for tt in kings.keys():
 		var g = kings[tt]
 		if g == null: continue
@@ -800,7 +800,7 @@ func update(dt: float) -> void:
 				kings_woke[tt] = 1
 				for e in g: e.provoked = true
 				var d = king_def(tt)
-				msg(T("<b>%s</b>係我哋嘅地頭！" % N.TNAME[ci][tt], "<b>%s</b>是我們的地頭！" % N.TNAME[ci][tt]) + (("（大王：%s）" % (GHOSTS[d.big].name if GHOSTS.has(d.big) else "")) if d != null and d.get("big") else ""), 2.5); shake = 6
+				msg(LocF.t("<b>%s</b>係我哋嘅地頭！", "<b>%s</b>是我們的地頭！", [N.TNAME[ci][tt]]) + (LocF.f("（大王：%s）", [(GHOSTS[d.big].name if GHOSTS.has(d.big) else "")]) if d != null and d.get("big") else ""), 2.5); shake = 6
 		var all_k = true
 		for e in g: if e.hp > 0 or e.down > 0: all_k = false
 		if all_k: kings[tt] = null; king_win(tt)
@@ -941,7 +941,7 @@ func wfire(u: PtU, v: PtU) -> void:
 			spr("fx_smoke", u.x + dir * 20, u.y - 50, {"s0": 0.1, "s1": 0.2, "life": 0.3, "vx": tx - u.x, "vy": -(ty - u.y), "hue": hue})
 			later(0.3, func():
 				for e in foes_near(tx, ty, 95): hit(u, e, 0.85 * m, {"kb": 90.0, "from": Vector2(tx, ty)}); e.cd += 0.5; e.slow = 1.5
-				spr("fx_smoke", tx, ty, {"ground": true, "s0": 0.3, "s1": 0.75, "life": 0.7, "hue": hue}); fx_text(tx, ty - 60, "燙！", Color("#ffc27a")))
+				spr("fx_smoke", tx, ty, {"ground": true, "s0": 0.3, "s1": 0.75, "life": 0.7, "hue": hue}); fx_text(tx, ty - 60, LocF.s("燙！"), Color("#ffc27a")))
 		"pull":
 			var d = Vector2(v.x - u.x, v.y - u.y).length(); if d == 0: d = 1
 			if not v.boss: v.kb = Vector2(-(v.x - u.x) / d * 520, -(v.y - u.y) / d * 300); v.has_kb = true
@@ -962,7 +962,7 @@ func wfire(u: PtU, v: PtU) -> void:
 			later(0.12, func():
 				for e in foes_near(v.x, v.y, 150):
 					hit(u, e, 1.35 * m, {"kb": 120.0, "from": Vector2(v.x, v.y)})
-					if not e.boss and e.hp > 0: e.cd += 1.0; fx_text(e.x, e.y - 70 * e.s, "壓扁", Color("#ffd0a0"))
+					if not e.boss and e.hp > 0: e.cd += 1.0; fx_text(e.x, e.y - 70 * e.s, LocF.s("壓扁"), Color("#ffd0a0"))
 				spr("fx_shock", v.x, v.y, {"ground": true, "s0": 0.3, "s1": 0.9, "life": 0.45, "hue": hue}); dust(v.x - 30, v.y, 1.6); dust(v.x + 30, v.y, 1.6); shake = maxf(shake, 9); stop = maxf(stop, 0.07); snd("skill"))
 
 func hit(u: PtU, v: PtU, mult: float, o := {}) -> void:
@@ -979,7 +979,7 @@ func hit(u: PtU, v: PtU, mult: float, o := {}) -> void:
 	if v.sk != null and v.side == 1: v.energy = minf(100, v.energy + 6)
 	if u.sk != null and u.sk.get("drain") and mult > 1: u.hp = minf(u.maxhp, u.hp + dmg * J.num(u.sk.drain))
 	if u.fac == "chan" and u.side == 0 and u.role == "crew": u.hp = minf(u.maxhp, u.hp + dmg * 0.08)
-	if u.fac == "lan" and u.side == 0 and randf() < 0.12: v.cd += 0.6; fx_text(v.x, v.y - 70 * v.s, "卡到陰", Color("#9fdcff"))
+	if u.fac == "lan" and u.side == 0 and randf() < 0.12: v.cd += 0.6; fx_text(v.x, v.y - 70 * v.s, LocF.s("卡到陰"), Color("#9fdcff"))
 	var hy = v.y - 34 * v.s * 1.65
 	spark(v.x - dx / dl * 6, hy, 1.3 if crit or mult > 1 else (0.7 if v.side == 0 else 0.9), v.side == 0)
 	if crit or mult > 1 or v.side == 0 or u.leader or u.role == "lead" or v.boss or v.elite:
@@ -1042,7 +1042,7 @@ func pie() -> void:
 			spr("fx_aura", u.x, u.y + 4, {"s0": 0.15, "s1": 0.3, "life": 0.8, "anchor": 0.95})
 			if u.g != null and u.role == "crew": u.g.fat = minf(100, J.num(u.g.get("fat", 0)) + 4)
 	var lines = [["阿福", T("各位！做完今晚，年尾分紅一定有！（應該）", "各位！做完今晚，年底分紅一定有！（應該）")], ["阿福", T("公司好睇好你哋㗎！（我估）", "公司很看好你們的！（我猜）")], ["阿福", T("呢個 project 做完，大家升職！（未批）", "這個 project 做完，大家升職！（還沒批）")]]
-	var l = lines[randi() % lines.size()]; msg("<b>%s</b>：%s　全隊攻擊 +30%%" % [l[0], l[1]], 2.5); snd("gong")
+	var l = lines[randi() % lines.size()]; msg(LocF.f("<b>%s</b>：%s　全隊攻擊 +30%%", [l[0], l[1]]), 2.5); snd("gong")
 
 func spark(x: float, y: float, k: float, red: bool) -> void: FXK.spark(spr, x, y, k, red)   # 配方共用（game/fxkit）
 
@@ -1078,7 +1078,7 @@ func msg(h: String, sec := 3.0) -> void:
 func on_down(v: PtU, _by: PtU) -> void:
 	if v.side == 0:
 		v.dead_t = 0
-		if v.role == "crew": v.g.fat = 100.0; fx_text(v.x, v.y - 40, "倒下", Color("#fca"))
+		if v.role == "crew": v.g.fat = 100.0; fx_text(v.x, v.y - 40, LocF.s("倒下"), Color("#fca"))
 		if v.role == "troop": S.res.troops = maxf(0, J.num(S.res.troops) - 25)
 		return
 	streak += 1; loot.kills += 1; st().kills = J.num(st().get("kills", 0)) + 1
@@ -1093,12 +1093,12 @@ func on_down(v: PtU, _by: PtU) -> void:
 
 func sign_info(v: PtU) -> Dictionary:
 	var p = st(); var ph = phase(J.num(p.min)); var isN = N30_G.has(v.k); var F = js("F")
-	if isN and J.t(jm("N30W", "owned", [v.k])): return {"ok": false, "why": "已經收服了"}
+	if isN and J.t(jm("N30W", "owned", [v.k])): return {"ok": false, "why": LocF.s("已經收服了")}
 	if isN:
 		var tier = N30_TIER.get(J.str(N30_G[v.k].t), {})
-		if J.num(S.lv) < J.num(tier.get("req", 0)): return {"ok": false, "why": "需村長 Lv%d" % int(J.num(tier.req))}
-	if not isN and not FODDER.has(v.k): return {"ok": false, "why": "不肯簽"}
-	if not isN and J.num(jc("fodderCount")) >= J.num(J.mc(F, "rosterCap", [])): return {"ok": false, "why": "編制滿了（升級民宅）"}
+		if J.num(S.lv) < J.num(tier.get("req", 0)): return {"ok": false, "why": LocF.f("需村長 Lv%d", [int(J.num(tier.req))])}
+	if not isN and not FODDER.has(v.k): return {"ok": false, "why": LocF.s("不肯簽")}
+	if not isN and J.num(jc("fodderCount")) >= J.num(J.mc(F, "rosterCap", [])): return {"ok": false, "why": LocF.s("編制滿了（升級民宅）")}
 	var ch = 30.0 if isN else 60.0
 	var clr = 0
 	for si in 3: if J.t(S.cleared.get(sid_of(ci, si))): clr += 1
@@ -1115,14 +1115,14 @@ func sign_info(v: PtU) -> Dictionary:
 	ch = clampf(round(ch), 5, 95)
 	var cost = round(30 + 8 * v.p if isN else 8 + 3 * v.p)
 	var ok = J.num(S.res.buns) >= cost
-	return {"ok": ok, "why": "" if ok else "壽包不夠", "ch": ch, "cost": cost, "fear": fear, "isN": isN}
+	return {"ok": ok, "why": "" if ok else LocF.s("壽包不夠"), "ch": ch, "cost": cost, "fear": fear, "isN": isN}
 
 func soul_drop(v: PtU, mul := 1.0) -> void:
 	var ph = phase(J.num(st().min)); var m = mul * (2.0 if ph == "zi" else 1.0) * (1 + minf(1, streak * 0.01)) * (5.0 if v.elite else 1.0)
 	var coins = maxf(1, round((3 + 2.2 * v.p) * m)); var mat = maxf(1, round((1 + v.p / 5) * m * (0.7 + randf() * 0.6))); var exp = maxf(1, round((1 + v.p * 0.8) * (4.0 if v.elite else 1.0)))
 	var f = v.fac if FAC.has(v.fac) else "lan"; var g = {"coins": coins, "exp": exp}; g[f] = mat; gain(g)
-	if v.elite and randf() < 0.5: S.chests.g = J.num(S.chests.g) + 1; fx_text(v.x, v.y - 90, "綠箱 ×1", Color("#9f9"), true)
-	fx_text(v.x, v.y - 70, "+%d 冥幣　+%d %s" % [coins, mat, FAC[f].mat], Color("#ffe08a"))
+	if v.elite and randf() < 0.5: S.chests.g = J.num(S.chests.g) + 1; fx_text(v.x, v.y - 90, LocF.box_n("綠", 1, "綠箱 ×1"), Color("#9f9"), true)
+	fx_text(v.x, v.y - 70, LocF.f("+%d 冥幣　+%d %s", [coins, mat, FAC[f].mat]), Color("#ffe08a"))
 	spr("fx_beam", v.x, v.y + 6, {"s0": 0.35, "s1": 0.5, "sx": 0.7, "life": 1.1, "anchor": 0.95, "fadeIn": true}); spr("fx_gold", v.x, v.y - 40, {"s0": 0.15, "s1": 0.35, "life": 0.7, "vy": 40.0})
 
 func gain(g: Dictionary) -> void:
@@ -1147,17 +1147,17 @@ func resolve_down(v: PtU, how: String, _timeout := false) -> void:
 			st().pity[v.k] = 0.0; loot.rec += 1; st().rec = J.num(st().get("rec", 0)) + 1; v.signed = true
 			if I.isN:
 				var k = v.k; var G = GHOSTS[k]
-				var sc = QX.recruit_scene(k, [["旁白", ["%s簽咗合約，跟你返落魄村。" % G.name, "%s簽了合約，跟你回落魄村。" % G.name]]])
-				if sc == null: sc = {"style": "narr", "lines": [[G.name, G.get("say", "")], ["旁白", T("%s簽咗合約，跟你返落魄村。" % G.name, "%s簽了合約，跟你回落魄村。" % G.name)]]}
+				var sc = QX.recruit_scene(k, [["旁白", LocF.pair("%s簽咗合約，跟你返落魄村。", "%s簽了合約，跟你回落魄村。", [G.name])]])
+				if sc == null: sc = {"style": "narr", "lines": [[G.name, G.get("say", "")], ["旁白", LocF.t("%s簽咗合約，跟你返落魄村。", "%s簽了合約，跟你回落魄村。", [G.name])]]}
 				jm("Story", "queue", [sc, func(_t, _a): jc("joinGhost", [k]); persist()])
 			else:
 				var g = add_crew(v.k, v.p, v.elite, v.x, v.y)
-				msg("<b>收編成功！</b>%s（%s・Lv%d）加入部門。%s" % [g.name, g.q, int(J.num(g.lv)), "（對症收編 +20%）" if I.fear else ""], 3)
-			fx_text(v.x, v.y - 80, "簽約！", Color("#9fffb0"), true); spr("fx_ring", v.x, v.y, {"ground": true, "s0": 0.2, "s1": 0.55, "life": 0.8}); spr("fx_gold", v.x, v.y - 50, {"s0": 0.2, "s1": 0.5, "life": 0.8, "vy": 30.0}); snd("gong")
+				msg(LocF.f("<b>收編成功！</b>%s（%s・Lv%d）加入部門。%s", [g.name, LocF.qual(g.q), int(J.num(g.lv)), LocF.s("（對症收編 +20%）") if I.fear else ""]), 3)
+			fx_text(v.x, v.y - 80, LocF.s("簽約！"), Color("#9fffb0"), true); spr("fx_ring", v.x, v.y, {"ground": true, "s0": 0.2, "s1": 0.55, "life": 0.8}); spr("fx_gold", v.x, v.y - 50, {"s0": 0.2, "s1": 0.5, "life": 0.8, "vy": 30.0}); snd("gong")
 			contract_fx(v.x, v.y)
 		else:
 			st().pity[v.k] = J.num(st().pity.get(v.k, 0)) + 15; v.fled = true; spr("fx_smoke", v.x, v.y - 30, {"s0": 0.2, "s1": 0.5, "life": 0.7, "add": false, "alpha": 0.9})
-			fx_text(v.x, v.y - 80, "跑掉了！", Color("#fca"), true); msg(T("%s睇完合約，走咗。（下次收同種 +15%%）" % v.name, "%s看完合約，跑了。（下次收同種 +15%%）" % v.name), 2.5)
+			fx_text(v.x, v.y - 80, LocF.s("跑掉了！"), Color("#fca"), true); msg(LocF.t("%s睇完合約，走咗。（下次收同種 +15%%）", "%s看完合約，跑了。（下次收同種 +15%%）", [v.name]), 2.5)
 	down_ui(); save()
 
 func add_crew(k: String, p: float, rare: bool, x: float, y: float) -> Dictionary:
@@ -1196,19 +1196,19 @@ func spot_tick(dt: float) -> void:
 		if g.sec and not J.t(rs.sg.get(str(g.i))) and Vector2(g.x - L.x, g.y - L.y).length() < 300:
 			rs.sg[str(g.i)] = 1.0
 			var to = g.b if MAP.ter_xy(L.x, L.y) == g.a else g.a
-			msg("發現暗路！通往 <b>%s</b>" % N.TNAME[ci][to], 3); snd("click"); persist(); J.cl(N.emit, null, ["secret", {"ci": float(ci), "gate": float(g.i), "to": float(to)}])
+			msg(LocF.f("發現暗路！通往 <b>%s</b>", [N.TNAME[ci][to]]), 3); snd("click"); persist(); J.cl(N.emit, null, ["secret", {"ci": float(ci), "gate": float(g.i), "to": float(to)}])
 	var digging = null
 	for sp in spots:
 		var d = Vector2(sp.x - L.x, (sp.y - L.y) * 1.2).length()
 		if sp.k == "lm" and not J.t(rs.lm.get(str(sp.id))) and d < 170:
 			rs.lm[str(sp.id)] = 1.0; QX.bump("lm"); var rew = {"coins": 8 + ci * 6, "exp": 6 + ci * 3}; gain(rew); reveal_around(sp.x, sp.y, 7)
-			msg("<b>發現地標：%s</b>　冥幣 +%d　好評 +%d　（地標 %d/%d）" % [sp.name, rew.coins, rew.exp, rs.lm.size(), N.LMNAME[ci].size()], 3.5)
+			msg(LocF.f("<b>發現地標：%s</b>　冥幣 +%d　好評 +%d　（地標 %d/%d）", [sp.name, rew.coins, rew.exp, rs.lm.size(), N.LMNAME[ci].size()]), 3.5)
 			spr("fx_ring", sp.x, sp.y, {"ground": true, "s0": 0.2, "s1": 0.9, "life": 0.7, "hue": HUE.lan}); snd("click"); persist()
 			J.cl(N.emit, null, ["discover", {"ci": float(ci), "id": float(sp.id), "name": sp.name, "t": float(sp.t)}])
 		elif sp.k == "pg" and not J.t(rs.pg.get(str(sp.id))) and d < 70:
 			rs.pg[str(sp.id)] = 1.0; var G = GHOSTS[sp.gk]; gain({"exp": 10 + ci * 4}); persist(); J.cl(N.emit, null, ["page", {"ci": float(ci), "id": float(sp.id), "gk": sp.gk}])
 			var tot = page_ghosts().size()
-			jm("Story", "queue", [{"style": "narr", "lines": [["旁白", T("拾到典籍殘頁・%s" % G.name, "撿到典籍殘頁・%s" % G.name)], ["旁白", J.str(jc("L", [G.get("lore", "")]))], ["旁白", "（殘頁 %d/%d）" % [rs.pg.size(), tot]]]}])
+			jm("Story", "queue", [{"style": "narr", "lines": [["旁白", LocF.t("拾到典籍殘頁・%s", "撿到典籍殘頁・%s", [G.name])], ["旁白", J.str(jc("L", [G.get("lore", "")]))], ["旁白", LocF.f("（殘頁 %d/%d）", [rs.pg.size(), tot])]]}])
 		elif sp.k == "ca" and not J.t(rs.ca.get(str(sp.id))) and d < 60: digging = sp
 	if digging != null and Vector2(L.vx, L.vy).length() < 60:
 		if dig == null or dig.sp != digging: dig = {"sp": digging, "t": 0.0}
@@ -1218,7 +1218,7 @@ func spot_tick(dt: float) -> void:
 			var f = FAC.keys()[sp.id % 3]; var n = 3 + randi() % 4 + ci * 2; var coins = 15 + ci * 12; var box = randf() < 0.18
 			loot[f] += n; st().mats[f] = J.num(st().mats[f]) + n; gain({"coins": coins})
 			if box: S.chests.b = J.num(S.chests.b) + 1
-			msg("挖到埋咗嘅嘢：%s +%d　冥幣 +%d%s" % [FAC[f].mat, n, coins, "　<b>藍箱 ×1</b>" if box else ""], 3)
+			msg(LocF.f("挖到埋咗嘅嘢：%s +%d　冥幣 +%d%s", [FAC[f].mat, n, coins, ("　<b>%s</b>" % LocF.box_n("藍", 1, "藍箱 ×1")) if box else ""]), 3)
 			dust(sp.x, sp.y, 1.5); spr("fx_gold", sp.x, sp.y - 30, {"s0": 0.2, "s1": 0.6, "life": 0.8}); persist(); J.cl(N.emit, null, ["cache", {"ci": float(ci), "id": float(sp.id)}])
 	elif dig != null: dig = null
 
@@ -1226,8 +1226,8 @@ func spot_tick(dt: float) -> void:
 var start_f: Dictionary = {}
 
 func faci_label(f: Dictionary) -> String:
-	if f.t == "booth": return "%s電話亭" % N.TNAME[ci][MAP.ter_of(f.z)]
-	return "%s站" % N.TNAME[ci][MAP.ter_of(f.z)]
+	if f.t == "booth": return LocF.f("%s電話亭", [N.TNAME[ci][MAP.ter_of(f.z)]])
+	return LocF.f("%s站", [N.TNAME[ci][MAP.ter_of(f.z)]])
 func booth_on(f: Dictionary) -> bool:
 	var b = reg_st().get("booth"); return b is Dictionary and J.t(b.get(str(f.z)))
 # 傳送網：已開通地鐵站＋已激活電話亭（撤離點＝出發站，永遠喺網入面）
@@ -1244,7 +1244,7 @@ func try_quit() -> bool:
 	if near_evac(): return true
 	var d = Vector2(start_f.x - L.x, start_f.y - L.y)
 	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
-	msg(T("撤離點喺出發點（%s，向%s）。行返去，或者搭地鐵／電話亭返去先收得工。" % [faci_label(start_f), dir], "撤離點在出發點（%s，往%s）。走回去，或者搭地鐵／電話亭回去才能下班。" % [faci_label(start_f), dir]), 3)
+	msg(LocF.t("撤離點喺出發點（%s，向%s）。行返去，或者搭地鐵／電話亭返去先收得工。", "撤離點在出發點（%s，往%s）。走回去，或者搭地鐵／電話亭回去才能下班。", [faci_label(start_f), dir]), 3)
 	evac_ping = 3.0; snd("click")
 	return false
 var evac_ping := 0.0
@@ -1282,36 +1282,36 @@ func facilities(_dt: float) -> void:
 		msg(T("電話亭：「嘟——你撥打嘅號碼……已經接通。」以後喺任何已開通嘅站同電話亭都可以直接過嚟。", "電話亭：「嘟——你撥打的號碼……已經接通。」以後在任何已開通的站和電話亭都可以直接過來。"), 3)
 		return
 	if nf == start_f:
-		title = "撤離點・%s" % faci_label(nf); desc = T("今晚由呢度出發，亦都要由呢度收工。", "今晚從這裡出發，也要從這裡下班。")
+		title = LocF.f("撤離點・%s", [faci_label(nf)]); desc = T("今晚由呢度出發，亦都要由呢度收工。", "今晚從這裡出發，也要從這裡下班。")
 		btns.append([T("收工回村", "下班回村"), true, func(): end(false), false])
 		for f in net_dests(nf):
 			var ff = f
 			btns.append([faci_label(f), true, func(): teleport(ff.x + 60, ff.y + 60), false])
 		hud.act_show(title, desc, btns); return
 	if nf.t == "booth":
-		title = "陰間電話亭・%s" % N.TNAME[ci][MAP.ter_of(nf.z)]
+		title = LocF.f("陰間電話亭・%s", [N.TNAME[ci][MAP.ter_of(nf.z)]])
 		var ds = net_dests(nf)
 		desc = T("撥去邊度？（第一個係撤離點）", "撥到哪裡？（第一個是撤離點）") if ds.size() else T("未有其他接通咗嘅點。", "還沒有其他接通的點。")
 		for f in ds:
 			var ff = f
-			btns.append([("撤離點・" if f == start_f else "") + faci_label(f), true, func(): teleport(ff.x + 60, ff.y + 60), false])
+			btns.append([(LocF.s("撤離點・") if f == start_f else "") + faci_label(f), true, func(): teleport(ff.x + 60, ff.y + 60), false])
 		hud.act_show(title, desc, btns); return
 	if nf.t == "station":
 		if not J.t(rs.sta.get(str(nf.z))):
 			var c = station_cost(nf.z)
 			title = "陰間地鐵站（未開通）"; desc = "開通後可從準備畫面直接在這裡出發，巡邏中也能互相轉站。"
-			btns.append(["開通（執念 %d，任何派系）" % c, mat_total() >= c, func(): use_faci(nf), true])
+			btns.append([LocF.f("開通（執念 %d，任何派系）", [c]), mat_total() >= c, func(): use_faci(nf), true])
 		else:
-			title = "陰間地鐵站・%s" % N.TNAME[ci][MAP.ter_of(nf.z)]
+			title = LocF.f("陰間地鐵站・%s", [N.TNAME[ci][MAP.ter_of(nf.z)]])
 			var others = net_dests(nf)
 			desc = "搭到：" if others.size() else "其他站未開通"
 			for f in others:
 				var ff = f
-				btns.append([("撤離點・" if f == start_f else "") + faci_label(f), true, func(): teleport(ff.x + 60, ff.y + 60), false])
+				btns.append([(LocF.s("撤離點・") if f == start_f else "") + faci_label(f), true, func(): teleport(ff.x + 60, ff.y + 60), false])
 	elif nf.t == "tea":
 		var cdv = tea.get(nf.z, 0.0) - t
 		title = "陰間茶水間"; desc = "全部門回血，過勞 -40。"
-		btns.append(["在沖咖啡（%d 秒）" % ceil(cdv) if cdv > 0 else "進去歇一下", cdv <= 0, func(): use_faci(nf), true])
+		btns.append([LocF.f("在沖咖啡（%d 秒）", [ceil(cdv)]) if cdv > 0 else "進去歇一下", cdv <= 0, func(): use_faci(nf), true])
 	elif nf.t == "prison":
 		title = "扣押室"
 		if J.num(rs.get("pr", -1)) == day: desc = "今天已經救過人，明天再來。"
@@ -1339,7 +1339,7 @@ func use_faci(f: Dictionary) -> void:
 	if f.t == "station":
 		var c = station_cost(f.z)
 		if mat_total() < c: return
-		pay_mat(c); rs.sta[str(f.z)] = 1.0; msg("開通了 %s 地鐵站。" % N.TNAME[ci][MAP.ter_of(f.z)], 2); save()
+		pay_mat(c); rs.sta[str(f.z)] = 1.0; msg(LocF.f("開通了 %s 地鐵站。", [N.TNAME[ci][MAP.ter_of(f.z)]]), 2); save()
 	elif f.t == "tea":
 		tea[f.z] = t + TEA_CD; QX.bump("tea")
 		for u in units:
@@ -1352,14 +1352,14 @@ func use_faci(f: Dictionary) -> void:
 		if J.num(jc("fodderCount")) >= J.num(J.mc(F, "rosterCap", [])): return
 		rs.pr = float(day); var pool = fod_of(); var k = pool[randi() % pool.size()]
 		var g = add_crew(k, zone_p(f.z), false, f.x, f.y + 30); loot.rec += 1
-		fx_text(f.x, f.y - 60, J.str(g.name) + " 入部門", Color("#9fffb0"), true)
+		fx_text(f.x, f.y - 60, LocF.s(J.str(g.name)) + LocF.s(" 入部門"), Color("#9fffb0"), true)
 		msg(T("實習鬼：「多謝前輩！報告我聽日一定交！」（佢唔會交）", "實習鬼：「謝謝前輩！報告我明天一定交！」（他不會交）"), 3)
 	elif f.t == "overtime":
 		rs.ot = float(day); var z = f.z; var p = zone_p(z) + 0.5; var pool = fod_of(); var arr = []
-		var bk = pool[pool.size() - 1]; var b = foe(bk, p, {"hp": 6, "atk": 3}, {"ot": true}); b.name = "通宵" + b.name; b.ot_boss = true; b.sk = SKILLS.get(bk); b.s = 0.75
+		var bk = pool[pool.size() - 1]; var b = foe(bk, p, {"hp": 6, "atk": 3}, {"ot": true}); b.name = LocF.s("通宵") + LocF.s(b.name); b.ot_boss = true; b.sk = SKILLS.get(bk); b.s = 0.75
 		b.x = f.x; b.y = f.y - 40; b.hx = b.x; b.hy = b.y; b.provoked = true; b.z = z; arr.append(b)
 		for i in 4:
-			var e = foe(pool[i % pool.size()], p, {"hp": 1.2, "atk": 1.1}, {"ot": true}); e.name = "實習" + e.name
+			var e = foe(pool[i % pool.size()], p, {"hp": 1.2, "atk": 1.1}, {"ot": true}); e.name = LocF.s("實習") + LocF.s(e.name)
 			e.x = f.x + cos(i * 1.57) * 70; e.y = f.y - 40 + sin(i * 1.57) * 45; e.hx = e.x; e.hy = e.y; e.provoked = true; e.z = z; arr.append(e)
 		for e in arr: _add_foe(e)
 		ot = arr; msg(T("加班房道門打開：「你哋又係嚟陪我加班？」", "加班房的門打開了：「你們也是來陪我加班的？」"), 3)
@@ -1372,7 +1372,7 @@ func stage_win(si: int) -> void:
 	var rew = {"coins": 60 * pp + 40, "exp": 30 * pp + 40, "chest": ["g", "b", "p"][si]} if first else {"coins": 20 * pp, "exp": 8 * pp}
 	S.cleared[sid] = true; var txt = J.str(jc("give", [rew])); loot.coins += rew.get("coins", 0); loot.exp += rew.get("exp", 0)
 	snd("win"); spr("fx_scream", L.x, L.y - 40, {"s0": 0.4, "s1": 2.2, "life": 0.8}); spr("fx_gold", L.x, L.y - 60, {"s0": 0.4, "s1": 0.9, "life": 1.0}); flash_a = 0.4
-	jm("Fx", "banner", ["區域總監 %s 擊破！" % stg.name if si == 2 else "部門主管擊破！%s" % ("第 4 區閘口開放" if si == 0 else "第 8 區閘口開放")])
+	jm("Fx", "banner", [LocF.f("區域總監 %s 擊破！", [stg.name]) if si == 2 else LocF.f("部門主管擊破！%s", [("第 4 區閘口開放" if si == 0 else "第 8 區閘口開放")])])
 	jm("Fx", "toast", ["%s　%s　%s" % [sid, stg.name, txt]])
 	if first:
 		var afters: Array = stg.get("after", []).duplicate() if stg.get("after") is Array else []
@@ -1389,9 +1389,9 @@ func stage_win(si: int) -> void:
 					if ii == 0:
 						for jg in (stg.get("join", []) if stg.get("join") is Array else []): jc("joinGhost", [jg])
 					var GR = js("GIFT_REWARD")
-					if GR is Dictionary and GR.has(idd): jm("Fx", "toast", ["媽媽燒來的禮物：" + J.str(jc("give", [GR[idd]]))])])
+					if GR is Dictionary and GR.has(idd): jm("Fx", "toast", [LocF.s("媽媽燒來的禮物：") + J.str(jc("give", [GR[idd]]))])])
 				i += 1
-		if si == 2 and ci < 5: jm("Story", "queue", [{"style": "narr", "lines": [["旁白", "第%s區・%s 開放了。收工返村，準備好就可以出發。" % [CN[ci + 1], CHAPTERS[ci + 1].name]]]}])
+		if si == 2 and ci < 5: jm("Story", "queue", [{"style": "narr", "lines": [["旁白", LocF.f("第%s區・%s 開放了。收工返村，準備好就可以出發。", [LocF.cn_num(CN, ci + 1), CHAPTERS[ci + 1].name])]]}])
 	jm("Quest", "check"); persist(); save(); jm("UI", "refresh")
 
 # ---------------- 結束 ----------------
@@ -1821,8 +1821,8 @@ func _draw_faci(c: CanvasItem, f: Dictionary) -> void:
 		var off = (f.t == "station" and not on) or (f.t == "tea" and tea.get(f.z, 0.0) > t)
 		c.draw_texture_rect(im, Rect2(-w / 2, -h + 8, w, h), false, Color(0.42, 0.42, 0.42) if off else Color.WHITE)
 	if im == null and f.t == "booth": _draw_booth_fallback(c, on)
-	var lab = {"station": ["地鐵站・%s" % N.TNAME[ci][MAP.ter_of(f.z)] if on else "地鐵站（未開通）", Color("#9fe0b8") if on else Color("#aaa")], "tea": ["茶水間", Color("#ffd69a")], "prison": ["扣押室", Color("#d8c8c8")], "overtime": ["通宵加班房", Color("#bcd8ff")], "booth": ["電話亭" if on else "電話亭（未接通）", Color("#9fe8ff") if on else Color("#aaa")]}[f.t]
-	if f == start_f: lab = ["撤離點・" + lab[0], Color("#a8ffe0")]
+	var lab = {"station": [LocF.f("地鐵站・%s", [N.TNAME[ci][MAP.ter_of(f.z)]]) if on else LocF.s("地鐵站（未開通）"), Color("#9fe0b8") if on else Color("#aaa")], "tea": [LocF.s("茶水間"), Color("#ffd69a")], "prison": [LocF.s("扣押室"), Color("#d8c8c8")], "overtime": [LocF.s("通宵加班房"), Color("#bcd8ff")], "booth": [LocF.s("電話亭" if on else "電話亭（未接通）"), Color("#9fe8ff") if on else Color("#aaa")]}[f.t]
+	if f == start_f: lab = [LocF.s("撤離點・") + lab[0], Color("#a8ffe0")]
 	var sw = fnt.get_string_size(lab[0], HORIZONTAL_ALIGNMENT_LEFT, -1, 12).x
 	c.draw_string_outline(fnt, Vector2(-sw / 2, 18), lab[0], HORIZONTAL_ALIGNMENT_LEFT, -1, 12, 3, Color(0, 0, 0, 0.8))
 	c.draw_string(fnt, Vector2(-sw / 2, 18), lab[0], HORIZONTAL_ALIGNMENT_LEFT, -1, 12, lab[1])
@@ -1905,7 +1905,7 @@ func _draw_walls(c: CanvasItem) -> void:
 		if g != null and not gate_open(g.g):
 			var gx = g.g.x; var gy = g.g.y - (30 if g.g.vert else 50); var main = MAP.TMAIN.has(g.g.a) or MAP.TMAIN.has(g.g.b)
 			c.draw_rect(Rect2(gx - 50, gy - 26, 100, 22), Color("#e8dcc0")); c.draw_rect(Rect2(gx - 50, gy - 26, 100, 22), Color("#2a1a10"), false, 2)
-			var txt = "主管當值" if main else "地頭封路"; var sw = fnt.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 13).x
+			var txt = LocF.s("主管當值" if main else "地頭封路"); var sw = fnt.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 13).x
 			c.draw_string(fnt, Vector2(gx - sw / 2, gy - 10), txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 13, Color("#7a1a10"))
 
 # ---------------- 子彈、雜項特效、文字、霧 ----------------
@@ -2016,9 +2016,9 @@ func draw_over(n: CanvasItem, u: PtU, o: Dictionary) -> void:
 		n.draw_rect(Rect2(-bw / 2 - 1, top - 1, bw + 2, 5), Color(0, 0, 0, 0.65))
 		n.draw_rect(Rect2(-bw / 2, top, bw * maxf(0, u.hp / u.maxhp), 3), Color("#e84a5f") if u.side else (Color("#ffd84a") if u.leader else Color("#4ade80")))
 		if u.sk != null and u.side == 0 and not u.leader: n.draw_rect(Rect2(-bw / 2, top + 4, bw * minf(1, u.energy / 100.0), 2), Color("#ffd84a") if u.energy >= 100 else Color("#7dd3fc"))
-		if u.role == "crew" and u.g != null and J.num(u.g.get("fat", 0)) >= 70: n.draw_string(fnt, Vector2(bw / 2 + 1, top + 8), "累", HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color("#ff9a5a"))
+		if u.role == "crew" and u.g != null and J.num(u.g.get("fat", 0)) >= 70: n.draw_string(fnt, Vector2(bw / 2 + 1, top + 8), LocF.s("累"), HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color("#ff9a5a"))
 	if named or u.leader:
-		var txt = DB.N("阿福") if u.leader else (("%s・%s" % [u.kname, u.name]) if u.kname != "" else (("釘子戶・%s" % u.name) if u.elite else u.name))
+		var txt = DB.N("阿福") if u.leader else (LocF.f("%s・%s", [u.kname, u.name]) if u.kname != "" else (LocF.f("釘子戶・%s", [u.name]) if u.elite else LocF.s(u.name)))
 		var col = Color("#ffe9a0") if u.leader else (Color("#ffb0ff") if u.elite else (Color("#ff9a9a") if u.bryan else Color("#ffd0d8")))
 		var fs = 13 if u.boss else 11
 		var sw = fnt.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
@@ -2027,11 +2027,11 @@ func draw_over(n: CanvasItem, u: PtU, o: Dictionary) -> void:
 		if u.guard >= 0 and not u.awake and u.boss:
 			var req = J.num(CHAPTERS[ci].stages[u.guard].req)
 			if J.num(S.lv) < req:
-				var rt = "需村長 Lv%d" % int(req); var rw = fnt.get_string_size(rt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+				var rt = LocF.f("需村長 Lv%d", [int(req)]); var rw = fnt.get_string_size(rt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
 				n.draw_string_outline(fnt, Vector2(-rw / 2, top - 19), rt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, 3, Color(0, 0, 0, 0.85))
 				n.draw_string(fnt, Vector2(-rw / 2, top - 19), rt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color("#ff8a8a"))
 	if u.side == 1 and phase(J.num(st().min)) == "work" and not u.provoked and u.guard < 0 and not u.bryan:
-		var mt = "摸魚中 z"; var mw = fnt.get_string_size(mt, HORIZONTAL_ALIGNMENT_LEFT, -1, 10).x
+		var mt = LocF.s("摸魚中 z"); var mw = fnt.get_string_size(mt, HORIZONTAL_ALIGNMENT_LEFT, -1, 10).x
 		n.draw_string(fnt, Vector2(-mw / 2, top - 5), mt, HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color(200 / 255.0, 220 / 255.0, 1, 0.75))
 	n.draw_set_transform_matrix(Transform2D.IDENTITY)
 func t_fx(i: int) -> void:

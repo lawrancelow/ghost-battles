@@ -25,7 +25,7 @@ static func pas_txt(pe: Dictionary) -> String:   # 冇手寫說明嘅被動：�
 		if fx is Dictionary:
 			var p = J.str(fx.get("p")); var nm = str(AB().PN.get(p, p))
 			if not fs.has(nm): fs.append(nm)
-	return "%s：%s" % [_tr_txt(pe), "、".join(fs)]
+	return "%s：%s" % [_tr_txt(pe), LocF.join(fs)]
 
 # 回 [{lay, name, desc, on, how}]
 static func layers(k: String) -> Array:

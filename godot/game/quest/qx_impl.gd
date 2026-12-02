@@ -198,16 +198,16 @@ func claim_daily(e: Dictionary) -> void:
 	e.got = true
 	var x = ddef(e.id)
 	var txt = J.str(J.cl(J.G.get("give"), null, [x.r]))
-	Snd.play("coin"); G.toast.emit("日常完成：%s\n[b]%s[/b]" % [T(x.text), txt])
+	Snd.play("coin"); G.toast.emit(LocF.tpl("日常完成：%s\n[b]%s[/b]") % [T(x.text), txt])
 	var q = dq()
 	if q.list.all(func(z): return z.got) and not q.bonus:
 		q.bonus = true; q.last_full = _today(); q.streak = J.num(q.get("streak", 0)) + 1
 		var b = D.daily_bonus
 		var t2 = J.str(J.cl(J.G.get("give"), null, [b.r]))
 		var extra = ""
-		if int(q.streak) % 7 == 0: extra = "　連續 7 日全勤：" + J.str(J.cl(J.G.get("give"), null, [b.week.r]))
+		if int(q.streak) % 7 == 0: extra = LocF.s("　連續 7 日全勤：") + J.str(J.cl(J.G.get("give"), null, [b.week.r]))
 		G.banner.emit("全勤！")
-		G.toast.emit("今日全勤獎：[b]%s[/b]%s" % [t2, extra])
+		G.toast.emit(LocF.tpl("今日全勤獎：[b]%s[/b]%s") % [t2, extra])
 	J.cl(J.G.get("save"), null, [])
 
 # ---------------- 支線 ----------------
@@ -242,7 +242,7 @@ func side_tick() -> void:
 			if busy: continue
 			e.told = true
 			if x.get("start") != null:
-				var sc = x.start.duplicate(); sc.title = "支線・" + T(x.title); _story(sc); busy = true
+				var sc = x.start.duplicate(); sc.title = LocF.s("支線・") + T(x.title); _story(sc); busy = true
 			else: G.toast.emit("新支線：[b]%s[/b]" % T(x.title))
 			continue
 		var i = int(e.step); var steps: Array = x.steps
@@ -592,9 +592,9 @@ func _daily_tab(body: VBoxContainer) -> void:
 		var bar = ProgressBar.new(); bar.max_value = p[1]; bar.value = p[0]; bar.show_percentage = false; bar.custom_minimum_size = Vector2(0, 6)
 		bar.add_theme_stylebox_override("background", UIKit.sb(Color(0, 0, 0, 0.12), 3)); bar.add_theme_stylebox_override("fill", UIKit.sb(Color("#c2362b"), 3))
 		vb.add_child(bar)
-		vb.add_child(UIKit.rich("[color=#6e5838]%d/%d　獎勵：%s[/color]" % [p[0], p[1], _rtext(x.r)], 12, UIKit.INKDIM))
+		vb.add_child(UIKit.rich(LocF.tpl("[color=#6e5838]%d/%d　獎勵：%s[/color]") % [p[0], p[1], _rtext(x.r)], 12, UIKit.INKDIM))
 		if e.got or p[0] < p[1]:   # [p71] 已領／未達標：灰字，唔畫似可按嘅掣
-			var ng = UIKit.rich("[color=#8a7a62]%s[/color]" % ("已領" if e.got else "未達成"), 14, UIKit.INKDIM); ng.size_flags_vertical = Control.SIZE_SHRINK_CENTER; ng.custom_minimum_size = Vector2(64, 0); hb.add_child(ng)
+			var ng = UIKit.rich("[color=#8a7a62]%s[/color]" % LocF.s("已領" if e.got else "未達成"), 14, UIKit.INKDIM); ng.size_flags_vertical = Control.SIZE_SHRINK_CENTER; ng.custom_minimum_size = Vector2(64, 0); hb.add_child(ng)
 		else:
 			var b = UIKit.btn("領取", "gold", true); var ee = e
 			b.pressed.connect(func(): claim_daily(ee); open()); b.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(b)
@@ -605,16 +605,16 @@ func _daily_tab(body: VBoxContainer) -> void:
 	stamp.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; stamp.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	stamp.modulate = Color(1, 1, 1, 1.0 if q.bonus else 0.25); stamp.rotation = -0.2 if q.bonus else 0.0; stamp.pivot_offset = Vector2(22, 22)
 	brow.add_child(stamp)
-	var bl = UIKit.rich("全勤獎（%d/%d）：%s%s　連續全勤 %d 日（7 日有紫箱）" % [done, q.list.size(), _rtext(D.daily_bonus.r), "　已領" if q.bonus else "", int(J.num(q.get("streak", 0)))], 13, UIKit.INKDIM)
+	var bl = UIKit.rich(LocF.tpl("全勤獎（%d/%d）：%s%s　連續全勤 %d 日（7 日有紫箱）") % [done, q.list.size(), _rtext(D.daily_bonus.r), LocF.s("　已領") if q.bonus else "", int(J.num(q.get("streak", 0)))], 13, UIKit.INKDIM)
 	bl.size_flags_horizontal = Control.SIZE_EXPAND_FILL; brow.add_child(bl)
 
 func _rtext(r: Dictionary) -> String:
 	var names = {"coins": "冥幣", "exp": "好評", "buns": "壽包", "planks": "棺材板", "wood": "槐木", "rice": "糯米", "troops": "陰兵"}
 	var out = []
 	for k in r:
-		if k == "chest": out.append({"g": "綠箱", "b": "藍箱", "p": "紫箱"}[r[k]])
-		else: out.append("%s %d" % [names.get(k, k), int(r[k])])
-	return "、".join(out)
+		if k == "chest": out.append(LocF.s({"g": "綠箱", "b": "藍箱", "p": "紫箱"}[r[k]]))
+		else: out.append("%s %d" % [LocF.s(names.get(k, k)), int(r[k])])
+	return LocF.join(out)
 
 # 收編劇情：第一次收服名鬼（巡陰簽約／打贏地頭王）
 func recruit_scene(k: String, tail: Array = []):

@@ -75,7 +75,7 @@ func S():
 	return s if s is Dictionary else null
 func now() -> float: return J.now()
 func night_ms() -> float: return float(D.get("NIGHT_MIN", 20)) * 60000.0
-func T(yue: String, zh: String) -> String: return yue if DB.lang == "yue" else zh
+func T(yue: String, zh: String) -> String: return yue if DB.lang == "yue" else LocF.tpl(zh)   # [i18n] 外語查表
 func TA(a) -> String: return str(a[0]) if DB.lang == "yue" else str(a[1])
 func N(s: String) -> String: return DB.N(s) if DB.has_method("N") else s
 func fmt(v) -> String:

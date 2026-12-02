@@ -164,7 +164,7 @@ static func _card_body(m, pend: Dictionary) -> void:
 	for id in J.iter(S.get("team")):
 		if not J.t(id): continue
 		for g in J.iter(S.ghosts): if g is Dictionary and J.str(g.id) == J.str(id): hn.append(str(DB.L(J.str(g.name))))
-	body.add_child(UIKit.rich("[b]%s[/b]　%s" % [L("名鬼帶隊", "名鬼帶隊"), "、".join(hn) if hn.size() else L("（冇）", "（無）")], 17, UIKit.INKTXT))
+	body.add_child(UIKit.rich("[b]%s[/b]　%s" % [L("名鬼帶隊", "名鬼帶隊"), LocF.join(hn) if hn.size() else L("（冇）", "（無）")], 17, UIKit.INKTXT))
 	for ln in load("res://game/rts/sortie_post.gd").busy_lines(): body.add_child(UIKit.rich("[color=#9c2219]%s[/color]" % ln, 15, UIKit.INKTXT))   # [xzfollow]
 	load("res://game/rts/ab_card.gd").add_to(body, load("res://game/rts/ab_card.gd").keys_for(pend), {"on_change": func(): _card_body(m, pend)})   # [abui] 偵察卡＋揀軍師
 	var row = func(label: String, key: String, mx: int, per: String):

@@ -127,7 +127,7 @@ static func card_lines(e: Dictionary) -> Dictionary:
 	for k in SO.FIRST_CHEST[r]: ch[k] = int(ch.get(k, 0)) + 1
 	var cp = []
 	for k in ch: cp.append("%s×%d" % [{"g": L("綠箱", "綠箱"), "b": L("藍箱", "藍箱"), "p": L("紫箱", "紫箱")}[k], ch[k]])
-	o["first"] = (L("首勝（已領）", "首勝（已領）") if J.t(c.get("first")) else L("首勝特殊獎：", "首勝特殊獎：")) + "、".join(cp) + L("、冥幣 %d", "、冥幣 %d") % int(SO.FIRST_COIN * e.lv)
+	o["first"] = (L("首勝（已領）", "首勝（已領）") if J.t(c.get("first")) else L("首勝特殊獎：", "首勝特殊獎：")) + LocF.join(cp) + L("、冥幣 %d", "、冥幣 %d") % int(SO.FIRST_COIN * e.lv)
 	o["rare"] = L("有機會獲得（極稀有）：%s", "有機會獲得（極稀有）：%s") % SO.rare_text(r)
 	o["pity"] = L("保底：再打贏 %d 次必得", "保底：再打贏 %d 次必得") % SO.pity_left(e)
 	o["soul"] = load("res://game/soul/soul_ui.gd").card_info(e)   # [soul] 駐守鬼、魂魄、怨氣

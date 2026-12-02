@@ -253,7 +253,7 @@ static func sortie_rows(e: Dictionary) -> Array:
 	var k = SOUL.guard_of(e)
 	if k == "": return o
 	var pin = SOUL.pin(k)
-	o.append([L("名鬼據點：唔可以佔領，名鬼銷假就打得（%s品：請假 %s）", "名鬼據點：不能佔領，名鬼銷假就能再打（%s品：請假 %s）") % [pin, cd_text(pin)], 15, Color("#c8d0ff")])
+	o.append([L("名鬼據點：唔可以佔領，名鬼銷假就打得（%s品：請假 %s）", "名鬼據點：不能佔領，名鬼銷假就能再打（%s品：請假 %s）") % [LocF.pin(pin), cd_text(pin)], 15, Color("#c8d0ff")])   # [i18n] 品級單字 → 外語出品級全名
 	if PO.guard_away(e): o.append([L("名鬼%s。而家打：代班頭目，冇主魂", "名鬼%s。現在打：代班頭目，沒有主魂") % PO.leave_text(e), 16, Color("#ffb0a0")])
 	if not PO.first_done(k): o.append([L("首殺必掉：%s魂魄 %d 個", "首殺必掉：%s魂魄 %d 個") % [SOUL.gname(k), PO.first_n(pin)], 16, Color("#ffd27a")])
 	o.append([L("每場魂魄：", "每場魂魄：") + tiers_text(pin), 15, Color("#e8d8ff")])
@@ -264,7 +264,7 @@ static func cd_text(pin: String) -> String:
 	return L("%d 分鐘", "%d 分鐘") % int(m)
 static func tiers_text(pin: String) -> String:   # 「很少 1 個 30%｜普通 3 個 37%…」（同 PO.roll 同一張表）
 	var p = []
-	for t in PO.tiers(pin): p.append(L("%s %d 個 %s%%", "%s %d 個 %s%%") % [t.name, int(t.n), pct_str(float(t.pct))])
-	return "｜".join(p)
+	for t in PO.tiers(pin): p.append(L("%s %d 個 %s%%", "%s %d 個 %s%%") % [LocF.s(t.name), int(t.n), pct_str(float(t.pct))])
+	return LocF.p("｜").join(p)
 static func pct_str(x: float) -> String:
 	return str(int(round(x))) if absf(x - round(x)) < 0.05 else "%.1f" % x

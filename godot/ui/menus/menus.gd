@@ -126,7 +126,7 @@ static func _por(k: String, size := 56, alpha := 1.0, brk := false) -> Control:
 
 static func _qtag(q: String) -> String:
 	var c = {"藍": "#2f6fb0", "紫": "#7a3fb0", "名": "#b07a1f", "主": "#c2362b"}.get(q, "#6e5838")
-	return "[color=%s][b]%s[/b][/color]" % [c, q]
+	return "[color=%s][b]%s[/b][/color]" % [c, LocF.qual(q)]
 
 # ---------------- 建築 ----------------
 static func open_bld(id: String) -> void:
@@ -241,11 +241,11 @@ static func _post_ui(id: String, p) -> void:
 static func open_pick(post: String, back: String) -> void:
 	arg_a = post; arg_b = back
 	var d = jn("pick", [post])
-	_begin("派人：" + J.str(d.name), "pick:" + post, func(): pass)
+	_begin(LocF.s("派人：") + LocF.s(J.str(d.name)), "pick:" + post, func(): pass)
 	_clear()
 	var stn = J.str(d.stat)
-	_p("挑一位去「%s」。%s已在別處打工的，會被調過來。" % [J.str(d.name), "這份工看【%s】。" % stn if stn != "等級" else "這份工看等級。"], 14)
-	_p("▼ 已按【%s】由高到低排好" % stn, 12.5, UIKit.CINNABAR2)
+	_p(LocF.f("挑一位去「%s」。%s已在別處打工的，會被調過來。", [J.str(d.name), LocF.f("這份工看【%s】。", [stn]) if stn != "等級" else LocF.s("這份工看等級。")]), 14)
+	_p(LocF.f("▼ 已按【%s】由高到低排好", [LocF.disp(stn)]), 12.5, UIKit.CINNABAR2)
 	if d.list.size() == 0: _p("沒有可以派的鬼怪。")
 	for g in d.list:
 		var fb = J.t(g.fb)
@@ -256,8 +256,10 @@ static func open_pick(post: String, back: String) -> void:
 		row.add_theme_stylebox_override("disabled", UIKit.sb(Color(0, 0, 0, 0.1), 6, Color(UIKit.PAPERLINE, 0.4), 1))
 		var hb = HBoxContainer.new(); hb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); hb.offset_left = 6; hb.offset_right = -6; hb.mouse_filter = Control.MOUSE_FILTER_IGNORE; hb.add_theme_constant_override("separation", 8)
 		var po = _por(J.str(g.k), 48, 0.5 if fb else 1.0); po.mouse_filter = Control.MOUSE_FILTER_IGNORE; hb.add_child(po)
-		var keytxt = "%s %d" % [stn, int(J.num(g.key))]
-		var r = UIKit.rich(DB.N("[b]%s[/b] %s　[color=#9c2219][b]%s[/b][/color]%s　%s\n[font_size=12]%s%s[/font_size]" % [J.str(g.name), _qtag(J.str(g.q)), keytxt, ("　Lv%d" % int(J.num(g.lv))) if stn != "等級" else "", J.str(g.other), ("目前：" + J.str(g.where)) if J.str(g.where) != "閒著" else "閒著", "　[color=#c2362b]怕糯米，不肯去[/color]" if fb else ""]), 14, UIKit.INKTXT)
+		var keytxt = "%s %d" % [LocF.disp(stn), int(J.num(g.key))]
+		var oth = J.str(g.other) if not LocF.on() else " ".join(Array(J.str(g.other).split(" ")).map(func(x): return LocF.s(x)))   # [i18n] 「力 32 智 30」逐詞譯
+		var whr = (("目前：" + J.str(g.where)) if J.str(g.where) != "閒著" else "閒著") if not LocF.on() else ((LocF.s("目前：") + LocF.s(J.str(g.where))) if J.str(g.where) != "閒著" else LocF.disp("閒著"))
+		var r = UIKit.rich(DB.N("[b]%s[/b] %s　[color=#9c2219][b]%s[/b][/color]%s　%s\n[font_size=12]%s%s[/font_size]" % [LocF.s(J.str(g.name)), _qtag(J.str(g.q)), keytxt, ("　Lv%d" % int(J.num(g.lv))) if stn != "等級" else "", oth, whr, LocF.s("　[color=#c2362b]怕糯米，不肯去[/color]") if fb else ""]), 14, UIKit.INKTXT)
 		r.size_flags_horizontal = Control.SIZE_EXPAND_FILL; r.mouse_filter = Control.MOUSE_FILTER_IGNORE; r.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 		hb.add_child(r)
 		var gid = J.str(g.id)
@@ -306,14 +308,14 @@ static func _render_roster(force: bool) -> void:
 		if n.get_index() != base + i: _body().move_child(n, base + i)
 
 static func _roster_head(d) -> String:
-	return "升級鬼怪：Lv10 前用冥幣＋普通包子，Lv10 起用壽包＋冥幣。等級上限 %d。雜鬼名額 %d/%d　壽包 %s" % [int(J.num(d.cap)), int(J.num(d.fcnt)), int(J.num(d.rcap)), J.str(d.buns)]   # [ux]
+	return LocF.f("升級鬼怪：Lv10 前用冥幣＋普通包子，Lv10 起用壽包＋冥幣。等級上限 %d。雜鬼名額 %d/%d　壽包 %s", [int(J.num(d.cap)), int(J.num(d.fcnt)), int(J.num(d.rcap)), J.str(d.buns)])   # [ux]
 
 static func _draw_roster(d) -> void:
 	_clear(); r_cards.clear()
 	r_head = _p(_roster_head(d), 14)
 	_p(T("鬼力會帶到主線戰鬥、陽間站崗、樓裡有鬼、夜班嚇人、運動會等所有玩法：喺村升級、落訓練班練嚇功，出面即刻勁啲。出面打唔過，就返嚟升級。", "鬼力會帶到主線戰鬥、陽間站崗、樓裡有鬼、夜班嚇人、運動會等所有玩法：在村裡升級、去訓練班練嚇功，外面立即變強。外面打不過，就回來升級。"), 12.5, Color("#7a4a2a"))
 	if d.get("codex") != null:
-		var cb = _btn("新鬼圖鑑（%s）" % J.str(d.codex), "", true, func(): close_hook(); J.mc(J.G.get("N30W"), "openCodex", []))
+		var cb = _btn(LocF.f("新鬼圖鑑（%s）", [J.str(d.codex)]), "", true, func(): close_hook(); J.mc(J.G.get("N30W"), "openCodex", []))
 		cb.custom_minimum_size = Vector2(0, 40); _body().add_child(cb)
 	load("res://game/soul/soul_codex.gd").roster_btns(_body())   # [soul2] 名鬼圖鑑、王座重遊
 	for g in d.list: r_cards[J.str(g.id)] = [JSON.stringify(g), _gcard(g)]
@@ -327,34 +329,34 @@ static func _gcard(g) -> Control:
 	# 一張卡只用一個 RichTextLabel（以前每行一個，7 張卡要 90ms）
 	var L = []
 	var tag = J.str(g.tag)
-	L.append("[font_size=15][b]%s[/b] %s [color=#9c2219]Lv%d[/color]%s[/font_size]" % [J.str(g.name), _qtag(J.str(g.q)), int(J.num(g.lv)), (" [bgcolor=#c2362b][color=#fff3e0] %s [/color][/bgcolor]" % tag) if tag != "" else ""])
+	L.append("[font_size=15][b]%s[/b] %s [color=#9c2219]Lv%d[/color]%s[/font_size]" % [LocF.s(J.str(g.name)), _qtag(J.str(g.q)), int(J.num(g.lv)), (" [bgcolor=#c2362b][color=#fff3e0] %s [/color][/bgcolor]" % LocF.s(tag)) if tag != "" else ""])
 	var stt = g.st
-	L.append("%s力 %d　智 %d　武 %d　%s" % [(J.str(g.title) + "　") if J.str(g.title) != "" else "", int(J.num(stt[0])), int(J.num(stt[1])), int(J.num(stt[2])), "遠程" if J.t(g.ranged) else "近戰"])
-	var gp = "[color=#5a3a1a]鬼力 [b]%d[/b]" % int(J.num(g.gp))
-	if g.get("gpNext") != null: gp += "　升級後 [b][color=#2e6d3a]%d[/color][/b]（+%d）" % [int(J.num(g.gpNext)), int(J.num(g.gpNext) - J.num(g.gp))]
-	if g.get("drill") != null: gp += "　嚇功 Lv%d" % int(J.num(g.drill))
+	L.append(LocF.f("%s力 %d　智 %d　武 %d　%s", [(LocF.s(J.str(g.title)) + LocF.p("　")) if J.str(g.title) != "" else "", int(J.num(stt[0])), int(J.num(stt[1])), int(J.num(stt[2])), LocF.disp("遠程") if J.t(g.ranged) else "近戰"]))
+	var gp = LocF.f("[color=#5a3a1a]鬼力 [b]%d[/b]", [int(J.num(g.gp))])
+	if g.get("gpNext") != null: gp += LocF.f("　升級後 [b][color=#2e6d3a]%d[/color][/b]（+%d）", [int(J.num(g.gpNext)), int(J.num(g.gpNext) - J.num(g.gp))])
+	if g.get("drill") != null: gp += LocF.f("　嚇功 Lv%d", [int(J.num(g.drill))])
 	L.append(gp + "[/color]")
-	if J.str(g.sk) != "": L.append("[color=#7a3a1a]【%s】[/color]%s" % [J.str(g.sk), J.str(g.skd)])
-	if J.str(g.trait) != "": L.append(bb(g.trait))
-	if J.str(g.lore) != "": L.append(bb(g.lore))
-	for e in g.extra: L.append("[color=%s]%s[/color]" % [J.str(e[0]), J.str(e[1])])
+	if J.str(g.sk) != "": L.append("[color=#7a3a1a]【%s】[/color]%s" % [LocF.s(J.str(g.sk)), LocF.s(J.str(g.skd))])
+	if J.str(g.trait) != "": L.append(bb(LocF.s(J.str(g.trait))))
+	if J.str(g.lore) != "": L.append(bb(LocF.s(J.str(g.lore))))
+	for e in g.extra: L.append("[color=%s]%s[/color]" % [J.str(e[0]), LocF.s(J.str(e[1]))])
 	if g.get("pres") != null:
 		var v = int(J.num(g.pres)); var col = "#3e9a4c" if v > 60 else ("#b88a1a" if v > 30 else "#c0392b"); var nb = clampi(int(round(v / 10.0)), 0, 10)
-		var line = "存在感 %d [color=%s]%s[/color][color=#00000030]%s[/color]" % [v, col, "▮".repeat(nb), "▮".repeat(10 - nb)]
-		if g.get("presDays") != null: line += "　[color=#c0392b][b]魂飛魄散倒數 %d 日[/b][/color]" % int(J.num(g.presDays))
-		elif v <= 30: line += "　[color=#c0392b][b]⚠ 存在感不足[/b][/color]"
-		elif v < 60: line += "　[color=#9a7a3a]變淡中[/color]"
+		var line = LocF.f("存在感 %d [color=%s]%s[/color][color=#00000030]%s[/color]", [v, col, "▮".repeat(nb), "▮".repeat(10 - nb)])
+		if g.get("presDays") != null: line += LocF.f("　[color=#c0392b][b]魂飛魄散倒數 %d 日[/b][/color]", [int(J.num(g.presDays))])
+		elif v <= 30: line += LocF.s("　[color=#c0392b][b]⚠ 存在感不足[/b][/color]")
+		elif v < 60: line += LocF.s("　[color=#9a7a3a]變淡中[/color]")
 		L.append(line)
-	L.append(J.str(g.where))
+	L.append(LocF.s(J.str(g.where)))
 	var rt = _rich("\n".join(L), 12.5, UIKit.INKDIM); rt.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(rt)
 	var act = VBoxContainer.new(); act.add_theme_constant_override("separation", 4); act.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(act)
 	var gid = J.str(g.id)
-	if J.t(g.afu): act.add_child(UIKit.label("隨村長等級成長", 11, UIKit.INKDIM))
+	if J.t(g.afu): act.add_child(UIKit.fit(UIKit.label("隨村長等級成長", 11, UIKit.INKDIM), 0.6))   # [i18n] 外語縮字
 	elif not J.t(g.maxed):
 		var pt = J.str(g.get("payTxt")) if g.get("payTxt") != null else "壽包 %d" % int(J.num(g.cost))   # [ux] 用料按等級（前期冥幣＋普通包子）
-		var ub = _btn("升級\n" + pt.replace("＋", "\n"), "gold", J.t(g.canUp), func(): jn("rosterAct", ["up", gid]); _render_roster(false), true)
-		ub.custom_minimum_size = Vector2(92, 46); ub.add_theme_font_size_override("font_size", 12); act.add_child(ub)
-	else: act.add_child(UIKit.label("已達上限", 11, UIKit.INKDIM))
+		var ub = _btn(("升級\n" + pt.replace("＋", "\n")) if not LocF.on() else (LocF.s("升級") + "\n" + "\n".join(Array(pt.split("＋")).map(func(x): return LocF.s(x)))), "gold", J.t(g.canUp), func(): jn("rosterAct", ["up", gid]); _render_roster(false), true)
+		ub.custom_minimum_size = Vector2(92, 46); ub.add_theme_font_size_override("font_size", 12); act.add_child(ub); UIKit.fit(ub, 0.7)   # [i18n] 外語縮字（唔撐闊名冊）
+	else: act.add_child(UIKit.fit(UIKit.label("已達上限", 11, UIKit.INKDIM), 0.6))
 	if J.t(g.get("job")): act.add_child(load("res://game/barracks/bk_ui.gd").job_btn(gid))   # [barracks] 名鬼分配
 	if J.t(g.canRel):
 		var rb = _confirm_btn("送去投胎", "ghost", "確定？", func(): jn("rosterAct", ["rel", gid]); _render_roster(false))
@@ -379,26 +381,50 @@ static func _render_chest(force: bool) -> void:
 		var k = J.str(c.k); var n = int(J.num(c.n))
 		var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 10)
 		var ic = ChestIcon.new(); ic.k = k; ic.custom_minimum_size = Vector2(72, 60); ic.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(ic)   # [p78] 衣箱造型（r17）
-		var r = UIKit.rich("[b]%s ×%d[/b]\n[font_size=12]%s[/font_size]" % [J.str(c.name), n, J.str(c.d)], 14, UIKit.INKTXT); r.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(r)
+		var r = UIKit.rich("[b]%s ×%d[/b]\n[font_size=12]%s[/font_size]" % [LocF.s(J.str(c.name)), n, _chest_d(k, J.str(c.d))], 14, UIKit.INKTXT); r.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(r)
 		hb.add_child(_btn("開 1", "gold", n > 0, func(): jn("chestOpen", [k, false]); _render_chest(true), true))
 		hb.add_child(_btn("全開", "", n > 1, func(): jn("chestOpen", [k, true]); _render_chest(true), true))
 		_body().add_child(hb); _body().add_child(UIKit.hsep())
+
+# [i18n] 圖鑑「出沒：地點　前期（打完 1-3、打完 2-3後）」（native n30_data.where 砌好嘅字）：外語拆返逐段譯
+static func _skill_tr(s: String) -> String:
+	if not LocF.on() or not s.begins_with("出沒："): return LocF.s(s)
+	var w = s.substr(3)
+	var rx = RegEx.create_from_string("^(.*?)　(前期|中期|後期)?(?:（(.*)後）)?$")
+	var m = rx.search(w)
+	if m == null: return LocF.s(s)
+	var parts = []
+	for x in m.get_string(3).split("、", false):
+		parts.append((LocF.s("打完 ") + x.substr(3)) if x.begins_with("打完 ") else LocF.s(x))
+	var o = LocF.s("出沒：") + LocF.s(m.get_string(1))
+	if m.get_string(2) != "": o += LocF.p("　") + LocF.s(m.get_string(2))
+	if parts.size(): o += LocF.p("（") + LocF.join(parts) + LocF.s("後）")   # 「後）」碎片譯者已按語序譯（英「)」）
+	return o
+
+# [i18n] 衣箱說明：native 已經代入數字（先格式化後查表），外語用返原模板＋抽返個數字
+const CHEST_D := {"g": "開出 壽包 %s（隨包子鋪等級提升）", "b": "開出 棺材板 %s（隨棺材鋪等級提升）", "p": "開出 冥幣 %s（隨鬼宅等級提升）"}
+static func _chest_d(k: String, d: String) -> String:
+	if not LocF.on() or not CHEST_D.has(k): return LocF.s(d)
+	var tp: String = CHEST_D[k]
+	var i0 = tp.find("%s"); var pre = tp.substr(0, i0); var post = tp.substr(i0 + 2)
+	if not (d.begins_with(pre) and d.ends_with(post)): return LocF.s(d)
+	return LocF.f(tp, [d.substr(pre.length(), d.length() - pre.length() - post.length())])
 
 # ---------------- 新鬼圖鑑（含野鬼出沒挑戰入口）----------------
 static func open_codex() -> void:
 	var d = jn("codex")
 	_begin("新鬼圖鑑", "codex", func(): pass)
 	_clear()
-	_p("新鬼圖鑑：已收服 %d/%d。未收服的會寫低喺邊度出沒。" % [int(J.num(d.got)), int(J.num(d.total))], 14)
+	_p(LocF.f("新鬼圖鑑：已收服 %d/%d。未收服的會寫低喺邊度出沒。", [int(J.num(d.got)), int(J.num(d.total))]), 14)
 	if not J.t(d.wild): _p("[color=#9c2219]打完第一章，各處開始有野鬼出沒，打贏就可以收服。[/color]", 13)
 	for site in d.sites:
-		var h = UIKit.label(J.str(site.name), 16, UIKit.CINNABAR2, "serif", 900); _body().add_child(h)
+		var h = UIKit.label(LocF.s(J.str(site.name)), 16, UIKit.CINNABAR2, "serif", 900); _body().add_child(h)
 		for g in site.list:
 			var own = J.t(g.own); var k = J.str(g.k)
 			var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8)
 			var po = _por(k, 52); if not own: po.get_child(0).modulate = Color(0.15, 0.15, 0.15)
 			po.size_flags_vertical = Control.SIZE_SHRINK_BEGIN; hb.add_child(po)
-			var r = _rich("[font_size=15][b]%s[/b][/font_size] %s\n[color=#6e5838]%s[/color]\n%s" % [J.str(g.name) + ("" if own else "（未收服）"), J.str(g.title), bb(g.lore), J.str(g.skill)], 12.5, UIKit.INKDIM)
+			var r = _rich("[font_size=15][b]%s[/b][/font_size] %s\n[color=#6e5838]%s[/color]\n%s" % [LocF.s(J.str(g.name)) + ("" if own else LocF.s("（未收服）")), LocF.s(J.str(g.title)), bb(LocF.s(J.str(g.lore))), _skill_tr(J.str(g.skill))], 12.5, UIKit.INKDIM)
 			r.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(r)
 			if J.t(g.fight):
 				var lvok = J.t(g.lvOk)
@@ -422,57 +448,57 @@ static func open_story() -> void:
 	_p("看過的劇情，可以在這裡重溫。", 14)
 	for e in d.scenes:
 		var i = int(J.num(e.i)); var ok = J.t(e.ok)
-		_wide(J.str(e.name) if ok else "？？？", "" if ok else "ghost", ok, func(): close_hook(); _sa("scene", i))
+		_wide(LocF.s(J.str(e.name)) if ok else "？？？", "" if ok else "ghost", ok, func(): close_hook(); _sa("scene", i))
 	_h4("開麥之夜・陰間脫口秀"); _p("村裡的鬼，入了村就能上台。", 13)
 	for e in d.standup:
 		var i = int(J.num(e.i)); var ok = J.t(e.ok)
-		_wide(("%s　%s" % [J.str(e.who), J.str(e.title)]) if ok else "？？？（%s）" % J.str(e.hint), "" if ok else "ghost", ok, func(): close_hook(); _sa("stand", i))
+		_wide(("%s　%s" % [LocF.s(J.str(e.who)), LocF.s(J.str(e.title))]) if ok else LocF.tpl("？？？（%s）") % LocF.s(J.str(e.hint)), "" if ok else "ghost", ok, func(): close_hook(); _sa("stand", i))
 	var bo = d.get("bonds")
 	if bo != null:
-		_h4("收服劇情・冤家"); _p("收服名鬼後會上演入村劇情；有些鬼天生不和，日後會吵起來（%d/%d）。" % [bo.fds.size(), int(J.num(bo.total))], 13)
+		_h4("收服劇情・冤家"); _p(LocF.f("收服名鬼後會上演入村劇情；有些鬼天生不和，日後會吵起來（%d/%d）。", [bo.fds.size(), int(J.num(bo.total))]), 13)
 		for r in bo.rec:
-			var k = J.str(r.k); _wide("%s入村" % J.str(r.name), "", true, func(): close_hook(); _sa("brec", k))
+			var k = J.str(r.k); _wide(LocF.f("%s入村", [J.str(r.name)]), "", true, func(): close_hook(); _sa("brec", k))
 		for f in bo.fds:
-			var id = J.str(f.id); _wide("冤家：%s（%s）" % [J.str(f.title), J.str(f.end)], "", true, func(): close_hook(); _sa("bfeud", id))
+			var id = J.str(f.id); _wide(LocF.f("冤家：%s（%s）", [J.str(f.title), J.str(f.end)]), "", true, func(): close_hook(); _sa("bfeud", id))
 		if bo.rec.size() + bo.fds.size() == 0: _p("還沒有。去收服幾隻名鬼吧。", 13)
 	var sk = d.get("skits")
 	if sk != null:
-		_h4("陰間日常"); _p("在村子裡玩，偶爾會上演一段。看過的可以在這裡重溫（%d/%d）。" % [sk.list.size(), int(J.num(sk.total))], 13)
+		_h4(LocF.disp("陰間日常")); _p(LocF.f("在村子裡玩，偶爾會上演一段。看過的可以在這裡重溫（%d/%d）。", [sk.list.size(), int(J.num(sk.total))]), 13)
 		for e in sk.list:
-			var id = J.str(e.id); _wide(J.str(e.title), "", true, func(): close_hook(); _sa("skit", id))
+			var id = J.str(e.id); _wide(LocF.s(J.str(e.title)), "", true, func(): close_hook(); _sa("skit", id))
 		if sk.list.size() == 0: _p("還沒看過。在村子裡多玩一會兒。", 13)
 	var qx = Engine.get_main_loop().root.get_node_or_null("QX")   # [bryan] 記仇簿收集品
 	if qx != null and qx.has_method("diary_pages"):
 		var pg: Array = qx.call("diary_pages")
-		_h4("Bryan 的感恩日記"); _p("Bryan 那本皮面本子，見到一頁收一頁（%d/%d）。" % [pg.size(), int(qx.call("diary_total"))], 13)
+		_h4("Bryan 的感恩日記"); _p(LocF.f("Bryan 那本皮面本子，見到一頁收一頁（%d/%d）。", [pg.size(), int(qx.call("diary_total"))]), 13)
 		for e in pg:
 			var id = str(e.id); var n = int(e.n)
-			_wide(("最後一頁" if id == "c7_bryanbook" else "第 %d 頁" % n), "", true, func(): close_hook(); qx.call("diary_show", id))
+			_wide((LocF.s("最後一頁") if id == "c7_bryanbook" else LocF.f("第 %d 頁", [n])), "", true, func(): close_hook(); qx.call("diary_show", id))
 		if pg.size() == 0: _p("還沒有。Bryan 遲早會出現的。", 13)
 	var su = d.get("su")
 	if su != null:
 		_h4("冥街夜市・棟篤笑"); _p("在冥街夜市看過的節目，可以在這裡重溫。", 13)
 		for e in su:
 			var id = J.str(e.id); var ok = J.t(e.seen)
-			_wide(("%s　%s" % [J.str(e.who), J.str(e.title)]) if ok else "？？？（%s）" % J.str(e.hint), "" if ok else "ghost", ok, func(): close_hook(); _sa("su", id))
+			_wide(("%s　%s" % [LocF.s(J.str(e.who)), LocF.s(J.str(e.title))]) if ok else LocF.tpl("？？？（%s）") % LocF.s(J.str(e.hint)), "" if ok else "ghost", ok, func(): close_hook(); _sa("su", id))
 	_body().add_child(UIKit.hsep())
 	_wide("看手機", "", true, func(): close_hook(); _sa("phone"))
-	_wide("改名（現在叫：%s）" % str(DB.hero().get("name", "")), "", true, func():   # [name] 開新檔名打錯／被預設蓋咗都可以改返
+	_wide(LocF.f("改名（現在叫：%s）", [str(DB.hero().get("name", ""))]), "", true, func():   # [name] 開新檔名打錯／被預設蓋咗都可以改返
 		close_hook()
 		var nc = load("res://ui/name_card.gd").new(); nc.rename_only = true
-		nc.on_done = func(): m.show_toast("已改名：" + str(DB.hero().get("name", "")))
+		nc.on_done = func(): m.show_toast(LocF.s("已改名：") + str(DB.hero().get("name", "")))
 		m.add_child(nc))
 	var setb = _wide("設置（聲音、畫面、劇情、存檔）", "gold", true, func(): close_hook(); m.open_settings(false, true))   # [settings] 聲音、語言、存檔碼、畫面等搬入設置面板
 	setb.name = "OpenSettings"
 	var rs = d.get("restore")
 	if rs != null:
 		var k = J.str(rs.k)
-		var rb = _confirm_btn("恢復備份存檔（村長 %d 級）" % int(J.num(rs.lv)), "gold", "再按一次確定恢復", func():
+		var rb = _confirm_btn(LocF.f("恢復備份存檔（村長 %d 級）", [int(J.num(rs.lv))]), "gold", "再按一次確定恢復", func():
 			var v = J.str(_sa("restore", k))
 			if JSRun.ls.has(SAVE_KEY): JSRun.ls[SAVE_KEY + "_bak"] = JSRun.ls[SAVE_KEY]
 			JSRun.ls[SAVE_KEY] = v; JSRun.flush_ls(); JSRun.skip_title = true; JSRun.reset_world(); m.get_tree().call_deferred("reload_current_scene"), false)
 		rb.custom_minimum_size = Vector2(0, 40); _body().add_child(rb)
-	_p("[font_size=11]Godot 版 %s[/font_size]" % ProjectSettings.get_setting("application/config/version", "dev"), 11)
+	_p(LocF.f("[font_size=11]Godot 版 %s[/font_size]", [ProjectSettings.get_setting("application/config/version", "dev")]), 11)
 
 # ---------------- 合約與存在感 ----------------
 # 陰間運動會：揀項目（資料由 Sports._n.panel()，撳參賽 Sports._n.go(id)）

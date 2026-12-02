@@ -66,7 +66,7 @@ static func _render() -> void:
 		for t in d.weak:
 			var hid = d.get("hide") is Array and d.hide.has(t) and not (kn != null and J.t(J.mc(kn, "has", [t])))
 			ws.append("？" if hid else L(FW.get(t)))
-		who.append("[b]%s[/b] %s %s" % [L(d.name), L("怕"), "、".join(ws)])
+		who.append(LocF.nf("[b]%s[/b] 怕 %s", [L(d.name), LocF.join(ws)], "[b]%s[/b] %s %s" % [L(d.name), L("怕"), "、".join(ws)]))   # [i18n] 「怕」係內部鍵，顯示用整句模板
 	var wb = PanelContainer.new(); wb.add_theme_stylebox_override("panel", UIKit.sb(Color(0, 0, 0, 0.05), 4, Color(0.4, 0.3, 0.2, 0.25), 1, Vector4(8, 6, 8, 6)))
 	wb.add_child(_rich("\n".join(who), 12, UIKit.INKTXT)); b.add_child(wb)
 	# 鬼卡
@@ -75,7 +75,7 @@ static func _render() -> void:
 	for k in J.cl(X._n.owned, null, []): grid.add_child(_card(J.str(k), false, npcs))
 	var names = []
 	for k in _chosen: names.append(L(js("SCARE_GHOSTS")[k].name))
-	b.add_child(_rich("%s %d/%d：%s" % [L("已揀"), _chosen.size(), _max(), "、".join(names) if names.size() else "—"], 13, UIKit.INKTXT))
+	b.add_child(_rich("%s %d/%d：%s" % [L("已揀"), _chosen.size(), _max(), LocF.join(names) if names.size() else "—"], 13, UIKit.INKTXT))
 	# 供品／道具箱
 	var RW = js("Rework")
 	if RW != null and RW.get("KITS") is Dictionary:
@@ -122,7 +122,7 @@ static func _card(k: String, fixed: bool, npcs: Array) -> Control:
 	var tw = []
 	for t in ts: tw.append(L(FW.get(t)))
 	var txt = "[center][b]%s[/b]\n[font_size=10]%s[/font_size]\n[font_size=10][color=#6e5838]%s %d・%s ×%s[/color][/font_size]\n[font_size=10]%s%s・%d[/font_size]%s[/center]" % [
-		L(g.name), L(g.skill), L("鬼力"), pw, L("驚嚇"), fear, "／".join(tw), "・全場" if J.t(g.get("aoe")) else "", int(J.num(g.get("cost", 35))),
+		L(g.name), L(g.skill), L("鬼力"), pw, L("驚嚇"), fear, LocF.sep_for("／").join(tw), LocF.s("・全場") if J.t(g.get("aoe")) else "", int(J.num(g.get("cost", 35))),
 		("\n[font_size=10][color=#2e6d5a][b]%d%s[/b][/color][/font_size]" % [w, L("人怕")]) if w > 0 else ""]
 	var r = _rich(txt, 12, UIKit.INKTXT); r.mouse_filter = Control.MOUSE_FILTER_IGNORE; vb.add_child(r)
 	if not fixed:
@@ -140,7 +140,7 @@ static func _toggle(k: String) -> void:
 	if _chosen.has(k): _chosen.erase(k)
 	elif _chosen.size() < _max(): _chosen.append(k)
 	else:
-		main().show_toast(Lf("最多帶{n}隻", {"n": _cn(_max())})); return
+		main().show_toast(Lf("最多帶{n}隻", {"n": _cn(_max()) if not LocF.on() else str(_max())})); return   # [i18n] 外語用阿拉伯數字
 	_render()
 
 static func _kit(k: String, K: Dictionary) -> Control:
@@ -195,7 +195,7 @@ static func _jobcard(j: Dictionary, G: Dictionary) -> Control:
 		for g in j.g: gs.append(O.T(G.get(g, {}).get("n", [g, g])))
 		var bst = O.best(id)
 		var txt = "[b]%s[/b]%s　[color=#c2362b]%s[/color]\n[font_size=11]%s[/font_size]\n[font_size=11][color=#2e6d5a]%s：%s[/color]　%s[/font_size]" % [
-			O.T(j.name), "　✓" if on else "", "☠".repeat(int(j.diff)), O.T(j.desc), L("燒貨"), "、".join(gs),
+			O.T(j.name), "　✓" if on else "", "☠".repeat(int(j.diff)), O.T(j.desc), L("燒貨"), LocF.join(gs),
 			(L("最佳") + " " + "★".repeat(bst) + "☆".repeat(3 - bst)) if bst > 0 else L("未完成")]
 		var r = _rich(txt, 13, UIKit.INKTXT); r.size_flags_horizontal = Control.SIZE_EXPAND_FILL; r.mouse_filter = Control.MOUSE_FILTER_IGNORE; hb.add_child(r)
 		for g in j.g:

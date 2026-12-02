@@ -274,7 +274,7 @@ static func render(box: VBoxContainer) -> void:
 		var ws = fw.keys(); ws.sort_custom(func(a, b): return fw[a] > fw[b])
 		var wn = []
 		for w in ws.slice(0, 3): wn.append(str(J.mc(R, "word", [w])))
-		box.add_child(_lab(L("佢哋怕：%s", "它們怕：%s") % "、".join(wn), 16, P.tx))
+		box.add_child(_lab(L("佢哋怕：%s", "它們怕：%s") % LocF.join(wn), 16, P.tx))
 	# ---- 機制大圖示 ----
 	var ms = enemy_mechs(ks)
 	var team = team_now(); var adv = ghost(J.G.S.get("adviser"))
@@ -327,13 +327,13 @@ static func render(box: VBoxContainer) -> void:
 			nok += 1
 			if cmp: continue   # 精簡：✔ 唔逐條列（應對度、成員圖示已經講咗）
 			var nm = []
-			for w in who: nm.append("%s（%s%s）" % [str(DB.L(J.str(w.g.name))), AI.name_of(w.t), L("・軍師", "・軍師") if J.t(w.get("adv")) else ""])
-			box.add_child(_lab("✔ %s：%s" % [AI.name_of(m), "、".join(nm)], 16, P.ok))
+			for w in who: nm.append("%s%s%s%s%s" % [str(DB.L(J.str(w.g.name))), LocF.p("（"), LocF.s(AI.name_of(w.t)), L("・軍師", "・軍師") if J.t(w.get("adv")) else "", LocF.p("）")])   # [i18n] 全形標點按語言
+			box.add_child(_lab("✔ %s%s%s" % [LocF.s(AI.name_of(m)), LocF.p("："), LocF.join(nm)], 16, P.ok))
 		else:
 			var ws2 = AI.info(m).get("w", ["", ""])
 			var cn = []
-			for t in counters(m): cn.append("「%s」" % AI.name_of(t))
-			box.add_child(_lab("✘ %s：%s%s → %s" % [AI.name_of(m), L("冇", "缺"), "／".join(cn), L(ws2[0], ws2[1])], 16, P.bad))
+			for t in counters(m): cn.append("「%s」" % LocF.s(AI.name_of(t)))
+			box.add_child(_lab("✘ %s%s%s%s → %s" % [LocF.s(AI.name_of(m)), LocF.p("："), L("冇", "缺"), LocF.sep_for("／").join(cn), L(ws2[0], ws2[1])], 16, P.bad))
 	if ms.size():
 		var dots = ""
 		for i in ms.size(): dots += "●" if i < nok else "○"
@@ -356,7 +356,7 @@ static func render(box: VBoxContainer) -> void:
 			var pr = UIKit.portrait(J.str(r.g.k), 40); pr.mouse_filter = Control.MOUSE_FILTER_IGNORE; hb.add_child(pr)
 			var hs = []
 			for h in r.hit: hs.append("%s→%s" % [AI.name_of(h[1]), AI.name_of(h[0])])
-			var t = "%s（%s）" % [str(DB.L(J.str(r.g.name))), "、".join(hs)]
+			var t = "%s（%s）" % [str(DB.L(J.str(r.g.name))), LocF.join(hs)]
 			if r.busy: t += L("　%s，換上會調返嚟", "　%s，換上會調回來") % BK.job_label(r.g)
 			var l = _lab(t, 15, P.tx); l.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(l)
 			var b = _small_btn(L("換上", "換上"), dark); b.size_flags_vertical = Control.SIZE_SHRINK_CENTER

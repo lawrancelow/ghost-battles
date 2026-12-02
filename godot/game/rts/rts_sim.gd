@@ -241,13 +241,13 @@ func hit(src: Dictionary, v: Dictionary, mult: float, sk) -> float:
 			m *= 1 + 0.05 * (J.num(J.mc(rw, "drillLv", [src.get("k")])) - 1)
 			var marked = v.get("fearT") is Dictionary and J.num(v.fearT.until) > t
 			var wd = J.str(J.mc(rw, "word", [tp]))
-			if f.i.has(tp): m *= 0.6; tag = "不怕" + wd; tcol = "#9aa"
+			if f.i.has(tp): m *= 0.6; tag = LocF.f("不怕%s", [wd]); tcol = "#9aa"
 			elif f.w.has(tp):
 				m *= 1.35
-				if marked and v.fearT.t != tp: m *= 1.8; chain = true; tag = "%s＋%s・連嚇" % [J.str(J.mc(rw, "word", [v.fearT.t])), wd]; tcol = "#ffd84a"
-				else: tag = "怕%s・失神" % wd
+				if marked and v.fearT.t != tp: m *= 1.8; chain = true; tag = LocF.f("%s＋%s・連嚇", [J.str(J.mc(rw, "word", [v.fearT.t])), wd]); tcol = "#ffd84a"
+				else: tag = LocF.f("怕%s・失神", [wd])
 				v["fearT"] = {"t": tp, "until": t + 3.2}
-			elif marked and v.fearT.t != tp: m *= 1.3; tag = "追嚇"; tcol = "#ffe8a0"
+			elif marked and v.fearT.t != tp: m *= 1.3; tag = LocF.s("追嚇"); tcol = "#ffe8a0"
 	var bonus = 1.0 + J.num(adviser.bonus) if _nn(src, "side") == 0 and adviser is Dictionary else 1.0
 	var combo_hit = false
 	if J.t(sk) and J.t(sk.get("follow")) and _state(v) == sk.get("follow"): m *= 1.8; combo_hit = true

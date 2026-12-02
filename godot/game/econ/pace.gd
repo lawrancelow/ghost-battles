@@ -52,6 +52,6 @@ static func raid_first() -> float: return float(_tab().raid_first)
 static func newbie_s() -> float: return NEWBIE_S
 static func label() -> String:
 	match phase():
-		0: return "安頓期：村長 Lv%d 前沒有鬼潮、告急和襲擾，先把村子打理好" % P1_LV
-		1: return "練手期：鬼潮較少（每 %d 分鐘一波），村長 Lv%d 後恢復正常" % [int(P1.wave_gap / 60.0), P2_LV]
+		0: return LocF.f("安頓期：村長 Lv%d 前沒有鬼潮、告急和襲擾，先把村子打理好", [P1_LV])
+		1: return LocF.f("練手期：鬼潮較少（每 %d 分鐘一波），村長 Lv%d 後恢復正常", [int(P1.wave_gap / 60.0), P2_LV])
 	return ""

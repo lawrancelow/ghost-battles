@@ -265,7 +265,7 @@ static func dev_hint(gid: String) -> String:   # [p69] 撳「前往」先講：�
 	var parts = []
 	for p in dev_prog(gid): if not p.met: parts.append(str(p.l))
 	if parts.is_empty(): return T("新區已經好旺，等下就有消息", "新區已經很興旺，稍後就有消息")
-	return T("想新區旺啲：%s", "想讓新區興旺：%s") % "、".join(parts)
+	return T("想新區旺啲：%s", "想讓新區興旺：%s") % LocF.join(parts)
 static func dev_waiting(gid: String) -> bool:   # 休息期而且新區發展未做齊
 	if not DEV.has(gid) or not _rest_on(): return false
 	var g = gs(gid)
@@ -292,7 +292,7 @@ static func rest_txt(gid: String) -> String:
 	var m = int(ceil(rest_left(gid) / 60.0))
 	var nd = []   # 下季度要乜：預告，畀玩家有目標慢慢準備
 	for n in gate(gid).get("need", []): if n is Dictionary: nd.append("%s %d" % [str(n.get("label", "")), int(J.num(n.get("n", 0)))])
-	return T("「%s」開完會約 %d 分鐘後嚟（到咗先開始計 %d 分鐘考核）\n要：%s", "「%s」開完會約 %d 分鐘後到（到了才開始計 %d 分鐘考核）\n要：%s") % [who, maxi(1, m), mins, "、".join(nd)]
+	return T("「%s」開完會約 %d 分鐘後嚟（到咗先開始計 %d 分鐘考核）\n要：%s", "「%s」開完會約 %d 分鐘後到（到了才開始計 %d 分鐘考核）\n要：%s") % [who, maxi(1, m), mins, LocF.join(nd)]
 # [p61] 考核要求起嘅建築（例如陳不辦要「民宅可住」）：輪到呢個考核就當解鎖，唔使等舊主線任務（避免卡死）
 static func wants_bld(id: String) -> bool:
 	var gid = active_gate()
@@ -454,7 +454,7 @@ static func cur_q(main_q):
 	elif str(gd.get("opens", "")) == "flag:market": tx = T("通過龐總總考核（開過勞鬼市集）", "通過龐總總考核（開過勞鬼市集）")
 	else: tx = T("通過「%s」嘅 KPI 考核", "通過「%s」的 KPI 考核") % who
 	return {"t": "kpi", "kpi": true, "gid": gid, "n": 1.0, "go": "kpi:" + gid, "text": tx, "r": {}}
-static func T(y: String, z: String) -> String: return y if DB.lang == "yue" else z
+static func T(y: String, z: String) -> String: return y if DB.lang == "yue" else LocF.tpl(z)   # [i18n] 外語查表
 static func q_progress(q) -> Array:
 	var gid = str(J.gp(q, "gid"))
 	if dev_waiting(gid): return [0.0, 1.0]   # [p69] 自由經營期：唔顯示進度（任務條收起數字）
@@ -594,7 +594,7 @@ static func banner_on(c := -1) -> bool:   # 村口「本月最佳員工：Bryan�
 static func stolen_txt(gid: String) -> String:
 	var a = []
 	for m in gs(gid).stolen: a.append("%s ×%d" % [mname(m), int(J.num(gs(gid).stolen[m]))])
-	return "、".join(a)
+	return LocF.join(a)
 static func mname(m: String) -> String:
 	if m == "coins": return "冥幣"
 	return M().name(m)

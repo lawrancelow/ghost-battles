@@ -245,7 +245,7 @@ static func give_mats(P, sim, k := 1.0) -> String:
 		var mid = pool[P.rng.randi() % pool.size()]; pool.erase(mid)
 		var n = round(ORD_MAT * k * (1.0 + 0.5 * sim.ci()))
 		M.add(mid, n); o.append("%s +%s" % [M.name(mid), MD.fmt(n)])
-	return "、".join(o)
+	return LocF.join(o)
 
 # ================= 委託單 =================
 static func ord_max(P, sim) -> int: return 2 if P.sign_tier(sim, sim.ci()) >= 3 else 1

@@ -33,7 +33,7 @@ static func banner_key(street: String) -> String:
 
 static func on(sc) -> bool: return MKU.on(sc) and MK.is_open(MK.cur())
 static func y0(sc) -> float: return MKU.strip_y(sc) + MKU.STRIP_H
-static func L(yue: String, zh: String) -> String: return yue if MK.yue() else zh
+static func L(yue: String, zh: String) -> String: return yue if MK.yue() else LocF.tpl(zh)   # [i18n] 外語查表
 
 # ============================ 畫面座標層 ============================
 static func _pill(sc, ctx, key: String, x: float, y: float, w: float, h: float, txt: String, fill: String, col: Color, size := 15, stroke := "#5e4a30") -> void:

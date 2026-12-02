@@ -177,7 +177,7 @@ static func drop_king(k_king: String, boss := false, first := false) -> String:
 	if sy != "" and randf() < (JP_P_BOSS if boss else JP_P_KING):
 		o.jp[sy] = J.num(o.jp.get(sy, 0)) + 1
 		out.append(L("★%s系精魄 ×1（極罕有）", "★%s系精魄 ×1（極稀有）") % sy)
-	return "、".join(out)
+	return LocF.join(out)
 static func drop_ring(ring: int) -> String:
 	var o = st()
 	if o == null or ring < 4 or randf() >= MH_P_RING4: return ""

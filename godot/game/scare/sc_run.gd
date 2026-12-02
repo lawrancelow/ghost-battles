@@ -281,7 +281,8 @@ static func _html_bb(h: String) -> String:
 	var s = DB.L(h) if DB.L(h) is String else h
 	var rx = RegEx.create_from_string("<b style=\"color:(#[0-9a-fA-F]+)\">([^<]*)</b>"); s = rx.sub(s, "[b][color=$1]$2[/color][/b]", true)
 	# 逐段翻譯：「怕：」「唔怕：」等
-	for k in ["怕：", "唔怕：", "（全場燈／冷氣都唔怕）", "乜都唔怕", "（做咗三十年夜班）"]: s = s.replace(k, J.str(DB.L(k)))
+	# [i18n] 長嘅先換：「怕：」排最尾，唔係會食咗「唔怕：」入面嘅「怕：」（外語會變「唔＋怕」意思相反）
+	for k in ["（全場燈／冷氣都唔怕）", "（做咗三十年夜班）", "乜都唔怕", "唔怕：", "怕："]: s = s.replace(k, J.str(DB.L(k)))
 	return JSBridge.html2bb(s.replace("<b>", "[b]").replace("</b>", "[/b]"))
 
 # ---------------- 每幀 ----------------

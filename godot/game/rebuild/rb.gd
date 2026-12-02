@@ -493,7 +493,7 @@ static func _cost_txt(b: String) -> String:
 	if c.is_empty(): return T("唔使材料", "不需材料")
 	var a = []
 	for k in c: a.append("%s %d" % [_res_name(k), int(c[k])])
-	return "、".join(a)
+	return LocF.join(a)
 # 說明（最多 2 行，每行 ≤ 18 字）；唔關荒村事＝""
 static func tip(q) -> String:
 	if not (q is Dictionary): return ""

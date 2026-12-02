@@ -31,7 +31,7 @@ static func draw(c: CanvasItem, run, t: float) -> void:
 	if bx: var bh = 30.0; c.draw_texture_rect(bx, Rect2(48, -bh + 6, bh * bx.get_width() / bx.get_height(), bh), false)
 	if stl: var sh = 30.0; c.draw_texture_rect(stl, Rect2(-86, -sh + 8, sh * stl.get_width() / stl.get_height(), sh), false)
 	# 招牌
-	var fnt = PtGfx.font(900); var txt = "雜貨店"; var fs = 13
+	var fnt = PtGfx.font(900); var txt = LocF.s("雜貨店"); var fs = 13
 	var tw = fnt.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x + 16
 	c.draw_rect(Rect2(-tw / 2, -128, tw, 20), Color("#7a2a1c")); c.draw_rect(Rect2(-tw / 2, -128, tw, 20), Color("#1a0c06"), false, 2)
 	c.draw_string(fnt, Vector2(-tw / 2 + 8, -113), txt, HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color("#f4e2b0"))
@@ -93,9 +93,9 @@ static func talk(run) -> void:
 		run.set_meta("shop_story", true)
 		var x = QX.sdef(QID)
 		if x.get("start") != null:
-			var sc = x.start.duplicate(); sc.title = "支線・" + QX.T(x.title); QX._story(sc)
+			var sc = x.start.duplicate(); sc.title = LocF.s("支線・") + QX.T(x.title); QX._story(sc)
 		if J.t(e.get("done")) and x.get("end") != null:
-			var se = x.end.duplicate(); se.title = "支線・" + QX.T(x.title) + "（結局）"; QX._story(se)
+			var se = x.end.duplicate(); se.title = LocF.s("支線・") + QX.T(x.title) + LocF.s("（結局）"); QX._story(se)
 	if e == null:
 		lines = [_ln("後生仔，咁夜仲行嚟行去？入嚟坐吓，鋪頭照開。", "年輕人，這麼晚還走來走去？進來坐一下，店照常開。")]
 	elif not J.t(e.get("done")):
@@ -103,7 +103,7 @@ static func talk(run) -> void:
 		var pr = QX._step_prog(x, e)
 		if st == 0:
 			lines = [_ln("啲細鬼又嚟偷嘢喇，你幫我趕走佢哋先。", "那些小鬼又來偷東西了，你先幫我趕走他們。"),
-				["旁白", ["（支線「賒數簿」：打走甘榜嘅小鬼 %d/%d）" % pr, "（支線「賒帳簿」：打走村裡的小鬼 %d/%d）" % pr]]]
+				["旁白", LocF.pair("（支線「賒數簿」：打走甘榜嘅小鬼 %d/%d）", "（支線「賒帳簿」：打走村裡的小鬼 %d/%d）", pr)]]
 		else:
 			lines = [_ln("地下啲細腳印，一路去咗高腳屋後面。嗰度有個 Toyol 竇。", "地上那些小腳印，一路往高腳屋後面去了。那裡有個 Toyol 窩。"),
 				["旁白", ["（支線「賒數簿」：去 Toyol 老窩搵返個錢罌）", "（支線「賒帳簿」：去 Toyol 老窩找回錢罐）"]]]
@@ -113,7 +113,7 @@ static func talk(run) -> void:
 		if b.day != _today():
 			b.day = _today(); b.n = J.num(b.n) + 1.0
 			var got = J.str(J.cl(J.G.get("give"), null, [GIFT.duplicate()]))
-			lines.append(["旁白", ["（伯伯喺賒數簿寫低第 %d 筆：「阿福」。%s）" % [int(b.n), got], "（伯伯在賒帳簿寫下第 %d 筆：「阿福」。%s）" % [int(b.n), got]]])
+			lines.append(["旁白", LocF.pair("（伯伯喺賒數簿寫低第 %d 筆：「阿福」。%s）", "（伯伯在賒帳簿寫下第 %d 筆：「阿福」。%s）", [int(b.n), got])])
 			Snd.play("coin"); run.persist()
 		else:
 			lines.append(_ln("今日賒咗喇，聽日先再嚟。", "今天已經賒過了，明天再來。"))

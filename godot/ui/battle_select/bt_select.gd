@@ -54,7 +54,7 @@ static func _render_select() -> void:
 	var tg = []
 	for i in 3:
 		var g = ghost(Sx.team[i]); tg.append(g)
-		var sub = ("Lv%d・%s%d" % [glv(g), L("鬼力"), gp_pow(g)]) if g != null else ""
+		var sub = ("Lv%d・%s%s%d" % [glv(g), L("鬼力"), " " if LocF.on() else "", gp_pow(g)]) if g != null else ""   # [i18n] 外語「Ghost Power 120」加空格
 		team.add_child(_slot(g, J.str(g.name) if g != null else "＋\n" + L("出陣"), sub, str(i), false))
 	var ad = ghost(Sx.get("adviser"))
 	team.add_child(_slot(ad, J.str(ad.name) if ad != null else "＋\n" + L("軍師"), L("軍師") if ad != null else "", "adv", true))
@@ -145,7 +145,7 @@ static func _wild(b: VBoxContainer, W) -> void:
 		b.add_child(_rich("[b]%s[/b]　[font_size=11]%s%s[/font_size]" % [L(site.name), L(site.desc), ("　" + L("另有 %d 隻未出沒") % locked) if sid != "death" and locked > 0 else ""], 13, UIKit.INKTXT))
 		for k in open:
 			var g = G[k]; var T = TIER[int(J.num(g.t))]; var own = J.t(J.mc(W, "owned", [k])); var lvOk = J.num(Sx.lv) >= J.num(T.req)
-			var txt = "[b]%s　%s[/b]\n[font_size=11]%s%s Lv%d　%s[/font_size]" % [["", "前", "中", "後"][int(J.num(g.t))], L(GH[k].name), (L("已收服") + "　") if own else "", L("需村長"), int(J.num(T.req)), L(GH[k].title)]
+			var txt = "[b]%s　%s[/b]\n[font_size=11]%s%s Lv%d　%s[/font_size]" % [["", "前", "中", "後"][int(J.num(g.t))] if not LocF.on() else LocF.s(["", "前期", "中期", "後期"][int(J.num(g.t))]), L(GH[k].name), (L("已收服") + "　") if own else "", L("需村長"), int(J.num(T.req)), L(GH[k].title)]
 			if own: txt += "　✓"
 			var kk = k
 			b.add_child(_row(txt, [_btn(L("再戰") if own else (L("收服") if lvOk else "Lv%d" % int(J.num(T.req))), not own, lvOk, func(): J.mc(W, "fight", [kk]))], true))

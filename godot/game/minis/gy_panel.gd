@@ -188,14 +188,14 @@ func _refresh(force: bool) -> void:
 	var sig = JSON.stringify([J.num(G.get("tries", 0)), sel, view, ph, places, _night()])
 	if sig == _sig and not force: return
 	_sig = sig
-	title.text = L("亂葬崗・第 %d 夜" % _night())
+	title.text = LocF.tpl("亂葬崗・第 %d 夜") % _night()
 	var tn = int(J.num(G.get("tries", 0)))
 	tries.text = L("機會 ") + "●".repeat(maxi(0, 2 - tn)) + "○".repeat(mini(2, tn))
 	_build_chips(souls, view, sel)
 	_build_info(souls, view, sel)
 	var unplaced = 0
 	for s in souls: if s.get("place") == null: unplaced += 1
-	bgo.text = L("送他們安息") if unplaced == 0 else L("送他們安息（差 %d）" % unplaced)
+	bgo.text = L("送他們安息") if unplaced == 0 else LocF.tpl("送他們安息（差 %d）") % unplaced
 	bgo.disabled = ph != "play" or unplaced > 0
 	breset.disabled = ph != "play"
 

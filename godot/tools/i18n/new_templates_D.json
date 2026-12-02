@@ -1,0 +1,82 @@
+[
+ {
+  "zh_hant": "%s 的手機",
+  "yue": "",
+  "refs": [
+   "game/scare/sc_ops.gd:68"
+  ],
+  "note": "夜班嚇人：偷看手機視窗標題，%s＝人名（陳總、阿Ken…，已譯）。中文照原本拼接（名＋空格＋的手機）。譯者建議 英 %s's Phone、日 %sのスマホ、韓 %s의 휴대폰。en 舊碎片 '· Phone'；ja 舊碎片 'のスマホ'；ko 舊碎片 '휴대폰'；zh_Hans 舊碎片 '的手机'"
+ },
+ {
+  "zh_hant": "%s 的電腦",
+  "yue": "",
+  "refs": [
+   "game/scare/sc_ops.gd:149"
+  ],
+  "note": "同上，電腦視窗標題。建議 英 %s's Computer、日 %sのパソコン、韓 %s의 컴퓨터。en 舊碎片 '· Computer'；ja 舊碎片 'のパソコン'；ko 舊碎片 '컴퓨터'；zh_Hans 舊碎片 '的电脑'"
+ },
+ {
+  "zh_hant": "傳訊息給 %s",
+  "yue": "",
+  "refs": [
+   "game/scare/sc_ops.gd:139"
+  ],
+  "note": "夜班嚇人：發訊息視窗標題，%s＝收件人。建議 日 %sにメッセージ、韓 %s에게 메시지。en 舊碎片 'Message to'；ja 舊碎片 'メッセージの送り先：'；ko 舊碎片 '받는 사람:'；zh_Hans 舊碎片 '传消息给'"
+ },
+ {
+  "zh_hant": "冷卻 %d 秒",
+  "yue": "",
+  "refs": [
+   "game/scare/sc_ops.gd:114"
+  ],
+  "note": "招式冷卻倒數（%d＝秒）。建議 英 Cooldown %ds、日 クールタイム %d秒、韓 쿨타임 %d초（數字同초黐埋）。en 舊碎片 'Cooldown' + 's'；ja 舊碎片 'クールタイム' + '秒'；ko 舊碎片 '쿨타임' + '초'；zh_Hans 舊碎片 '冷却' + '秒'"
+ },
+ {
+  "zh_hant": "[b]%s[/b] 怕 %s",
+  "yue": "",
+  "refs": [
+   "ui/scare_select/sc_select.gd:69"
+  ],
+  "note": "揀嚇人隊：第一個 %s＝人名，第二個＝佢怕嘅嚇法清單（已按語言用、或 , 分隔）。「怕」本身係內部比較鍵，所以顯示改整句。建議 英 [b]%s[/b] fears %s、日 [b]%s[/b] は %s が苦手、韓 [b]%s[/b] 약점: %s。en 舊碎片 '怕'；ja 舊碎片 '苦手'；ko 舊碎片 '怕'；zh_Hans 舊碎片 '怕'"
+ },
+ {
+  "zh_hant": "品質・藍",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「藍」，存檔／比較用嗰個單字唔郁）：藍色品質（普通雜鬼）。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「藍」key 係 dict_key 照留中文，所以另開呢條。"
+ },
+ {
+  "zh_hant": "品質・紫",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「紫」，存檔／比較用嗰個單字唔郁）：紫色品質（稀有雜鬼）。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「紫」key 係 dict_key 照留中文，所以另開呢條。"
+ },
+ {
+  "zh_hant": "品質・名",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「名」，存檔／比較用嗰個單字唔郁）：名鬼。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「名」key 係 dict_key 照留中文，所以另開呢條。"
+ },
+ {
+  "zh_hant": "品質・主",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「主」，存檔／比較用嗰個單字唔郁）：主角。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「主」key 係 dict_key 照留中文，所以另開呢條。"
+ },
+ {
+  "zh_hant": "品質・綠",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「綠」，存檔／比較用嗰個單字唔郁）：綠色品質。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「綠」key 係 dict_key 照留中文，所以另開呢條。"
+ }
+]

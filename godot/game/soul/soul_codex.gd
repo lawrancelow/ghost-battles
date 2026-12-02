@@ -36,11 +36,11 @@ static func _h(parent: Control, t: String) -> void: parent.add_child(_rich("[b]%
 static func roster_btns(body: Control) -> void:
 	if SOUL.st() == null: return
 	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8)
-	var a = _btn(L("名鬼圖鑑 %d/%d", "名鬼圖鑑 %d/%d") % [S2.got_n(), S2.total()] + ("・領獎" if _ms_can() > 0 else ""), "gold", true, func(): open(), 17, 46)
-	a.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(a)
+	var a = _btn(L("名鬼圖鑑 %d/%d", "名鬼圖鑑 %d/%d") % [S2.got_n(), S2.total()] + (LocF.s("・領獎") if _ms_can() > 0 else ""), "gold", true, func(): open(), 17, 46)
+	a.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(a); UIKit.fit(a, 0.65)   # [i18n] 外語長字唔好撐闊成頁
 	var nk = _throne_ready()
 	var b = _btn(L("王座重遊", "王座重遊") + ("・%d" % nk if nk > 0 else ""), "", true, func(): open_throne(), 17, 46)
-	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(b)
+	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(b); UIKit.fit(b, 0.65)
 	body.add_child(hb)
 static func _ms_can() -> int: return S2.ms_list().filter(func(x): return x.state == "can").size()
 static func _throne_ready() -> int:
@@ -356,13 +356,13 @@ static func _detail(body: VBoxContainer, k: String) -> void:
 		for tg in tags:
 			var td = S2.C().TAGS.get(str(tg), {})
 			if str(td.get("desc", "")) != "": body.add_child(_rich("[b]%s[/b]：%s" % [str(td.get("n", tg)), str(td.desc)], 15, DIM))
-		if mech is Array and mech.size(): body.add_child(_rich(L("做敵人時嘅機制：%s", "做敵人時的機制：%s") % "、".join(mech), 15, DIM))
+		if mech is Array and mech.size(): body.add_child(_rich(L("做敵人時嘅機制：%s", "做敵人時的機制：%s") % LocF.join(mech), 15, DIM))
 	var sd = S2.C().SYS.get(sysn, {})
 	if sd is Dictionary and sd.has("fear"):
 		var SC = S2.C().SC
 		var fear = []
 		for x in sd.fear: fear.append(str(SC.get(str(x), x)))
-		body.add_child(_rich(L("%s系：怕%s；唔怕%s", "%s系：怕%s；不怕%s") % [sysn, "、".join(fear), str(SC.get(str(sd.imm), sd.imm))], 15, DIM))
+		body.add_child(_rich(L("%s系：怕%s；唔怕%s", "%s系：怕%s；不怕%s") % [sysn, LocF.join(fear), str(SC.get(str(sd.imm), sd.imm))], 15, DIM))
 	# 出處
 	_h(body, L("出處", "出處"))
 	var lore = str(gd.get("lore", ""))
@@ -504,7 +504,7 @@ static func _throne(body: VBoxContainer) -> void:
 		vb.add_child(_rich("[b]%s[/b]　[font_size=15][color=#6e5838]%s[/color][/font_size]" % [str(kd.name), L("主線 %s", "主線 %s") % str(kd.sid)], 19))
 		var soul_t = []
 		for kk in kd.ks: soul_t.append("%s %d" % [SOUL.gname(str(kk)), SOUL.souls(str(kk))])
-		vb.add_child(_rich(L("魂魄：%s　每次 +%d", "魂魄：%s　每次 +%d") % ["、".join(soul_t), S2.THRONE_SOULS], 16))
+		vb.add_child(_rich(L("魂魄：%s　每次 +%d", "魂魄：%s　每次 +%d") % [LocF.join(soul_t), S2.THRONE_SOULS], 16))
 		vb.add_child(_rich(L("難度：原王戰 ×%.1f（敵人血、攻 ×%.2f）", "難度：原王戰 ×%.1f（敵人血、攻 ×%.2f）") % [S2.THRONE_MUL, S2.throne_mul(kd)], 15, DIM))
 		var why = S2.throne_why(c, kd)
 		if why != "": vb.add_child(_rich(why, 16, RED if c.why != "done" else Color("#2e6b3a")))

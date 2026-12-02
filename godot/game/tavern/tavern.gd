@@ -226,8 +226,8 @@ static func tick(dt: float) -> void:
 	while _acc >= fs and n < 6:
 		_acc -= fs; n += 1
 		var r = meal()
-		if r.strike.size(): _toast(T("【罷工】%s：今晚唔做喇，除非有包子！", "【罷工】%s：今晚不幹了，除非有包子！") % "、".join(r.strike))
-		elif r.hungry.size(): _toast(T("%s 肚餓，產量減半——普通包子唔夠夜宵", "%s 肚子餓，產量減半——普通包子不夠當宵夜") % "、".join(r.hungry))
+		if r.strike.size(): _toast(T("【罷工】%s：今晚唔做喇，除非有包子！", "【罷工】%s：今晚不幹了，除非有包子！") % LocF.join(r.strike))
+		elif r.hungry.size(): _toast(T("%s 肚餓，產量減半——普通包子唔夠夜宵", "%s 肚子餓，產量減半——普通包子不夠當宵夜") % LocF.join(r.hungry))
 	# 有包子就自動幫罷工／肚餓嗰啲補返（唔使等下一更）
 	if t != null and not t.hunger.is_empty() and M.amt("m_bao") >= float(D().FEED_BAO): feed_now()
 	tick_list()

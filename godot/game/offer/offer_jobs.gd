@@ -87,7 +87,7 @@ static func begin(id: String) -> void:
 	if d != null: d["calm"] = J.num(d.calm) * float(cur.mod.get("calm", 1.0))
 	var main = Engine.get_main_loop().root.get_node_or_null("Main")
 	if main != null and main.has_method("show_toast"):
-		main.show_toast(T(["今晚燒貨人：%s。嚇走佢，佢就會燒%s落嚟！" % [npc_name(str(cur.target)), data().GOODS.get(str(cur.g[0]), {"n": ["嘢", "東西"]}).n[0]], "今晚燒貨人：%s。嚇走他，他就會燒%s下來！" % [npc_name(str(cur.target)), data().GOODS.get(str(cur.g[0]), {"n": ["嘢", "東西"]}).n[1]]]))
+		main.show_toast(LocF.t2("今晚燒貨人：%s。嚇走佢，佢就會燒%s落嚟！", [npc_name(str(cur.target)), data().GOODS.get(str(cur.g[0]), {"n": ["嘢", "東西"]}).n[0]], "今晚燒貨人：%s。嚇走他，他就會燒%s下來！", [npc_name(str(cur.target)), data().GOODS.get(str(cur.g[0]), {"n": ["嘢", "東西"]}).n[1]]))
 
 static func restore() -> void:
 	if _bak.is_empty(): return
@@ -136,7 +136,7 @@ static func on_end(sc) -> void:
 	if eqid != "":
 		pending["eq"] = eqid
 		var mn = Engine.get_main_loop().root.get_node_or_null("Main")
-		if mn != null and mn.has_method("show_toast"): mn.show_toast(T(["陽間仲燒埋一件名鬼裝備落嚟：%s〔%s〕！" % [EQd.name_of(eqid), EQd.grade_name(EQd.grade_of(eqid))], "陽間還燒了一件名鬼裝備下來：%s〔%s〕！" % [EQd.name_of(eqid), EQd.grade_name(EQd.grade_of(eqid))]]))
+		if mn != null and mn.has_method("show_toast"): mn.show_toast(LocF.t("陽間仲燒埋一件名鬼裝備落嚟：%s〔%s〕！", "陽間還燒了一件名鬼裝備下來：%s〔%s〕！", [EQd.name_of(eqid), EQd.grade_name(EQd.grade_of(eqid))]))
 	J.cl(J.G.get("save"), null, [])
 
 # 收工結算框收起之後先播（結算框喺劇情下面，唔好疊埋）
@@ -153,9 +153,9 @@ static func tick() -> void:
 	if SA is Dictionary:
 		for k in SPK: if not SA.has(k): SA[k] = SPK[k]
 	if J.t(p.get("fail")):
-		qx.call("_story", {"style": "talk", "bg": "office", "lines": [["小紙", [
-			"少爺，%s冇俾你嚇走。冇人驚，就冇人燒嘢。" % npc_name(str(p.job.target)),
-			"少爺，%s沒被你嚇走。沒人害怕，就沒人燒東西。" % npc_name(str(p.job.target))]]]})
+		qx.call("_story", {"style": "talk", "bg": "office", "lines": [["小紙", LocF.pair(
+			"少爺，%s冇俾你嚇走。冇人驚，就冇人燒嘢。",
+			"少爺，%s沒被你嚇走。沒人害怕，就沒人燒東西。", [npc_name(str(p.job.target))])]]})
 		return
 	for sc in scenes(p.job, p.got): qx.call("_story", sc)
 
@@ -176,33 +176,33 @@ static func scenes(j: Dictionary, got: Dictionary) -> Array:
 	var names_y = []; var names_z = []; var ov = []; var x = 0.36
 	for g in got:
 		var gd = G.get(g, {})
-		names_y.append("%s ×%d" % [gd.n[0], got[g]]); names_z.append("%s ×%d" % [gd.n[1], got[g]])
+		names_y.append("%s ×%d" % [gd.n[0], got[g]]); names_z.append("%s ×%d" % [LocF.s(gd.n[1]), got[g]])
 		ov.append({"spr": gd.get("spr", ""), "x": x, "y": 0.62, "h": 0.3, "shadow": false}); x += 0.16
 	var first = G.get(str(j.g[0]), {"n": ["紙紮", "紙紮"]}).n
 	var out = []
 	# ① 嚇到皮皮挫
 	var bl = []
 	for l in BED.get(tk, []): bl.append([nm if str(l[0]) == "" else str(l[0]), l[1]])
-	out.append({"style": "talk", "bg": "office", "title": T(j.name), "lines": [["旁白", ["凌晨三點。%s返到屋企，全屋燈都唔敢熄。" % nm, "凌晨三點。%s回到家，全屋的燈都不敢關。" % nm]]] + bl,
+	out.append({"style": "talk", "bg": "office", "title": T(j.name), "lines": [["旁白", LocF.pair("凌晨三點。%s返到屋企，全屋燈都唔敢熄。", "凌晨三點。%s回到家，全屋的燈都不敢關。", [nm])]] + bl,
 		"cg": {"0": {"k": "cg_ow_bed", "over": [{"spr": spr, "x": 0.66, "y": 0.95, "h": 0.55}]}}})
 	# ② 問米／請師傅
 	if str(j.how) == "master":
 		out.append({"style": "talk", "bg": "office", "lines": [
 			["林師傅", ["（搖一搖個銅鈴，望住個羅盤）嗯……呢位朋友唔係想害人。佢想要嘢。", "（搖一搖銅鈴，看著羅盤）嗯……這位朋友不是想害人。他想要東西。"]],
 			[nm, ["要乜？要幾多？我燒！我即刻燒！", "要什麼？要多少？我燒！我馬上燒！"]],
-			["阿福", ["（喺師傅耳邊吹一口凍氣）%s。要正貨。" % first[0], "（在師傅耳邊吹一口冷氣）%s。要正貨。" % first[1]]],
-			["林師傅", ["……佢話要%s。正貨。仲有，車馬費另計。" % first[0], "……他說要%s。正貨。還有，車馬費另計。" % first[1]]]],
+			["阿福", LocF.pair2("（喺師傅耳邊吹一口凍氣）%s。要正貨。", [first[0]], "（在師傅耳邊吹一口冷氣）%s。要正貨。", [first[1]])],
+			["林師傅", LocF.pair2("……佢話要%s。正貨。仲有，車馬費另計。", [first[0]], "……他說要%s。正貨。還有，車馬費另計。", [first[1]])]],
 			"cg": {"0": {"k": "cg_ow_master", "over": [{"spr": "npc_daoshi", "x": 0.3, "y": 0.95, "h": 0.55}, {"spr": spr, "x": 0.7, "y": 0.95, "h": 0.52, "flip": true}]}}})
 	else:
 		out.append({"style": "talk", "bg": "office", "lines": [
 			["靚姨", ["（抓一把米撒落枱）嚟喇嚟喇……佢話佢喺下面開舖，啲貨舊晒，冇客。", "（抓一把米撒在桌上）來了來了……他說他在下面開店，貨都舊了，沒客人。"]],
 			[nm, ["咁……佢想要乜？", "那……他想要什麼？"]],
-			["阿福", ["%s！最新款！" % first[0], "%s！最新款！" % first[1]]],
-			["靚姨", ["佢話要……%s？……我老人家唔識，你自己去紙紮舖問。問米費三百，唔收卡。" % first[0], "他說要……%s？……我老人家不懂，你自己去紙紮店問。問米費三百，不收卡。" % first[1]]]],
+			["阿福", LocF.pair2("%s！最新款！", [first[0]], "%s！最新款！", [first[1]])],
+			["靚姨", LocF.pair2("佢話要……%s？……我老人家唔識，你自己去紙紮舖問。問米費三百，唔收卡。", [first[0]], "他說要……%s？……我老人家不懂，你自己去紙紮店問。問米費三百，不收卡。", [first[1]])]],
 			"cg": {"0": {"k": "cg_ow_wenmi", "over": [{"spr": "npc_mimpo", "x": 0.28, "y": 0.95, "h": 0.5}, {"spr": spr, "x": 0.72, "y": 0.95, "h": 0.52, "flip": true}]}}})
 	# ③ 紙紮舖
 	out.append({"style": "talk", "bg": "office", "lines": [
-		["紙紮舖老闆", ["%s？有！今季陰間最潮。你係第三個嚟買，個個都話係「下面叫我買」。" % first[0], "%s？有！這季陰間最潮。你是第三個來買的，個個都說是「下面叫我買」。" % first[1]]],
+		["紙紮舖老闆", LocF.pair2("%s？有！今季陰間最潮。你係第三個嚟買，個個都話係「下面叫我買」。", [first[0]], "%s？有！這季陰間最潮。你是第三個來買的，個個都說是「下面叫我買」。", [first[1]])],
 		[nm, ["全部包起。快啲。", "全部包起來。快一點。"]]],
 		"cg": {"0": {"k": "cg_ow_shop", "over": [{"spr": spr, "x": 0.5, "y": 0.95, "h": 0.55}]}}})
 	# ④ 燒
@@ -210,7 +210,7 @@ static func scenes(j: Dictionary, got: Dictionary) -> Array:
 	out.append({"style": "talk", "bg": "office", "lines": [
 		[nm, ["（一路燒一路拜託）燒俾你喇……正貨嚟㗎……求下你唔好再嚟喇……", "（一邊燒一邊拜託）燒給你了……是正貨……求求你不要再來了……"]],
 		["旁白", ["火光入面，一陣青煙飄落陰間。", "火光裡，一陣青煙飄向陰間。"]],
-		["小紙", ["少爺！收到喇！%s！我即刻擺上冥牌坊！" % "、".join(names_y), "少爺！收到了！%s！我馬上擺上冥牌坊！" % "、".join(names_z)]]],
+		["小紙", LocF.pair2("少爺！收到喇！%s！我即刻擺上冥牌坊！", ["、".join(names_y)], "少爺！收到了！%s！我馬上擺上冥牌坊！", [LocF.join(names_z)])]],
 		"cg": {"0": {"k": "cg_ow_burn", "over": bover}}})
 	return out
 

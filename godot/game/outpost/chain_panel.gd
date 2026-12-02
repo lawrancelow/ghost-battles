@@ -372,7 +372,7 @@ func _where(mid: String) -> String:
 					if mk_state(mk).get("past", false): suf += S("cp_w_past", "・已拔營", "・已拔營")
 					suf = "（%s）" % suf
 		o.append(mk_name(mk) + suf)
-	return "、".join(o) if o.size() else S("cp_w_none", "冇", "沒有")
+	return LocF.join(o) if o.size() else S("cp_w_none", "冇", "沒有")
 
 func _uses_names(mid: String) -> Array:
 	var o = []
@@ -421,7 +421,7 @@ func _row(mid: String) -> Control:
 			chip.add_child(_icon(str(m), 24))
 			chip.add_child(_lbl("%s×%s" % [M.name(str(m)), qty(J.num(ins[m]))], 14, INK, 900))
 	var un = _uses_names(mid)
-	v.add_child(_wl(S("cp_uses", "用嚟做：%s", "用來做：%s") % "、".join(un) if un.size() else S("cp_uses0", "用嚟做：冇上層要佢，直接賣俾鬼", "用來做：沒有上層需要，直接賣給鬼"), 14, INK if ok else DIMC))
+	v.add_child(_wl(S("cp_uses", "用嚟做：%s", "用來做：%s") % LocF.join(un) if un.size() else S("cp_uses0", "用嚟做：冇上層要佢，直接賣俾鬼", "用來做：沒有上層需要，直接賣給鬼"), 14, INK if ok else DIMC))
 	if is_gear(mid):
 		var gd = M.D().GEAR[mid]
 		v.add_child(_wl(S("cp_gear", "裝備：攻 +%s　防 +%s　血 +%s", "裝備：攻 +%s　防 +%s　血 +%s") % [qty(J.num(gd.get("atk", 0))), qty(J.num(gd.get("def", 0))), qty(J.num(gd.get("hp", 0)))] + "（%s）" % S("gear_tip", "買咗嘅鬼會留低做義勇軍，幫手守村", "買了的鬼會留下當義勇軍，幫忙守村"), 14, Color("#2f5a8c"), 900))

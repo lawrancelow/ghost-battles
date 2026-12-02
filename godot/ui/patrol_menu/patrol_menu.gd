@@ -133,7 +133,7 @@ func _render_prep(keep := false) -> void:
 			var el = UIKit.label("＋\n帶隊主管", 15, DIM); el.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; el.mouse_filter = Control.MOUSE_FILTER_IGNORE; inner.add_child(el)
 		var ii = i; slot.pressed.connect(func(): pick_lead(ii)); lr.add_child(slot)
 	var crew: Array = m(M, "crewList")
-	vb.add_child(UIKit.rich("組員 [b]%d[/b]／編制 %s（民宅越高級編制越多）　陰兵 %s 隊（每 25 個一隊，最多 4 隊）" % [crew.size(), J.str(m(M, "crewCap")), J.str(m(M, "troopTeams"))], 14, DIM))
+	vb.add_child(UIKit.rich(LocF.f("組員 [b]%d[/b]／編制 %s（民宅越高級編制越多）　陰兵 %s 隊（每 25 個一隊，最多 4 隊）", [crew.size(), J.str(m(M, "crewCap")), J.str(m(M, "troopTeams"))]), 14, DIM))
 	if crew.size():
 		var fl = HFlowContainer.new(); fl.add_theme_constant_override("h_separation", 6); fl.add_theme_constant_override("v_separation", 6); vb.add_child(fl)
 		for c in crew: fl.add_child(_crew_chip(c))
@@ -145,9 +145,9 @@ func _render_prep(keep := false) -> void:
 	var poached = all.filter(func(x): return J.t(J.gp(x, "poached"))).size()
 	if busy or tired or poached:
 		var note = ""
-		if busy: note += "%d 隻派了工，留在村裡做事。" % busy
-		if tired: note += "%d 隻過勞請病假（在村裡休息會慢慢恢復）。" % tired
-		if poached: note += "[color=#c2362b][b]%d 隻被 Bryan 挖角[/b][/color]：在巡邏中打贏 Bryan 部門就能搶回來。" % poached
+		if busy: note += LocF.f("%d 隻派了工，留在村裡做事。", [busy])
+		if tired: note += LocF.f("%d 隻過勞請病假（在村裡休息會慢慢恢復）。", [tired])
+		if poached: note += LocF.f("[color=#c2362b][b]%d 隻被 Bryan 挖角[/b][/color]：在巡邏中打贏 Bryan 部門就能搶回來。", [poached])
 		vb.add_child(UIKit.rich(note, 14, DIM))
 	# 區域
 	var chs: Array = g("CHAPTERS")
@@ -189,7 +189,7 @@ func _region_card(ci: int) -> Control:
 	var vb = VBoxContainer.new(); vb.add_theme_constant_override("separation", 6); pc.add_child(vb)
 	var mi = m(M, "mapInfo", [ci]) if J.gp(M, "mapInfo") != null else {}
 	if not (mi is Dictionary): mi = {}
-	var name := "%s・%s" % [J.str(mi.name), J.str(J.gp(ch, "name"))] if mi.has("name") else "第%s區・%s" % [CN[ci], J.str(J.gp(ch, "name"))]
+	var name := ("%s・%s" % [LocF.s(J.str(mi.name)), LocF.s(J.str(J.gp(ch, "name")))]) if mi.has("name") else LocF.f("第%s區・%s", [LocF.cn_num(CN, ci), J.str(J.gp(ch, "name"))])
 	if not open:
 		var lh = HBoxContainer.new(); vb.add_child(lh)
 		var li = UIKit.rich("[b]%s[/b]\n[font_size=14]%s[/font_size]" % [name, T("打完上一張地圖嘅總監先開放", "打完上一張地圖的總監才開放")], 17, Color(INK, 0.55)); li.size_flags_horizontal = Control.SIZE_EXPAND_FILL; lh.add_child(li)
@@ -202,7 +202,7 @@ func _region_card(ci: int) -> Control:
 	var stg = stages[min(2, n)]; var need = J.str(m(g("GP"), "stageNeed", [stg, m(M, "sidOf", [ci, min(2, n)])]))
 	var req = J.str(J.gp(stages[0], "req"))
 	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8); vb.add_child(hb)
-	var info = UIKit.rich("[b]%s[/b]\n[font_size=14]地頭 %d/9　地標 %d/%d　主線 %d/3　%s %s　需村長 Lv%s[/font_size]" % [name, kn, lmn, lmt, n, T("建議鬼力", "建議鬼力"), need, req], 17, INK)
+	var info = UIKit.rich(LocF.tpl("[b]%s[/b]\n[font_size=14]地頭 %d/9　地標 %d/%d　主線 %d/3　%s %s　需村長 Lv%s[/font_size]") % [name, kn, lmn, lmt, n, T("建議鬼力", "建議鬼力"), need, req], 17, INK)
 	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(info)
 	var fl = VBoxContainer.new(); fl.add_theme_constant_override("separation", 4); fl.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(fl)
 	var faci: Array = m(M, "faci"); var tn = J.gp(J.gp(M, "TNAME"), ci)
@@ -210,7 +210,7 @@ func _region_card(ci: int) -> Control:
 		if J.str(J.gp(f, "t")) != "station": continue
 		var z = J.num(J.gp(f, "z"))
 		if z != st0 and not J.t(J.gp(sta, J.str(z))): continue
-		var lab = "出發" if z == st0 else "%s站" % J.str(J.gp(tn, m(M, "terOf", [z])))
+		var lab = "出發" if z == st0 else LocF.f("%s站", [J.str(J.gp(tn, m(M, "terOf", [z])))])
 		var cci = ci; var zz = z
 		fl.add_child(_btn(lab, "gold" if (cur and z == st0) else "", true, func(): go(cci, zz)))
 	# 分村（D 線 Garrison autoload；未有就唔顯示）
@@ -235,7 +235,7 @@ func _open_garrison(ci: int) -> void:
 func _map_lines(vb: VBoxContainer, mi: Dictionary) -> void:
 	var sep = ColorRect.new(); sep.color = Color(LINE, 0.6); sep.custom_minimum_size = Vector2(0, 1); vb.add_child(sep)
 	vb.add_child(UIKit.rich(_N("[color=#6e5838]%s[/color]\n%s" % [J.str(mi.env), J.str(mi.intro)]), 15, INK))
-	var boss = "、".join(mi.get("boss", []))
+	var boss = LocF.join(mi.get("boss", []))
 	var ok = J.t(mi.get("eqGot"))
 	var tag = "[bgcolor=#2e7d4f][color=#fff] %s [/color][/bgcolor]" % T("已得", "已得") if ok else "[bgcolor=#8a7a5a][color=#fff] %s [/color][/bgcolor]" % T("未得", "未得")
 	vb.add_child(UIKit.rich(_N("[b]%s[/b]　%s\n%s ＋ %s" % [T("通關獎勵", "通關獎勵"), tag, boss, J.str(mi.eq)]), 16, INK))
@@ -298,7 +298,7 @@ func _show_gear(keep := false) -> void:
 	for k in ["wea", "arm", "acc"]:
 		var kk = k; var b = _btn(J.str(J.gp(slots, k)), "gold" if gear_tab == k else "", false, func(): gear_tab = kk; _show_gear()); b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; tabs.add_child(b)
 	var items: Array = J.gp(s, "items"); var mine = items.filter(func(it): return J.str(J.gp(it, "slot")) == gear_tab)
-	body.add_child(UIKit.label("我的%s（%d）" % [J.str(J.gp(slots, gear_tab)), mine.size()], 18, INK, "serif", 900))
+	body.add_child(UIKit.label(LocF.f("我的%s（%d）", [J.str(J.gp(slots, gear_tab)), mine.size()]), 18, INK, "serif", 900))
 	var who = (J.gp(S, "ghosts") as Array).filter(func(x): var q = J.str(J.gp(x, "q")); return q == "名" or q == "主")
 	for it in mine: body.add_child(_item_card(it, who, true))
 	if mine.is_empty(): _p("還沒有。在下面打造。")
@@ -383,9 +383,9 @@ func _item_card(it, who: Array, mine: bool) -> Control:
 		var upf = func():
 			if not J.t(m(GM, "canPayAll", [uc])): return
 			m(GM, "payAll", [uc]); J.sp(it, "lv", J.num(J.gp(it, "lv")) + 1)
-			m(g("Fx"), "toast", ["%s 升到 Lv%s" % [J.str(m(GM, "nameOf", [it])), J.str(J.gp(it, "lv"))]]); save(); _show_gear(true)
+			m(g("Fx"), "toast", [LocF.f("%s 升到 Lv%s", [J.str(m(GM, "nameOf", [it])), J.str(J.gp(it, "lv"))])]); save(); _show_gear(true)
 		row.add_child(_btn("升級", "gold", true, upf, can))
-		vb.add_child(UIKit.rich("[font_size=13]升級：%s[/font_size]" % _cost_bb(uc), 13, DIM))
+		vb.add_child(UIKit.rich(LocF.tpl("[font_size=13]升級：%s[/font_size]") % _cost_bb(uc), 13, DIM))
 	else:
 		row.add_child(UIKit.label("滿級", 14, DIM, "sans", 900))
 	return pc
@@ -396,7 +396,7 @@ func _craft_card(it: Dictionary, open: bool) -> Control:
 	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8); vb.add_child(hb)
 	var ic = _icon(it); if ic: ic.modulate = Color(1, 1, 1, 1 if open else 0.45); hb.add_child(ic)
 	var c = int(it.c); var f = J.str(it.f)
-	var info = UIKit.rich("[color=%s][b]%s[/b][/color]  [i]%s[/i]\n[font_size=13]%s[/font_size]" % [fcol(f), J.str(m(GM, "nameOf", [it])), J.str(m(GM, "mapName", [c])) if J.gp(GM, "mapName") != null else "第%s區" % CN[c], J.str(m(GM, "effText", [it]))], 16, INK if open else Color(INK, 0.55))
+	var info = UIKit.rich("[color=%s][b]%s[/b][/color]  [i]%s[/i]\n[font_size=13]%s[/font_size]" % [fcol(f), J.str(m(GM, "nameOf", [it])), LocF.s(J.str(m(GM, "mapName", [c]))) if J.gp(GM, "mapName") != null else LocF.f("第%s區", [LocF.cn_num(CN, c)]), LocF.s(J.str(m(GM, "effText", [it])))], 16, INK if open else Color(INK, 0.55))
 	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(info)
 	if not open:
 		vb.add_child(UIKit.rich("[font_size=13]巡到這區才解鎖[/font_size]", 13, DIM)); return pc
@@ -409,7 +409,7 @@ func _craft_card(it: Dictionary, open: bool) -> Control:
 		var uid = J.num(J.gp(s, "uid")); J.sp(s, "uid", uid + 1)
 		var ni = {"id": "e" + str(int(uid)), "slot": gear_tab, "c": float(c), "f": f, "lv": 1.0, "who": null}
 		(J.gp(s, "items") as Array).append(ni)
-		m(g("Fx"), "toast", ["打造了 <b>%s</b>" % J.str(m(GM, "nameOf", [ni]))])
+		m(g("Fx"), "toast", [LocF.f("打造了 <b>%s</b>", [J.str(m(GM, "nameOf", [ni]))])])
 		var snd = g("Sound"); if snd != null: m(snd, "play", ["gong"])
 		save(); _show_gear(true)
 	row.add_child(_btn("打造", "", true, mkf, can))

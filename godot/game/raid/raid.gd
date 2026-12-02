@@ -468,7 +468,7 @@ static func cost_txt(c: Dictionary) -> String:
 	var RN = {"planks": L("棺材板", "棺材板"), "coins": L("冥幣", "冥幣"), "wood": L("槐木", "槐木"), "rice": L("糯米", "糯米"), "buns": L("壽包", "壽包")}
 	var a = []
 	for k in c: a.append("%s ×%d" % [RN.get(k, k), int(c[k])])
-	return "、".join(a)
+	return LocF.join(a)
 
 # ================= 親自迎戰（大地圖戰鬥 kind raid，落點＝目標） =================
 static func can_fight() -> bool:

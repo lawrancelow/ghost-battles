@@ -379,7 +379,7 @@ static func on_sortie_win(e: Dictionary, first: bool, good := false) -> Dictiona
 	var mhl = load("res://game/soul/soul_up.gd").drop_ring(r + 1)   # [soul_up] 第 4 圈：冥火
 	if mhl != "": parts.append(mhl)
 	var fr = _fr(); fr.n[key] = float(wins_today(key) + 1)
-	var line = L("魂魄：", "魂魄：") + "、".join(parts)
+	var line = L("魂魄：", "魂魄：") + LocF.join(parts)
 	if good and k != "" and guard_live(e) and (not v2 or (out.has("tier") and not J.t(out.get("first_kill")))): line += L("（打得好 +%d）", "（打得好 +%d）") % GOOD_BONUS
 	if mul < 0.99: line += L("（怨氣已散 ×%s）", "（怨氣已散 ×%s）") % ("½" if mul >= 0.5 else "¼")
 	for kk in was_ready:
@@ -585,7 +585,7 @@ static func roster_entry(g, e: Dictionary) -> void:   # native/game.gd n_roster 
 	var k = J.str(J.gp(g, "k"))
 	if not is_ghost(k) or J.str(J.gp(g, "q")) != "名" or st() == null: return
 	var r = rank(k)
-	var t = L("%s品・職級：%s", "%s品・職級：%s") % [pin(k), rank_name(r)]
+	var t = L("%s品・職級：%s", "%s品・職級：%s") % [LocF.pin(pin(k)), rank_name(r)]   # [i18n] 品級單字 → 外語出全名
 	if r < RANK_MAX: t += L("　升職魂魄 %d/%d", "　升職魂魄 %d/%d") % [souls(k), rank_cost(k, r + 1)]
 	e.extra.append(["#b07a1f", t])
 	var cap = cap_of(g)
@@ -677,8 +677,8 @@ static func migrate(s: Dictionary, o: Dictionary) -> void:
 				lines.append(L("%s嘅黃紙仲喺祭壇：可以重新招魂", "%s的黃紙還在祭壇：可以重新招魂") % gname(k))
 			else: keep.append(x)
 		pr["gone"] = keep
-	o["mig_note"] = "；".join(lines)
-	if lines.size() > 0: pending_toast = L("【祭壇開張】", "【祭壇開張】") + "；".join(lines)
+	o["mig_note"] = LocF.join(lines, "；")
+	if lines.size() > 0: pending_toast = L("【祭壇開張】", "【祭壇開張】") + LocF.join(lines, "；")
 	LOG.append(["migrate", lines])
 
 # ======================= 舊直接加入途徑 → 送魂魄（wrap joinGhost） =======================

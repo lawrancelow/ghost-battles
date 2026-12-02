@@ -257,7 +257,7 @@ static func kings() -> Array:   # [{k, ks:[掉魂魄嘅名鬼], ci, si, sid, nam
 			for k in J.iter(st.get("en")):
 				var kk = J.str(k)
 				if kk != b and SOUL.story(kk) and SOUL.is_ghost(kk) and not (kk in ks): ks.append(kk)
-			var nm = "、".join(ks.map(func(q): return SOUL.gname(q))) if ks.size() > 1 else SOUL.gname(b)
+			var nm = LocF.join(ks.map(func(q): return SOUL.gname(q))) if ks.size() > 1 else SOUL.gname(b)
 			out.append({"k": b, "ks": ks, "ci": ci, "si": si, "sid": "%d-%d" % [ci + 1, si + 1], "name": nm})
 	return out
 static func king(k: String) -> Dictionary:
@@ -355,7 +355,7 @@ static func on_throne_end(k: String, win: bool) -> Dictionary:
 		var g = SOUL.gain(J.str(kk), THRONE_SOULS, "throne")
 		parts.append(SOUL._gain_txt(g))
 	rep.head = L("王座重遊：%s 再打低一次！", "王座重遊：%s 再次擊敗！") % str(kd.get("name", k))
-	rep.reward = L("魂魄：", "魂魄：") + "、".join(parts)
+	rep.reward = L("魂魄：", "魂魄：") + LocF.join(parts)
 	rep.lost.append(rep.reward)
 	LOG.append(["throne_end", k, true, parts])
 	_toast(rep.head + "　" + rep.reward)

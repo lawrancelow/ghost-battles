@@ -646,7 +646,7 @@ static func comp_goals(sim) -> void:
 		if cc > 0.0:
 			sim.add_coins(cc)
 			sim.ev.append({"k": "claim", "i": i, "coins": cc, "comp": true})
-			toast(("目標改制，獎勵照發：+%s" if not MK.yue() else "目標改制，獎金照派：+%s") % MD.fmt(cc), "#ffe9a0")
+			toast((LocF.tpl("目標改制，獎勵照發：+%s") if not MK.yue() else "目標改制，獎金照派：+%s") % MD.fmt(cc), "#ffe9a0")
 
 # ================= 按章價格（各章基價 × 街階倍率） =================
 static func price_on() -> bool: return on() and J.t(D().get("price_rebase", 1))
@@ -698,9 +698,9 @@ static func ghost_value(sim, gid) -> Dictionary:   # 呢隻鬼而家喺村／攤
 	if r.get("out") is Dictionary:
 		for mid in r.out:
 			var q = J.num(r.out[mid]) / w * 10.0
-			v2 += q * CM.price(str(mid)); parts.append("%s %d" % [CM.name(str(mid)), int(round(q))])
+			v2 += q * CM.price(str(mid)); parts.append("%s %d" % [LocF.s(CM.name(str(mid))), int(round(q))])
 	var nm = CB.bname(p) if not CB.def(p).is_empty() else p
-	return {"coins": v2, "txt": nm + ("（少產 " + "、".join(parts) + "）" if parts.size() else "")}
+	return {"coins": v2, "txt": LocF.s(nm) + ((LocF.s("（少產 ") + LocF.join(parts) + LocF.close_for(LocF.s("（少產 "))) if parts.size() else "")}   # [i18n] 外語：譯名＋該語言分隔／括號
 
 # ================= 客流（加班平衡用嘅參數） =================
 # 冇呢個之前：客人每 2.2–4 秒嚟一位、排隊最多 4 位，收入俾客流卡死，加班產量 ×2 都賣唔出（實測唔加班都有 95%）。
