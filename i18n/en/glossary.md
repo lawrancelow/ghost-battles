@@ -1,4 +1,4 @@
-# 《過勞鬼大作戰》英文術語表 (EN Glossary) v5 — 2026-12-02（第四批跨 part 統一後；v4 第三批統一；v3 跨批同步；v2 2026-11-30）
+# 《過勞鬼大作戰》英文術語表 (EN Glossary) v6 — 2026-12-02（第五批跨 part 統一後；v5 第四批統一；v4 第三批統一；v3 跨批同步；v2 2026-11-30）
 
 > 狀態：**定** = 英文組定譯；**提** = 提案，人名／遊戲名等要老闆拍板；**待** = 未見上下文，等程序組抽字後補。
 > 改動任何「定」條目都要同步通知審稿和其他語種組。
@@ -419,3 +419,79 @@ Ghost Fire、Fox Spirit、White-Haired Jiangshi、Unrotting Bones、Ghost Wall�
 | 上火／熱氣 | heaty | | 大馬英文 |
 | 離子燙／跌打館 | rebonding／bonesetter | | |
 | 普通凍檸茶（旱魃、中暑鬼等） | iced lemon tea | | D18；Mae Nak 長臂梗先用 lime |
+
+## J. 第五批新定譯名（data p1–p4，統籌 12-02 跨 part 統一後，定）
+
+> 「勿用」欄＝第五批或之前出現過、已統一走嘅譯法，之後任何批次唔好再用。
+
+### J1. 戰鬥、系統術語
+| 中文 | 英文 | 勿用 | 備註 |
+|---|---|---|---|
+| 嚇彈起 | **leap in fright**（名詞 fright leap；「對嚇彈起目標追擊」＝follow-up strike on targets leaping in fright） | **knocked up**（美式俚語＝搞大肚）、knocked up in fright | 全庫殘留 0；「踢上半空」照字面 launches into the air 可以 |
+| 追擊 | follow-up strike／follow-up | | 技能說明統一句式 |
+| 嚇退 | fright knockback／frighten back | | 跟 batch3 |
+| 能量（技能能量） | **energy**（細楷）；削能量＝drain energy；開場能量＝starting energy | Energy（句中大寫）；同 Fear 混用 | **同嚇氣 Fear 分開**；套裝屬性欄「儲能」＝Energy gain（屬性標籤可大寫，同 ATK／HP） |
+| 怕意（嚇樓資源） | **Dread** | Fear | 刻意同嚇氣分開 |
+| 應對標籤 削／定／刺／收／掃／破／拉／回 | **"Sap"／"Steady"／"Pierce"／"Seal"／"Sweep"／"Break"／"Pull"／"Heal"**；遠＝Ranged；照＝Reveal | | 跟 ab_icon.gd 正名；UI 批照用。batch1 鬼技名「削嚇氣」仍＝Fear Drain（唔同嘢） |
+| 裝備品級 凡／良／精／名／絕 | **Common／Fine／Superior／Famous／Legendary** | Ordinary、Rare、Epic | 凡、名喺 UI 批（GRADE_N[0]／[3]）照用 |
+| 裝備欄 武器／護身／隨身物／專屬物／掛繩 | Weapon／Armor／Accessory／Signature／Lanyard | | patrol 衣服（arm）建議 Clothing；陰兵 SLOT_N 交程序組確認顯示位（D33） |
+| 套裝效果 | "2 pcs: ..."／"3 pcs: ..."；攻＝ATK、攻速＝ATK SPD、血＝HP、受治療＝Healing received、受傷＝Damage taken | | |
+| 戰鬥狀態 定身／封口／驚逃／嘲諷／護盾／斬殺／大招／讀條 | root／silence／flee in fear／taunt／shield／execute／ultimate／channel | | 程序組介面如已有狀態字串以介面為準 |
+| 免疫控制／易傷（受傷 +X%） | immune to crowd control／take +X% damage | | |
+| 屬性 力／智／武 | Strength／Intelligence／Might | | 嚇功＝Scare；陰氣＝yin energy；巡陰＝Night Patrol |
+| 機制警告 MECH | 再生 Regen／分身 clones／反傷 reflect damage (thorns)／召喚 minion／嚇氣光環 Fear Aura／屍變 rises again／散骨 bone-scatter／殼 Shell／突襲 ambush／迷魂 charm／隱 invisible／霸體 Unstoppable／飛 Airborne | | 軍團主題用短版：Regen / Lifesteal、Drag / Rush、Thorns / Fears Fire 等 |
+| 洩氣 | deflate | | |
+| 拔營／分村／地頭王 | Break Camp（動作 breaking camp）／branch village／turf boss | | |
+| 市集考核 | Market Inspection N | | |
+| 陣營素材 饞念／懶念／怨念 | Craving／Sloth／Grudge | | |
+| 時段（PH） 凶鬼／收編／掉落 | Fierce ghosts／Recruit／Drops | | 遊魂＝Wandering Souls |
+| 里程碑 熟手／老手／師傅／老字號 | Skilled／Veteran／Master／Time-Honored | | 傳說老字號仍＝Legendary Institution |
+| 鎮宅／陰門 | house guardian（未破＝still up）／the Yin Gate | | 拿督公 Datuk Kong shrine、門神 door gods、紅紙符 red paper talisman |
+| 牽絆／拍檔 | Bad fit／Squabbling／Natural fit!／No night shifts／In sync；Impermanence duo／Paper Duo／Hop Squad／Master and apprentice／Nanyang sisters | Black and White pair | D32 精神 |
+
+### J2. 兵種、地點、物品
+| 中文 | 英文 | 勿用 | 備註 |
+|---|---|---|---|
+| 遊魂兵 | **Wandering Soul troops** | wandering soul troops、Wandering Soul soldier | 統籌 12-02 |
+| 遊魂（鬼種／兵種） | **Wandering Soul(s)**（大寫） | wandering soul(s)（指鬼種時）、Drifting Souls | 第三批 6 處細楷已改；街道裝置「遊魂飄蕩」＝Wandering Souls Adrift。batch1 頭目名「X 遊魂頭目」＝X Wanderer Boss、遊魂阿強＝Ah Keung the Wanderer 照舊 |
+| 員工證／職員證／工作證／工牌 | **staff ID** | staff badge、staff pass、work pass、company ID | 掛繩裝備：Intern ID／Full-Time Staff ID／Team Lead ID／Supervisor ID／Manager ID／Director ID；batch1 Staff ID Lanyard |
+| 老大（手下叫頭目） | **the boss**（直呼 Boss） | Big Brother（Orwell 聯想） | 弟弟信「哥：」＝Brother:；batch1 鬼名「大佬鬼」Big Brother Ghost 係另一回事，照舊 |
+| 餓鬼王大宅／大宅後廚 | **Hungry Ghost King's Manor**／**Manor Back Kitchen** | Mansion、manor（細楷作專名） | Mansion 留畀 Paper Mansion（D11） |
+| 餓鬼王的三層鐵飯盒 | **Hungry Ghost King's Three-Tier Tiffin**（說明句 a tiffin） | lunch box（指餓鬼王物時） | Tiffin 專屬；巡陰普通武器「三層鐵飯盒」＝Three-Tier Lunch Box；媽燒嘅＝lunch box |
+| 椰殼／椰殼山 | coconut shell／**Coconut Shell Mountain** | Coconut Husk | 跟 Coconut-Shell Charcoal |
+| 三層洋樓 | **Paper Three-Story Villa**（DECO：Paper Three-Story Villa (One Unit)） | Three-Story Mansion | batch1 DECO 名已改 |
+| 甘榜竹林 | Kampung Bamboo Grove | kampung bamboo grove | batch1 資源區名 |
+| 水稻田邊 | Edge of the Rice Paddy | Paddy's Edge（Paddy 係蔑稱） | |
+| 黑白無常值班室 | Impermanence Duty Room | | 地頭名短版 |
+| 歷任董事油畫 | Portraits of Past Board Members | Portraits of Past Directors | Director 係職級 |
+| 地圖七 龍脈十八洞墓園 | Map 7: Dragon Vein 18-Hole Cemetery；Map 12 (Finale) | | 十八洞＝高爾夫梗 |
+| 白蠟木槍 | Waxwood Spear | White Wax Wood Spear | |
+| 陰兵兵種 刀盾手／長兵 | Sword-and-Shield／Polearm | | |
+| 地區 REG | China／Japan／Europe／Korea／Malay/Indonesia／Thailand/Philippines/India／Original Accident Ghosts | | codex LIST[].reg 七字照留中文（查表鍵） |
+| 番鬼（N30 地區） | "Foreign ghosts"（加引號） | | |
+| 陽間包裹物品 | 一律 Paper X（Paper Mailbox、Paper 4D Ticket、Paper Aircon…）；大包＝Mega Pack | | 紙紮大屋＝Paper Mansion；跑步機梗＝Luxury Paper Cardio Machine |
+| 材料欄 | 「＋」→「 + 」，材料名 Title Case 跟 batch1 | | 新：Pagoda Blossoms、Incense Ash、Mirror Shards、Cinnabar、Peachwood、Salted Eggs、Gold Foil Paper… |
+| 都市傳說 hashtag／KOL 帳號 | #UrbanLegendBusted、@RuinsNightWalker 等（ASCII、無空格） | | |
+
+### J3. 人物、稱呼、固定句
+| 中文 | 英文 | 勿用 | 備註 |
+|---|---|---|---|
+| 阿Ken／小晴／美美／阿福哥 | Ah Ken／Siu Ching／Mei Mei／Brother Fook | | |
+| 陳伯（組屋）／芳姐（店屋裁縫） | Old Uncle Chan／Sister Fong | | |
+| 雜鬼名 NICKS | Ah Keung、Ah Bun、Ah Kuen、**Ah Hou**、Ah Lin、Ah Lung、Ah Ling、**Ah Fatt**、Ah Fai、Ah Ying、Ah Tak、Ah Kit、Ah Kwai、Ah Sau、Ah Chun、Ah Wah、Ah Mui、Ah Ben、Ah Choi、Ah Hei、Ah Wong | Ah Ho、Ah Fat | I2 |
+| 寄件人 | Groupmate Ah Sze／University Student Affairs Office／Boss Wong's HR Department | | |
+| 信件稱呼 | Dear Student Ah Fook:／Dear Mr. Chan Tai Fook:；家書 "Ah Fook: ... —Mom" | | 寄錯地址：陳大富＝Mr. Chan Tai Fu |
+| 走數被捉 TEMPERS.caught[1]（別報警／別囂張） | **Don't call the cops! I'll pay, I'll pay!**（兩個變體同一句） | Don't get cocky! | 粵「唔好報串」應係「報差」錯字，交中文組 |
+| 牛頭「我的角不是拿來插隊的」 | My horns aren't for butting in line. | cutting in line（失雙關） | |
+| 賭鬼／煙鬼（lore 俗稱句） | "Gambler ghost"／"Chain-smoker ghost"（對返鬼名） | Gambling ghost、Smoke ghost | |
+| 本作原創： | Original to this game: | | |
+| 「本作把這個說法變成一隻真的鬼」 | This game turns it into an actual ghost. | | 玩家內容，保留 |
+| KS 出處（D33） | From the dark supernatural stand-up KSxx, "標題": … | | KS08 "Don't Look Up"、KS111、KS115 "Don't Make Me Say It Twice" |
+| 倭寇免責（D33） | No ethnic caricature is intended. | | 地痞：(not based on any real gang) |
+| 古惑仔 | gu waak jai（a triad punk） | gu wat jai | |
+| 二房東自動回覆「收到」 | Copy that | | D22 |
+| 共用「不怕電話：自己就是因為電話死的」 | ...a phone is what killed **them** | him | 多隻鬼共用，用 them（第三、五批一齊改） |
+| 白骨精「人家」 | a girl（A girl just wants to...） | | |
+| 本將軍／本王／朕 | this general／this prince／Our（帝王第一人稱複數） | | 本官＝this official |
+| 時間溫度 | 36-degree Celsius heat；4 degrees | ° 符號 | 字型冇 ° |
+

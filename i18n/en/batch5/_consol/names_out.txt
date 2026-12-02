@@ -1,0 +1,156 @@
+## 安全帽 => Safety Helmet  [8]
+     ('b5p1', 'data.6751f55831', '本作原創：騎摩托車趕外賣，綠燈都還沒亮。安全帽倒是保住了。', 'Original to this game: rushing a food delivery on a motorbike, before the light had even turned green. The hel')
+     ('b5p1', 'data.90a64c4569', '頭戴式。安全帽倒是保住了。', 'Headgear. The helmet survived, at least.')
+     ('b5p2', 'data.7aa7274810', '阿福：你媽給你燒了一台跑車，我覺得太招搖。我給你燒一台摩托車，你沒考駕照，這台不用牌，下面', "Ah Fook: Your mom burned you a sports car. Too flashy, I think. I'm burning you a motorbike. You never got you")
+     ('b5p2', 'data.6b4fcdd85a', '阿福：你媽給你燒了一台跑車，我覺得太招搖。我給你燒一台摩托車，下面塞車也鑽得過去。安全帽記', "Ah Fook: Your mom burned you a sports car. Too flashy, I think. I'm burning you a motorbike. It'll squeeze thr")
+## 董事會 => The Board  [5]
+     ('b5p1', 'data.9bafcb07c2', '董事會每人一個，你那個裡面只有會議紀錄。', 'One for every board member. Yours has nothing in it but meeting minutes.')
+     ('b5p3', 'data.b790c38191', '提醒：明早九點董事會，請準備本季業績。', "Reminder: board meeting tomorrow at 9 a.m. Please prepare this quarter's results.")
+     ('b5p4', 'data.eb0c6b5776', '阿Ken，明早九點董事會，PPT 再改一版。', 'Ah Ken, board meeting 9 a.m. tomorrow. One more round on the PPT.')
+     ('b5p4', 'data.aadb8944f4', '董事會PPT_第23版（截圖）', 'Board_PPT_v23 (screenshot)')
+## 鬼都怕 => Even Ghosts Fear It  [3]
+     ('b5p1', 'data.0f37be7d76', '鬼都怕我，你為什麼不怕？……哦，原來你還沒死。', "Ghosts fear me. Why don't you? ...Oh. You're not dead yet.")
+     ('b5p1', 'data.3190653700', '《聊齋志異·章阿端》：「人死為鬼，鬼死為聻。鬼之畏聻，猶人之畏鬼也。」連鬼都怕他。', 'From Pu Songling\'s Strange Tales from a Chinese Studio, "Zhang A-duan": "When a man dies he becomes a ghost; w')
+     ('b5p4', 'data.40ad5c5cac', '聞到榴槤味，哪隻鬼都怕。', 'One whiff of durian and every ghost runs scared.')
+## 榴槤味 => Durian Stink  [3]
+     ('b5p1', 'data.cd340cc6dd', '身上永遠有陣榴槤味。', 'Always smells faintly of durian.')
+     ('b5p4', 'data.708608606c', '（整個房間突然一陣榴槤味）', '(The whole room suddenly reeks of durian)')
+     ('b5p4', 'data.40ad5c5cac', '聞到榴槤味，哪隻鬼都怕。', 'One whiff of durian and every ghost runs scared.')
+## 義莊後院 => Coffin Home Back Courtyard  [3]
+     ('b5p3', 'data.c4b2feda24', '一排腳印、停棺長廊，和義莊後院……', "A row of footprints, the long coffin hall, and the Coffin Home's back courtyard...")
+     ('b5p3', 'data.4bc51f1823', '義莊後院掛著一面銅鑼。以前趕屍的人一邊走一邊敲，叫夜行的路人避一避。', "A gong hangs in the Coffin Home's back courtyard. Corpse drivers used to strike it as they walked, so traveler")
+     ('b5p3', 'data.6c31a2bcbf', '義莊後院掛著一面銅鑼。以前趕屍的人一路走一路敲，叫夜裡趕路的人避一避。', "A gong hangs in the Coffin Home's back courtyard. Corpse drivers used to strike it as they walked, so traveler")
+## 影印機 => Photocopier  [3]
+     ('b5p4', 'data.a45ba739fd', '聽說 23 樓半夜影印機會自己印東西', 'Heard the copier on 23F prints stuff by itself at midnight')
+     ('b5p4', 'data.aeeb6832f7', '23樓 影印機 半夜 自己印', '23F copier midnight prints by itself')
+     ('b5p4', 'data.b7e93a89cb', '（影印機玻璃上，印出了一個頭）', '(A head comes out printed on the copier glass)')
+## 借過借過 => Excuse Me, Coming Through  [2]
+     ('b5p1', 'data.b6ddbfd94f', '借過借過！我趕單，撞完這趟再跟你聊。', "Coming through, coming through! I've got an order to rush. Let me finish this crash and we'll chat.")
+     ('b5p3', 'data.5ab8a744d1', '借過借過，我趕著投胎！', "Coming through, coming through, I'm late for my reincarnation!")
+## 管倉庫 => Warehouse Duty  [2]
+     ('b5p1', 'data.ddfb28b96c', '等級決定各種資源的存放上限。派武力高的鬼怪管倉庫，容量更大。', 'Level sets the storage cap for every resource. Put a high-Might ghost in charge of the Warehouse for more capa')
+     ('b5p1', 'data.617b7f5d12', '派她管倉庫，每格都隔成兩格。', 'Put her in charge of the Warehouse and she splits every shelf into two.')
+## 巨大骷髏 => Gigantic Skeleton  [2]
+     ('b5p1', 'data.537e14607a', '日本昭和年代（1960 年代）才流傳開的妖怪「がしゃどくろ」：由許多無人安葬的骸骨聚成的巨', "A yokai, the Gashadokuro, that only spread in Japan's Showa era (the 1960s): a giant skeleton formed from the ")
+     ('b5p2', 'data.ed99d28582', '巨大骷髏，帝王式甲冑配冕旒頭盔，立於無字骨旗之下；骨旗一揮，地下白骨又企返起身。', "A giant skeleton in an emperor's armor and a crown-tasseled helm, standing beneath the blank bone banner. One ")
+## 青面獠牙 => Blue-Faced and Fanged  [2]
+     ('b5p1', 'data.f003aad7be', '民間傳說中青面獠牙、手持鋼叉的惡鬼。', 'A vicious demon of folk legend with a blue face and fangs, wielding a steel trident.')
+     ('b5p4', 'data.24a6b26040', '（螢幕倒影裡，多了一張青面獠牙）', '(In the reflection on his screen: one extra blue face with fangs)')
+## 報紙漿 => Newspaper Pulp  [2]
+     ('b5p1', 'data.958f409b0c', '竹紙＋報紙漿拉鍊', 'Bamboo Paper + Newspaper-Pulp Zipper')
+     ('b5p1', 'data.b9b8f60136', '糯米＋報紙漿盒', 'Sticky Rice + Newspaper-Pulp Box')
+## 銀紙刀 => Silver-Foil Slash  [2]
+     ('b5p2', 'data.0804bb872d', '竹篾紮骨、彩紙糊身，揸住把銀紙刀；斬人斬得爽，最怕有人點火。', 'Bamboo-strip bones, colored-paper body, a silver-foil blade in hand. Loves slashing; terrified of anyone light')
+     ('b5p2', 'data.f29dcb1347', '銀紙刀連斬兩下，打斷對方放技。', "Slashes twice with the silver-foil blade, interrupting the target's skill.")
+## 棺材板 => Coffin Boards  [2]
+     ('b5p3', 'data.9edefb621c', '棺材板啱啱好做藤牌。', 'A coffin board makes the perfect shield.')
+     ('b5p3', 'data.0e7dc19c74', '棺材板剛好做藤牌。', 'A coffin board makes the perfect shield.')
+## 一碗湯 => Just One Bowl  [2]
+     ('b5p4', 'data.1a009fed5d', '（貼圖：一碗湯）', '(Sticker: a bowl of soup)')
+     ('b5p4', 'data.4ffc701e18', '每 18 秒一碗湯：隊友清除全部負面狀態、回 12% 血；身邊敵人忘記儲了多少能量（−40', 'Every 18s, serves a bowl of soup: allies cleanse all debuffs and heal 12% HP; nearby enemies forget how much e')
+## 閃光燈 => Camera Flash  [1]
+     ('b5p1', 'data.9721410946', '有人想跟我拍照嗎？別用閃光燈。', 'Anyone want a photo with me? No flash, please.')
+## 趕外賣 => Rushing a Delivery  [1]
+     ('b5p1', 'data.6751f55831', '本作原創：騎摩托車趕外賣，綠燈都還沒亮。安全帽倒是保住了。', 'Original to this game: rushing a food delivery on a motorbike, before the light had even turned green. The hel')
+## 食夠本 => Get Your Money's Worth  [1]
+     ('b5p1', 'data.9785dbc8f1', '本作原創：自助餐「食夠本」食到最後一碟。', "Original to this game: getting his money's worth at a buffet, right down to the last plate.")
+## 雙腳是反的 => Feet on Backwards  [1]
+     ('b5p1', 'data.0c9da8404f', '印度和南亞傳說中，難產或分娩時死去的女人化成的鬼，雙腳是反的。', 'In Indian and South Asian legend, the ghost of a woman who died in childbirth or during labor. Her feet point ')
+## 網吧通宵 => All-Nighter at the Cyber Cafe  [1]
+     ('b5p1', 'data.3176662c2a', '本作原創：網吧通宵打機打到最後一關，連 Game Over 都未見到。', 'Original to this game: an all-nighter at a cyber cafe, gaming all the way to the final level. Never even saw G')
+## 無人安葬 => Never Buried  [1]
+     ('b5p1', 'data.537e14607a', '日本昭和年代（1960 年代）才流傳開的妖怪「がしゃどくろ」：由許多無人安葬的骸骨聚成的巨', "A yokai, the Gashadokuro, that only spread in Japan's Showa era (the 1960s): a giant skeleton formed from the ")
+## 紅蓋頭 => Red Bridal Veil  [1]
+     ('b5p1', 'data.5c5f0e4b7c', '民間冥婚習俗裡的亡故新娘，穿紅嫁衣、蓋紅蓋頭。', 'The dead bride of the folk custom of ghost marriage, in a red wedding dress and a red veil.')
+## 旱魃為虐 => The Drought Demon Ravages  [1]
+     ('b5p1', 'data.752baba5de', '古代傳說中引起旱災的怪物，《詩經》有「旱魃為虐」；後世說是屍變而成。', 'A drought-bringing monster of ancient legend. The Book of Songs says "the Drought Demon wreaks havoc"; later t')
+## 戴口罩的女人 => The Woman in the Face Mask  [1]
+     ('b5p1', 'data.23dae2ba8e', '1979 年在日本流行的都市傳說：戴口罩的女人問路人「我漂亮嗎？」', 'An urban legend that swept Japan in 1979: a woman in a face mask asks passersby, "Am I pretty?"')
+## 樹下等榴槤 => Waiting for Durians  [1]
+     ('b5p1', 'data.efa3a7f842', '本作原創：榴槤季在樹下等榴槤掉下來，結果等到了。', 'Original to this game: waited under the tree in durian season for a durian to drop. And one did.')
+## 臉上什麼都沒有 => Nothing on Its Face  [1]
+     ('b5p1', 'data.24d4bdc2f6', '日本傳說中臉上什麼都沒有的妖怪（のっぺらぼう），專門嚇夜歸人。', 'A faceless yokai of Japanese legend, the Nopperabo, that loves scaring people walking home at night.')
+## 唧唧唧 => Chirp Chirp Chirp  [1]
+     ('b5p1', 'data.2221ec3513', '叫起來整晚唧唧唧，沒有鬼睡得著。', 'Chirps all night long. No ghost can sleep.')
+## 山中精怪 => Mountain Sprite  [1]
+     ('b5p1', 'data.db85878a67', '古籍裡的山中精怪，傳說只有一隻腳；《荊楚歲時記》說新年燒爆竹就是為了嚇走它。', 'A mountain spirit from ancient texts, said to have only one leg. The Jingchu Almanac says firecrackers are set')
+## 踩到香蕉皮 => Stepped on a Banana Peel  [1]
+     ('b5p1', 'data.b0910b636d', '本作原創：為了拍一張美照，退後一步踩到香蕉皮。到今天都還沒刪那張照片。', "Original to this game: stepped back for the perfect shot and onto a banana peel. Still hasn't deleted the phot")
+## 人死為鬼 => Men Die and Become Ghosts  [1]
+     ('b5p1', 'data.3190653700', '《聊齋志異·章阿端》：「人死為鬼，鬼死為聻。鬼之畏聻，猶人之畏鬼也。」連鬼都怕他。', 'From Pu Songling\'s Strange Tales from a Chinese Studio, "Zhang A-duan": "When a man dies he becomes a ghost; w')
+## 十一點後 => After 11 p.m.  [1]
+     ('b5p1', 'data.feaf9afa06', '黑色靈異脫口秀 KS115《我講第二次》：文良港三層排屋隔成十間房，每間五百。十一點後不准', 'From the dark supernatural stand-up KS115, "Don\'t Make Me Say It Twice": a three-story terrace house in Setapa')
+## 一千五百錢 => Fifteen Hundred Coins  [1]
+     ('b5p1', 'data.ae76f1b647', '被宋定伯賣了一千五百錢', 'Sold by Song Dingbo for 1,500 Coins')
+## 插頭放電 => Plug Discharge  [1]
+     ('b5p1', 'data.c9a532576a', '插頭放電劈過全場，敵人電到腳軟。', 'Discharges from the plug across the whole field; enemies are shocked weak in the knees.')
+## 剪刀咔嚓 => Snip Snip  [1]
+     ('b5p1', 'data.a41b6d5aae', '「我漂亮嗎？」剪刀咔嚓兩下。', '"Am I pretty?" Snip-snip go the scissors.')
+## 蛇撲出去 => Snake Strike  [1]
+     ('b5p1', 'data.aa1a55a34f', '屁股上的蛇撲出去咬一口，吸回血量。', 'The snake on his backside lunges out for a bite, draining HP back.')
+## 從天而降 => Drop from the Ceiling  [1]
+     ('b5p1', 'data.00dceffaab', '倒吊從天而降臉貼臉大叫，嚇到敵人腳軟、能量清走一截。', 'Drops down upside down and screams face to face, scaring the enemy weak in the knees and wiping out a chunk of')
+## 所到之處 => Wherever She Goes  [1]
+     ('b5p1', 'data.8a44f46ced', '淡到幾乎看不見，所到之處連鬼都覺得很累，全場削能量。', "So faint he's nearly invisible. Wherever he goes, even ghosts feel exhausted. Drains energy across the whole f")
+## 陽間貨源 => Living-world supply  [1]
+     ('b5p1', 'data.498ec92771', '裝修中・陽間貨源洽談中', 'Under Renovation · Negotiating with Living-World Suppliers')
+## 人事部 => HR Department  [1]
+     ('b5p2', 'data.6c0266e0dd', '扳一下連發十支，比人事部發警告信還快。', 'One pull, ten bolts. Faster than HR sends a warning letter.')
+## 打卡機 => Punch Clock  [1]
+     ('b5p2', 'data.3b01dae451', '陳大福先生：本部發現打卡系統每天早上八點五十九分仍為您打卡。經 IT 部調查，系統運作正常', 'Dear Mr. Chan Tai Fook: This department has found that the time clock is still clocking you in at 8:59 every m')
+## 鬼火一閃 => Ghost-Fire Flash  [1]
+     ('b5p2', 'data.40768be443', '又高又瘦，頭頂一個倒扣的米缸當王冠，捧著一隻無底大碗；身邊鬼火一閃，就多一隻搶食的。', 'Tall and gaunt, an upturned rice urn on his head for a crown, holding a bottomless bowl. Every flicker of ghos')
+## 羽扇綸巾 => Feather Fan and Scholar's Cap  [1]
+     ('b5p2', 'data.3e5069349f', '羽扇綸巾、破長袍；羽扇一撥，你們就分不清誰真誰假，還會走錯方向。', "Feather fan, scholar's silk cap, ragged long robe. One wave of the fan, and you can't tell who's real and who'")
+## 拉人落水 => Drag Them Under  [1]
+     ('b5p2', 'data.5cf05c1c4a', '嶺南民間相傳溺死的人化為水鬼，要拉人落水做「替身」先可以離開（「水鬼搵替身」）。本作設定為', 'Folk belief in Lingnan holds that the drowned become water ghosts, who can only leave once they pull someone i')
+## 門板擋 => Door Shield  [1]
+     ('b5p2', 'data.9eacbb9a1e', '背著一塊破門板，身纏麻繩；門板擋在前面，麻繩一甩就把人拉下水。', 'Carries a broken door on his back, hemp rope wrapped around his body. The door blocks in front; one fling of t')
+## 墓碑當盾 => Uses a Tombstone as a Shield  [1]
+     ('b5p2', 'data.bc36e792ae', '又大又臃腫，拖著一塊無字墓碑當盾；擋在前面，越打越會慢慢補回來。', 'Huge and bloated, dragging a blank tombstone as a shield. Holds the front line and slowly heals back up even a')
+## 馬蹄聲 => Hoofbeats  [1]
+     ('b5p2', 'data.0daa70ffb5', '騎著紙紮馬、拿著紅纓紙槍；馬蹄聲一響，他已經衝進你的後排了。', "Rides a paper horse with a red-tasseled paper spear. By the time you hear the hooves, he's already charged int")
+## 削嚇氣 => Fear Drain  [1]
+     ('b5p2', 'data.4a06718c94', '他們會回血又會吸血：帶「削」（削嚇氣、停回血）和爆發快的鬼。', 'They heal and drain HP: bring "Sap" (drains Fear, stops healing) and fast burst ghosts.')
+## 地圖十 => Map 10  [1]
+     ('b5p2', 'data.81ac1ec6c0', '地圖十二（終章）', 'Map 12 (Finale)')
+## 陌刀橫劈 => Modao Sweep  [1]
+     ('b5p2', 'data.67357e60b8', '陌刀橫劈前方一大片，連斬兩下，殘血的直接斬殺。', 'Sweeps a wide area ahead with the modao, slashing twice and executing enemies at low HP.')
+## 雙刀亂斬 => Twin-Blade Frenzy  [1]
+     ('b5p2', 'data.ec3b78ddd4', '撲去後排雙刀亂斬三下。', 'Pounces into the back row and slashes wildly three times with twin blades.')
+## 大薙刀橫掃 => Great Naginata Sweep  [1]
+     ('b5p2', 'data.5e79fb38b0', '大薙刀橫掃前方兩下，撞開成排人，殘血即斬。', 'Sweeps twice ahead with the great naginata, knocking back a whole line and executing enemies at low HP.')
+## 隔夜包子籠 => Yesterday's Bun Steamer  [1]
+     ('b5p3', 'data.c219340342', '後巷的石磨、隔夜包子籠，和廢蒸籠倉有關……', 'The millstone in the back alley, the day-old bun steamers, something about the old steamer storeroom...')
+## 亂葬崗北 => Mass Graves North  [1]
+     ('b5p3', 'data.742d71bb2d', '亂葬崗北的地頭王，和一盤斷頭石磨……', 'The turf boss north of the Mass Graves, and a broken-topped millstone...')
+## 舊水閘 => Old Floodgate  [1]
+     ('b5p3', 'data.6397687036', '河口舊水閘的地頭王，和一部停住的電梯……', 'The turf boss at the old estuary floodgate, and a lift that stopped...')
+## 嗡嗡響的伺服器 => The Humming Server  [1]
+     ('b5p3', 'data.47d0e631e3', '地庫機房，和那部嗡嗡響的伺服器……', 'The basement machine room, and that humming server...')
+## 電梯口 => Lift Lobby  [1]
+     ('b5p3', 'data.f33c611e67', '不好意思，我的脖子先排到了，身體還在電梯口。', "Sorry, my neck got here first. My body's still at the lift.")
+## 碎紙機 => Paper Shredder  [1]
+     ('b5p3', 'data.b1ca72a716', 'Pontianak 刻了名的碎紙機，碎得很細。', "A shredder engraved with Pontianak's name. Shreds very, very fine.")
+## 撿回瓶子 => Pick up the bottle  [1]
+     ('b5p3', 'data.a11b2f146a', '謝謝你撿回瓶子！我叫家人來光顧！', "Thanks for picking up my bottle! I'll bring the whole family by!")
+## 鐵鏈拖地 => Dragging Chains  [1]
+     ('b5p4', 'data.6be11d43b7', '（背後傳來鐵鏈拖地聲：噹啷——噹啷——）', '(Chains drag across the floor behind him: clank—clank—)')
+## 長指甲 => Long Nails  [1]
+     ('b5p4', 'data.2940b30bea', '（鍵盤縫裡伸出幾根長指甲）', '(A few long fingernails poke out from between the keys)')
+## 一聲吼 => One Roar  [1]
+     ('b5p4', 'data.4721cdd848', '每 18 秒一聲吼：身邊敵人驚逃 1.5 秒，自己 4 秒內免疫控制。', 'Every 18s, roars: nearby enemies flee in fear for 1.5s; self immune to crowd control for 4s.')
+## 一跳一跳 => Hop, Hop  [1]
+     ('b5p4', 'data.1d6df782b2', '走廊一跳一跳的影子', 'A shadow hopping down the corridor')
+## 工位走道 => Office Aisle  [1]
+     ('b5p4', 'data.b2c73e905d', '加班仔收工、IT 值夜、阿姨倒垃圾，全部經茶水間、工位走道行去電梯。', 'The OT guy heading home, IT on night duty, the auntie taking out the trash: everyone passes through the pantry')
+## 加班仔 => Overtime Guy  [1]
+     ('b5p4', 'data.b2c73e905d', '加班仔收工、IT 值夜、阿姨倒垃圾，全部經茶水間、工位走道行去電梯。', 'The OT guy heading home, IT on night duty, the auntie taking out the trash: everyone passes through the pantry')
+## 夜歸上班族 => Late Commuter  [1]
+     ('b5p4', 'data.30f0f5b6b8', '夜歸上班族、倒垃圾的阿姨、打遊戲的學生。路人膽子小，入門地圖。', 'Late-night commuters, an auntie taking out the trash, students gaming. Passersby scare easily. Starter map.')
+## 夜市後巷 => Night Market Back Alley  [1]
+     ('b5p4', 'data.0d91cb1d28', '夜市後巷傳開了：「收攤之後聽到有人敲碗，敲遍整條巷子。」', 'Word is going around the back alley of the Night Market: "After closing, you can hear someone banging a bowl, ')
+## 老闆娘 => Boss's Wife  [1]
+     ('b5p4', 'data.27ba3da2f9', '五樓：涼茶鋪的老闆娘說，芳姐每年冬至都會煲一大鍋湯，一層一戶地送。', '5th floor: The lady who runs the herbal tea shop says every Winter Solstice, Sister Fong made a huge pot of so')
+## 邊個呀 => Who's There?  [1]
+     ('b5p4', 'data.332d91a6f0', '嚇邊個呀？我見得多', "Scare who? I've seen it all")

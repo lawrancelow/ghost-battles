@@ -1,0 +1,23 @@
+## 朝九晚五從來沒遲到過除了今天
+  b5p1 data.d5719f065f data/core.json:.GHOSTS.n30_nopperabo.trait data/n30_data.jso | 9시 출근 5시 퇴근, 지각은 한 번도 없었다(오늘만 빼고).
+  b4p5 chatter.411b74c2ba data/nat/chatter_data.json:.CHAT_DATA.named.n30_nopperabo[1] | 아홉 시 출근, 여섯 시 퇴근. 지각은 한 번도 없었어. 오늘 빼고.
+## 阿Ben
+  b5p1 data.e54972e86f data/core.json:.NICKS[5] data/nat/data.json:.NICKS[5] | 아벤
+  b1item 阿 Ben  | 벤
+## 在哪裡
+  b5p1 data.6059d3ac4b data/ghost_join.json:.n30_jenglot.beats[4].text | (어디 있지?)
+  b4p6 chatter.bb058c5cf0 data/nat/presence_data.json:.PRES_TXT.promote[3][1][1] | 어디요?
+## 唧唧唧
+  b5p1 data.9ad6a9252d data/ghost_join.json:.n30_pelesit.beats[6].text | 찌르르르!
+  b3p1 story.2c768c79c5 data/quests.json:.side[5].end.lines[1][1] | 찌륵…… 찌륵찌륵.
+  b2 quest.2afebb5334 data/quests.json:.recruit.n30_pelesit[0][1] | 찌륵! 찌륵찌륵!
+  b1item 唧唧唧  | 찌르르르
+## 多謝
+  b5p1 data.a35ca51769 data/ghost_join.json:.n30_pelesit.beats[7].text | 고마워!
+  b3p1 story.10439e7acd data/core.json:.SCENES.xo_ch3.lines[6] data/nat/standup.json | 고맙구나.
+## 我跟你無冤無仇啊
+  b5p4 data.bf3ab8b764 data/nat/tower_data.json:.REACT.kneel[2] | 너랑 나는 원한도 없잖아……
+  b5p4 data.7efc361aed data/nat/tower_data.json:.SCREAM[98] | 너한테 원한 산 일 없잖아—!
+## 啊
+  b5p4 data.ab002ef575 data/nat/tower_data.json:.REACT.scream[0] | 아아악—!!
+  b4p6 chatter.49f3d5aa2f data/nat/chatter_data.json:.CHAT_DATA.pair[17].lines[0] data | 아아아——!

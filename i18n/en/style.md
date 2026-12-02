@@ -1,4 +1,4 @@
-# 《過勞鬼大作戰》英文文風指引 (EN Style Guide) v3 — 2026-12-02（第四批統一補 §9 自稱／稱呼表）
+# 《過勞鬼大作戰》英文文風指引 (EN Style Guide) v4 — 2026-12-02（第五批統一補 §9 自稱表；v3 第四批補 §9）
 
 > 給英文翻譯和英文審稿共用。以繁中/簡中欄為準，粵語欄參考語氣同節奏。
 > 原則：要寫得像英語母語編劇寫的喜劇，不是翻譯腔。
@@ -63,7 +63,7 @@
 5. 有沒有中文語序殘留（"This kind of…", "Is it that…"）？
 6. UI 長度夠位嗎？
 
-## 9. 自稱／稱呼表（第三、四批累積，統籌 12-02）
+## 9. 自稱／稱呼表（第三至五批累積，統籌 12-02）
 > 同一角色全庫用同一套自稱同稱呼；新批次照跟。女主版（fem）稱呼見最右欄。
 
 | 角色 | 自稱 | 叫阿福（男主） | 叫阿福（女主） | 備註 |
@@ -88,3 +88,14 @@
 | 黃總 Boss Wong | I | — | — | 福報＝privilege |
 | 白骨精 | I | — | — | 自稱 Demon（"the title is 'Demon.' It's on my license."） |
 | 新鬼 {N} | — | — | — | 第三人稱一律 they／them |
+| 紙紮大官、官員殭屍、衙役類（第五批軍團） | **this official**（第三人稱） | — | — | 同老殭；「升堂」＝Court in session! |
+| 鬼將軍（本將軍） | **this general** | — | — | |
+| 王爺殭屍（本王） | **this prince** | — | — | 無頭王爺＝the Headless Prince |
+| 帝王骷髏（朕） | **We／Our**（帝王複數） | — | — | 將臣「你們叫我殭屍？我叫你們晚輩」＝junior |
+| 白骨精（人家，嗲聲） | **a girl**（A girl just wants to…） | — | — | 自稱 Demon 照舊 |
+| 手下鬼叫頭目「老大」 | I | — | — | 叫頭目 **the boss／Boss**；勿用 Big Brother |
+| 陳總 Boss Chan | I | — | — | 回 Master Lee「收到」＝Copy that, Master! |
+| 保安阿伯 | I | — | — | 被叫 Uncle；講者名 Security Uncle |
+| 二房東（包租婆） | I | — | — | 口頭禪 Don't make me say it twice!；自動回覆 Copy that |
+| 黑無常（市集客人） | I | — | — | 極短句、無感嘆號（同上） |
+| 牛頭／馬面（公務收件） | I | — | — | 「收妥」＝Received.（公務腔，唔係「收到」） |
