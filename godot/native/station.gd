@@ -34,6 +34,10 @@ static func L(s: String) -> String:
 	if J.typeof_(w) != "undefined" and t_(g(w, "L")): return s_(J.S_window_("L", [s]))
 	return s
 static func D_(o, k): return J.gp(o, k)
+# [i18n] 整句模板（繁中／粵語拼出嚟同改前一樣；外語查整句模板）
+const I18 = preload("res://native/tower_i18n.gd")
+static func F(t: String, a: Dictionary = {}) -> String: return I18.F(t, a)
+static func place(def, i) -> Array: return [I18.S(s_(def.short)) + "・" + I18.S(s_(def.posts[int(i)].name))]
 static func nz(v, d := 0.0) -> float: return n(v) if t_(v) else d
 static func q(sel: String): return J.cl(G("$"), null, [sel])
 static func pct(x: float) -> String: return s_(J.round(x * 100)) + "%"
@@ -51,11 +55,11 @@ static func open_(m) -> bool:
 static func legend_name(k, gh) -> String:
 	var v = LEGEND.get(s_(k))
 	if t_(v): return v
-	return (s_(g(gh, "name")) if t_(gh) else s_(k)) + "的怪談"
+	return F("{name}的怪談", {"name": s_(g(gh, "name")) if t_(gh) else s_(k)})
 static func skit_for(gh, def) -> Dictionary:
 	var lines = SKIT.get(s_(g(gh, "k")))
-	if not t_(lines): lines = [["旁白", s_(def.short) + "附近開始有人講起「" + legend_name(g(gh, "k"), gh) + "」。"], [g(gh, "name"), "終於有人記得我了。"]]
-	return {"style": "talk", "title": "怪談成形：" + legend_name(g(gh, "k"), gh), "lines": lines}
+	if not t_(lines): lines = [["旁白", F("{place}附近開始有人講起「{legend}」。", {"place": s_(def.short), "legend": [legend_name(g(gh, "k"), gh)]})], [g(gh, "name"), "終於有人記得我了。"]]
+	return {"style": "talk", "title": F("怪談成形：{legend}", {"legend": [legend_name(g(gh, "k"), gh)]}), "lines": lines}
 
 # ---------- 狀態 ----------
 static func st():
@@ -141,7 +145,7 @@ static func strike(def, m, pi: float, P, who: int):
 			if has("S") and t_(g(S, "res")): J.sp(g(S, "res"), "coins", n(g(g(S, "res"), "coins")) + coin)
 			J.sp(m, "stolen", nz(g(m, "stolen")) + coin); P["dazed"] = "steal"; P["stolen"] = true
 			var lg = g(m, "leg"); J.sp(lg, g(gh, "id"), nz(J.gp(lg, g(gh, "id"))) + 0.34)
-			return {"dmg": n(P.hp) * 0.25, "combo": false, "tag": "偷了 " + s_(coin) + " 冥幣", "type": "steal", "g": gh}
+			return {"dmg": n(P.hp) * 0.25, "combo": false, "tag": F("偷了 {n} 冥幣", {"n": s_(coin)}), "type": "steal", "g": gh}
 	else:
 		var e = J.gp(g(m, "enemy"), pi)
 		if not t_(e): return null
@@ -218,7 +222,7 @@ static func rival_step(def, m, mins: float) -> void:
 		elif mine.size(): i2 = pick(mine)
 		if i2 >= 0:
 			J.sp(enemy, i2, {"k": pick(RIVALS), "hp": 100.0, "at": t0})
-			log_("夜冷村派了" + RNAME[s_(g(J.gp(enemy, i2), "k"))] + "到<b>" + s_(def.short) + "・" + s_(def.posts[int(i2)].name) + "</b>" + ("，正在騷擾我方的鬼" if J.gp(posts, i2) != null else ""))
+			log_(F("夜冷村派了{e}到<b>{place}</b>，正在騷擾我方的鬼" if J.gp(posts, i2) != null else "夜冷村派了{e}到<b>{place}</b>", {"e": RNAME[s_(g(J.gp(enemy, i2), "k"))], "place": place(def, i2)}))
 	if not t_(g(m, "nextBryan")): J.sp(m, "nextBryan", t0 + n(TUNE.bryanH) * 3600000 * R(0.6, 1.2))
 	if t0 >= n(g(m, "nextBryan")) and status(m).k != "new":
 		J.sp(m, "nextBryan", t0 + n(TUNE.bryanH) * 3600000 * R(0.8, 1.3))
@@ -226,7 +230,7 @@ static func rival_step(def, m, mins: float) -> void:
 		for i in J.len(enemy): if not t_(J.gp(enemy, float(i))): free.append(float(i))
 		var i3 = free[0] if free.size() else 0.0
 		J.sp(enemy, i3, {"k": "bryan", "hp": 220.0, "at": t0})
-		log_("<b>Bryan 親自站崗</b>：" + s_(def.short) + "・" + s_(def.posts[int(i3)].name) + "。" + L(pick(BRYAN_LINES)))
+		log_(F("<b>Bryan 親自站崗</b>：{place}。", {"place": place(def, i3)}) + L(pick(BRYAN_LINES)))
 	var mor_d = g(m, "morale")
 	for i in J.len(enemy):
 		var e = J.gp(enemy, float(i))
@@ -238,7 +242,7 @@ static func rival_step(def, m, mins: float) -> void:
 			var gh = ghost(gid); J.sp(posts, float(i), null)
 			if t_(gh): J.sp(gh, "post", null); J.sp(gh, "tiredUntil", t0 + 30 * 60000)
 			J.sp(mor_d, gid, TUNE.morale)
-			log_("<b>" + (s_(g(gh, "name")) if t_(gh) else "我方的鬼") + "</b>在" + s_(def.short) + "・" + s_(def.posts[i].name) + "被" + RNAME[s_(g(e, "k"))] + "趕走了，崗位被搶。")
+			log_(F("<b>{g}</b>在{place}被{e}趕走了，崗位被搶。", {"g": s_(g(gh, "name")) if t_(gh) else "我方的鬼", "place": place(def, i), "e": RNAME[s_(g(e, "k"))]}))
 	for i in J.len(posts):
 		var gid = J.gp(posts, float(i))
 		if gid != null and not t_(J.gp(enemy, float(i))): J.sp(mor_d, gid, minf(n(TUNE.morale), (n(TUNE.morale) if J.gp(mor_d, gid) == null else n(J.gp(mor_d, gid))) + 6 * mins))
@@ -247,10 +251,10 @@ static func stable_step(def, m) -> void:
 	if ok:
 		if not t_(g(m, "stableAt")): J.sp(m, "stableAt", now())
 		if not t_(g(m, "stable")) and now() - n(g(m, "stableAt")) >= n(TUNE.stableHours) * 3600000:
-			J.sp(m, "stable", true); log_("<b>" + s_(def.name) + "</b> 地盤穩定了！見慣度封頂也頂得住，之後固定產出，離線照算。")
+			J.sp(m, "stable", true); log_(F("<b>{name}</b> 地盤穩定了！見慣度封頂也頂得住，之後固定產出，離線照算。", {"name": s_(def.name)}))
 	else:
 		J.sp(m, "stableAt", 0.0)
-		if t_(g(m, "stable")) and s.me < n(TUNE.failRatio): J.sp(m, "stable", false); log_("<b>" + s_(def.name) + "</b> 撐不住，不再穩定。")
+		if t_(g(m, "stable")) and s.me < n(TUNE.failRatio): J.sp(m, "stable", false); log_(F("<b>{name}</b> 撐不住，不再穩定。", {"name": s_(def.name)}))
 static func pay_step(_def, m) -> void:
 	while n(g(m, "bank")) >= 40:
 		J.sp(m, "bank", n(g(m, "bank")) - 40)
@@ -271,7 +275,7 @@ static func legend_step(def, m) -> void:
 			var gh = ghost(J.num(gid))
 			if not t_(gh): gh = ghost(gid)
 			if t_(gh):
-				log_("<b>" + s_(g(gh, "name")) + "</b> 在" + s_(def.short) + "的怪談升級為「" + LEG_T[int(lv)] + "」：" + legend_name(g(gh, "k"), gh))
+				log_(F("<b>{g}</b> 在{place}的怪談升級為「{lv}」：{legend}", {"g": s_(g(gh, "name")), "place": s_(def.short), "lv": LEG_T[int(lv)], "legend": [legend_name(g(gh, "k"), gh)]}))
 				if lv == 2 and has("Story"):
 					if not t_(g(m, "skit")): J.sp(m, "skit", {})
 					if not t_(J.gp(g(m, "skit"), g(gh, "k"))):
@@ -362,7 +366,7 @@ static func hit_rival(map_id, pi: float):
 	var dmg = J.round(power(gh) * 0.55 * mul * R(0.85, 1.15)); J.sp(e, "hp", n(g(e, "hp")) - dmg)
 	var gone = false
 	if n(g(e, "hp")) <= 0:
-		gone = true; J.sp(g(m, "enemy"), pi, null); log_("把" + RNAME[s_(g(e, "k"))] + "從" + s_(def.short) + "・" + s_(def.posts[int(pi)].name) + "趕走了！")
+		gone = true; J.sp(g(m, "enemy"), pi, null); log_(F("把{e}從{place}趕走了！", {"e": RNAME[s_(g(e, "k"))], "place": place(def, pi)}))
 		var ct = g(S_(), "contract")
 		if J.seq(g(e, "k"), "bryan") and t_(ct) and J.seq(g(ct, "state"), "active"): J.sp(ct, "kpi", n(g(ct, "kpi")) + 3)
 	return {"dmg": dmg, "tag": tag, "gone": gone, "g": gh, "type": type}
@@ -377,21 +381,21 @@ static func map_card(def) -> String:
 	if not open_(def): return "<div class=\"stn-card soon\"><div class=\"stn-h\"><b>" + s_(def.name) + "</b><em>" + ("即將開放" if t_(def.get("soon")) else "未解鎖") + "</em></div><small>" + s_(def.desc) + "</small></div>"
 	var m = ms(def.id); var s = share(m); var sta = status(m); var stbl = "<em class=\"stn-stable\">地盤穩定</em>" if t_(g(m, "stable")) else ""
 	var hab = n(g(m, "habit"))
-	var st_prog = "" if t_(g(m, "stable")) else ("穩定倒數 " + stable_hours_left(m) + " 小時" if t_(g(m, "stableAt")) else ("嚇破膽要 ≥" + pct(n(TUNE.stableRatio)) + " 才開始計穩定" if hab >= 10 else "見慣度到 10 才能穩定"))
+	var st_prog = "" if t_(g(m, "stable")) else (F("穩定倒數 {n} 小時", {"n": stable_hours_left(m)}) if t_(g(m, "stableAt")) else (F("嚇破膽要 ≥{p} 才開始計穩定", {"p": pct(n(TUNE.stableRatio))}) if hab >= 10 else "見慣度到 10 才能穩定"))
 	var h = "<div class=\"stn-card\"><div class=\"stn-h\"><b>" + s_(def.name) + "</b><em class=\"stn-" + sta.k + "\">" + sta.t + "</em>" + stbl + "</div>"
-	h += "<div class=\"stn-bar\"><i class=\"me\" style=\"width:" + pct(s.me) + "\"></i><i class=\"en\" style=\"width:" + pct(s.en) + "\"></i></div><small class=\"stn-sub\">我方 " + pct(s.me) + "　夜冷村 " + pct(s.en) + "　沒嚇到 " + pct(maxf(0.0, 1 - s.me - s.en)) + "（最近 " + s_(s.n) + " 個路人）</small>"
-	h += "<small class=\"stn-sub\">見慣度 <b>" + fixed1(hab) + "</b> / 10　" + st_prog + "</small><div class=\"stn-posts\">"
+	h += "<div class=\"stn-bar\"><i class=\"me\" style=\"width:" + pct(s.me) + "\"></i><i class=\"en\" style=\"width:" + pct(s.en) + "\"></i></div><small class=\"stn-sub\">" + F("我方 {me}　夜冷村 {en}　沒嚇到 {none}（最近 {n} 個路人）", {"me": pct(s.me), "en": pct(s.en), "none": pct(maxf(0.0, 1 - s.me - s.en)), "n": s_(s.n)}) + "</small>"
+	h += "<small class=\"stn-sub\">" + F("見慣度 <b>{h}</b> / 10", {"h": fixed1(hab)}) + I18.gap() + st_prog + "</small><div class=\"stn-posts\">"
 	for i in def.posts.size():
 		var p = def.posts[i]; var gid = J.gp(g(m, "posts"), float(i)); var gh = ghost(gid) if gid != null else null; var e = J.gp(g(m, "enemy"), float(i))
 		var mor = J.round(100.0 if J.gp(g(m, "morale"), g(gh, "id")) == null else n(J.gp(g(m, "morale"), g(gh, "id")))) if t_(gh) else 0.0
 		var lv = leg_lv(m, g(gh, "id")) if t_(gh) else 0.0
-		h += "<div class=\"stn-post " + ("raid" if t_(e) else "") + "\"><div class=\"stn-pn\">" + s_(i + 1) + ". " + s_(p.name) + "<small>適合：" + W_[s_(p.fit)] + "</small></div>"
+		h += "<div class=\"stn-post " + ("raid" if t_(e) else "") + "\"><div class=\"stn-pn\">" + F("{i}. {name}", {"i": s_(i + 1), "name": s_(p.name)}) + "<small>" + F("適合：{w}", {"w": W_[s_(p.fit)]}) + "</small></div>"
 		if t_(gh):
 			var tn = []
 			for tt in J.iter(types_of(g(gh, "k"))): tn.append(s_(W_.get(s_(tt))))
-			h += "<div class=\"stn-g\"><canvas data-por=\"" + s_(g(gh, "k")) + "\"></canvas><span><b>" + s_(g(gh, "name")) + "</b><small>" + "／".join(tn) + "　氣勢 " + s_(mor) + (("　<i class=\"stn-leg\">" + LEG_T[int(lv)] + "</i>") if lv > 0 else "") + "</small></span></div>"
+			h += "<div class=\"stn-g\"><canvas data-por=\"" + s_(g(gh, "k")) + "\"></canvas><span><b>" + s_(g(gh, "name")) + "</b><small>" + I18.join(tn, "／") + I18.gap() + F("氣勢 {n}", {"n": s_(mor)}) + (("　<i class=\"stn-leg\">" + LEG_T[int(lv)] + "</i>") if lv > 0 else "") + "</small></span></div>"
 		else: h += "<div class=\"stn-g empty\">空崗</div>"
-		if t_(e): h += "<div class=\"stn-en\">⚑ " + RNAME[s_(g(e, "k"))] + "（" + W_[rival_type(g(e, "k"))] + "）" + ("騷擾中" if t_(gh) else "佔了這個崗位") + "</div>"
+		if t_(e): h += "<div class=\"stn-en\">" + F("⚑ {e}（{w}）騷擾中" if t_(gh) else "⚑ {e}（{w}）佔了這個崗位", {"e": RNAME[s_(g(e, "k"))], "w": W_[rival_type(g(e, "k"))]}) + "</div>"
 		h += "<div class=\"stn-btns\"><button class=\"btn sm\" data-st-as=\"" + s_(def.id) + ":" + s_(i) + "\">" + ("換鬼" if t_(gh) else "派鬼") + "</button>" + ("<button class=\"btn sm ghost\" data-st-un=\"" + s_(def.id) + ":" + s_(i) + "\">撤回</button>" if t_(gh) else "") + ("<button class=\"btn sm red\" data-st-hit=\"" + s_(def.id) + ":" + s_(i) + "\">出手驅趕</button>" if t_(e) else "") + "</div></div>"
 	h += "</div><div class=\"stn-acts\"><button class=\"btn gold\" data-st-live=\"" + s_(def.id) + "\">看實況</button></div></div>"
 	return h
@@ -399,10 +403,11 @@ static func panel_html() -> String:
 	var s = st(); var h = ""
 	if t_(g(s, "report")):
 		var r = g(s, "report"); var mins = n(g(r, "mins"))
-		h += "<div class=\"stn-report\"><b>你不在的 " + (s_(floor(mins / 60)) + " 小時" if mins >= 60 else "") + (s_(fmod(mins, 60)) + " 分鐘" if t_(fmod(mins, 60)) else "") + "裡</b><p>經過 " + s_(g(r, "n")) + " 個路人：我方嚇破膽 " + s_(g(r, "me")) + " 個，夜冷村搶走 " + s_(g(r, "en")) + " 個。合約 KPI +" + s_(g(r, "kpi") if t_(g(r, "kpi")) else 0.0) + "。</p>"
+		var away = (F("{n} 小時", {"n": s_(floor(mins / 60))}) if mins >= 60 else "") + (F("{n} 分鐘", {"n": s_(fmod(mins, 60))}) if t_(fmod(mins, 60)) else "")
+		h += "<div class=\"stn-report\"><b>" + F("你不在的 {t}裡", {"t": [away]}) + "</b><p>" + F("經過 {n} 個路人：我方嚇破膽 {me} 個，夜冷村搶走 {en} 個。合約 KPI +{kpi}。", {"n": s_(g(r, "n")), "me": s_(g(r, "me")), "en": s_(g(r, "en")), "kpi": s_(g(r, "kpi") if t_(g(r, "kpi")) else 0.0)}) + "</p>"
 		for x in J.iter(g(r, "events") if t_(g(r, "events")) else []): h += "<p class=\"ev\">" + s_(x) + "</p>"
 		h += "</div>"; J.sp(s, "report", null)
-	h += "<div class=\"stn-top\"><p>派鬼到陽間各張地圖站崗，嚇路過的人。路人會越來越難嚇，但見慣度最高 10；在 10 也頂得住、而且連續 " + s_(TUNE.stableHours) + " 小時嚇破膽 ≥" + pct(n(TUNE.stableRatio)) + "，地盤就穩定。夜冷村的 Bryan 會來搶崗位、搶功、騷擾你的鬼。</p><small>站崗的鬼不能同時在村裡幹活。站崗累積的業績已換成合約 KPI <b>" + s_(nz(g(s, "earned"))) + "</b> 點。</small></div>"
+	h += "<div class=\"stn-top\"><p>" + F("派鬼到陽間各張地圖站崗，嚇路過的人。路人會越來越難嚇，但見慣度最高 10；在 10 也頂得住、而且連續 {h} 小時嚇破膽 ≥{p}，地盤就穩定。夜冷村的 Bryan 會來搶崗位、搶功、騷擾你的鬼。", {"h": s_(TUNE.stableHours), "p": pct(n(TUNE.stableRatio))}) + "</p><small>" + F("站崗的鬼不能同時在村裡幹活。站崗累積的業績已換成合約 KPI <b>{n}</b> 點。", {"n": s_(nz(g(s, "earned")))}) + "</small></div>"
 	for def in MAPS: h += map_card(def)
 	var lg = g(s, "log")
 	if J.len(lg):
@@ -417,12 +422,12 @@ static func pick_html(map_id, pi: float) -> String:
 	var def = map_of(map_id); var p = def.posts[int(pi)]; var list = free_ghosts()
 	var pn = []
 	for x in def.people: pn.append(s_(x.name))
-	var h = "<p class=\"desc\">派一隻鬼到 <b>" + s_(def.short) + "・" + s_(p.name) + "</b>。這個崗位適合「" + W_[s_(p.fit)] + "」。路人：" + "、".join(pn) + "。</p>"
+	var h = "<p class=\"desc\">" + F("派一隻鬼到 <b>{place}</b>。這個崗位適合「{w}」。路人：{list}。", {"place": [I18.S(s_(def.short)) + "・" + I18.S(s_(p.name))], "w": W_[s_(p.fit)], "list": [I18.join(pn)]}) + "</p>"
 	h += "<div class=\"stn-pick\">"
 	for gh in list:
 		var ts = types_of(g(gh, "k")); var fit = J.mc(ts, "includes", [p.fit]); var tn = []
 		for tt in J.iter(ts): tn.append(s_(W_.get(s_(tt))))
-		h += "<div class=\"gi\" data-st-pick=\"" + s_(g(gh, "id")) + "\"><canvas data-por=\"" + s_(g(gh, "k")) + "\"></canvas><div><b>" + s_(g(gh, "name")) + "</b> <i class=\"q q" + s_(g(gh, "q")) + "\">" + s_(g(gh, "q")) + "</i><small>嚇法：" + "／".join(tn) + ("　<em class=\"stn-fit\">啱這個崗位</em>" if t_(fit) else "") + "　嚇功 Lv" + s_(drill_lv(g(gh, "k"))) + "　鬼力 " + (s_(J.mc(G("GP"), "pow", [gh])) if has("GP") else "-") + "　威力 " + s_(J.round(power(gh))) + "</small></div></div>"
+		h += "<div class=\"gi\" data-st-pick=\"" + s_(g(gh, "id")) + "\"><canvas data-por=\"" + s_(g(gh, "k")) + "\"></canvas><div><b>" + s_(g(gh, "name")) + "</b> <i class=\"q q" + s_(g(gh, "q")) + "\">" + s_(g(gh, "q")) + "</i><small>" + F("嚇法：{list}", {"list": [I18.join(tn, "／")]}) + ("　<em class=\"stn-fit\">啱這個崗位</em>" if t_(fit) else "") + I18.gap() + F("嚇功 Lv{lv}", {"lv": s_(drill_lv(g(gh, "k")))}) + I18.gap() + F("鬼力 {n}", {"n": s_(J.mc(G("GP"), "pow", [gh])) if has("GP") else "-"}) + I18.gap() + F("威力 {n}", {"n": s_(J.round(power(gh)))}) + "</small></div></div>"
 	h += "</div>"
 	if not list.size(): h += "<p class=\"desc\">沒有空閒的鬼。先把村裡幹活的鬼撤下來，或等被趕走的鬼休息好。</p>"
 	h += "<button class=\"btn\" data-st-back=\"1\">返回</button>"
@@ -463,7 +468,7 @@ static func bind() -> void:
 		J.sp(x, "onclick", func(_t, _a):
 			var pr = _split(x, "stHit"); var r = hit_rival(pr[0], J.num(pr[1]))
 			if t_(r) and t_(g(r, "msg")): J.mc(G("Fx"), "toast", [g(r, "msg")])
-			elif t_(r): J.mc(G("Fx"), "toast", [s_(g(g(r, "g"), "name")) + "出手（" + W_[s_(g(r, "type"))] + "）" + ("，對方" + s_(g(r, "tag")) if t_(g(r, "tag")) else "") + "：−" + s_(g(r, "dmg")) + ("，趕走了！" if t_(g(r, "gone")) else "")])
+			elif t_(r): J.mc(G("Fx"), "toast", [F("{g}出手（{t}），對方{tag}：−{d}" if t_(g(r, "tag")) else "{g}出手（{t}）：−{d}", {"g": s_(g(g(r, "g"), "name")), "t": W_[s_(g(r, "type"))], "tag": s_(g(r, "tag")), "d": s_(g(r, "dmg"))}) + (I18.S("，趕走了！") if t_(g(r, "gone")) else "")])
 			open_panel(); return null)
 	for x in J.iter(J.mc(b, "querySelectorAll", ["[data-st-live]"])):
 		J.sp(x, "onclick", func(_t, _a): J.mc(G("UI"), "close", []); live_open(g(g(x, "dataset"), "stLive")); return null)
@@ -477,7 +482,7 @@ static func entry_html() -> String:
 	for d in MAPS:
 		if open_(d):
 			for e in J.iter(g(ms(d.id), "enemy")): if t_(e): raid = true
-	return "<div class=\"sc-entry stn-entry\"><div><b>陽間地盤・站崗</b><small>佔領 " + s_(own) + " 張地圖" + ("　<em class=\"stn-alert\">⚑ 夜冷村在搶</em>" if raid else "") + "　派鬼站崗嚇路人</small></div><button class=\"btn gold\" id=\"stn-open\">打開</button></div>"
+	return "<div class=\"sc-entry stn-entry\"><div><b>陽間地盤・站崗</b><small>" + F("佔領 {n} 張地圖", {"n": s_(own)}) + ("　<em class=\"stn-alert\">⚑ 夜冷村在搶</em>" if raid else "") + "　派鬼站崗嚇路人</small></div><button class=\"btn gold\" id=\"stn-open\">打開</button></div>"
 
 # ---------- 實況畫面（Live） ----------
 static func lv(): return LIVE
@@ -557,12 +562,12 @@ static func live_tap(e) -> void:
 			if t_(g(res, "msg")): live_float(px, py - h, g(res, "msg"), "#ffd")
 			else:
 				var tg = s_(g(res, "tag"))
-				live_float(px + h * 0.32, py - h * 1.05, W_[s_(g(res, "type"))] + ("・" + tg if tg != "" else "") + " −" + s_(g(res, "dmg")), "#ff8" if tg == "怕" else ("#aab" if tg == "不怕" else "#fff"))
+				live_float(px + h * 0.32, py - h * 1.05, F("{t}・{tag} −{d}" if tg != "" else "{t} −{d}", {"t": W_[s_(g(res, "type"))], "tag": tg, "d": s_(g(res, "dmg"))}), "#ff8" if tg == "怕" else ("#aab" if tg == "不怕" else "#fff"))
 				if t_(g(res, "gone")): live_float(px + h * 0.32, py - h * 1.3, "趕走了！", "#7f7")
 			return
 		if J.gp(g(m, "posts"), float(i)) != null and absf(x - (px - h * 0.18)) < h * 0.3 and y > py - h * 1.1 and y < py + 10:
 			var left = boost(V.def.id, float(i))
-			live_float(px - h * 0.18, py - h * 1.1, "冷卻中 " + s_(left) + " 秒" if left > 0 else "大招準備好！下一個路人 ×2.5", "#aab" if left > 0 else "#ffb347")
+			live_float(px - h * 0.18, py - h * 1.1, F("冷卻中 {n} 秒", {"n": s_(left)}) if left > 0 else "大招準備好！下一個路人 ×2.5", "#aab" if left > 0 else "#ffb347")
 			return
 static func live_float(x: float, y: float, t, c: String) -> void:
 	var k = 0
@@ -600,8 +605,9 @@ static func live_step(dt: float) -> void:
 			if t_(P.done): P["atPost"] = float(i)
 			var pxy = live_post_xy(i); var px = pxy[0]; var py = pxy[1]; var h = live_person_h()
 			for k in res.size():
-				var r = res[k]; var who = "" if n(r.who) == 1 else "夜冷村　"
-				var txt = who + W_[s_(r.type)] + ("・連嚇" if r.combo else "") + ("・" + s_(r.tag) if s_(r.tag) != "" else "") + ("　嚇破膽！" if r.broke else "")
+				var r = res[k]; var who = "" if n(r.who) == 1 else I18.S("夜冷村") + I18.gap()
+				var txt = who + I18.S(W_[s_(r.type)]) + (I18.S("・連嚇") if r.combo else "") + (("・" + (I18.arg(s_(r.tag)) if I18.xl() else s_(r.tag))) if s_(r.tag) != "" else "") + ((I18.gap() + I18.S("嚇破膽！")) if r.broke else "")
+				if I18.xl(): txt = I18.F("{s}", {"s": [txt]})
 				live_float(px, py - h * (1.15 + k * 0.18), txt, "#ff7b7b" if n(r.who) == 2 else ("#ffe066" if r.broke else ("#aab" if s_(r.tag) == "不怕" else "#e8f4ff")))
 				if n(r.who) == 1 and t_(r.g): J.sp(r.g, "_act", V.t)
 			if res.size(): P.react = maxf(nz(P.react), 0.7); P["scaredT"] = V.t
@@ -622,8 +628,8 @@ static func live_step(dt: float) -> void:
 		V["_it"] = V.t; J.sp(info, "innerHTML", sta.t + ("　<em>地盤穩定</em>" if t_(g(m, "stable")) else ""))
 		var bd = q("#stn-board")
 		if t_(bd):
-			var stp = "已穩定：固定產出，離線照算" if t_(g(m, "stable")) else ("穩定倒數 " + stable_hours_left(m) + " 小時" if t_(g(m, "stableAt")) else ("嚇破膽要 ≥" + pct(n(TUNE.stableRatio)) + " 才開始計穩定（現在 " + pct(s.me) + "）" if n(g(m, "habit")) >= 10 else "見慣度到 10 才能穩定"))
-			var hh = "<div class=\"stn-bar\"><i class=\"me\" style=\"width:" + pct(s.me) + "\"></i><i class=\"en\" style=\"width:" + pct(s.en) + "\"></i></div><div class=\"stn-bl\"><span class=\"me\">我方 " + pct(s.me) + "</span><span class=\"en\">夜冷村 " + pct(s.en) + "</span><span>最近 " + s_(s.n) + " 人</span></div>"
+			var stp = "已穩定：固定產出，離線照算" if t_(g(m, "stable")) else (F("穩定倒數 {n} 小時", {"n": stable_hours_left(m)}) if t_(g(m, "stableAt")) else (F("嚇破膽要 ≥{p} 才開始計穩定（現在 {now}）", {"p": pct(n(TUNE.stableRatio)), "now": pct(s.me)}) if n(g(m, "habit")) >= 10 else "見慣度到 10 才能穩定"))
+			var hh = "<div class=\"stn-bar\"><i class=\"me\" style=\"width:" + pct(s.me) + "\"></i><i class=\"en\" style=\"width:" + pct(s.en) + "\"></i></div><div class=\"stn-bl\"><span class=\"me\">" + F("我方 {p}", {"p": pct(s.me)}) + "</span><span class=\"en\">" + F("夜冷村 {p}", {"p": pct(s.en)}) + "</span><span>" + F("最近 {n} 人", {"n": s_(s.n)}) + "</span></div>"
 			hh += "<div class=\"stn-hab\"><span>見慣度</span><div class=\"stn-hm\"><i style=\"width:" + s_(n(g(m, "habit")) * 10) + "%\"></i></div><b>" + fixed1(n(g(m, "habit"))) + "</b></div><small>" + stp + "</small>"
 			var k2 = 0
 			for x in J.iter(g(st(), "log")):
@@ -678,7 +684,7 @@ static func live_draw() -> void:
 			var ek = s_(g(e, "k")); var br = ek == "bryan"; var id = "npc_rival" if br else ek; var eh = h * 0.95 if br else h * 0.72
 			live_draw_char(ctx, id, px + h * 0.32, py - h * 0.04 + sin(t * 2.4 + i * 2) * 3, eh, _anim("idle", t * 1.2 + i), false, 1.0 if br else 0.85)
 			J.sp(ctx, "fillStyle", "rgba(0,0,0,.55)"); J.mc(ctx, "fillRect", [px + h * 0.12, py - h * 1.02, h * 0.4, 6.0]); J.sp(ctx, "fillStyle", "#ff6a6a"); J.mc(ctx, "fillRect", [px + h * 0.12, py - h * 1.02, h * 0.4 * maxf(0.0, n(g(e, "hp"))) / (220.0 if br else 100.0), 6.0])
-			J.sp(ctx, "fillStyle", "#ffb0b0"); J.mc(ctx, "strokeText", ["夜冷村・" + RNAME[ek], px + h * 0.32, py - h * 1.08]); J.mc(ctx, "fillText", ["夜冷村・" + RNAME[ek], px + h * 0.32, py - h * 1.08])
+			J.sp(ctx, "fillStyle", "#ffb0b0"); var ekn = F("夜冷村・{e}", {"e": RNAME[ek]}); J.mc(ctx, "strokeText", [ekn, px + h * 0.32, py - h * 1.08]); J.mc(ctx, "fillText", [ekn, px + h * 0.32, py - h * 1.08])
 	var sorted = J.mc(V.walkers.duplicate(), "sort", [func(_t, a): return n(a[0].x) - n(a[1].x)])
 	for P in sorted:
 		var x = live_sx(n(P.x))
@@ -692,7 +698,7 @@ static func live_draw() -> void:
 		J.sp(ctx, "font", s_(J.round(h * 0.07)) + "px sans-serif"); J.sp(ctx, "textAlign", "center"); J.sp(ctx, "lineWidth", 3.0); J.sp(ctx, "strokeStyle", "rgba(0,0,0,.75)")
 		var wk = []
 		for k in P.weak: wk.append(W_[s_(k)])
-		var lab = ("被夜冷村嚇走" if J.seq(P.by, 2.0) else "嚇破膽！") if t_(P.get("flee")) else s_(P.name) + "　怕" + "、".join(wk) + ("　要" + s_(P.tough) + "連嚇" if n(P.tough) > 1 else "")
+		var lab = ("被夜冷村嚇走" if J.seq(P.by, 2.0) else "嚇破膽！") if t_(P.get("flee")) else s_(P.name) + I18.gap() + F("怕{list}", {"list": [I18.join(wk)]}) + ((I18.gap() + F("要{n}連嚇", {"n": s_(P.tough)})) if n(P.tough) > 1 else "")
 		J.sp(ctx, "fillStyle", ("#ff8a8a" if J.seq(P.by, 2.0) else "#ffe066") if t_(P.get("flee")) else "#fff"); J.mc(ctx, "strokeText", [lab, x, fy - 6]); J.mc(ctx, "fillText", [lab, x, fy - 6])
 	for f in V.fx:
 		var a = maxf(0.0, 1 - n(f.a) / 2.2); J.sp(ctx, "globalAlpha", a); J.sp(ctx, "font", "bold " + s_(J.round(h * 0.085)) + "px sans-serif"); J.sp(ctx, "textAlign", "center"); J.sp(ctx, "lineWidth", 4.0); J.sp(ctx, "strokeStyle", "rgba(0,0,0,.8)"); J.sp(ctx, "fillStyle", f.c)

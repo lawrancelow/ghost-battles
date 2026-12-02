@@ -5,6 +5,7 @@
 # 原生畫面輔助（TwDraw／TwDraw2／TwLogic，game/tower/）照用；冇 Recorder 嘅情況下 JS 後備畫法唔使
 extends RefCounted
 
+const I18 = preload("res://native/tower_i18n.gd")   # [i18n] 整句模板（繁中／粵語拼出嚟同改前一樣）
 var D: Dictionary = {}        # 抽出嚟嘅資料
 var OPEN := false
 var RAF := 0.0
@@ -32,6 +33,7 @@ var LV = null
 var STORY = null
 var TRUTH = null
 var FLN = null
+func fln(f) -> String: return I18.floor_name(J.str(FLN[int(J.num(f))]))   # [i18n] 顯示用樓層名（外語按當地計法）
 var LV0 = null
 var LEVELS: Dictionary
 var NIGHT := 150.0
@@ -129,7 +131,7 @@ func TS() -> Dictionary:
 func useLevel(k: String) -> void:
 	var Tl = LEVELS[k]; LV = genLevel(k); LV["story"] = Tl.story; LV["truth"] = Tl.truth
 	var hint = []
-	for i in (Tl.story as Array).size(): hint.append("第 " + str(i + 1) + " 段")
+	for i in (Tl.story as Array).size(): hint.append(I18.F("第 {n} 段", {"n": str(i + 1)}))
 	LV["hint"] = hint
 	FL = J.num(LV.FL); FYS = LV.FYS; SX = J.num(LV.SX); LX = J.num(LV.LX); GLX = J.num(LV.GLX); PX0 = J.num(LV.PX0); STORY = LV.story; TRUTH = LV.truth; FLN = LV.fln; WW = J.num(LV.WW); WH = J.num(LV.WH)
 
@@ -174,7 +176,8 @@ func gpStart() -> void:
 	if T(G.gpHas):
 		var tr = false
 		for g in G.gh: if T(g.get("trainee")): tr = true; break
-		G["gpMsg"] = "今晚" + J.str(LV.name) + "第 " + J.str(J.num(G.gpTier) + 1) + " 級：建議鬼力 " + J.str(G.gpNeed) + "，我哋三隻合共 " + J.str(G.gpTeam) + ("——唔夠喎，小心啲！打唔過就返村升級。" if J.num(G.gpTeam) < J.num(G.gpNeed) else "，夠晒膽！") + ("（有見習鬼）" if tr else "")
+		var gm = "今晚{bldg}第 {tier} 級：建議鬼力 {need}，我哋三隻合共 {team}——唔夠喎，小心啲！打唔過就返村升級。" if J.num(G.gpTeam) < J.num(G.gpNeed) else "今晚{bldg}第 {tier} 級：建議鬼力 {need}，我哋三隻合共 {team}，夠晒膽！"
+		G["gpMsg"] = I18.F(gm, {"bldg": J.str(LV.name), "tier": J.str(J.num(G.gpTier) + 1), "need": J.str(G.gpNeed), "team": J.str(G.gpTeam)}) + (I18.S("（有見習鬼）") if tr else "")
 	else: G["gpMsg"] = null
 func gpTick() -> void:
 	if T(G.get("gpMsg")) and J.num(G.t) >= 5.6: toast(G.gpMsg); G["gpMsg"] = null
@@ -193,7 +196,7 @@ func gpGoVillage() -> void:
 	if T(UI) and T(J.gp(UI, "openRoster")): J.mc(UI, "openRoster", []); ok = true
 	var GP = J.G.get("GP")
 	var fx = J.G.get("Fx")
-	if T(fx): J.mc(fx, "toast", [("" if ok else "返到村喇！") + (J.str(J.mc(GP, "hint", [need])) if T(GP) else "返村幫隻鬼升級再嚟過！")])
+	if T(fx): J.mc(fx, "toast", [("" if ok else I18.S("返到村喇！")) + (I18.S(J.str(J.mc(GP, "hint", [need]))) if T(GP) else I18.S("返村幫隻鬼升級再嚟過！"))])
 
 # ---------------- 新一局 ----------------
 func newGame(s, lv) -> void:
@@ -213,7 +216,7 @@ func newGame(s, lv) -> void:
 	G["parts"] = []; G["ult"] = null; G["wardFx"] = []; G["dark"] = {}
 	spawnZoneGuards(); initSafe(); G["pdrops"] = []
 	scene = "play"; paused = false
-	toast(J.str(LV.name) + "（" + J.str(FL - 1) + " 層＋地庫＋天台）：鬆手企定先嚇得人、搜得嘢。保安唔係捉鬼師傅——附身電器、敲水管、叫𨋢可以引開佢哋。左上細地圖撳一下睇全棟。")
+	toast(I18.F("{bldg}（{n} 層＋地庫＋天台）：鬆手企定先嚇得人、搜得嘢。保安唔係捉鬼師傅——附身電器、敲水管、叫𨋢可以引開佢哋。左上細地圖撳一下睇全棟。", {"bldg": J.str(LV.name), "n": J.str(FL - 1)}))
 
 # ---------------- 地圖 ----------------
 func node(id: String, x: float, y: float, f: float, kind: String) -> void: G.nodes[id] = {"id": id, "x": x, "y": y, "f": f, "kind": kind, "links": []}
@@ -424,13 +427,14 @@ func placeUnits2() -> void:
 		var hid = sh4[0] if sh4.size() else null
 		if hid != null:
 			hid.items.push_front("lost")
-			G.quests.append({"id": "lost", "t": "搵返" + J.str(FLN[int(J.num(ow.f))]) + ("伯伯" if J.str(ow.hh) == "elder" else "婆婆") + "嘅" + thing, "thing": thing, "owner": ow, "hid": hid, "state": 0.0}); ow["questMark"] = 1.0
+			var qt = "搵返{floor}伯伯嘅{thing}" if J.str(ow.hh) == "elder" else "搵返{floor}婆婆嘅{thing}"
+			G.quests.append({"id": "lost", "t": I18.F(qt, {"floor": [fln(ow.f)], "thing": thing}), "thing": thing, "owner": ow, "hid": hid, "state": 0.0}); ow["questMark"] = 1.0
 	var dbt = null
 	for u in G.units: if J.str(u.hh) == "debt": dbt = u; break
-	if dbt != null: G.quests.append({"id": "debt", "t": "嚇走" + J.str(FLN[int(J.num(dbt.f))]) + "拍門嘅收數佬", "unit": dbt, "state": 0.0, "at": 30 + rnd() * 25})
+	if dbt != null: G.quests.append({"id": "debt", "t": I18.F("嚇走{floor}拍門嘅收數佬", {"floor": [fln(dbt.f)]}), "unit": dbt, "state": 0.0, "at": 30 + rnd() * 25})
 	var mj = null
 	for u in G.units: if J.str(u.hh) == "mahjong": mj = u; break
-	if mj != null: G.quests.append({"id": "mj", "t": "散咗" + J.str(FLN[int(J.num(mj.f))]) + "嘅麻雀局（四個都嚇走）", "unit": mj, "state": 0.0})
+	if mj != null: G.quests.append({"id": "mj", "t": I18.F("散咗{floor}嘅麻雀局（四個都嚇走）", {"floor": [fln(mj.f)]}), "unit": mj, "state": 0.0})
 	G["relief"] = []; G["alertAcc"] = 0.0
 
 static func _ot0(u) -> bool: return (u.ot is float or u.ot is int) and J.num(u.ot) == 0
@@ -537,7 +541,7 @@ func onArrive(g) -> void:
 	if J.str(n.kind) == "in":
 		var un = unitOf(n.id)
 		if not T(un.entered):
-			un["entered"] = true; un["seen"] = true; G["alert"] = J.num(G.alert) + J.num(un.plus); float_(J.num(n.x), J.num(n.y) - 90, "全樓警覺 +" + J.str(un.plus), "#ff9a9a"); checkAlert()
+			un["entered"] = true; un["seen"] = true; G["alert"] = J.num(G.alert) + J.num(un.plus); float_(J.num(n.x), J.num(n.y) - 90, I18.F("全樓警覺 +{n}", {"n": J.str(un.plus)}), "#ff9a9a"); checkAlert()
 			if J.str(un.ambush) == "dog":
 				un["ambush"] = null; var d = mkHuman("dog", J.str(un.did), {"state": "chase"}); d["alertT"] = 1.4; G.guards.append(d); G["shake"] = 0.4; float_(J.num(n.x), J.num(n.y) - 110, "黑屋有隻狗醒咗！", "#ffb0b0"); G["alert"] = J.num(G.alert) + 1
 	if J.str(n.kind) == "portal" and J.num(g.i) == J.num(G.active): float_(J.num(n.x), J.num(n.y) - 70, "陰門：企定按「開陰門」", "#9fd6bf")
@@ -607,7 +611,7 @@ func update(dt: float) -> void:
 		if not T(G.ult.get("done")): G.ult["done"] = true; applyUlt(G.ult)
 		if J.num(G.ult.t) > 4: G["ult"] = null; G["ultCool"] = 1.5
 	G["t"] = J.num(G.t) + dt; var np = minf(3.0, floor(J.num(G.t) / PHT))
-	if np != J.num(G.phase): G["phase"] = np; toast(J.str(PH[int(np)]) + "到喇——巡邏加派，越近天光人越精。" if np < 3 else "天光喇！樓下開始有人起身，追兵越嚟越快，快啲走！")
+	if np != J.num(G.phase): G["phase"] = np; toast(I18.F("{ph}到喇——巡邏加派，越近天光人越精。", {"ph": J.str(PH[int(np)])}) if np < 3 else "天光喇！樓下開始有人起身，追兵越嚟越快，快啲走！")
 	G["toastT"] = J.num(G.toastT) - dt; gpTick()
 	if not T(G.get("traces")): G["traces"] = []
 	setupBeans()
@@ -730,22 +734,22 @@ func _ghost_tick(g, dt: float) -> void:
 			if J.num(du.paid) >= J.num(du.cost): unlockUnit(du, "鎮宅破咗！")
 			elif J.num(G.fear) <= 0 and (not T(g.get("blockT")) or J.num(g.blockT) <= 0): float_(J.num(g.x), J.num(g.y) - 80, "怕意唔夠，去嚇多啲人", "#ffd54a"); g["blockT"] = 6.0
 		if du != null and not T(du.open) and J.num(du.ot) == 11 and st and n0(G.keys.get(J.str(du.keyNeed))) > 0:
-			G.keys[J.str(du.keyNeed)] = J.num(G.keys[J.str(du.keyNeed)]) - 1; unlockUnit(du, "用" + J.str(ITEM[J.str(du.keyNeed)].n) + "開咗門")
+			G.keys[J.str(du.keyNeed)] = J.num(G.keys[J.str(du.keyNeed)]) - 1; unlockUnit(du, I18.F("用{key}開咗門", {"key": J.str(ITEM[J.str(du.keyNeed)].n)}))
 	else: g["injT"] = 0.0
 
 func takeItem(g, it, un) -> void:
 	var its = J.str(it)
 	if its == "doll":
-		G["dolls"] = J.num(G.dolls) + 1; float_(J.num(g.x), J.num(g.y) - 90, "替身紙人 " + J.str(G.dolls) + "/6", "#e8d8b0")
+		G["dolls"] = J.num(G.dolls) + 1; float_(J.num(g.x), J.num(g.y) - 90, I18.F("替身紙人 {n}/6", {"n": J.str(G.dolls)}), "#e8d8b0")
 		if J.num(G.dolls) == 6: toast("替身紙人夠 6 個！隨時可以按「替身遁走」，但係故事碎片同部分收穫會留低。")
 		return
-	if its == "key" or its == "key2": G.keys[its] = n0(G.keys.get(its)) + 1; float_(J.num(g.x), J.num(g.y) - 90, "偷到" + J.str(ITEM[its].n) + "！", "#ffd54a"); return
+	if its == "key" or its == "key2": G.keys[its] = n0(G.keys.get(its)) + 1; float_(J.num(g.x), J.num(g.y) - 90, I18.F("偷到{item}！", {"item": J.str(ITEM[its].n)}), "#ffd54a"); return
 	if its == "lost":
 		G["carry"] = "lost"; var q = null
 		for x in (G.quests if T(G.get("quests")) else []): if J.str(x.id) == "lost": q = x; break
-		float_(J.num(g.x), J.num(g.y) - 90, "搵到" + (J.str(q.thing) if q != null else "失物") + "！帶返去俾" + (J.str(FLN[int(J.num(q.owner.f))]) if q != null else "") + "嘅主人", "#8affc8"); return
+		float_(J.num(g.x), J.num(g.y) - 90, (I18.F("搵到{thing}！帶返去俾{floor}嘅主人", {"thing": J.str(q.thing), "floor": [fln(q.owner.f)]}) if q != null else "搵到失物！帶返去俾嘅主人"), "#8affc8"); return
 	if its == "food" and J.str(g.d.key) == "eking": g["fat"] = minf(0.3, n0(g.get("fat")) + 0.06); float_(J.num(g.x), J.num(g.y) - J.num(g.d.h) - 30, "越食越餓……", "#ffb7a0")
-	G.bag.append({"t": it, "o": g.i}); g["loot"] = J.num(g.loot) + 1; g["energy"] = minf(100.0, J.num(g.energy) + 12); float_(J.num(g.x), J.num(g.y) - 90, "收到" + J.str(ITEM[its].n) + "（" + str(G.bag.size()) + "/" + J.str(BAGMAX) + "）", "#ffd54a")
+	G.bag.append({"t": it, "o": g.i}); g["loot"] = J.num(g.loot) + 1; g["energy"] = minf(100.0, J.num(g.energy) + 12); float_(J.num(g.x), J.num(g.y) - 90, I18.F("收到{item}（{n}/{max}）", {"item": J.str(ITEM[its].n), "n": str(G.bag.size()), "max": J.str(BAGMAX)}), "#ffd54a")
 func unlockUnit(u, msg) -> void:
 	if T(u.open): return
 	u["open"] = true; float_(J.num(u.x), J.num(u.y) - 90, msg, "#9fd6bf"); G.wardFx.append({"x": u.x, "y": u.y, "t": 0.9}); u["unlockFx"] = 1.2
@@ -1075,14 +1079,14 @@ func catchGhost(g, h) -> void:
 		for b in G.bag:
 			if J.num(b.o) == J.num(g.i): lost += 1
 			else: nb.append(b)
-		G["bag"] = nb; g["loot"] = 0.0; float_(J.num(g.x), J.num(g.y) - 100, J.str(g.d.name) + "被收服！", "#ff7a5a")
+		G["bag"] = nb; g["loot"] = 0.0; float_(J.num(g.x), J.num(g.y) - 100, I18.F("{name}被收服！", {"name": J.str(g.d.name)}), "#ff7a5a")
 		var any = false
 		for o in G.gh: if not T(o.out): any = true; break
-		toast(J.str(g.d.name) + "畀人收服咗，佢身上 " + str(lost) + " 件收穫冇埋。" + ("快啲切去其他鬼！" if any else ""))
+		toast(I18.F("{name}畀人收服咗，佢身上 {n} 件收穫冇埋。", {"name": J.str(g.d.name), "n": str(lost)}) + (I18.S("快啲切去其他鬼！") if any else ""))
 		if J.num(G.active) == J.num(g.i):
 			for o in G.gh: if not T(o.out) and not T(o.home): G["active"] = o.i; break
 	else:
-		loseLoot(g, 0.34); float_(J.num(g.x), J.num(g.y) - 80, "被捉住！（" + J.str(g.caught) + "/3）", "#ffb0b0")
+		loseLoot(g, 0.34); float_(J.num(g.x), J.num(g.y) - 80, I18.F("被捉住！（{n}/3）", {"n": J.str(g.caught)}), "#ffb0b0")
 		for l in G.nodes[g.node].links:
 			var m = G.nodes[l.to]
 			if J.str(m.kind) != "in" and (J.num(m.x) - J.num(h.x)) * J.num(h.dir) > 0: g["node"] = m.id; break
@@ -1095,7 +1099,7 @@ func loseLoot(g, frac: float) -> void:
 		if i < 0: i = G.bag.size() - 1
 		if G.bag.size(): G.bag.remove_at(i)
 	g["loot"] = maxf(0.0, J.num(g.loot) - l)
-	if l > 0: float_(J.num(g.x), J.num(g.y) - 95, "跌咗收穫 -" + str(l), "#ff9a9a")
+	if l > 0: float_(J.num(g.x), J.num(g.y) - 95, I18.F("跌咗收穫 -{n}", {"n": str(l)}), "#ff9a9a")
 
 # ---------------- 天師／陰門／結束 ----------------
 const TAOL := ["鈴……鈴……各位街坊安心瞓", "天師巡樓，邪氣退散", "聽住鈴聲，唔好亂走", "鈴聲到處，夜路平安"]
@@ -1198,9 +1202,9 @@ func flee(r, g) -> void:
 		if J.num(u.ot) == 1 and is_same(u.get("dep"), r.unit) and not T(u.open): unlockUnit(u, "隔籬人心惶惶，入得喇（黑屋）")
 	if T(r.unit.story) and idx_of(G.story, r.unit.si) < 0:
 		G.story.append(r.unit.si); G.story.sort_custom(func(x, y): return J.str(x) < J.str(y))
-		toast("收集到故事碎片——" + J.str(STORY[int(J.num(r.unit.si))]) + "（要正規經陰門返去先帶得走）")
+		toast(I18.F("收集到故事碎片——{story}（要正規經陰門返去先帶得走）", {"story": J.str(STORY[int(J.num(r.unit.si))])}))
 func addFear(a: float, x: float, y: float) -> void:
-	G["fear"] = J.num(G.fear) + a; G["fearTotal"] = J.num(G.fearTotal) + a; float_(x, y, "怕意 +" + J.str(a), "#9fd6bf")
+	G["fear"] = J.num(G.fear) + a; G["fearTotal"] = J.num(G.fearTotal) + a; float_(x, y, I18.F("怕意 +{n}", {"n": J.str(a)}), "#9fd6bf")
 	if J.num(G.fearTotal) >= J.num(G.fearNext): G["fearNext"] = J.num(G.fearNext) + 30; G["choiceQ"] = n0(G.get("choiceQ")) + 1
 func standStill(g) -> void:
 	g["auto"] = null; g["autoS"] = null
@@ -1273,9 +1277,9 @@ func scarePress() -> void:
 		if approach(g, un.id):
 			g["autoS"] = {"r": tr}
 			if not T(g.to) and not (T(g.get("auto")) and (g.auto as Array).size()): calm(g); g["autoS"] = null; startMove(g, tr, un); return
-			float_(J.num(tr.x), J.num(tr.y) - 86, "飄埋去嚇" + (J.str(HH[J.str(tr.hh)].n) if HH.has(J.str(tr.get("hh"))) else "住戶"), "#ffb7a0"); return
+			float_(J.num(tr.x), J.num(tr.y) - 86, I18.F("飄埋去嚇{who}", {"who": J.str(HH[J.str(tr.hh)].n) if HH.has(J.str(tr.get("hh"))) else "住戶"}), "#ffb7a0"); return
 		float_(J.num(r.x), J.num(r.y) - 80, "嚇唔到：行唔到入呢戶", "#ffb0b0"); return
-	if blocked != null: float_(J.num(g.x), J.num(g.y) - 80, "嚇唔到——" + (J.str(BLOCKMSG[J.str(blocked.why)]) if BLOCKMSG.has(J.str(blocked.why)) else "呢戶未入得"), "#ffb0b0"); return
+	if blocked != null: float_(J.num(g.x), J.num(g.y) - 80, I18.F("嚇唔到——{why}", {"why": J.str(BLOCKMSG[J.str(blocked.why)]) if BLOCKMSG.has(J.str(blocked.why)) else "呢戶未入得"}), "#ffb0b0"); return
 	var f = J.num(n.f); var some = false; var out = false
 	for q in G.res:
 		if J.str(q.state) == "home" and T(q.get("unit")) and J.num(q.unit.f) == f: some = true
@@ -1291,7 +1295,7 @@ func scareGuard(g, h) -> void:
 		float_(J.num(h.x), J.num(h.y) - 80, "紙人替身！", "#e8d8b0"); return
 	if kind == "guard": spook(h, pick(["嘩！有嘢喺我後面！", "乜……乜嘢嚟㗎？！"])); g["energy"] = minf(100.0, J.num(g.energy) + 15); return
 	h["courage"] = J.num(h.courage) - 1; h["alertT"] = 0.8; h["shockT"] = 0.9
-	float_(J.num(h.x), J.num(h.y) - 90, ("羅盤保安膽量 -1（剩 " + J.str(maxf(0.0, J.num(h.courage))) + "）") if kind == "compass" else "嚇！", "#ff7a5a")
+	float_(J.num(h.x), J.num(h.y) - 90, I18.F("羅盤保安膽量 -1（剩 {n}）", {"n": J.str(maxf(0.0, J.num(h.courage)))}) if kind == "compass" else "嚇！", "#ff7a5a")
 	if J.num(h.courage) <= 0:
 		h["state"] = "flee"; h["vx"] = (-1.0 if J.num(h.x) < WW / 2 else 1.0) * 170; pplScream(h); addFear(6.0 if kind == "dog" else 12.0, J.num(h.x), J.num(h.y) - 80); g["energy"] = minf(100.0, J.num(g.energy) + 20)
 func part(x: float, y: float, vx: float, vy: float, life: float, type: String) -> void:
@@ -1343,7 +1347,7 @@ func applyUlt(Uu) -> void:
 					var it = J.str(u.items[q])
 					if (it == "money" or it == "key" or it == "doll") and (it != "money" or G.bag.size() < BAGMAX): u.items.remove_at(q); takeItem(g, it, u); got += 1
 					q -= 1
-		float_(J.num(g.x), J.num(g.y) - 100, "一掃光！攞到 " + str(got) + " 件", "#ffd54a")
+		float_(J.num(g.x), J.num(g.y) - 100, I18.F("一掃光！攞到 {n} 件", {"n": str(got)}), "#ffd54a")
 		for r in rs: scareRes(r, 85, g)
 	if k == "tianhua":
 		for r in rs: r["tangle"] = 3.2 * um; scareRes(r, 105, g)
@@ -1363,7 +1367,7 @@ func chooseCard(i) -> void:
 	if id == "task": m["task"] = J.num(m.task) * 1.35
 	if id == "arm": m["arm"] = 0.5
 	if id == "fear": m["fear"] = J.num(m.fear) * 1.3
-	G["choice"] = null; toast("揀咗「" + J.str(c.t) + "」：" + J.str(c.d))
+	G["choice"] = null; toast(I18.F("揀咗「{t}」：{d}", {"t": J.str(c.t), "d": J.str(c.d)}))
 var MV: Dictionary
 const OMEN := 0.75
 const STRIKE := 0.65
@@ -1708,7 +1712,7 @@ func bake2() -> void:
 	c.font = "bold 13px " + FONT; c.textAlign = "left"
 	for f in int(FL) + 1:
 		var yy = fy(f) - J.num(LV.B.FH) + 44 + (60.0 if f == int(FL) else 0.0)
-		c.lineWidth = 3; c.strokeStyle = "#000"; c.strokeText(J.str(FLN[f]), 6, yy); c.fillStyle = "#e8d8b0"; c.fillText(J.str(FLN[f]), 6, yy)
+		c.lineWidth = 3; c.strokeStyle = "#000"; var fnm = fln(f); c.strokeText(fnm, 6, yy); c.fillStyle = "#e8d8b0"; c.fillText(fnm, 6, yy)
 
 func _bakeTiles(c, SC: float, B) -> bool:
 	var Tm = {}
@@ -1843,7 +1847,7 @@ func chain(un, amt: float, depth := 0.0) -> void:
 			r["awake"] = true; r["woke"] = true; r["fear"] = J.num(r.fear) + amt; r["jumpT"] = 0.4; hit += 1
 			if rnd() < 0.5: say(r, pick(["隔籬做咩嗌成咁？", "樓上咩聲呀？！", "咩事咩事？！"]))
 			if J.num(r.fear) >= 100 and not (n0(r.get("fleeAfter")) > 0): r["fleeAfter"] = 1.2; r["chainD"] = depth + 1
-	if hit: float_(J.num(un.x), J.num(un.y) - 120, "連鎖！隔籬 " + str(hit) + " 個醒晒", "#ffb7a0"); addFear(minf(12.0, hit * 2), J.num(un.x), J.num(un.y) - 140)
+	if hit: float_(J.num(un.x), J.num(un.y) - 120, I18.F("連鎖！隔籬 {n} 個醒晒", {"n": str(hit)}), "#ffb7a0"); addFear(minf(12.0, hit * 2), J.num(un.x), J.num(un.y) - 140)
 func noise(nodeId, lvl: float, _why = null) -> void:
 	var nid = J.str(nodeId); var n = G.nodes.get(nid)
 	if not T(n): return
@@ -1858,7 +1862,7 @@ func noise(nodeId, lvl: float, _why = null) -> void:
 		for id in p: var b = G.nodes[id]; d += absf(J.num(a.x) - J.num(b.x)) + absf(J.num(a.y) - J.num(b.y)); a = b
 		if d > 700 * lvl or not inZone(h, J.num(n.f), 1): continue
 		if st == "puzzle" and J.str(h.get("invNode")) == nid: spook(h, "同一個位又有怪聲！"); continue
-		h["state"] = "inv"; h["invNode"] = nid; h["path"] = p; h["to"] = null; h["wait"] = 0.0; h["alertT"] = 0.8; h["say"] = pick(["咩聲嚟㗎？過去睇睇", "邊度傳嚟嘅？", "又係" + J.str(FLN[int(J.num(n.f))]) + "？"]); h["sayT"] = 2.2
+		h["state"] = "inv"; h["invNode"] = nid; h["path"] = p; h["to"] = null; h["wait"] = 0.0; h["alertT"] = 0.8; h["say"] = pick(["咩聲嚟㗎？過去睇睇", "邊度傳嚟嘅？", I18.F("又係{floor}？", {"floor": [fln(n.f)]})]); h["sayT"] = 2.2
 func spook(h, txt0) -> void:
 	if J.str(h.state) == "shift" or J.str(h.state) == "gone": return
 	h["nerve"] = (3.0 if h.get("nerve") == null else J.num(h.nerve)) - 1; h["state"] = "scared"; h["scT"] = 2.6; h["to"] = null; h["path"] = null
@@ -1871,7 +1875,7 @@ func spook(h, txt0) -> void:
 	h["vx"] = J.num(h.scAway) * 55; h["dir"] = -J.num(h.scAway); h["shockT"] = 0.9
 	var s1 = uniq([txt0]); h["say"] = s1 if s1 != null else uniq(SPOOKL); h["sayT"] = 2.0; h["alertT"] = 0.6
 	addFear(6, J.num(h.x), J.num(h.y) - 90); float_(J.num(h.x), J.num(h.y) - 110, "保安嚇親！", "#ffd54a")
-	if rnd() < 0.3: G["alert"] = J.num(G.alert) + 1; checkAlert(); float_(J.num(h.x), J.num(h.y) - 130, "對講機：「管理處！" + J.str(FLN[int(J.num(G.nodes[h.node].f))]) + "有怪事！」警覺 +1", "#ffb0b0")
+	if rnd() < 0.3: G["alert"] = J.num(G.alert) + 1; checkAlert(); float_(J.num(h.x), J.num(h.y) - 130, I18.F("對講機：「管理處！{floor}有怪事！」警覺 +1", {"floor": [fln(G.nodes[h.node].f)]}), "#ffb0b0")
 	if J.num(h.nerve) <= 0:
 		h["state"] = "shift"; h["say"] = "唔做喇！交更！"; h["sayT"] = 2.5; float_(J.num(h.x), J.num(h.y) - 130, "保安頂唔順，落樓交更", "#9fd6bf"); G.relief.append({"t": 26.0, "zone": h.get("zone")}); h["path"] = dijkstra(h, J.str(h.node), "f1_s")
 func reliefUpdate(dt: float) -> void:
@@ -1894,7 +1898,7 @@ func ctxAction(g):
 	if J.str(n.kind) == "in":
 		var un = unitOf(n.id)
 		for q in (G.quests if T(G.get("quests")) else []):
-			if J.str(q.id) == "lost" and J.num(q.state) == 1 and is_same(q.owner, un): return {"k": "deliver", "t": "交還" + J.str(q.thing), "q": q}
+			if J.str(q.id) == "lost" and J.num(q.state) == 1 and is_same(q.owner, un): return {"k": "deliver", "t": I18.F("交還{thing}", {"thing": J.str(q.thing)}), "q": q}
 		for p in un.props:
 			if T(PROP[J.str(p.k)].get("v")) and J.num(p.cd) <= 0: return {"k": "prop", "t": PROP[J.str(p.k)].v, "p": p, "un": un}
 		for p in un.props:
@@ -1928,10 +1932,10 @@ func actPress() -> void:
 	if k == "respect": float_(J.num(g.x), J.num(g.y) - 90, "祖先牌位要尊重，我哋唔郁", "#e8d8b0"); return
 	if k == "deliver":
 		var q = a.q; q["state"] = 2.0; G["carry"] = null; var ow = q.owner.get("res")
-		if T(ow): say(ow, "咦？我副" + J.str(q.thing) + "點解會喺張枱度嘅？多謝晒……"); ow["fear"] = 0.0
+		if T(ow): say(ow, I18.F("咦？我副{thing}點解會喺張枱度嘅？多謝晒……", {"thing": J.str(q.thing)})); ow["fear"] = 0.0
 		addFear(25, J.num(g.x), J.num(g.y) - 90)
 		for x in G.gh: x["energy"] = minf(100.0, J.num(x.energy) + 30)
-		float_(J.num(g.x), J.num(g.y) - 120, "支線完成：" + J.str(q.t), "#8affc8"); giveStory(); toast("支線完成！" + J.str(q.t) + "——怕意 +25、三隻鬼能量 +30。"); return
+		float_(J.num(g.x), J.num(g.y) - 120, I18.F("支線完成：{t}", {"t": [J.str(q.t)]}), "#8affc8"); giveStory(); toast(I18.F("支線完成！{t}——怕意 +25、三隻鬼能量 +30。", {"t": [J.str(q.t)]})); return
 	if k == "prop":
 		var p = a.p; var un = a.un; var P = PROP[J.str(p.k)]
 		if n0(G.get("lureCd")) > 0: return
@@ -1959,13 +1963,13 @@ func actPress() -> void:
 		G["liftCd"] = 16.0; lureCost(); var fs = []
 		for f in int(FL): if absf(f - J.num(G.nodes[g.node].f)) >= 2: fs.append(float(f))
 		var tf = pick(fs if fs.size() else [0.0]); var ln = "f%d_l" % int(tf)
-		G["liftFx"] = {"f": tf, "t": 2.5}; float_(J.num(g.x), J.num(g.y) - 90, "部𨋢自己落咗去" + J.str(FLN[int(tf)]) + "……", "#ffd54a"); noise(ln, 3); return
+		G["liftFx"] = {"f": tf, "t": 2.5}; float_(J.num(g.x), J.num(g.y) - 90, I18.F("部𨋢自己落咗去{floor}……", {"floor": [fln(tf)]}), "#ffd54a"); noise(ln, 3); return
 	if k == "pipeN":
 		if n0(G.get("lureCd")) > 0: return
 		G["lureCd"] = 6.0; lureCost(); var e = null
 		for l in G.nodes[g.node].links: if T(l.e.get("pipe")): e = l.e; break
 		var other = e.b if J.str(e.a) == J.str(g.node) else e.a
-		float_(J.num(g.x), J.num(g.y) - 90, "噹……（" + J.str(FLN[int(J.num(G.nodes[other].f))]) + "都聽到）", "#ffd54a"); noise(other, 2); return
+		float_(J.num(g.x), J.num(g.y) - 90, I18.F("噹……（{floor}都聽到）", {"floor": [fln(G.nodes[other].f)]}), "#ffd54a"); noise(other, 2); return
 	if k == "fire":
 		var fe = a.e; fe.fire["shut"] = 14.0; fe.fire["cd"] = 26.0; float_(J.num(g.x), J.num(g.y) - 90, "防煙門閂咗！保安要兜路", "#9fd6bf")
 		for h in G.guards.duplicate(): h["path"] = null; h["repath"] = 0.0
@@ -1973,14 +1977,14 @@ func actPress() -> void:
 func giveStory() -> void:
 	for i in (STORY as Array).size():
 		if idx_of(G.story, float(i)) < 0:
-			G.story.append(float(i)); G.story.sort_custom(func(x, y): return J.str(x) < J.str(y)); toast("收集到故事碎片——" + J.str(STORY[i])); return
+			G.story.append(float(i)); G.story.sort_custom(func(x, y): return J.str(x) < J.str(y)); toast(I18.F("收集到故事碎片——{story}", {"story": J.str(STORY[i])})); return
 func questUpdate(dt: float) -> void:
 	for q in (G.quests if T(G.get("quests")) else []).duplicate():
 		var id = J.str(q.id)
 		if id == "debt":
 			if J.num(q.state) == 0 and J.num(G.t) >= J.num(q.at):
 				q["state"] = 1.0; var h = mkHuman("collector", J.str(q.unit.did), {"courage": 3.0, "real": true}); h["wait"] = 1e9; G.guards.append(h); q["h"] = h
-				toast(J.str(FLN[int(J.num(q.unit.f))]) + "有個收數佬拍門大嗌，屋企人嚇到唔敢出聲……嚇走佢！")
+				toast(I18.F("{floor}有個收數佬拍門大嗌，屋企人嚇到唔敢出聲……嚇走佢！", {"floor": [fln(q.unit.f)]}))
 			if J.num(q.state) == 1:
 				var h2 = q.h; h2["bangT"] = n0(h2.get("bangT")) - dt
 				if J.num(h2.bangT) <= 0 and J.str(h2.state) != "flee":
@@ -1989,11 +1993,11 @@ func questUpdate(dt: float) -> void:
 				if J.str(h2.state) == "flee" or J.str(h2.state) == "gone":
 					q["state"] = 2.0; q.unit.items.append("money"); q.unit.items.append("money")
 					for r in q.unit.rs.duplicate(): if J.str(r.state) == "home": r["fear"] = 0.0; say(r, "佢……佢走咗？好似有人幫緊我哋……")
-					addFear(30, J.num(q.unit.x), J.num(q.unit.y) - 100); float_(J.num(q.unit.x), J.num(q.unit.y) - 130, "支線完成：" + J.str(q.t), "#8affc8"); giveStory(); toast("收數佬嚇到碌落樓梯！佢跌低咗個銀包喺門口。")
+					addFear(30, J.num(q.unit.x), J.num(q.unit.y) - 100); float_(J.num(q.unit.x), J.num(q.unit.y) - 130, I18.F("支線完成：{t}", {"t": [J.str(q.t)]}), "#8affc8"); giveStory(); toast("收數佬嚇到碌落樓梯！佢跌低咗個銀包喺門口。")
 		if id == "mj" and J.num(q.state) == 0:
 			var all = true
 			for r in q.unit.rs: if J.str(r.state) == "home": all = false; break
-			if all: q["state"] = 2.0; addFear(20, J.num(q.unit.x), J.num(q.unit.y) - 100); q.unit.items.append("money"); float_(J.num(q.unit.x), J.num(q.unit.y) - 130, "支線完成：" + J.str(q.t), "#8affc8"); giveStory()
+			if all: q["state"] = 2.0; addFear(20, J.num(q.unit.x), J.num(q.unit.y) - 100); q.unit.items.append("money"); float_(J.num(q.unit.x), J.num(q.unit.y) - 130, I18.F("支線完成：{t}", {"t": [J.str(q.t)]}), "#8affc8"); giveStory()
 		if id == "lost" and J.num(q.state) == 0 and J.str(G.get("carry")) == "lost": q["state"] = 1.0
 
 # ---------------- 畫：單位物件（原生 TwDraw.props）、𨋢叮、響聲、支線標記、細地圖 ----------------
@@ -2015,7 +2019,7 @@ func drawProps2() -> void:
 	for q in (G.quests if T(G.get("quests")) else []):
 		if J.str(q.id) == "lost" and J.num(q.state) < 2:
 			var u = q.owner
-			if T(u.seen) or T(u.entered): txt(("交還" + J.str(q.thing)) if J.num(q.state) == 1 else "？", (J.num(u.rx[0]) + J.num(u.rx[1])) / 2, J.num(u.y) - 112, "#8affc8", 13)
+			if T(u.seen) or T(u.entered): txt(I18.F("交還{thing}", {"thing": J.str(q.thing)}) if J.num(q.state) == 1 else "？", (J.num(u.rx[0]) + J.num(u.rx[1])) / 2, J.num(u.y) - 112, "#8affc8", 13)
 			if J.num(q.state) == 0 and (T(q.hid.seen) or T(q.hid.entered)): txt("✦" + J.str(q.thing), (J.num(q.hid.rx[0]) + J.num(q.hid.rx[1])) / 2, J.num(q.hid.y) - 100, "#8affc8", 11)
 func miniJump() -> void:
 	var b = null
@@ -2194,6 +2198,7 @@ func crBlit(c, im, x: float, y: float) -> void:
 func crPanel(c, x: float, y: float, w: float, h: float, tone = null) -> void: crBlit(c, crGet(w, h, tone if T(tone) else "paper", "panel"), x, y)
 func crText(c, s, x: float, y: float, sz: float, col = null, al = null, mw = null, mid = null, wt = null) -> void:
 	s = J.str(s)
+	if I18.xl(): s = DB.tx(s)   # [i18n] 原生 TwRun.cr_text 直接 draw_string（唔經 Ctx），喺度查表
 	if T(J.gp(_w(), "__twNat")): TwRun.cr_text(c, s, x, y, sz, crCol(col if T(col) else "#efe5cf"), J.str(al) if T(al) else "left", J.num(mw) if T(mw) else 0.0, T(mid), J.str(wt) if T(wt) else "bold"); return
 	c.save(); c.font = (J.str(wt) if T(wt) else "bold") + " " + J.str(sz) + "px " + FONT; c.textAlign = al if T(al) else "left"; c.textBaseline = "middle" if T(mid) else "alphabetic"; c.lineJoin = "round"
 	var F = func(dx: float, dy: float):
@@ -2252,22 +2257,22 @@ func gpPill(x: float, y: float, w: float, t, bg, fg) -> void:
 func gpBadge(o, x: float, y: float) -> void:
 	if not T(G.get("gpHas")): return
 	if T(o.get("trainee")): gpPill(x + 8, y - 12, 48, "見習", "#7a2522", "#ffd9c8")
-	else: gpPill(x + 2, y - 12, 60, "鬼力 " + J.str(o.get("pow")), "#26331f", "#d8f0b8")
+	else: gpPill(x + 2, y - 12, 60, I18.F("鬼力 {n}", {"n": J.str(o.get("pow"))}), "#26331f", "#d8f0b8")
 func gpTitle() -> void:
 	if not T(J.G.get("GP")): return
 	var team = gpTeam()
 	for i in GH.size():
 		var r = gpRead(GH[i]); var cx = VW / 2 + (i - 1) * 100
-		crText(ctx, "見習（未招募）" if T(r.tr) else "鬼力 " + J.str(r.pow), cx, VH * 0.52 + 18, 13, "#ff8a72" if T(r.tr) else "#c8e6a8", "center", 96)
-	crText(ctx, "三隻合共鬼力 " + J.str(team), VW / 2, VH * 0.52 + 40, 15, "#efe5cf", "center", VW - 30)
+		crText(ctx, "見習（未招募）" if T(r.tr) else I18.F("鬼力 {n}", {"n": J.str(r.pow)}), cx, VH * 0.52 + 18, 13, "#ff8a72" if T(r.tr) else "#c8e6a8", "center", 96)
+	crText(ctx, I18.F("三隻合共鬼力 {n}", {"n": J.str(team)}), VW / 2, VH * 0.52 + 40, 15, "#efe5cf", "center", VW - 30)
 	var lvs = ["flat", "shop"]
 	for i in 2:
 		var lv = lvs[i]; var need = gpNeed(lv); var cx = (34 + (VW - 56) / 2 + (VW - 56) / 4) if i else (22 + (VW - 56) / 4); var ok = J.num(team) >= J.num(need)
-		crText(ctx, "建議鬼力 " + J.str(need) + ("" if ok else "（唔夠）"), cx, VH * 0.80 + 76, 13, "#b2d394" if ok else "#ff6a5a", "center", (VW - 56) / 2)
+		crText(ctx, I18.F("建議鬼力 {n}", {"n": J.str(need)}) + ("" if ok else I18.S("（唔夠）")), cx, VH * 0.80 + 76, 13, "#b2d394" if ok else "#ff6a5a", "center", (VW - 56) / 2)
 func gpOver(o, y: float) -> void:
 	if not T(o.get("gpHas")): return
 	var ok = J.num(o.gpTeam) >= J.num(o.gpNeed)
-	ctx.textAlign = "center"; ctx.fillStyle = "#d8f0b8" if ok else "#ff7a64"; ctx.font = "bold 16px " + FONT; crFill("你嘅鬼力 " + J.str(o.gpTeam) + "／建議 " + J.str(o.gpNeed), VW / 2, y + 204, VW - 50)
+	ctx.textAlign = "center"; ctx.fillStyle = "#d8f0b8" if ok else "#ff7a64"; ctx.font = "bold 16px " + FONT; crFill(I18.F("你嘅鬼力 {team}／建議 {need}", {"team": J.str(o.gpTeam), "need": J.str(o.gpNeed)}), VW / 2, y + 204, VW - 50)
 	ctx.fillStyle = "#efdcb4"; ctx.font = "bold 13px " + FONT; ctx.textAlign = "left"
 	var P = J.G.get("GP"); var tx = J.str(J.mc(P, "hint", [0.0 if ok else o.gpNeed])) if T(P) and T(J.gp(P, "hint")) else ""
 	wrapT(tx, 36, y + 230, VW - 72, 18); ctx.textAlign = "center"
@@ -2516,12 +2521,13 @@ func drawHUD() -> void:
 	var fr = minf(1.0, J.num(G.t) / (PHT * 3))
 	crBar(ctx, 12, 8, VW - 24, 15, fr, "dawn")
 	var ph = int(J.num(G.phase))
-	var s1 = ("陰門死守 " + J.str(ceil(30 - J.num(G.gate.t))) + " 秒　") if T(G.get("gate")) else ""
-	s1 += (J.str(PH[ph]) + "　天光 " + J.str(floor(fr * 100)) + "%") if ph < 3 else ("天光後・追兵第 " + J.str(G.wave) + " 輪")
-	crText(ctx, s1 + "　警覺 " + J.str(G.alert), 14, 44, 15, "#e8b4a0" if J.num(G.alert) >= 3 else "#efe5cf", "left", VW - 110)
-	crText(ctx, "怕意 " + J.str(G.fear), VW - 14, 44, 15, "#b2d394", "right")
-	crText(ctx, "收穫 " + J.str(G.bag.size()) + "/" + J.str(BAGMAX) + "　紙人 " + J.str(G.dolls) + "/6　匙 紅" + J.str(n0(G.keys.get("key"))) + " 黃" + J.str(n0(G.keys.get("key2"))) + ("　帶住失物" if T(G.get("carry")) else ""), 14, 68, 13, "#cfc4b0", "left", VW - 118)
-	btn("story", VW - 100, 48, 90, 44, "故事 " + J.str(G.story.size()) + "/" + J.str(STORY.size()), "#2e3a34")
+	var gp_ = I18.gap()
+	var s1 = (I18.F("陰門死守 {n} 秒", {"n": J.str(ceil(30 - J.num(G.gate.t)))}) + gp_) if T(G.get("gate")) else ""
+	s1 += I18.F("{ph}　天光 {n}%", {"ph": J.str(PH[ph]), "n": J.str(floor(fr * 100))}) if ph < 3 else I18.F("天光後・追兵第 {n} 輪", {"n": J.str(G.wave)})
+	crText(ctx, s1 + I18.F("　警覺 {n}", {"n": J.str(G.alert)}), 14, 44, 15, "#e8b4a0" if J.num(G.alert) >= 3 else "#efe5cf", "left", VW - 110)
+	crText(ctx, I18.F("怕意 {n}", {"n": J.str(G.fear)}), VW - 14, 44, 15, "#b2d394", "right")
+	crText(ctx, I18.F("收穫 {bag}/{max}　紙人 {dolls}/6　匙 紅{red} 黃{yellow}", {"bag": J.str(G.bag.size()), "max": J.str(BAGMAX), "dolls": J.str(G.dolls), "red": J.str(n0(G.keys.get("key"))), "yellow": J.str(n0(G.keys.get("key2")))}) + (I18.S("　帶住失物") if T(G.get("carry")) else ""), 14, 68, 13, "#cfc4b0", "left", VW - 118)
+	btn("story", VW - 100, 48, 90, 44, I18.F("故事 {n}/{m}", {"n": J.str(G.story.size()), "m": J.str(STORY.size())}), "#2e3a34")
 	if not HUDC: drawMini()
 	if T(cam.free): btn("follow", VW / 2 - 66, TOP + 8, 132, 46, "◎ 跟返隻鬼", "#2f5a4a")
 	btn("quit", 10, TOP + 8, 62, 46, "離開", "#2c2c33"); btn("zin", VW - 56, TOP + 8, 46, 46, "＋", "#24242a"); btn("zout", VW - 56, TOP + 60, 46, 46, "－", "#24242a")
@@ -2536,18 +2542,18 @@ func drawHUD() -> void:
 		sprite(o.d.sprite, x + 32, y + 58 + dy, 46, false, 0.3 if (T(o.home) or T(o.out)) else 1.0)
 		crBar(ctx, x + 6, y + 5 + dy, 52, 6, J.num(o.energy) / 100, "rust" if full else "red")
 		if full: crText(ctx, "點我放大招", x + 32, y + 24 + dy, 11, "#f6dcb6", "center", 60)
-		var nm = "被收服" if T(o.out) else ("已返" if T(o.home) else J.str(o.d.name) + ((" " + J.str(o.caught) + "/3") if T(o.get("caught")) else ""))
+		var nm = "被收服" if T(o.out) else ("已返" if T(o.home) else (I18.F("{name} {n}/3", {"name": J.str(o.d.name), "n": J.str(o.caught)}) if T(o.get("caught")) else J.str(o.d.name)))
 		crText(ctx, nm, x + 32, y + 69 + dy, 12, "#e4ecd2" if act else "#ebe3d6", "center", 60); gpBadge(o, x, y + dy)
 	var g = G.gh[_gi()]; var n = G.nodes[J.str(g.node)]; var atP = not T(g.to) and J.str(n.kind) == "portal" and not T(g.home)
 	btn("scare", VW - 170, y0 + 12, 74, 52, "嚇！", "#6e1c1c")
-	btn("inv", VW - 88, y0 + 12, 76, 52, ("隱身 " + J.str(ceil(J.num(g.invCd)))) if J.num(g.invCd) > 0 else "隱身", "#2a4a7a", J.num(g.invCd) <= 0)
+	btn("inv", VW - 88, y0 + 12, 76, 52, I18.F("隱身 {n}", {"n": J.str(ceil(J.num(g.invCd)))}) if J.num(g.invCd) > 0 else "隱身", "#2a4a7a", J.num(g.invCd) <= 0)
 	var A = ctxAction(g); var U = J.num(g.energy) >= 100 and not T(g.home) and not T(g.out) and not T(G.get("ult")); var aw = (VW - 30) / 2 if U else VW - 20
 	if T(A): btn("act", 10, y0 + 92, aw, 46, A.t, "#3a3a40" if J.str(A.k) == "respect" else "#3a5a2a", J.str(A.k) != "respect")
 	elif not U: crText(ctx, "撳住戶＝行過去嚇；企喺電器、水管、𨋢口、樓梯口出「互動」", VW / 2, y0 + 120, 12, "#9a8e92", "center", VW - 20, false, "normal")
-	if U: btn("ult", (20 + aw) if T(A) else 10.0, y0 + 92, aw if T(A) else VW - 20, 46, "放大招：" + J.str(ULT[J.str(g.d.key)].n), "#8a5a14")
+	if U: btn("ult", (20 + aw) if T(A) else 10.0, y0 + 92, aw if T(A) else VW - 20, 46, I18.F("放大招：{ult}", {"ult": J.str(ULT[J.str(g.d.key)].n)}), "#8a5a14")
 	var hw = (VW - 30) / 2
-	btn("gate", 10, y0 + 146, hw, 44, ("陰門 " + J.str(ceil(30 - J.num(G.gate.t))) + "s") if T(G.get("gate")) else ("開陰門（企定）" if atP else "陰門：天台/地庫"), "#2f5a4a", atP and not T(G.get("gate")))
-	btn("doll", 20 + hw, y0 + 146, hw, 44, "替身遁走 " + J.str(G.dolls) + "/6", "#5a1c1c", J.num(G.dolls) >= 6 and not T(G.get("gate")))
+	btn("gate", 10, y0 + 146, hw, 44, I18.F("陰門 {n}s", {"n": J.str(ceil(30 - J.num(G.gate.t)))}) if T(G.get("gate")) else ("開陰門（企定）" if atP else "陰門：天台/地庫"), "#2f5a4a", atP and not T(G.get("gate")))
+	btn("doll", 20 + hw, y0 + 146, hw, 44, I18.F("替身遁走 {n}/6", {"n": J.str(G.dolls)}), "#5a1c1c", J.num(G.dolls) >= 6 and not T(G.get("gate")))
 	crText(ctx, "拖動＝移動；鬆手企定先嚇人、搜嘢、附身、破鎮宅", VW / 2, VH - 12, 12, "#9a8e92", "center", VW - 16, false, "normal")
 	if T(G.get("choice")): drawChoice()
 	if T(G.get("showStory")): drawStory()
@@ -2555,6 +2561,14 @@ func drawHUD() -> void:
 
 func wrapT(t, x: float, y: float, w: float, lh: float) -> float:
 	var s = J.str(t); var ln = ""; var yy = y
+	if I18.xl():   # [i18n] 外語：先成句翻譯再斷行；英韓按空格斷（唔好喺字中間斷）
+		s = DB.tx(s)
+		if DB.loc in ["en", "ko"]:
+			for wd in s.split(" "):
+				var tt = wd if ln == "" else ln + " " + wd
+				if ln != "" and J.num(ctx.measureText(tt).width) > w: crFill(ln, x, yy); ln = wd; yy += lh
+				else: ln = tt
+			crFill(ln, x, yy); return yy
 	for i in s.length():
 		var tt = ln + s[i]
 		if J.num(ctx.measureText(tt).width) > w: crFill(ln, x, yy); ln = s[i]; yy += lh
@@ -2570,29 +2584,29 @@ func drawChoice() -> void:
 		ctx.fillStyle = "#ffd54a"; ctx.font = "bold 18px " + FONT; crFill(c.t, VW / 2, by + 32, VW - 70); ctx.fillStyle = "#d6dad2"; ctx.font = "bold 14px " + FONT; crFill(c.d, VW / 2, by + 58, VW - 70)
 func drawStory() -> void:
 	var H0 = minf(VH - 40, 620.0); var y = panel(H0); ctx.fillStyle = "#fff"; ctx.font = "bold 18px " + FONT; ctx.textAlign = "center"
-	crFill(J.str(LV.name) + "嘅故事（" + J.str(G.story.size()) + "/" + J.str(STORY.size()) + "）", VW / 2, y + 34); ctx.textAlign = "left"; ctx.font = "13px " + FONT; var yy = y + 60
+	crFill(I18.F("{bldg}嘅故事（{n}/{m}）", {"bldg": J.str(LV.name), "n": J.str(G.story.size()), "m": J.str(STORY.size())}), VW / 2, y + 34); ctx.textAlign = "left"; ctx.font = "13px " + FONT; var yy = y + 60
 	for f in STORY.size():
 		var got = idx_of(G.story, float(f)) >= 0
-		ctx.fillStyle = "#ecece6" if got else "#5a5e58"; yy = wrapT(STORY[f] if got else J.str(LV.hint[f]) + "：？？？（嚇走「✦故事」戶或者完成支線）", 28, yy, VW - 56, 16) + 22
+		ctx.fillStyle = "#ecece6" if got else "#5a5e58"; yy = wrapT(STORY[f] if got else I18.F("{hint}：？？？（嚇走「✦故事」戶或者完成支線）", {"hint": [J.str(LV.hint[f])]}), 28, yy, VW - 56, 16) + 22
 	if G.story.size() == STORY.size(): ctx.fillStyle = "#ffd54a"; yy = wrapT(TRUTH, 28, yy, VW - 56, 16) + 24
 	ctx.fillStyle = "#9fd6bf"; ctx.font = "bold 13px " + FONT; crFill("支線", 28, yy); yy += 20; ctx.font = "12px " + FONT
 	for q in (G.quests if T(G.get("quests")) else []):
 		var stt = J.num(q.state); ctx.fillStyle = "#8affc8" if stt == 2 else "#d8d8d0"
-		yy = wrapT(("✓ " if stt == 2 else "・") + J.str(q.t) + ("（遲啲先出現）" if J.str(q.id) == "debt" and stt == 0 else ""), 28, yy, VW - 56, 16) + 20
+		yy = wrapT(I18.F("{pre}{t}{late}", {"pre": "✓ " if stt == 2 else "・", "t": [J.str(q.t)], "late": [I18.S("（遲啲先出現）")] if J.str(q.id) == "debt" and stt == 0 else ""}), 28, yy, VW - 56, 16) + 20
 	btn("closeStory", VW / 2 - 60, y + H0 - 56, 120, 46, "返去", "#5a1c1c")
 func drawOver() -> void:
 	var o = G.over; var y = panel(420); ctx.textAlign = "center"; ctx.fillStyle = "#8affc8" if T(o.ok) else "#ff9a9a"; ctx.font = "bold 26px " + FONT
 	var why = J.str(o.why)
 	crFill("陰門撤離成功！" if why == "gate" else ("替身遁走！" if why == "doll" else "被圍收服……"), VW / 2, y + 44); ctx.fillStyle = "#fff"; ctx.font = "bold 15px " + FONT
 	var msg
-	if why == "gate": msg = ["返到陰間嘅鬼：" + J.str(o.home) + " 隻", "帶走全部收穫：" + J.str(o.kept) + " 件", "收服故事碎片：" + J.str(o.story) + "/" + J.str(STORY.size()), "今晚怕意總共：" + J.str(o.fear), "全樓警覺：" + J.str(o.alert)]
-	elif why == "doll": msg = ["用替身紙人遁走：" + J.str(o.home) + " 隻鬼", "帶走一半收穫：" + J.str(o.kept) + " 件（留低 " + J.str(o.lost) + " 件）", "故事碎片冇得帶走（" + J.str(o.storyLost) + " 塊留咗喺樓入面）", "今晚怕意總共：" + J.str(o.fear)]
-	else: msg = ["三隻鬼全部畀人收服", "收穫全部冇晒：" + J.str(o.lost) + " 件", "今晚怕意總共：" + J.str(o.fear), "全樓警覺：" + J.str(o.alert)]
+	if why == "gate": msg = [I18.F("返到陰間嘅鬼：{n} 隻", {"n": J.str(o.home)}), I18.F("帶走全部收穫：{n} 件", {"n": J.str(o.kept)}), I18.F("收服故事碎片：{n}/{m}", {"n": J.str(o.story), "m": J.str(STORY.size())}), I18.F("今晚怕意總共：{n}", {"n": J.str(o.fear)}), I18.F("全樓警覺：{n}", {"n": J.str(o.alert)})]
+	elif why == "doll": msg = [I18.F("用替身紙人遁走：{n} 隻鬼", {"n": J.str(o.home)}), I18.F("帶走一半收穫：{n} 件（留低 {lost} 件）", {"n": J.str(o.kept), "lost": J.str(o.lost)}), I18.F("故事碎片冇得帶走（{n} 塊留咗喺樓入面）", {"n": J.str(o.storyLost)}), I18.F("今晚怕意總共：{n}", {"n": J.str(o.fear)})]
+	else: msg = ["三隻鬼全部畀人收服", I18.F("收穫全部冇晒：{n} 件", {"n": J.str(o.lost)}), I18.F("今晚怕意總共：{n}", {"n": J.str(o.fear)}), I18.F("全樓警覺：{n}", {"n": J.str(o.alert)})]
 	for i in msg.size(): crFill(msg[i], VW / 2, y + 90 + i * 30, VW - 50)
 	if J.num(o.story) == STORY.size(): ctx.fillStyle = "#ffd54a"; ctx.font = "bold 13px " + FONT; ctx.textAlign = "left"; wrapT(TRUTH, 36, y + 250, VW - 72, 18)
 	if not T(o.ok): gpOver(o, y)
 	btn("again", VW / 2 - 130, y + 420 - 60, 120, 44, "再嚟一晚", "#5a1c1c"); btn("toMap", VW / 2 + 10, y + 420 - 60, 120, 44, "返地圖", "#2c2c33")
-	if o.get("reward") != null: crText(ctx, "收到冥幣 +" + J.str(o.reward), VW / 2, y + 420 - 76, 17, "#e6a85a", "center")
+	if o.get("reward") != null: crText(ctx, I18.F("收到冥幣 +{n}", {"n": J.str(o.reward)}), VW / 2, y + 420 - 76, 17, "#e6a85a", "center")
 func crTitleDeco() -> void:
 	var r = crRnd(5); var y = VH * 0.24 + 52; ctx.save(); ctx.strokeStyle = "#7a2522"; ctx.lineCap = "round"
 	for p in 3:
@@ -2608,8 +2622,8 @@ func drawTitle() -> void:
 	var tl = ["三隻鬼一齊出動：餓鬼搵宵夜、Toyol 偷錢、天花姐梳頭。", "成棟樓幾十戶人：打機、返夜更、打麻雀、網購……", "保安唔係捉鬼師傅：附身電器、敲水管、叫𨋢引開佢。", "有紅紙符、門神、拿督公、祖先牌位要尊重，繞路行。", "子時→丑時→寅時，天光前由地庫或天台陰門返陰間。"]
 	for i in tl.size(): crFill(tl[i], VW / 2, VH * 0.62 + i * 24, VW - 30)
 	var sv = TS(); var shopOpen = T(sv.cleared.get("flat")) or T(J.gp(_w(), "STN_TEST"))
-	btn("lv_flat", 22, VH * 0.80, (VW - 56) / 2, 58, "組屋" + (" ✓" if T(sv.cleared.get("flat")) else ""), "#5a1c1c")
-	btn("lv_shop", 34 + (VW - 56) / 2, VH * 0.80, (VW - 56) / 2, 58, ("老店屋" + (" ✓" if T(sv.cleared.get("shop")) else "")) if shopOpen else "老店屋（未解鎖）", "#2f5a4a", shopOpen)
+	btn("lv_flat", 22, VH * 0.80, (VW - 56) / 2, 58, (I18.F("{b} ✓", {"b": "組屋"}) if T(sv.cleared.get("flat")) else "組屋"), "#5a1c1c")
+	btn("lv_shop", 34 + (VW - 56) / 2, VH * 0.80, (VW - 56) / 2, 58, (I18.F("{b} ✓", {"b": "老店屋"}) if T(sv.cleared.get("shop")) else "老店屋") if shopOpen else "老店屋（未解鎖）", "#2f5a4a", shopOpen)
 	ctx.fillStyle = "#7a7f78"; ctx.font = "bold 13px " + FONT; ctx.textAlign = "center"
 	crFill("揀一棟樓開始今晚" if shopOpen else "組屋過關（安全返陰間）就解鎖老店屋", VW / 2, VH * 0.80 + (100.0 if T(J.G.get("GP")) else 78.0)); gpTitle()
 
@@ -2678,12 +2692,12 @@ func worldTap(x: float, y: float) -> void:
 		var br = best.r; var un = br.unit
 		if not T(un.open) and J.num(un.get("ot")) != 1: float_(J.num(br.x), J.num(br.y) - 80, "呢戶未入得", "#ffd54a"); return
 		if J.str(g.node) == J.str(un.id) and not T(g.to): g["still"] = maxf(J.num(g.still), 0.11); scarePress(); return
-		if T(gotoNode(g, un.id)): g["autoS"] = {"r": br}; float_(J.num(br.x), J.num(br.y) - 86, "目標：" + (J.str(HH[J.str(br.hh)].n) if HH.has(J.str(br.hh)) else "住戶"), "#ffb7a0")
+		if T(gotoNode(g, un.id)): g["autoS"] = {"r": br}; float_(J.num(br.x), J.num(br.y) - 86, I18.F("目標：{who}", {"who": J.str(HH[J.str(br.hh)].n) if HH.has(J.str(br.hh)) else "住戶"}), "#ffb7a0")
 		else: float_(J.num(br.x), J.num(br.y) - 80, "去唔到（要先開門／破鎮宅）", "#ffb0b0")
 		return
 	if best.has("h"):
 		var bh = best.h; var hn = bh.to if (T(bh.to) and absf(J.num(G.nodes[J.str(bh.to)].x) - J.num(bh.x)) < absf(J.num(G.nodes[J.str(bh.node)].x) - J.num(bh.x))) else bh.node
-		if T(gotoNode(g, hn)): g["autoS"] = {"h": bh}; float_(J.num(bh.x), J.num(bh.y) - 90, "目標：" + J.str(HUM[J.str(bh.kind)].n), "#ffb7a0")
+		if T(gotoNode(g, hn)): g["autoS"] = {"h": bh}; float_(J.num(bh.x), J.num(bh.y) - 90, I18.F("目標：{who}", {"who": J.str(HUM[J.str(bh.kind)].n)}), "#ffb7a0")
 func press(id: String) -> void:
 	if id == "lv_flat" or id == "start": newGame(null, "flat"); bake(); return
 	if id == "exit": close(); return
@@ -2711,7 +2725,7 @@ func press(id: String) -> void:
 		cam["free"] = null; var i = int(id.substr(2))
 		if T(G.gh[i].home): return
 		if i == _gi() and J.num(G.gh[i].energy) >= 100: ultPress(i); return
-		G["active"] = float(i); toast(GP_TRAINEE_MSG if T(G.gh[i].get("trainee")) else J.str(GH[i].tip) + ("（能量滿！再點頭像放大招）" if J.num(G.gh[i].energy) >= 100 else "")); return
+		G["active"] = float(i); toast(GP_TRAINEE_MSG if T(G.gh[i].get("trainee")) else (I18.F("{tip}（能量滿！再點頭像放大招）", {"tip": J.str(GH[i].tip)}) if J.num(G.gh[i].energy) >= 100 else J.str(GH[i].tip))); return
 	if id == "scare": scarePress()
 	if id == "inv": invPress()
 	if id == "gate": gatePress()

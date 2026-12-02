@@ -1,0 +1,1823 @@
+[
+ {
+  "key": "ui.3ad5c1498d",
+  "zh_hant": "偷了 {n} 冥幣",
+  "yue": "",
+  "refs": [
+   "native/station.gd:148"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Stole {n} Hell Money｜ja：盗み：{n} 冥銭｜ko：훔침 {n} 저승돈｜zh_Hans：偷了 {n} 冥币"
+ },
+ {
+  "key": "ui.3cd16d72b8",
+  "zh_hant": "夜冷村派了{e}到<b>{place}</b>，正在騷擾我方的鬼",
+  "yue": "",
+  "refs": [
+   "native/station.gd:225"
+  ],
+  "note": "參數：{e}＝夜冷村派嚟嘅鬼名（已翻譯）；{place}＝地點（地圖・崗位，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Bargain Bin Village sent {e} to <b>{place}</b>, harassing our ghost｜ja：夜冷村が派遣：{e} → <b>{place}</b>（味方の幽霊を妨害中）｜ko：떨이마을 파견: {e} → <b>{place}</b>, 아군 귀신을 괴롭히는 중｜zh_Hans：夜冷村派了{e}到<b>{place}</b>，正在骚扰我方的鬼"
+ },
+ {
+  "key": "ui.7d1dce0d91",
+  "zh_hant": "夜冷村派了{e}到<b>{place}</b>",
+  "yue": "",
+  "refs": [
+   "native/station.gd:225"
+  ],
+  "note": "參數：{e}＝夜冷村派嚟嘅鬼名（已翻譯）；{place}＝地點（地圖・崗位，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Bargain Bin Village sent {e} to <b>{place}</b>｜ja：夜冷村が派遣：{e} → <b>{place}</b>｜ko：떨이마을 파견: {e} → <b>{place}</b>｜zh_Hans：夜冷村派了{e}到<b>{place}</b>"
+ },
+ {
+  "key": "ui.ed93d1be06",
+  "zh_hant": "<b>Bryan 親自站崗</b>：{place}。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:233"
+  ],
+  "note": "參數：{place}＝地點（地圖・崗位，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：<b>Bryan's on sentry duty himself</b>: {place}。｜ja：<b>ブライアン自ら見張りに</b>：{place}。｜ko：<b>브라이언 직접 보초</b>: {place}。｜zh_Hans：<b>Bryan 亲自站岗</b>：{place}。"
+ },
+ {
+  "key": "ui.2f0f74c087",
+  "zh_hant": "<b>{g}</b>在{place}被{e}趕走了，崗位被搶。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:245"
+  ],
+  "note": "參數：{g}＝我方鬼名；{place}＝地點（地圖・崗位，已翻譯）；{e}＝夜冷村派嚟嘅鬼名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：<b>{g}</b> at {place} was driven off by {e}. Post taken.｜ja：<b>{g}</b>は{place}で{e}に追い払われ、持ち場を奪われた。｜ko：<b>{g}</b>, {place}에서 {e}에게 쫓겨나 보초 자리를 빼앗겼다.｜zh_Hans：<b>{g}</b>在{place}被{e}赶走了，岗位被抢。"
+ },
+ {
+  "key": "ui.57b809b642",
+  "zh_hant": "<b>{name}</b> 地盤穩定了！見慣度封頂也頂得住，之後固定產出，離線照算。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:254"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：<b>{name}</b> turf is stable! It holds even at max Jadedness. Steady output from now on, offline included.｜ja：<b>{name}</b> の縄張りが安定！慣れ度が上限でも持ちこたえられる。以後は一定の収益が出て、オフライン中も計算される。｜ko：<b>{name}</b> 구역 안정! 적응도가 최대여도 버텨 낸다. 이후 고정 산출, 오프라인에도 계산.｜zh_Hans：<b>{name}</b> 地盘稳定了！见惯度封顶也顶得住，之后固定产出，离线照算。"
+ },
+ {
+  "key": "ui.f5a48d8e02",
+  "zh_hant": "<b>{name}</b> 撐不住，不再穩定。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:257"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：<b>{name}</b> couldn't hold. No longer stable.｜ja：<b>{name}</b> を守りきれず、安定状態が解除された。｜ko：<b>{name}</b> 버티지 못해 안정이 풀렸다.｜zh_Hans：<b>{name}</b> 撑不住，不再稳定。"
+ },
+ {
+  "key": "ui.3a6ac92121",
+  "zh_hant": "<b>{g}</b> 在{place}的怪談升級為「{lv}」：{legend}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:278"
+  ],
+  "note": "參數：{g}＝我方鬼名；{place}＝地點（地圖・崗位，已翻譯）；{lv}＝等級數字／等級名；{legend}＝怪談名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：<b>{g}</b>'s legend in {place} is now rated \"{lv}」：{legend}｜ja：<b>{g}</b>、{place}の怪談が格上げ「{lv}」：{legend}｜ko：<b>{g}</b>, {place} 괴담 등급 상승 ‘{lv}」：{legend}｜zh_Hans：<b>{g}</b> 在{place}的怪谈升级为“{lv}」：{legend}"
+ },
+ {
+  "key": "ui.4b378b8639",
+  "zh_hant": "把{e}從{place}趕走了！",
+  "yue": "",
+  "refs": [
+   "native/station.gd:369"
+  ],
+  "note": "參數：{e}＝夜冷村派嚟嘅鬼名（已翻譯）；{place}＝地點（地圖・崗位，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Rival {e} at {place} Driven off!｜ja：撃退：{e}を{place}追い払った！｜ko：‘{e}’ — {place} 쫓아냈다!｜zh_Hans：把{e}从{place}赶走了！"
+ },
+ {
+  "key": "ui.178aefe4e0",
+  "zh_hant": "穩定倒數 {n} 小時",
+  "yue": "",
+  "refs": [
+   "native/station.gd:384",
+   "native/station.gd:631"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Stable in {n} hr｜ja：安定まで残り {n}時間｜ko：안정까지 {n}시간 ｜zh_Hans：稳定倒数 {n} 小时"
+ },
+ {
+  "key": "ui.4c4bff07e8",
+  "zh_hant": "嚇破膽要 ≥{p} 才開始計穩定",
+  "yue": "",
+  "refs": [
+   "native/station.gd:384"
+  ],
+  "note": "參數：{p}＝百分比（已帶 %）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Terrified rate must be >={p} before stability counts｜ja：震え上がらせ率が ≥{p} になると安定カウント開始｜ko：혼비백산 비율이 ≥{p}이어야 안정 카운트 시작｜zh_Hans：吓破胆要 ≥{p} 才开始计稳定"
+ },
+ {
+  "key": "ui.e794de9b37",
+  "zh_hant": "我方 {me}　夜冷村 {en}　沒嚇到 {none}（最近 {n} 個路人）",
+  "yue": "",
+  "refs": [
+   "native/station.gd:386"
+  ],
+  "note": "參數：{me}＝數字／百分比；{en}＝數字／百分比；{none}＝百分比；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：我Fong {me} · Bargain Bin Village {en} · Unscared {none} (last {n}  buns路 ppl）｜ja：我方 {me}　夜冷村 {en}　おどかし失敗 {none}（直近 {n} 個路人）｜ko：我방 {me}　떨이마을 {en}　못 겁줌 {none}(최근 행인 {n} 개路명）｜zh_Hans：我方 {me}　夜冷村 {en}　没吓到 {none}（最近 {n} 个路人）"
+ },
+ {
+  "key": "ui.30bcc7ccc4",
+  "zh_hant": "見慣度 <b>{h}</b> / 10",
+  "yue": "",
+  "refs": [
+   "native/station.gd:387"
+  ],
+  "note": "參數：{h}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：見慣度 <b>{h}</b> / 10｜ja：見慣度 <b>{h}</b> / 10｜ko：見慣度 <b>{h}</b> / 10｜zh_Hans：見慣度 <b>{h}</b> / 10"
+ },
+ {
+  "key": "ui.57f22037f7",
+  "zh_hant": "適合：{w}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:392"
+  ],
+  "note": "參數：{w}＝嚇法類型（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：適Fit：{w}｜ja：適適：{w}｜ko：適찰떡：{w}｜zh_Hans：適合：{w}"
+ },
+ {
+  "key": "ui.7f50ef8486",
+  "zh_hant": "氣勢 {n}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:396"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Grr勢 {n}｜ja：怒勢 {n}｜ko：열받음勢 {n}｜zh_Hans：气勢 {n}"
+ },
+ {
+  "key": "ui.35f2075930",
+  "zh_hant": "⚑ {e}（{w}）騷擾中",
+  "yue": "",
+  "refs": [
+   "native/station.gd:398"
+  ],
+  "note": "參數：{e}＝夜冷村派嚟嘅鬼名（已翻譯）；{w}＝嚇法類型（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：⚑ {e}（{w}） harassing｜ja：⚑ {e}（{w}）妨害中｜ko：⚑ {e}（{w}）괴롭히는 중｜zh_Hans：⚑ {e}（{w}）骚扰中"
+ },
+ {
+  "key": "ui.705b10d3f8",
+  "zh_hant": "⚑ {e}（{w}）佔了這個崗位",
+  "yue": "",
+  "refs": [
+   "native/station.gd:398"
+  ],
+  "note": "參數：{e}＝夜冷村派嚟嘅鬼名（已翻譯）；{w}＝嚇法類型（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：⚑ {e}（{w}） has taken this post｜ja：⚑ {e}（{w}）この持ち場を占拠｜ko：⚑ {e}（{w}）이 자리 점거｜zh_Hans：⚑ {e}（{w}）占了这个岗位"
+ },
+ {
+  "key": "ui.f7d0925b58",
+  "zh_hant": "{n} 小時",
+  "yue": "",
+  "refs": [
+   "native/station.gd:406"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{n} hr｜ja：{n}時間｜ko：{n}시간 ｜zh_Hans：{n} 小时"
+ },
+ {
+  "key": "ui.03a0d0af64",
+  "zh_hant": "{n} 分鐘",
+  "yue": "",
+  "refs": [
+   "native/station.gd:406"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{n} min｜ja：{n}分｜ko：{n}분｜zh_Hans：{n} 分钟"
+ },
+ {
+  "key": "ui.e3b46f62da",
+  "zh_hant": "你不在的 {t}裡",
+  "yue": "",
+  "refs": [
+   "native/station.gd:407"
+  ],
+  "note": "參數：{t}＝任務／選項名（已翻譯）或者秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：You isn't here's  {t}裡｜ja：あなたはここにいないの {t}裡｜ko：너 자리에 없음의  {t}裡｜zh_Hans：你不在的 {t}裡"
+ },
+ {
+  "key": "ui.8dccaf5581",
+  "zh_hant": "經過 {n} 個路人：我方嚇破膽 {me} 個，夜冷村搶走 {en} 個。合約 KPI +{kpi}。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:407"
+  ],
+  "note": "參數：{n}＝數字；{me}＝數字／百分比；{en}＝數字／百分比；{kpi}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：經過 {n} passersby came by. We terrified {me}, Bargain Bin Village stole {en}. Contract KPI +{kpi}。｜ja：經過 {n} 人：味方が震え上がらせた {me} 人、夜冷村に奪われた {en} 人。契約KPI +{kpi}。｜ko：經過 {n}명 통과: 아군 혼비백산 {me}명, 떨이마을이 가로챔 {en}명. 계약 KPI +{kpi}。｜zh_Hans：經過 {n} 个路人：我方吓破胆 {me} 个，夜冷村抢走 {en} 个。合约 KPI +{kpi}。"
+ },
+ {
+  "key": "ui.52d8514513",
+  "zh_hant": "派鬼到陽間各張地圖站崗，嚇路過的人。路人會越來越難嚇，但見慣度最高 10；在 10 也頂得住、而且連續 {h} 小時嚇破膽 ≥{p}，地盤就穩定。夜冷村的 Bryan 會來搶崗位、搶功、騷擾你的鬼。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:410"
+  ],
+  "note": "參數：{h}＝數字；{p}＝百分比（已帶 %）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Assign到陽間各Cheung地L StopPost，Scare路過's  ppl。路 ppl會越來越難Scare，但見慣度最高 10；在 10 也頂得住、而且連續 {h} straight hours with a terrified rate >={p}，Turf就穩定驚。Bargain Bin Village 's  Bryan 會來搶Post位、搶功、騷擾You's Ghost。｜ja：配置到陽間各張地図駅番，怖路過の人。路人會越來越難怖，但見慣度最高 10；在 10 也頂得住、而且連續 {h} 時間連続で震え上がらせ率 ≥{p}，縄張り就穩定驚。夜冷村のの Bryan 會來搶番位、搶功、騷擾あなたの霊。｜ko：배치到陽間各장地도 초소초소，겁路過의 명。路명會越來越難겁，但見慣度最高 10；在 10 也頂得住、而且連續 {h}시간 동안 혼비백산 비율 ≥{p}，구역就穩定驚。떨이마을 의  Bryan 會來搶초소位、搶功、騷擾너의 귀신。｜zh_Hans：派鬼到陽間各张地图站岗，吓路過的人。路人會越來越難吓，但見慣度最高 10；在 10 也頂得住、而且連續 {h} 小时吓破胆 ≥{p}，地盘就穩定驚。夜冷村的 Bryan 會來搶岗位、搶功、騷擾你的鬼。"
+ },
+ {
+  "key": "ui.42a1958cb6",
+  "zh_hant": "站崗的鬼不能同時在村裡幹活。站崗累積的業績已換成合約 KPI <b>{n}</b> 點。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:410"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en： StopPost's Ghost不能同時在R裡幹活。 StopPostTired積's 業績已Swap成Contract KPI <b>{n}</b> 點。｜ja：駅番の霊不能同時在村裡幹活。駅番疲積の業績已交代成契約 KPI <b>{n}</b> 點。｜ko： 초소초소의 귀신不能同時在촌裡幹活。 초소초소피곤積의 業績已교체成계약 KPI <b>{n}</b> 點。｜zh_Hans：站岗的鬼不能同時在村裡幹活。站岗累積的業績已换成合约 KPI <b>{n}</b> 點。"
+ },
+ {
+  "key": "ui.91431323f9",
+  "zh_hant": "派一隻鬼到 <b>{place}</b>。這個崗位適合「{w}」。路人：{list}。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:425"
+  ],
+  "note": "參數：{place}＝地點（地圖・崗位，已翻譯）；{w}＝嚇法類型（已翻譯）；{list}＝名單（已按語言用分隔符連好）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：派One隻Ghost到 <b>{place}</b>. This post suits \"{w}\". Passersby: {list}。｜ja：派一隻霊到 <b>{place}</b> に派遣。この持ち場に向いているのは「{w}」。通行人：{list}。｜ko：派1隻귀신到 <b>{place}</b>. 이 자리에 맞는 겁주기: ‘{w}’. 행인: {list}。｜zh_Hans：派一隻鬼到 <b>{place}</b>。这个岗位适合“{w}”。路人：{list}。"
+ },
+ {
+  "key": "ui.48dd48166e",
+  "zh_hant": "嚇法：{list}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:430"
+  ],
+  "note": "參數：{list}＝名單（已按語言用分隔符連好）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scare法：{list}｜ja：怖法：{list}｜ko：겁法：{list}｜zh_Hans：吓法：{list}"
+ },
+ {
+  "key": "ui.397a810b99",
+  "zh_hant": "嚇功 Lv{lv}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:430"
+  ],
+  "note": "參數：{lv}＝等級數字／等級名。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scare功 Lv{lv}｜ja：怖功 Lv{lv}｜ko：겁功 Lv{lv}｜zh_Hans：吓功 Lv{lv}"
+ },
+ {
+  "key": "ui.db0a87b08b",
+  "zh_hant": "鬼力 {n}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:430",
+   "native/tower.gd:2260",
+   "native/tower.gd:2266"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：GP {n}｜ja：霊力 {n}｜ko：귀력 {n}｜zh_Hans：鬼力 {n}"
+ },
+ {
+  "key": "ui.e314a2c804",
+  "zh_hant": "威力 {n}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:430"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：威Strength {n}｜ja：威力 {n}｜ko：威힘 {n}｜zh_Hans：威力 {n}"
+ },
+ {
+  "key": "ui.37d211c328",
+  "zh_hant": "{g}出手（{t}），對方{tag}：−{d}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:471"
+  ],
+  "note": "參數：{g}＝我方鬼名；{t}＝任務／選項名（已翻譯）或者秒數；{tag}＝怕／不怕等標籤（已翻譯）；{d}＝說明／傷害數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{g} strikes ({t}）; rival {tag}：−{d}｜ja：{g}が仕掛けた（{t}）、相手は{tag}：−{d}｜ko：{g} 출격({t}）, 상대 {tag}：−{d}｜zh_Hans：{g}出手（{t}），对方{tag}：−{d}"
+ },
+ {
+  "key": "ui.07d37c1641",
+  "zh_hant": "{g}出手（{t}）：−{d}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:471"
+  ],
+  "note": "參數：{g}＝我方鬼名；{t}＝任務／選項名（已翻譯）或者秒數；{d}＝說明／傷害數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{g} strikes ({t}）：−{d}｜ja：{g}が仕掛けた（{t}）：−{d}｜ko：{g} 출격({t}）：−{d}｜zh_Hans：{g}出手（{t}）：−{d}"
+ },
+ {
+  "key": "ui.20206adb44",
+  "zh_hant": "佔領 {n} 張地圖",
+  "yue": "",
+  "refs": [
+   "native/station.gd:485"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Held {n} maps｜ja：制圧 {n} マップ｜ko：점령 {n}개｜zh_Hans：占领 {n} 张地图"
+ },
+ {
+  "key": "ui.e944d7c2b8",
+  "zh_hant": "冷卻中 {n} 秒",
+  "yue": "",
+  "refs": [
+   "native/station.gd:570"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Cooldown {n}s｜ja：クールタイム中 {n}秒｜ko：쿨타임 {n}초｜zh_Hans：冷却中 {n} 秒"
+ },
+ {
+  "key": "ui.2aa6c700a6",
+  "zh_hant": "{name}的怪談",
+  "yue": "",
+  "refs": [
+   "native/station.gd:58"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name}'s Legend｜ja：{name}の怪談｜ko：{name}의 괴담｜zh_Hans：{name}的怪谈"
+ },
+ {
+  "key": "ui.528bf04952",
+  "zh_hant": "{place}附近開始有人講起「{legend}」。",
+  "yue": "",
+  "refs": [
+   "native/station.gd:61"
+  ],
+  "note": "參數：{place}＝地點（地圖・崗位，已翻譯）；{legend}＝怪談名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{place}: people nearby have started talking about \"{legend}」。｜ja：{place}の近くで、ある怪談が語られ始めた——「{legend}」。｜ko：{place} 근처에 새 이야기가 돌기 시작했다. ‘{legend}」。｜zh_Hans：{place}附近开始有人讲起“{legend}」。"
+ },
+ {
+  "key": "ui.a6cf777710",
+  "zh_hant": "怪談成形：{legend}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:62"
+  ],
+  "note": "參數：{legend}＝怪談名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：A Legend Takes Shape: {legend}｜ja：怪談誕生：{legend}｜ko：괴담 탄생: {legend}｜zh_Hans：怪谈成形：{legend}"
+ },
+ {
+  "key": "ui.55bf01be31",
+  "zh_hant": "嚇破膽要 ≥{p} 才開始計穩定（現在 {now}）",
+  "yue": "",
+  "refs": [
+   "native/station.gd:631"
+  ],
+  "note": "參數：{p}＝百分比（已帶 %）；{now}＝百分比（已帶 %）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Terrified rate must be >={p} before stability counts (now {now}）｜ja：震え上がらせ率が ≥{p} になると安定カウント開始（現在 {now}）｜ko：혼비백산 비율이 ≥{p}이어야 안정 카운트 시작(현재 {now}）｜zh_Hans：吓破胆要 ≥{p} 才开始计稳定（现在 {now}）"
+ },
+ {
+  "key": "ui.a7ff7902c1",
+  "zh_hant": "我方 {p}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:632"
+  ],
+  "note": "參數：{p}＝百分比（已帶 %）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：我Fong {p}｜ja：我方 {p}｜ko：我방 {p}｜zh_Hans：我方 {p}"
+ },
+ {
+  "key": "ui.86184ad31e",
+  "zh_hant": "夜冷村 {p}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:632"
+  ],
+  "note": "參數：{p}＝百分比（已帶 %）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Bargain Bin Village  {p}｜ja：夜冷村の {p}｜ko：떨이마을  {p}｜zh_Hans：夜冷村 {p}"
+ },
+ {
+  "key": "ui.5d35747d01",
+  "zh_hant": "最近 {n} 人",
+  "yue": "",
+  "refs": [
+   "native/station.gd:632"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Recently {n}  ppl｜ja：最近 {n} 人｜ko：최근 {n} 명｜zh_Hans：最近 {n} 人"
+ },
+ {
+  "key": "ui.b08d91cc87",
+  "zh_hant": "夜冷村・{e}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:687"
+  ],
+  "note": "參數：{e}＝夜冷村派嚟嘅鬼名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Bargain Bin · {e}｜ja：夜冷村・{e}｜ko：떨이마을・{e}｜zh_Hans：夜冷村·{e}"
+ },
+ {
+  "key": "ui.1e35671dcb",
+  "zh_hant": "怕{list}",
+  "yue": "",
+  "refs": [
+   "native/station.gd:701"
+  ],
+  "note": "參數：{list}＝名單（已按語言用分隔符連好）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：怕{list}｜ja：苦手{list}｜ko：怕{list}｜zh_Hans：怕{list}"
+ },
+ {
+  "key": "ui.44f42fb7f9",
+  "zh_hant": "要{n}連嚇",
+  "yue": "",
+  "refs": [
+   "native/station.gd:701"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en： needs {n} chained scares｜ja：は{n}連続おどかし｜ko： — {n}연속 겁주기｜zh_Hans：要{n}连吓"
+ },
+ {
+  "key": "ui.b8549ff1e9",
+  "zh_hant": "收集罐滿了！冥幣 +{n}",
+  "yue": "收集罐滿咗！冥幣 +{n}",
+  "refs": [
+   "native/street.gd:1108"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Collection jar full! Hell Money +{n}｜ja：収集缶がいっぱい！冥銭 +{n}｜ko：모금통 가득! 저승돈 +{n}｜zh_Hans：收集罐满了！冥币 +{n}"
+ },
+ {
+  "key": "ui.61f4003932",
+  "zh_hant": "嚇跑！冥幣+{n}",
+  "yue": "嚇走！冥幣+{n}",
+  "refs": [
+   "native/street.gd:1110"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Spooked! Hell Money +{n}｜ja：追い払った！冥銭+{n}｜ko：쫓아냄! 저승돈+{n}｜zh_Hans：吓跑！冥币+{n}"
+ },
+ {
+  "key": "ui.e394a44828",
+  "zh_hant": "⚠ 今晚有{nm}來踩場！再過一組就到，快點佈置好設備！",
+  "yue": "⚠ 今晚有{nm}嚟踩場！再過一組就到，快啲執好設備！",
+  "refs": [
+   "native/street.gd:1145"
+  ],
+  "note": "參數：{nm}＝隊伍名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：⚠ Incoming tonight: {nm} — here to crash the place! One more group and they arrive. Get your props set up!｜ja：⚠ 今夜は{nm}が道場破りに来る！あと1組で到着、急いで設備を整えて！｜ko：⚠ 오늘 밤 {nm} 도장 깨기 예고! 한 조만 더 지나면 도착, 장치 빨리 정비해!｜zh_Hans：⚠ 今晚有{nm}来踩场！再过一组就到，快点布置好设备！"
+ },
+ {
+  "key": "ui.289d997142",
+  "zh_hant": "今晚有{nm}來踩場！",
+  "yue": "今晚有{nm}嚟踩場！",
+  "refs": [
+   "native/street.gd:1146"
+  ],
+  "note": "參數：{nm}＝隊伍名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Incoming tonight: {nm} — here to crash the place!｜ja：今夜は{nm}が道場破りに来る！｜ko：오늘 밤 {nm} 도장 깨기 예고!｜zh_Hans：今晚有{nm}来踩场！"
+ },
+ {
+  "key": "ui.269a251845",
+  "zh_hant": "隊友打氣 +{n}%",
+  "yue": "",
+  "refs": [
+   "native/street.gd:1197"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Team cheer +{n}%｜ja：味方の声援 +{n}%｜ko：동료 응원 +{n}%｜zh_Hans：队友打气 +{n}%"
+ },
+ {
+  "key": "ui.781d53550c",
+  "zh_hant": "傳說名氣 +{v}・冥幣 +{n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:1252"
+  ],
+  "note": "參數：{v}＝作怪動作名（已翻譯）或者數字；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Legend Fame +{v} · Hell Money +{n}｜ja：伝説の名声 +{v}・冥銭 +{n}｜ko：전설 명성 +{v}・저승돈 +{n}｜zh_Hans：传说名气 +{v}·冥币 +{n}"
+ },
+ {
+  "key": "ui.7510864248",
+  "zh_hant": "傳說名氣 {v}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:1256"
+  ],
+  "note": "參數：{v}＝作怪動作名（已翻譯）或者數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Legend Fame {v}｜ja：伝説の名声 {v}｜ko：전설 명성 {v}｜zh_Hans：传说名气 {v}"
+ },
+ {
+  "key": "ui.01d23352a8",
+  "zh_hant": "{nm}到門口了！",
+  "yue": "{nm}到咗門口！",
+  "refs": [
+   "native/street.gd:1385"
+  ],
+  "note": "參數：{nm}＝隊伍名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{nm} at the door!｜ja：{nm}が入口に到着！｜ko：{nm} 문 앞 도착!｜zh_Hans：{nm}到门口了！"
+ },
+ {
+  "key": "ui.cfa79cce56",
+  "zh_hant": "放了 {n} 個人進來！",
+  "yue": "放咗 {n} 個人入嚟！",
+  "refs": [
+   "native/street.gd:1417"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Let {n} people in!｜ja：中に入れた：{n}人！｜ko：문 열어 {n}명 입장!｜zh_Hans：放了 {n} 个人进来！"
+ },
+ {
+  "key": "ui.d463077fc1",
+  "zh_hant": "等滿 90 秒，{n} 個人自己走進來",
+  "yue": "等足 90 秒，{n} 個人自己行入嚟",
+  "refs": [
+   "native/street.gd:1417"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Waited the full 90s. {n} people walked in on their own｜ja：90秒たって、{n}人が自分で入ってきた｜ko：90초 다 돼서 {n}명이 알아서 들어옴｜zh_Hans：等满 90 秒，{n} 个人自己走进来"
+ },
+ {
+  "key": "ui.60c1737ff3",
+  "zh_hant": "鬼打牆重新圍起！{n} 個人又繞回頭",
+  "yue": "鬼打牆重新圍返！{n} 個人又兜返轉頭",
+  "refs": [
+   "native/street.gd:1516"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：The Ghost Wall closes again! {n} people circled back again｜ja：鬼打ち壁がまた囲った！{n}人がまた引き返した｜ko：귀신 벽 다시 둘러침!{n}명이 또 되돌아감｜zh_Hans：鬼打墙重新围起！{n} 个人又绕回头"
+ },
+ {
+  "key": "ui.425e9c050f",
+  "zh_hant": "鬼打牆被 {n} 個人合力衝破！",
+  "yue": "鬼打牆畀 {n} 個人合力衝破！",
+  "refs": [
+   "native/street.gd:1539"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Ghost Wall broken by {n} people working together!｜ja：鬼打ち壁が{n}人がかりで破られた！｜ko：귀신 벽을 {n}명이 힘을 합쳐 뚫었다!｜zh_Hans：鬼打墙被 {n} 个人合力冲破！"
+ },
+ {
+  "key": "ui.f6455c9b30",
+  "zh_hant": "連環跌倒 ×{n}！",
+  "yue": "連環跌 ×{n}！",
+  "refs": [
+   "native/street.gd:1613"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Domino fall ×{n}！｜ja：連鎖転倒 ×{n}！｜ko：연쇄 넘어짐 ×{n}！｜zh_Hans：连环跌倒 ×{n}！"
+ },
+ {
+  "key": "ui.eaf297b924",
+  "zh_hant": "偷到 {n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:1848"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Stole {n}｜ja：盗んだ：{n}｜ko：훔침 {n}｜zh_Hans：偷到 {n}"
+ },
+ {
+  "key": "ui.0aa71103ee",
+  "zh_hant": "驚嚇盒已用，{n} 分鐘後回復",
+  "yue": "驚嚇盒用咗，{n} 分鐘後回復",
+  "refs": [
+   "native/street.gd:2003"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scare Box used. Back in {n} min｜ja：びっくり箱は使用済み。{n}分後に回復｜ko：깜짝 상자 사용함, {n}분 후 충전｜zh_Hans：惊吓盒已用，{n} 分钟后回复"
+ },
+ {
+  "key": "ui.ea5445e4d2",
+  "zh_hant": "驚嚇盒！畫面裡 {n} 個人全部嚇跑",
+  "yue": "驚嚇盒！畫面入面 {n} 個人全部嚇走",
+  "refs": [
+   "native/street.gd:2011"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scare Box! All {n} people on screen scared off｜ja：びっくり箱！画面内の{n}人を全員追い払った｜ko：깜짝 상자! 화면 속 {n}명 전부 쫓아냄｜zh_Hans：惊吓盒！画面里 {n} 个人全部吓跑"
+ },
+ {
+  "key": "ui.46fd32441c",
+  "zh_hant": "佔領度只有 {n}%，跌到 50% 以下",
+  "yue": "佔領度得 {n}%，跌咗落 50% 以下",
+  "refs": [
+   "native/street.gd:2026"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Turf control only {n}%. Fell below 50%｜ja：占領度が{n}%、50%を下回った｜ko：점령도 고작 {n}%, 50% 미만으로 하락｜zh_Hans：占领度只有 {n}%，跌到 50% 以下"
+ },
+ {
+  "key": "ui.264e8e4d9a",
+  "zh_hant": "{name}・怨氣爆發",
+  "yue": "",
+  "refs": [
+   "native/street.gd:2045",
+   "native/street.gd:3627"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name} · Grudge Burst｜ja：{name}・怨念爆発｜ko：{name}・원한 폭발｜zh_Hans：{name}·怨气爆发"
+ },
+ {
+  "key": "ui.ab193037ed",
+  "zh_hant": "生人將至・{n}秒後入場",
+  "yue": "",
+  "refs": [
+   "native/street.gd:2179"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：The living approach · Entering in {n}s｜ja：生者接近中・{n}秒後に入場｜ko：산 사람 접근・{n}초 뒤 입장｜zh_Hans：生人将至·{n}秒后入场"
+ },
+ {
+  "key": "ui.a6716334f8",
+  "zh_hant": "生人將至 {n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:2181"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：The living approach {n}｜ja：生者接近中 {n}｜ko：산 사람 접근 {n}｜zh_Hans：生人将至 {n}"
+ },
+ {
+  "key": "ui.f8c0dcdef2",
+  "zh_hant": "嚇人力 {n}/100（點路人）",
+  "yue": "嚇人力 {n}/100（撳路人）",
+  "refs": [
+   "native/street.gd:2194"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scare Power {n}/100 (tap passersby)｜ja：おどかしポイント {n}/100（通行人をタップ）｜ko：겁주기력 {n}/100 (행인 터치)｜zh_Hans：吓人力 {n}/100（点路人）"
+ },
+ {
+  "key": "ui.f189802d8c",
+  "zh_hant": "第{n}屏・{name}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:2353"
+  ],
+  "note": "參數：{n}＝數字；{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：No. {n} Block・{name}｜ja：第{n}画面・{name}｜ko：제{n}구간・{name}｜zh_Hans：第{n}屏・{name}"
+ },
+ {
+  "key": "ui.f15d7981cc",
+  "zh_hant": "{name}（鐵閘鎖住）",
+  "yue": "",
+  "refs": [
+   "native/street.gd:2367"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name} (Shutter locked)｜ja：{name}（シャッター閉鎖中）｜ko：{name}(셔터 잠김)｜zh_Hans：{name}（铁闸锁住）"
+ },
+ {
+  "key": "ui.2a46115018",
+  "zh_hant": "惡名（嚇跑人數）{n}",
+  "yue": "惡名（嚇走人數）{n}",
+  "refs": [
+   "native/street.gd:2370"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Infamy (people scared off) {n}｜ja：悪名（追い払った人数）{n}｜ko：악명(쫓아낸 인원) {n}｜zh_Hans：恶名（吓跑人数）{n}"
+ },
+ {
+  "key": "ui.b9a46e4091",
+  "zh_hant": "主題建設度 {n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:2370"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Theme build-out {n}｜ja：テーマ建設度 {n}｜ko：테마 건설도 {n}｜zh_Hans：主题建设度 {n}"
+ },
+ {
+  "key": "ui.a18199c7d4",
+  "zh_hant": "擴闊生人入口：冥幣 {n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:2370"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Widen the entrance: Hell Money {n}｜ja：生者の入口拡張：冥銭 {n}｜ko：산 사람 입구 확장: 저승돈 {n}｜zh_Hans：扩阔生人入口：冥币 {n}"
+ },
+ {
+  "key": "ui.e8c371ae3f",
+  "zh_hant": "重置 {n}秒",
+  "yue": "",
+  "refs": [
+   "native/street.gd:2636"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Reset {n}s｜ja：リセット {n}秒｜ko：리셋 {n}초｜zh_Hans：重置 {n}秒"
+ },
+ {
+  "key": "ui.bf0e7b4104",
+  "zh_hant": "{name}・點放大招！",
+  "yue": "{name}・撳放大招！",
+  "refs": [
+   "native/street.gd:3191"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name} · Tap for ultimate!｜ja：{name}・タップで必殺技！｜ko：{name}・눌러서 궁극기!｜zh_Hans：{name}·点放大招！"
+ },
+ {
+  "key": "ui.c3296f844a",
+  "zh_hant": "{n}秒",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3199"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{n}s｜ja：{n}秒｜ko：{n}초｜zh_Hans：{n}秒"
+ },
+ {
+  "key": "ui.54a1529f50",
+  "zh_hant": "{n}格",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3201"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{n} tiles｜ja：{n}マス｜ko：{n}칸｜zh_Hans：{n}格"
+ },
+ {
+  "key": "ui.f4f02f0e4b",
+  "zh_hant": "村莊發展 +{n}/分",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3439"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Village growth +{n}/min｜ja：村の発展 +{n}/分｜ko：마을 발전 +{n}/분｜zh_Hans：村庄发展 +{n}/分"
+ },
+ {
+  "key": "ui.3edc6bf8a7",
+  "zh_hant": "下一組 {t} 秒",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3443"
+  ],
+  "note": "參數：{t}＝任務／選項名（已翻譯）或者秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Next group in {t}s｜ja：次の組まで {t}秒｜ko：다음 조 {t}초｜zh_Hans：下一组 {t} 秒"
+ },
+ {
+  "key": "ui.4e92910155",
+  "zh_hant": "將至 {n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3443"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Incoming: {n}｜ja：接近中 {n}｜ko：곧 도착 {n}｜zh_Hans：将至 {n}"
+ },
+ {
+  "key": "ui.c569915baa",
+  "zh_hant": "{n} 人・{t} 秒自動進",
+  "yue": "{n} 人・{t} 秒自動入",
+  "refs": [
+   "native/street.gd:3443"
+  ],
+  "note": "參數：{n}＝數字；{t}＝任務／選項名（已翻譯）或者秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{n} people · {t}s to auto-entry｜ja：{n}人・{t}秒後に自動入場｜ko：{n}명・{t}초 후 자동 입장｜zh_Hans：{n} 人·{t} 秒自动进"
+ },
+ {
+  "key": "ui.179e5a52e3",
+  "zh_hant": "有名鬼<br><b>本圖已上場：{list}</b>",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3453"
+  ],
+  "note": "參數：{list}＝名單（已按語言用分隔符連好）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Famous Ghosts<br><b>On this map: {list}</b>｜ja：名鬼<br><b>このマップに出撃中：{list}</b>｜ko：명귀<br><b>이 맵 출전: {list}</b>｜zh_Hans：有名鬼<br><b>本图已上场：{list}</b>"
+ },
+ {
+  "key": "ui.2e0cefff01",
+  "zh_hant": "驚嚇盒<br><b>{n}分</b>",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3459"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scare Box<br><b>{n}m</b>｜ja：びっくり箱<br><b>{n}分</b>｜ko：깜짝 상자<br><b>{n}분</b>｜zh_Hans：惊吓盒<br><b>{n}分</b>"
+ },
+ {
+  "key": "ui.6f3e532a7f",
+  "zh_hant": "佔領度 統計中（{n}）",
+  "yue": "佔領度 計緊（{n}）",
+  "refs": [
+   "native/street.gd:3464"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Turf Control: tallying ({n}）｜ja：占領度 集計中（{n}）｜ko：점령도 집계 중（{n}）｜zh_Hans：占领度 统计中（{n}）"
+ },
+ {
+  "key": "ui.838e9cf6e7",
+  "zh_hant": "・村莊發展 +{n}/分",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3467"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en： · Village growth +{n}/min｜ja：・村の発展 +{n}/分｜ko：・마을 발전 +{n}/분｜zh_Hans：·村庄发展 +{n}/分"
+ },
+ {
+  "key": "ui.4d8c85f63c",
+  "zh_hant": "{name}：能量 {n}%（出招一次 +14）",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3635"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name}: energy {n}% (+14 per move)｜ja：{name}：エネルギー {n}%（技1回で +14）｜ko：{name}: 에너지 {n}% (스킬 1회 +14)｜zh_Hans：{name}：能量 {n}%（出招一次 +14）"
+ },
+ {
+  "key": "ui.e66165845b",
+  "zh_hant": "{name}（鬼力 {pw}：{eff}）",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3765"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）；{pw}＝鬼力數字；{eff}＝效果句（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name}（GP {pw}：{eff}）｜ja：{name}（霊力 {pw}：{eff}）｜ko：{name}（귀력 {pw}：{eff}）｜zh_Hans：{name}（鬼力 {pw}：{eff}）"
+ },
+ {
+  "key": "ui.3118ccf8fe",
+  "zh_hant": "冥幣不足（還差 {n}）",
+  "yue": "冥幣唔夠（仲差 {n}）",
+  "refs": [
+   "native/street.gd:3771"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Not enough Hell Money (short {n}）｜ja：冥銭が足りない（あと {n}）｜ko：저승돈 부족（모자람 {n}）｜zh_Hans：冥币不足（还差 {n}）"
+ },
+ {
+  "key": "ui.e28478cf5d",
+  "zh_hant": "上限 Lv{n}（開下一間房 +2）",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3773"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Cap Lv{n} (next room opens +2)｜ja：上限 Lv{n}（次の部屋を開けると +2）｜ko：상한 Lv{n} (다음 방 개방 시 +2)｜zh_Hans：上限 Lv{n}（开下一间房 +2）"
+ },
+ {
+  "key": "ui.c9a1ee5374",
+  "zh_hant": "拆除（退回 {n}）",
+  "yue": "拆走（退返 {n}）",
+  "refs": [
+   "native/street.gd:3776"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Remove (refund {n}）｜ja：撤去（返金 {n}）｜ko：철거 (환불 {n}）｜zh_Hans：拆除（退回 {n}）"
+ },
+ {
+  "key": "ui.1621ecb743",
+  "zh_hant": "讓 {name} 停止加持",
+  "yue": "叫 {name} 唔使加持",
+  "refs": [
+   "native/street.gd:3779"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Have {name} stop boosting｜ja：解除：{name}の加勢｜ko：‘{name}’ 지원 중지｜zh_Hans：让 {name} 停止加持"
+ },
+ {
+  "key": "ui.0e2e1f0f7d",
+  "zh_hant": "叫 {name} 加持",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3784"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Have {name} Buff｜ja：解除：{name} 強化｜ko：‘{name} 지원｜zh_Hans：叫 {name} 加持"
+ },
+ {
+  "key": "ui.3485f24d7c",
+  "zh_hant": "已拆除，退回冥幣 {n}",
+  "yue": "拆咗，退返冥幣 {n}",
+  "refs": [
+   "native/street.gd:3794"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Removed. Refunded Hell Money {n}｜ja：撤去した。冥銭を返金 {n}｜ko：철거 완료, 저승돈 환불 {n}｜zh_Hans：已拆除，退回冥币 {n}"
+ },
+ {
+  "key": "ui.159fa1f83a",
+  "zh_hant": "{name} 為「{dev}」勵鬼加持！",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3807"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）；{dev}＝設備名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name} is boosting \"{dev}\"!｜ja：{name}が「{dev}」に加勢！｜ko：{name} → ‘{dev}’ 지원 시작!｜zh_Hans：{name} 为“{dev}”励鬼加持！"
+ },
+ {
+  "key": "ui.0a33e4e6e7",
+  "zh_hant": "差 {n} 冥幣",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3819"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Short {n} Hell Money｜ja：あと {n} 冥銭｜ko：부족 {n} 저승돈｜zh_Hans：差 {n} 冥币"
+ },
+ {
+  "key": "ui.56962d45bf",
+  "zh_hant": "開始建造：{dev}（5秒）",
+  "yue": "開工建造：{dev}（5秒）",
+  "refs": [
+   "native/street.gd:3827"
+  ],
+  "note": "參數：{dev}＝設備名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Building: {dev} (5s)｜ja：建設開始：{dev}（5秒）｜ko：건설 시작: {dev}(5초)｜zh_Hans：开始建造：{dev}（5秒）"
+ },
+ {
+  "key": "ui.6429357b76",
+  "zh_hant": "本圖已上場：{list}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3849"
+  ],
+  "note": "參數：{list}＝名單（已按語言用分隔符連好）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：On this map: {list}｜ja：このマップに出撃中：{list}｜ko：이 맵 출전: {list}｜zh_Hans：本图已上场：{list}"
+ },
+ {
+  "key": "ui.cd33ca643a",
+  "zh_hant": "每張地圖最多 {n} 隻；一隻鬼同一時間只能在一個地盤。",
+  "yue": "每張地圖最多 {n} 隻；一隻鬼同一時間只可以喺一個地盤。",
+  "refs": [
+   "native/street.gd:3849"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Max per map: {n}. A ghost can only be on one turf at a time.｜ja：1マップにつき最大 {n}体。1体の幽霊は同時に1つの縄張りにしかいられない。｜ko：맵당 최대 {n}마리; 귀신 한 마리는 한 번에 한 구역에만 있을 수 있어요.｜zh_Hans：每张地图最多 {n} 只；一只鬼同一时间只能在一个地盘。"
+ },
+ {
+  "key": "ui.4bd93e5dfd",
+  "zh_hant": "範圍 {r}・停下 6 秒・冷卻 {cd} 秒",
+  "yue": "範圍 {r}・停低 6 秒・冷卻 {cd} 秒",
+  "refs": [
+   "native/street.gd:3852"
+  ],
+  "note": "參數：{r}＝範圍；{cd}＝倍數／秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：AoE {r} · Stops 6s · Cooldown {cd}s｜ja：範囲 {r}・6秒停止・クールタイム {cd}秒｜ko：범위 {r}・6초 정지・쿨타임 {cd}초｜zh_Hans：范围 {r}·停下 6 秒·冷却 {cd} 秒"
+ },
+ {
+  "key": "ui.c9187c0417",
+  "zh_hant": "{name} 收工",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3868"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name} clocks out｜ja：{name}が撤収した｜ko：{name} 퇴근｜zh_Hans：{name} 收工"
+ },
+ {
+  "key": "ui.66fdc573a9",
+  "zh_hant": "本圖已上場：{name}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:3870"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：On this map: {name}｜ja：このマップに出撃中：{name}｜ko：이 맵 출전: {name}｜zh_Hans：本图已上场：{name}"
+ },
+ {
+  "key": "ui.3c8c8a0395",
+  "zh_hant": "{name}・大招",
+  "yue": "",
+  "refs": [
+   "native/street.gd:4094"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name} · Ultimate｜ja：{name}・必殺技｜ko：{name}・궁극기｜zh_Hans：{name}·大招"
+ },
+ {
+  "key": "ui.46647c6812",
+  "zh_hant": "牆位{n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:465"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Wall Slot {n}｜ja：壁{n}｜ko：벽 자리{n}｜zh_Hans：墙位{n}"
+ },
+ {
+  "key": "ui.7b6c9f53b5",
+  "zh_hant": "路位{n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:465"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Path Slot {n}｜ja：道{n}｜ko：길 자리{n}｜zh_Hans：路位{n}"
+ },
+ {
+  "key": "ui.48fc36fff0",
+  "zh_hant": "驚嚇 ×{atk}・回靈 ×{cd}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:500"
+  ],
+  "note": "參數：{atk}＝倍數；{cd}＝倍數／秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scare ×{atk} · Recharge ×{cd}｜ja：おどかし ×{atk}・リキャスト ×{cd}｜ko：공포 ×{atk}・충전 ×{cd}｜zh_Hans：惊吓 ×{atk}·回灵 ×{cd}"
+ },
+ {
+  "key": "ui.edbaa8b474",
+  "zh_hant": "傳說越傳越廣！路人難度升到 Lv{lv}",
+  "yue": "傳說愈傳愈勁！路人難度升到 Lv{lv}",
+  "refs": [
+   "native/street.gd:734"
+  ],
+  "note": "參數：{lv}＝等級數字／等級名。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：The legend's spreading! Passerby difficulty up to Lv{lv}｜ja：伝説がどんどん広まる！通行人の難易度アップ：Lv{lv}｜ko：소문이 점점 퍼진다! 행인 난이도 상승 Lv{lv}｜zh_Hans：传说越传越广！路人难度升到 Lv{lv}"
+ },
+ {
+  "key": "ui.4ab5a954d2",
+  "zh_hant": "漏掉太多人，傳說冷了，難度降回 Lv{lv}",
+  "yue": "漏人太多，傳說冷咗，難度跌返 Lv{lv}",
+  "refs": [
+   "native/street.gd:739"
+  ],
+  "note": "參數：{lv}＝等級數字／等級名。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Too many got away. The legend cooled off. Difficulty back down to Lv{lv}｜ja：逃した人が多すぎて伝説が冷めた。難易度ダウン：Lv{lv}｜ko：너무 많이 놓쳐서 소문이 식었다, 난이도 하락 Lv{lv}｜zh_Hans：漏掉太多人，传说冷了，难度降回 Lv{lv}"
+ },
+ {
+  "key": "ui.8d81ef3724",
+  "zh_hant": "村莊發展收入 +{n}/分",
+  "yue": "",
+  "refs": [
+   "native/street.gd:755"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Village growth income +{n}/min｜ja：村の発展収入 +{n}/分｜ko：마을 발전 수입 +{n}/분｜zh_Hans：村庄发展收入 +{n}/分"
+ },
+ {
+  "key": "ui.271ad0aada",
+  "zh_hant": "嚇走{n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:765"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scared {n}｜ja：退散{n}｜ko：쫓아냄 {n}｜zh_Hans：吓走{n}"
+ },
+ {
+  "key": "ui.9a10550688",
+  "zh_hant": "Bryan 佔{n}",
+  "yue": "",
+  "refs": [
+   "native/street.gd:765"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Bryan took {n}｜ja：ブライアン占拠{n}｜ko：브라이언 점거 {n}｜zh_Hans：Bryan 占{n}"
+ },
+ {
+  "key": "ui.6e4b6ea800",
+  "zh_hant": "地盤發展收入：村莊冥幣 +{n}（{m} 分鐘）",
+  "yue": "",
+  "refs": [
+   "native/street.gd:839"
+  ],
+  "note": "參數：{n}＝數字；{m}＝數字（總數）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Turf growth income: village Hell Money +{n}（{m} min)｜ja：縄張りの発展収入：村の冥銭 +{n}（{m}分）｜ko：구역 발전 수입: 마을 저승돈 +{n}（{m}분）｜zh_Hans：地盘发展收入：村庄冥币 +{n}（{m} 分钟）"
+ },
+ {
+  "key": "ui.64f0ae4eac",
+  "zh_hant": "{name}被收服！",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1082"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name} subdued!｜ja：{name}が捕らえられた！｜ko：{name} 봉인됨!｜zh_Hans：{name}被收服！"
+ },
+ {
+  "key": "ui.03e3e1cb2b",
+  "zh_hant": "{name}畀人收服咗，佢身上 {n} 件收穫冇埋。",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1085"
+  ],
+  "note": "參數：{name}＝鬼名／人名（已翻譯）；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{name} was subdued. All {n} items of loot on them are gone.｜ja：{name}が捕らえられ、持っていた{n}個の収穫が全部なくなった。｜ko：{name} 봉인됨, 가지고 있던 수확물 {n}개 전부 잃음.｜zh_Hans：{name}被收服了，他身上 {n} 件收获全没了。"
+ },
+ {
+  "key": "ui.353c2dadd8",
+  "zh_hant": "被捉住！（{n}/3）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1089"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Caught! ({n}/3）｜ja：捕まった！（{n}/3）｜ko：붙잡힘!（{n}/3）｜zh_Hans：被抓住！（{n}/3）"
+ },
+ {
+  "key": "ui.fa9bf36778",
+  "zh_hant": "跌咗收穫 -{n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1102"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Dropped loot -{n}｜ja：収穫を落とした -{n}｜ko：수확물 떨어뜨림 -{n}｜zh_Hans：掉了收获 -{n}"
+ },
+ {
+  "key": "ui.29d7951063",
+  "zh_hant": "收集到故事碎片——{story}（要正規經陰門返去先帶得走）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1205"
+  ],
+  "note": "參數：{story}＝故事碎片內文（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Story fragment found—{story} (only keeps if you exit properly through the Yin Gate)｜ja：物語のかけらを入手——{story}（あの世の門から正規に帰らないと持ち帰れない）｜ko：이야기 조각 수집— {story}(정식으로 저승문을 통해 돌아가야 가져갈 수 있어요)｜zh_Hans：收集到故事碎片——{story}（要正规经阴门回去才带得走）"
+ },
+ {
+  "key": "ui.7bf54feb81",
+  "zh_hant": "怕意 +{n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1207"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Dread +{n}｜ja：怖気 +{n}｜ko：두려움 +{n}｜zh_Hans：恐惧值 +{n}"
+ },
+ {
+  "key": "ui.2b47d1222a",
+  "zh_hant": "飄埋去嚇{who}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1280"
+  ],
+  "note": "參數：{who}＝住戶／人物稱呼（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Float over to scare: {who}｜ja：ふわっと近づいておどかす：{who}｜ko：스르륵 다가가 겁주기: {who}｜zh_Hans：飘过去吓{who}"
+ },
+ {
+  "key": "ui.a49837cfb3",
+  "zh_hant": "嚇唔到——{why}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1282"
+  ],
+  "note": "參數：{why}＝原因句（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Can't scare—{why}｜ja：おどかせない——{why}｜ko：겁주기 불가— {why}｜zh_Hans：吓不到——{why}"
+ },
+ {
+  "key": "ui.9d2c6363fe",
+  "zh_hant": "羅盤保安膽量 -1（剩 {n}）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1298"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Compass Guard: nerve -1 (left: {n}）｜ja：羅盤持ちの警備員の度胸 -1（残り {n}）｜ko：나침반 경비 담력 -1（남은 {n}）｜zh_Hans：罗盘保安胆量 -1（剩 {n}）"
+ },
+ {
+  "key": "ui.690c50587d",
+  "zh_hant": "第 {n} 段",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:134"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en： #{n} Fragment｜ja：第{n}話｜ko： 제{n}편｜zh_Hans：第 {n} 段"
+ },
+ {
+  "key": "ui.6a1d212c7d",
+  "zh_hant": "一掃光！攞到 {n} 件",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1350"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Swept clean! Got {n} items｜ja：根こそぎ！入手 {n}個｜ko：싹쓸이! 획득 {n}개｜zh_Hans：一扫而光！拿到 {n} 件"
+ },
+ {
+  "key": "ui.bd8feece21",
+  "zh_hant": "揀咗「{t}」：{d}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1370"
+  ],
+  "note": "參數：{t}＝任務／選項名（已翻譯）或者秒數；{d}＝說明／傷害數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Picked \"{t}」：{d}｜ja：選んだのは「{t}」：{d}｜ko：선택: 「{t}」：{d}｜zh_Hans：选了“{t}」：{d}"
+ },
+ {
+  "key": "ui.da0158c8a5",
+  "zh_hant": "今晚{bldg}第 {tier} 級：建議鬼力 {need}，我哋三隻合共 {team}——唔夠喎，小心啲！打唔過就返村升級。",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:179"
+  ],
+  "note": "參數：{bldg}＝大樓名（組屋／老店屋，已翻譯）；{tier}＝數字；{need}＝數字；{team}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Tonight: {bldg} #{tier}: recommended Ghost Power {need}. The three of us total {team}—not enough, careful! If we can't win, back to the village to level up.｜ja：今夜の{bldg}第{tier}段階：推奨霊力 {need}、こちら3体の合計 {team}——足りない、気をつけて！勝てなければ村に戻ってレベルアップ。｜ko：오늘 밤 {bldg} 제{tier}단계: 권장 귀력 {need}, 우리 셋 합계 {team}— 부족해, 조심해! 못 이기면 마을로 돌아가 레벨업하자.｜zh_Hans：今晚{bldg}第 {tier} 级：建议鬼力 {need}，我们三只加起来 {team}——不够啊，小心点！打不过就回村升级。"
+ },
+ {
+  "key": "ui.86b28b41bf",
+  "zh_hant": "今晚{bldg}第 {tier} 級：建議鬼力 {need}，我哋三隻合共 {team}，夠晒膽！",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:179"
+  ],
+  "note": "參數：{bldg}＝大樓名（組屋／老店屋，已翻譯）；{tier}＝數字；{need}＝數字；{team}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Tonight: {bldg} #{tier}: recommended Ghost Power {need}. The three of us total {team}. Plenty of guts!｜ja：今夜の{bldg}第{tier}段階：推奨霊力 {need}、こちら3体の合計 {team}、度胸は十分！｜ko：오늘 밤 {bldg} 제{tier}단계: 권장 귀력 {need}, 우리 셋 합계 {team}, 충분해!｜zh_Hans：今晚{bldg}第 {tier} 级：建议鬼力 {need}，我们三只加起来 {team}，胆子够大！"
+ },
+ {
+  "key": "ui.6a997ee49b",
+  "zh_hant": "連鎖！隔籬 {n} 個醒晒",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1850"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Chain reaction! {n} neighbors woke up｜ja：連鎖！隣の{n}人が目を覚ました｜ko：연쇄! 옆집 {n}명 깸｜zh_Hans：连锁！隔壁 {n} 个全醒了"
+ },
+ {
+  "key": "ui.40abb6b496",
+  "zh_hant": "又係{floor}？",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1865"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Again? From the {floor}？｜ja：また{floor}？｜ko：또 {floor}？｜zh_Hans：又是{floor}？"
+ },
+ {
+  "key": "ui.4c4e7ada46",
+  "zh_hant": "對講機：「管理處！{floor}有怪事！」警覺 +1",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1878"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Walkie-talkie: \"Management office! {floor}—something weird's going on!\" Alert +1｜ja：無線：「管理事務所！{floor}で怪現象！」警戒 +1｜ko：무전기: “관리실! {floor} 이상한 일 발생!” 경계 +1｜zh_Hans：对讲机：“管理处！{floor}有怪事！”警觉 +1"
+ },
+ {
+  "key": "ui.9b5511bb25",
+  "zh_hant": "交還{thing}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1901",
+   "native/tower.gd:2022"
+  ],
+  "note": "參數：{thing}＝失物名（老花鏡／假牙…，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Return {thing}｜ja：返却：{thing}｜ko：돌려주기: {thing}｜zh_Hans：交还{thing}"
+ },
+ {
+  "key": "ui.f08220a1c9",
+  "zh_hant": "咦？我副{thing}點解會喺張枱度嘅？多謝晒……",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1935"
+  ],
+  "note": "參數：{thing}＝失物名（老花鏡／假牙…，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Huh? My {thing}—how'd it end up on the table? Thank you so much...｜ja：あれ？{thing}がどうして机の上に？本当にありがとう……｜ko：어? 내 {thing} 왜 탁자 위에 있지? 정말 고마워요……｜zh_Hans：咦？我的{thing}怎么会在桌上？太感谢了……"
+ },
+ {
+  "key": "ui.7cc401426b",
+  "zh_hant": "支線完成：{t}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1938",
+   "native/tower.gd:1996",
+   "native/tower.gd:2000"
+  ],
+  "note": "參數：{t}＝任務／選項名（已翻譯）或者秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Side quest complete: {t}｜ja：サブクエスト達成：{t}｜ko：서브 퀘스트 완료: {t}｜zh_Hans：支线完成：{t}"
+ },
+ {
+  "key": "ui.1d9e16521f",
+  "zh_hant": "支線完成！{t}——怕意 +25、三隻鬼能量 +30。",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1938"
+  ],
+  "note": "參數：{t}＝任務／選項名（已翻譯）或者秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Side quest complete! {t}—Dread +25, energy +30 for all three ghosts.｜ja：サブクエスト達成！{t}——怖気 +25、幽霊3体のエネルギー +30。｜ko：서브 퀘스트 완료! {t} — 두려움 +25, 세 귀신 에너지 +30.｜zh_Hans：支线完成！{t}——恐惧值 +25、三只鬼能量 +30。"
+ },
+ {
+  "key": "ui.a5627b3164",
+  "zh_hant": "部𨋢自己落咗去{floor}……",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1966"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：The lift went down by itself to the {floor}……｜ja：エレベーターがひとりでに降りた：{floor}……｜ko：엘리베이터 혼자 하강 → {floor}……｜zh_Hans：电梯自己降到了{floor}……"
+ },
+ {
+  "key": "ui.a3d35c5c5f",
+  "zh_hant": "噹……（{floor}都聽到）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1972"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Clang... (even the {floor} heard it)｜ja：カーン……（{floor}にも聞こえた）｜ko：땡……({floor}에서도 들림)｜zh_Hans：当……（{floor}都听到）"
+ },
+ {
+  "key": "ui.be41c393ea",
+  "zh_hant": "收集到故事碎片——{story}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1980"
+  ],
+  "note": "參數：{story}＝故事碎片內文（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Story fragment found—{story}｜ja：物語のかけらを入手——{story}｜ko：이야기 조각 수집— {story}｜zh_Hans：收集到故事碎片——{story}"
+ },
+ {
+  "key": "ui.c631370e38",
+  "zh_hant": "{floor}有個收數佬拍門大嗌，屋企人嚇到唔敢出聲……嚇走佢！",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:1987"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{floor}: a debt collector is banging on the door and yelling. The family's too scared to make a sound... Scare him off!｜ja：{floor}で取り立て屋がドアを叩いて怒鳴っている。住人は怖くて声も出せない……追い払え！｜ko：{floor} 빚 수금원이 문을 두드리며 고함친다. 집안 사람들은 겁에 질려 숨죽이고 있다…… 쫓아내!｜zh_Hans：{floor}有个讨债人在拍门大吼，屋里的人吓得不敢出声……把他吓跑！"
+ },
+ {
+  "key": "ui.3096ffacd3",
+  "zh_hant": "{bldg}（{n} 層＋地庫＋天台）：鬆手企定先嚇得人、搜得嘢。保安唔係捉鬼師傅——附身電器、敲水管、叫𨋢可以引開佢哋。左上細地圖撳一下睇全棟。",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:219"
+  ],
+  "note": "參數：{bldg}＝大樓名（組屋／老店屋，已翻譯）；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{bldg}（{n} floors + basement + rooftop): let go and stand still to scare people and search things. Guards aren't ghost-busting masters—possess appliances, bang the pipes, or call the lift to lure them away. Tap the minimap at top left to see the whole building.｜ja：{bldg}（{n}階建て＋地下＋屋上）：手を離して立ち止まらないと、おどかしも物色もできない。警備員はゴーストハンターではない——家電に憑依する、水道管を叩く、エレベーターを呼ぶ、で気をそらせる。左上のミニマップをタップすると建物全体が見られる。｜ko：{bldg}（{n}층＋지하실＋옥상）: 손을 떼고 멈춰 서야 겁주기·수색이 돼요. 경비는 퇴마사가 아니에요— 전자제품 빙의, 수도관 두드리기, 엘리베이터 호출로 따돌릴 수 있어요. 왼쪽 위 미니맵을 누르면 건물 전체가 보여요.｜zh_Hans：{bldg}（{n} 层＋地下室＋天台）：放开手、站定了才能吓人、搜东西。保安不是抓鬼师傅——附身电器、敲水管、叫电梯都能引开他们。点一下左上角的小地图可以看整栋楼。"
+ },
+ {
+  "key": "ui.f4256b60eb",
+  "zh_hant": "三隻合共鬼力 {n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2267"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Team Ghost Power {n}｜ja：3体の霊力合計 {n}｜ko：셋 합계 귀력 {n}｜zh_Hans：三只合共鬼力 {n}"
+ },
+ {
+  "key": "ui.2805cd3711",
+  "zh_hant": "建議鬼力 {n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2271"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Suggested GP {n}｜ja：推奨霊力 {n}｜ko：권장 귀력 {n}｜zh_Hans：建议鬼力 {n}"
+ },
+ {
+  "key": "ui.3a1cf43887",
+  "zh_hant": "你嘅鬼力 {team}／建議 {need}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2275"
+  ],
+  "note": "參數：{team}＝數字；{need}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Your GP {team} / Suggested {need}｜ja：あなたの霊力 {team}／推奨 {need}｜ko：보유 귀력 {team}／권장 {need}｜zh_Hans：你的鬼力 {team}／建议 {need}"
+ },
+ {
+  "key": "ui.8b2f984b25",
+  "zh_hant": "陰門死守 {n} 秒",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2525"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Hold the Yin Gate {n}s｜ja：あの世の門を死守 {n}秒｜ko：저승문 사수 {n}초｜zh_Hans：阴门死守 {n} 秒"
+ },
+ {
+  "key": "ui.b6688def47",
+  "zh_hant": "{ph}　天光 {n}%",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2526"
+  ],
+  "note": "參數：{ph}＝時辰（子時／丑時／寅時，已翻譯）；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{ph}  Dawn {n}%｜ja：{ph}　夜明け {n}%｜ko：{ph}　날 밝음 {n}%｜zh_Hans：{ph}　天亮 {n}%"
+ },
+ {
+  "key": "ui.e6958087bc",
+  "zh_hant": "天光後・追兵第 {n} 輪",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2526"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：After dawn · Wave {n} of hunters｜ja：夜明け後・追っ手 第{n}波｜ko：동튼 뒤・추격 {n}차｜zh_Hans：天亮后·追兵第 {n} 轮"
+ },
+ {
+  "key": "ui.eb658f1591",
+  "zh_hant": "　警覺 {n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2527"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：  Alert {n}｜ja：　警戒 {n}｜ko：　경계 {n}｜zh_Hans：　警觉 {n}"
+ },
+ {
+  "key": "ui.c557cf5528",
+  "zh_hant": "怕意 {n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2528"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Dread {n}｜ja：怖気 {n}｜ko：두려움 {n}｜zh_Hans：恐惧值 {n}"
+ },
+ {
+  "key": "ui.a85a79031d",
+  "zh_hant": "收穫 {bag}/{max}　紙人 {dolls}/6　匙 紅{red} 黃{yellow}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2529"
+  ],
+  "note": "參數：{bag}＝數字；{max}＝數字；{dolls}＝數字；{red}＝數字；{yellow}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Loot {bag}/{max}  Paper dolls {dolls}/6  Keys: Red {red} Yellow {yellow}｜ja：収穫 {bag}/{max}　紙人形 {dolls}/6　鍵 赤{red} 黄{yellow}｜ko：수확물 {bag}/{max}　종이 인형 {dolls}/6　열쇠 빨강{red} 노랑{yellow}｜zh_Hans：收获 {bag}/{max}　纸人 {dolls}/6　匙 红{red} 黄{yellow}"
+ },
+ {
+  "key": "ui.fbe791d532",
+  "zh_hant": "故事 {n}/{m}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2530"
+  ],
+  "note": "參數：{n}＝數字；{m}＝數字（總數）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Story {n}/{m}｜ja：物語 {n}/{m}｜ko：이야기 {n}/{m}｜zh_Hans：故事 {n}/{m}"
+ },
+ {
+  "key": "ui.456a496b37",
+  "zh_hant": "隱身 {n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2549",
+   "native/tower_unit.gd:908"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Stealth {n}｜ja：透明化 {n}｜ko：은신 {n}｜zh_Hans：隐身 {n}"
+ },
+ {
+  "key": "ui.19723359b1",
+  "zh_hant": "放大招：{ult}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2553"
+  ],
+  "note": "參數：{ult}＝大招名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Ultimate: {ult}｜ja：必殺技：{ult}｜ko：궁극기: {ult}｜zh_Hans：放大招：{ult}"
+ },
+ {
+  "key": "ui.3b8a094676",
+  "zh_hant": "陰門 {n}s",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2555"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Yin Gate {n}s｜ja：あの世の門 {n}s｜ko：저승문 {n}s｜zh_Hans：阴门 {n}s"
+ },
+ {
+  "key": "ui.263f2250b7",
+  "zh_hant": "替身遁走 {n}/6",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2556"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Stand-In Escape {n}/6｜ja：身代わり脱出 {n}/6｜ko：대타 탈출 {n}/6｜zh_Hans：替身遁走 {n}/6"
+ },
+ {
+  "key": "ui.443e340054",
+  "zh_hant": "{bldg}嘅故事（{n}/{m}）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2587"
+  ],
+  "note": "參數：{bldg}＝大樓名（組屋／老店屋，已翻譯）；{n}＝數字；{m}＝數字（總數）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{bldg} Story ({n}/{m}）｜ja：{bldg}の物語（{n}/{m}）｜ko：{bldg}의 이야기（{n}/{m}）｜zh_Hans：{bldg}的故事（{n}/{m}）"
+ },
+ {
+  "key": "ui.78314d31f5",
+  "zh_hant": "{hint}：？？？（嚇走「✦故事」戶或者完成支線）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2590"
+  ],
+  "note": "參數：{hint}＝故事碎片提示（已翻譯，例如「第 1 段」）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{hint}: ??? (scare off a \"✦Story\" household or finish a side quest)｜ja：{hint}：？？？（「✦物語」の部屋を追い払うか、サブクエストを達成）｜ko：{hint}: ??? (‘✦이야기’ 집을 겁줘 쫓아내거나 서브 퀘스트 완료)｜zh_Hans：{hint}：？？？（吓走“✦故事”户或者完成支线）"
+ },
+ {
+  "key": "ui.158838cf63",
+  "zh_hant": "返到陰間嘅鬼：{n} 隻",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2602"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Ghosts back in the Underworld: {n}/3｜ja：あの世へ戻った幽霊：{n}体｜ko：저승으로 돌아간 귀신: {n}마리｜zh_Hans：回到阴间的鬼：{n} 只"
+ },
+ {
+  "key": "ui.8903abe103",
+  "zh_hant": "帶走全部收穫：{n} 件",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2602"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：All loot taken: {n} items｜ja：持ち帰った収穫：{n}個｜ko：수확물 전부 회수: {n}개｜zh_Hans：带走全部收获：{n} 件"
+ },
+ {
+  "key": "ui.0f68f88765",
+  "zh_hant": "收服故事碎片：{n}/{m}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2602"
+  ],
+  "note": "參數：{n}＝數字；{m}＝數字（總數）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Story fragments collected: {n}/{m}｜ja：回収した物語のかけら：{n}/{m}｜ko：이야기 조각 획득: {n}/{m}｜zh_Hans：收服故事碎片：{n}/{m}"
+ },
+ {
+  "key": "ui.d7e065738e",
+  "zh_hant": "今晚怕意總共：{n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2602",
+   "native/tower.gd:2603",
+   "native/tower.gd:2604"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Total Dread tonight: {n}｜ja：今夜の怖気合計：{n}｜ko：오늘 밤 두려움 총합: {n}｜zh_Hans：今晚恐惧值总共：{n}"
+ },
+ {
+  "key": "ui.56fd6c9312",
+  "zh_hant": "全樓警覺：{n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2602",
+   "native/tower.gd:2604"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Building alert: {n}｜ja：全館の警戒：{n}｜ko：건물 전체 경계: {n}｜zh_Hans：全楼警觉：{n}"
+ },
+ {
+  "key": "ui.ff4c550f28",
+  "zh_hant": "用替身紙人遁走：{n} 隻鬼",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2603"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Escaped via paper stand-ins: {n} ghosts｜ja：身代わり紙人形で脱出：{n}体の幽霊｜ko：대타 종이 인형으로 탈출: {n}마리｜zh_Hans：用替身纸人遁走：{n} 只鬼"
+ },
+ {
+  "key": "ui.5ed5255c6d",
+  "zh_hant": "帶走一半收穫：{n} 件（留低 {lost} 件）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2603"
+  ],
+  "note": "參數：{n}＝數字；{lost}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Half the loot taken: {n} items (left behind: {lost} items)｜ja：持ち帰った収穫（半分）：{n}個（置き去り {lost}個）｜ko：수확물 절반 회수: {n}개 (남김 {lost}개)｜zh_Hans：带走一半收获：{n} 件（留下 {lost} 件）"
+ },
+ {
+  "key": "ui.a927aeef6d",
+  "zh_hant": "故事碎片冇得帶走（{n} 塊留咗喺樓入面）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2603"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Story fragments can't come along ({n} left in the building)｜ja：物語のかけらは持ち帰れない（{n}個は建物に残った）｜ko：이야기 조각은 못 가져감 ({n}개는 건물에 남음)｜zh_Hans：故事碎片带不走（{n} 块留在楼里）"
+ },
+ {
+  "key": "ui.2b25183fa7",
+  "zh_hant": "收穫全部冇晒：{n} 件",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2604"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：All loot lost: {n} items｜ja：収穫はすべて失った：{n}個｜ko：수확물 전부 잃음: {n}개｜zh_Hans：收获全没了：{n} 件"
+ },
+ {
+  "key": "ui.a54ce16717",
+  "zh_hant": "收到冥幣 +{n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2609"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Hell Money received +{n}｜ja：冥銭を受け取った +{n}｜ko：저승돈 획득 +{n}｜zh_Hans：收到冥币 +{n}"
+ },
+ {
+  "key": "ui.98ce59c2e4",
+  "zh_hant": "目標：{who}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2695",
+   "native/tower.gd:2700"
+  ],
+  "note": "參數：{who}＝住戶／人物稱呼（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Target: {who}｜ja：目標：{who}｜ko：목표: {who}｜zh_Hans：目标：{who}"
+ },
+ {
+  "key": "ui.22a6432067",
+  "zh_hant": "{tip}（能量滿！再點頭像放大招）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:2728"
+  ],
+  "note": "參數：{tip}＝鬼嘅提示句（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{tip} (energy full! Tap the portrait again for the ultimate)｜ja：{tip}（エネルギー満タン！もう一度アイコンをタップで必殺技）｜ko：{tip}(에너지 가득! 초상화를 다시 누르면 궁극기)｜zh_Hans：{tip}（能量满！再点头像放大招）"
+ },
+ {
+  "key": "ui.d9f2c5f6ec",
+  "zh_hant": "搵返{floor}伯伯嘅{thing}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:430"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）；{thing}＝失物名（老花鏡／假牙…，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Find {floor} Old Uncle's {thing}｜ja：探し物：{floor}おじいさんの{thing}｜ko：찾아 주기: {floor} 할아버지의 {thing}｜zh_Hans：找回{floor}伯伯的{thing}"
+ },
+ {
+  "key": "ui.b6d28289b3",
+  "zh_hant": "搵返{floor}婆婆嘅{thing}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:430"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）；{thing}＝失物名（老花鏡／假牙…，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Find {floor}Granny's {thing}｜ja：探し物：{floor}おばあさんの{thing}｜ko：찾아 주기: {floor}할머니의 {thing}｜zh_Hans：找回{floor}婆婆的{thing}"
+ },
+ {
+  "key": "ui.a2019637f6",
+  "zh_hant": "嚇走{floor}拍門嘅收數佬",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:434"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Scared {floor} debt collector banging on the door｜ja：退散{floor}でドアを叩く取り立て屋｜ko：쫓아냄 {floor} 문 두드리는 빚 수금원｜zh_Hans：吓走{floor}敲门的讨债人"
+ },
+ {
+  "key": "ui.9ffc115357",
+  "zh_hant": "散咗{floor}嘅麻雀局（四個都嚇走）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:437"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Break up the {floor} mahjong game (scare off all four)｜ja：お開きにする：{floor}の麻雀卓（4人とも追い払う）｜ko：해산: {floor}의 마작판 (넷 다 쫓아내기)｜zh_Hans：搅散{floor}的麻将局（四个都吓跑）"
+ },
+ {
+  "key": "ui.f3ef1c8368",
+  "zh_hant": "全樓警覺 +{n}",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:544"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Building alert +{n}｜ja：全館の警戒 +{n}｜ko：건물 전체 경계 +{n}｜zh_Hans：全楼警觉 +{n}"
+ },
+ {
+  "key": "ui.cc7461bbb8",
+  "zh_hant": "{ph}到喇——巡邏加派，越近天光人越精。",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:614"
+  ],
+  "note": "參數：{ph}＝時辰（子時／丑時／寅時，已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{ph}: more patrols out. The closer to dawn, the sharper they get.｜ja：{ph}になった——巡回が増え、夜明けが近づくほど人は鋭くなる。｜ko：{ph} 도래— 순찰 증원, 날이 밝을수록 사람들이 예민해져요.｜zh_Hans：{ph}到了——巡逻增派，越接近天亮人越精。"
+ },
+ {
+  "key": "ui.ec24f722ab",
+  "zh_hant": "用{key}開咗門",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:737"
+  ],
+  "note": "參數：{key}＝鎖匙名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Use {key} to open the door｜ja：使用：{key}で扉を開けた｜ko：사용: {key} → 문 열림｜zh_Hans：用{key}开了门"
+ },
+ {
+  "key": "ui.0ad7bcfa56",
+  "zh_hant": "替身紙人 {n}/6",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:743"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Paper stand-ins {n}/6｜ja：身代わりの紙人形 {n}/6｜ko：대타 종이 인형 {n}/6｜zh_Hans：替身纸人 {n}/6"
+ },
+ {
+  "key": "ui.43c5396a5e",
+  "zh_hant": "偷到{item}！",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:746"
+  ],
+  "note": "參數：{item}＝物品名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Stole {item}！｜ja：盗んだ：{item}！｜ko：훔침: {item}！｜zh_Hans：偷到{item}！"
+ },
+ {
+  "key": "ui.e77bd7f464",
+  "zh_hant": "搵到{thing}！帶返去俾{floor}嘅主人",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:750"
+  ],
+  "note": "參數：{thing}＝失物名（老花鏡／假牙…，已翻譯）；{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Found {thing}! Return it to the {floor} owner｜ja：見つけた：{thing}！届け先：{floor}の持ち主｜ko：찾음: {thing}! 돌려줄 사람: {floor} 주인｜zh_Hans：找到{thing}！带回去给{floor}的主人"
+ },
+ {
+  "key": "ui.d9bc37378d",
+  "zh_hant": "搵到失物！帶返去俾嘅主人",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:750"
+  ],
+  "note": "參數：冇參數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Found Lost Item! Return it to the  owner｜ja：見つけた：落とし物！届け先：の持ち主｜ko：찾음: 분실물! 돌려줄 사람:  주인｜zh_Hans：找到失物！带回去给的主人"
+ },
+ {
+  "key": "ui.c0c2f522a3",
+  "zh_hant": "收到{item}（{n}/{max}）",
+  "yue": "",
+  "refs": [
+   "native/tower.gd:752"
+  ],
+  "note": "參數：{item}＝物品名（已翻譯）；{n}＝數字；{max}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Got {item}（{n}/{max}）｜ja：入手：{item}（{n}/{max}）｜ko：획득: {item}（{n}/{max}）｜zh_Hans：收到{item}（{n}/{max}）"
+ },
+ {
+  "key": "ui.16da05defa",
+  "zh_hant": "叮——（{f} 樓𨋢門自己開咗）",
+  "yue": "",
+  "refs": [
+   "native/tower_lift.gd:189"
+  ],
+  "note": "參數：{f}＝𨋢掣樓層代號（B／G／1、2…，同𨋢面板掣一樣，英式計法，各語言照用；日韓唔好寫成「G階」，可寫「{f} のエレベーター」「{f} 버튼 층」之類）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Ding— (floor {f} lift door opened by itself)｜ja：チーン——（{f}階のエレベーターの扉がひとりでに開いた）｜ko：띵—({f}층 엘리베이터 문이 저절로 열림)｜zh_Hans：叮——（{f} 楼电梯门自己开了）"
+ },
+ {
+  "key": "ui.02a266b833",
+  "zh_hant": "{f}樓，唔該",
+  "yue": "",
+  "refs": [
+   "native/tower_lift.gd:207"
+  ],
+  "note": "參數：{f}＝𨋢掣樓層代號（B／G／1、2…，同𨋢面板掣一樣，英式計法，各語言照用；日韓唔好寫成「G階」，可寫「{f} のエレベーター」「{f} 버튼 층」之類）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{f}, please｜ja：{f}階、お願いします｜ko：{f}층 부탁해요｜zh_Hans：{f}楼，谢谢"
+ },
+ {
+  "key": "ui.e05269c9db",
+  "zh_hant": "{n}冷卻中",
+  "yue": "",
+  "refs": [
+   "native/tower_lift.gd:339"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{n}Cooling down｜ja：{n}クールタイム中｜ko：{n}쿨타임 중｜zh_Hans：{n}冷却中"
+ },
+ {
+  "key": "ui.8837ccd073",
+  "zh_hant": "封 {n}s",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:1062"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Sealed {n}s｜ja：封鎖 {n}s｜ko：봉쇄 {n}s｜zh_Hans：封 {n}s"
+ },
+ {
+  "key": "ui.25c3c031ce",
+  "zh_hant": "入屋：{who}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:1102"
+  ],
+  "note": "參數：{who}＝住戶／人物稱呼（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Enter: {who}｜ja：入室：{who}｜ko：들어가기: {who}｜zh_Hans：入屋：{who}"
+ },
+ {
+  "key": "ui.c813c8ea76",
+  "zh_hant": "（佢哋開晒燈守住：{n} 秒）",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:1104"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：（They're guarding with every light on：{n}s)｜ja：（明かりを全部つけて見張り中：{n}秒）｜ko：（불을 다 켜고 지키는 중：{n}초）｜zh_Hans：（他们开着全部的灯守着：{n} 秒）"
+ },
+ {
+  "key": "ui.758d959dcf",
+  "zh_hant": "（陰氣未回：{n} 秒）",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:1104"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：（Yin energy recharging：{n}s)｜ja：（陰の気が未回復：{n}秒）｜ko：（음기 회복 안 됨：{n}초）｜zh_Hans：（阴气未回：{n} 秒）"
+ },
+ {
+  "key": "ui.07a61e8d96",
+  "zh_hant": "呢戶啱啱被趕出嚟，佢哋開晒燈，{n} 秒後先好再入",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:175"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：This unit just threw you out and turned every light on. Wait {n}s before going back in｜ja：この部屋は追い出されたばかり。住人が明かりを全部つけている。{n}秒たつまで入れない｜ko：이 집에서 방금 쫓겨났어요. 불을 다 켜 놔서 {n}초 뒤에 다시 들어갈 수 있어요｜zh_Hans：这户刚把你赶出来，他们把灯全开了，{n} 秒后才能再进"
+ },
+ {
+  "key": "ui.b75f5be1db",
+  "zh_hant": "陰氣未回，{n} 秒後先入得",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:176"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Yin energy recharging. Wait {n}s to enter｜ja：陰の気が未回復。{n}秒後に入れる｜ko：음기 회복 안 됨, {n}초 뒤에 들어갈 수 있어요｜zh_Hans：阴气未回，{n} 秒后才能进"
+ },
+ {
+  "key": "ui.5cfc274862",
+  "zh_hant": "偷走{o}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:220"
+  ],
+  "note": "參數：{o}＝要偷嘅物件（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Steal the {o}｜ja：盗み出す：{o}｜ko：훔치기: {o}｜zh_Hans：偷走{o}"
+ },
+ {
+  "key": "ui.643fd7fb4e",
+  "zh_hant": "趁住客沖緊涼，喺{room}嚇親佢",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:222"
+  ],
+  "note": "參數：{room}＝房間名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Catch them showering: scare them in the {room}!｜ja：住人がシャワー中に、{room}でおどかす｜ko：주민이 샤워할 때 {room}에서 깜짝 놀래기｜zh_Hans：趁住户在洗澡，在{room}吓他一跳"
+ },
+ {
+  "key": "ui.22164acdca",
+  "zh_hant": "入咗{floor}{who}：熄咗燈嘅房先好郁手；撳作怪點、撳住客嚇人。屋內任務：{task}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:235"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）；{who}＝住戶／人物稱呼（已翻譯）；{task}＝?。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Entered {floor}{who}: rooms with the lights off are easier to work in. Tap haunt spots, tap residents to scare. Unit task: {task}｜ja：入室：{floor}{who}：明かりの消えた部屋ほど仕掛けやすい。怪異ポイントや住人をタップしておどかそう。部屋のミッション：{task}｜ko：진입: {floor}{who}: 불 꺼진 방에서 손쓰기 좋아요. 장난 포인트나 주민을 눌러 겁주세요. 집 안 임무: {task}｜zh_Hans：进入了{floor}{who}：关了灯的房间才好下手；点作怪点、点住户吓人。屋内任务：{task}"
+ },
+ {
+  "key": "ui.0f44324ff3",
+  "zh_hant": "被趕出屋！{n} 秒內呢戶入唔到",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:278"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Thrown out! {n}s lockout on this unit｜ja：追い出された！{n}秒間この部屋に入れない｜ko：쫓겨남! {n}초 동안 이 집 출입 불가｜zh_Hans：被赶出屋！{n} 秒内进不了这一户"
+ },
+ {
+  "key": "ui.6efa25e1ed",
+  "zh_hant": "{floor}嗰戶開晒燈大嗌，鬼被趕返出走廊——全樓警覺 +1，保安聽到聲過嚟睇。",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:282"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{floor} unit turned on every light and yelled. The ghost got chased back into the corridor—Building alert +1, and the guards heard it and are coming to check.｜ja：{floor}の部屋が明かりを全部つけて大声を上げ、幽霊は廊下に追い出された——全館の警戒 +1、警備員が音を聞きつけてやって来る。｜ko：{floor} 그 집이 불을 다 켜고 고함쳐 귀신이 복도로 쫓겨났어요— 건물 전체 경계 +1, 경비가 소리를 듣고 확인하러 와요.｜zh_Hans：{floor}那一户开了全部的灯大喊，鬼被赶回走廊——全楼警觉 +1，保安听到声音过来查看。"
+ },
+ {
+  "key": "ui.f30ce1b07e",
+  "zh_hant": "{item}要{who}先拎得",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:398"
+  ],
+  "note": "參數：{item}＝物品名（已翻譯）；{who}＝住戶／人物稱呼（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{item} needs {who} to grab it｜ja：{item}は{who}でないと取れない｜ko：{item} — {who}만 꺼낼 수 있음｜zh_Hans：{item}要{who}才能拿"
+ },
+ {
+  "key": "ui.ba34fa547f",
+  "zh_hant": "搜到{item}！",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:410"
+  ],
+  "note": "參數：{item}＝物品名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Found {item}！｜ja：見つけた：{item}！｜ko：발견: {item}！｜zh_Hans：搜到{item}！"
+ },
+ {
+  "key": "ui.ca1c3da2a2",
+  "zh_hant": "{v}冷卻緊 {n} 秒",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:546"
+  ],
+  "note": "參數：{v}＝作怪動作名（已翻譯）或者數字；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{v} recharging: {n}s｜ja：{v}：クールタイム中 {n}秒｜ko：{v} 쿨타임 {n}초｜zh_Hans：{v}冷却中 {n} 秒"
+ },
+ {
+  "key": "ui.3d472ab83e",
+  "zh_hant": "屋內任務完成：{t}——怕意 +20、能量 +30、替身紙人 +1、冥幣 +15",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:595"
+  ],
+  "note": "參數：{t}＝任務／選項名（已翻譯）或者秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Unit task complete: {t}—Dread +20, energy +30, paper stand-in +1, Hell Money +15｜ja：部屋のミッション達成：{t}——怖気 +20、エネルギー +30、身代わりの紙人形 +1、冥銭 +15｜ko：집 안 임무 완료: {t} — 두려움 +20, 에너지 +30, 대타 종이 인형 +1, 저승돈 +15｜zh_Hans：屋内任务完成：{t}——恐惧值 +20、能量 +30、替身纸人 +1、冥币 +15"
+ },
+ {
+  "key": "ui.9a9d450ccd",
+  "zh_hant": "飄過去嚇{who}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:635"
+  ],
+  "note": "參數：{who}＝住戶／人物稱呼（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Float over to scare: {who}｜ja：ふわっと近づいておどかす：{who}｜ko：스르륵 다가가 겁주기: {who}｜zh_Hans：飘过去吓{who}"
+ },
+ {
+  "key": "ui.7ba6a23616",
+  "zh_hant": "{room}・燈著",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:852"
+  ],
+  "note": "參數：{room}＝房間名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{room} · Lit｜ja：{room}・点灯｜ko：{room}・불 켜짐｜zh_Hans：{room}·灯亮"
+ },
+ {
+  "key": "ui.627c9a4d39",
+  "zh_hant": "{room}・黑",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:852"
+  ],
+  "note": "參數：{room}＝房間名（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{room} · Dark｜ja：{room}・消灯｜ko：{room}・어둠｜zh_Hans：{room}·黑"
+ },
+ {
+  "key": "ui.a9e0a2b40c",
+  "zh_hant": "任務：{o}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:868"
+  ],
+  "note": "參數：{o}＝要偷嘅物件（已翻譯）。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Task: {o}｜ja：ミッション：{o}｜ko：임무: {o}｜zh_Hans：任务：{o}"
+ },
+ {
+  "key": "ui.e7c5f03917",
+  "zh_hant": "{floor}・{who}　{ph}　屋內剩 {n} 秒",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:892"
+  ],
+  "note": "參數：{floor}＝樓層名（程式按語言生成：英 Ground Floor／1st Floor／Basement／Rooftop；日 1階（＝地下）／2階（＝一樓）／地下／屋上；韓 1층／2층／지하／옥상；簡中 地下／一楼）；{who}＝住戶／人物稱呼（已翻譯）；{ph}＝時辰（子時／丑時／寅時，已翻譯）；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{floor}・{who}　{ph}  Left inside: {n}s｜ja：{floor}・{who}　{ph}　室内の残り {n}秒｜ko：{floor}・{who}　{ph}　집 안 남은 인원 {n}초｜zh_Hans：{floor}・{who}　{ph}　屋内剩 {n} 秒"
+ },
+ {
+  "key": "ui.8fa1ece547",
+  "zh_hant": "{room} {n}人",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:903"
+  ],
+  "note": "參數：{room}＝房間名（已翻譯）；{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：{room} {n} ppl｜ja：{room} {n}人｜ko：{room} {n}명｜zh_Hans：{room} {n}人"
+ },
+ {
+  "key": "ui.ff10b1113a",
+  "zh_hant": "✓ 任務完成：{t}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:904"
+  ],
+  "note": "參數：{t}＝任務／選項名（已翻譯）或者秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：✓ Task done: {t}｜ja：✓ ミッション達成：{t}｜ko：✓ 임무 완료: {t}｜zh_Hans：✓ 任务完成：{t}"
+ },
+ {
+  "key": "ui.7cc857b7c1",
+  "zh_hant": "任務：{t}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:904"
+  ],
+  "note": "參數：{t}＝任務／選項名（已翻譯）或者秒數。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Task: {t}｜ja：ミッション：{t}｜ko：임무: {t}｜zh_Hans：任务：{t}"
+ },
+ {
+  "key": "ui.89d006dd7c",
+  "zh_hant": "嚇！{n}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:906"
+  ],
+  "note": "參數：{n}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：BOO!{n}｜ja：おどかす！{n}｜ko：겁주기!{n}｜zh_Hans：吓！{n}"
+ },
+ {
+  "key": "ui.4b9ded7e3d",
+  "zh_hant": "怕意 {fear}　收穫 {bag}/{max}　紙人 {dolls}/6　匙 紅{red} 黃{yellow}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:913"
+  ],
+  "note": "參數：{fear}＝?；{bag}＝數字；{max}＝數字；{dolls}＝數字；{red}＝數字；{yellow}＝數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Dread {fear}  Loot {bag}/{max}  Paper dolls {dolls}/6  Keys: Red {red} Yellow {yellow}｜ja：怖気 {fear}　収穫 {bag}/{max}　紙人形 {dolls}/6　鍵 赤{red} 黄{yellow}｜ko：두려움 {fear}　수확물 {bag}/{max}　종이 인형 {dolls}/6　열쇠 빨강{red} 노랑{yellow}｜zh_Hans：恐惧值 {fear}　收获 {bag}/{max}　纸人 {dolls}/6　匙 红{red} 黄{yellow}"
+ },
+ {
+  "key": "ui.f787b2598a",
+  "zh_hant": "作怪：{v}",
+  "yue": "",
+  "refs": [
+   "native/tower_unit.gd:926"
+  ],
+  "note": "參數：{v}＝作怪動作名（已翻譯）或者數字。改前拼法（舊碎片譯文拼出嚟，只供參考、未審）：en：Haunt: {v}｜ja：怪異：{v}｜ko：장난: {v}｜zh_Hans：作怪：{v}"
+ }
+]

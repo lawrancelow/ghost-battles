@@ -5,6 +5,7 @@
 # 陣列迭代跟轉譯版：forEach 迭代副本、filter/some/find 迭代原陣列
 extends RefCounted
 
+const I18 = preload("res://native/tower_i18n.gd")   # [i18n] 整句模板（繁中／粵語拼出嚟同改前一樣）
 const CAP := 4
 const VMAX := 0.75
 const ACC := 1.4
@@ -185,7 +186,7 @@ func arrive() -> void:
 	if g == null and not hasPeople:
 		var nz = _a("noise")
 		if nz != null: J.cl(nz, null, ["f" + J.str(f) + "_l", 2.0])
-		fl(c.cx, y - 90, "叮——（" + lab(f) + " 樓𨋢門自己開咗）", "#ffd54a")
+		fl(c.cx, y - 90, I18.F("叮——（{f} 樓𨋢門自己開咗）", {"f": lab(f)}), "#ffd54a")
 
 func boardAndExit(dt: float) -> void:
 	var f = cabF(); var c = col()
@@ -203,7 +204,7 @@ func boardAndExit(dt: float) -> void:
 			if not J.t(w.get("fullSaid")): w["fullSaid"] = 1.0; sayR(w, line("full"))
 			return
 		w["ph"] = "ride"; dingFx(f, true); w["x"] = c.cx + (inCab().size() - 1.5) * 10
-		sayR(w, line("board") if rnd() < 0.5 else lab(w.dest) + "樓，唔該"); S["hold"] = maxf(J.num(S.hold), 1.2)
+		sayR(w, line("board") if rnd() < 0.5 else I18.F("{f}樓，唔該", {"f": lab(w.dest)})); S["hold"] = maxf(J.num(S.hold), 1.2)
 
 func exitRider(o, f: float) -> void:
 	var c = col(); var y = fy(f); var g0 = G(); _rm(S.riders, o)
@@ -335,7 +336,7 @@ func canTrick(k: String):
 func trick(k: String) -> bool:
 	var ok = canTrick(k)
 	if not (ok is bool and ok):
-		if J.str(ok) == "cd": flash(TR[k].n + "冷卻中")
+		if J.str(ok) == "cd": flash(I18.F("{n}冷卻中", {"n": TR[k].n}))
 		elif J.str(ok) == "empty": flash("𨋢入面冇人")
 		elif J.str(ok) == "nolanding": flash("門口冇人等𨋢")
 		return false
@@ -420,6 +421,7 @@ func scareWaiting(g) -> float:
 	return float(got)
 
 func flash(m: String) -> void:
+	if I18.xl() and DB.key_of(m) != null: m = str(DB.N(m))   # [i18n] u.msg 由 tw_run 直接畫（唔經查表），喺度先翻譯；I18.F 出嚟嘅已譯句冇 key，照用
 	S["msg"] = m; S["msgT"] = 1.6
 	var g = ghost()
 	if g != null: fl(J.gp(g, "x"), J.num(J.gp(g, "y")) - 120, m, "#ffd54a")
