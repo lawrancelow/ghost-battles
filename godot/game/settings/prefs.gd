@@ -9,6 +9,8 @@ extends RefCounted
 const FILE := "user://settings.cfg"
 const SEC := "prefs"
 const BUS := {"music": "Music", "sfx": "SFX", "voice": "Voice"}
+# [p89] 老闆 12-02：所有背景音樂細聲啲，唔好壓過音效 → Music 音軌固定再減（滑桿 100% ＝ 0.45 ≈ −7 dB）
+const MUSIC_TRIM := 0.45
 const SPEED_SEC := [0.05, 0.028, 0.014, 0.0]   # 每個字幾秒；0 ＝ 即時
 const SPEED_NAME := ["慢", "中", "快", "即時"]
 const FPS_OPTS := [30, 60]
@@ -76,7 +78,8 @@ static func apply_audio(on := true) -> void:
 	AudioServer.set_bus_volume_db(0, linear_to_db(maxf(m, 0.0001)) if on and m > 0.001 else -80.0)
 	for k in BUS:
 		var i = AudioServer.get_bus_index(BUS[k]); var v = float(vol[k])
-		AudioServer.set_bus_volume_db(i, linear_to_db(maxf(v, 0.0001)) if v > 0.001 else -80.0)
+		var g = v * (MUSIC_TRIM if k == "music" else 1.0)
+		AudioServer.set_bus_volume_db(i, linear_to_db(maxf(g, 0.0001)) if v > 0.001 else -80.0)
 		AudioServer.set_bus_mute(i, v <= 0.001)
 
 static func set_vol(k: String, v: float) -> void:

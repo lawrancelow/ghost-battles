@@ -34,7 +34,7 @@ func logic(t) -> void:
 	var snd = t.get_tree().root.get_node("Snd")
 	_ck(str(snd._sfx[0].bus) == "SFX" and str(snd._bed.bus) == "Music" and str(snd._mus[0].bus) == "Music", "Snd 播放器冇入對音軌")
 	PF.set_vol("music", 0.25)
-	_ck(absf(db_to_linear(AudioServer.get_bus_volume_db(AudioServer.get_bus_index("Music"))) - 0.25) < 0.01, "音樂音量冇生效")
+	_ck(absf(db_to_linear(AudioServer.get_bus_volume_db(AudioServer.get_bus_index("Music"))) - 0.25 * PF.MUSIC_TRIM) < 0.01, "音樂音量冇生效")
 	PF.set_vol("sfx", 0.0)
 	_ck(AudioServer.is_bus_mute(AudioServer.get_bus_index("SFX")), "音效 0 冇靜音")
 	PF.set_vol("master", 0.5)
