@@ -355,3 +355,8 @@
 - 第一期完成（wt/i18n 分支 i18n：cba7dff、0104eec）：語言表 brotli、DB.loc 六語、N/L/Lf 查表、TranslationServer／Ctx／DOM 顯示層、Noto SC/JP/KR 子集、設置「語言」六掣、i18n_test；繁中粵語 243,660 行逐字節不變；回歸全過。報告 i18n/PROG1_REPORT.md。
 - 補丁大小：全部入補丁會 115MB 超限 → 統籌定「語言包按需下載」，唔出新底包（唔使老闆重裝 APK）。
 - 第二期四組並行：A 基建收尾（語言包、共用 key、launch、圖上字）wt/i18n；B native 大檔 wt/i18n_b；C native 其餘＋亂葬崗公平 wt/i18n_c；D game/ui wt/i18n_d。brief：i18n/BRIEF_PROG2.md。新模板句由翻譯組另譯審。
+
+## 補丁 90（2026-12-02 14:3x 上架）
+- 源 eeafbb4（＝hotfix60＝p78）：頭七大遊行美術組 GhostBattles_NoFeet.zip — 12 隻死因鬼無腳版（腰上逐像素同原圖、尺寸不變）；data/n30_rigs_def.json 12 隻 legs→tail（冇 loco 嘅車禍／榴槤／夜死改 float，蛇毒 snake 掛 body）。測試 tools/tests/p90nf_test.gd（3 組 30/0，截圖 docs/shots/p90/nf/）。
+- 驗收：男女一條龍 8/0、自檢 34、full SE 0、回歸 bgm 13、market 144、bq 32、joss 76、settings 16 全過（nf90 重跑因排隊被跳過，同碼已喺開發版跑過 30/0）。
+- md5 1193856f4c0ffc7cc8184b4cb4e201e9；101,872,000 bytes。

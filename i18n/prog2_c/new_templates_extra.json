@@ -1,0 +1,3 @@
+[
+ {"zh_hant": "發現：{name}怕{word}！", "yue": "", "note": "樓裡有鬼（scare.gd）浮字：發現某人怕某種嚇法。原本係「發現：」＋人名＋「怕」＋嚇法詞＋「！」四段拼接（「怕」係 internal_cmp 共用 key，英文冇譯、韓文照留中文）。{name}＝人名（已譯），{word}＝嚇法詞（FEAR_WORD，已譯）。舊碎片譯法：英「Found: 」、日「発見：」、韓「발견: 」。日文組建議模板：発見：{name}は{word}が苦手！", "proposed": {"en": "Found: {name} is scared of {word}!", "ja": "発見：{name}は{word}が苦手！", "ko": "발견: {name}, {word}에 약함!", "zh_Hans": "发现：{name}怕{word}！"}}
+]

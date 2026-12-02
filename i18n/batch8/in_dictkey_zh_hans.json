@@ -1,0 +1,3985 @@
+[
+ {
+  "key": "story.e439bbc9ac",
+  "cat": "story",
+  "zh_hant": "屍",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 127,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.laojiang.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_dongsi.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_gashadokuro.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_hanba.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_jenglot.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_jerangkung.sys",
+    "ctx": "key=sys"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "尸",
+  "chars": 1,
+  "cur": "屍"
+ },
+ {
+  "key": "story.e3d18f8ad9",
+  "cat": "story",
+  "zh_hant": "定驚",
+  "yue": "定",
+  "speaker": "",
+  "n_refs": 108,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.laojiang.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_baimao.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_buhuagu.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_mummy.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.pg_tuimo.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_zzhouse.tags[0]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "定惊",
+  "chars": 2,
+  "cur": "定驚"
+ },
+ {
+  "key": "story.5620a990d2",
+  "cat": "story",
+  "zh_hant": "拉落地",
+  "yue": "拉",
+  "speaker": "",
+  "n_refs": 119,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_dongsi.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_vetala.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_hantugalah.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_maoshi.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_phiam.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.pg_songding.tags[0]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "拉落地",
+  "chars": 3,
+  "cur": "拉落地"
+ },
+ {
+  "key": "story.cc8c565e58",
+  "cat": "story",
+  "zh_hant": "破殼",
+  "yue": "破",
+  "speaker": "",
+  "n_refs": 93,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_dongsi.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_jerangkung.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_baimao.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.eguiking.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_danxiao.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_dugui.tags[0]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "破壳",
+  "chars": 2,
+  "cur": "破殼"
+ },
+ {
+  "key": "story.6f4de42266",
+  "cat": "story",
+  "zh_hant": "斬召喚",
+  "yue": "刺",
+  "speaker": "",
+  "n_refs": 125,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_dongsi.tags[2]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_vetala.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.afu.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.eguiking.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.pg_songding.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.tianhua.tags[2]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "斩召唤",
+  "chars": 3,
+  "cur": "斬召喚"
+ },
+ {
+  "key": "story.9c84223500",
+  "cat": "story",
+  "zh_hant": "範圍",
+  "yue": "掃",
+  "speaker": "",
+  "n_refs": 144,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_gashadokuro.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_hanba.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_jenglot.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.pocong.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_qionggui.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_xiasi.tags[0]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "范围",
+  "chars": 2,
+  "cur": "範圍"
+ },
+ {
+  "key": "story.1ddd0db289",
+  "cat": "story",
+  "zh_hant": "停回血",
+  "yue": "削",
+  "speaker": "",
+  "n_refs": 121,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_hanba.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_vetala.tags[2]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_phiam.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_qionggui.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_xiasi.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_yangui.tags[0]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "停回血",
+  "chars": 3,
+  "cur": "停回血"
+ },
+ {
+  "key": "story.4dfbe628e4",
+  "cat": "story",
+  "zh_hant": "現形",
+  "yue": "照",
+  "speaker": "",
+  "n_refs": 88,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_hanba.tags[2]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_honeonna.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_guihuo.tags[2]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_chochin.tags[2]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_zzcar.tags[2]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_bunian.tags[2]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "现形",
+  "chars": 2,
+  "cur": "現形"
+ },
+ {
+  "key": "story.7bff284d3a",
+  "cat": "story",
+  "zh_hant": "遠程",
+  "yue": "遠",
+  "speaker": "",
+  "n_refs": 120,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_jerangkung.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_honeonna.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_ganshi.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_guihuo.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.tianhua.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_chochin.tags[0]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "远程",
+  "chars": 2,
+  "cur": "遠程"
+ },
+ {
+  "key": "story.b390efd219",
+  "cat": "story",
+  "zh_hant": "收屍變",
+  "yue": "收",
+  "speaker": "",
+  "n_refs": 65,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.nw_mummy.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.pocong.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_ganshi.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_diaosi.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.baiwu.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.heiwu.tags[2]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "收尸变",
+  "chars": 3,
+  "cur": "收屍變"
+ },
+ {
+  "key": "story.65867f280c",
+  "cat": "story",
+  "zh_hant": "魂",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 167,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.afu.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.eguiking.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_danxiao.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_dugui.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_guhangui.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_hantugalah.sys",
+    "ctx": "key=sys"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "魂",
+  "chars": 1,
+  "cur": "魂"
+ },
+ {
+  "key": "story.eba13a0626",
+  "cat": "story",
+  "zh_hant": "吸血治療",
+  "yue": "回",
+  "speaker": "",
+  "n_refs": 89,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.eguiking.tags[2]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_aswang.tags[2]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_baigujing.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_shejing.tags[1]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_maenak.tags[0]",
+    "ctx": "key=tags"
+   },
+   {
+    "at": "data/abil.json:.SCARE.penanggal.tags[1]",
+    "ctx": "key=tags"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "吸血治疗",
+  "chars": 4,
+  "cur": "吸血治療"
+ },
+ {
+  "key": "story.aba49bc32b",
+  "cat": "story",
+  "zh_hant": "紙紮",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 87,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_chochin.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_kasaobake.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_xiangcai.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_zzcar.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_zzhouse.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_zzphone.sys",
+    "ctx": "key=sys"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "纸扎",
+  "chars": 2,
+  "cur": "紙紮"
+ },
+ {
+  "key": "story.f5eabe7d0e",
+  "cat": "story",
+  "zh_hant": "妖",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 274,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_aswang.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_baigujing.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_bunian.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_genderuwo.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_kappa.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_nopperabo.sys",
+    "ctx": "key=sys"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "妖",
+  "chars": 1,
+  "cur": "妖"
+ },
+ {
+  "key": "story.e53fddc961",
+  "cat": "story",
+  "zh_hant": "厲",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 131,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_banshee.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_churel.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_diaosi.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_guixinniang.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_hannya.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_kuchisake.sys",
+    "ctx": "key=sys"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "厉",
+  "chars": 1,
+  "cur": "厲"
+ },
+ {
+  "key": "story.f6901ca318",
+  "cat": "story",
+  "zh_hant": "使",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 100,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_changgui.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_hanturaya.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_pelesit.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_polong.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_taozhai.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.nw_bajang.sys",
+    "ctx": "key=sys"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "使",
+  "chars": 1,
+  "cur": "使"
+ },
+ {
+  "key": "story.966c12621f",
+  "cat": "story",
+  "zh_hant": "官",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 70,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.baiwu.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.heiwu.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.mamian.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.mengpo.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_yecha.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.niutou.sys",
+    "ctx": "key=sys"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "官",
+  "chars": 1,
+  "cur": "官"
+ },
+ {
+  "key": "story.e5d7aafe46",
+  "cat": "story",
+  "zh_hant": "橫",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 125,
+  "refs": [
+   {
+    "at": "data/abil.json:.SCARE.n30_chehuo.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_chengsi.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_daji.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_diansi.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_leipi.sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/abil.json:.SCARE.n30_liulian.sys",
+    "ctx": "key=sys"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "横",
+  "chars": 1,
+  "cur": "橫"
+ },
+ {
+  "key": "story.9cedb8bebc",
+  "cat": "story",
+  "zh_hant": "飛",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 75,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.飛.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.pontianak.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.penanggal.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_pelesit.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.nw_guihuo.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.nw_tiangou.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "飞",
+  "chars": 1,
+  "cur": "飛"
+ },
+ {
+  "key": "story.097a13811e",
+  "cat": "story",
+  "zh_hant": "隱",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 219,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.隱.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.xiaogui.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.toyol.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_yangui.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_bunian.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_nopperabo.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "隐",
+  "chars": 1,
+  "cur": "隱"
+ },
+ {
+  "key": "story.558d0513ec",
+  "cat": "story",
+  "zh_hant": "殼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 188,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.殼.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.niutou.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.pocong.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.heiwu.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.huang.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_guhangui.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "壳",
+  "chars": 1,
+  "cur": "殼"
+ },
+ {
+  "key": "story.66a340bcb2",
+  "cat": "story",
+  "zh_hant": "再生",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 183,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.再生.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.egui.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.eguiking.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_baigujing.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_hanba.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_polong.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "再生",
+  "chars": 2,
+  "cur": "再生"
+ },
+ {
+  "key": "story.a4e98ecbaf",
+  "cat": "story",
+  "zh_hant": "散骨",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 98,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.散骨.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_wutou.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_jerangkung.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_gashadokuro.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.nw_guihuo.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.bm_krasue.mech[2]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "散骨",
+  "chars": 2,
+  "cur": "散骨"
+ },
+ {
+  "key": "story.af56d186b0",
+  "cat": "story",
+  "zh_hant": "召喚",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 124,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.召喚.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.toyol.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.huang.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_changgui.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_guixinniang.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_hanturaya.mech[1]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "召唤",
+  "chars": 2,
+  "cur": "召喚"
+ },
+ {
+  "key": "story.a92a75f7a7",
+  "cat": "story",
+  "zh_hant": "反傷",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 73,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.反傷.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_chochin.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_hannya.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_shidu.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_liulian.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_shedu.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "反伤",
+  "chars": 2,
+  "cur": "反傷"
+ },
+ {
+  "key": "story.c59ed9e362",
+  "cat": "story",
+  "zh_hant": "嚇氣光環",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 198,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.嚇氣光環.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.pontianak.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.baiwu.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.huang.mech[2]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_hanba.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_hantugalah.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "吓气光环",
+  "chars": 4,
+  "cur": "嚇氣光環"
+ },
+ {
+  "key": "story.9814810cd3",
+  "cat": "story",
+  "zh_hant": "霸體",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 149,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.霸體.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.eguiking.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.laojiang.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.heiwu.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_jiugui.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_genderuwo.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "霸体",
+  "chars": 2,
+  "cur": "霸體"
+ },
+ {
+  "key": "story.08e99a2255",
+  "cat": "story",
+  "zh_hant": "屍變",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 91,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.屍變.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ABIL.pg_ji.act.ai.tg_mech",
+    "ctx": "key=tg_mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.zombie.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.laojiang.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.pocong.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_taozhai.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "尸变",
+  "chars": 2,
+  "cur": "屍變"
+ },
+ {
+  "key": "story.eddc5c69dd",
+  "cat": "story",
+  "zh_hant": "突襲",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 257,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.突襲.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.shuigui.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.mamian.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.penanggal.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_diaosi.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_shanxiao.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "突袭",
+  "chars": 2,
+  "cur": "突襲"
+ },
+ {
+  "key": "story.41e73163c1",
+  "cat": "story",
+  "zh_hant": "迷魂",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 70,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.迷魂.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_churel.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_tikbalang.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_vetala.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.nw_daqiang.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.nw_mosinna.mech[0]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "迷魂",
+  "chars": 2,
+  "cur": "迷魂"
+ },
+ {
+  "key": "story.325fbb847f",
+  "cat": "story",
+  "zh_hant": "分身",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 74,
+  "refs": [
+   {
+    "at": "data/abil.json:.MECH.分身.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.baiwu.mech[1]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_dugui.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_baigujing.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_hanturaya.mech[0]",
+    "ctx": "key=mech"
+   },
+   {
+    "at": "data/abil.json:.ENEMY.n30_aswang.mech[1]",
+    "ctx": "key=mech"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "分身",
+  "chars": 2,
+  "cur": "分身"
+ },
+ {
+  "key": "story.d1c2e66ede",
+  "cat": "story",
+  "zh_hant": "黃總",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 26,
+  "refs": [
+   {
+    "at": "data/core.json:.SCENES.prologue_chat.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.huang[2]",
+    "ctx": "key=huang"
+   },
+   {
+    "at": "data/story_v2.json:.scenes.prologue_chat.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/nat/data.json:.ENEMY_T.huang[2]",
+    "ctx": "key=huang"
+   },
+   {
+    "at": "data/nat/phone.json:.CHATS_PRE[0].name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/taunts.json:.bosses.zb_huang.name[0]",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "黄总",
+  "chars": 2,
+  "cur": "黃總"
+ },
+ {
+  "key": "story.2a867dcff6",
+  "cat": "story",
+  "zh_hant": "群",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 7,
+  "refs": [
+   {
+    "at": "data/core.json:.SCENES.ch2_intro.av[0]",
+    "ctx": "key=av"
+   },
+   {
+    "at": "data/story_v2.json:.scenes.ch2_intro.av[0]",
+    "ctx": "key=av"
+   },
+   {
+    "at": "data/nat/mv_story.json:.MAPS[1].beats[0].scene.av[0]",
+    "ctx": "key=av"
+   },
+   {
+    "at": "data/nat/mv_story.json:.MAPS[1].beats[25].scene.av[0]",
+    "ctx": "key=av"
+   },
+   {
+    "at": "data/nat/phone.json:.CHATS_PRE[1].av[0]",
+    "ctx": "key=av"
+   },
+   {
+    "at": "ui/whatsapp.gd:384",
+    "ctx": "if chip_on == 2 and not (str(c.get(\"sub\", \"\")) != \"\" or str(_av_letter(c)) == \"群\"): continue"
+   }
+  ],
+  "flags": [
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "群",
+  "chars": 1,
+  "cur": "群"
+ },
+ {
+  "key": "story.378b3f3d82",
+  "cat": "story",
+  "zh_hant": "媽",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 32,
+  "refs": [
+   {
+    "at": "data/core.json:.SCENES.xo_ch2.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/core.json:.SCENES.xo_ch3b.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/tavern.json:.JOSS_EARLY.senders[0].s[0]",
+    "ctx": "key=s"
+   },
+   {
+    "at": "data/tavern.json:.JOSS_EARLY.senders[0].s[1]",
+    "ctx": "key=s"
+   },
+   {
+    "at": "data/nat/joss.json:.SENDERS.ma.n[0]",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/nat/joss.json:.SENDERS.ma.n[1]",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "妈",
+  "chars": 1,
+  "cur": "媽"
+ },
+ {
+  "key": "story.ab644415ce",
+  "cat": "story",
+  "zh_hant": "阿福",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 311,
+  "refs": [
+   {
+    "at": "data/core.json:.STANDUP[0].who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/core.json:.STANDUP[1].who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/core.json:.STANDUP[3].who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/core.json:.STANDUP[5].who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/core.json:.STANDUP[6].who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/core.json:.STANDUP[9].who",
+    "ctx": "key=who"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "阿福",
+  "chars": 2,
+  "cur": "阿福"
+ },
+ {
+  "key": "story.a4095332c9",
+  "cat": "story",
+  "zh_hant": "餓鬼王",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 19,
+  "refs": [
+   {
+    "at": "data/core.json:.STANDUP[2].who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/core.json:.GHOSTS.eguiking.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.eguiking[2]",
+    "ctx": "key=eguiking"
+   },
+   {
+    "at": "data/core.json:.CHAPTERS[0].stages[2].name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/story_v2.json:.scenes.gi_eguiking_f.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/story_v2.json:.scenes.gi_eguiking.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "饿鬼王",
+  "chars": 3,
+  "cur": "餓鬼王"
+ },
+ {
+  "key": "story.73cc0d6cb0",
+  "cat": "story",
+  "zh_hant": "天花姐",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 11,
+  "refs": [
+   {
+    "at": "data/core.json:.STANDUP[4].who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/core.json:.GHOSTS.tianhua.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/quests.json:.beats[24].story.lines_f[9][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[10].name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/data.json:.GHOSTS.tianhua.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/station.json:.SKIT.tianhua[1][0]",
+    "ctx": "key=tianhua"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "天花姐",
+  "chars": 3,
+  "cur": "天花姐"
+ },
+ {
+  "key": "story.81d4aecdad",
+  "cat": "story",
+  "zh_hant": "名",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 292,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.xiaozhi.q",
+    "ctx": "key=q"
+   },
+   {
+    "at": "data/core.json:.GHOSTS.eguiking.q",
+    "ctx": "key=q"
+   },
+   {
+    "at": "data/core.json:.GHOSTS.toyol.q",
+    "ctx": "key=q"
+   },
+   {
+    "at": "data/core.json:.GHOSTS.laojiang.q",
+    "ctx": "key=q"
+   },
+   {
+    "at": "data/core.json:.GHOSTS.pontianak.q",
+    "ctx": "key=q"
+   },
+   {
+    "at": "data/core.json:.GHOSTS.pocong.q",
+    "ctx": "key=q"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "名",
+  "chars": 1,
+  "cur": "名"
+ },
+ {
+  "key": "story.0036b6ddd1",
+  "cat": "story",
+  "zh_hant": "老殭",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 20,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.laojiang.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.laojiang[2]",
+    "ctx": "key=laojiang"
+   },
+   {
+    "at": "data/core.json:.CHAPTERS[2].stages[2].name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/story_v2.json:.scenes.gi_laojiang_f.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/story_v2.json:.scenes.gi_laojiang.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[4].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "老僵",
+  "chars": 2,
+  "cur": "老殭"
+ },
+ {
+  "key": "story.bc0307f9e2",
+  "cat": "story",
+  "zh_hant": "窮鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 15,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_qionggui.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_qionggui[2]",
+    "ctx": "key=n30_qionggui"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_qionggui.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_qionggui[2]",
+    "ctx": "key=n30_qionggui"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_qionggui[0][0]",
+    "ctx": "key=n30_qionggui"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_qionggui[2][0]",
+    "ctx": "key=n30_qionggui"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "穷鬼",
+  "chars": 2,
+  "cur": "窮鬼"
+ },
+ {
+  "key": "story.6c07b5b95a",
+  "cat": "story",
+  "zh_hant": "賭鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 12,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_dugui.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_dugui[2]",
+    "ctx": "key=n30_dugui"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_dugui.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_dugui[2]",
+    "ctx": "key=n30_dugui"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_dugui[0][0]",
+    "ctx": "key=n30_dugui"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_dugui[2][0]",
+    "ctx": "key=n30_dugui"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "赌鬼",
+  "chars": 2,
+  "cur": "賭鬼"
+ },
+ {
+  "key": "story.90d64c6ca7",
+  "cat": "story",
+  "zh_hant": "孤寒鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 14,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_guhangui.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_guhangui[2]",
+    "ctx": "key=n30_guhangui"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_guhangui.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_guhangui[2]",
+    "ctx": "key=n30_guhangui"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_guhangui[0][0]",
+    "ctx": "key=n30_guhangui"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_guhangui[2][0]",
+    "ctx": "key=n30_guhangui"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "孤寒鬼",
+  "chars": 3,
+  "cur": "孤寒鬼"
+ },
+ {
+  "key": "story.3833a7e51d",
+  "cat": "story",
+  "zh_hant": "討債鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 12,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_taozhai.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_taozhai[2]",
+    "ctx": "key=n30_taozhai"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_taozhai.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_taozhai[2]",
+    "ctx": "key=n30_taozhai"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_taozhai[0][0]",
+    "ctx": "key=n30_taozhai"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_taozhai[2][0]",
+    "ctx": "key=n30_taozhai"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "讨债鬼",
+  "chars": 3,
+  "cur": "討債鬼"
+ },
+ {
+  "key": "story.89977234be",
+  "cat": "story",
+  "zh_hant": "無頭鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 12,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_wutou.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_wutou[2]",
+    "ctx": "key=n30_wutou"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_wutou.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_wutou[2]",
+    "ctx": "key=n30_wutou"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_wutou[0][0]",
+    "ctx": "key=n30_wutou"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_wutou[2][0]",
+    "ctx": "key=n30_wutou"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "无头鬼",
+  "chars": 3,
+  "cur": "無頭鬼"
+ },
+ {
+  "key": "story.f160d5667e",
+  "cat": "story",
+  "zh_hant": "白骨精",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 12,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_baigujing.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_baigujing[2]",
+    "ctx": "key=n30_baigujing"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_baigujing.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_baigujing[2]",
+    "ctx": "key=n30_baigujing"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_baigujing[0][0]",
+    "ctx": "key=n30_baigujing"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_baigujing[2][0]",
+    "ctx": "key=n30_baigujing"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "白骨精",
+  "chars": 3,
+  "cur": "白骨精"
+ },
+ {
+  "key": "story.4d79abe875",
+  "cat": "story",
+  "zh_hant": "山魈",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 16,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_shanxiao.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_shanxiao[2]",
+    "ctx": "key=n30_shanxiao"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_shanxiao.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_shanxiao[2]",
+    "ctx": "key=n30_shanxiao"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_shanxiao[0][0]",
+    "ctx": "key=n30_shanxiao"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_shanxiao[2][0]",
+    "ctx": "key=n30_shanxiao"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "山魈",
+  "chars": 2,
+  "cur": "山魈"
+ },
+ {
+  "key": "story.ec516b87c0",
+  "cat": "story",
+  "zh_hant": "笑死鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 15,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_xiaosi.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_xiaosi[2]",
+    "ctx": "key=n30_xiaosi"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_xiaosi.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_xiaosi[2]",
+    "ctx": "key=n30_xiaosi"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_xiaosi[0][0]",
+    "ctx": "key=n30_xiaosi"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_xiaosi[2][0]",
+    "ctx": "key=n30_xiaosi"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "笑死鬼",
+  "chars": 3,
+  "cur": "笑死鬼"
+ },
+ {
+  "key": "story.23ab603962",
+  "cat": "story",
+  "zh_hant": "車禍鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 11,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_chehuo.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_chehuo[2]",
+    "ctx": "key=n30_chehuo"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_chehuo.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_chehuo[2]",
+    "ctx": "key=n30_chehuo"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_chehuo[0][0]",
+    "ctx": "key=n30_chehuo"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_chehuo[2][0]",
+    "ctx": "key=n30_chehuo"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "车祸鬼",
+  "chars": 3,
+  "cur": "車禍鬼"
+ },
+ {
+  "key": "story.edf7c7910b",
+  "cat": "story",
+  "zh_hant": "推磨鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 13,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.pg_tuimo.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.pg_tuimo[2]",
+    "ctx": "key=pg_tuimo"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_tuimo[0][0]",
+    "ctx": "key=pg_tuimo"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_tuimo[2][0]",
+    "ctx": "key=pg_tuimo"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_tuimo[4][0]",
+    "ctx": "key=pg_tuimo"
+   },
+   {
+    "at": "data/story_v2.json:.scenes.gi_tuimo_f.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "推磨鬼",
+  "chars": 3,
+  "cur": "推磨鬼"
+ },
+ {
+  "key": "story.21febf34c8",
+  "cat": "story",
+  "zh_hant": "牛頭",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 10,
+  "refs": [
+   {
+    "at": "data/core.json:.ENEMY_T.niutou[2]",
+    "ctx": "key=niutou"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[73].name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/counter.json:.names.niutou",
+    "ctx": "key=niutou"
+   },
+   {
+    "at": "data/nat/data.json:.ENEMY_T.niutou[2]",
+    "ctx": "key=niutou"
+   },
+   {
+    "at": "data/nat/newghost.json:.GHOSTS.niutou.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/standup.json:.SU_BITS[7].lines[5][1].h",
+    "ctx": "key=h"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "牛头",
+  "chars": 2,
+  "cur": "牛頭"
+ },
+ {
+  "key": "story.6b66b2327d",
+  "cat": "story",
+  "zh_hant": "龐總",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 121,
+  "refs": [
+   {
+    "at": "data/market_lines.json:.praise.5.who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/quests.json:.beats[18].story.lines_f[1][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/quests.json:.beats[18].story.lines_f[6][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/quests.json:.beats[18].story.lines_f[7][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/quests.json:.beats[18].story.lines_f[10][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/quests.json:.beats[18].story.lines_f[11][0]",
+    "ctx": "key=lines_f"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "庞总",
+  "chars": 2,
+  "cur": "龐總"
+ },
+ {
+  "key": "story.c5b36f6bc2",
+  "cat": "story",
+  "zh_hant": "靈",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 151,
+  "refs": [
+   {
+    "at": "data/nat/codex.json:.LIST[1].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[10].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[17].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[18].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[19].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[20].pin",
+    "ctx": "key=pin"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "灵",
+  "chars": 1,
+  "cur": "靈"
+ },
+ {
+  "key": "story.ddc717e77e",
+  "cat": "story",
+  "zh_hant": "煞",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 133,
+  "refs": [
+   {
+    "at": "data/nat/codex.json:.LIST[2].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[3].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[6].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[26].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[27].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[34].pin",
+    "ctx": "key=pin"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "煞",
+  "chars": 1,
+  "cur": "煞"
+ },
+ {
+  "key": "story.50c9bc342d",
+  "cat": "story",
+  "zh_hant": "凡",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 123,
+  "refs": [
+   {
+    "at": "data/nat/codex.json:.LIST[12].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[13].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[14].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[15].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[16].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[21].pin",
+    "ctx": "key=pin"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "凡",
+  "chars": 1,
+  "cur": "凡"
+ },
+ {
+  "key": "story.557ea7b532",
+  "cat": "story",
+  "zh_hant": "趕屍匠",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 6,
+  "refs": [
+   {
+    "at": "data/nat/codex.json:.LIST[82].name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/counter.json:.new.nw_ganshi.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/counter.json:.names.nw_ganshi",
+    "ctx": "key=nw_ganshi"
+   },
+   {
+    "at": "data/nat/newghost.json:.GHOSTS.nw_ganshi.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/newghost.json:.ENEMY_T.nw_ganshi[2]",
+    "ctx": "key=nw_ganshi"
+   },
+   {
+    "at": "game/quest/qx_impl.gd:26",
+    "ctx": "const SPK := {\"龐總\": \"npc_kpiboss\", \"冼小姐\": \"npc_hr\", \"Bryan\": \"npc_rival\", \"窮鬼\": \"n30_qionggui\", \"討債鬼\": \"n30_taozhai\", \"孤寒鬼\": \"n30_guhangui\", \"推磨鬼\": \"pg_tuimo\", "
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "赶尸匠",
+  "chars": 3,
+  "cur": "趕屍匠"
+ },
+ {
+  "key": "story.c1bfdda80a",
+  "cat": "story",
+  "zh_hant": "遊魂阿強",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 5,
+  "refs": [
+   {
+    "at": "data/nat/standup.json:.SU_BITS[1].lines[5][1].h",
+    "ctx": "key=h"
+   },
+   {
+    "at": "data/nat/standup.json:.SU_BITS[8].lines[4][1].h",
+    "ctx": "key=h"
+   },
+   {
+    "at": "native/game.gd:1663",
+    "ctx": "const SPEAKER_ART := {\"阿福\": \"afu\", \"小紙\": \"xiaozhi\", \"白無常\": \"baiwu\", \"黑無常\": \"heiwu\", \"黑白無常\": \"baiwu\", \"黃總\": \"huang\", \"餓鬼王\": \"eguiking\", \"餓鬼\": \"egui\", \"Toyol\": \"t"
+   },
+   {
+    "at": "native/standup.gd:7",
+    "ctx": "const NAMES := {\"egui\": \"餓鬼\", \"youhun\": \"遊魂阿強\", \"zombie\": \"殭屍兵\", \"shuigui\": \"水鬼\", \"zhiren\": \"紙人偶\", \"xiaozhi\": \"小紙\", \"n30_xiaosi\": \"笑死鬼\"}"
+   },
+   {
+    "at": "native/standup.gd:8",
+    "ctx": "const KEY := {\"笑死鬼\": \"n30_xiaosi\", \"遊魂阿強\": \"youhun\", \"孤寒鬼\": \"n30_guhangui\", \"天花姐\": \"tianhua\", \"窮鬼\": \"n30_qionggui\", \"牛頭\": \"niutou\"}"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "游魂阿强",
+  "chars": 4,
+  "cur": "遊魂阿強"
+ },
+ {
+  "key": "quest.7d5c5a5a9e",
+  "cat": "quest",
+  "zh_hant": "般若",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 10,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_hannya.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_hannya[2]",
+    "ctx": "key=n30_hannya"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_hannya.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_hannya[2]",
+    "ctx": "key=n30_hannya"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_hannya[0][0]",
+    "ctx": "key=n30_hannya"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_hannya[2][0]",
+    "ctx": "key=n30_hannya"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "般若",
+  "chars": 2,
+  "cur": "般若"
+ },
+ {
+  "key": "quest.6f88b3d4ac",
+  "cat": "quest",
+  "zh_hant": "自拍跌死鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 9,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_zipai.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_zipai[2]",
+    "ctx": "key=n30_zipai"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_zipai.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_zipai[2]",
+    "ctx": "key=n30_zipai"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_zipai[0][0]",
+    "ctx": "key=n30_zipai"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_zipai[2][0]",
+    "ctx": "key=n30_zipai"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "自拍跌死鬼",
+  "chars": 5,
+  "cur": "自拍跌死鬼"
+ },
+ {
+  "key": "quest.2bf22cf349",
+  "cat": "quest",
+  "zh_hant": "中暑鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 10,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.n30_zhongshu.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.n30_zhongshu[2]",
+    "ctx": "key=n30_zhongshu"
+   },
+   {
+    "at": "data/n30_data.json:.GHOSTS.n30_zhongshu.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/n30_data.json:.ENEMY_T.n30_zhongshu[2]",
+    "ctx": "key=n30_zhongshu"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_zhongshu[0][0]",
+    "ctx": "key=n30_zhongshu"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_zhongshu[2][0]",
+    "ctx": "key=n30_zhongshu"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "中暑鬼",
+  "chars": 3,
+  "cur": "中暑鬼"
+ },
+ {
+  "key": "quest.1c2a9ee49e",
+  "cat": "quest",
+  "zh_hant": "聻",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 10,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.pg_ji.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.pg_ji[2]",
+    "ctx": "key=pg_ji"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_ji[0][0]",
+    "ctx": "key=pg_ji"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_ji[2][0]",
+    "ctx": "key=pg_ji"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_ji[4][0]",
+    "ctx": "key=pg_ji"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[70].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "𫆏",
+  "chars": 1,
+  "cur": "聻"
+ },
+ {
+  "key": "quest.ce0ab19720",
+  "cat": "quest",
+  "zh_hant": "前女友鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 11,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.pg_ex.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/core.json:.ENEMY_T.pg_ex[2]",
+    "ctx": "key=pg_ex"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_ex[0][0]",
+    "ctx": "key=pg_ex"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_ex[2][0]",
+    "ctx": "key=pg_ex"
+   },
+   {
+    "at": "data/quests.json:.recruit.pg_ex[4][0]",
+    "ctx": "key=pg_ex"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[71].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "前女友鬼",
+  "chars": 4,
+  "cur": "前女友鬼"
+ },
+ {
+  "key": "names_item.7cda072d45",
+  "cat": "names_item",
+  "zh_hant": "普通",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 36,
+  "refs": [
+   {
+    "at": "data/tavern.json:.RAR.label[0]",
+    "ctx": "key=label"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.toyol",
+    "ctx": "key=toyol"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.n30_qionggui",
+    "ctx": "key=n30_qionggui"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.n30_danxiao",
+    "ctx": "key=n30_danxiao"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.n30_maoshi",
+    "ctx": "key=n30_maoshi"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.n30_yangui",
+    "ctx": "key=n30_yangui"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "普通",
+  "chars": 2,
+  "cur": "普通"
+ },
+ {
+  "key": "names_item.f267e95c76",
+  "cat": "names_item",
+  "zh_hant": "阿Ken",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 8,
+  "refs": [
+   {
+    "at": "data/nat/scare_ops.json:.OPS.ken.apps.msg[0].items[1][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.ken.apps.msg[0].items[3][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.ken.apps.msg[1].items[1][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.ken.apps.msg[2].items[1][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.it.apps.msg[1].items[0][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.mis.apps.msg[2].title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "阿Ken",
+  "chars": 1,
+  "cur": "阿Ken"
+ },
+ {
+  "key": "names_item.56d80a9318",
+  "cat": "names_item",
+  "zh_hant": "美美",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 8,
+  "refs": [
+   {
+    "at": "data/nat/scare_ops.json:.OPS.it.apps.msg[1].items[2][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.it.msgs[3].who",
+    "ctx": "key=who"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.mis.apps.msg[0].items[1][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.mis.apps.msg[1].items[1][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.mis.apps.msg[2].items[0][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.boss.apps.msg[1].title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "美美",
+  "chars": 2,
+  "cur": "美美"
+ },
+ {
+  "key": "names_item.55c4e3624c",
+  "cat": "names_item",
+  "zh_hant": "保安",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 10,
+  "refs": [
+   {
+    "at": "data/nat/street.json:.ELITE[2].n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/nat/street.json:.ELITE[2].zh",
+    "ctx": "key=zh"
+   },
+   {
+    "at": "data/nat/street.json:.CREW[1].n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/nat/street.json:.CREW[1].zh",
+    "ctx": "key=zh"
+   },
+   {
+    "at": "data/nat/tower_data.json:.HUM.guard.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "game/station/st_draw.gd:392",
+    "ctx": "var g2 = c.createLinearGradient(x, y - hh * 0.6, pp.x, pp.y); g2.addColorStop(0, \"rgba(255,250,200,0.7)\" if J.str(crew.n) == \"保安\" else \"rgba(255,255,255,0.85)\")"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "保安",
+  "chars": 2,
+  "cur": "保安"
+ },
+ {
+  "key": "chatter.1f32c4785c",
+  "cat": "chatter",
+  "zh_hant": "小紙",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 57,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.xiaozhi.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/quests.json:.beats[6].story.lines_f[2][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/quests.json:.beats[18].story.lines_f[8][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/quests.json:.beats[18].story.lines_f[13][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/quests.json:.beats[24].story.lines_f[5][0]",
+    "ctx": "key=lines_f"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_danxiao[3][0]",
+    "ctx": "key=n30_danxiao"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "小纸",
+  "chars": 2,
+  "cur": "小紙"
+ },
+ {
+  "key": "chatter.da124bb2ae",
+  "cat": "chatter",
+  "zh_hant": "孟婆",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 12,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.mengpo.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[8].name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/data.json:.GHOSTS.mengpo.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.crisis_chat[3][0]",
+    "ctx": "key=crisis_chat"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.crisis_chat[5][0]",
+    "ctx": "key=crisis_chat"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_AMNESIA[3][0][0]",
+    "ctx": "key=PRES_AMNESIA"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "孟婆",
+  "chars": 2,
+  "cur": "孟婆"
+ },
+ {
+  "key": "chatter.4a4dae52e9",
+  "cat": "chatter",
+  "zh_hant": "系統",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 36,
+  "refs": [
+   {
+    "at": "data/quests.json:.recruit.n30_qionggui[3][0]",
+    "ctx": "key=n30_qionggui"
+   },
+   {
+    "at": "data/quests.json:.recruit.n30_xiaosi[5][0]",
+    "ctx": "key=n30_xiaosi"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.issue[11][0]",
+    "ctx": "key=issue"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.crisis[8][0]",
+    "ctx": "key=crisis"
+   },
+   {
+    "at": "ui/story.gd:162",
+    "ctx": "var art = \"sys\" if who == \"系統\" else DB.D.SPEAKER_ART.get(who)"
+   },
+   {
+    "at": "ui/story.gd:188",
+    "ctx": "if sc.get(\"style\") == \"sys\": pre = \"[b][color=#6ff0d0]【系統】[/color][/b]\" if who == \"系統\" else (\"\" if who == \"旁白\" else \"[b]%s：[/b]\" % DB.N(who))"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "系统",
+  "chars": 2,
+  "cur": "系統"
+ },
+ {
+  "key": "chatter.ba96bf8c29",
+  "cat": "chatter",
+  "zh_hant": "藍",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 14,
+  "refs": [
+   {
+    "at": "data/tavern.json:.RAR.q[0]",
+    "ctx": "key=q"
+   },
+   {
+    "at": "ui/menus/menus.gd:128",
+    "ctx": "var c = {\"藍\": \"#2f6fb0\", \"紫\": \"#7a3fb0\", \"名\": \"#b07a1f\", \"主\": \"#c2362b\"}.get(q, \"#6e5838\")"
+   },
+   {
+    "at": "ui/patrol_menu/patrol_menu.gd:142",
+    "ctx": "var all = (J.gp(S, \"ghosts\") as Array).filter(func(x): var q = J.str(J.gp(x, \"q\")); return q == \"藍\" or q == \"紫\")"
+   },
+   {
+    "at": "game/game_impl.gd:185",
+    "ctx": "if g.q == \"藍\" or g.q == \"紫\": n += 1"
+   },
+   {
+    "at": "game/game_impl.gd:317",
+    "ctx": "var g = {\"id\": \"g%d\" % int(S.uid), \"k\": k, \"name\": nm, \"q\": \"紫\" if purple else \"藍\", \"lv\": 1, \"st\": st, \"post\": null, \"spent\": 0}"
+   },
+   {
+    "at": "game/garrison/garrison.gd:162",
+    "ctx": "func is_fodder(gh) -> bool: return J.seq(J.gp(gh, \"q\"), \"藍\") or J.seq(J.gp(gh, \"q\"), \"紫\")"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "蓝",
+  "chars": 1,
+  "cur": "藍"
+ },
+ {
+  "key": "chatter.01caea5810",
+  "cat": "chatter",
+  "zh_hant": "紫",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 16,
+  "refs": [
+   {
+    "at": "data/tavern.json:.RAR.q[1]",
+    "ctx": "key=q"
+   },
+   {
+    "at": "data/tavern.json:.RAR.q[2]",
+    "ctx": "key=q"
+   },
+   {
+    "at": "ui/menus/menus.gd:128",
+    "ctx": "var c = {\"藍\": \"#2f6fb0\", \"紫\": \"#7a3fb0\", \"名\": \"#b07a1f\", \"主\": \"#c2362b\"}.get(q, \"#6e5838\")"
+   },
+   {
+    "at": "ui/patrol_menu/patrol_menu.gd:142",
+    "ctx": "var all = (J.gp(S, \"ghosts\") as Array).filter(func(x): var q = J.str(J.gp(x, \"q\")); return q == \"藍\" or q == \"紫\")"
+   },
+   {
+    "at": "game/game_impl.gd:185",
+    "ctx": "if g.q == \"藍\" or g.q == \"紫\": n += 1"
+   },
+   {
+    "at": "game/game_impl.gd:317",
+    "ctx": "var g = {\"id\": \"g%d\" % int(S.uid), \"k\": k, \"name\": nm, \"q\": \"紫\" if purple else \"藍\", \"lv\": 1, \"st\": st, \"post\": null, \"spent\": 0}"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "紫",
+  "chars": 1,
+  "cur": "紫"
+ },
+ {
+  "key": "chatter.c7b16c7c46",
+  "cat": "chatter",
+  "zh_hant": "王",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 55,
+  "refs": [
+   {
+    "at": "data/tavern.json:.NAME.sur[11]",
+    "ctx": "key=sur"
+   },
+   {
+    "at": "data/nat/bm_recruit.json:.PIN.bm_taotie",
+    "ctx": "key=bm_taotie"
+   },
+   {
+    "at": "data/nat/bm_recruit.json:.PIN.bm_jembalang",
+    "ctx": "key=bm_jembalang"
+   },
+   {
+    "at": "data/nat/bm_recruit.json:.PIN.bm_hou",
+    "ctx": "key=bm_hou"
+   },
+   {
+    "at": "data/nat/bm_recruit.json:.PIN.bm_langsuir",
+    "ctx": "key=bm_langsuir"
+   },
+   {
+    "at": "data/nat/bm_recruit.json:.PIN.bm_krasue",
+    "ctx": "key=bm_krasue"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "王",
+  "chars": 1,
+  "cur": "王"
+ },
+ {
+  "key": "chatter.ed1d855fc5",
+  "cat": "chatter",
+  "zh_hant": "旁白",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 223,
+  "refs": [
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[0].end.friends[0][0]",
+    "ctx": "key=friends"
+   },
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[0].end.rivals[2][0]",
+    "ctx": "key=rivals"
+   },
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[0].end.united[0][0]",
+    "ctx": "key=united"
+   },
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[1].end.friends[0][0]",
+    "ctx": "key=friends"
+   },
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[1].end.rivals[0][0]",
+    "ctx": "key=rivals"
+   },
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[1].end.united[0][0]",
+    "ctx": "key=united"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "旁白",
+  "chars": 2,
+  "cur": "旁白"
+ },
+ {
+  "key": "chatter.5d25380085",
+  "cat": "chatter",
+  "zh_hant": "冼小姐",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 81,
+  "refs": [
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[0].end.united[3][0]",
+    "ctx": "key=united"
+   },
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[4].end.united[3][0]",
+    "ctx": "key=united"
+   },
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[7].end.united[3][0]",
+    "ctx": "key=united"
+   },
+   {
+    "at": "data/nat/bonds_data.json:.BOND_FEUDS[16].end.united[1][0]",
+    "ctx": "key=united"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.issue[4][0]",
+    "ctx": "key=issue"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.issue[7][0]",
+    "ctx": "key=issue"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "冼小姐",
+  "chars": 3,
+  "cur": "冼小姐"
+ },
+ {
+  "key": "chatter.2d8f0e9d13",
+  "cat": "chatter",
+  "zh_hant": "夜",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 99,
+  "refs": [
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.afu[9][2]",
+    "ctx": "key=afu"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.afu[10][2]",
+    "ctx": "key=afu"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.xiaozhi[9][2]",
+    "ctx": "key=xiaozhi"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.xiaozhi[10][2]",
+    "ctx": "key=xiaozhi"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.eguiking[9][2]",
+    "ctx": "key=eguiking"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.toyol[9][2]",
+    "ctx": "key=toyol"
+   }
+  ],
+  "flags": [
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "夜",
+  "chars": 1,
+  "cur": "夜"
+ },
+ {
+  "key": "chatter.be2fde7f2d",
+  "cat": "chatter",
+  "zh_hant": "晨",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 18,
+  "refs": [
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.afu[11][2]",
+    "ctx": "key=afu"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.laojiang[10][2]",
+    "ctx": "key=laojiang"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.pontianak[10][2]",
+    "ctx": "key=pontianak"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.mengpo[10][2]",
+    "ctx": "key=mengpo"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.n30_aswang[10][2]",
+    "ctx": "key=n30_aswang"
+   },
+   {
+    "at": "data/nat/chatter_data.json:.CHAT_DATA.named.n30_banshee[10][2]",
+    "ctx": "key=n30_banshee"
+   }
+  ],
+  "flags": [
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "晨",
+  "chars": 1,
+  "cur": "晨"
+ },
+ {
+  "key": "chatter.e4fa86a36f",
+  "cat": "chatter",
+  "zh_hant": "寄件人",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.warn_mail[0][0]",
+    "ctx": "key=warn_mail"
+   },
+   {
+    "at": "native/presence.gd:10",
+    "ctx": "const WRITTEN := {\"旁白\": 1, \"系統\": 1, \"寄件人\": 1, \"主旨\": 1}"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "寄件人",
+  "chars": 3,
+  "cur": "寄件人"
+ },
+ {
+  "key": "chatter.812df52c1d",
+  "cat": "chatter",
+  "zh_hant": "主旨",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.warn_mail[1][0]",
+    "ctx": "key=warn_mail"
+   },
+   {
+    "at": "native/presence.gd:10",
+    "ctx": "const WRITTEN := {\"旁白\": 1, \"系統\": 1, \"寄件人\": 1, \"主旨\": 1}"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "主旨",
+  "chars": 2,
+  "cur": "主旨"
+ },
+ {
+  "key": "chatter.06057354b9",
+  "cat": "chatter",
+  "zh_hant": "內文",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 5,
+  "refs": [
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.warn_mail[2][0]",
+    "ctx": "key=warn_mail"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.warn_mail[3][0]",
+    "ctx": "key=warn_mail"
+   },
+   {
+    "at": "data/nat/presence_data.json:.PRES_TXT.warn_mail[4][0]",
+    "ctx": "key=warn_mail"
+   },
+   {
+    "at": "ui/story.gd:189",
+    "ctx": "else: pre = \"\" if who == \"旁白\" or who == \"內文\" else \"[b]%s：[/b]\" % DB.N(who)"
+   },
+   {
+    "at": "core/db_impl.gd:44",
+    "ctx": "const NAME_RESERVED := [\"阿福\", \"陳大福\", \"Kelvin\", \"少爺\", \"大小姐\", \"旁白\", \"系統\", \"內文\", \"我\"]"
+   }
+  ],
+  "flags": [
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "内文",
+  "chars": 2,
+  "cur": "內文"
+ },
+ {
+  "key": "ui.fbf71355e9",
+  "cat": "ui",
+  "zh_hant": "主",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 18,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.afu.q",
+    "ctx": "key=q"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[0].sys",
+    "ctx": "key=sys"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[0].pin",
+    "ctx": "key=pin"
+   },
+   {
+    "at": "data/nat/data.json:.GHOSTS.afu.q",
+    "ctx": "key=q"
+   },
+   {
+    "at": "ui/main.gd:1188",
+    "ctx": "if g.q != \"名\" and g.q != \"主\":"
+   },
+   {
+    "at": "ui/menus/menus.gd:128",
+    "ctx": "var c = {\"藍\": \"#2f6fb0\", \"紫\": \"#7a3fb0\", \"名\": \"#b07a1f\", \"主\": \"#c2362b\"}.get(q, \"#6e5838\")"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "主",
+  "chars": 1,
+  "cur": "主"
+ },
+ {
+  "key": "ui.0741360670",
+  "cat": "ui",
+  "zh_hant": "黑影",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 31,
+  "refs": [
+   {
+    "at": "data/nat/codex.json:.LIST[11].sc",
+    "ctx": "key=sc"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[24].sc",
+    "ctx": "key=sc"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[25].sc",
+    "ctx": "key=sc"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[31].sc",
+    "ctx": "key=sc"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[33].sc",
+    "ctx": "key=sc"
+   },
+   {
+    "at": "data/nat/codex.json:.LIST[34].sc",
+    "ctx": "key=sc"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "黑影",
+  "chars": 2,
+  "cur": "黑影"
+ },
+ {
+  "key": "ui.3be8888544",
+  "cat": "ui",
+  "zh_hant": "重",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 23,
+  "refs": [
+   {
+    "at": "data/nat/equip.json:.CAT_OF_CLS.坦",
+    "ctx": "key=坦"
+   },
+   {
+    "at": "data/nat/equip.json:.CAT_OF_CLS.戰",
+    "ctx": "key=戰"
+   },
+   {
+    "at": "data/nat/equip.json:.CAT_N.重",
+    "ctx": "key=重"
+   },
+   {
+    "at": "data/nat/equip.json:.ITEMS.eq_jue_caidao.cat",
+    "ctx": "key=cat"
+   },
+   {
+    "at": "data/nat/equip.json:.ITEMS.eq_wokchan.cat",
+    "ctx": "key=cat"
+   },
+   {
+    "at": "data/nat/equip.json:.ITEMS.eq_huanshou.cat",
+    "ctx": "key=cat"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "重",
+  "chars": 1,
+  "cur": "重"
+ },
+ {
+  "key": "ui.5214cec45d",
+  "cat": "ui",
+  "zh_hant": "巧",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 26,
+  "refs": [
+   {
+    "at": "data/nat/equip.json:.CAT_OF_CLS.法",
+    "ctx": "key=法"
+   },
+   {
+    "at": "data/nat/equip.json:.CAT_OF_CLS.輔",
+    "ctx": "key=輔"
+   },
+   {
+    "at": "data/nat/equip.json:.CAT_OF_CLS.醫",
+    "ctx": "key=醫"
+   },
+   {
+    "at": "data/nat/equip.json:.CAT_N.巧",
+    "ctx": "key=巧"
+   },
+   {
+    "at": "data/nat/equip.json:.ITEMS.eq_dingshuji.cat",
+    "ctx": "key=cat"
+   },
+   {
+    "at": "data/nat/equip.json:.ITEMS.eq_kafei.cat",
+    "ctx": "key=cat"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "巧",
+  "chars": 1,
+  "cur": "巧"
+ },
+ {
+  "key": "ui.4cd6552289",
+  "cat": "ui",
+  "zh_hant": "精英",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 39,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.UNIT.lg_egs_elite.role",
+    "ctx": "key=role"
+   },
+   {
+    "at": "data/nat/legion.json:.UNIT.lg_sgj_elite.role",
+    "ctx": "key=role"
+   },
+   {
+    "at": "data/nat/legion.json:.UNIT.lg_zzj_elite.role",
+    "ctx": "key=role"
+   },
+   {
+    "at": "data/nat/legion.json:.UNIT.lg_jsj_guan.role",
+    "ctx": "key=role"
+   },
+   {
+    "at": "data/nat/legion.json:.UNIT.lg_dpl_elite.role",
+    "ctx": "key=role"
+   },
+   {
+    "at": "data/nat/legion.json:.UNIT.lg_klj_elite.role",
+    "ctx": "key=role"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "精英",
+  "chars": 2,
+  "cur": "精英"
+ },
+ {
+  "key": "ui.f42c06705c",
+  "cat": "ui",
+  "zh_hant": "坦",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 36,
+  "refs": [
+   {
+    "at": "data/nat/roles.json:.CLS.eguiking",
+    "ctx": "key=eguiking"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.laojiang",
+    "ctx": "key=laojiang"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.pocong",
+    "ctx": "key=pocong"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.heiwu",
+    "ctx": "key=heiwu"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_danxiao",
+    "ctx": "key=n30_danxiao"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_guhangui",
+    "ctx": "key=n30_guhangui"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "坦",
+  "chars": 1,
+  "cur": "坦"
+ },
+ {
+  "key": "ui.67be11d8f0",
+  "cat": "ui",
+  "zh_hant": "法",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 22,
+  "refs": [
+   {
+    "at": "data/nat/roles.json:.CLS.n30_yangui",
+    "ctx": "key=n30_yangui"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_guixinniang",
+    "ctx": "key=n30_guixinniang"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_hanba",
+    "ctx": "key=n30_hanba"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_banshee",
+    "ctx": "key=n30_banshee"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_shidu",
+    "ctx": "key=n30_shidu"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_xiasi",
+    "ctx": "key=n30_xiasi"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "法",
+  "chars": 1,
+  "cur": "法"
+ },
+ {
+  "key": "ui.7909db1e57",
+  "cat": "ui",
+  "zh_hant": "射",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 26,
+  "refs": [
+   {
+    "at": "data/nat/roles.json:.CLS.n30_dugui",
+    "ctx": "key=n30_dugui"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_diaosi",
+    "ctx": "key=n30_diaosi"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_polong",
+    "ctx": "key=n30_polong"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_hantugalah",
+    "ctx": "key=n30_hantugalah"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_maenak",
+    "ctx": "key=n30_maenak"
+   },
+   {
+    "at": "data/nat/roles.json:.CLS.n30_chochin",
+    "ctx": "key=n30_chochin"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "射",
+  "chars": 1,
+  "cur": "射"
+ },
+ {
+  "key": "ui.dd034941ef",
+  "cat": "ui",
+  "zh_hant": "主角",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 8,
+  "refs": [
+   {
+    "at": "data/nat/roles.json:.TIER.afu",
+    "ctx": "key=afu"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.xiaozhi",
+    "ctx": "key=xiaozhi"
+   },
+   {
+    "at": "game/rts/roles.gd:55",
+    "ctx": "\"王牌\": {\"col\": \"#e0a020\", \"rank\": 4}, \"主角\": {\"col\": \"#e0a020\", \"rank\": 4}}"
+   },
+   {
+    "at": "game/rts/roles.gd:108",
+    "ctx": "if ks == \"afu\" or ks == \"xiaozhi\": return T([\"主角\", \"主角\"])"
+   },
+   {
+    "at": "game/rts/roles.gd:108",
+    "ctx": "if ks == \"afu\" or ks == \"xiaozhi\": return T([\"主角\", \"主角\"])"
+   },
+   {
+    "at": "game/soul/soul_codex.gd:311",
+    "ctx": "vb.add_child(_rich(\"[color=#%s][b]%s[/b][/color]%s　%s\" % [UP.tag_col(k).darkened(0.15).to_html(false), UP.tag_name(k) if pin != \"主\" else L(\"主角\", \"主角\"), (\"　[colo"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "主角",
+  "chars": 2,
+  "cur": "主角"
+ },
+ {
+  "key": "ui.51b4f9b2b3",
+  "cat": "ui",
+  "zh_hant": "王牌",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 20,
+  "refs": [
+   {
+    "at": "data/nat/roles.json:.TIER.pontianak",
+    "ctx": "key=pontianak"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.mengpo",
+    "ctx": "key=mengpo"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.baiwu",
+    "ctx": "key=baiwu"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.heiwu",
+    "ctx": "key=heiwu"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.niutou",
+    "ctx": "key=niutou"
+   },
+   {
+    "at": "data/nat/roles.json:.TIER.mamian",
+    "ctx": "key=mamian"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "王牌",
+  "chars": 2,
+  "cur": "王牌"
+ },
+ {
+  "key": "ui.9abde8198a",
+  "cat": "ui",
+  "zh_hant": "小晴",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 4,
+  "refs": [
+   {
+    "at": "data/nat/scare_ops.json:.OPS.it.apps.msg[1].items[1][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.it.apps.msg[1].items[3][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.it.apps.msg[3].items[1][0]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "game/offer/offer_jobs.gd:163",
+    "ctx": "const SPK := {\"靚姨\": \"npc_mimpo\", \"林師傅\": \"npc_daoshi\", \"阿Ken\": \"npc_ken\", \"美美\": \"npc_mis\", \"小晴\": \"npc_it\", \"清潔安娣\": \"npc_auntie\", \"陳總\": \"npc_boss\"}"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "小晴",
+  "chars": 2,
+  "cur": "小晴"
+ },
+ {
+  "key": "ui.265ed1a24a",
+  "cat": "ui",
+  "zh_hant": "主播",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 4,
+  "refs": [
+   {
+    "at": "data/nat/street.json:.SQUAD.influencer.members[0].r[0]",
+    "ctx": "key=r"
+   },
+   {
+    "at": "data/nat/street.json:.SQUAD.influencer.members[0].r[1]",
+    "ctx": "key=r"
+   },
+   {
+    "at": "native/bonds.gd:7",
+    "ctx": "const WRITTEN := {\"旁白\": 1, \"系統\": 1, \"主播\": 1}"
+   },
+   {
+    "at": "native/bonds.gd:118",
+    "ctx": "if J.t(n) and not names.has(n) and n != \"旁白\" and n != \"系統\" and n != \"主播\" and key_of(n) != null: names.append(n)"
+   }
+  ],
+  "flags": [
+   "dict_key",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "主播",
+  "chars": 2,
+  "cur": "主播"
+ },
+ {
+  "key": "ui.34f201bc50",
+  "cat": "ui",
+  "zh_hant": "我",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 11,
+  "refs": [
+   {
+    "at": "ui/whatsapp.gd:478",
+    "ctx": "for m in msgs: if str(m[0]) != \"我\": theirs += 1"
+   },
+   {
+    "at": "ui/whatsapp.gd:483",
+    "ctx": "if str(msgs[i][0]) != \"我\": cnt += 1"
+   },
+   {
+    "at": "ui/whatsapp.gd:493",
+    "ctx": "var me = who == \"我\""
+   },
+   {
+    "at": "native/phone.gd:39",
+    "ctx": "if sn.call(\"epilogue\"): mm.append_array([[\"媽\", \"清明\", \"媽給你燒了一張假條。這次你一定要放。\"], [\"我\", \"清明\", \"媽，我不忙了。\"], [\"媽\", \"清明\", \"……阿福？\"]])"
+   },
+   {
+    "at": "native/phone.gd:43",
+    "ctx": "out.append({\"id\": \"mom2\", \"name\": \"媽\", \"av\": [\"媽\", \"#b06a5a\"], \"time\": last[1], \"unread\": 0.0 if sn.call(\"epilogue\") else float(mom_n), \"prev\": last[2], \"mine\":"
+   },
+   {
+    "at": "native/phone.gd:52",
+    "ctx": "\"msgs\": [[\"我\", \"很久以前\", \"不用了，我還年輕。\"], [\"阿明\", \"上個月\", \"陳先生，聽說您走了，節哀。\"], [\"阿明\", \"上個月\", \"那份人壽保險……現在買還來得及嗎？\"]]})"
+   }
+  ],
+  "flags": [
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "我",
+  "chars": 1,
+  "cur": "我"
+ },
+ {
+  "key": "ui.bc1c58b84b",
+  "cat": "ui",
+  "zh_hant": "怕",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 5,
+  "refs": [
+   {
+    "at": "ui/scare_select/sc_select.gd:69",
+    "ctx": "who.append(\"[b]%s[/b] %s %s\" % [L(d.name), L(\"怕\"), \"、\".join(ws)])"
+   },
+   {
+    "at": "native/scare.gd:884",
+    "ctx": "mc(Sc, \"renderTarget\"); flt(Sc, gp(n, \"x\"), n_(gp(n, \"y\")) - 0.34, \"發現：\" + J.str(gp(d, \"name\")) + \"怕\" + J.str(gp(_g(\"FEAR_WORD\"), type)) + \"！\", \"#ffb070\", 1.8)"
+   },
+   {
+    "at": "native/station.gd:151",
+    "ctx": "elif P.weak.has(type) or legend >= 3: mul *= 1.5; tag = \"怕\""
+   },
+   {
+    "at": "native/station.gd:361",
+    "ctx": "var tag = \"怕\" if J.mc(fw, \"includes\", [type]) else (\"不怕\" if J.mc(fi, \"includes\", [type]) else \"\")"
+   },
+   {
+    "at": "native/station.gd:560",
+    "ctx": "live_float(px + h * 0.32, py - h * 1.05, W_[s_(g(res, \"type\"))] + (\"・\" + tg if tg != \"\" else \"\") + \" −\" + s_(g(res, \"dmg\")), \"#ff8\" if tg == \"怕\" else (\"#aab\" if"
+   }
+  ],
+  "flags": [
+   "concat_fragment",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "怕",
+  "chars": 1,
+  "cur": "怕"
+ },
+ {
+  "key": "ui.89b19943f2",
+  "cat": "ui",
+  "zh_hant": "保安伯",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 8,
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:105",
+    "ctx": "const SOUL_ART := {\"陳婆婆\": \"res_granny\", \"保安伯\": \"res_guard\", \"洗衫嬸\": \"res_helper\"}"
+   },
+   {
+    "at": "game/limbo/lb_data.gd:128",
+    "ctx": "\"name\": \"保安伯\", \"spr\": \"res_guard\", \"at\": GATE + Vector2(1.2, -0.6), \"end\": \"stay\","
+   },
+   {
+    "at": "game/limbo/lb_data.gd:136",
+    "ctx": "[\"保安伯\", [\"……十一點四十。我開咗。\", \"……十一點四十。我開了。\"]],"
+   },
+   {
+    "at": "game/limbo/lb_data.gd:137",
+    "ctx": "[\"保安伯\", [\"水一嘢衝過嚟。我捉唔住個轆。\", \"水一下子衝過來。我抓不住那個轉輪。\"]],"
+   },
+   {
+    "at": "game/limbo/lb_data.gd:138",
+    "ctx": "[\"保安伯\", [\"但係閘開咗。條村……冇事嘛？\", \"但是閘開了。整條村……沒事吧？\"]],"
+   },
+   {
+    "at": "game/limbo/lb_data.gd:141",
+    "ctx": "[\"保安伯\", [\"遲咩？我今晚準時開閘。\", \"遲什麼？我今晚準時開閘。\"]],"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "保安伯",
+  "chars": 3,
+  "cur": "保安伯"
+ },
+ {
+  "key": "ui.34dbaf34d6",
+  "cat": "ui",
+  "zh_hant": "定神",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 4,
+  "refs": [
+   {
+    "at": "game/rts/ab_hud.gd:190",
+    "ctx": "\"steady\": [\"定神\", \"定神\", \"#c8d8ff\"], \"fear_aura\": [\"嚇氣受壓\", \"嚇氣受壓\", \"#e0a0c0\"], \"rush\": [\"突襲！\", \"突襲！\", \"#ff8a6a\"],"
+   },
+   {
+    "at": "game/rts/ab_hud.gd:190",
+    "ctx": "\"steady\": [\"定神\", \"定神\", \"#c8d8ff\"], \"fear_aura\": [\"嚇氣受壓\", \"嚇氣受壓\", \"#e0a0c0\"], \"rush\": [\"突襲！\", \"突襲！\", \"#ff8a6a\"],"
+   },
+   {
+    "at": "game/rts/ab_icon.gd:17",
+    "ctx": "\"回\": \"heal\", \"drain\": \"heal\", \"照\": \"reveal\", \"照妖\": \"reveal\", \"定\": \"steady\", \"定神\": \"steady\", \"guard\": \"steady\", \"taunt\": \"steady\", \"收\": \"seal\", \"收魂\": \"seal\", \"ba"
+   },
+   {
+    "at": "game/rts/ab_icon.gd:62",
+    "ctx": "\"st_steady\": {\"n\": \"定神\", \"ch\": \"定\", \"c\": \"#5a5a7a\", \"d\": [\"唔受迷魂、光環影響\", \"不受迷魂、光環影響\"]},"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "定神",
+  "chars": 2,
+  "cur": "定神"
+ },
+ {
+  "key": "ui.526a2a300d",
+  "cat": "ui",
+  "zh_hant": "分裂",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:13",
+    "ctx": "\"再生\": \"regen\", \"散骨\": \"split\", \"分裂\": \"split\", \"召喚\": \"summon\", \"反傷\": \"thorns\", \"嚇氣光環\": \"fear_aura\", \"恐懼光環\": \"fear_aura\", \"sap_aura\": \"fear_aura\","
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "分裂",
+  "chars": 2,
+  "cur": "分裂"
+ },
+ {
+  "key": "ui.aaab384326",
+  "cat": "ui",
+  "zh_hant": "免控",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:14",
+    "ctx": "\"霸體\": \"cc_immune\", \"免控\": \"cc_immune\", \"屍變\": \"revive\", \"返生\": \"revive\", \"突襲\": \"rush\", \"迷魂\": \"confuse\", \"分身\": \"clone\","
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "免控",
+  "chars": 2,
+  "cur": "免控"
+ },
+ {
+  "key": "ui.94ebdda04e",
+  "cat": "ui",
+  "zh_hant": "群攻",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:15",
+    "ctx": "\"遠\": \"ranged\", \"遠程\": \"ranged\", \"anti_air\": \"ranged\", \"拉\": \"pull\", \"ground\": \"pull\", \"掃\": \"sweep\", \"群攻\": \"sweep\", \"aoe\": \"sweep\","
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "群攻",
+  "chars": 2,
+  "cur": "群攻"
+ },
+ {
+  "key": "ui.0974c55461",
+  "cat": "ui",
+  "zh_hant": "照妖",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:17",
+    "ctx": "\"回\": \"heal\", \"drain\": \"heal\", \"照\": \"reveal\", \"照妖\": \"reveal\", \"定\": \"steady\", \"定神\": \"steady\", \"guard\": \"steady\", \"taunt\": \"steady\", \"收\": \"seal\", \"收魂\": \"seal\", \"ba"
+   },
+   {
+    "at": "game/rts/abil.gd:449",
+    "ctx": "\"immune\": \"免疫\", \"cleanse\": \"淨化\", \"revive\": \"返生\", \"buff\": \"強化\", \"energy\": \"回嚇氣\", \"anti_air\": \"對空\", \"reveal\": \"照妖\", \"armor_break\": \"破甲\", \"shield_break\": \"破盾\", \"di"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "照妖",
+  "chars": 2,
+  "cur": "照妖"
+ },
+ {
+  "key": "ui.fe2dc845d6",
+  "cat": "ui",
+  "zh_hant": "收魂",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:17",
+    "ctx": "\"回\": \"heal\", \"drain\": \"heal\", \"照\": \"reveal\", \"照妖\": \"reveal\", \"定\": \"steady\", \"定神\": \"steady\", \"guard\": \"steady\", \"taunt\": \"steady\", \"收\": \"seal\", \"收魂\": \"seal\", \"ba"
+   },
+   {
+    "at": "game/rts/abil.gd:450",
+    "ctx": "\"banish\": \"收魂\", \"sap\": \"抽嚇氣\", \"wound\": \"重創\", \"dash\": \"突進\", \"stealth\": \"隱身\", \"summon\": \"召喚\", \"coin\": \"偷冥幣\", \"zone\": \"地面陷阱\"}"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "收魂",
+  "chars": 2,
+  "cur": "收魂"
+ },
+ {
+  "key": "ui.6fa8d03860",
+  "cat": "ui",
+  "zh_hant": "不怕",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 7,
+  "refs": [
+   {
+    "at": "game/rts/abil.gd:1379",
+    "ctx": "if f.i.has(tp): mod *= 0.6; tag = \"不怕\" + wd; tcol = \"#9aa\""
+   },
+   {
+    "at": "game/rts/rts_sim.gd:244",
+    "ctx": "if f.i.has(tp): m *= 0.6; tag = \"不怕\" + wd; tcol = \"#9aa\""
+   },
+   {
+    "at": "native/rework.gd:249",
+    "ctx": "if f.i.has(t): m *= 0.6; tag = \"不怕\" + word(t); col = \"#9aa\""
+   },
+   {
+    "at": "native/station.gd:150",
+    "ctx": "if P.imm.has(type) and not (legend >= 3): mul *= 0.5; tag = \"不怕\""
+   },
+   {
+    "at": "native/station.gd:361",
+    "ctx": "var tag = \"怕\" if J.mc(fw, \"includes\", [type]) else (\"不怕\" if J.mc(fi, \"includes\", [type]) else \"\")"
+   },
+   {
+    "at": "native/station.gd:560",
+    "ctx": "live_float(px + h * 0.32, py - h * 1.05, W_[s_(g(res, \"type\"))] + (\"・\" + tg if tg != \"\" else \"\") + \" −\" + s_(g(res, \"dmg\")), \"#ff8\" if tg == \"怕\" else (\"#aab\" if"
+   }
+  ],
+  "flags": [
+   "concat_fragment",
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "不怕",
+  "chars": 2,
+  "cur": "不怕"
+ },
+ {
+  "key": "ui.0593c10334",
+  "cat": "ui",
+  "zh_hant": "打卡",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 3,
+  "refs": [
+   {
+    "at": "game/rts/rts_sim.gd:466",
+    "ctx": "u[\"stamp\"] = true; events.append([\"stamp\", u, \"打卡\"])"
+   },
+   {
+    "at": "game/rts/rts_view.gd:454",
+    "ctx": "stamps.append({\"p\": op.head(u) + Vector2(0, -14), \"text\": L(e[2], e[2]) if e[2] != \"打卡\" else L(\"打卡\", \"打卡\"), \"t\": 0.0, \"life\": 1.3, \"kind\": \"stamp\", \"u\": u, \"op\""
+   },
+   {
+    "at": "game/rts/rts_view.gd:454",
+    "ctx": "stamps.append({\"p\": op.head(u) + Vector2(0, -14), \"text\": L(e[2], e[2]) if e[2] != \"打卡\" else L(\"打卡\", \"打卡\"), \"t\": 0.0, \"life\": 1.3, \"kind\": \"stamp\", \"u\": u, \"op\""
+   }
+  ],
+  "flags": [
+   "internal_cmp"
+  ],
+  "zh_hans_draft": "打卡",
+  "chars": 2,
+  "cur": "打卡"
+ },
+ {
+  "key": "ui.66e432ec98",
+  "cat": "ui",
+  "zh_hant": "苦力鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "game/quest/qx_impl.gd:26",
+    "ctx": "const SPK := {\"龐總\": \"npc_kpiboss\", \"冼小姐\": \"npc_hr\", \"Bryan\": \"npc_rival\", \"窮鬼\": \"n30_qionggui\", \"討債鬼\": \"n30_taozhai\", \"孤寒鬼\": \"n30_guhangui\", \"推磨鬼\": \"pg_tuimo\", "
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "苦力鬼",
+  "chars": 3,
+  "cur": "苦力鬼"
+ },
+ {
+  "key": "ui.93f0f5cd3b",
+  "cat": "ui",
+  "zh_hant": "婆婆鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "game/quest/qx_impl.gd:26",
+    "ctx": "const SPK := {\"龐總\": \"npc_kpiboss\", \"冼小姐\": \"npc_hr\", \"Bryan\": \"npc_rival\", \"窮鬼\": \"n30_qionggui\", \"討債鬼\": \"n30_taozhai\", \"孤寒鬼\": \"n30_guhangui\", \"推磨鬼\": \"pg_tuimo\", "
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "婆婆鬼",
+  "chars": 3,
+  "cur": "婆婆鬼"
+ },
+ {
+  "key": "ui.d949e76acd",
+  "cat": "ui",
+  "zh_hant": "伯伯鬼",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "game/quest/qx_impl.gd:26",
+    "ctx": "const SPK := {\"龐總\": \"npc_kpiboss\", \"冼小姐\": \"npc_hr\", \"Bryan\": \"npc_rival\", \"窮鬼\": \"n30_qionggui\", \"討債鬼\": \"n30_taozhai\", \"孤寒鬼\": \"n30_guhangui\", \"推磨鬼\": \"pg_tuimo\", "
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "伯伯鬼",
+  "chars": 3,
+  "cur": "伯伯鬼"
+ },
+ {
+  "key": "ui.7b8a6bebd3",
+  "cat": "ui",
+  "zh_hant": "新",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 6,
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:270",
+    "ctx": "var nw = UIKit.label(L(\"新\", \"新\"), 13, UIKit.CINNABAR, \"sans\", 900); title.add_child(nw)"
+   },
+   {
+    "at": "game/zone/landmark.gd:288",
+    "ctx": "var b = UIKit.btn(L(\"去\", \"前往\") + (\"・\" + L(\"新\", \"新\") if dot2 else \"\"), \"gold\", true); b.name = \"go_\" + pid"
+   },
+   {
+    "at": "native/bonds.gd:133",
+    "ctx": "var map = {\"新\": gname(k), \"R\": gname(R)}"
+   },
+   {
+    "at": "native/bonds.gd:153",
+    "ctx": "var first = [\"冼小姐\", map[\"新\"]] if f == \"hr\" else ([\"龐總\", map[\"新\"]] if f == \"boss\" else [map[\"新\"]])"
+   },
+   {
+    "at": "native/bonds.gd:153",
+    "ctx": "var first = [\"冼小姐\", map[\"新\"]] if f == \"hr\" else ([\"龐總\", map[\"新\"]] if f == \"boss\" else [map[\"新\"]])"
+   },
+   {
+    "at": "native/bonds.gd:153",
+    "ctx": "var first = [\"冼小姐\", map[\"新\"]] if f == \"hr\" else ([\"龐總\", map[\"新\"]] if f == \"boss\" else [map[\"新\"]])"
+   }
+  ],
+  "flags": [
+   "dict_key"
+  ],
+  "zh_hans_draft": "新",
+  "chars": 1,
+  "cur": "新"
+ }
+]
