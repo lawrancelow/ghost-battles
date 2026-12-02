@@ -15,6 +15,7 @@ const JOSS = preload("res://game/joss/joss.gd")
 const PSTORY = preload("res://game/onboard/prestall_story.gd")   # [opening]
 const TAV = preload("res://game/tavern/tavern.gd")   # [tavern] 陰間酒館   # [joss] 化寶爐＝陽間包裹
 const RAID = preload("res://game/raid/raid.gd")   # [raid] 惡鬼襲擾：停工／壞咗嘅建築唔產出
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 const FEAST_CD := 1200.0
 const FEAST_NEED := 350.0
 static var _trans = null
@@ -215,25 +216,25 @@ static func pay(c) -> void:
 		R[k] = J.num(R.get(k)) - J.num(J.gp(c, k))
 static func pay_plain(c) -> String:   # [ux] 純文字（按鈕用）：「冥幣 15＋普通包子 3」
 	var RN = _g("RES_NAMES"); var o = []
-	for k in J.keys(c): if J.t(J.gp(c, k)): o.append("%s %s" % [J.str(RN.get(k)), fmt(J.gp(c, k))])
-	return "＋".join(o)
+	for k in J.keys(c): if J.t(J.gp(c, k)): o.append("%s %s" % [I.t(RN.get(k)), fmt(J.gp(c, k))])
+	return I.join(o, "＋")
 static func cost_text(c) -> String:
 	var RN = _g("RES_NAMES"); var o = []
 	for k in J.keys(c):
 		var v = J.gp(c, k)
 		if not J.t(v): continue
-		o.append("<span class=\"%s\">%s %s</span>" % ["" if res_amt(k) >= J.num(v) else "lack", J.str(RN.get(k)), fmt(v)])
+		o.append("<span class=\"%s\">%s %s</span>" % ["" if res_amt(k) >= J.num(v) else "lack", I.t(RN.get(k)), fmt(v)])
 	return "　".join(o)
 static func give(r, _src = null) -> String:
 	var S = _S(); var parts = []; var RN = _g("RES_NAMES")
 	for k in J.keys(r):
 		var v = J.gp(r, k)
-		if k == "exp": gain_exp(J.num(v)); parts.append("好評 +%s" % J.str(v))
+		if k == "exp": gain_exp(J.num(v)); parts.append(I.f("好評 +%s", [J.str(v)]))
 		elif k == "chest":
 			var ck = J.str(v); S.chests[ck] = J.num(S.chests.get(ck)) + 1
-			parts.append({"g": "綠箱", "b": "藍箱", "p": "紫箱"}.get(ck, "undefined") + " ×1")
-		else: S.res[k] = J.num(S.res.get(k)) + J.num(v); parts.append("%s +%s" % [J.str(RN.get(k)), fmt(v)])
-	return "，".join(parts)
+			parts.append(I.t({"g": "綠箱", "b": "藍箱", "p": "紫箱"}.get(ck, "undefined")) + " ×1")
+		else: S.res[k] = J.num(S.res.get(k)) + J.num(v); parts.append("%s +%s" % [I.t(RN.get(k)), fmt(v)])
+	return I.join(parts, "，")
 static func gain_exp(n: float, _silent = false) -> void:
 	var S = _S(); S["exp"] = J.num(S.exp) + n; var up = false
 	while J.num(S.lv) < 20 and J.num(S.exp) >= exp_need(J.num(S.lv)):
@@ -244,9 +245,9 @@ static func on_level_up(lv: float) -> void:
 	var S = _S(); var u = J.gp(_g("LEVEL_UNLOCKS"), lv)
 	var ru = load("res://game/rebuild/rb.gd").level_unlock(int(lv), u)   # [p64] 荒村存檔：5／6 級講法配合重建
 	if ru != null: u = ru
-	_snd("levelUp"); _fx("banner", ["升級！Lv %s" % J.str(lv) + (("　解鎖【%s】" % J.str(u.name)) if J.t(u) else "")])
+	_snd("levelUp"); _fx("banner", [I.f("升級！Lv %s", [J.str(lv)]) + (I.f("　解鎖【%s】", [I.t(u.name)]) if J.t(u) else "")])
 	load("res://ui/juice.gd").celebrate_banner(true)   # [juice] 村長升級
-	if J.t(u): load("res://game/pace/pace.gd").push({"style": "sys", "lines": u.lines + [["旁白", "解鎖：" + J.str(u.desc)]]})   # [pace] 升級獎勵對白：等玩家得閒先講（排隊，唔丟）
+	if J.t(u): load("res://game/pace/pace.gd").push({"style": "sys", "lines": u.lines + [["旁白", I.t("解鎖：") + I.t(u.desc)]]})   # [pace] 升級獎勵對白：等玩家得閒先講（排隊，唔丟）
 	if lv == 4 and not J.t(S.seen.get("gift_xiaozhi")) and load("res://game/onboard/ob.gd").xz_due(true): xz_gift()   # [onboard] 舊玩家後備（新流程喺包子鋪起好就到）
 static func xz_gift() -> void:
 	load("res://game/onboard/ob.gd").xz_queued = true
@@ -262,7 +263,7 @@ static func join_ghost(k) -> void:
 	var i = S.team.find(null)   # 自動補上空的出陣位
 	if i >= 0: S.team[i] = g.id
 	load("res://game/join/join_clip.gd").play(ks)   # [p76] 第一次加入：出場片段（播緊期間「加入了」橫額排隊，播完先出）
-	_snd("gong"); _fx("banner", ["【%s】加入了落魄村！" % J.str(d.name)])
+	_snd("gong"); _fx("banner", [I.f("【%s】加入了落魄村！", [I.nm(d.name)])])
 	_ui_refresh()
 static func recruit_fodder(rare) -> Dictionary:
 	var S = _S(); var FO = _g("FODDER"); var NK = _g("NICKS")
@@ -351,7 +352,7 @@ static func q_complete(this_) -> void:
 	var txt = J.str(J.cl(_g("give"), null, [q.r])); _snd("coin")
 	var qtx = J.str(q.text)
 	if J.str(q.get("t")) == "stage" and qtx.begins_with("夜班巡陰"): qtx = load("res://game/outpost/mv_bridge.gd").quest_text(q)   # [outgate] 新版叫「出村迎戰」
-	_fx("toast", ["任務完成：%s<br><b>%s</b>" % [qtx, txt] + (("<br>" + load("res://game/onboard/ob.gd").note_txt(q)) if load("res://game/onboard/ob.gd").note_txt(q) != "" else "")])
+	_fx("toast", [I.f("任務完成：%s<br><b>%s</b>", [I.t(qtx), txt]) + (("<br>" + load("res://game/onboard/ob.gd").note_txt(q)) if load("res://game/onboard/ob.gd").note_txt(q) != "" else "")])
 	var nq = J.mc(this_, "cur", [])
 	if J.t(nq) and J.t(nq.get("onStart")):
 		for id in nq.onStart: if not J.t(S.seen.get(J.str(id))): J.mc(_g("Story"), "queue", [id])
@@ -362,10 +363,10 @@ static func q_complete(this_) -> void:
 static func bld_req(id) -> String:
 	var S = _S(); var b = _g("BUILDINGS").get(J.str(id))
 	if b == null: return ""
-	if J.t(b.get("unlockLv")) and J.num(S.lv) < J.num(b.unlockLv): return "村長 %d 級開放" % int(J.num(b.unlockLv))
-	if J.t(b.get("unlockStage")) and not J.t(S.cleared.get(J.str(b.unlockStage))): return "通關 %s 開放" % J.str(b.unlockStage)
+	if J.t(b.get("unlockLv")) and J.num(S.lv) < J.num(b.unlockLv): return I.f("村長 %d 級開放", [int(J.num(b.unlockLv))])
+	if J.t(b.get("unlockStage")) and not J.t(S.cleared.get(J.str(b.unlockStage))): return I.f("通關 %s 開放", [J.str(b.unlockStage)])
 	if J.t(b.get("unlockQuest")) and not load("res://game/kpi/kpi_data.gd").wants_bld(J.str(id)): return "跟主線任務開放"
-	if J.t(b.get("unlockBld")) and not J.t(S.bld.get(J.str(b.unlockBld))): return "先起好%s" % J.str(_g("BUILDINGS")[J.str(b.unlockBld)].name)   # [barracks]
+	if J.t(b.get("unlockBld")) and not J.t(S.bld.get(J.str(b.unlockBld))): return I.f("先起好%s", [I.t(_g("BUILDINGS")[J.str(b.unlockBld)].name)])   # [barracks]
 	return ""
 static func bld_unlocked(id) -> bool:
 	var S = _S(); var b = _g("BUILDINGS")[J.str(id)]
@@ -396,10 +397,10 @@ static func offline_gain() -> void:
 	var parts = []; var RN = _g("RES_NAMES")
 	for k in ["wood", "rice", "planks", "buns", "troops", "coins"]:
 		var d = floor(J.num(S.res.get(k)) - J.num(before.get(k)))
-		if d > 0: parts.append("%s +%s" % [J.str(RN[k]), fmt(d)])
+		if d > 0: parts.append("%s +%s" % [I.t(RN[k]), fmt(d)])
 	S["last"] = J.now()
 	if parts.size() > 0:
-		J.mc(_g("Story"), "queue", [{"style": "sys", "lines": [["系統", "親，你離開了 %d 小時 %d 分鐘。鬼怪們沒有偷懶哦～（最多計 8 小時）" % [int(floor(sec / 3600)), int(floor(fmod(sec, 3600) / 60))]], ["旁白", "離線收益：" + "，".join(parts)]]}])
+		J.mc(_g("Story"), "queue", [{"style": "sys", "lines": [["系統", I.f("親，你離開了 %d 小時 %d 分鐘。鬼怪們沒有偷懶哦～（最多計 8 小時）", [int(floor(sec / 3600)), int(floor(fmod(sec, 3600) / 60))])], ["旁白", I.t("離線收益：") + I.join(parts, "，")]]}])
 
 
 # ================= 第二段：村子邏輯（Village）=================
@@ -479,8 +480,8 @@ static func v_craft(this_, bid, n) -> void:
 	var S = _S(); var b = J.str(bid); var nn = J.i32(n); if nn == 0: nn = 1
 	nn = maxi(1, nn)
 	var src = "wood" if b == "plank" else "rice"; var can = floor(J.num(S.res[src]) / 4); var RN = _g("RES_NAMES"); var H = this_.hero
-	if can < 1: _float(H.x, J.num(H.y) - 60, "%s不夠（要 4）" % J.str(RN[src]), "#ff9a9a"); return
-	if can < nn: _float(H.x, J.num(H.y) - 60, "材料只夠做 %s 份" % J.str(can), "#ffb37a")
+	if can < 1: _float(H.x, J.num(H.y) - 60, I.f("%s不夠（要 4）", [I.t(RN[src])]), "#ff9a9a"); return
+	if can < nn: _float(H.x, J.num(H.y) - 60, I.f("材料只夠做 %s 份", [J.str(can)]), "#ffb37a")
 	var p = _g("POS")[b]
 	J.mc(this_, "walkTo", [J.num(p[0]) + (40.0 if b == "plank" else -40.0), J.num(p[1]) + 14, {"kind": "craft", "bid": b, "n": float(nn), "want": float(nn), "done": 0.0, "short": can < nn, "dur": 0.9}])
 
@@ -571,7 +572,7 @@ static func v_do_act(this_, dt: float) -> void:
 			var plank = J.str(a.bid) == "plank"; var src = "wood" if plank else "rice"; var out = "planks" if plank else "bao"   # [chain] 包子鋪親手包 = 普通包子
 			if J.num(S.res[src]) < 4:
 				H["act"] = null
-				_float(H.x, J.num(H.y) - 60, ("%s用完了，做好 %s 份" % [J.str(RN[src]), J.str(a.done)]) if J.t(a.done) else "%s不夠（要 4）" % J.str(RN[src]), "#ff9a9a"); return
+				_float(H.x, J.num(H.y) - 60, I.f("%s用完了，做好 %s 份", [I.t(RN[src]), J.str(a.done)]) if J.t(a.done) else I.f("%s不夠（要 4）", [I.t(RN[src])]), "#ff9a9a"); return
 			S.res[src] = J.num(S.res[src]) - 4
 			if plank: S.res[out] = J.num(S.res[out]) + 2
 			else: CM.add("m_bao", 2)   # [chain]
@@ -579,14 +580,14 @@ static func v_do_act(this_, dt: float) -> void:
 			if not plank: load("res://game/onboard/ghost_intro.gd").ev("gi_eguiking")   # [p84] 餓鬼王
 			a["done"] = J.num(a.done) + 1; a["n"] = J.num(a.n) - 1; qcheck.call()
 			var more = J.num(a.n) > 0 and J.num(S.res[src]) >= 4
-			if J.num(a.want) == 1: _float(H.x, J.num(H.y) - 60, "%s +2　好評 +1" % J.str(RN[out]), "#a8ffcf"); _fx("praise", ["craft"])
+			if J.num(a.want) == 1: _float(H.x, J.num(H.y) - 60, I.f("%s +2　好評 +1", [I.t(RN[out])]), "#a8ffcf"); _fx("praise", ["craft"])
 			elif more:
 				var tot = J.num(a.done) + minf(J.num(a.n), floor(J.num(S.res[src]) / 4)) if J.t(a.get("short")) else J.num(a.want)
 				_float(J.num(H.x) + 26, J.num(H.y) - 44, "%s %s/%s" % [J.str(RN[out]), J.str(a.done), J.str(tot)], "#ffe9a8")
 			if more: H["actT"] = 0.0; a["dur"] = 0.6; return
 			H["act"] = null
 			if J.num(a.want) > 1:
-				_float(H.x, J.num(H.y) - 66, "%s +%s　好評 +%s" % [J.str(RN[out]), J.str(J.num(a.done) * 2), J.str(a.done)], "#a8ffcf")
+				_float(H.x, J.num(H.y) - 66, I.f("%s +%s　好評 +%s", [I.t(RN[out]), J.str(J.num(a.done) * 2), J.str(a.done)]), "#a8ffcf")
 				_fx("praise", ["craft"])
 
 static func v_hero_pose(this_) -> Array:
@@ -1251,7 +1252,7 @@ static func _left(cd: float, at) -> float: return maxf(0, cd - (J.now() - J.num(
 
 static func post_label(pp) -> String:
 	var ps = J.str(pp); var P = _g("POSTS")
-	if pp != null and P.has(ps): return "打工：" + J.str(P[ps].name)
+	if pp != null and P.has(ps): return I.t("打工：") + I.t(P[ps].name)
 	if ps == "street" or ps.begins_with("boss:"): return "陽間站崗中"
 	if ps.begins_with("tower"): return "樓裡有鬼出更中"
 	return "出外工作中"
@@ -1281,7 +1282,7 @@ static func ui_refresh(this_) -> void:
 	p(_q("#lv"), "textContent", S.lv)
 	var need = J.num(J.mc(F, "expNeed", [S.lv]))
 	p(J.gp(_q("#expbar i"), "style"), "width", J.add(100.0 if J.num(S.lv) >= 20 else minf(100, J.num(S.exp) / need * 100), "%"))
-	p(_q("#exptxt"), "textContent", "好評 MAX" if J.num(S.lv) >= 20 else "好評 %s/%s" % [_c("fmt", [S.exp]), _c("fmt", [need])])
+	p(_q("#exptxt"), "textContent", "好評 MAX" if J.num(S.lv) >= 20 else I.f("好評 %s/%s", [_c("fmt", [S.exp]), _c("fmt", [need])]))
 	var cap = J.num(J.mc(F, "cap", []))
 	for k in ["wood", "rice", "planks", "buns"]:
 		var e = _q("#r-" + k); p(e, "textContent", _c("fmt", [S.res[k]])); _cls(J.gp(e, "parentElement"), "toggle", ["full", J.num(S.res[k]) >= cap - 0.5])
@@ -1289,8 +1290,8 @@ static func ui_refresh(this_) -> void:
 	var Q = _g("Quest"); var q = J.mc(Q, "cur", []); var qb = _q("#quest")
 	if J.t(q):
 		var ab = J.mc(Q, "progress", [q]); var a = J.num(ab[0]); var b = J.num(ab[1])
-		p(qb, "innerHTML", "<b>主線</b><span>%s</span><em>%s/%s</em>" % [J.str(J.gp(q, "text")), J.str(minf(a, b)), J.str(b)]); _cls(qb, "toggle", ["done", a >= b])
-	else: p(qb, "innerHTML", "<b>主線</b><span>%s</span>" % ("第一季完。村子由你慢慢經營。" if J.t(S.get("ended")) else "—"))
+		p(qb, "innerHTML", I.f("<b>主線</b><span>%s</span><em>%s/%s</em>", [I.t(J.gp(q, "text")), J.str(minf(a, b)), J.str(b)])); _cls(qb, "toggle", ["done", a >= b])
+	else: p(qb, "innerHTML", I.f("<b>主線</b><span>%s</span>", [I.t("第一季完。村子由你慢慢經營。" if J.t(S.get("ended")) else "—")]))
 	var ch = J.num(S.chests.g) + J.num(S.chests.b) + J.num(S.chests.p)
 	p(_q("#nav [data-t=chest] i"), "textContent", ch if ch else ""); p(J.gp(_q("#nav [data-t=chest] i"), "style"), "display", "" if ch else "none")
 	for b in _qa("#nav button"):
@@ -1324,35 +1325,35 @@ static func ui_bld_effect(id) -> String:
 	var L = func(a: String) -> String: return "<div class=\"eff\">%s</div>" % a
 	var fm = func(k): return J.str(J.mc(F, k, []))
 	match sid:
-		"house": return L.call("其他建築最高可升到 Lv %s" % J.str(S.bld.house))
-		"wood": return L.call("每崗產量 ×%s　崗位 %s　目前 槐木 +%s/分" % [_tofix(J.mc(F, "mult", ["wood"])), J.str(J.mc(F, "slots", ["wood"])), _tofix(r.wood)])
-		"rice": return L.call("每崗產量 ×%s　崗位 %s　目前 糯米 +%s/分" % [_tofix(J.mc(F, "mult", ["rice"])), J.str(J.mc(F, "slots", ["rice"])), _tofix(r.rice)])
-		"plank": return L.call("崗位 %s　目前 棺材板 +%s/分（耗槐木 %s/分）<br>藍箱可開出 棺材板 %s" % [J.str(J.mc(F, "slots", ["plank"])), _tofix(r.planks), _tofix(r.woodUse), J.str(J.gp(J.mc(F, "chestGain", ["b"]), "planks"))])
-		"bun": return L.call("崗位 %s　目前 普通包子 +%s/分（耗糯米 %s/分）<br>普通包子送去移動村「嘆氣蒸籠」先蒸得成壽包<br>綠箱可開出 壽包 %s" % [J.str(J.mc(F, "slots", ["bun"])), _tofix(r.get("bao", 0.0)), _tofix(r.riceUse), J.str(J.gp(J.mc(F, "chestGain", ["g"]), "buns"))])   # [chain]
-		"store": return L.call("槐木、糯米、棺材板、壽包 存放上限：%s" % _c("fmt", [J.mc(F, "cap", [])]))
-		"home": return L.call("雜鬼名額 %s　遊魂自願當陰兵 +%s/分　陰兵上限 %s" % [fm.call("rosterCap"), _tofix(r.troops), _c("fmt", [J.mc(F, "troopCap", [])])])
+		"house": return L.call(I.f("其他建築最高可升到 Lv %s", [J.str(S.bld.house)]))
+		"wood": return L.call(I.f("每崗產量 ×%s　崗位 %s　目前 槐木 +%s/分", [_tofix(J.mc(F, "mult", ["wood"])), J.str(J.mc(F, "slots", ["wood"])), _tofix(r.wood)]))
+		"rice": return L.call(I.f("每崗產量 ×%s　崗位 %s　目前 糯米 +%s/分", [_tofix(J.mc(F, "mult", ["rice"])), J.str(J.mc(F, "slots", ["rice"])), _tofix(r.rice)]))
+		"plank": return L.call(I.f("崗位 %s　目前 棺材板 +%s/分（耗槐木 %s/分）<br>藍箱可開出 棺材板 %s", [J.str(J.mc(F, "slots", ["plank"])), _tofix(r.planks), _tofix(r.woodUse), J.str(J.gp(J.mc(F, "chestGain", ["b"]), "planks"))]))
+		"bun": return L.call(I.f("崗位 %s　目前 普通包子 +%s/分（耗糯米 %s/分）<br>普通包子送去移動村「嘆氣蒸籠」先蒸得成壽包<br>綠箱可開出 壽包 %s", [J.str(J.mc(F, "slots", ["bun"])), _tofix(r.get("bao", 0.0)), _tofix(r.riceUse), J.str(J.gp(J.mc(F, "chestGain", ["g"]), "buns"))]))   # [chain]
+		"store": return L.call(I.f("槐木、糯米、棺材板、壽包 存放上限：%s", [_c("fmt", [J.mc(F, "cap", [])])]))
+		"home": return L.call(I.f("雜鬼名額 %s　遊魂自願當陰兵 +%s/分　陰兵上限 %s", [fm.call("rosterCap"), _tofix(r.troops), _c("fmt", [J.mc(F, "troopCap", [])])]))
 		"camp":
 			var ws = J.iter(_c("workersAt", ["camp"]))
-			var h = L.call("練習速度 ×%s　崗位 %s　耗普通包子 %s/分<br>嚇功越高：回陽間招式更嚇人、更省陰氣；戰鬥嚇法更痛。" % [_tofix(J.mc(F, "mult", ["camp"])), J.str(J.mc(F, "slots", ["camp"])), _tofix(r.bunUse)])
+			var h = L.call(I.f("練習速度 ×%s　崗位 %s　耗普通包子 %s/分<br>嚇功越高：回陽間招式更嚇人、更省陰氣；戰鬥嚇法更痛。", [_tofix(J.mc(F, "mult", ["camp"])), J.str(J.mc(F, "slots", ["camp"])), _tofix(r.bunUse)]))
 			if ws.size():
 				var RW = _g("Rework"); var parts = []
 				for g in ws:
 					var lv = J.mc(RW, "drillLv", [g.k]); var nx = J.mc(RW, "drillNext", [g.k])
-					parts.append("%s 嚇功 Lv%s%s" % [J.str(g.name), J.str(lv), ("（%s/%s）" % [J.str(floor(J.num(J.mc(RW, "drillXp", [g.k])))), J.str(nx)]) if J.t(nx) else "（滿）"])
+					parts.append(I.f("%s 嚇功 Lv%s%s", [I.nm(g.name), J.str(lv), I.paren("%s/%s" % [J.str(floor(J.num(J.mc(RW, "drillXp", [g.k])))), J.str(nx)]) if J.t(nx) else I.t("（滿）")]))
 				h += "<br>" + "　".join(parts)
 			return h
 		"barracks": return L.call(BK().effect_text())   # [barracks]
 	return ""
 static func ui_post_stat_txt(g, post) -> String:
 	var s = J.num(_g("POSTS")[J.str(post)].stat); var F = _g("F")
-	return "%s %s" % [J.str(_g("STAT_NAMES")[int(s)]), J.str(J.mc(F, "stat", [g, s]))] if s >= 0 else "等級 %s" % J.str(J.mc(F, "glv", [g]))
+	return "%s %s" % [I.t(_g("STAT_NAMES")[int(s)]), J.str(J.mc(F, "stat", [g, s]))] if s >= 0 else I.f("等級 %s", [J.str(J.mc(F, "glv", [g]))])
 
 static func ui_open_building(this_, id) -> void:
 	if _nat_menu(["bld", id]): return
 	m(this_, "sheet", [J.gp(_g("BUILDINGS")[J.str(id)], "name"), "<p class=\"desc\">%s</p>" % J.str(J.gp(_g("BUILDINGS")[J.str(id)], "desc")), null])
 static func ui_pick_worker(this_, post, back) -> void:
 	if _nat_menu(["pick", post, back]): return
-	m(this_, "sheet", ["派人：" + J.str(_g("POSTS")[J.str(post)].name), "", null])
+	m(this_, "sheet", [I.t("派人：") + I.t(_g("POSTS")[J.str(post)].name), "", null])
 static func ui_open_roster(this_) -> void:
 	if _nat_menu(["roster"]): return
 	m(this_, "sheet", ["鬼怪名冊", "", null]); this_["sheetRefresh"] = null
@@ -1374,8 +1375,8 @@ static func _pool_names() -> String:
 	var FD = _g("FODDER"); var S = _S(); var out = []
 	for k in J.keys(FD):
 		var u = J.gp(FD[k], "unlock")
-		if not J.t(u) or J.t(S.cleared.get(J.str(u))): out.append(J.str(FD[k].name))
-	return "、".join(out)
+		if not J.t(u) or J.t(S.cleared.get(J.str(u))): out.append(I.t(FD[k].name))
+	return I.join(out, "、")
 static func n_bld(id) -> Dictionary:
 	var S = _S(); var F = _g("F"); var sid = J.str(id); var b = _g("BUILDINGS")[sid]; var lv = J.num(S.bld.get(sid)) if J.t(S.bld.get(sid)) else 0.0
 	var FL = _g("FLAVOR")
@@ -1430,7 +1431,7 @@ static func n_bld_act(id, a, arg):
 		if not J.t(_c("canPay", [B.build])): _why(load("res://game/onboard/need.gd").bld_why(sid, "build")); load("res://game/onboard/ghost_intro.gd").on_cost_fail(B.build); return null   # [p56] 缺料講清楚；[p84] 冥幣唔夠→窮鬼
 		_c("pay", [B.build])
 		if load("res://game/build/bq.gd").start(sid, "build", 1, "old"): return null   # [p85] 要時間：入隊，時間到先建好
-		_snd("build"); S.bld[sid] = 1.0; _c("gainExp", [15.0]); _fx("banner", ["%s 建好了！" % J.str(B.name)]); J.mc(_g("Quest"), "check", []); BK().on_built(sid)   # [barracks] 兵營第一次建成劇情
+		_snd("build"); S.bld[sid] = 1.0; _c("gainExp", [15.0]); _fx("banner", [I.f("%s 建好了！", [I.t(B.name)])]); J.mc(_g("Quest"), "check", []); BK().on_built(sid)   # [barracks] 兵營第一次建成劇情
 		load("res://ui/juice.gd").celebrate_banner(true)   # [juice] 建成：粒子＋彈＋震機
 	if act == "up":
 		if load("res://game/build/bq.gd").is_busy(sid): return null   # [p85] 升級中
@@ -1438,7 +1439,7 @@ static func n_bld_act(id, a, arg):
 		if not J.t(_c("canPay", [c])) or J.num(S.bld[sid]) >= J.num(J.mc(F, "bldMax", [id])): _why(load("res://game/onboard/need.gd").bld_why(sid, "up")); load("res://game/onboard/ghost_intro.gd").on_cost_fail(c); return null   # [p56]；[p84] 窮鬼
 		_c("pay", [c])
 		if load("res://game/build/bq.gd").start(sid, "up", int(J.num(S.bld[sid])) + 1, "old"): return null   # [p85] 升級要時間
-		_snd("build"); S.bld[sid] = J.num(S.bld[sid]) + 1; _c("gainExp", [10 + 8 * J.num(S.bld[sid])]); _fx("banner", ["%s 升到 Lv %s" % [J.str(B.name), J.str(S.bld[sid])]]); J.mc(_g("Quest"), "check", [])
+		_snd("build"); S.bld[sid] = J.num(S.bld[sid]) + 1; _c("gainExp", [10 + 8 * J.num(S.bld[sid])]); _fx("banner", [I.f("%s 升到 Lv %s", [I.t(B.name), J.str(S.bld[sid])])]); J.mc(_g("Quest"), "check", [])
 		load("res://ui/juice.gd").celebrate_banner(false)   # [juice] 升級：粒子
 	if act == "craft":
 		m(UI, "close"); J.mc(_V(), "craft", [id, J.num(arg) if J.t(J.num(arg)) else 1.0]); return "close"
@@ -1446,11 +1447,11 @@ static func n_bld_act(id, a, arg):
 		load("res://game/joss/joss_ui.gd").open_next(); return "close"
 	if act == "recruit":
 		if not J.t(_c("canPay", [J.mc(F, "recruitCost", [])])) or J.num(_c("fodderCount")) >= J.num(J.mc(F, "rosterCap", [])): _why(load("res://game/onboard/need.gd").recruit_why()); return null   # [p56] 招魂失敗講清楚
-		_snd("whoosh"); _c("pay", [J.mc(F, "recruitCost", [])]); var g = _c("recruitFodder", [false]); S.cnt["recruit"] = J.num(S.cnt.recruit) + 1; _fx("toast", ["招來了 <b>%s</b>（%s）" % [J.str(g.name), J.str(g.q)]]); J.mc(_g("Quest"), "check", [])
+		_snd("whoosh"); _c("pay", [J.mc(F, "recruitCost", [])]); var g = _c("recruitFodder", [false]); S.cnt["recruit"] = J.num(S.cnt.recruit) + 1; _fx("toast", [I.f("招來了 <b>%s</b>（%s）", [I.nm(g.name), I.t(g.q)])]); J.mc(_g("Quest"), "check", [])
 	if act == "feast":
 		_snd("gong"); S.res["buns"] = J.num(S.res.buns) - 300; S["feastAt"] = J.now(); S.cnt["feast"] = J.num(S.cnt.feast) + 1; _c("gainExp", [150.0])
 		if J.num(_c("fodderCount")) < J.num(J.mc(F, "rosterCap", [])):
-			var g = _c("recruitFodder", [true]); _fx("toast", ["鬼節宴請來了稀客 <b>%s</b>（紫）！好評 +150" % J.str(g.name)])
+			var g = _c("recruitFodder", [true]); _fx("toast", [I.f("鬼節宴請來了稀客 <b>%s</b>（紫）！好評 +150", [I.nm(g.name)])])
 		else:
 			S.chests["p"] = J.num(S.chests.p) + 1; _fx("toast", ["鬼節宴賓客滿座，可惜村裡住不下了。客人留下一個<b>紫箱</b>就走了。好評 +150"])
 		J.mc(_g("Quest"), "check", [])
@@ -1483,7 +1484,7 @@ static func n_pick(post) -> Dictionary:
 		var d = GH.get(J.str(g.k)); var fb = J.gp(d, "forbid") if d != null else null; var isfb = fb != null and J.iter(fb).has(ps)
 		var oth = []
 		for i in [0, 1, 2]: if float(i) != s: oth.append(J.str(SN[i]) + J.str(J.mc(F, "stat", [g, float(i)])))
-		out.append({"id": g.id, "k": g.k, "name": g.name, "q": g.q, "key": J.mc(F, "stat", [g, s]) if s >= 0 else J.mc(F, "glv", [g]), "lv": J.mc(F, "glv", [g]), "other": " ".join(oth), "where": BK().where_txt(g, post_label(g.post).trim_prefix("打工：") if J.t(g.get("post")) else "閒著"), "fb": isfb})   # [barracks]
+		out.append({"id": g.id, "k": g.k, "name": g.name, "q": g.q, "key": J.mc(F, "stat", [g, s]) if s >= 0 else J.mc(F, "glv", [g]), "lv": J.mc(F, "glv", [g]), "other": " ".join(oth), "where": BK().where_txt(g, post_label(g.post).trim_prefix(I.t("打工：")) if J.t(g.get("post")) else "閒著"), "fb": isfb})   # [barracks]
 	return {"name": PD.name, "stat": SN[int(s)] if s >= 0 else "等級", "list": out}
 static func n_pick_do(post, gid) -> void:
 	var g = _c("ghostById", [gid])
@@ -1517,7 +1518,7 @@ static func n_roster() -> Dictionary:
 			"where": post_label(g.post) if J.t(g.get("post")) else ("村長本人" if J.str(g.k) == "afu" else "閒著"), "afu": J.str(g.k) == "afu", "maxed": lv >= cap, "cost": cost, "pay": lv_pay(lv), "payTxt": pay_plain(lv_pay(lv)), "canUp": can_pay(lv_pay(lv)), "canRel": J.str(g.q) != "名" and J.str(g.q) != "主", "extra": [], "alpha": 1.0, "gold": false}
 		if _has("Chatter") and (J.str(g.q) == "藍" or J.str(g.q) == "紫"):
 			var CH = _g("Chatter"); var ar = J.mc(CH, "archOf", [g])
-			if J.t(ar): e.extra.append(["#7a4a9a", "性格：%s　「%s」" % [J.str(J.gp(ar, "label")), J.str(J.mc(CH, "sample", [g])) if J.t(J.gp(CH, "sample")) else ""]])
+			if J.t(ar): e.extra.append(["#7a4a9a", I.f("性格：%s　「%s」", [I.t(J.gp(ar, "label")), I.t(J.mc(CH, "sample", [g])) if J.t(J.gp(CH, "sample")) else ""])])
 		if _has("Presence"):
 			var PR = _g("Presence"); var v = J.num(J.mc(PR, "val", [g])); var dl = J.mc(PR, "daysLeft", [g])
 			e["pres"] = J.round(v); e["presDays"] = dl; e["alpha"] = J.mc(PR, "alphaOf", [g]); e["gold"] = J.str(g.k) == "afu" and J.num(J.gp(J.mc(PR, "cst", []), "rank")) >= 5
@@ -1542,12 +1543,12 @@ static func n_roster_act(a, id) -> void:
 		S["ghosts"] = S.ghosts.filter(func(x): return not is_same(x, g))
 		S["team"] = S.team.map(func(x): return null if x != null and J.str(x) == J.str(g.id) else x)
 		if S.get("adviser") != null and J.str(S.adviser) == J.str(g.id): S["adviser"] = null
-		_fx("toast", ["%s 去投胎了。退回 冥幣 %s" % [J.str(g.name), J.str(back)]]); _c("save"); m(_ui(), "refresh")
+		_fx("toast", [I.f("%s 去投胎了。退回 冥幣 %s", [I.nm(g.name), J.str(back)])]); _c("save"); m(_ui(), "refresh")
 static func n_chests() -> Array:
 	var S = _S(); var F = _g("F")
-	return [{"k": "g", "name": "綠箱", "n": S.chests.g, "d": "開出 壽包 %s（隨包子鋪等級提升）" % J.str(J.gp(J.mc(F, "chestGain", ["g"]), "buns"))},
-		{"k": "b", "name": "藍箱", "n": S.chests.b, "d": "開出 棺材板 %s（隨棺材鋪等級提升）" % J.str(J.gp(J.mc(F, "chestGain", ["b"]), "planks"))},
-		{"k": "p", "name": "紫箱", "n": S.chests.p, "d": "開出 冥幣 %s（隨鬼宅等級提升）" % J.str(J.gp(J.mc(F, "chestGain", ["p"]), "coins"))}]
+	return [{"k": "g", "name": "綠箱", "n": S.chests.g, "d": I.f("開出 壽包 %s（隨包子鋪等級提升）", [J.str(J.gp(J.mc(F, "chestGain", ["g"]), "buns"))])},
+		{"k": "b", "name": "藍箱", "n": S.chests.b, "d": I.f("開出 棺材板 %s（隨棺材鋪等級提升）", [J.str(J.gp(J.mc(F, "chestGain", ["b"]), "planks"))])},
+		{"k": "p", "name": "紫箱", "n": S.chests.p, "d": I.f("開出 冥幣 %s（隨鬼宅等級提升）", [J.str(J.gp(J.mc(F, "chestGain", ["p"]), "coins"))])}]
 static func n_chest_open(k, all) -> void:
 	var S = _S(); var ks = J.str(k); var n = J.num(S.chests[ks]) if J.t(all) else minf(1, J.num(S.chests[ks]))
 	if not n: return
@@ -1555,7 +1556,7 @@ static func n_chest_open(k, all) -> void:
 	for i in int(n):
 		var g = J.mc(_g("F"), "chestGain", [ks])
 		for r in J.keys(g): tot[r] = (J.num(tot[r]) if tot.has(r) else 0.0) + J.num(g[r])
-	_snd("chest"); S.chests[ks] = J.num(S.chests[ks]) - n; S.cnt["chest"] = J.num(S.cnt.chest) + n; _fx("toast", ["開箱：" + J.str(_c("give", [tot]))]); _c("save"); m(_ui(), "refresh")
+	_snd("chest"); S.chests[ks] = J.num(S.chests[ks]) - n; S.cnt["chest"] = J.num(S.cnt.chest) + n; _fx("toast", [I.t("開箱：") + J.str(_c("give", [tot]))]); _c("save"); m(_ui(), "refresh")
 static func _best_backup():
 	var S = _S(); var best = null; var key = J.str(_g("SAVE_KEY"))
 	for k in ["_hi", "_bak", "_del"]:
@@ -1622,7 +1623,7 @@ static func n_codex() -> Dictionary:
 				var op = J.mc(N, "open", [k])
 				if not J.t(op): fight = op
 				elif sid != "death" or road.has(k): fight = wild
-			lst.append({"k": k, "own": own, "name": J.gp(d, "name"), "title": J.gp(d, "title"), "lore": J.gp(d, "lore"), "skill": ("【%s】%s" % [J.str(J.gp(SK[J.str(k)], "name")), J.str(J.gp(SK[J.str(k)], "desc"))]) if J.t(own) else "出沒：" + J.str(J.mc(N, "where", [k])), "fight": fight, "req": J.gp(T, "req"), "lvOk": J.num(S.lv) >= J.num(J.gp(T, "req"))})
+			lst.append({"k": k, "own": own, "name": J.gp(d, "name"), "title": J.gp(d, "title"), "lore": J.gp(d, "lore"), "skill": ("【%s】%s" % [I.t(J.gp(SK[J.str(k)], "name")), I.t(J.gp(SK[J.str(k)], "desc"))]) if J.t(own) else I.t("出沒：") + I.t(J.mc(N, "where", [k])), "fight": fight, "req": J.gp(T, "req"), "lvOk": J.num(S.lv) >= J.num(J.gp(T, "req"))})
 		o.sites.append({"name": J.gp(SITES[sid], "name"), "list": lst})
 	return o
 
@@ -1716,7 +1717,7 @@ static func start_game() -> void:
 		var ee = el
 		p(el, "onclick", func(_t, _a):
 			var ti = J.str(J.gp(ee, "title"))
-			_fx("toast", [J.str(RES_HELP.get(ti)) + ("<br>（建好民宅，遊魂才會來）" if ti == "陰兵" and not J.t(_S().bld.get("home")) else "")]); return null)
+			_fx("toast", [I.t(RES_HELP.get(ti)) + (I.t("<br>（建好民宅，遊魂才會來）") if ti == "陰兵" and not J.t(_S().bld.get("home")) else "")]); return null)
 	p(_q("#quest"), "onclick", func(_t, _a):
 		var pq = J.mc(_V(), "questTarget", []); var q = J.mc(_g("Quest"), "cur", [])
 		if J.t(q) and J.str(J.gp(q, "go")) == "roster": m(_ui(), "open", ["roster"]); return null

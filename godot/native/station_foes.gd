@@ -3,6 +3,7 @@
 # 介面同轉譯版一樣：J.G["StnFoes"] = { FOES, RES, reset, spawnTable, roll, decorate, update, draw, drawBody, drawFu, onHit, isSealed, isPaused, blocks, devMul, state(getter) }
 # W（Turf）、路人 w 都係 JS 物件：經 J.gp／J.mc 存取。隨機數用 randf()，次序同 JS 一樣（對照用 seed）。
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const PX := 1.0 / 2160.0
 const CELL := 150.0 * PX
@@ -429,7 +430,7 @@ static func draw(c, W) -> void:
 			var bx = x0 + cw + 2 * U; var by = y0 + 2 * U; var br = 12 * U
 			cs(c, "fillStyle", "rgba(40,20,0,0.9)"); cm(c, "beginPath"); cm(c, "arc", [bx, by, br, 0.0, 7.0]); cm(c, "fill"); cs(c, "strokeStyle", "#ffd45a"); cs(c, "lineWidth", 2.5 * U); cm(c, "beginPath"); cm(c, "arc", [bx, by, br, -PI / 2, -PI / 2 + 6.283 * left / n(s.dur)]); cm(c, "stroke")
 			big_txt(c, s_str(ceil(left)), bx, by + 6 * U, 17 * U, "#ffd45a", "#2a1600")
-			var lbl = T("名鬼被封印 " + s_str(ceil(left)) + " 秒", "名鬼被封印 " + s_str(ceil(left)) + " 秒") if named else T("封禁中", "封禁中")
+			var lbl = (I.t("名鬼被封印 ") + s_str(ceil(left)) + I.t(" 秒") if I.on() else T("名鬼被封印 " + s_str(ceil(left)) + " 秒", "名鬼被封印 " + s_str(ceil(left)) + " 秒")) if named else T("封禁中", "封禁中")
 			big_txt(c, lbl, cx, y0 + ch + 14 * U, 10 * U, "#ffe9a0")
 		elif t_(g(W, "bpos")):
 			var xy = P(W, J.mc(W, "bpos", [s.tgt])); var x = xy[0]; var y = xy[1]; var top = y - hh * 1.55
@@ -438,7 +439,7 @@ static func draw(c, W) -> void:
 			if SI != null:
 				var H0 = fw * 3.2; var hW = H0 * n(g(SI, "naturalWidth")) / n(g(SI, "naturalHeight")); cm(c, "save"); cs(c, "globalAlpha", end_blink); cm(c, "translate", [x, top - H0 * 0.42]); cm(c, "rotate", [sin(t * 1.8 + seed) * 0.06]); cm(c, "drawImage", [SI, -hW / 2, -H0 / 2, hW, H0]); cm(c, "restore")
 			else: draw_fu(c, x, top - fw * 2.4, fw, fw * 2.4, t, seed, end_blink)
-			var lb = "被封印 " + s_str(ceil(left)) + " 秒"
+			var lb = I.t("被封印 ") + s_str(ceil(left)) + I.t(" 秒")
 			big_txt(c, T(lb, lb), x, top - fw * 2.6, 12 * U, "#ffd45a")
 	# 解封
 	for f in (S.brk if t_(S.get("brk")) else []):

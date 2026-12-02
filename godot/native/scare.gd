@@ -14,6 +14,7 @@
 extends RefCounted
 
 const PI := 3.141592653589793
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 const PANO_ZOOM := 0.72
 const SEE_DIST := 0.7
 static var _trans = null
@@ -283,7 +284,7 @@ static func step(Sc, dt: float) -> void:
 	for f in A_(gp(Sc, "fx")):
 		if J.t(gp(f, "ghost")) and not J.t(gp(f, "caught")) and g != null and in_beam(Sc, g, n_(gp(f, "gx")), n_(gp(f, "gy"))):
 			J.sp(f, "caught", true); J.sp(gp(Sc, "caught"), gp(f, "ghost"), true); J.sp(cd, gp(f, "ghost"), 999.0); bubble(Sc, g, gp(gp(D(g), "say"), "catchG"), 2.6); mc(Sc, "react", [g, "catch"]); J.sp(f, "busted", gp(Sc, "t"))
-			mc(Sc, "float", [gp(f, "gx"), n_(gp(f, "gy")) - 0.08, J.str(gp(gp(_g("SCARE_GHOSTS"), gp(f, "ghost")), "name")) + " 被請去喝茶", "#9ad"]); add_karma(Sc, D(g), 0.0, "")
+			mc(Sc, "float", [gp(f, "gx"), n_(gp(f, "gy")) - 0.08, I.nm(gp(gp(_g("SCARE_GHOSTS"), gp(f, "ghost")), "name")) + I.t(" 被請去喝茶"), "#9ad"]); add_karma(Sc, D(g), 0.0, "")
 			if not hl(Sc): mc(Sc, "renderDock")
 	var fx2 = []
 	for f in A_(gp(Sc, "fx")):
@@ -619,7 +620,7 @@ static func boss_call(Sc, b, kind: String) -> bool:
 	var po = gp(D(b), "post")
 	if kind == "callin":
 		var c = cand[int(floor(rng(b) * cand.size()))]
-		bubble(Sc, b, J.str(gp(D(c), "name")) + "，入嚟我房！", 2.6); J.sp(b, "next", null)
+		bubble(Sc, b, I.nm(gp(D(c), "name")) + I.t("，入嚟我房！"), 2.6); J.sp(b, "next", null)
 		J.sp(b, "step", {"x": po[0], "y": po[1], "wait": 24.0, "act": "read", "arrived": hyp(n_(gp(b, "x")) - n_(po[0]), n_(gp(b, "y")) - n_(po[1])) < 0.012, "path": null, "pi": 0.0, "say": "（睇報告）企喺度等我睇完先。", "called": true})
 		if J.t(gp(gp(b, "step"), "arrived")): J.sp(b, "wait", 24.0); bubble(Sc, b, gp(gp(b, "step"), "say"), 2.4)
 		var mis = J.str(gp(D(c), "k")) == "mis"; var bf = _SP("bossFront")
@@ -630,7 +631,7 @@ static func boss_call(Sc, b, kind: String) -> bool:
 	var who = A_(sorted).slice(0, k2)
 	var names = PackedStringArray()
 	for m in who: names.append(J.str(gp(D(m), "name")))
-	bubble(Sc, b, ("、".join(names) + "，入會議室開會！") if who.size() > 1 else (names[0] + "，入會議室！"), 2.8)
+	bubble(Sc, b, (I.join(Array(names).map(func(x): return I.nm(x)), "、") + I.t("，入會議室開會！")) if who.size() > 1 else (I.nm(names[0]) + I.t("，入會議室！")), 2.8)
 	J.sp(b, "next", null); var bd = _SP("board")
 	J.sp(b, "step", {"x": bd[0], "y": bd[1], "wait": 22.0, "act": "present", "arrived": false, "path": null, "pi": 0.0, "say": "（指住白板）呢季嘅數……", "called": true, "meet": true})
 	var seats = [_SP("seat1"), _SP("seat2"), _SP("seat3")]
@@ -654,7 +655,7 @@ static func expose(Sc, v, n) -> void:
 	var vv = n_(v)
 	if J.t(n) and pano(Sc): J.sp(Sc, "expoRoom", room_of(Sc, n))
 	J.sp(Sc, "expo", minf(100.0, or_(gp(Sc, "expo"), 0.0) + vv)); J.sp(Sc, "expoT", gp(Sc, "t")); J.sp(Sc, "expoMax", maxf(or_(gp(Sc, "expoMax"), 0.0), n_(gp(Sc, "expo"))))
-	if not hl(Sc) and vv >= 5: mc(Sc, "float", [0.2, 0.06, "穿崩度 +" + J.str(jround(vv)), "#ff9a7a", 1.4])
+	if not hl(Sc) and vv >= 5: mc(Sc, "float", [0.2, 0.06, I.t("穿崩度 +") + J.str(jround(vv)), "#ff9a7a", 1.4])
 	if n_(gp(Sc, "expo")) >= E("sus") and not J.t(gp(Sc, "alert")):
 		J.sp(Sc, "alert", true)
 		for x in npcs(Sc):
@@ -672,7 +673,7 @@ static func expose(Sc, v, n) -> void:
 				if live(x) and not J.t(gp(x, "fleeing")) and not J.t(gp(D(x), "guard")): c = x; break
 		if c != null:
 			J.sp(Sc, "daoCall", gp(Sc, "t")); bubble(Sc, c, "喂？林師傅？即刻上嚟二十三樓！" if J.str(gp(D(c), "k")) == "boss" else "喂～林師傅呀？二十三樓好似有嘢……", 3.0)
-			if not hl(Sc): mc(Sc, "float", [0.5, 0.3, J.str(gp(D(c), "name")) + "打電話請咗道士！", "#ffcf6a", 2.6])
+			if not hl(Sc): mc(Sc, "float", [0.5, 0.3, I.nm(gp(D(c), "name")) + I.t("打電話請咗道士！"), "#ffcf6a", 2.6])
 static func expo_tick(Sc, dt: float) -> void:
 	var dao = null
 	for x in npcs(Sc): if J.t(gp(D(x), "daoshi")) and live(x) and not J.t(gp(x, "fleeing")): dao = x; break
@@ -688,7 +689,7 @@ static func dao_tick(Sc, n, dt: float) -> void:
 		var er = gp(Sc, "expoRoom")
 		var r = gp(gp(OM(), "RM"), er) if pano(Sc) and J.t(er) and J.str(er) != "main" else null
 		J.sp(n, "spot", [gp(r, "cx"), 0.86] if J.t(r) else ([_M(0.66), _MY(0.90)] if pano(Sc) else [0.66, 0.90])); J.sp(n, "spotRoom", gp(r, "name") if J.t(r) else null)
-		if J.t(r): bubble(Sc, n, J.str(gp(r, "name")) + "？帶路。", 2.4)
+		if J.t(r): bubble(Sc, n, I.nm(gp(r, "name")) + I.t("？帶路。"), 2.4)
 	var spot = gp(n, "spot"); var ds = J.str(gp(n, "ds"))
 	if ds == "in":
 		var dx = n_(spot[0]) - n_(gp(n, "x")); var dy = n_(spot[1]) - n_(gp(n, "y")); var dd = hyp(dx, dy); var sp = n_(gp(d, "speed")) * dt
@@ -757,12 +758,12 @@ static func use_prop(Sc, k, who) -> void:
 	if not J.t(gp(Sc, "pcd")): J.sp(Sc, "pcd", {})
 	var pcd = gp(Sc, "pcd"); var ks = J.str(k)
 	if J.t(gp(p, "group")):
-		if n_(gp(pcd, k)) > 0: toast(Sc, J.str(gp(p, "name")) + "冷卻中"); return
+		if n_(gp(pcd, k)) > 0: toast(Sc, I.nm(gp(p, "name")) + I.t("冷卻中")); return
 		if n_(gp(Sc, "mana")) < n_(gp(p, "cost")): toast(Sc, "陰氣不夠，等一下"); return
 		var rm = group_room(Sc); var RR = gp(gp(OM(), "RM"), rm) if J.t(rm) else rm
 		var anyone = false
 		for m in npcs(Sc): if not J.t(gp(m, "gone")) and not J.t(gp(m, "out")) and not J.t(gp(m, "fleeing")) and not J.t(gp(D(m), "guard")) and in_group(Sc, m, rm): anyone = true; break
-		if not anyone: toast(Sc, (J.str(gp(RR, "name")) if J.t(RR) else "呢度") + "冇人"); return
+		if not anyone: toast(Sc, (I.nm(gp(RR, "name")) if J.t(RR) else I.t("呢度")) + I.t("冇人")); return
 		if J.t(RR):
 			var v = gp(RR, "vent"); J.sp(p, "rect", [n_(J.cl(gp(OM(), "npx"), null, [v[0]])) - 0.06, J.cl(gp(OM(), "py"), null, [v[1]]), 0.12, 0.02])
 		J.sp(Sc, "mana", n_(gp(Sc, "mana")) - n_(gp(p, "cost"))); J.sp(pcd, k, gp(p, "cdT"))
@@ -772,14 +773,14 @@ static func use_prop(Sc, k, who) -> void:
 			snd("click" if ks == "lights" else "whoosh"); mc(Sc, "propParts", [k, p])
 			if pano(Sc): J.mc(OM(), "onProp", [k, null, rm])
 			elif office(Sc): J.mc(_g("OFFICE"), "onProp", [k])
-			flt(Sc, 0.5, 0.36, ((J.str(gp(RR, "name")) + "入面") if J.t(RR) else "全場") + "一齊經歷：冇人會話邊個黐線　之後單嚇 ×" + J.str(F("uneasyMul")), "#bcd4ff", 2.2)
+			flt(Sc, 0.5, 0.36, ((I.nm(gp(RR, "name")) + I.t("入面")) if J.t(RR) else I.t("全場")) + I.t("一齊經歷：冇人會話邊個黐線　之後單嚇 ×") + J.str(F("uneasyMul")), "#bcd4ff", 2.2)
 		var tg = []
 		for m in npcs(Sc): if not J.t(gp(m, "gone")) and not J.t(gp(m, "out")) and not J.t(gp(m, "fleeing")) and in_group(Sc, m, rm): tg.append(m)
 		J.sp(Sc, "_src", cx); J.sp(Sc, "_dl", 0.0); J.sp(Sc, "_group", true)
 		for m in tg: hit(Sc, m, gp(p, "type"), n_(gp(p, "base")), n_(gp(p, "tier")))
 		J.sp(Sc, "_group", false); J.sp(Sc, "_src", null); expose(Sc, E("group"), null); return
 	if not J.t(n) or J.t(gp(n, "gone")) or J.t(gp(n, "out")) or J.t(gp(n, "fleeing")) or J.t(gp(D(n), "guard")): toast(Sc, "先點一個人"); return
-	if not prop_ok(Sc, k, n): toast(Sc, J.str(gp(D(n), "name")) + "離" + J.str(gp(p, "name")) + "太遠"); return
+	if not prop_ok(Sc, k, n): toast(Sc, I.nm(gp(D(n), "name")) + I.t("離") + I.nm(gp(p, "name")) + I.t("太遠")); return
 	if n_(gp(Sc, "mana")) < n_(gp(p, "cost")): toast(Sc, "陰氣不夠，等一下"); return
 	J.sp(Sc, "mana", n_(gp(Sc, "mana")) - n_(gp(p, "cost")))
 	var r2 = gp(p, "rect"); var pr = J.t(gp(p, "r"))
@@ -794,7 +795,7 @@ static func use_prop(Sc, k, who) -> void:
 static func use_phone(Sc, n) -> void:
 	var cost = 22.0
 	if not J.t(n) or J.t(gp(n, "gone")) or not J.t(gp(D(n), "phone")): return
-	if J.t(gp(n, "out")): toast(Sc, J.str(gp(D(n), "name")) + "不在"); return
+	if J.t(gp(n, "out")): toast(Sc, I.nm(gp(D(n), "name")) + I.t("不在")); return
 	if n_(gp(Sc, "mana")) < cost: toast(Sc, "陰氣不夠，等一下"); return
 	J.sp(Sc, "mana", n_(gp(Sc, "mana")) - cost); gp(Sc, "fx").append({"kind": "phone", "life": 1.6, "n": n})
 	if not hl(Sc): snd("click")
@@ -802,7 +803,7 @@ static func use_phone(Sc, n) -> void:
 static func use_breath(Sc, n) -> void:
 	var cost = 20.0
 	if not J.t(n) or J.t(gp(n, "gone")) or J.t(gp(n, "fleeing")): return
-	if J.t(gp(n, "out")): toast(Sc, J.str(gp(D(n), "name")) + "不在"); return
+	if J.t(gp(n, "out")): toast(Sc, I.nm(gp(D(n), "name")) + I.t("不在")); return
 	if n_(gp(Sc, "mana")) < cost: toast(Sc, "陰氣不夠，等一下"); return
 	J.sp(Sc, "mana", n_(gp(Sc, "mana")) - cost); gp(Sc, "fx").append({"kind": "breath", "life": 2.4, "max": 2.4, "n": n})
 	if not hl(Sc): snd("whoosh")
@@ -818,7 +819,7 @@ static func use_ghost(Sc, k, n) -> void:
 	var cost = or_(gp(g, "cost"), 35.0); var aoe = J.t(gp(g, "aoe"))
 	if n_(gp(Sc, "mana")) < cost: toast(Sc, "陰氣不夠，等一下"); return
 	if not aoe and (not J.t(n) or J.t(gp(n, "gone"))): toast(Sc, "先點一個人"); return
-	if not aoe and J.t(gp(n, "out")): toast(Sc, J.str(gp(D(n), "name")) + "不在"); return
+	if not aoe and J.t(gp(n, "out")): toast(Sc, I.nm(gp(D(n), "name")) + I.t("不在")); return
 	var gq = n_(gpq(Sc, k)); J.sp(Sc, "mana", n_(gp(Sc, "mana")) - cost); J.sp(cd, k, jround(22 / (1 + 0.25 * (gq - 1)) * 10) / 10)
 	var gx: float; var gy: float
 	if aoe: gx = (n_(gp(Sc, "camX")) + view_w(Sc) / 2) if pano(Sc) else 0.5; gy = 0.45
@@ -873,7 +874,7 @@ static func hit(Sc, n, type, base: float, tier: float, ghostLine = null, direct 
 		J.mc(_known(Sc, dk), "add", [type])
 		var imm = gp(d, "imm"); var L = gp(imm, type) if J.t(imm) and J.t(gp(imm, type)) else gp(gp(d, "say"), "immune")
 		bubble(Sc, n, L, 2.4); var fw = gp(_g("FEAR_WORD"), type)
-		flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.2, (J.str(fw) if J.t(fw) else ty) + "？唔怕！", "#9ab", 1.6)
+		flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.2, (I.t(fw) if J.t(fw) else ty) + I.t("？唔怕！"), "#9ab", 1.6)
 		if not hl(Sc): mc(Sc, "react", [n, "rational", {"delay": _dl(Sc)}])
 		if J.t(gp(Sc, "_vis")) and not J.t(gp(Sc, "_aoe")) and not grp and witnesses(Sc, n).size(): expose(Sc, E("seen") / 2, n)
 		return
@@ -881,7 +882,7 @@ static func hit(Sc, n, type, base: float, tier: float, ghostLine = null, direct 
 	if not J.t(J.mc(KS, "has", [type])):
 		J.mc(KS, "add", [type])
 		if not hl(Sc) and is_same(n, gp(Sc, "sel")) and w:
-			mc(Sc, "renderTarget"); flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.34, "發現：" + J.str(gp(d, "name")) + "怕" + J.str(gp(_g("FEAR_WORD"), type)) + "！", "#ffb070", 1.8)
+			mc(Sc, "renderTarget"); flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.34, (I.lf("發現：{name}怕{word}！", {"name": I.nm(gp(d, "name")), "word": I.t(gp(_g("FEAR_WORD"), type))}) if I.on() else I.t("發現：") + J.str(gp(d, "name")) + I.t("怕") + J.str(gp(_g("FEAR_WORD"), type)) + "！"), "#ffb070", 1.8)
 	var m = ((F("weakSmall") if tier < 3 else 2.0) if w else (FM("small") if tier < 3 else FM("big"))) * maxf(F("habMin"), pow(F("habMul"), hab)) * (F("gain") if tier < 3 else 1.0) * (F("shakenMul") if sh else 1.0) / (1 + F("spread") * maxf(0.0, or_(gp(Sc, "_nt"), 1.0) - 1))
 	var rational = false; var burst = false
 	var before = n_(gp(n, "fear"))
@@ -912,7 +913,7 @@ static func hit(Sc, n, type, base: float, tier: float, ghostLine = null, direct 
 	if clean: gain += F("burstBonus")
 	if clean and combo >= 1: gain += F("comboPts") * 2 * combo
 	if clean and mk >= 2:
-		var b = F("noBelieve") * mk; gain += b; flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.34, "無人信佢！+" + J.str(b), "#d08cff", 2.0)
+		var b = F("noBelieve") * mk; gain += b; flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.34, I.t("無人信佢！+") + J.str(b), "#d08cff", 2.0)
 	J.sp(Sc, "kpi", n_(gp(Sc, "kpi")) + gain); J.sp(Sc, "_hab", hab)
 	if _g("ScareX") != null:
 		var gh = gp(Sc, "_ghost")
@@ -933,9 +934,9 @@ static func hit(Sc, n, type, base: float, tier: float, ghostLine = null, direct 
 	else:
 		var fl = func(): bubble(Sc, n, line, 2.2)
 		later(Sc, fl, _dl(Sc))
-	var tag = "　穿崩！" if seen else ("　（全場都見到）" if burst and pts >= 20 and aoe else ("　爆點！" if burst and pts >= 20 else ("　還沒鋪墊" if rational else ("　小動靜不夠，出大招！" if tier < 3 and before >= cap else ("　有點習慣了" if hab >= 2 else ("　怕！" if w else ("　不怕" if im else ("　餘悸未消" if sh else ""))))))))
-	flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.2, ("恐懼 +" + J.str(pts) if pts > 0 else "沒反應") + tag, "#ff9a5a" if burst else ("#ffb070" if w else ("#ffe08a" if gain > 0 else "#9ab")))
-	if combo >= 1 and pts >= 6 and not rational: flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.27, "連擊 ×" + J.str(combo + 1), "#ff7ad0", 1.4)
+	var tag = I.t("　穿崩！" if seen else ("　（全場都見到）" if burst and pts >= 20 and aoe else ("　爆點！" if burst and pts >= 20 else ("　還沒鋪墊" if rational else ("　小動靜不夠，出大招！" if tier < 3 and before >= cap else ("　有點習慣了" if hab >= 2 else ("　怕！" if w else ("　不怕" if im else ("　餘悸未消" if sh else "")))))))))
+	flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.2, (I.t("恐懼 +") + J.str(pts) if pts > 0 else I.t("沒反應")) + tag, "#ff9a5a" if burst else ("#ffb070" if w else ("#ffe08a" if gain > 0 else "#9ab")))
+	if combo >= 1 and pts >= 6 and not rational: flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.27, I.t("連擊 ×") + J.str(combo + 1), "#ff7ad0", 1.4)
 	if not hl(Sc) and pts >= 12:
 		var pp = pts; var fs = func(): J.sp(Sc, "shake", maxf(n_(gp(Sc, "shake")), minf(0.7, pp / 60)))
 		later(Sc, fs, _dl(Sc))
@@ -982,7 +983,7 @@ static func perceive(Sc, n, pts: float, rational: bool, seen: bool, wits: Array,
 		expose(Sc, E("seen") + E("perWit") * (wits.size() - 1) + (E("repeat") if or_(gp(Sc, "_hab"), 0.0) >= 1 else 0.0), n)
 		var names = PackedStringArray()
 		for w in wits: names.append(J.str(gp(D(w), "name")))
-		flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.3, "穿崩！" + "、".join(names) + "望到 −" + J.str(F("seenPen")), "#ff8a7a", 2.0)
+		flt(Sc, gp(n, "x"), n_(gp(n, "y")) - 0.3, I.t("穿崩！") + I.join(Array(names).map(func(x): return I.nm(x)), "、") + I.t("望到 −") + J.str(F("seenPen")), "#ff8a7a", 2.0)
 		for w in wits:
 			if J.t(gp(D(w), "guard")): continue
 			J.sp(w, "fear", maxf(n_(gp(w, "fear")), minf(99.0, n_(gp(w, "fear")) + F("witFear")))); J.sp(w, "peak", maxf(n_(gp(w, "peak")), n_(gp(w, "fear"))))
@@ -1057,9 +1058,9 @@ static func render_dock(Sc) -> void:
 		var ts = A_(gp(g, "types")) if J.t(gp(g, "types")) else [gp(g, "type")]
 		var tw = PackedStringArray()
 		for t in ts:
-			var w = gp(_g("FEAR_WORD"), t); tw.append(J.str(w).right(2) if J.t(w) else J.str(t))
+			var w = gp(_g("FEAR_WORD"), t); tw.append((J.str(w).right(2) if not I.on() else I.t(w)) if J.t(w) else J.str(t))
 		h += "<button class=\"sc-gb %s %s\" data-k=\"%s\"><canvas data-por=\"%s\"></canvas><i class=\"cd\"></i><b>%s</b><small>%s</small></button>" % ["arm" if J.seq(gp(Sc, "armed"), k) else "", "caught" if J.t(c) else "", J.str(k), J.str(k), J.str(gp(g, "skill")),
-			"喝茶中" if J.t(c) else J.str(gp(g, "name")) + "・" + "／".join(tw) + ("・全場" if J.t(gp(g, "aoe")) else "")]
+			I.t("喝茶中") if J.t(c) else I.nm(gp(g, "name")) + I.dot() + "／".join(tw) + (I.t("・全場") if J.t(gp(g, "aoe")) else "")]
 	var dock = Q("#sc-dock")
 	J.sp(dock, "innerHTML", room + h)
 	J.cl(_g("paintPortraits"), null, [Q("#sc-dock")])
@@ -1088,9 +1089,9 @@ static func render_target(Sc) -> void:
 	var html = "<div class=\"sc-who\"><small>點場景裡的人，或發光的東西。</small></div>"
 	if n != null:
 		var d = D(n)
-		html = "<div class=\"sc-who\"><b>%s</b><small>%s</small>%s<button class=\"btn sm gold\" id=\"sc-br\" %s>背後呼氣</button></div><div class=\"sc-prof\" style=\"font-size:13px;line-height:1.5;padding:4px 2px 2px;opacity:.95\">%s</div>" % [
-			J.str(gp(d, "name")), ("已經走了" if J.t(gp(n, "left")) else "暫時不在") if J.t(gp(n, "out")) else J.str(gp(d, "role")),
-			("<button class=\"btn sm\" id=\"sc-peek\">偷看手機</button><button class=\"btn sm gold\" id=\"sc-wa\" %s>傳訊息</button>" % off) if J.t(gp(d, "phone")) else "", off, J.str(mc(Sc, "profile", [n]))]
+		html = I.f("<div class=\"sc-who\"><b>%s</b><small>%s</small>%s<button class=\"btn sm gold\" id=\"sc-br\" %s>背後呼氣</button></div><div class=\"sc-prof\" style=\"font-size:13px;line-height:1.5;padding:4px 2px 2px;opacity:.95\">%s</div>", [
+			I.nm(gp(d, "name")), I.t(("已經走了" if J.t(gp(n, "left")) else "暫時不在") if J.t(gp(n, "out")) else J.str(gp(d, "role"))),
+			I.f("<button class=\"btn sm\" id=\"sc-peek\">偷看手機</button><button class=\"btn sm gold\" id=\"sc-wa\" %s>傳訊息</button>", [off]) if J.t(gp(d, "phone")) else "", off, J.str(mc(Sc, "profile", [n]))])
 	J.sp(Q("#sc-target"), "innerHTML", html)
 	if n != null and J.t(gp(D(n), "phone")):
 		J.sp(Q("#sc-peek"), "onclick", func(_t = null, _a2 = null): mc(Sc, "peek", [n]); return null)
@@ -1104,11 +1105,11 @@ static func profile(Sc, n) -> String:
 	if not J.t(K): K = J.new_("Set", [])
 	var hid = A_(gp(d, "hide")) if J.t(gp(d, "hide")) else []
 	var w = PackedStringArray()
-	for t in A_(gp(d, "weak")): w.append("？" if hid.has(t) and not J.t(J.mc(K, "has", [t])) else fw(t))
+	for t in A_(gp(d, "weak")): w.append("？" if hid.has(t) and not J.t(J.mc(K, "has", [t])) else I.t(fw(t)))
 	var im = PackedStringArray()
-	for t in A_(gp(d, "immune")): im.append(fw(t))
-	var ims = "、".join(im)
-	return "怕：<b style=\"color:#ffb070\">%s</b>　唔怕：<b style=\"color:#9ab\">%s</b>%s" % ["、".join(w), ims if ims != "" else "—", "（全場燈／冷氣都唔怕）" if J.t(gp(_g("GROUP_IMMUNE"), gp(d, "k"))) else ""]
+	for t in A_(gp(d, "immune")): im.append(I.t(fw(t)))
+	var ims = I.join(Array(im), "、")
+	return I.f("怕：<b style=\"color:#ffb070\">%s</b>　唔怕：<b style=\"color:#9ab\">%s</b>%s", [I.join(Array(w), "、"), ims if ims != "" else "—", I.t("（全場燈／冷氣都唔怕）") if J.t(gp(_g("GROUP_IMMUNE"), gp(d, "k"))) else ""])
 
 static func peek(Sc, n) -> void:
 	var d = D(n); var K = _known(Sc, gp(d, "k"))
@@ -1117,7 +1118,7 @@ static func peek(Sc, n) -> void:
 	J.sp(Sc, "paused", true)
 	var p = Q("#sc-phone"); var ms = ""
 	for m in A_(gp(d, "chat")): ms += "<div class=\"sc-m %s\"><i>%s・%s</i>%s</div>" % ["me" if J.seq(m[0], gp(d, "name")) else "", J.str(m[0]), J.str(m[1]), J.str(m[2])]
-	J.sp(p, "innerHTML", "<div class=\"sc-ph\"><div class=\"sc-ph-h\">%s 的手機<button id=\"sc-ph-x\">✕</button></div><div class=\"sc-ph-b\">%s</div><div class=\"sc-ph-f\">偷看的時候，時間是停的。</div></div>" % [J.str(gp(d, "name")), ms])
+	J.sp(p, "innerHTML", I.f("<div class=\"sc-ph\"><div class=\"sc-ph-h\">%s 的手機<button id=\"sc-ph-x\">✕</button></div><div class=\"sc-ph-b\">%s</div><div class=\"sc-ph-f\">偷看的時候，時間是停的。</div></div>", [I.nm(gp(d, "name")), ms]))
 	J.mc(gp(p, "classList"), "add", ["on"])
 	J.sp(Q("#sc-ph-x"), "onclick", func(_t = null, _a2 = null):
 		J.mc(gp(p, "classList"), "remove", ["on"]); J.sp(Sc, "paused", false); J.sp(Sc, "last", J.S_performance_("now", [])); return null)
@@ -1136,13 +1137,13 @@ static func hud(Sc) -> void:
 	var mins = minf(360.0, floor(t_(Sc) / n_(_g("NIGHT_SEC")) * 360))
 	var hs = str(int(floor(mins / 60))).pad_zeros(2); var ms = str(int(floor(fmod(mins, 60.0) / 10) * 10)).pad_zeros(2)
 	if J.t(gp(Sc, "_nat")): return
-	J.sp(Q("#sc-clock"), "textContent", hs + ":" + ms); J.sp(Q("#sc-kpi"), "textContent", "驚嚇 " + J.str(gp(Sc, "kpi")))
+	J.sp(Q("#sc-clock"), "textContent", hs + ":" + ms); J.sp(Q("#sc-kpi"), "textContent", I.t("驚嚇 ") + J.str(gp(Sc, "kpi")))
 	J.sp(gp(Q("#sc-mana i"), "style"), "width", J.str(gp(Sc, "mana")) + "%")
 	if pano(Sc): J.mc(OM(), "mapTick", [Sc])
 	var SP = _g("SCARE_PROPS")
 	for b in qsa(Q("#sc-dock"), ".sc-room"):
 		var k = gp(gp(b, "dataset"), "p"); var pcd = gp(Sc, "pcd"); var c = or_(gp(pcd, k), 0.0) if J.t(pcd) else 0.0
-		J.sp(J.mc(b, "querySelector", ["small"]), "textContent", ("冷卻 " + J.str(ceil(c)) + " 秒") if c > 0 else ((J.str(gp(cam_room(Sc), "name")) if pano(Sc) else "全場") + "・" + J.str(gp(gp(SP, k), "cost"))))
+		J.sp(J.mc(b, "querySelector", ["small"]), "textContent", (I.t("冷卻 ") + J.str(ceil(c)) + I.t(" 秒")) if c > 0 else ((I.t(gp(cam_room(Sc), "name")) if pano(Sc) else I.t("全場")) + I.dot() + J.str(gp(gp(SP, k), "cost"))))
 		J.sp(gp(b, "style"), "opacity", 0.5 if c > 0 or n_(gp(Sc, "mana")) < n_(gp(gp(SP, k), "cost")) else 1.0)
 	for b in qsa(Q("#sc-dock"), ".sc-gb"):
 		var k = gp(gp(b, "dataset"), "k"); var c = gp(gp(Sc, "cd"), k); var ca = J.t(gp(gp(Sc, "caught"), k))
@@ -1488,7 +1489,7 @@ static func draw(Sc, t: float) -> void:
 			var pw = 110.0; var pr = minf(1.0, or_(gp(n, "prog"), 0.0)); var fy = pt(Sc, n_(gp(n, "x")), n_(gp(n, "y")))[1] + 10
 			ctx.save(); ctx.fillStyle = "rgba(0,0,0,.72)"; ctx.fillRect(x - pw / 2 - 3, fy, pw + 6, 26.0); ctx.fillStyle = "#4a3a10"; ctx.fillRect(x - pw / 2, fy + 16, pw, 6.0); ctx.fillStyle = "#ffd36a"; ctx.fillRect(x - pw / 2, fy + 16, pw * pr, 6.0)
 			ctx.font = "800 11px sans-serif"; ctx.textAlign = "center"; ctx.fillStyle = "#ffe9a8"
-			ctx.fillText("做法中 " + S(jround(pr * 100)) + "%" + ("・嚇親停咗" if n_(gp(n, "fear")) >= 50 else ("・冇動靜慢咗" if or_(gp(Sc, "expo"), 0.0) < 25 else "")), x, fy + 12); ctx.restore()
+			ctx.fillText(I.mark(I.t("做法中 ") + S(jround(pr * 100)) + "%" + I.t("・嚇親停咗" if n_(gp(n, "fear")) >= 50 else ("・冇動靜慢咗" if or_(gp(Sc, "expo"), 0.0) < 25 else ""))), x, fy + 12); ctx.restore()
 		var mark = "" if (nat and tagf != null) else ("!!!" if J.t(gp(n, "fleeing")) else ("！" if n_(gp(n, "fear")) >= 50 else ("？" if n_(gp(n, "fear")) >= 25 else "")))
 		if mark != "":
 			ctx.font = "700 11px sans-serif"; ctx.save(); ctx.translate(x + n_(ctx.measureText(S(gp(d, "name"))).width) / 2 + (16.0 if mark.length() > 1 else 10.0), by - 3 - absf(sin(t * 6)) * 2)
@@ -1506,7 +1507,7 @@ static func draw(Sc, t: float) -> void:
 	var e = minf(100.0, or_(gp(Sc, "expo"), 0.0)); var bx = 10.0; var by2 = n_(gp(Sc, "H")) - 34 if pano(Sc) else 10.0; var bw = 132.0; var bh = 9.0
 	ctx.save(); ctx.fillStyle = "rgba(0,0,0,.62)"; ctx.fillRect(bx - 4, by2 - 4, bw + 8, bh + 22)
 	ctx.font = "700 11px sans-serif"; ctx.textAlign = "left"; ctx.fillStyle = "#ff8a6a" if e >= E("call") else ("#ffcf6a" if e >= E("sus") else "#cfe8d8")
-	ctx.fillText("穿崩度 " + S(jround(e)) + ("　道士到！" if J.t(gp(Sc, "daoIn")) else ("　請咗道士" if J.t(gp(Sc, "daoCall")) else ("　有人起疑" if J.t(gp(Sc, "alert")) else ""))), bx, by2 + 8)
+	ctx.fillText(I.mark(I.t("穿崩度 ") + S(jround(e)) + I.t("　道士到！" if J.t(gp(Sc, "daoIn")) else ("　請咗道士" if J.t(gp(Sc, "daoCall")) else ("　有人起疑" if J.t(gp(Sc, "alert")) else "")))), bx, by2 + 8)
 	ctx.fillStyle = "rgba(255,255,255,.15)"; ctx.fillRect(bx, by2 + 12, bw, bh - 2); ctx.fillStyle = "#ff6a4a" if e >= E("call") else ("#ffb84a" if e >= E("sus") else "#7fd6a0"); ctx.fillRect(bx, by2 + 12, bw * e / 100, bh - 2)
 	ctx.fillStyle = "rgba(255,255,255,.7)"
 	for qq in [E("sus"), E("call")]: ctx.fillRect(bx + bw * qq / 100, by2 + 10, 1.5, bh + 2)
@@ -1528,13 +1529,13 @@ static func _draw_tag(Sc, ctx, n, x: float, by: float, t: float, sel) -> void:
 	ctx.fillStyle = "#ff5a4a" if f >= 0.5 else ("#ffb84a" if f >= 0.25 else "#9be8b0"); ctx.fillRect(x - bw / 2, by - 1 - hk * 1.5, bw * f, bh)
 	if hk > 0: ctx.fillStyle = "rgba(255,255,255,%s)" % S(hk * 0.75); ctx.fillRect(x - bw / 2, by - 1 - hk * 1.5, bw * f, bh)
 	ctx.fillStyle = "rgba(255,255,255,.4)"; ctx.fillRect(x - bw / 2 + bw * 0.25, by - 2, 1.0, bh + 2); ctx.fillRect(x - bw / 2 + bw * 0.5, by - 2, 1.0, bh + 2)
-	ctx.font = "700 11px sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 3.0; ctx.strokeStyle = "rgba(0,0,0,.8)"; ctx.strokeText(S(gp(d, "name")), x, by - 6); ctx.fillStyle = "#a8ffcf" if is_same(n, gp(Sc, "sel")) else "#eee"; ctx.fillText(S(gp(d, "name")), x, by - 6)
+	ctx.font = "700 11px sans-serif"; ctx.textAlign = "center"; ctx.lineWidth = 3.0; ctx.strokeStyle = "rgba(0,0,0,.8)"; ctx.strokeText(I.nm(gp(d, "name")), x, by - 6); ctx.fillStyle = "#a8ffcf" if is_same(n, gp(Sc, "sel")) else "#eee"; ctx.fillText(I.nm(gp(d, "name")), x, by - 6)
 	if (sel != null and is_same(n, sel)) or (n_(gp(n, "mocked")) > 0 and not J.t(gp(d, "guard"))):
 		var nw = witnesses(Sc, n).size() if (sel != null and is_same(n, sel)) else -1
-		var a = "" if nw < 0 else (("%d人望緊" % nw) if nw else "冇人望緊"); var bb = ("冇人信×" + S(minf(4.0, n_(gp(n, "mocked"))))) if n_(gp(n, "mocked")) > 0 else ""
+		var a = "" if nw < 0 else (I.f("%d人望緊", [nw]) if nw else I.t("冇人望緊")); var bb = (I.t("冇人信×") + S(minf(4.0, n_(gp(n, "mocked"))))) if n_(gp(n, "mocked")) > 0 else ""
 		ctx.font = "800 11px sans-serif"; var parts = PackedStringArray()
 		for z in [a, bb]: if z != "": parts.append(z)
-		var tx = "・".join(parts); var tw = n_(ctx.measureText(tx).width)
+		var tx = I.mark(I.join(Array(parts), "・")); var tw = n_(ctx.measureText(tx).width)
 		ctx.fillStyle = "rgba(10,8,18,.72)"; ctx.beginPath(); ctx.roundRect(x - tw / 2 - 6, by - 33, tw + 12, 15.0, 7.5); ctx.fill()
 		ctx.fillStyle = "#ff8a7a" if nw > 0 else ("#d6a0ff" if bb != "" and nw < 0 else "#8fe8b0"); ctx.fillText(tx, x, by - 21.5)
 
@@ -1588,7 +1589,7 @@ static func prop_marks(Sc, ctx, t: float) -> void:
 		var ok = n_(gp(Sc, "mana")) >= n_(gp(p, "cost")) and prop_ok(Sc, k, gp(Sc, "sel")); var a = 0.35 + 0.25 * sin(t * 3 + x1) if ok else 0.1
 		ctx.strokeStyle = "rgba(150,255,200,%s)" % S(a); ctx.lineWidth = 2.0; ctx.setLineDash([5.0, 4.0]); ctx.strokeRect(x1, y1, x2 - x1, y2 - y1); ctx.setLineDash([])
 		var pcd = gp(Sc, "pcd")
-		var cdl = (S(ceil(n_(gp(pcd, k)))) + "秒") if J.t(gp(p, "group")) and J.t(pcd) and n_(gp(pcd, k)) > 0 else S(gp(p, "cost"))
+		var cdl = (S(ceil(n_(gp(pcd, k)))) + I.t("秒")) if J.t(gp(p, "group")) and J.t(pcd) and n_(gp(pcd, k)) > 0 else S(gp(p, "cost"))
 		var lab = S(gp(p, "name")) + ("（全場）" if J.t(gp(p, "group")) else "") + "・" + cdl
 		ctx.font = "600 11px sans-serif"; ctx.textAlign = "center"; var tw = n_(ctx.measureText(lab).width) / 2 + 4; var lx = maxf(tw, minf(n_(gp(Sc, "W")) - tw, (x1 + x2) / 2))
 		var TR = A_(gp(Sc, "_tagR")) if J.t(gp(Sc, "_tagR")) else []; var BR = A_(gp(Sc, "_bubLast")) if J.t(gp(Sc, "_bubLast")) else []
@@ -1869,13 +1870,13 @@ static func open(Sc, siteId) -> void:
 	var render = func() -> String:
 		var sc = gp(S0, "scare"); var best = gp(gp(sc, "best"), siteId) if J.t(sc) else null; best = best if J.t(best) else 0.0
 		var stars = int(stars_of(Sc, siteId, best))
-		var h = "<p class=\"desc\">%s。天亮前三分鐘。<br>先用小動靜讓人起疑，等他頭上冒「！」再出大招。</p>" % S(gp(st, "name"))
-		h += "<p class=\"desc\">最高紀錄：%s　%s%s</p>" % [S(best), "★".repeat(stars), "☆".repeat(3 - stars)]
+		var h = I.f("<p class=\"desc\">%s。天亮前三分鐘。<br>先用小動靜讓人起疑，等他頭上冒「！」再出大招。</p>", [I.t(gp(st, "name"))])
+		h += I.f("<p class=\"desc\">最高紀錄：%s　%s%s</p>", [S(best), "★".repeat(stars), "☆".repeat(3 - stars)])
 		var bs = ""
 		for k in ghosts:
 			var g = gp(SG, k); var on = A_(gp(gp(Sc, "pick"), "chosen")).has(k)
 			var pw = J.mc(_g("GP"), "pow", [J.mc(gp(S0, "ghosts"), "find", [func(_t, a): return J.str(gp(a[0], "k")) == "afu"])]) if J.str(k) == "afu" else J.mc(_g("GP"), "kindPow", [k])
-			bs += "<button class=\"sc-g %s\" data-k=\"%s\" %s><canvas data-por=\"%s\"></canvas><b>%s</b><small>%s・%s・鬼力 %s</small></button>" % ["on" if on else "", S(k), "disabled" if J.str(k) == "afu" else "", S(k), S(gp(g, "name")), S(gp(g, "skill")), S(gp(_g("SCARE_TYPES"), gp(g, "type"))), S(pw)]
+			bs += I.f("<button class=\"sc-g %s\" data-k=\"%s\" %s><canvas data-por=\"%s\"></canvas><b>%s</b><small>%s・%s・鬼力 %s</small></button>", ["on" if on else "", S(k), "disabled" if J.str(k) == "afu" else "", S(k), I.nm(gp(g, "name")), I.t(gp(g, "skill")), I.t(gp(_g("SCARE_TYPES"), gp(g, "type"))), S(pw)])
 		h += "<div class=\"sc-pick\">%s</div>" % bs
 		h += "<p class=\"desc\">阿福一定去。另外最多帶兩隻。</p><button class=\"btn gold wide\" id=\"sc-go\">出發，回陽間</button>"
 		return h
@@ -1915,7 +1916,7 @@ static func start(Sc, siteId, team, headless, seed) -> void:
 	if _g("ScareX") != null: J.mc(_g("ScareX"), "night", [Sc])
 	if hdl: return
 	var el = Q("#scare"); J.mc(gp(el, "classList"), "add", ["on"])
-	J.sp(el, "innerHTML", "<div id=\"sc-top\"><button class=\"btn sm ghost\" id=\"sc-quit\">收工</button><span id=\"sc-clock\"></span><div id=\"sc-mana\"><i></i><b>陰氣</b></div><span id=\"sc-kpi\"></span></div>\n      <div id=\"sc-stage\"><canvas id=\"sc-cvs\"></canvas>%s</div>\n      <div id=\"sc-panel\"><div id=\"sc-target\"></div><div id=\"sc-dock\"></div></div><div id=\"sc-phone\"></div>" % (S(J.mc(OM(), "mapHTML", [])) if J.t(gp(st, "pano")) else ""))
+	J.sp(el, "innerHTML", I.f("<div id=\"sc-top\"><button class=\"btn sm ghost\" id=\"sc-quit\">收工</button><span id=\"sc-clock\"></span><div id=\"sc-mana\"><i></i><b>陰氣</b></div><span id=\"sc-kpi\"></span></div>\n      <div id=\"sc-stage\"><canvas id=\"sc-cvs\"></canvas>%s</div>\n      <div id=\"sc-panel\"><div id=\"sc-target\"></div><div id=\"sc-dock\"></div></div><div id=\"sc-phone\"></div>", [S(J.mc(OM(), "mapHTML", [])) if J.t(gp(st, "pano")) else ""]))
 	J.sp(Q("#sc-quit"), "onclick", func(_t = null, _a2 = null):
 		if not J.t(J.cl(_g("confirmInline"), null, [Q("#sc-quit"), "確定收工？"])): return null
 		mc(Sc, "finish", [true]); return null)
@@ -2054,13 +2055,13 @@ static func finish(Sc, quit) -> void:
 	var kl = ""
 	var karma = A_(gp(Sc, "karma"))
 	if karma.size():
-		for k in karma: kl += "<li class=\"%s\">陰德 %s%s　%s</li>" % ["up" if n_(gp(k, "v")) > 0 else "dn", "+" if n_(gp(k, "v")) > 0 else "", S(gp(k, "v")), S(gp(k, "why"))]
+		for k in karma: kl += I.f("<li class=\"%s\">陰德 %s%s　%s</li>", ["up" if n_(gp(k, "v")) > 0 else "dn", "+" if n_(gp(k, "v")) > 0 else "", S(gp(k, "v")), I.t(gp(k, "why"))])
 	else: kl = "<li>今晚沒有人因為你改變人生。</li>"
 	var kword = "你今晚救了人。系統不會算這個，但是有人會記得。" if kar >= 4 else ("嚇對人了。" if kar > 0 else ("有些人，其實不用嚇。" if kar < 0 else ""))
 	var exp_ = J.t(gp(Sc, "expelled"))
-	J.sp(Q("#scare"), "innerHTML", "<div class=\"sc-end\"><h3>%s</h3>%s<div class=\"sc-stars\">%s%s</div>\n      <p class=\"sc-big\">驚嚇值 %s</p><p class=\"desc\">【陰司 KPI 系統】%s</p><p class=\"desc\">獎勵：%s</p>\n      %s<h4>陰德（系統沒有算這一欄）</h4><ul class=\"sc-karma\">%s</ul><p class=\"desc\">%s</p><button class=\"btn gold wide\" id=\"sc-back\">回村子</button></div>" % [
-		"阿福被道士請走了" if exp_ else ("提早收工" if J.t(quit) else "天亮了，收工"), "<p class=\"desc\">做法完成，今晚 KPI 只計一半。下次低調啲：唔好俾人望到。</p>" if exp_ else "", "★".repeat(stars), "☆".repeat(3 - stars),
-		S(gp(Sc, "kpi")), rate, S(got), S(gp(Sc, "_legendHTML")) if J.t(gp(Sc, "_legendHTML")) else "", kl, kword])
+	J.sp(Q("#scare"), "innerHTML", I.f("<div class=\"sc-end\"><h3>%s</h3>%s<div class=\"sc-stars\">%s%s</div>\n      <p class=\"sc-big\">驚嚇值 %s</p><p class=\"desc\">【陰司 KPI 系統】%s</p><p class=\"desc\">獎勵：%s</p>\n      %s<h4>陰德（系統沒有算這一欄）</h4><ul class=\"sc-karma\">%s</ul><p class=\"desc\">%s</p><button class=\"btn gold wide\" id=\"sc-back\">回村子</button></div>", [
+		I.t("阿福被道士請走了" if exp_ else ("提早收工" if J.t(quit) else "天亮了，收工")), I.t("<p class=\"desc\">做法完成，今晚 KPI 只計一半。下次低調啲：唔好俾人望到。</p>") if exp_ else "", "★".repeat(stars), "☆".repeat(3 - stars),
+		S(gp(Sc, "kpi")), I.t(rate), S(got), S(gp(Sc, "_legendHTML")) if J.t(gp(Sc, "_legendHTML")) else "", kl, I.t(kword)]))
 	J.sp(Q("#sc-back"), "onclick", func(_t = null, _a2 = null):
 		J.mc(gp(Q("#scare"), "classList"), "remove", ["on"]); J.sp(Q("#scare"), "innerHTML", ""); J.mc(_g("Sound"), "setMode", ["village"]); J.mc(_g("UI"), "refresh", []); return null)
 

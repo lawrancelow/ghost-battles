@@ -3,6 +3,7 @@
 # 接駁同 JS 一樣：Village.pickChatter 換新版；包 Village.update、recruitFodder、joinGhost、Battle.finish、Theater.play；名冊加「性格」一行
 # 隨機數用 randf()，次序同轉譯版（Math.random）一致，對照測試用同一個種子
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const EV_LIFE := {"win": 180e3, "lose": 180e3, "new": 240e3, "boss": 300e3, "rival": 300e3, "hr": 300e3}
 const EVENT_TAGS := ["win", "lose", "new", "boss", "rival", "hr"]
@@ -321,7 +322,7 @@ static func play_enter(g, e) -> void:
 	var dpr = minf(2.0, J.num(dp) if J.t(dp) else 1.0)
 	J.sp(cv, "width", 118 * dpr); J.sp(cv, "height", 118 * dpr)
 	var a = arch_of(g)
-	J.sp(_q(el, ".gj-t"), "textContent", "新鬼入村・" + J.str(J.gp(g, "name")) + (("（" + J.str(a.label) + "）") if a != null else ""))
+	J.sp(_q(el, ".gj-t"), "textContent", I.t("新鬼入村・") + I.nm(J.gp(g, "name")) + (I.paren(I.t(a.label)) if a != null else ""))
 	var lines = []
 	for l in e.lines: lines.append({"who": l[0], "text": fill(pick_t(l[1], l[2]), g)})
 	ej = {"g": g, "e": e, "lines": lines, "i": -1, "t": 0.0, "lt": 0.0, "el": el, "cv": cv, "dpr": dpr, "raf": 0.0, "last": J.num(J.S_performance_("now", []))}
@@ -437,7 +438,7 @@ static func paint_roster() -> void:
 		if not is_fodder(g): continue
 		var a = arch_of(g)
 		var el = _doc("createElement", ["small"]); J.sp(el, "className", "tr archln"); J.sp(J.gp(el, "style"), "color", "#7a4a9a")
-		J.sp(el, "textContent", "性格：" + J.str(a.label) + "　「" + sample(g) + "」")
+		J.sp(el, "textContent", I.t("性格：") + I.t(a.label) + "　" + I.quot(I.t(sample(g))))
 		J.mc(main, "appendChild", [el])
 
 # ---------- 接駁 ----------

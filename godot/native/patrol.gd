@@ -5,6 +5,7 @@
 # 先懶載轉譯版行佢個 begin（_R／_end／_gain／spots／openMap／_test 亦經轉譯版，未載就照 JS 喺 R 係 null 時嘅結果）。
 # 資料：data/nat/patrol.json（由網頁原碼抽出）。
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 static var D: Dictionary = {}
 static var FAC: Dictionary = {}
@@ -196,18 +197,18 @@ static func prep_html() -> String:
 	var h = "<p class=\"desc\">" + T("帶部門出去巡邏。打倒嘅遊魂：<b>送去投胎</b>（冥幣＋執念）或者<b>遞合約</b>收編（要編制同壽包）。部門主管同區域總監就係主線關卡。", "帶部門出去巡邏。打倒的遊魂：<b>送去投胎</b>（冥幣＋執念）或<b>遞合約</b>收編（要編制和壽包）。部門主管和區域總監就是主線關卡。") + "</p>"
 	h += "<div class=\"pt-mats\">"
 	for f in FAC: h += "<span style=\"color:" + s_(FAC[f].col) + "\"><b>" + s_(FAC[f].mat) + "</b> " + fmt(g(g(p, "mats"), f)) + "</span>"
-	h += "<span><b>壽包</b> " + fmt(g(g(S, "res"), "buns")) + "</span></div>"
+	h += I.t("<span><b>壽包</b> ") + fmt(g(g(S, "res"), "buns")) + "</span></div>"
 	h += "<div class=\"pt-box\"><div class=\"pt-bh\"><b>我的部門</b><button class=\"btn sm\" id=\"pt-gear\">裝備房</button></div>"
 	h += "<div class=\"pt-lead\">"
 	for i in 3:
 		var gh = ld[i] if i < ld.size() else null
 		h += "<div class=\"pt-ls\" data-ls=\"" + s_(i) + "\">" + (("<canvas data-por=\"" + s_(g(gh, "k")) + "\"></canvas><b>" + s_(g(gh, "name")) + "</b><small>" + s_(J.mc(GP, "T", ["鬼力", "鬼力"])) + " " + s_(J.mc(GP, "pow", [gh])) + "</small>") if t_(gh) else "<span>＋<br>帶隊主管</span>") + "</div>"
 	h += "</div>"
-	h += "<p class=\"desc\">組員 <b>" + s_(crew.size()) + "</b>／編制 " + s_(crew_cap()) + "（民宅越高級編制越多）　陰兵 " + s_(troop_teams()) + " 隊（每 25 個一隊，最多 4 隊）</p>"
+	h += I.t("<p class=\"desc\">組員 <b>") + s_(crew.size()) + I.t("</b>／編制 ") + s_(crew_cap()) + I.t("（民宅越高級編制越多）　陰兵 ") + s_(troop_teams()) + I.t(" 隊（每 25 個一隊，最多 4 隊）</p>")
 	var cs = ""
 	for gh in crew: cs += "<span class=\"pt-cm\" title=\"" + s_(g(gh, "name")) + "\"><canvas data-por=\"" + s_(g(gh, "k")) + "\"></canvas><i style=\"background:" + s_(FAC[fac_of(g(gh, "k"))].col) + "\"></i><s style=\"width:" + s_(minf(100.0, n(g(gh, "fat")))) + "%\"></s><em>Lv" + s_(J.mc(F, "glv", [gh])) + "</em></span>"
 	h += "<div class=\"pt-crew\">" + (cs if cs != "" else "<small>（村裡沒有閒置的雜鬼。先去招魂台招，或在巡邏中收編。）</small>") + "</div>"
-	if busy or tired or poached: h += "<p class=\"desc pt-note\">" + (s_(busy) + " 隻派了工，留在村裡做事。" if busy else "") + (s_(tired) + " 隻過勞請病假（在村裡休息會慢慢恢復）。" if tired else "") + ("<b class=\"pt-red\">" + s_(poached) + " 隻被 Bryan 挖角</b>：在巡邏中打贏 Bryan 部門就能搶回來。" if poached else "") + "</p>"
+	if busy or tired or poached: h += "<p class=\"desc pt-note\">" + (s_(busy) + I.t(" 隻派了工，留在村裡做事。") if busy else "") + (s_(tired) + I.t(" 隻過勞請病假（在村裡休息會慢慢恢復）。") if tired else "") + ("<b class=\"pt-red\">" + s_(poached) + I.t(" 隻被 Bryan 挖角</b>：在巡邏中打贏 Bryan 部門就能搶回來。") if poached else "") + "</p>"
 	h += "</div>"
 	var p0 = st()
 	h += "<div class=\"pt-regs\">"
@@ -219,14 +220,14 @@ static func prep_html() -> String:
 		for f in FACI: if J.seq(f.t, "station") and (f.z == st0 or t_(J.gp(g(r, "sta"), f.z))): stas.append(f)
 		var kn = J.keys(g(r, "kings")).size() + nn; var lmn = J.keys(g(r, "lm") if t_(g(r, "lm")) else {}).size()
 		var si2 = mini(2, nn)
-		h += "<div class=\"pt-reg " + ("" if open else "locked") + " " + ("cur" if cur else "") + "\"><div><b>" + map_name(ci) + "・" + s_(g(ch, "name")) + "</b><small>" + (("地頭 " + s_(kn) + "/9　地標 " + s_(lmn) + "/" + s_(D.LMNAME[ci].size()) + "　主線 " + s_(nn) + "/3　" + s_(J.mc(GP, "T", ["建議鬼力", "建議鬼力"])) + " " + s_(J.mc(GP, "stageNeed", [J.gp(stages, float(si2)), sid_of(ci, si2)])) + "　需村長 Lv" + s_(g(J.gp(stages, 0.0), "req"))) if open else "打完上一區總監才開放") + "</small></div>"
+		h += "<div class=\"pt-reg " + ("" if open else "locked") + " " + ("cur" if cur else "") + "\"><div><b>" + map_name(ci) + "・" + s_(g(ch, "name")) + "</b><small>" + ((I.t("地頭 ") + s_(kn) + I.t("/9　地標 ") + s_(lmn) + "/" + s_(D.LMNAME[ci].size()) + I.t("　主線 ") + s_(nn) + "/3　" + s_(J.mc(GP, "T", ["建議鬼力", "建議鬼力"])) + " " + s_(J.mc(GP, "stageNeed", [J.gp(stages, float(si2)), sid_of(ci, si2)])) + I.t("　需村長 Lv") + s_(g(J.gp(stages, 0.0), "req"))) if open else "打完上一區總監才開放") + "</small></div>"
 		if open:
 			h += "<div class=\"pt-go\">"
-			for f in stas: h += "<button class=\"btn sm " + ("gold" if cur and f.z == st0 else "") + "\" data-go=\"" + s_(ci) + "," + s_(f.z) + "\">" + ("出發" if f.z == st0 else s_(D.TNAME[ci][int(ter_of(f.z))]) + "站") + "</button>"
+			for f in stas: h += "<button class=\"btn sm " + ("gold" if cur and f.z == st0 else "") + "\" data-go=\"" + s_(ci) + "," + s_(f.z) + "\">" + ("出發" if f.z == st0 else s_(D.TNAME[ci][int(ter_of(f.z))]) + I.t("站")) + "</button>"
 			h += "</div></div>"
 		else: h += "<span class=\"lk\">🔒</span></div>"
 	if t_(g(g(S, "seen"), "ch1_end")) and has("Sports"): h += "</div><div class=\"sc-entry sp-entry\"><div><b>陰間運動會</b><small>殭屍跳遠、舌頭對脖子拔河、倒掛耐力、河童游泳</small></div><button class=\"btn gold\" id=\"sp-open\">參加</button>"
-	h += "</div><label class=\"pt-auto\"><input type=\"checkbox\" id=\"pt-autoc\" " + ("checked" if t_(g(p0, "auto")) else "") + "> 自動送去投胎（不用逐隻選；遞合約要手動）</label>"
+	h += "</div><label class=\"pt-auto\"><input type=\"checkbox\" id=\"pt-autoc\" " + ("checked" if t_(g(p0, "auto")) else "") + I.t("> 自動送去投胎（不用逐隻選；遞合約要手動）</label>")
 	return h
 static func bind_prep() -> void:
 	var root = q("#sheet"); J.cl(G("paintPortraits"), null, [root])
@@ -315,7 +316,7 @@ static func _N(s: String) -> String: return s_(DB.call("N", s)) if DB.has_method
 static func map_def(ci: int) -> Dictionary: return MAPS[ci] if ci >= 0 and ci < MAPS.size() else {}
 static func map_name(ci: int) -> String:
 	var M = map_def(ci)
-	if M.is_empty(): return "第" + CN[clampi(ci, 0, 5)] + "區"
+	if M.is_empty(): return I.t("第") + CN[clampi(ci, 0, 5)] + I.t("區")
 	return T(s_(M.name[0]), s_(M.name[1]))
 static func rw_of(ci: int) -> Dictionary:
 	var r = reg_st(float(ci))
@@ -519,9 +520,9 @@ static func eff_text(it) -> String:
 		var sk = D.GEAR.WSTY[int(n(g(it, "c")))][fki(g(it, "f"))]; var U = uq(it)
 		if U != null and s_(U.get("sty", "")) != "": sk = s_(U.sty)
 		var S2 = D.GEAR.STY[sk]
-		return "攻擊 +" + s_(p) + "%・" + s_(S2.n) + "：" + s_(S2.d)
-	if sl == "arm": return "血 +" + s_(jround(p * 1.2)) + "%・" + f + "組員血 +" + s_(jround(p * 0.5)) + "%"
-	return f + "組員攻擊 +" + s_(jround(p * 0.6)) + "%・自己攻擊 +" + s_(jround(p * 0.3)) + "%"
+		return I.t("攻擊 +") + s_(p) + "%" + I.dot() + I.t(S2.n) + I.colon() + I.t(S2.d)
+	if sl == "arm": return I.t("血 +") + s_(jround(p * 1.2)) + "%・" + f + I.t("組員血 +") + s_(jround(p * 0.5)) + "%"
+	return f + I.t("組員攻擊 +") + s_(jround(p * 0.6)) + I.t("%・自己攻擊 +") + s_(jround(p * 0.3)) + "%"
 static func icon(it) -> String:
 	if not J.seq(g(it, "slot"), "wea"): return ""
 	var src = J.gp(G("PT_IMG_SRC"), img_of(it)) if has("PT_IMG_SRC") else false
@@ -546,18 +547,18 @@ static func gear_render() -> void:
 	var h = "<p class=\"desc\">用冥幣、棺材板和執念打造。武器、衣服、掛繩都可以隨時換給別的角色戴。加成會帶到所有玩法（鬼力）。</p>"
 	h += "<div class=\"pt-mats\">"
 	for f in FAC: h += "<span style=\"color:" + s_(FAC[f].col) + "\"><b>" + s_(FAC[f].mat) + "</b> " + fmt(J.gp(m, f)) + "</span>"
-	h += "<span><b>棺材板</b> " + fmt(g(g(S, "res"), "planks")) + "</span><span><b>冥幣</b> " + fmt(g(g(S, "res"), "coins")) + "</span></div>"
+	h += I.t("<span><b>棺材板</b> ") + fmt(g(g(S, "res"), "planks")) + I.t("</span><span><b>冥幣</b> ") + fmt(g(g(S, "res"), "coins")) + "</span></div>"
 	h += "<div class=\"gr-tabs\">"
 	for k in SL: h += "<button class=\"btn sm " + ("gold" if g_tab == k else "") + "\" data-tab=\"" + k + "\">" + s_(SL[k]) + "</button>"
 	h += "</div>"
 	var mine = []
 	for it in J.iter(g(s, "items")): if J.seq(g(it, "slot"), g_tab): mine.append(it)
-	h += "<div class=\"ch-h\">我的" + s_(SL[g_tab]) + "（" + s_(mine.size()) + "）</div><div class=\"gr-list\">"
+	h += I.t("<div class=\"ch-h\">我的") + I.t(SL[g_tab]) + I.paren(s_(mine.size())) + "</div><div class=\"gr-list\">"
 	for it in mine:
 		var w = J.cl(G("ghostById"), null, [g(it, "who")]); var uc = up_cost(it)
-		h += "<div class=\"gr-it\"><div class=\"gr-n\">" + icon(it) + "<b style=\"color:" + s_(FAC[s_(g(it, "f"))].col) + "\">" + name_of(it) + "</b> <i>Lv" + s_(g(it, "lv")) + "</i><small>" + eff_text(it) + "</small><small>" + ("佩戴：" + s_(g(w, "name")) if t_(w) else "未戴") + "</small></div>\n        <div class=\"gr-b\"><select data-who=\"" + s_(g(it, "id")) + "\"><option value=\"\">— 不戴 —</option>"
+		h += "<div class=\"gr-it\"><div class=\"gr-n\">" + icon(it) + "<b style=\"color:" + s_(FAC[s_(g(it, "f"))].col) + "\">" + name_of(it) + "</b> <i>Lv" + s_(g(it, "lv")) + "</i><small>" + eff_text(it) + "</small><small>" + (I.t("佩戴：") + s_(g(w, "name")) if t_(w) else "未戴") + "</small></div>\n        <div class=\"gr-b\"><select data-who=\"" + s_(g(it, "id")) + I.t("\"><option value=\"\">— 不戴 —</option>")
 		for gh in who: h += "<option value=\"" + s_(g(gh, "id")) + "\" " + ("selected" if J.seq(g(gh, "id"), g(it, "who")) else "") + ">" + s_(g(gh, "name")) + "</option>"
-		h += "</select>\n        " + (("<button class=\"btn sm gold\" data-up=\"" + s_(g(it, "id")) + "\" " + ("" if can_pay_all(uc) else "disabled") + ">升級<small>" + cost_html(uc) + "</small></button>") if n(g(it, "lv")) < 10 else "<small>滿級</small>") + "</div></div>"
+		h += "</select>\n        " + (("<button class=\"btn sm gold\" data-up=\"" + s_(g(it, "id")) + "\" " + ("" if can_pay_all(uc) else "disabled") + I.t(">升級<small>") + cost_html(uc) + "</small></button>") if n(g(it, "lv")) < 10 else "<small>滿級</small>") + "</div></div>"
 	if not mine.size(): h += "<p class=\"desc\">還沒有。在下面打造。</p>"
 	h += "</div><div class=\"ch-h\">打造</div><div class=\"gr-list\">"
 	var CHS = G("CHAPTERS")
@@ -565,7 +566,7 @@ static func gear_render() -> void:
 		var open = region_open(float(c))
 		for f in D.GEAR.FK:
 			var it = {"slot": g_tab, "c": float(c), "f": f, "lv": 1.0}; var cc = craft_cost(float(c), f)
-			h += "<div class=\"gr-it " + ("" if open else "dis") + "\"><div class=\"gr-n\">" + icon(it) + "<b style=\"color:" + s_(FAC[f].col) + "\">" + name_of(it) + "</b> <i>" + map_name(c) + "</i><small>" + eff_text(it) + "</small></div><div class=\"gr-b\">" + (("<button class=\"btn sm\" data-mk=\"" + s_(c) + "," + f + "\" " + ("" if can_pay_all(cc) else "disabled") + ">打造<small>" + cost_html(cc) + "</small></button>") if open else "<small>巡到這區才解鎖</small>") + "</div></div>"
+			h += "<div class=\"gr-it " + ("" if open else "dis") + "\"><div class=\"gr-n\">" + icon(it) + "<b style=\"color:" + s_(FAC[f].col) + "\">" + name_of(it) + "</b> <i>" + map_name(c) + "</i><small>" + eff_text(it) + "</small></div><div class=\"gr-b\">" + (("<button class=\"btn sm\" data-mk=\"" + s_(c) + "," + f + "\" " + ("" if can_pay_all(cc) else "disabled") + I.t(">打造<small>") + cost_html(cc) + "</small></button>") if open else "<small>巡到這區才解鎖</small>") + "</div></div>"
 	h += "</div><button class=\"btn wide\" id=\"gr-back\">返回</button>"
 	J.mc(G("UI"), "sheet", ["裝備房", h])
 	var root = q("#sheet")
@@ -577,14 +578,14 @@ static func gear_render() -> void:
 			if not can_pay_all(cc): return null
 			pay_all(cc); var uid = n(g(s, "uid")); J.sp(s, "uid", uid + 1)
 			var it = {"id": "e" + s_(uid), "slot": g_tab, "c": J.num(pr[0]), "f": pr[1], "lv": 1.0, "who": null}; J.mc(g(s, "items"), "push", [it])
-			J.mc(G("Fx"), "toast", ["打造了 <b>" + name_of(it) + "</b>"]); J.mc(G("Sound"), "play", ["gong"]); save(); _keep(); return null)
+			J.mc(G("Fx"), "toast", [I.t("打造了 <b>") + name_of(it) + "</b>"]); J.mc(G("Sound"), "play", ["gong"]); save(); _keep(); return null)
 	for b in J.iter(J.mc(root, "querySelectorAll", ["[data-up]"])):
 		J.sp(b, "onclick", func(_t, _a):
 			var it = null
 			for x in J.iter(g(s, "items")): if J.seq(g(x, "id"), g(g(b, "dataset"), "up")): it = x; break
 			var uc = up_cost(it)
 			if not can_pay_all(uc) or n(g(it, "lv")) >= 10: return null
-			pay_all(uc); J.sp(it, "lv", n(g(it, "lv")) + 1); J.mc(G("Fx"), "toast", [name_of(it) + " 升到 Lv" + s_(g(it, "lv"))]); save(); _keep(); return null)
+			pay_all(uc); J.sp(it, "lv", n(g(it, "lv")) + 1); J.mc(G("Fx"), "toast", [name_of(it) + I.t(" 升到 Lv") + s_(g(it, "lv"))]); save(); _keep(); return null)
 	for sel in J.iter(J.mc(root, "querySelectorAll", ["[data-who]"])):
 		J.sp(sel, "onchange", func(_t, _a):
 			var it = null

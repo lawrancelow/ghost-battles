@@ -1,6 +1,7 @@
 # 原生改寫自 n30_data.js（新鬼 56 隻：資料＋遇到與收服 N30W）
 # 資料（N30G 逐行登記嘅結果）由網頁原碼倒出：data/n30_data.json
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 static var SITES: Dictionary = {}
 static var TIER: Dictionary = {}
@@ -25,9 +26,9 @@ static func is_open(k) -> bool:
 static func where(k) -> String:
 	var g = NG[k]; var site = SITES[g.at]; var T = TIER[s_(g.t)]
 	var need = []
-	for s in [T.get("gate"), site.get("gate")]: if J.t(s): need.append("打完 " + J.str(s))
-	var nd = "、".join(need)
-	return "%s　%s%s" % [site.name, ["", "前期", "中期", "後期"][int(g.t)], ("（" + nd + "後）") if nd != "" else ""]
+	for s in [T.get("gate"), site.get("gate")]: if J.t(s): need.append(I.t("打完 ") + I.t(s))
+	var nd = I.join(need, "、")
+	return "%s　%s%s" % [I.t(site.name), I.t(["", "前期", "中期", "後期"][int(g.t)]), (I.lp() + nd + I.t("後）")) if nd != "" else ""]
 
 static func road_today() -> Array:
 	var s = st(); var day = floor(Time.get_unix_time_from_system() * 1000.0 / 864e5)
@@ -62,12 +63,12 @@ static func select_html() -> String:
 		var op = []
 		for k in ks: if is_open(k): op.append(k)
 		var locked_n = ks.size() - op.size()
-		h += "<div class=\"stg n30-site\"><span class=\"st\"><b>%s</b><small>%s%s</small></span></div>" % [site.name, site.desc, ("　另有 %d 隻未出沒" % locked_n) if sid != "death" and locked_n != 0 else ""]
+		h += "<div class=\"stg n30-site\"><span class=\"st\"><b>%s</b><small>%s%s</small></span></div>" % [site.name, site.desc, (I.f("　另有 %d 隻未出沒", [locked_n])) if sid != "death" and locked_n != 0 else ""]
 		for k in op:
 			var g = NG[k]; var T = TIER[s_(g.t)]; var own = owned(k); var lv_ok = J.num(Sv.lv) >= J.num(T.req)
-			h += "<div class=\"stg boss\"><span class=\"sn\">%s</span><span class=\"st\"><b>%s</b><small>%s需村長 Lv%s　%s</small></span><button class=\"btn sm %s\" data-n30=\"%s\" %s>%s</button>%s</div>" % [
-				["", "前", "中", "後"][int(g.t)], GH(k).name, "已收服　" if own else "", s_(T.req), GH(k).title, "" if own else "gold", k, "" if lv_ok else "disabled",
-				"再戰" if own else ("收服" if lv_ok else "Lv" + s_(T.req)), "<i class=\"ok\">✓</i>" if own else ""]
+			h += I.f("<div class=\"stg boss\"><span class=\"sn\">%s</span><span class=\"st\"><b>%s</b><small>%s需村長 Lv%s　%s</small></span><button class=\"btn sm %s\" data-n30=\"%s\" %s>%s</button>%s</div>", [
+				I.t(["", "前", "中", "後"][int(g.t)]), I.nm(GH(k).name), I.t("已收服　") if own else "", s_(T.req), I.t(GH(k).title), "" if own else "gold", k, "" if lv_ok else "disabled",
+				I.t("再戰" if own else ("收服" if lv_ok else "Lv" + s_(T.req))), "<i class=\"ok\">✓</i>" if own else ""])
 	return h + "</div>"
 
 static func bind_select(root) -> void:
@@ -86,13 +87,13 @@ static func fight(k) -> void:
 	J.mc(_g("UI"), "close", [])
 	var g = NG[k]; var first = not owned(k)
 	var go = func(_t, _a): return J.mc(_g("Battle"), "start", [-1.0, J.num(g.t) - 1, {"stage": stage_of(k), "bg": SITES[g.at].bg, "sid": "w-" + J.str(g.id)}])
-	if first: J.mc(_g("Story"), "queue", [{"style": "narr", "lines": [["旁白", "%s：%s出沒！" % [SITES[g.at].name, GH(k).name]], [GH(k).name, GH(k).say]]}, go])
+	if first: J.mc(_g("Story"), "queue", [{"style": "narr", "lines": [["旁白", I.f("%s：%s出沒！", [SITES[g.at].name, GH(k).name])], [GH(k).name, GH(k).say]]}, go])
 	else: go.call(null, [])
 
 static func on_win(stg) -> bool:
 	if not J.t(stg) or not J.t(stg.get("wild")) or owned(stg.wild): return false
 	var k = stg.wild
-	J.mc(_g("Story"), "queue", [{"style": "narr", "lines": [[GH(k).name, GH(k).say], ["旁白", "%s決定跟你返落魄村。" % GH(k).name]]}, func(_t, _a): return J.cl(_g("joinGhost"), null, [k])])
+	J.mc(_g("Story"), "queue", [{"style": "narr", "lines": [[GH(k).name, GH(k).say], ["旁白", I.f("%s決定跟你返落魄村。", [GH(k).name])]]}, func(_t, _a): return J.cl(_g("joinGhost"), null, [k])])
 	return true
 
 static func _rand() -> float: return randf()
@@ -103,31 +104,31 @@ static func alley_event():
 	if pool.is_empty() or _rand() > 0.45: return null
 	var k = pool[int(floor(_rand() * pool.size()))]; var g = NG[k]; var cost = [0, 120, 300, 600][int(g.t)]
 	var d = GH(k)
-	return {"id": "n30_" + J.str(g.id), "n30": k, "text": "巷口有一隻%s（%s）盯住你：「%s」" % [d.name, d.title, d.say],
-		"a": {"label": "請佢食宵夜", "cost": float(cost), "out": "%s食飽之後話：「你呢個人都幾好人。」佢跟你返落魄村。" % d.name, "join": k},
-		"b": {"label": "點個頭就走", "out": "%s望住你行遠咗。下次再嚟，可能仲見到佢。" % d.name, "give": {"exp": 15.0}}}
+	return {"id": "n30_" + J.str(g.id), "n30": k, "text": I.f("巷口有一隻%s（%s）盯住你：「%s」", [d.name, d.title, d.say]),
+		"a": {"label": "請佢食宵夜", "cost": float(cost), "out": I.f("%s食飽之後話：「你呢個人都幾好人。」佢跟你返落魄村。", [d.name]), "join": k},
+		"b": {"label": "點個頭就走", "out": I.f("%s望住你行遠咗。下次再嚟，可能仲見到佢。", [d.name]), "give": {"exp": 15.0}}}
 
 static func grave_visit():
 	var pool = []
 	for k in ids(): if J.str(NG[k].at) == "death" and is_open(k) and not owned(k): pool.append(k)
 	if pool.is_empty() or _rand() > 0.15: return null
 	var k = pool[int(floor(_rand() * pool.size()))]
-	return {"k": k, "text": "墳後面行出一隻%s：「%s」佢話想跟你返村。" % [GH(k).name, GH(k).say]}
+	return {"k": k, "text": I.f("墳後面行出一隻%s：「%s」佢話想跟你返村。", [GH(k).name, GH(k).say])}
 
 static func open_codex() -> void:
 	var nm = _g("__nat_menu")
 	if nm != null and J.t(J.cl(nm, null, ["codex"])): return
 	var ks = ids(); var got = 0
 	for k in ks: if owned(k): got += 1
-	var h = "<p class=\"desc\">新鬼圖鑑：已收服 %d/%d。未收服的會寫低喺邊度出沒。</p>" % [got, ks.size()]
+	var h = I.f("<p class=\"desc\">新鬼圖鑑：已收服 %d/%d。未收服的會寫低喺邊度出沒。</p>", [got, ks.size()])
 	for sid in ["field", "road", "kampung", "banana", "night", "death"]:
 		h += "<div class=\"ch-h\">%s</div><div class=\"glist\">" % SITES[sid].name
 		for k in ks:
 			if J.str(NG[k].at) != sid: continue
 			var own = owned(k); var d = GH(k); var sk = _g("SKILLS")[k]
 			h += "<div class=\"gi %s\"><canvas data-por=\"%s\" style=\"%s\"></canvas><div><b>%s</b> <small>%s</small><small class=\"tr\">%s</small><small>%s</small></div></div>" % [
-				"" if own else "dis", k, "" if own else "filter:brightness(.15)", d.name if own else d.name + "（未收服）", d.title, d.lore,
-				"【%s】%s" % [sk.name, sk.desc] if own else "出沒：" + where(k)]
+				"" if own else "dis", k, "" if own else "filter:brightness(.15)", d.name if own else d.name + I.t("（未收服）"), d.title, d.lore,
+				"【%s】%s" % [sk.name, sk.desc] if own else I.t("出沒：") + where(k)]
 		h += "</div>"
 	h += "<button class=\"btn wide\" id=\"cxback\">返回名冊</button>"
 	J.mc(_g("UI"), "sheet", ["新鬼圖鑑", h])

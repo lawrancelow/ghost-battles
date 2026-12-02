@@ -3,6 +3,7 @@
 # 固定數據（ICON、CHATS_PRE）喺 data/nat/phone.json（由原 JS 直接輸出）
 # 註：js/bridge.gd connect_ui 之後會將 Title 同 Phone.home/close/enter 換成原生 ui/whatsapp.gd；呢度保留網頁版行為做後備
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 static var ICON: Dictionary = {}
 static var CHATS_PRE: Array = []
@@ -127,7 +128,7 @@ static func ph_home(phase) -> void:
 	var time = "02:13" if pre else now_hm()
 	var unread = 0
 	for c in list: if J.t(c.get("unread")): unread += 1
-	var h = "<div class=\"wa\">%s\n      <div class=\"wa-top\"><b>ApaKhabar</b>%s<button class=\"wa-snd\" aria-label=\"聲音\">%s</button><span class=\"ic\">%s</span><span class=\"ic\">%s</span></div>\n      <div class=\"wa-search\">在 ApaKhabar 中搜尋…</div>\n      <div class=\"wa-chips\"><span class=\"on\">全部</span><span>未讀 %d</span><span>群組</span></div>\n      <div class=\"wa-list\">" % [wa_status(time, "3%" if pre else "∞", pre), "" if pre else "<i class=\"hell\">陰間版</i>", "🔊" if J.t(_snd("isOn")) else "🔇", ICON.cam, ICON.dots, unread]
+	var h = I.f("<div class=\"wa\">%s\n      <div class=\"wa-top\"><b>ApaKhabar</b>%s<button class=\"wa-snd\" aria-label=\"聲音\">%s</button><span class=\"ic\">%s</span><span class=\"ic\">%s</span></div>\n      <div class=\"wa-search\">在 ApaKhabar 中搜尋…</div>\n      <div class=\"wa-chips\"><span class=\"on\">全部</span><span>未讀 %d</span><span>群組</span></div>\n      <div class=\"wa-list\">", [wa_status(time, "3%" if pre else "∞", pre), "" if pre else "<i class=\"hell\">陰間版</i>", "🔊" if J.t(_snd("isOn")) else "🔇", ICON.cam, ICON.dots, unread])
 	for c in list:
 		h += "<div class=\"wa-row %s\" data-id=\"%s\">%s\n        <div class=\"wr-mid\"><div class=\"wr-l1\"><b>%s</b><small class=\"%s\">%s</small></div>\n        <div class=\"wr-l2\"><span>%s%s</span>%s%s%s</div></div></div>" % ["main" if J.t(c.get("main")) else "", J.str(c.id), wa_avatar(c.av, 50), J.str(c.name), "g" if J.t(c.get("unread")) else "", J.str(c.time),
 			(tick(true, true) + " ") if J.t(c.get("mine")) else "", J.str(c.prev), ("<i class=\"pin\">%s</i>" % ICON.pin) if J.t(c.get("pin")) else "", ("<i class=\"mut\">%s</i>" % ICON.mute) if J.t(c.get("mute")) else "", ("<em>%s</em>" % J.str(c.unread)) if J.t(c.get("unread")) else ""]

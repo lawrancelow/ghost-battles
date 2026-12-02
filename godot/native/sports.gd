@@ -2,6 +2,7 @@
 # 介面同轉譯版一樣：J.G["Sports"] = {open, start, EV, target, st, athlete, _n, _g}；比賽物件 G（Dictionary）欄位同 JS 一樣
 # 畫面：MiniStage 每幀叫 G._nd（原生 Ctx 喺 G._natCtx）；頂欄／面板由 SpPanel 原生畫（讀 #sp-panel DOM）
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const DAY := 864e5
 const ORDER := ["jump", "tug", "hang", "swim"]
@@ -76,9 +77,9 @@ static func athlete(id: String) -> Dictionary:
 static func fmt_v(id: String, v) -> String:
 	if id == "tug": return ""
 	var x = J.num(v)
-	if id == "jump": return fixed(x, 2) + " 米"
-	if id == "swim": return fixed(x, 1) + " 秒"
-	return J.str(floor(x)) + " 秒"
+	if id == "jump": return fixed(x, 2) + I.t(" 米")
+	if id == "swim": return fixed(x, 1) + I.t(" 秒")
+	return J.str(floor(x)) + I.t(" 秒")
 
 static func better(id: String, a: float, b: float) -> bool: return a > b if J.t(EV[id].hi) else a < b
 
@@ -91,9 +92,9 @@ static func open_() -> void:
 	var GH = _g("GHOSTS")
 	for id in ORDER:
 		var E = EV[id]; var a = athlete(id); var won = J.num(s.won.get(id, -1)) == today and s.won.get(id) != null; var best = s.best.get(id)
-		var goal = ("對手：%s" % (J.str(GH[E.foe].name) if GH.get(E.foe) else "轆轤首")) if id == "tug" else ("Bryan 今日紀錄：" + fmt_v(id, target(id)))
-		var bs = (("你的最佳：" + (J.str(best) + " 勝" if id == "tug" else fmt_v(id, best))) if best != null else "未參賽") + ("　<em>今日已贏</em>" if won else "")
-		h += "<div class=\"sp-ev %s\"><canvas data-por=\"%s\"></canvas><div><b>%s</b><small>出賽：%s%s　%s</small><small>%s</small></div><button class=\"btn sm %s\" data-sp=\"%s\">%s</button></div>" % ["won" if won else "", a.k, E.name, a.name, "（替補）" if a.sub else "", goal, bs, "" if won else "gold", id, "再玩" if won else "參賽"]
+		var goal = (I.f("對手：%s", [I.nm(GH[E.foe].name) if GH.get(E.foe) else "轆轤首"])) if id == "tug" else (I.t("Bryan 今日紀錄：") + fmt_v(id, target(id)))
+		var bs = ((I.t("你的最佳：") + (J.str(best) + I.t(" 勝") if id == "tug" else fmt_v(id, best))) if best != null else I.t("未參賽")) + (I.t("　<em>今日已贏</em>") if won else "")
+		h += I.f("<div class=\"sp-ev %s\"><canvas data-por=\"%s\"></canvas><div><b>%s</b><small>出賽：%s%s　%s</small><small>%s</small></div><button class=\"btn sm %s\" data-sp=\"%s\">%s</button></div>", ["won" if won else "", a.k, E.name, I.nm(a.name), I.t("（替補）") if a.sub else "", goal, bs, "" if won else "gold", id, "再玩" if won else "參賽"])
 	J.mc(_g("UI"), "sheet", ["陰間運動會", h])
 	J.cl(_g("paintPortraits"), null, [_el("#sheet")])
 	for b in J.iter(J.mc(_el("#sheet"), "querySelectorAll", ["[data-sp]"])):
@@ -115,7 +116,7 @@ static func start(id: String) -> void:
 	var gp = ""
 	if id != "hang" and J.t(a.get("g")):
 		gp = "<br><small class=\"gp-sub\">%s %s・%s ×%s</small>" % [Lx(D("鬼力", "鬼力")), J.str(J.mc(_g("GP"), "pow", [a.g])), Lx(D("體能", "體能")), fixed(J.num(G.gpf), 2)]
-	J.sp(root, "innerHTML", "<div id=\"sp-top\"><button class=\"btn sm ghost\" id=\"sp-quit\">收場</button><b>%s</b><span id=\"sp-hud\"></span></div>\n      <canvas id=\"sp-cvs\"></canvas><div id=\"sp-panel\"><p id=\"sp-rule\">%s%s%s</p><div id=\"sp-btns\"></div></div>" % [E.name, E.rule, sub, gp])
+	J.sp(root, "innerHTML", I.f("<div id=\"sp-top\"><button class=\"btn sm ghost\" id=\"sp-quit\">收場</button><b>%s</b><span id=\"sp-hud\"></span></div>\n      <canvas id=\"sp-cvs\"></canvas><div id=\"sp-panel\"><p id=\"sp-rule\">%s%s%s</p><div id=\"sp-btns\"></div></div>", [E.name, E.rule, sub, gp]))
 	J.mc(J.gp(root, "classList"), "add", ["on"])
 	J.sp(_el("#sp-quit"), "onclick", func(_t, _a): close())
 	var cv = _el("#sp-cvs"); G["cv"] = cv; G["ctx"] = J.mc(cv, "getContext", ["2d"])
@@ -280,15 +281,15 @@ static func finish(v, line) -> void:
 		var ct = S.get("contract")
 		if J.t(ct) and J.str(ct.get("state")) == "active": ct["kpi"] = J.num(ct.kpi) + 2
 		var got = J.str(J.cl(_g("give"), null, [{"coins": 60.0}]))
-		rw = "<p class=\"desc\">%s 存在感 +12，全村 +3%s，%s</p>" % [J.str(G.a.name), "，合約 KPI +2" if J.t(ct) and J.str(ct.get("state")) == "active" else "", got]
+		rw = I.f("<p class=\"desc\">%s 存在感 +12，全村 +3%s，%s</p>", [I.nm(G.a.name), "，合約 KPI +2" if J.t(ct) and J.str(ct.get("state")) == "active" else "", got])
 	elif win: rw = "<p class=\"desc\">今日已經領過獎，這場算練習。</p>"
 	J.cl(_g("save"), null, [])
 	var res = ("贏了！" if win else "輸了") if id == "tug" else ("犯規" if v == null else fmt_v(id, v))
-	var vs = "" if id == "tug" else "<p class=\"desc\">Bryan 今日紀錄：%s%s</p>" % [fmt_v(id, target(id)), rec]
+	var vs = "" if id == "tug" else I.f("<p class=\"desc\">Bryan 今日紀錄：%s%s</p>", [fmt_v(id, target(id)), rec])
 	var p = _el("#sp-panel")
 	if p == null: return
 	var ttl = "贏了 Bryan！" if win else ("被轆轤首拉過去了" if id == "tug" else "輸給 Bryan")
-	J.sp(p, "innerHTML", "<div class=\"sp-end\"><h3>%s</h3><p class=\"sp-big\">%s</p>%s%s%s<div class=\"sp-endb\"><button class=\"btn\" id=\"sp-again\">再來一次</button><button class=\"btn gold\" id=\"sp-back\">回運動會</button></div></div>" % [ttl, res, ("<p class=\"desc\"><i>%s</i></p>" % Lx(line)) if J.t(line) else "", vs, rw])
+	J.sp(p, "innerHTML", I.f("<div class=\"sp-end\"><h3>%s</h3><p class=\"sp-big\">%s</p>%s%s%s<div class=\"sp-endb\"><button class=\"btn\" id=\"sp-again\">再來一次</button><button class=\"btn gold\" id=\"sp-back\">回運動會</button></div></div>", [ttl, res, ("<p class=\"desc\"><i>%s</i></p>" % Lx(line)) if J.t(line) else "", vs, rw]))
 	var iid = id
 	J.sp(_el("#sp-again"), "onclick", func(_t, _a): start(iid))
 	J.sp(_el("#sp-back"), "onclick", func(_t, _a): close())
@@ -309,7 +310,7 @@ static func _avg() -> float:
 static func init_jump() -> void:
 	G.merge({"x": 40.0, "hop": 0.0, "hopT": 0.0, "acc": [], "speed": 0.6, "line": 0.0, "fly": null, "tapped": {}, "lineX": 0.0, "cam": 0.0}, true)
 	G["lineX"] = 40.0 + HOPS * 48 + 40
-	G["hud"] = func(_t = null, _a = null): return "" if J.t(G.fly) else "節奏 %s%%" % J.str(J.round((0.6 + 0.4 * _avg()) * 100))
+	G["hud"] = func(_t = null, _a = null): return "" if J.t(G.fly) else I.f("節奏 %s%%", [J.str(J.round((0.6 + 0.4 * _avg()) * 100))])
 	btns([["跳", func(): _tap_hop()]])
 	G["down"] = func(_t = null, _a = null): if J.str(G.phase) == "play": _tap_hop()
 	G["tick"] = func(_t, a): _tick_jump(J.num(J.arg(a, 0)))
@@ -363,7 +364,7 @@ static func draw_jump(c: Ctx, H: float) -> void:
 	c.fillStyle = "#f4f0e0"; c.fillRect(lineX - 2, gy - 10, 5, 30)
 	c.font = "bold 11px sans-serif"; c.textAlign = "center"
 	for m in range(1, 10):
-		var x = lineX + m * PX; c.fillStyle = "rgba(255,255,255,.6)"; c.fillRect(x, gy + 18, 1.5, 7); c.fillText(str(m) + "米", x, gy + 38)
+		var x = lineX + m * PX; c.fillStyle = "rgba(255,255,255,.6)"; c.fillRect(x, gy + 18, 1.5, 7); c.fillText(str(m) + I.t("米"), x, gy + 38)
 	var bx = lineX + target("jump") * PX
 	c.fillStyle = "#c0392b"; c.fillRect(bx, gy - 44, 3, 44); c.fillRect(bx + 3, gy - 44, 30, 16); c.fillStyle = "#fff"; c.font = "bold 10px sans-serif"; c.textAlign = "left"; c.fillText("Bryan", bx + 4, gy - 32)
 	var x = J.num(G.x); var y = gy; var pose = null; var ptv = 0.0
@@ -381,12 +382,12 @@ static func draw_jump(c: Ctx, H: float) -> void:
 		c.save(); c.font = "bold 24px sans-serif"; c.textAlign = "center"; c.lineWidth = 5; c.strokeStyle = "#000"; c.fillStyle = "#ffd84a"; c.strokeText("起跳！", 195, H * 0.3); c.fillText("起跳！", 195, H * 0.3); c.restore()
 	if J.t(fly) and not J.t(fly.foul) and J.num(fly.t) > 0.9:
 		c.save(); c.font = "bold 30px sans-serif"; c.textAlign = "center"; c.lineWidth = 6; c.strokeStyle = "#000"; c.fillStyle = "#fff"
-		var t = fixed(J.num(fly.dist), 2) + " 米"; c.strokeText(t, 195, H * 0.3); c.fillText(t, 195, H * 0.3); c.restore()
+		var t = fixed(J.num(fly.dist), 2) + I.t(" 米"); c.strokeText(t, 195, H * 0.3); c.fillText(t, 195, H * 0.3); c.restore()
 
 # ---------- 舌頭對脖子拔河 ----------
 static func init_tug() -> void:
 	G.merge({"p": 0.0, "ai": 0.12, "taut": 0.0, "tautT": 2.2, "time": 30.0, "slip": 0.0}, true)
-	G["hud"] = func(_t = null, _a = null): return "剩 %s 秒" % J.str(maxf(0.0, ceil(J.num(G.time))))
+	G["hud"] = func(_t = null, _a = null): return I.f("剩 %s 秒", [J.str(maxf(0.0, ceil(J.num(G.time))))])
 	btns([["拉", func(): _pull()]])
 	G["down"] = func(_t = null, _a = null): if J.str(G.phase) == "play": _pull()
 	G["tick"] = func(_t, a): _tick_tug(J.num(J.arg(a, 0)))
@@ -430,7 +431,7 @@ static func draw_tug(c: Ctx, H: float) -> void:
 # ---------- 天花板倒掛耐力 ----------
 static func init_hang() -> void:
 	G.merge({"hold": false, "sw": 0.0, "v": 0.0, "fx0": null, "time": 0.0, "push": 0.0, "evT": 4.0, "ev": null, "fall": null}, true)
-	G["hud"] = func(_t = null, _a = null): return "%s 秒" % J.str(floor(J.num(G.time)))
+	G["hud"] = func(_t = null, _a = null): return I.f("%s 秒", [J.str(floor(J.num(G.time)))])
 	btns([]); J.sp(_el("#sp-btns"), "innerHTML", "<p class=\"sp-tip\">按住畫面開始，左右拖動保持平衡</p>")
 	G["down"] = func(_t, a):
 		if J.str(G.phase) != "play" or J.t(G.fall): return
@@ -486,12 +487,12 @@ static func draw_hang(c: Ctx, H: float) -> void:
 	if J.t(ev) and J.str(ev.k) == "broom":
 		var d = J.num(ev.dir); var x = 195 - d * (160 - J.num(ev.t) * 300)
 		c.save(); c.strokeStyle = "#8a6a3a"; c.lineWidth = 5; c.beginPath(); c.moveTo(x, H * 0.75); c.lineTo(x + d * 20, H * 0.32); c.stroke(); c.fillStyle = "#c8a860"; c.fillRect(x + d * 20 - 14, H * 0.28, 28, 10); c.restore()
-	c.save(); c.font = "12px sans-serif"; c.textAlign = "right"; c.fillStyle = "#ffd0c0"; c.fillText("Bryan：%s 秒" % J.str(target("hang")), 380, H * 0.82); c.restore()
+	c.save(); c.font = "12px sans-serif"; c.textAlign = "right"; c.fillStyle = "#ffd0c0"; c.fillText(I.f("Bryan：%s 秒", [J.str(target("hang"))]), 380, H * 0.82); c.restore()
 
 # ---------- 河童游泳 ----------
 static func init_swim() -> void:
 	G.merge({"dist": 0.0, "vel": 0.0, "water": 1.0, "slosh": 0.0, "sv": 0.0, "lastSide": 0.0, "lastT": -9.0, "time": 0.0, "finished": false, "stroke": 0.0}, true)
-	G["hud"] = func(_t = null, _a = null): return "%s／50 米　%s 秒" % [J.str(minf(50.0, floor(J.num(G.dist)))), fixed(J.num(G.time), 1)]
+	G["hud"] = func(_t = null, _a = null): return I.f("%s／50 米　%s 秒", [J.str(minf(50.0, floor(J.num(G.dist)))), fixed(J.num(G.time), 1)])
 	btns([["左划", func(): _stroke(-1.0), ""], ["右划", func(): _stroke(1.0), ""]])
 	G["stroke_"] = func(_t, a): _stroke(J.num(J.arg(a, 0)))
 	G["tick"] = func(_t, a): _tick_swim(J.num(J.arg(a, 0)))
@@ -562,8 +563,8 @@ static func panel() -> Dictionary:
 	for id in ORDER:
 		var E = EV[id]; var a = athlete(id); var best = s.best.get(id)
 		list.append({"id": id, "name": E.name, "k": a.k, "who": a.name, "sub": J.t(a.sub),
-			"goal": ("對手：%s" % (J.str(GH[E.foe].name) if J.t(J.gp(GH, E.foe)) else "轆轤首")) if id == "tug" else "Bryan 今日紀錄：" + fmt_v(id, target(id)),
-			"best": ((J.str(best) + " 勝") if id == "tug" else fmt_v(id, best)) if best != null else null,
+			"goal": (I.f("對手：%s", [I.nm(GH[E.foe].name) if J.t(J.gp(GH, E.foe)) else "轆轤首"])) if id == "tug" else I.t("Bryan 今日紀錄：") + fmt_v(id, target(id)),
+			"best": ((J.str(best) + I.t(" 勝")) if id == "tug" else fmt_v(id, best)) if best != null else null,
 			"won": s.won.get(id) != null and J.num(s.won[id]) == today})
 	return {"list": list}
 

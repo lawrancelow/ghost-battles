@@ -3,6 +3,7 @@
 # 注意：rework／presence／chatter 會包住 hit／start／finish／mkGhostUnit，所以內部叫呢幾個一定要經 B 查表（J.mc）
 # 繪圖（draw*／poseOf）交俾 BtDraw；Godot 入面 draw() 唔使做嘢（BtRun 自己畫）
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const GIFT_REWARD := {"gift_phone": {"coins": 300.0}, "gift_car": {"coins": 800.0, "chest": "p"}}
 const WIND := 0.22
@@ -115,7 +116,7 @@ static func hit(src: Dictionary, v: Dictionary, mult: float, sk) -> float:
 		_snd("combo", B.get("combo"))
 		B["combo"] = _nn(B, "combo") + 1 if _nn(B, "comboT") > 0 else 1.0
 		B["comboT"] = 3.0; B["comboPop"] = 1.0
-		B.fx.append({"x": 195.0, "y": (J.num(B.H) if J.t(B.get("H")) else 640.0) * 0.3, "text": "連嚇 ×%s！" % J.str(_nn(B, "combo") + 1), "col": "#ffd84a", "t": 0.0, "life": 1.2, "center": true})
+		B.fx.append({"x": 195.0, "y": (J.num(B.H) if J.t(B.get("H")) else 640.0) * 0.3, "text": I.f("連嚇 ×%s！", [J.str(_nn(B, "combo") + 1)]), "col": "#ffd84a", "t": 0.0, "life": 1.2, "center": true})
 	if J.t(sk) and J.t(sk.get("apply")) and _nn(v, "hp") > 0:
 		var ap = J.str(sk.apply)
 		if ap == "air": v.st["air"] = 1.0; v.st["airMax"] = 1.0; v.st["down"] = 0.0
@@ -412,7 +413,7 @@ static func start(ci, si, wild) -> void:
 	if be != null: J.mc(J.gp(be, "classList"), "add", ["on"])
 	J.mc(B, "resize", []); J.mc(B, "buildCards", []); J.mc(B, "syncBtns", [])
 	var bt = _el("#b-title")
-	if bt != null: J.sp(bt, "textContent", ("野鬼　%s" % J.str(st.name)) if J.t(st.get("wild")) else ("%s　%s" % [J.str(B.sid), J.str(st.name)]))
+	if bt != null: J.sp(bt, "textContent", (I.f("野鬼　%s", [I.nm(st.name)])) if J.t(st.get("wild")) else ("%s　%s" % [J.str(B.sid), I.nm(st.name)]))
 	B["_nat"] = false
 	var nb = _g("__nat_battle")
 	if nb != null and J.t(J.cl(nb, null, [B])): B["_nat"] = true; J.mc(B, "resize", [])
@@ -526,7 +527,7 @@ static func finish(win, quit = null, timeout = null) -> void:
 	else:
 		h += ("" if q else "<p class=\"quip\">%s</p>" % _pick(_g("LOSE_QUIPS")))
 		h += "<p>%s</p>" % ("" if q else "提示：換上嚇法對得上的陣容（看敵人怕什麼）；先嚇到敵人失神，再接另一種他怕的，打出連嚇。")
-	h += "\n      " + (("<p class=\"lost\">陰兵戰死 %d</p>" % int(floor(lost))) if lost != 0 else "")
+	h += "\n      " + ((I.f("<p class=\"lost\">陰兵戰死 %d</p>", [int(floor(lost))])) if lost != 0 else "")
 	if ml_lost != "": h += "<p class=\"lost\">%s</p>" % ml_lost   # [militia]
 	var team_g = []
 	for id in S.team: team_g.append(_gbi(id))
@@ -561,7 +562,7 @@ static func _on_ok(box, first: bool, st, sid: String) -> void:
 				J.mc(Story, "queue", [id, func(_t = null, _a = null):
 					if ii == 0 and st.get("join") is Array:
 						for k in st.join: J.cl(jg, null, [k])
-					if GIFT_REWARD.has(J.str(id)): J.mc(_g("Fx"), "toast", ["媽媽燒來的禮物：" + J.str(J.cl(_g("give"), null, [GIFT_REWARD[J.str(id)].duplicate()]))])])
+					if GIFT_REWARD.has(J.str(id)): J.mc(_g("Fx"), "toast", [I.t("媽媽燒來的禮物：") + J.str(J.cl(_g("give"), null, [GIFT_REWARD[J.str(id)].duplicate()]))])])
 	if not J.t(J.mc(Story, "busy", [])): J.mc(_g("Sound"), "setMode", ["village"])
 	J.mc(_g("Quest"), "check", []); J.cl(_g("save"), null, []); J.mc(_g("UI"), "refresh", [])
 

@@ -1,6 +1,7 @@
 # 原生改寫自 ghoststreet.js（冥街夜市：下班後的陰間）
 # 規則、存檔（S.street）、隨機數用法同轉譯版一樣；畫面交俾 GsDraw（__nat_gsDraw），面板照舊出 DOM 俾 GsPanel 畫
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const GS_STALLS := {
 	"paper": {"name": "紙紮鋪", "x": 0.13, "sx": 0.15, "face": 1.0, "x0": 0.015, "x1": 0.255, "keeper": "xiaozhi", "kx": 0.232, "ky": 0.745},
@@ -101,6 +102,13 @@ const GS_LANTERNS := [[0.029, 0.322], [0.286, 0.352], [0.496, 0.332], [0.557, 0.
 const DAY := 86400000.0
 
 # ---------- 小工具 ----------
+# [i18n] 宵夜效果短句（去「下一場出征：」前綴）：外語先查成句譯文再去譯文前綴
+static func _eff_short(e) -> String:
+	var z = J.str(e)
+	if not I.on(): return z.replace("下一場出征：", "")
+	var full = I.t(z); var pre = I.t("下一場出征：")
+	return I.mark(full.substr(pre.length()).strip_edges() if full.begins_with(pre) else full)
+
 static func gs_day() -> float:
 	var ms = J.now()
 	var tz = Time.get_time_zone_from_system().get("bias", 0)
@@ -191,7 +199,7 @@ static func battle_buffs(units) -> String:
 		for u in own: if not J.t(J.gp(u, "minion")): J.sp(u, "energy", minf(100.0, J.num(J.gp(u, "energy")) + 40))
 	S.street["meal"] = null; _save()
 	var fxo = _g("Fx")
-	if fxo != null: J.mc(fxo, "toast", ["宵夜生效：<b>%s</b>（%s）" % [GS_MEALS[m].name, GS_MEALS[m].eff.replace("下一場出征：", "")]])
+	if fxo != null: J.mc(fxo, "toast", [I.f("宵夜生效：<b>%s</b>（%s）", [I.t(GS_MEALS[m].name), _eff_short(GS_MEALS[m].eff)])])
 	return GS_MEALS[m].name
 
 # ---------- 開 / 關 ----------
@@ -539,9 +547,9 @@ static func render_panel() -> void:
 		var first = J.num(s.get("visits")) <= 1
 		var chips = ""
 		for k in GS_ORDER: chips += "<button class=\"gs-chip\" data-k=\"%s\">%s</button>" % [k, GS_STALLS[k].name]
-		h = "<p class=\"gs-hint\">%s</p>\n        <div class=\"gs-chips\">%s</div>\n        %s" % ["點地面走路，按住拖著，阿福會跟著走。點攤位直接光顧。" if first else "想去哪一攤？", chips, ("<p class=\"gs-note\">肚子裡：%s（下一場出征生效）</p>" % GS_MEALS[J.str(s.meal)].name) if J.t(s.get("meal")) else ""]
+		h = "<p class=\"gs-hint\">%s</p>\n        <div class=\"gs-chips\">%s</div>\n        %s" % ["點地面走路，按住拖著，阿福會跟著走。點攤位直接光顧。" if first else "想去哪一攤？", chips, (I.f("<p class=\"gs-note\">肚子裡：%s（下一場出征生效）</p>", [GS_MEALS[J.str(s.meal)].name])) if J.t(s.get("meal")) else ""]
 	else:
-		h = "<div class=\"gs-ph\"><b>%s</b><button class=\"gs-x\" id=\"gs-x\" aria-label=\"離開\">離開</button></div><div class=\"gs-body\">%s</div>" % [GS_STALLS[J.str(v.k)].name, _html(J.str(v.k))]
+		h = I.f("<div class=\"gs-ph\"><b>%s</b><button class=\"gs-x\" id=\"gs-x\" aria-label=\"離開\">離開</button></div><div class=\"gs-body\">%s</div>", [GS_STALLS[J.str(v.k)].name, _html(J.str(v.k))])
 	J.sp(p, "innerHTML", h)
 	for b in _qall(p, ".gs-chip"):
 		var bb = b
@@ -587,8 +595,8 @@ static func html_paper() -> String:
 	var fx = st().fx; var li = ""
 	for k in GS_EFFIGY:
 		var e = GS_EFFIGY[k]; var own = J.t(fx.get(k))
-		li += "<div class=\"gs-card %s\"><div class=\"gs-ci\"><b>%s</b><small class=\"gs-eff\">%s</small><small>%s</small></div>\n        <button class=\"btn %s sm gs-buy\" data-k=\"%s\" %s>%s</button></div>" % ["own" if own else "", e.name, e.eff, e.say, "ghost" if own else "gold", k, "disabled" if own or not coins_ok(e.price) else "", "已燒" if own else "燒 %s" % J.str(e.price)]
-	return "<p class=\"gs-line\"><b>小紙</b>燒了就是你的，永久有效。不退貨，因為已經燒了。</p><div class=\"gs-list\">%s</div>" % li
+		li += "<div class=\"gs-card %s\"><div class=\"gs-ci\"><b>%s</b><small class=\"gs-eff\">%s</small><small>%s</small></div>\n        <button class=\"btn %s sm gs-buy\" data-k=\"%s\" %s>%s</button></div>" % ["own" if own else "", e.name, e.eff, e.say, "ghost" if own else "gold", k, "disabled" if own or not coins_ok(e.price) else "", "已燒" if own else I.f("燒 %s", [J.str(e.price)])]
+	return I.f("<p class=\"gs-line\"><b>小紙</b>燒了就是你的，永久有效。不退貨，因為已經燒了。</p><div class=\"gs-list\">%s</div>", [li])
 
 static func bind_paper(p) -> void:
 	for b in _qall(p, ".gs-buy"):
@@ -597,8 +605,8 @@ static func bind_paper(p) -> void:
 			var k = J.str(_ds(bb, "k")); var e = GS_EFFIGY[k]; var s = st()
 			if J.t(s.fx.get(k)) or not coins_ok(e.price): return
 			spend(e.price); s.fx[k] = true; _save(); _snd("chest")
-			burn(GS_STALLS.paper.x); say(Q.keepers.paper, "燒好了！" + e.eff + "。", 3); keeper_pose("paper", "cast", 1.2)
-			float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, "%s  到手" % e.name, "#ffe08a"); render_panel())
+			burn(GS_STALLS.paper.x); say(Q.keepers.paper, I.t("燒好了！") + e.eff + "。", 3); keeper_pose("paper", "cast", 1.2)
+			float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, I.f("%s  到手", [e.name]), "#ffe08a"); render_panel())
 
 static func burn(fx: float) -> void:
 	for i in 22:
@@ -629,8 +637,8 @@ static func html_haggle() -> String:
 		var li = ""
 		for it in today_items():
 			var stt = h.done.get(it.id)
-			li += "<button class=\"gs-card gs-item %s\" data-id=\"%s\" %s><div class=\"gs-ci\"><b>%s</b><small>%s</small><small class=\"gs-eff\">標價 %s　收藏家收購 %s</small></div><em>%s</em></button>" % ["own" if J.t(stt) else "", it.id, "disabled" if J.t(stt) else "", it.name, it.desc, J.str(ask_of(it)), J.str(it.col), "已買" if stt == "bought" else ("收起來了" if stt == "shelved" else "講價")]
-		return "<p class=\"gs-line\"><b>小鬼</b>%s</p>\n        <p class=\"gs-note\">收藏家會照「收購價」收走你買到的東西。買得越便宜，賺得越多。小鬼心裡有底價，看他臉色推算。每件最多出價三次；侮辱他三次會被轟走。</p>\n        <div class=\"gs-list\">%s</div>\n        <p class=\"gs-note\">侮辱 %s/3</p>" % ["看中哪件就出價。開太低，我會翻臉。" if int(J.num(st().visits)) % 2 else "我的貨都是古董，你的出價最好也是。", li, J.str(h.strikes)]
+			li += I.f("<button class=\"gs-card gs-item %s\" data-id=\"%s\" %s><div class=\"gs-ci\"><b>%s</b><small>%s</small><small class=\"gs-eff\">標價 %s　收藏家收購 %s</small></div><em>%s</em></button>", ["own" if J.t(stt) else "", it.id, "disabled" if J.t(stt) else "", it.name, it.desc, J.str(ask_of(it)), J.str(it.col), "已買" if stt == "bought" else ("收起來了" if stt == "shelved" else "講價")])
+		return I.f("<p class=\"gs-line\"><b>小鬼</b>%s</p>\n        <p class=\"gs-note\">收藏家會照「收購價」收走你買到的東西。買得越便宜，賺得越多。小鬼心裡有底價，看他臉色推算。每件最多出價三次；侮辱他三次會被轟走。</p>\n        <div class=\"gs-list\">%s</div>\n        <p class=\"gs-note\">侮辱 %s/3</p>", ["看中哪件就出價。開太低，我會翻臉。" if int(J.num(st().visits)) % 2 else "我的貨都是古董，你的出價最好也是。", li, J.str(h.strikes)])
 	var it = _item(v.sub); var tries = J.num(h.tries.get(it.id)); var ask = ask_of(it); var last = v.get("last")
 	var offer = J.num(v.get("offer")) if J.t(v.get("offer")) else J.round(J.num(it.col) * 0.6)
 	var lv = -1.0; var mood = "打量你"
@@ -640,11 +648,11 @@ static func html_haggle() -> String:
 	var moods = ""; var MN = ["翻臉", "很臭", "猶豫", "肉痛", "成交"]; var MC = ["#e2483a", "#d07a3a", "#d8b84a", "#9ad05a", "#5ad0a0"]
 	for i in 5: moods += "<i class=\"%s\" style=\"--c:%s\">%s</i>" % ["on" if float(i) == lv else "", MC[i], MN[i]]
 	var closed = J.t(v.get("closed"))
-	var offer_h = "" if closed else "<div class=\"gs-offer\"><button class=\"btn sm\" id=\"gs-m\">−5</button><input type=\"range\" id=\"gs-r\" min=\"5\" max=\"%s\" step=\"1\" value=\"%s\"><button class=\"btn sm\" id=\"gs-p\">+5</button></div>\n      <button class=\"btn gold wide\" id=\"gs-go\" %s>出價 <span id=\"gs-ov\">%s</span> 冥幣</button>" % [J.str(ask), J.str(offer), "" if coins_ok(offer) else "disabled", J.str(offer)]
-	return "<div class=\"gs-hag\"><b class=\"gs-iname\">%s</b><small>%s</small>\n      <div class=\"gs-prices\"><span>標價 <b>%s</b></span><span>收藏家收購 <b>%s</b></span></div>\n      <p class=\"gs-line %s\"><b>小鬼</b>%s</p>\n      <div class=\"gs-mood\"><span>臉色</span>%s<em>%s</em></div>\n      %s\n      <p class=\"gs-note\">第 %s/3 次出價　侮辱 %s/3%s</p>\n      %s</div>" % [
-		it.name, it.desc, J.str(ask), J.str(it.col), "bad" if lv == 0 else "", J.str(last.line) if J.t(last) else "出個價來聽聽。", moods, mood, offer_h,
-		J.str(minf(3.0, tries + (0.0 if closed else 1.0))), J.str(h.strikes), "" if closed else ("" if coins_ok(offer) else "　（冥幣不夠）"),
-		"<button class=\"btn wide\" id=\"gs-back2\">看別的貨</button>" if closed else ""]
+	var offer_h = "" if closed else I.f("<div class=\"gs-offer\"><button class=\"btn sm\" id=\"gs-m\">−5</button><input type=\"range\" id=\"gs-r\" min=\"5\" max=\"%s\" step=\"1\" value=\"%s\"><button class=\"btn sm\" id=\"gs-p\">+5</button></div>\n      <button class=\"btn gold wide\" id=\"gs-go\" %s>出價 <span id=\"gs-ov\">%s</span> 冥幣</button>", [J.str(ask), J.str(offer), "" if coins_ok(offer) else "disabled", J.str(offer)])
+	return I.f("<div class=\"gs-hag\"><b class=\"gs-iname\">%s</b><small>%s</small>\n      <div class=\"gs-prices\"><span>標價 <b>%s</b></span><span>收藏家收購 <b>%s</b></span></div>\n      <p class=\"gs-line %s\"><b>小鬼</b>%s</p>\n      <div class=\"gs-mood\"><span>臉色</span>%s<em>%s</em></div>\n      %s\n      <p class=\"gs-note\">第 %s/3 次出價　侮辱 %s/3%s</p>\n      %s</div>", [
+		I.t(it.name), I.t(it.desc), J.str(ask), J.str(it.col), "bad" if lv == 0 else "", I.t(last.line) if J.t(last) else I.t("出個價來聽聽。"), moods, mood, offer_h,
+		J.str(minf(3.0, tries + (0.0 if closed else 1.0))), J.str(h.strikes), "" if closed else ("" if coins_ok(offer) else I.t("　（冥幣不夠）")),
+		"<button class=\"btn wide\" id=\"gs-back2\">看別的貨</button>" if closed else ""])
 
 static func bind_haggle(p) -> void:
 	var v = Q.view
@@ -673,9 +681,9 @@ static func offer(n: float) -> void:
 		spend(n); S.res["coins"] = J.num(S.res.coins) + col; h.done[it.id] = "bought"; s.curios.append(it.id)
 		if s.curios.size() > 40: s.curios.pop_front()
 		var fat = r >= 1.08
-		v["last"] = {"band": null, "line": J.str(_pick(GS_DEAL_FAT if fat else GS_DEAL_TIGHT)) + "（收藏家用 %s 收走了，你%s了 %s）" % [J.str(col), "賺" if col - n >= 0 else "虧", J.str(absf(col - n))]}; v["closed"] = true
+		v["last"] = {"band": null, "line": J.str(_pick(GS_DEAL_FAT if fat else GS_DEAL_TIGHT)) + I.f("（收藏家用 %s 收走了，你%s了 %s）", [J.str(col), "賺" if col - n >= 0 else "虧", J.str(absf(col - n))])}; v["closed"] = true
 		keeper_pose("haggle", "cast", 1.6); Q.afu["pose"] = "cast"; Q.afu["poseT"] = 1.0
-		float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, "%s%s 冥幣" % ["+" if col - n >= 0 else "−", J.str(absf(col - n))], "#ffe08a" if col - n >= 0 else "#ff9a8a"); _snd("coin")
+		float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, I.f("%s%s 冥幣", ["+" if col - n >= 0 else "−", J.str(absf(col - n))]), "#ffe08a" if col - n >= 0 else "#ff9a8a"); _snd("coin")
 	else:
 		var band = null
 		for b in GS_BANDS: if r < b.max: band = b; break
@@ -687,7 +695,7 @@ static func offer(n: float) -> void:
 		if J.num(h.strikes) >= 3:
 			h["out"] = true; v.last["line"] = "三次侮辱我？給我滾！今晚別再來！"; Q["kick"] = 1.1; say(Q.keepers.haggle, "滾！", 2); Q.afu["pose"] = "hurt"; _snd("whoosh")
 		elif tries >= 3:
-			h.done[it.id] = "shelved"; v.last["line"] = J.str(v.last.line) + "……三次都談不攏，這件我收起來了！"; v["closed"] = true
+			h.done[it.id] = "shelved"; v.last["line"] = J.str(v.last.line) + I.t("……三次都談不攏，這件我收起來了！"); v["closed"] = true
 		var ln = J.str(v.last.line)
 		say(Q.keepers.haggle, ln.substr(0, 20) + "……" if ln.length() > 22 else ln, 2.4)
 	_save(); render_panel()
@@ -702,9 +710,9 @@ static func html_exch() -> String:
 	var news = (GS_NEWS_UP if upv else GS_NEWS_DN)[int(floor(gs_rnd(d * 5 + 1) * 5))]
 	var val = J.num(sk.n) * p; var pl = val - J.num(sk.cost) if J.t(sk.n) else 0.0
 	var pls = ("<span class=\"%s\">%s %s</span>" % ["up" if pl >= 0 else "dn", "賺" if pl >= 0 else "虧", _fmt(absf(pl))]) if J.t(sk.n) else ""
-	return "<p class=\"gs-line\"><b>白無常</b>一見生財！小道消息：「%s」</p>\n      <div class=\"gs-stock\"><div><small>地府科技（今日）</small><b class=\"gs-px\">%s</b><em class=\"%s\">%s %s%%</em></div><canvas id=\"gs-chart\"></canvas></div>\n      <p class=\"gs-note\">持有 %s 股（上限 %s）　市值 %s　%s　手續費 %s%%（買賣都收）</p>\n      <div class=\"gs-trade\"><button class=\"btn sm gs-t\" data-q=\"1\">買 1</button><button class=\"btn sm gs-t\" data-q=\"10\">買 10</button><button class=\"btn sm gs-t\" data-q=\"-1\">賣 1</button><button class=\"btn sm gs-t\" data-q=\"-10\">賣 10</button><button class=\"btn sm gs-t\" data-q=\"-999\">全賣</button></div>\n      <p class=\"gs-note dim\">價格每天換一次。白無常的小道消息說的是「明天」，他從來沒說錯過——只是不保證漲多少。</p>" % [
+	return I.f("<p class=\"gs-line\"><b>白無常</b>一見生財！小道消息：「%s」</p>\n      <div class=\"gs-stock\"><div><small>地府科技（今日）</small><b class=\"gs-px\">%s</b><em class=\"%s\">%s %s%%</em></div><canvas id=\"gs-chart\"></canvas></div>\n      <p class=\"gs-note\">持有 %s 股（上限 %s）　市值 %s　%s　手續費 %s%%（買賣都收）</p>\n      <div class=\"gs-trade\"><button class=\"btn sm gs-t\" data-q=\"1\">買 1</button><button class=\"btn sm gs-t\" data-q=\"10\">買 10</button><button class=\"btn sm gs-t\" data-q=\"-1\">賣 1</button><button class=\"btn sm gs-t\" data-q=\"-10\">賣 10</button><button class=\"btn sm gs-t\" data-q=\"-999\">全賣</button></div>\n      <p class=\"gs-note dim\">價格每天換一次。白無常的小道消息說的是「明天」，他從來沒說錯過——只是不保證漲多少。</p>", [
 		news, J.str(p), "up" if ch >= 0 else "dn", "▲" if ch >= 0 else "▼", J.str(JStr.num_call(absf(ch), "toFixed", [1])),
-		J.str(sk.n), J.str(GS_SHARE_CAP), _fmt(val), pls, J.str(GS_FEE * 100)]
+		J.str(sk.n), J.str(GS_SHARE_CAP), _fmt(val), pls, J.str(GS_FEE * 100)])
 
 static func bind_exch(p) -> void:
 	for b in _qall(p, ".gs-t"):
@@ -721,13 +729,13 @@ static func trade(q: float) -> void:
 		q = minf(q, GS_SHARE_CAP - J.num(sk.n)); var cost = ceil(px * q * (1 + GS_FEE))
 		if q <= 0 or not coins_ok(cost): return
 		spend(cost); sk["n"] = J.num(sk.n) + q; sk["cost"] = J.num(sk.cost) + cost
-		float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, "買入 %s 股" % J.str(q), "#bfe8ff"); say(Q.keepers.exch, _pick(["一見生財！有眼光！", "買定離手～", "恭喜發財，虧了別找我。"]), 2.4)
+		float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, I.f("買入 %s 股", [J.str(q)]), "#bfe8ff"); say(Q.keepers.exch, _pick(["一見生財！有眼光！", "買定離手～", "恭喜發財，虧了別找我。"]), 2.4)
 	else:
 		q = minf(-q, J.num(sk.n))
 		if q <= 0: return
 		var got = floor(px * q * (1 - GS_FEE)); var basis = J.num(sk.cost) * q / J.num(sk.n)
 		sk["cost"] = J.num(sk.cost) - basis; sk["n"] = J.num(sk.n) - q; S.res["coins"] = J.num(S.res.coins) + got; _refresh()
-		float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, "賣出 +%s" % J.str(got), "#ffe08a" if got >= basis else "#ff9a8a")
+		float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, I.f("賣出 +%s", [J.str(got)]), "#ffe08a" if got >= basis else "#ff9a8a")
 		say(Q.keepers.exch, "一見生財！賺到了吧～" if got >= basis else "虧了？陰間也有韭菜的。", 2.4)
 	if J.num(sk.n) == 0: sk["cost"] = 0.0
 	keeper_pose("exch", "cast", 1); _snd("coin"); _save(); render_panel()
@@ -772,8 +780,8 @@ static func html_food() -> String:
 	var s = st(); var ate = J.t(Q.get("ate")); var li = ""
 	for k in GS_MEALS:
 		var m = GS_MEALS[k]
-		li += "<div class=\"gs-card %s\"><div class=\"gs-ci\"><b>%s</b><small class=\"gs-eff\">%s</small><small>%s</small></div>\n          <button class=\"btn gold sm gs-eat\" data-k=\"%s\" %s>%s</button></div>" % ["own" if s.get("meal") == k else "", m.name, m.eff, m.say, k, "disabled" if ate or not coins_ok(m.price) else "", "吃飽了" if ate else "吃 %s" % J.str(m.price)]
-	return "<p class=\"gs-line\"><b>餓鬼王</b>%s</p>\n      %s\n      <div class=\"gs-list\">%s</div>" % ["吃飽了就走！後面還有鬼在排隊！" if ate else "一次只准點一碗！吃完下一場打架才有力！", ("<p class=\"gs-note\">肚子裡：<b>%s</b>（下一場出征生效，再點會換掉）</p>" % GS_MEALS[J.str(s.meal)].name) if J.t(s.get("meal")) else "", li]
+		li += "<div class=\"gs-card %s\"><div class=\"gs-ci\"><b>%s</b><small class=\"gs-eff\">%s</small><small>%s</small></div>\n          <button class=\"btn gold sm gs-eat\" data-k=\"%s\" %s>%s</button></div>" % ["own" if s.get("meal") == k else "", m.name, m.eff, m.say, k, "disabled" if ate or not coins_ok(m.price) else "", "吃飽了" if ate else I.f("吃 %s", [J.str(m.price)])]
+	return I.f("<p class=\"gs-line\"><b>餓鬼王</b>%s</p>\n      %s\n      <div class=\"gs-list\">%s</div>", ["吃飽了就走！後面還有鬼在排隊！" if ate else "一次只准點一碗！吃完下一場打架才有力！", (I.f("<p class=\"gs-note\">肚子裡：<b>%s</b>（下一場出征生效，再點會換掉）</p>", [GS_MEALS[J.str(s.meal)].name])) if J.t(s.get("meal")) else "", li])
 
 static func bind_food(p) -> void:
 	for b in _qall(p, ".gs-eat"):
@@ -783,12 +791,12 @@ static func bind_food(p) -> void:
 			if J.t(Q.get("ate")) or not coins_ok(m.price): return
 			spend(m.price); st()["meal"] = k; Q["ate"] = true; _save(); _snd("harvest")
 			say(Q.keepers.food, _pick(["吃！吃完去打！", "好吃吧？我也想吃……我可以吃一口嗎？", "湯可以續，碗不能拿走！"]), 2.6); keeper_pose("food", "cast", 1.2)
-			Q.afu["pose"] = "cast"; Q.afu["poseT"] = 0.8; float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, m.eff.replace("下一場出征：", ""), "#a8ffcf"); render_panel())
+			Q.afu["pose"] = "cast"; Q.afu["poseT"] = 0.8; float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, _eff_short(m.eff), "#a8ffcf"); render_panel())
 
 # 5. 暗巷
 static func html_alley() -> String:
 	var ad = Q.get("alleyDone")
-	if J.t(ad): return "<p class=\"gs-line\">%s</p><p class=\"gs-note\">%s</p><p class=\"gs-note dim\">今晚巷子裡已經沒有別的事了。下次再來看看。</p>" % [J.str(ad.out), ("結果：" + J.str(ad.got)) if J.t(ad.get("got")) else ""]
+	if J.t(ad): return I.f("<p class=\"gs-line\">%s</p><p class=\"gs-note\">%s</p><p class=\"gs-note dim\">今晚巷子裡已經沒有別的事了。下次再來看看。</p>", [J.str(ad.out), (I.t("結果：") + J.str(ad.got)) if J.t(ad.get("got")) else ""])
 	if not J.t(Q.get("alleyEv")):
 		var s = st(); var pool = []
 		for e in GS_ALLEY: if e.id != s.get("alleyLast"): pool.append(e)
@@ -803,7 +811,7 @@ static func html_alley() -> String:
 
 static func _opt(o, k: String) -> String:
 	var cost = J.gp(o, "cost")
-	return "<button class=\"btn %s wide gs-al\" data-k=\"%s\" %s>%s%s</button>" % ["gold" if k == "a" else "", k, "disabled" if J.t(cost) and not coins_ok(J.num(cost)) else "", J.str(J.gp(o, "label")), ("（%s 冥幣）" % J.str(cost)) if J.t(cost) else ""]
+	return "<button class=\"btn %s wide gs-al\" data-k=\"%s\" %s>%s%s</button>" % ["gold" if k == "a" else "", k, "disabled" if J.t(cost) and not coins_ok(J.num(cost)) else "", J.str(J.gp(o, "label")), (I.f("（%s 冥幣）", [J.str(cost)])) if J.t(cost) else ""]
 
 static func bind_alley(p) -> void:
 	for b in _qall(p, ".gs-al"):
@@ -817,10 +825,10 @@ static func bind_alley(p) -> void:
 			if J.t(r.get("troops")): r["troops"] = maxf(0.0, minf(J.num(r.troops), J.num(J.mc(_g("F"), "troopCap", [])) - J.num(S.res.troops)))
 			if r.has("troops") and J.num(r.troops) == 0: r.erase("troops")
 			var got = J.str(J.cl(_g("give"), null, [r])) if r.size() else ""
-			if J.t(cost): got = "冥幣 −%s" % J.str(cost) + (("，" + got) if got != "" else "")
+			if J.t(cost): got = I.f("冥幣 −%s", [J.str(cost)]) + (("，" + got) if got != "" else "")
 			var jn = J.gp(o, "join")
 			if J.t(jn):
-				J.cl(_g("joinGhost"), null, [jn]); got += ("，" if got != "" else "") + "%s加入" % J.str(J.gp(J.gp(_g("GHOSTS"), J.str(jn)), "name"))
+				J.cl(_g("joinGhost"), null, [jn]); got += ("，" if got != "" else "") + I.f("%s加入", [J.str(J.gp(J.gp(_g("GHOSTS"), J.str(jn)), "name"))])
 			Q["alleyDone"] = {"out": J.gp(o, "out"), "got": got}; _snd("chest" if J.t(r.get("chest")) else "paper"); _save(); _refresh()
 			var first = got.split("，")[0]
 			float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, first if first != "" else "……", "#e6dcff"); render_panel())

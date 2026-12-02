@@ -1,6 +1,7 @@
 # 原生改寫自 gpower.js（鬼力）——介面同轉譯版一樣：J.G["GP"] 一個 Dictionary，函數係 Callable(this, args)
 # 範本：其他模塊照呢個做法改寫（見 native/README.md）
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const REF := 45.0
 const NONE := 0.7
@@ -122,7 +123,7 @@ static func tag(have, need) -> String:
 	return "<span class=\"gp-tag %s\">%s <b>%s</b>%s</span>" % ["gp-low" if low else "gp-ok", T("鬼力", "鬼力"), _n(have), ("／%s %s" % [T("建議", "建議"), _n(need)]) if J.t(need) else ""]
 
 static func hint(need) -> String:
-	if J.t(need): return T("鬼力唔夠（建議 %s）。返村幫隻鬼升級、落訓練班練嚇功，再嚟過！" % _n(need), "鬼力不足（建議 %s）。回村幫鬼升級、去訓練班練嚇功，再來一次！" % _n(need))
+	if J.t(need): return I.f("鬼力不足（建議 %s）。回村幫鬼升級、去訓練班練嚇功，再來一次！", [_n(need)]) if I.on() else T("鬼力唔夠（建議 %s）。返村幫隻鬼升級、落訓練班練嚇功，再嚟過！" % _n(need), "鬼力不足（建議 %s）。回村幫鬼升級、去訓練班練嚇功，再來一次！" % _n(need))
 	return T("打唔過？鬼力只係隊員平均：出陣隊少過 3 隻、陰兵唔夠都會輸。多帶隻鬼、補陰兵，或者返村升級、練嚇功再嚟。", "打不過？鬼力只是隊員平均：出陣隊少於 3 隻、陰兵不夠都會輸。多帶一隻鬼、補陰兵，或回村升級、練嚇功再來。")   # [p56] 夠建議值都輸：講清楚點解
 
 static func fail_html(have, need, extra) -> String:

@@ -3,6 +3,7 @@
 # 存檔：S.antag（見 st()）。介面同轉譯版一樣：J.G["Rivals"] = { st, tick, credit, hud, demo, taskProg, HR_EV, ABSURD, TASKS, ROUNDS, RUMORS, BRYAN_CLAIM, BOSS_OPEN, BOSS_PASS, BOSS_FAIL, NM, ART }
 # 同網頁版唯一分別（2026-11-16 故事聖經 v2）：主線巡陰 beats 已經播過（S.sq.beat_c1_kpi／beat_c1_bryan／beat_c2_hr），首次到訪就用「之前見過」嘅開場
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const ART := {"boss": "npc_kpiboss", "rival": "npc_rival", "hr": "npc_hr"}
 const NM := {"boss": "龐總", "rival": "Bryan", "hr": "冼小姐"}
@@ -244,16 +245,16 @@ static func boss_visit() -> void:
 	if not first and R() < 0.3:   # 荒謬要求：揀得聰明就避開，仲有獎
 		var d = rot("absurd", ABSURD); var smart_is_a = R() < 0.5
 		var smart = {"label": d.smart, "lines": [["阿福", L(d.smart).replace("「", "").replace("」", "")]] + d.dodge.duplicate(true),
-			"on": func(_t, _a): var t = give({"coins": rwd(18)}); return [["旁白", "阿福躲過了。" + t]]}
+			"on": func(_t, _a): var t = give({"coins": rwd(18)}); return [["旁白", I.t("阿福躲過了。") + t]]}
 		var dumb = {"label": "「收到。」", "lines": [["阿福", "收到。"], ["龐總", "好。我就鍾意你呢種員工。"]],
 			"on": func(_t, _a): b.slowUntil = now() + 5 * 60000; return [["旁白", "阿福一句「收到」，全村陪他加班。懲罰：全村工作速度 −15%（5 分鐘）。"]]}
-		play({"tag": "察 KPI", "title": "龐總：要求", "bg": "village", "cast": cast, "lines": open + [["龐總", d.ask]], "choice": {"plain": true, "q": "龐總要求：" + L(d.ask), "a": smart if smart_is_a else dumb, "b": dumb if smart_is_a else smart}}, func(_r): done())
+		play({"tag": "察 KPI", "title": "龐總：要求", "bg": "village", "cast": cast, "lines": open + [["龐總", d.ask]], "choice": {"plain": true, "q": I.t("龐總要求：") + L(d.ask), "a": smart if smart_is_a else dumb, "b": dumb if smart_is_a else smart}}, func(_r): done())
 		return
 	var kinds = TASK_ORDER.filter(func(k): return task_ok(k))
 	var k = kinds[int(floor(R() * kinds.size()))]; var T = TASK_INFO[k]
 	var n = task_n(k); var m = T.m
 	b.task = {"k": k, "n": n, "base": 0.0 if T.get("abs", false) else task_val(k), "due": J.num(a.clock) + m * 60, "set": a.clock, "what": T.what, "unit": T.unit}
-	play({"tag": "察 KPI", "title": "龐總：突擊巡查", "bg": "village", "cast": cast, "lines": open + task_lines(k, n, m) + [["旁白", "KPI：%s 分鐘內%s %s%s。進度見左下角。" % [J.str(m), T.what, J.str(n), T.unit]]]}, func(_r): done(); hud())
+	play({"tag": "察 KPI", "title": "龐總：突擊巡查", "bg": "village", "cast": cast, "lines": open + task_lines(k, n, m) + [["旁白", I.f("KPI：%s 分鐘內%s %s%s。進度見左下角。", [J.str(m), T.what, J.str(n), T.unit])]]}, func(_r): done(); hud())
 # 地府集團優化小組：半夜收到龐總訊息，終於可以已讀不回
 static func boss_group() -> void:
 	var a = st(); a.boss["group"] = 1.0
@@ -262,7 +263,7 @@ static func boss_group() -> void:
 		["龐總", "00:01|仲有，聽朝大家提早半個鐘出嚟"], ["白無常", "00:02|龐總，我哋係鬼，朝早出唔到嚟喎"], ["龐總", "00:02|唔好俾藉口我"], ["龐總", "00:03|@阿福 你呢？"]]}
 	var choice = {"plain": true, "q": "凌晨十二點零三分。龐總在等你回覆。",
 		"a": {"label": "回覆：「收到。」", "lines": [["旁白", "手指比腦袋快，「收到」已經送出。"], ["旁白", "龐總秒回：「好。順便交埋份報告。」"]], "on": func(_t, _a): a.boss.slowUntil = now() + 4 * 60000; return [["旁白", "懲罰：全村陪你熬夜，工作速度 −15%（4 分鐘）"]]},
-		"b": {"label": "已讀。不回。把手機放下。", "lines": [["旁白", "已讀，不回。"], ["旁白", "那是阿福做鬼以來，睡得最好的一個晚上。"]], "on": func(_t, _a): return [["旁白", "睡飽了：" + give({"coins": rwd(20), "exp": rwd(8)})]]}}
+		"b": {"label": "已讀。不回。把手機放下。", "lines": [["旁白", "已讀，不回。"], ["旁白", "那是阿福做鬼以來，睡得最好的一個晚上。"]], "on": func(_t, _a): return [["旁白", I.t("睡飽了：") + give({"coins": rwd(20), "exp": rwd(8)})]]}}
 	if R() < 0.5: var x = choice.a; choice.a = choice.b; choice.b = x
 	J.mc(_g("Story"), "queue", [chat, func(_t, _a):
 		J.F_setTimeout([func(_t2, _a2): play({"tag": "察 KPI", "title": "已讀不回", "bg": "village", "cast": [["阿福", "afu", {"onstage": true}]], "lines": [["旁白", "阿福看著手機，手指在發抖。三年來，他每晚都是這樣，馬上回覆「收到」。"]], "choice": choice}, func(_r): done()); return null, 80.0])
@@ -278,12 +279,12 @@ static func boss_review() -> void:
 	var S = _S()
 	if passed:
 		b["pass"] = J.num(b["pass"]) + 1; lines += rot("bossPass", BOSS_PASS).duplicate(true)
-		var r = give({"coins": rwd(30), "exp": rwd(6)}); lines.append(["旁白", "達標獎勵：" + r])
+		var r = give({"coins": rwd(30), "exp": rwd(6)}); lines.append(["旁白", I.t("達標獎勵：") + r])
 	else:
 		b.fail = J.num(b.fail) + 1; lines += rot("bossFail", BOSS_FAIL).duplicate(true)
 		if int(b.fail) % 2:
 			var c = minf(floor(J.num(S.res.coins)), rwd(20)); S.res.coins = J.num(S.res.coins) - c
-			lines.append(["旁白", ("懲罰：冥幣 −" + J.str(c)) if c else "懲罰：冥幣——可惜你身上沒有冥幣。龐總在平板上記下：「此員工連罰都罰唔落。」"])
+			lines.append(["旁白", (I.t("懲罰：冥幣 −") + J.str(c)) if c else "懲罰：冥幣——可惜你身上沒有冥幣。龐總在平板上記下：「此員工連罰都罰唔落。」"])
 		else:
 			b.slowUntil = now() + 5 * 60000; lines.append(["旁白", "懲罰：全村工作速度 −15%（5 分鐘）"])
 	play({"tag": "察 KPI", "title": "龐總：收數（達標）" if passed else "龐總：收數（唔達標）", "bg": "village", "cast": [["阿福", "afu"], ["龐總", ART.boss]], "lines": lines}, func(_r): done(); hud())
@@ -311,15 +312,15 @@ static func rival_theft() -> void:
 	var lines = rival_intro() + [["Bryan", Lf(rot("claim", BRYAN_CLAIM), {"w": J.gp(p, "what")}), "wave"], ["Bryan", Lf("所以呢份獎勵，我攞返我應得嗰份：{a}。大家隊友，唔好計得咁盡啦。", {"a": amt_txt})]]
 	var ok_ev = sm != null and sm.v >= need
 	var nm = J.str(J.gp(sm.g, "name")) if sm != null else ""
-	var la = ("派%s出示證據（智 %s，需 %s）" % [nm, J.str(sm.v), J.str(need)] if ok_ev else "出示證據（%s智 %s，不足 %s）" % [nm, J.str(sm.v), J.str(need)]) if sm != null else "出示證據（沒有幫手）"
-	var choice = {"plain": true, "q": "Bryan 想分走你的獎勵（%s）。" % amt_txt,
+	var la = (I.f("派%s出示證據（智 %s，需 %s）", [nm, J.str(sm.v), J.str(need)]) if ok_ev else I.f("出示證據（%s智 %s，不足 %s）", [nm, J.str(sm.v), J.str(need)])) if sm != null else "出示證據（沒有幫手）"
+	var choice = {"plain": true, "q": I.f("Bryan 想分走你的獎勵（%s）。", [amt_txt]),
 		"a": {"label": la, "disabled": not ok_ev,
 			"lines": ([[nm, Lf("（攤開一疊紙）記錄喺度：{w}，由頭到尾都係少爺做嘅。嗰陣你喺{a}。", {"w": J.gp(p, "what"), "a": L(rot("alibi", ALIBI))})]] + BRYAN_LOSE.duplicate(true) + [[nm, "重播都喺度。你個波，三次都出界。"]]) if ok_ev else [],
 			"on": func(_t, _a):
 				r.arc = J.num(r.arc) + 1; r.grudge = maxf(0.0, J.num(r.grudge) - 1); var t = give({res: rwd(15)})
-				return [["Bryan", rot("run", BRYAN_RUN)], ["旁白", "證據確鑿，一分也沒被拿走。另外獲得：" + t]]},
+				return [["Bryan", rot("run", BRYAN_RUN)], ["旁白", I.t("證據確鑿，一分也沒被拿走。另外獲得：") + t]]},
 		"b": {"label": "跟他爭（不給，但他會記仇）", "lines": [["阿福", "Bryan，嗰陣你喺邊？"], ["Bryan", "我……我喺精神上支持你！"], ["阿福", "精神上支持，冇獎金。"], ["Bryan", "好，好。兄弟，你小心啲。"]], "on": func(_t, _a): r.arc = J.num(r.arc) + 1; r.grudge = J.num(r.grudge) + 1; return []},
-		"c": {"label": "給他（%s；他會安靜一陣子）" % amt_txt, "lines": [["阿福", "攞去啦。"], ["Bryan", "爽快！我就話你係好隊友！下次我一定 pass 波俾你。"], ["旁白", "他從來沒有傳過球給任何人。"]],
+		"c": {"label": I.f("給他（%s；他會安靜一陣子）", [amt_txt]), "lines": [["阿福", "攞去啦。"], ["Bryan", "爽快！我就話你係好隊友！下次我一定 pass 波俾你。"], ["旁白", "他從來沒有傳過球給任何人。"]],
 			"on": func(_t, _a):
 				S.res[res] = J.num(S.res[res]) - amt; r.stolen = J.num(r.stolen) + (amt if res == "coins" else 0.0); r.arc = J.num(r.arc) + 1; r.peaceUntil = J.num(a.clock) + 15 * 60
 				return []}}
@@ -331,16 +332,16 @@ static func rival_gossip() -> bool:
 	var cand = J.iter(J.gp(S, "ghosts")).filter(func(g): return J.t(J.gp(g, "post")) and J.str(J.gp(g, "k")) != "afu" and art(J.gp(g, "k")))
 	if cand.is_empty(): return false
 	var g = cand[int(floor(R() * cand.size()))]; var cost = rwd(15); var gn = J.str(J.gp(g, "name"))
-	var lines = rival_intro() + [["旁白", "Bryan 摟著%s的肩膀，壓低聲音說話。" % gn], ["Bryan", Lf(rot("rumor", RUMORS), {"n": gn})], [gn, rot("hurt", HURT), "look"],
+	var lines = rival_intro() + [["旁白", I.f("Bryan 摟著%s的肩膀，壓低聲音說話。", [gn])], ["Bryan", Lf(rot("rumor", RUMORS), {"n": gn})], [gn, rot("hurt", HURT), "look"],
 		["阿福", "Bryan，你同佢講咩？"], ["Bryan", "冇呀，打吓氣嘛。我哋要有 team spirit。"]]
 	var set_ = func(): r.rumor = {"gid": J.gp(g, "id"), "name": gn, "until": now() + 8 * 60000}; hud()
 	var c8 = rwd(8)
-	var choice = {"plain": true, "q": "%s聽信謠言，工作速度減半。怎麼處理？" % gn,
-		"a": {"label": "請全村吃宵夜澄清（壽包 %s）" % J.str(cost), "disabled": J.num(S.res.buns) < cost, "lines": [["阿福", "今晚宵夜我請，順便講清楚：冇呢回事。"], [gn, "……少爺，我信你。"], ["Bryan", "（揸住個波）宵夜有冇我份？"], ["阿福", "冇。"]],
+	var choice = {"plain": true, "q": I.f("%s聽信謠言，工作速度減半。怎麼處理？", [gn]),
+		"a": {"label": I.f("請全村吃宵夜澄清（壽包 %s）", [J.str(cost)]), "disabled": J.num(S.res.buns) < cost, "lines": [["阿福", "今晚宵夜我請，順便講清楚：冇呢回事。"], [gn, "……少爺，我信你。"], ["Bryan", "（揸住個波）宵夜有冇我份？"], ["阿福", "冇。"]],
 			"on": func(_t, _a): S.res.buns = J.num(S.res.buns) - cost; r.rumor = null; r.arc = J.num(r.arc) + 1; return [["旁白", "謠言澄清了。"]]},
-		"b": {"label": "請冼小姐發澄清通告（行政費：冥幣 %s）" % J.str(c8), "disabled": J.num(S.res.coins) < c8, "lines": [["冼小姐", "澄清通告，一式三份：正本貼公告板，一份副本俾當事人，一份俾造謠者。"], ["Bryan", "點解有我份？"], ["冼小姐", "因為通告上面寫住你個名呀，親愛嘅同事～"]],
+		"b": {"label": I.f("請冼小姐發澄清通告（行政費：冥幣 %s）", [J.str(c8)]), "disabled": J.num(S.res.coins) < c8, "lines": [["冼小姐", "澄清通告，一式三份：正本貼公告板，一份副本俾當事人，一份俾造謠者。"], ["Bryan", "點解有我份？"], ["冼小姐", "因為通告上面寫住你個名呀，親愛嘅同事～"]],
 			"on": func(_t, _a): S.res.coins = J.num(S.res.coins) - rwd(8); r.rumor = null; r.arc = J.num(r.arc) + 1; return [["旁白", "謠言澄清了。Bryan 收到人生第一封澄清通告。"]]},
-		"c": {"label": "不理會（清者自清）", "lines": [["阿福", "清者自清。"]], "on": func(_t, _a): set_.call(); r.arc = J.num(r.arc) + 1; return [["旁白", "%s工作速度減半，持續 8 分鐘。" % gn]]}}
+		"c": {"label": "不理會（清者自清）", "lines": [["阿福", "清者自清。"]], "on": func(_t, _a): set_.call(); r.arc = J.num(r.arc) + 1; return [["旁白", I.f("%s工作速度減半，持續 8 分鐘。", [gn])]]}}
 	var cast = [["阿福", "afu"], [gn, J.gp(g, "k")], ["Bryan", ART.rival]]
 	play({"tag": "死對頭", "title": "Bryan：搬弄是非", "bg": "village", "cast": cast, "lines": lines, "choice": choice}, func(res):
 		if J.iter(J.gp(res, "picks")).is_empty(): set_.call()
@@ -358,7 +359,7 @@ static func rival_showdown() -> void:
 			var o = {"label": d.right if right else d.wrong, "lines": (d.win if right else d.lose).duplicate(true),
 				"on": func(_t, _a):
 					if right: W.wins += 1
-					var out = [["旁白", "比數：阿福 %d：%d Bryan" % [W.wins, i + 1 - W.wins]]]
+					var out = [["旁白", I.f("比數：阿福 %d：%d Bryan", [W.wins, i + 1 - W.wins])]]
 					if i < 2: out.append(["Bryan", ROUNDS[i + 1].tell, "wave"])
 					return out,
 				"next": (func(_t, _a): return self_ref.call(i + 1, self_ref)) if i < 2 else null}
@@ -367,7 +368,7 @@ static func rival_showdown() -> void:
 	var tail = func() -> Array:
 		if W.wins >= 2:
 			r.beaten = true; var back = minf(J.num(r.stolen), rwd(120)); var t = give({"chest": "p", "coins": rwd(60) + back})
-			return [["龐總", "（揭開平板）順便講埋：我睇過數據。Bryan 呢三年嘅 KPI，九成係人哋做嘅。"], ["Bryan", "龐總，嗰啲係……助攻！"], ["龐總", "由今日起，你調去落魄村茶水間。職位：茶水間主任。KPI：沖茶。"], ["Bryan", "……沖茶點計 KPI？"], ["龐總", "你沖嘅每一杯，都要寫你自己個名。"], ["旁白", "Bryan 被揭穿。之前被他拿走的冥幣全數追回。獎勵：" + t]]
+			return [["龐總", "（揭開平板）順便講埋：我睇過數據。Bryan 呢三年嘅 KPI，九成係人哋做嘅。"], ["Bryan", "龐總，嗰啲係……助攻！"], ["龐總", "由今日起，你調去落魄村茶水間。職位：茶水間主任。KPI：沖茶。"], ["Bryan", "……沖茶點計 KPI？"], ["龐總", "你沖嘅每一杯，都要寫你自己個名。"], ["旁白", I.t("Bryan 被揭穿。之前被他拿走的冥幣全數追回。獎勵：") + t]]
 		return [["Bryan", "承讓承讓！兄弟，下次再嚟過，我隨時候教。"], ["龐總", "（喺平板寫低）Bryan：勝。阿福：仲有改善空間。"], ["旁白", "輸了沒有損失。過一陣子，Bryan 會再來挑戰。"]]
 	var lines = intro + [["Bryan", ROUNDS[0].tell, "wave"]]
 	var choice = round_.call(0, round_)
@@ -389,8 +390,8 @@ static func warn(lines: Array) -> Array:
 	var h = st().hr; h.warn = J.num(h.warn) + 1; var S = _S()
 	if h.warn >= 3:
 		h.warn = 0.0; var c = minf(floor(J.num(S.res.coins)), rwd(12)); S.res.coins = J.num(S.res.coins) - c
-		return lines + [["冼小姐", "恭喜你～集齊三封警告信，可以換一個大過！"], ["旁白", "記大過：冥幣 −%s。警告信歸零。" % J.str(c)]]
-	return lines + [["旁白", "警告信 +1（集滿三封記大過）。目前：%s 封。" % J.str(h.warn)]]
+		return lines + [["冼小姐", "恭喜你～集齊三封警告信，可以換一個大過！"], ["旁白", I.f("記大過：冥幣 −%s。警告信歸零。", [J.str(c)])]]
+	return lines + [["旁白", I.f("警告信 +1（集滿三封記大過）。目前：%s 封。", [J.str(h.warn)])]]
 static func build_hr_ev() -> Array:
 	var G = func(r: Dictionary):   # give:() => ({ x:rwd(n) })
 		return func(_t, _a):
@@ -443,11 +444,11 @@ static func hr_event(force = null) -> void:
 	var mk = func(o):
 		if o == null: return null
 		var cost = rwd(o.cost.buns) if o.has("cost") else 0.0
-		return {"label": o.label + (("（壽包 %s）" % J.str(cost)) if o.has("cost") else ""), "disabled": (J.num(S.res.buns) < cost) if o.has("cost") else false, "lines": o.lines.duplicate(true),
+		return {"label": o.label + ((I.f("（壽包 %s）", [J.str(cost)])) if o.has("cost") else ""), "disabled": (J.num(S.res.buns) < cost) if o.has("cost") else false, "lines": o.lines.duplicate(true),
 			"on": func(_t, _a):
 				var out = []
 				if o.has("cost"): S.res.buns = J.num(S.res.buns) - rwd(o.cost.buns)
-				if o.has("give"): out.append(["旁白", "出了一口氣：" + give(J.cl(o.give, null, []))])
+				if o.has("give"): out.append(["旁白", I.t("出了一口氣：") + give(J.cl(o.give, null, []))])
 				if o.get("warn", false): out = warn(out)
 				if o.get("slow", false):
 					a.boss.slowUntil = maxf(J.num(a.boss.slowUntil), now() + 4 * 60000); out.append(["旁白", "懲罰：全村陪你處理文件，工作速度 −15%（4 分鐘）"])
@@ -522,9 +523,9 @@ static func hud() -> void:
 	var a = J.gp(S, "antag"); var rows = []
 	if J.t(a) and J.t(J.gp(J.gp(a, "boss"), "task")):
 		var p = task_prog(); var t = a.boss.task
-		rows.append("<b>龐總 KPI</b> %s %s/%s　⏱%d:%02d" % [J.str(t.what), J.str(minf(p.v, J.num(p.n))), J.str(p.n), int(floor(p.left / 60)), int(p.left) % 60])
-	if J.t(a) and J.t(J.gp(J.gp(a, "rival"), "rumor")) and J.num(J.gp(a.rival.rumor, "until")) > now(): rows.append("<b>謠言</b> %s工作速度減半　%s 分鐘" % [J.str(a.rival.rumor.name), J.str(mins(J.num(a.rival.rumor.until) - now()))])
-	if J.t(a) and J.num(J.gp(J.gp(a, "boss"), "slowUntil")) > now(): rows.append("<b>懲罰</b> 全村工作速度 −15%%　%s 分鐘" % J.str(mins(J.num(a.boss.slowUntil) - now())))
+		rows.append(I.f("<b>龐總 KPI</b> %s %s/%s　⏱%d:%02d", [J.str(t.what), J.str(minf(p.v, J.num(p.n))), J.str(p.n), int(floor(p.left / 60)), int(p.left) % 60]))
+	if J.t(a) and J.t(J.gp(J.gp(a, "rival"), "rumor")) and J.num(J.gp(a.rival.rumor, "until")) > now(): rows.append(I.f("<b>謠言</b> %s工作速度減半　%s 分鐘", [I.nm(a.rival.rumor.name), J.str(mins(J.num(a.rival.rumor.until) - now()))]))
+	if J.t(a) and J.num(J.gp(J.gp(a, "boss"), "slowUntil")) > now(): rows.append(I.f("<b>懲罰</b> 全村工作速度 −15%%　%s 分鐘", [J.str(mins(J.num(a.boss.slowUntil) - now()))]))
 	var chip = _g("__nat_chip")
 	if chip != null:
 		if J.t(el): J.mc(el, "remove", [])

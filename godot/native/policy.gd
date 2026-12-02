@@ -1,6 +1,7 @@
 # 原生改寫自 policy.js（新政策發佈會：龐總講《陽間業務拓展計劃》，第一次入站崗／樓裡有鬼嘅提示框）
 # 介面同轉譯版一樣：J.G["Policy"] = { announce, maybe, firstEnter, TIPS }；tools/jsgd/patches.js 嘅 policy 補丁效果已包括
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const BOSS := "npc_kpiboss"
 const A := [
@@ -122,7 +123,7 @@ static func point(id: String, lines: Array, cb: Callable) -> void:
 	var hr = J.mc(ov, "getBoundingClientRect", []); var r = J.mc(card, "getBoundingClientRect", [])
 	var x = J.num(J.gp(r, "left")) - J.num(J.gp(hr, "left")); var y = J.num(J.gp(r, "top")) - J.num(J.gp(hr, "top")); var pad = 5.0
 	var rw = J.num(J.gp(r, "width")); var rh = J.num(J.gp(r, "height"))
-	J.sp(ov, "innerHTML", "<i class=\"pol-ring\" style=\"left:%spx;top:%spx;width:%spx;height:%spx\"></i>\n      <i class=\"pol-arr\" style=\"left:%spx;top:%spx\"></i><div class=\"pol-box\"><b></b><span></span><small>撳一下繼續 ▸</small></div>" % [J.str(x - pad), J.str(y - pad), J.str(rw + pad * 2), J.str(rh + pad * 2), J.str(x + rw / 2), J.str(y - pad - 14)])
+	J.sp(ov, "innerHTML", I.f("<i class=\"pol-ring\" style=\"left:%spx;top:%spx;width:%spx;height:%spx\"></i>\n      <i class=\"pol-arr\" style=\"left:%spx;top:%spx\"></i><div class=\"pol-box\"><b></b><span></span><small>撳一下繼續 ▸</small></div>", [J.str(x - pad), J.str(y - pad), J.str(rw + pad * 2), J.str(rh + pad * 2), J.str(x + rw / 2), J.str(y - pad - 14)]))
 	var box = J.mc(ov, "querySelector", [".pol-box"])
 	var st = {"i": 0}
 	var show = func():
@@ -179,7 +180,7 @@ static func first_enter(mode) -> void:
 		J.mc(body, "appendChild", [el])
 		var st = {"i": 0}
 		var show = func():
-			J.sp(el, "innerHTML", "<b>龐總（%d/%d）</b><span></span><small>撳一下%s ▸</small>" % [st.i + 1, tips.size(), "下一句" if st.i + 1 < tips.size() else "收埋"])
+			J.sp(el, "innerHTML", I.f("<b>龐總（%d/%d）</b><span></span><small>撳一下%s ▸</small>", [st.i + 1, tips.size(), "下一句" if st.i + 1 < tips.size() else "收埋"]))
 			J.sp(J.mc(el, "querySelector", ["span"]), "textContent", _tr(tips[st.i]))
 		show.call()
 		J.sp(el, "onclick", func(_t, a):

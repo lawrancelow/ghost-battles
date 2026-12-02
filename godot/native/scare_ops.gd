@@ -3,6 +3,7 @@
 extends RefCounted
 
 const CD := 25.0
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 static var OPS = {}
 static var PANTRY = []
 static var TAB = {}
@@ -115,10 +116,10 @@ static func open_phone(Sc, n, tab) -> void:
 		return
 	var tabs = []
 	for tk in TAB: tabs.append("<button class=\"%s\" data-tab=\"%s\">%s</button>" % ["on" if J.seq(tk, tab) else "", tk, _s(TAB[tk])])
-	var html = "<div class=\"sc-ph-h\">%s 的手機<button data-x>✕</button></div>\n      <div class=\"so-tabs\">%s</div>\n      <div class=\"sc-ph-b\">%s</div>\n      %s\n      <div class=\"sc-ph-f\">%s<small>看手機時，時間是停的。</small></div>" % [
-		_s(J.gp(d, "name")), "".join(tabs), body,
-		("<div class=\"so-got\">得到情報：%s</div>" % "、".join(got.map(func(x): return _s(x)))) if got.size() else "",
-		"<button class=\"btn gold wide\" data-send>傳訊息嚇他</button>" if J.len(msgs) > 0 else ""]
+	var html = I.f("<div class=\"sc-ph-h\">%s 的手機<button data-x>✕</button></div>\n      <div class=\"so-tabs\">%s</div>\n      <div class=\"sc-ph-b\">%s</div>\n      %s\n      <div class=\"sc-ph-f\">%s<small>看手機時，時間是停的。</small></div>", [
+		I.nm(J.gp(d, "name")), "".join(tabs), body,
+		I.f("<div class=\"so-got\">得到情報：%s</div>", [I.join(got.map(func(x): return I.t(x)), "、")]) if got.size() else "",
+		"<button class=\"btn gold wide\" data-send>傳訊息嚇他</button>" if J.len(msgs) > 0 else ""])
 	var pp = modal(Sc, html, "sc-ph so-phone")
 	for b in J.iter(J.mc(pp, "querySelectorAll", ["[data-tab]"])):
 		J.sp(b, "onclick", func(_t, _a): open_phone(Sc, n, J.gp(J.gp(b, "dataset"), "tab")); return null)
@@ -130,10 +131,10 @@ static func opt_row(Sc, n, o, locked) -> String:
 	var cd = cd_of(Sc, n, J.gp(o, "id")); var poor = J.num(J.gp(Sc, "mana")) < J.num(J.gp(o, "cost"))
 	var who = J.gp(o, "who")
 	var small = ""
-	if J.t(locked): small = "需要情報：%s（先看他的手機）" % _s(J.gp(INTEL_NAME, J.gp(o, "need")))
-	elif cd > 0: small = "冷卻 %s 秒" % _s(ceil(cd))
+	if J.t(locked): small = I.f("需要情報：%s（先看他的手機）", [I.t(J.gp(INTEL_NAME, J.gp(o, "need")))])
+	elif cd > 0: small = I.f("冷卻 %s 秒", [_s(ceil(cd))])
 	else:
-		small = "陰氣 %s%s" % [_s(J.gp(o, "cost")), "" if (J.t(J.gp(o, "trap")) or J.t(J.gp(o, "warm"))) else "・算「%s」" % _s(J.gp(_g("FEAR_WORD"), J.gp(o, "type")))]
+		small = I.f("陰氣 %s%s", [_s(J.gp(o, "cost")), "" if (J.t(J.gp(o, "trap")) or J.t(J.gp(o, "warm"))) else I.f("・算「%s」", [I.t(J.gp(_g("FEAR_WORD"), J.gp(o, "type")))])])
 	return "<button class=\"so-op %s %s\" data-o=\"%s\" %s>\n      %s<span>%s</span><small>%s</small></button>" % [
 		"lock" if J.t(locked) else "", "dim" if (cd > 0 or poor) else "", _s(J.gp(o, "id")), "disabled" if (J.t(locked) or cd > 0) else "",
 		("<b>%s</b>" % _s(who)) if J.t(who) else "", _s(J.gp(o, "text")), small]
@@ -145,7 +146,7 @@ static func compose(Sc, n) -> void:
 	for o in J.iter(J.gp(O, "msgs")):
 		var need = J.gp(o, "need")
 		rows.append(opt_row(Sc, n, o, J.t(need) and not J.t(J.mc(I, "has", [need]))))
-	var p = modal(Sc, "<div class=\"sc-ph-h\">傳訊息給 %s<button data-x>✕</button></div><div class=\"sc-ph-b so-list\"><p class=\"so-hint\">選冒充誰、傳什麼。對準他怕的、用上情報，嚇得最狠；選錯了可能反效果。</p>%s</div><div class=\"sc-ph-f\"><button class=\"btn sm\" data-back>返回手機</button></div>" % [_s(J.gp(d, "name")), "".join(rows)], "sc-ph so-phone")
+	var p = modal(Sc, I.f("<div class=\"sc-ph-h\">傳訊息給 %s<button data-x>✕</button></div><div class=\"sc-ph-b so-list\"><p class=\"so-hint\">選冒充誰、傳什麼。對準他怕的、用上情報，嚇得最狠；選錯了可能反效果。</p>%s</div><div class=\"sc-ph-f\"><button class=\"btn sm\" data-back>返回手機</button></div>", [I.nm(J.gp(d, "name")), "".join(rows)]), "sc-ph so-phone")
 	J.sp(J.mc(p, "querySelector", ["[data-back]"]), "onclick", func(_t, _a): open_phone(Sc, n, null); return null)
 	bind_ops(Sc, n, p, J.gp(O, "msgs"), "msg")
 
@@ -154,13 +155,13 @@ static func open_pc(Sc, n) -> void:
 	var d = J.gp(n, "d"); var P = J.gp(J.gp(OPS, J.gp(d, "k")), "pc")
 	var ls = []; for l in J.iter(J.gp(P, "lines")): ls.append("<p>%s</p>" % _s(l))
 	var os_ = []; for o in J.iter(J.gp(P, "ops")): os_.append(opt_row(Sc, n, o, null))
-	var p = modal(Sc, "<div class=\"so-mon\"><div class=\"so-mh\">%s 的電腦<button data-x>✕</button></div><div class=\"so-scr\"><b>%s</b>%s</div></div><div class=\"so-list\">%s</div>" % [_s(J.gp(d, "name")), _s(J.gp(P, "title")), "".join(ls), "".join(os_)], "so-pc")
+	var p = modal(Sc, I.f("<div class=\"so-mon\"><div class=\"so-mh\">%s 的電腦<button data-x>✕</button></div><div class=\"so-scr\"><b>%s</b>%s</div></div><div class=\"so-list\">%s</div>", [I.nm(J.gp(d, "name")), I.t(J.gp(P, "title")), "".join(ls), "".join(os_)]), "so-pc")
 	bind_ops(Sc, n, p, J.gp(P, "ops"), "pc")
 
 static func open_pantry(Sc, n) -> void:
 	if _nat("pantry", [Sc, n]): J.sp(Sc, "paused", true); return
 	var os_ = []; for o in PANTRY: os_.append(opt_row(Sc, n, o, null))
-	var p = modal(Sc, "<div class=\"so-mh\">茶水間・%s<button data-x>✕</button></div><div class=\"so-list\"><p class=\"so-hint\">他在茶水間。選一樣他怕的。</p>%s</div>" % [_s(J.gp(J.gp(n, "d"), "name")), "".join(os_)], "so-pc")
+	var p = modal(Sc, I.f("<div class=\"so-mh\">茶水間・%s<button data-x>✕</button></div><div class=\"so-list\"><p class=\"so-hint\">他在茶水間。選一樣他怕的。</p>%s</div>", [I.nm(J.gp(J.gp(n, "d"), "name")), "".join(os_)]), "so-pc")
 	bind_ops(Sc, n, p, PANTRY, "pantry")
 
 static func bind_ops(Sc, n, p, list, kind: String) -> void:
@@ -177,7 +178,7 @@ static func act(Sc, n, o, kind) -> void:
 	if J.num(J.gp(Sc, "mana")) < cost: J.mc(Sc, "toast", ["陰氣不夠，等一下"]); return
 	if cd_of(Sc, n, J.gp(o, "id")) > 0: return
 	close(Sc)
-	if J.t(J.gp(n, "gone")) or J.t(J.gp(n, "out")) or J.t(J.gp(n, "fleeing")): J.mc(Sc, "toast", [_s(J.gp(d, "name")) + "不在"]); return
+	if J.t(J.gp(n, "gone")) or J.t(J.gp(n, "out")) or J.t(J.gp(n, "fleeing")): J.mc(Sc, "toast", [I.nm(J.gp(d, "name")) + I.t("不在")]); return
 	J.sp(Sc, "mana", J.num(J.gp(Sc, "mana")) - cost)
 	if not J.t(J.gp(Sc, "_opcd")): J.sp(Sc, "_opcd", {})
 	J.sp(J.gp(Sc, "_opcd"), J.add(J.gp(d, "k"), J.gp(o, "id")), J.num(J.gp(Sc, "t")) + CD)
@@ -185,7 +186,7 @@ static func act(Sc, n, o, kind) -> void:
 	if not headless:
 		J.mc(_g("Sound"), "play", ["click" if J.seq(kind, "msg") else ("paper" if J.seq(kind, "pc") else "whoosh")])
 		J.mc(J.gp(Sc, "fx"), "push", [{"kind": "phone" if J.seq(kind, "msg") else "breath", "life": 1.6, "max": 1.6, "n": n}])
-	var tag = ("📱 " + _s(J.gp(o, "who")) + "：" + _s(J.gp(o, "text"))) if J.seq(kind, "msg") else J.gp(o, "text")
+	var tag = ("📱 " + I.nm(J.gp(o, "who")) + I.colon() + I.t(J.gp(o, "text"))) if J.seq(kind, "msg") else J.gp(o, "text")
 	var x = J.gp(n, "x"); var y = J.num(J.gp(n, "y"))
 	J.mc(Sc, "float", [x, y - 0.3, J.add(J.mc(tag, "slice", [0.0, 25.0]), "…") if J.len(tag) > 26 else tag, "#e8d8ff", 2.0])
 	var Pa = _g("Pantry")
@@ -193,12 +194,12 @@ static func act(Sc, n, o, kind) -> void:
 	if J.t(J.gp(o, "trap")):
 		J.sp(n, "fear", maxf(0.0, J.num(J.gp(n, "fear")) - 20)); J.sp(n, "combo", 0.0)
 		J.mc(Sc, "bubble", [n, Lx(J.gp(o, "say")), 2.6])
-		J.mc(Sc, "float", [x, y - 0.34, "反效果：" + _s(J.gp(o, "why")), "#ff9a8a", 2.0])
+		J.mc(Sc, "float", [x, y - 0.34, I.t("反效果：") + I.t(J.gp(o, "why")), "#ff9a8a", 2.0])
 		return
 	if J.t(J.gp(o, "warm")):
 		J.sp(n, "fear", maxf(0.0, J.num(J.gp(n, "fear")) - 10))
 		J.mc(Sc, "bubble", [n, Lx(J.gp(o, "say")), 2.8])
-		J.mc(Sc, "addKarma", [d, 1.0, _s(J.gp(d, "name")) + "：" + _s(J.gp(o, "why"))])
+		J.mc(Sc, "addKarma", [d, 1.0, I.nm(J.gp(d, "name")) + I.colon() + I.t(J.gp(o, "why"))])
 		J.mc(Sc, "float", [x, y - 0.34, "陰德 +1", "#a8f0b0", 2.0])
 		return
 	var personal = J.t(J.gp(o, "need"))
