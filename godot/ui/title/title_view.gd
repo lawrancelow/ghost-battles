@@ -87,7 +87,7 @@ func _ready() -> void:
 	_build_mist()
 	_build_embers()
 	# Logo
-	var lt = tex("title_logo")
+	var lt = _logo_for_loc()
 	if lt != null and _new_cover:
 		_logo = TextureRect.new(); _logo.name = "Logo"; _logo.texture = lt; _logo.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; _logo.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		_logo.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(_logo)
@@ -425,8 +425,19 @@ func _xl() -> bool: return bool(DB.get("foreign")) or bool(DB.get("pseudo"))
 
 # [i18n2] Logo 副題：英、韓玩家睇唔明漢字 Logo，Logo 下面疊遊戲名譯文（正式名未定，跟語言表；日文、簡中睇得明唔疊）
 var _logo_sub: Label
+# [補丁 92] 英日韓各有自己嘅 Logo（title_logo_en／ja／ko，老闆 12-02 定名）；其他語言用原版
+static func _logo_loc_tex() -> Texture2D:
+	var l = str(DB.get("loc"))
+	if l in ["en", "ja", "ko"]: return tex("title_logo_" + l)
+	return null
+
+func _logo_for_loc() -> Texture2D:
+	var t = _logo_loc_tex()
+	return t if t != null else tex("title_logo")
+
 func _logo_subtitle() -> void:
 	if _logo_sub != null and is_instance_valid(_logo_sub): _logo_sub.queue_free(); _logo_sub = null
+	if _logo_loc_tex() != null: return   # 本地化 Logo 自帶副題，唔再疊中文名
 	if _logo == null or not (str(DB.get("loc")) in ["en", "ko"]): return
 	var l = Label.new(); l.name = "LogoSub"; l.text = "過勞鬼大作戰"; l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	l.add_theme_font_override("font", UIKit.font("serif", 900)); l.add_theme_font_size_override("font_size", 30)
@@ -442,6 +453,11 @@ func _on_loc(_l: String) -> void:
 	if not is_inside_tree() or _vb == null: return
 	var old = _vb; old.name = "Btns_old"; remove_child(old); old.queue_free()
 	btn_cont = null; btn_new = null
+	if _logo:
+		var nt = _logo_for_loc()
+		if nt != null:
+			_logo.texture = nt
+			if _logo_sp: _logo_sp.texture = nt
 	_build_buttons(); _logo_subtitle(); _layout()
 	for b in [btn_cont, btn_new]:
 		if b == null: continue
