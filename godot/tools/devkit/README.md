@@ -42,7 +42,7 @@
 - 底包 manifest：`base_0102/android.json`、`linux.json`（由 0.10.2 打包版 pck 生成，4454 檔）。
 - 出 0.10.2 補丁：`prep.sh <commit> /tmp/new12 0.10.2` → `NEW=/tmp/new12 mkpatch.sh <repo>/godot/tools/devkit/base_0102 0.10.2 <號>`（目錄冇 pck 就直接用 json diff）。補丁號沿用 47、48…（Boot／launch 只比較同一底包內嘅 ver，換底包自動清舊補丁）。
 - version.json：0.10.1 條目（ver 46）**唔好郁**，舊機照拎 46；0.10.2 未有補丁時唔使加條目（launch.gd 搵唔到條目＝已是最新）。
-- **簽名**：Android 覆蓋安裝一定要用 0.10.1 同一把簽名：舊容器 `~/.local/share/godot/keystores/debug.keystore`（SHA-256 bb26b868…），11-19 已備份去老闆 Mac `~/Downloads/GhostBattles_debug.keystore`。新容器 env.sh 會生一把新 debug.keystore，**唔可以用嚟出畀老闆裝嘅 APK**（簽名唔同要先卸載，存檔會冇）。拎到原 keystore 後：放 ~/keys/gb_debug.keystore，editor_settings 嘅 debug_keystore 指去佢（user androiddebugkey／pass android，如不符再問），再 `--export-debug Android`。出完用 `apksigner verify --print-certs` 核對 SHA-256 開頭係 bb26b868。**唔好 commit keystore。**
+- **簽名**：Android 覆蓋安裝一定要用 0.10.1 同一把簽名：舊容器 `~/.local/share/godot/keystores/debug.keystore`（SHA-256 bb26b868…），11-19 已備份去老闆 Mac `~/Downloads/GhostBattles_debug.keystore`；12-02 另放一份喺老闆 Mac `~/Desktop/GhostBattles/Keys/GhostBattles_debug.keystore`（同 release key 一齊；release key 03C8… 唔係手機版用嘅簽名，唔好用）。新容器 env.sh 會生一把新 debug.keystore，**唔可以用嚟出畀老闆裝嘅 APK**（簽名唔同要先卸載，存檔會冇）。拎到原 keystore 後：放 ~/keys/gb_debug.keystore，editor_settings 嘅 debug_keystore 指去佢（user androiddebugkey／pass android，如不符再問），再 `--export-debug Android`。出完用 `apksigner verify --print-certs` 核對 SHA-256 開頭係 bb26b868。**唔好 commit keystore。**
 
 ## 2026-11-28 新伺服器（2 核 8GB）用法：session_20261128/
 舊腳本寫死嘅 /home/claude/wt/base、/home/claude/wt/title、/home/claude/gbgd 喺呢部機唔存在；呢個目錄係改好路徑嘅版本。
@@ -55,3 +55,11 @@
 7. `ed56.sh`：同 edtest.sh 一樣，但 GB_TEST 多一步 `notitle`（p56_test、截圖腳本要用）。`suite.sh`：p56／fogfix／paddyfix／qaudit／meter 一次過。
 8. `p56_shots.gd`：缺料指路／失敗提示實機截圖（用 ed56.sh 跑，輸出 /tmp/p56shots）。
 9. meter 量測：`METER_SHOTS=/tmp/meter56/ METER_MIN=24 edtest.sh <godot> meter56 res://tools/tests/meter_test.gd run 1700`；機械人預設會跟缺料提示（派閒鬼＋親手做），`METER_NOFOLLOW=1` 關。整理：meeting-assets 嘅 parse_meter.py。
+
+## 2026-12-02 底包 0.10.3（新安裝包，補丁歸零重新累積）
+- 原因：0.10.2 補丁 91（多語言）已 104.48MB，貼近 100MiB 上限。0.10.3 底包＝補丁 91 全部內容（包括四個語言包內容：字型＋語言表，底包內建，揀語言唔使下載）。
+- 版本：config/version＝0.10.3，Android version/code＝33。源：分支 i18n 1dd991f。
+- 底包 manifest：`base_0103/android.json`、`linux.json`。APK：老闆 Mac `~/Desktop/GhostBattles/GhostBattles_v0.10.3.apk`（release 簽名 SHA-256 03c8b67a…，同 0.10.2 一樣，可以覆蓋安裝；0.10.1 用嘅 debug key bb26b868 已經唔再用）。
+- 出 0.10.3 補丁：`SRCREPO=<repo> CACHE=<repo>/godot/.godot prep.sh <commit> /tmp/newNN 0.10.3` → `python3 godot/tools/i18n/mk_langpacks.py --new /tmp/newNN --base <repo>/godot/tools/devkit/base_0103 --ver 0.10.3 --n <號> --out /tmp/patchNN`（mk_langpacks 會將語言檔分出去；底包已有就唔會入補丁）。補丁號由 92 起。
+- version.json：0.10.2 條目（補丁 91 同語言包）**唔好郁**，舊機照拎。
+- Android 匯出：容器冇 SDK，用假 SDK `/opt/fakesdk`（build-tools/34.0.0/apksigner→/usr/bin/apksigner，apt 裝 apksigner zipalign），editor_settings `android_sdk_path=/opt/fakesdk`。正式 APK 用 release key：老闆 Mac `~/Desktop/GhostBattles/Keys/GhostBattles_release.keystore`（密碼喺同目錄 INFO.txt，alias ghostbattles）→ 放 ~/keys/gb_release.keystore，環境變數 GODOT_ANDROID_KEYSTORE_RELEASE_PATH／_USER／_PASSWORD，`--export-release Android`。出完 `apksigner verify --print-certs` 核對 03c8b67a。**唔好 commit keystore。**
