@@ -450,6 +450,20 @@ static func T(yue, zh) -> String:
 	if Wn != null and J.t(J.gp(Wn, "L")): return J.str(DB.N(J.str(J.S_window_("L", [y]))))
 	return J.str(DB.N(y))
 static func now_ms() -> float: return J.num(J.S_Date_("now", []))
+# [i18n] 整句模板：原本 T(已代入數值嘅成句)，或者 T(碎片)＋數值＋T(碎片)。繁中／粵語拼出嚟同改前一樣；外語查整句模板
+const I18 = preload("res://native/tower_i18n.gd")
+# （叫 TT：抽字工具 extract.py 認得 TT("粵", "中", …) 係一對，key 用中文）；frag＝true：原本係碎片拼接（數值唔經 N()）
+static func TT(yue: String, zh: String, a: Dictionary, frag := false) -> String:
+	if not I18.xl(): return I18.fill(T(yue, zh), a) if frag else T(I18.fill(yue, a), I18.fill(zh, a))
+	return I18.fx(zh, T(yue, zh), a)
+# 崗位名（內部「牆位3」／「路位3」）：顯示時按語言出
+static func posN(spot) -> String:
+	var s = J.str(J.gp(spot, "n"))
+	if not I18.xl(): return s
+	# 「牆位」「路位」用 \u 寫、獨立一行（唔好畀 extract.py 將佢哋標成 internal_cmp）
+	var pre = s.substr(0, 2); var isW = pre == "\u7246\u4f4d"; var auto = s.length() >= 3 and s.substr(2).is_valid_int() and (isW or pre == "\u8def\u4f4d")
+	if auto: return I18.F("牆位{n}" if isW else "路位{n}", {"n": s.substr(2)})   # 自動生成嘅格名
+	return I18.S(s)   # 地圖資料嘅格名（茶水間牆…）
 static func pick(a: Array):
 	var r = randf()
 	return a[int(floor(r * a.size()))] if a.size() else null
@@ -482,8 +496,8 @@ static func staffOf(g, named) -> Dictionary:
 	var m = J.num(J.mc(G("GP"), "mul", [g])); var nm = 1.15 if J.t(named) else 1.0; var a = 1 + 0.3 * pow(m, 1.5)
 	return {"atk": a * nm, "hp": a * nm, "cd": pow(0.9, m) * (0.89 if J.t(named) else 1.0), "named": 1.0 if J.t(named) else 0.0, "m": m, "pw": J.mc(G("GP"), "pow", [g])}
 static func staffTxt(M) -> String:
-	var s = "驚嚇 ×" + J.str(J.mc(J.gp(M, "atk"), "toFixed", [2.0])) + "・回靈 ×" + J.str(J.mc(J.gp(M, "cd"), "toFixed", [2.0]))
-	return T(s, s)
+	var a = {"atk": J.str(J.mc(J.gp(M, "atk"), "toFixed", [2.0])), "cd": J.str(J.mc(J.gp(M, "cd"), "toFixed", [2.0]))}
+	return TT("驚嚇 ×{atk}・回靈 ×{cd}", "驚嚇 ×{atk}・回靈 ×{cd}", a)
 
 # ---- 地盤佈局 ----
 static func layGet(k):
@@ -717,12 +731,12 @@ static func addHot(sd, v: float, def) -> String:
 	var need = HOT.up * (HOT.overMul if J.num(J.gp(sd, "lv")) >= J.num(J.gp(def, "cap")) else 1.0); var msg = ""
 	if J.num(J.gp(sd, "hot")) >= need:
 		J.sp(sd, "lv", J.num(J.gp(sd, "lv")) + 1); J.sp(sd, "maxLv", maxf(J.num(J.gp(sd, "maxLv")), J.num(J.gp(sd, "lv")))); J.sp(sd, "hot", 0.0)
-		var lv = J.str(J.gp(sd, "lv")); msg = T("傳說愈傳愈勁！路人難度升到 Lv" + lv, "傳說越傳越廣！路人難度升到 Lv" + lv)
+		var lv = J.str(J.gp(sd, "lv")); msg = TT("傳說愈傳愈勁！路人難度升到 Lv{lv}", "傳說越傳越廣！路人難度升到 Lv{lv}", {"lv": lv})
 	if J.num(J.gp(sd, "hot")) <= HOT.down:
 		var lv0 = J.num(J.gp(sd, "lv"))
 		if lv0 > 1 and lv0 > J.num(J.gp(sd, "maxLv")) - HOT.minGap:
 			J.sp(sd, "lv", lv0 - 1); J.sp(sd, "hot", HOT.downStart); var lv = J.str(J.gp(sd, "lv"))
-			msg = T("漏人太多，傳說冷咗，難度跌返 Lv" + lv, "漏掉太多人，傳說冷了，難度降回 Lv" + lv)
+			msg = TT("漏人太多，傳說冷咗，難度跌返 Lv{lv}", "漏掉太多人，傳說冷了，難度降回 Lv{lv}", {"lv": lv})
 		else: J.sp(sd, "hot", HOT.down)
 	return msg
 
@@ -738,7 +752,7 @@ static func openStreet() -> void:
 		el = J.S_document_("createElement", ["section"]); J.sp(el, "id", "st-street"); J.mc(J.gp(G("document"), "body"), "appendChild", [el])
 	var src = J.gp(G("SPR_SRC"), "st_street") if has("SPR_SRC") else null
 	if not J.t(src): src = ""
-	var h = "<div class=\"sts-top\"><button class=\"sts-back\" id=\"sts-back\">◀ " + T("返陰間", "回陰間") + "</button><b>" + T("陽間街・站崗", "陽間街・站崗") + "</b><span>" + T("村莊發展收入", "村莊發展收入") + " +" + J.str(devTotalRate()) + "/" + T("分", "分") + "</span></div>"
+	var h = "<div class=\"sts-top\"><button class=\"sts-back\" id=\"sts-back\">◀ " + T("返陰間", "回陰間") + "</button><b>" + T("陽間街・站崗", "陽間街・站崗") + "</b><span>" + TT("村莊發展收入 +{n}/分", "村莊發展收入 +{n}/分", {"n": J.str(devTotalRate())}, true) + "</span></div>"
 	var GP = G("GP"); var myGP = J.mc(GP, "top", [3.0])
 	h += "<div class=\"sts-gp\">" + T("你最強三隻鬼平均", "你最強三隻鬼平均") + " " + J.str(J.mc(GP, "tag", [myGP, 0.0])) + "　<small>" + T("紅字＝鬼力未夠，返村升級先", "紅字＝鬼力不足，先回村升級") + "</small></div>"
 	h += "<div class=\"sts-map\" style=\"background-image:url('" + J.str(src) + "')\">"
@@ -748,7 +762,7 @@ static func openStreet() -> void:
 			if J.t(p) and J.gp(p, "g") != null: held += 1
 			if J.t(p) and J.t(J.gp(p, "b")): lost += 1
 		var sub
-		if held or J.t(J.gp(sd, "scared")): sub = "Lv" + J.str(J.gp(sd, "lv")) + "・" + T("嚇走", "嚇走") + J.str(J.gp(sd, "scared")) + ("・<i>" + T("Bryan 佔", "Bryan 佔") + str(lost) + "</i>" if lost else "")
+		if held or J.t(J.gp(sd, "scared")): sub = "Lv" + J.str(J.gp(sd, "lv")) + "・" + TT("嚇走{n}", "嚇走{n}", {"n": J.str(J.gp(sd, "scared"))}, true) + ("・<i>" + TT("Bryan 佔{n}", "Bryan 佔{n}", {"n": str(lost)}, true) + "</i>" if lost else "")
 		else: sub = T("未有鬼站崗", "還沒有鬼站崗")
 		var nd = J.mc(GP, "turfNeed", [J.gp(sd, "lv")]); var lowN = J.cmp(myGP, nd, "<")
 		h += "<button class=\"sts-plate " + ("" if J.t(d.real) else "wip") + " " + ("war" if lost else "") + "\" data-site=\"" + J.str(d.id) + "\" style=\"left:" + J.str(J.num(d.x) * 100) + "%;top:" + J.str(J.num(d.y) * 100) + "%\"><b>" + T(d.n, d.zh) + "</b><small>" + J.str(sub) + "</small><small class=\"gp-need " + ("gp-low" if lowN else "gp-ok") + "\">" + T("建議鬼力", "建議鬼力") + " " + J.str(nd) + "</small></button>"
@@ -822,8 +836,8 @@ static func devTick(showToast) -> float:
 		var res = J.gp(S_(), "res"); var c0 = J.gp(res, "coins"); J.sp(res, "coins", (J.num(c0) if J.t(c0) else 0.0) + got)
 		var ds = J.gp(s, "devSum"); J.sp(s, "devSum", (J.num(ds) if J.t(ds) else 0.0) + got)
 		if J.t(showToast) or mins >= 3:
-			var m = "地盤發展收入：村莊冥幣 +" + J.str(got) + "（" + J.str(J.round(mins)) + " 分鐘）"
-			if has("Fx"): J.mc(G("Fx"), "toast", [T(m, m)])
+			var m = TT("地盤發展收入：村莊冥幣 +{n}（{m} 分鐘）", "地盤發展收入：村莊冥幣 +{n}（{m} 分鐘）", {"n": J.str(got), "m": J.str(J.round(mins))})
+			if has("Fx"): J.mc(G("Fx"), "toast", [m])
 		if has("UI") and J.t(J.gp(G("UI"), "refresh")) and not J.t(J.gp(J.gp(SQ, "Turf"), "on")): J.mc(G("UI"), "refresh", [])
 		save_()
 	return got
@@ -1091,9 +1105,9 @@ static func tf_scared(Tf, w) -> void:
 	var coin = floorf(J.num(w.award) * coP(cap if wd > cap else minf(J.num(sd.lv), cap)) * 1.15 * (0.8 if J.num(J.gp(sd, "badPress")) > 0 else 1.0))
 	J.sp(sd, "scared", J.num(J.gp(sd, "scared")) + 1); occPush(sd, 1); J.sp(sd, "jar", J.num(J.gp(sd, "jar")) + 1)
 	if fmod(J.num(sd.jar), 40.0) == 0:
-		var bonus = tf_unit(Tf) * 20; _walAdd(Tf, bonus); _toast(T("收集罐滿咗！冥幣 +" + J.str(bonus), "收集罐滿了！冥幣 +" + J.str(bonus)))
+		var bonus = tf_unit(Tf) * 20; _walAdd(Tf, bonus); _toast(TT("收集罐滿咗！冥幣 +{n}", "收集罐滿了！冥幣 +{n}", {"n": J.str(bonus)}))
 	_walAdd(Tf, coin); J.sp(sd, "coins", J.num(J.gp(sd, "coins")) + coin); J.sp(Tf, "rateAcc", J.num(J.gp(Tf, "rateAcc")) + coin)
-	tf_float(Tf, pos[0], J.num(pos[1]) - 0.09, T("嚇走！冥幣+" + J.str(coin), "嚇跑！冥幣+" + J.str(coin)), "#7dffb0")
+	tf_float(Tf, pos[0], J.num(pos[1]) - 0.09, TT("嚇走！冥幣+{n}", "嚇跑！冥幣+{n}", {"n": J.str(coin)}), "#7dffb0")
 	var m = addHot(sd, J.num(D.HOT.add), J.gp(Tf, "def")); if m != "": _toast(m)
 	var tr = J.gp(w, "tr")
 	if J.seq(tr, "couple") and J.t(J.gp(w, "mate")) and tf_alive(Tf, w.mate):
@@ -1128,8 +1142,8 @@ static func tf_sqWaveDone(Tf) -> void:
 	var kind = force if (J.t(force) and D.SQUAD.has(J.str(force))) else pick(ok)
 	J.sp(Tf, "sqPlan", {"kind": kind, "wave": J.num(J.gp(Tf, "waveNo")) + 2}); J.sp(Tf, "sqCD", 3.0)
 	var S0 = D.SQUAD[J.str(kind)]; var nm = T(S0.n[0], S0.n[1])
-	_toast(T("⚠ 今晚有" + nm + "嚟踩場！再過一組就到，快啲執好設備！", "⚠ 今晚有" + nm + "來踩場！再過一組就到，快點佈置好設備！"))
-	J.mc(Tf, "sqBanner", [T("今晚有" + nm + "嚟踩場！", "今晚有" + nm + "來踩場！"), T("再過一組就到・佢哋難嚇又識避設備", "再過一組就到・他們難嚇又會避開設備"), S0.tag])
+	_toast(TT("⚠ 今晚有{nm}嚟踩場！再過一組就到，快啲執好設備！", "⚠ 今晚有{nm}來踩場！再過一組就到，快點佈置好設備！", {"nm": [nm]}))
+	J.mc(Tf, "sqBanner", [TT("今晚有{nm}嚟踩場！", "今晚有{nm}來踩場！", {"nm": [nm]}), T("再過一組就到・佢哋難嚇又識避設備", "再過一組就到・他們難嚇又會避開設備"), S0.tag])
 static func _chk(p) -> float:
 	var PX = J.num(D.PX); var CELL = J.num(D.CELL)
 	if J.seq(J.gp(p, "role"), "slow"): return 1.2 * CELL
@@ -1180,7 +1194,7 @@ static func tf_sqWalk(Tf, w, dt) -> bool:
 			var nw = _pnow()
 			if not (J.num(J.gp(sq, "cheerF")) > nw):
 				sq["cheerF"] = nw + 4000; var xy = tf_wp(Tf, w); var pc = J.str(J.round(J.num(SQT.cheer) * 100))
-				tf_float(Tf, xy[0], J.num(xy[1]) - 0.08, T("隊友打氣 +" + pc + "%", "隊友打氣 +" + pc + "%"), "#9ef0b0")
+				tf_float(Tf, xy[0], J.num(xy[1]) - 0.08, TT("隊友打氣 +{n}%", "隊友打氣 +{n}%", {"n": pc}), "#9ef0b0")
 			if not J.t(J.gp(w, "say")) and randf() < 0.5:
 				var used = {}
 				for q in J.iter(J.gp(Tf, "walkers")):
@@ -1235,11 +1249,11 @@ static func tf_sqEnd(Tf, sq, last) -> void:
 		var bonus = tf_unit(Tf) * 12; _walAdd(Tf, bonus); J.sp(sd, "coins", J.num(J.gp(sd, "coins")) + bonus)
 		J.sp(Tf, "slowmo", 0.9); J.sp(Tf, "flash", 0.3); J.sp(Tf, "shake", 0.4)
 		J.mc(Tf, "cap", [T("嚇爆！", "嚇爆！"), pos[0], J.num(pos[1]) - 0.12, {"col": "#ff3b2f", "size": 40.0, "style": "pop", "font": "serif"}])
-		var s1 = "傳說名氣 +" + J.str(v) + "・冥幣 +" + J.str(bonus); tf_float(Tf, pos[0], J.num(pos[1]) - 0.05, T(s1, s1), "#ffd45a")
+		var s1 = TT("傳說名氣 +{v}・冥幣 +{n}", "傳說名氣 +{v}・冥幣 +{n}", {"v": J.str(v), "n": J.str(bonus)}); tf_float(Tf, pos[0], J.num(pos[1]) - 0.05, s1, "#ffd45a")
 		if m != "": _toast(m)
 	else:
 		var v = -10.0 if smooth else -6.0; var m = addHot(sd, v, def); J.sp(sd, "badPress", 120.0)
-		var s1 = "傳說名氣 " + J.str(v); tf_float(Tf, pos[0], J.num(pos[1]) - 0.05, T(s1, s1), "#ff8a8a")
+		var s1 = TT("傳說名氣 {v}", "傳說名氣 {v}", {"v": J.str(v)}); tf_float(Tf, pos[0], J.num(pos[1]) - 0.05, s1, "#ff8a8a")
 		if m != "": _toast(m); J.mc(Tf, "gpWarn", ["drop", T("嚇唔走成隊人，路人膽量跌咗級", "嚇不走整隊人，路人膽量降級了")])
 	J.F_setTimeout([func(_t, _a): J.mc(Tf, "sqPost", [sq, win, smooth, shot, siteN]); return null, 900.0 if win else 300.0])
 const TF_4C := {"sqWaveDone": 0, "sqMake": 1, "sqWalk": 2, "sqMember": 2, "sqEnd": 2}
@@ -1368,7 +1382,7 @@ static func tf_queueTick(Tf, dt) -> void:
 			if J.t(plan) and J.num(J.gp(Tf, "waveNo")) + 1 >= J.num(plan.wave):
 				var sq = tf_sqMake(Tf, plan.kind); J.sp(Tf, "sqPlan", null); q["list"] = sq.mem.duplicate(); q["n"] = float(q.list.size()); q["made"] = q.n; q["sq"] = sq; q["st"] = "ready"; q["t"] = 90.0
 				var S0 = D.SQUAD[J.str(sq.kind)]
-				J.mc(Tf, "sqBanner", [T(J.str(S0.n[0]) + "到咗門口！", J.str(S0.n[1]) + "到門口了！"), T("撳「進入」放佢哋入嚟，或者等 90 秒", "點「進入」放他們進來，或等 90 秒"), S0.tag])
+				J.mc(Tf, "sqBanner", [TT("{nm}到咗門口！", "{nm}到門口了！", {"nm": J.str(S0.n[1]) if DB.lang == "zh" else J.str(S0.n[0])}), T("撳「進入」放佢哋入嚟，或者等 90 秒", "點「進入」放他們進來，或等 90 秒"), S0.tag])
 	elif stt == "form":
 		q["t"] = J.num(q.t) - dt
 		if J.num(q.t) <= 0 and J.num(q.made) < J.num(q.n):
@@ -1400,7 +1414,7 @@ static func tf_release(Tf, manual) -> bool:
 		W.append(w)
 	var n = ls.size(); var sd = J.gp(Tf, "sd"); J.sp(sd, "modCur", minf(1.05, J.num(_or(J.gp(sd, "modCur"), 0.9)) + 0.01)); var E = J.gp(J.gp(J.gp(Tf, "lay"), "nodes"), "0E")
 	var ns = J.str(n)
-	tf_float(Tf, J.num(E[0]) + 0.15, J.num(E[1]) - 0.2, T("放咗 " + ns + " 個人入嚟！", "放了 " + ns + " 個人進來！") if J.t(manual) else T("等足 90 秒，" + ns + " 個人自己行入嚟", "等滿 90 秒，" + ns + " 個人自己走進來"), "#ffe9b0")
+	tf_float(Tf, J.num(E[0]) + 0.15, J.num(E[1]) - 0.2, TT("放咗 {n} 個人入嚟！", "放了 {n} 個人進來！", {"n": ns}) if J.t(manual) else TT("等足 90 秒，{n} 個人自己行入嚟", "等滿 90 秒，{n} 個人自己走進來", {"n": ns}), "#ffe9b0")
 	q["st"] = "gap"; q["t"] = 8.0; q["list"] = []; q["made"] = 0.0; q["sq"] = null; tf_sqWaveDone(Tf); J.mc(Tf, "focusOn", [E[0], J.num(E[1]) - 0.3]); return true
 static func _foeMul(p) -> float: return J.num(J.mc(G("StnFoes"), "devMul", [p])) if has("StnFoes") else 1.0
 static func _pfx(Tf, p, type, tp, aura := false) -> Dictionary:
@@ -1499,7 +1513,7 @@ static func tf_puzzleTick(Tf, i, p, L0, S0, live, rd, atk, M, dt) -> void:
 					if rd.call(w) <= chk: w["t"] = pz.t; w["block"] = 0.3; w["pulled"] = 1.2; n += 1
 					w["pzIn"] = null
 			var ns = J.str(n)
-			tf_float(Tf, spot.x, J.num(spot.y) - 0.07, T("鬼打牆重新圍返！" + ns + " 個人又兜返轉頭", "鬼打牆重新圍起！" + ns + " 個人又繞回頭") if n else T("鬼打牆重新圍返！", "鬼打牆重新圍起！"), "#c084ff")
+			tf_float(Tf, spot.x, J.num(spot.y) - 0.07, TT("鬼打牆重新圍返！{n} 個人又兜返轉頭", "鬼打牆重新圍起！{n} 個人又繞回頭", {"n": ns}) if n else T("鬼打牆重新圍返！", "鬼打牆重新圍起！"), "#c084ff")
 		return
 	if inR.is_empty(): return
 	for w in inR:
@@ -1522,7 +1536,7 @@ static func tf_puzzleTick(Tf, i, p, L0, S0, live, rd, atk, M, dt) -> void:
 	if J.num(p.ph) <= 0:
 		p["ph"] = 0.0; p["solved"] = L0[4]
 		for w in inR: w["block"] = 0.0; w["puz"] = null; w["pzSkip"] = fi
-		var ns = J.str(inR.size()); tf_float(Tf, spot.x, J.num(spot.y) - 0.07, T("鬼打牆畀 " + ns + " 個人合力衝破！", "鬼打牆被 " + ns + " 個人合力衝破！"), "#9cf")
+		var ns = J.str(inR.size()); tf_float(Tf, spot.x, J.num(spot.y) - 0.07, TT("鬼打牆畀 {n} 個人合力衝破！", "鬼打牆被 {n} 個人合力衝破！", {"n": ns}), "#9cf")
 const TF_4E := {"los": 2, "queueTick": 1, "release": 1, "devTick": 3, "fire": 5, "puzzleTick": 9}
 
 # 4f：反應／字幕／痕跡／連環跌／路人特性
@@ -1596,7 +1610,7 @@ static func tf_chainFall(Tf, w0) -> void:
 		o["cb3c"] = 1.0; tf_act(Tf, o, "cower", 1.6 + i * 0.2, {"rot": (-1.0 if i % 2 else 1.0) * 1.25}); tf_hit(Tf, o, _bossD(Tf) * 0.2, {"force": true, "aura": 1.0})
 		o["say"] = {"s": _pk([["哎呀！", "哎呀！"], ["咪推呀！", "別推啊！"], ["撞到我喇！", "撞到我了！"]]), "t": 1.2}; cur = o
 	if n >= 2:
-		var xy = tf_wp(Tf, w0); var ns = J.str(n); tf_cap(Tf, T("連環跌 ×" + ns + "！", "連環跌倒 ×" + ns + "！"), xy[0], J.num(xy[1]) - 0.16, {"col": "#ffb0b0", "style": "pop", "size": 16.0})
+		var xy = tf_wp(Tf, w0); var ns = J.str(n); tf_cap(Tf, TT("連環跌 ×{n}！", "連環跌倒 ×{n}！", {"n": ns}), xy[0], J.num(xy[1]) - 0.16, {"col": "#ffb0b0", "style": "pop", "size": 16.0})
 static func tf_traceTick(Tf, dt) -> void:
 	dt = J.num(dt); var TR = []; var CELL = J.num(D.CELL); var BD = J.num(D.BOSS_DMG); var bg = J.num(_or(J.gp(Tf, "bg"), 1.0))
 	for r in J.iter(_or(J.gp(Tf, "traces"), [])):
@@ -1831,7 +1845,7 @@ static func tf_bossSkill(Tf, B, K, dt) -> void:
 		if J.t(J.gp(K, "push")): w["t"] = maxf(0.01, J.num(w.t) - J.num(D.CELL))
 		if J.t(J.gp(K, "coin")) and not J.t(J.gp(w, "el")):
 			var cn = J.num(K.coin); _walAdd(Tf, cn); J.sp(sd, "coins", J.num(J.gp(sd, "coins")) + cn); var xy = tf_wp(Tf, w)
-			J.gp(Tf, "parts").append({"kind": "coin", "x": xy[0], "y": J.num(xy[1]) - 0.05, "life": 1.0, "k": 0.0}); tf_float(Tf, xy[0], J.num(xy[1]) - 0.1, T("偷到 " + J.str(K.coin), "偷到 " + J.str(K.coin)), "#ffd45a")
+			J.gp(Tf, "parts").append({"kind": "coin", "x": xy[0], "y": J.num(xy[1]) - 0.05, "life": 1.0, "k": 0.0}); tf_float(Tf, xy[0], J.num(xy[1]) - 0.1, TT("偷到 {n}", "偷到 {n}", {"n": J.str(K.coin)}), "#ffd45a")
 		if J.t(J.gp(K, "block")): w["block"] = K.block; w["papers"] = K.block
 		tf_hit(Tf, w, base * J.num(K.dmg), {"force": true, "fright": 0.0 if J.t(J.gp(K, "block")) else _or(J.gp(K, "fright"), 2.0)})
 static func tf_loreOmen(Tf, B) -> void:
@@ -1986,7 +2000,7 @@ static func tf_enter(Tf, _manual) -> void:
 static func tf_useBox(Tf) -> void:
 	var s = st(); var bx = J.gp(s, "box")
 	if (1.0 if bx == null else J.num(bx)) < 1:
-		var m = ceilf((20 * 60000 - (now_ms() - J.num(J.gp(s, "boxAt")))) / 60000.0); _toast(T("驚嚇盒用咗，" + J.str(m) + " 分鐘後回復", "驚嚇盒已用，" + J.str(m) + " 分鐘後回復")); return
+		var m = ceilf((20 * 60000 - (now_ms() - J.num(J.gp(s, "boxAt")))) / 60000.0); _toast(TT("驚嚇盒用咗，{n} 分鐘後回復", "驚嚇盒已用，{n} 分鐘後回復", {"n": J.str(m)})); return
 	var C = J.gp(Tf, "cam"); var vis = []
 	for w in J.iter(J.gp(Tf, "walkers")):
 		if not tf_alive(Tf, w): continue
@@ -1994,7 +2008,7 @@ static func tf_useBox(Tf) -> void:
 		if absf(J.num(xy[0]) - J.num(C.x)) <= 0.5 / J.num(C.z) and absf(J.num(xy[1]) - J.num(C.y)) <= 0.5 / J.num(C.z): vis.append(w)
 	J.sp(s, "box", 0.0); J.sp(s, "boxAt", now_ms()); J.sp(Tf, "flash", 0.18); J.sp(Tf, "shake", 0.5)
 	for w in vis: tf_hit(Tf, w, w.max, {"force": true})
-	var ns = J.str(vis.size()); _toast(T("驚嚇盒！畫面入面 " + ns + " 個人全部嚇走", "驚嚇盒！畫面裡 " + ns + " 個人全部嚇跑")); save_()
+	var ns = J.str(vis.size()); _toast(TT("驚嚇盒！畫面入面 {n} 個人全部嚇走", "驚嚇盒！畫面裡 {n} 個人全部嚇跑", {"n": ns})); save_()
 static func tf_wallFar(Tf, spot) -> bool:
 	var L = J.gp(Tf, "lay"); var chk = (300.0 if J.num(J.gp(spot, "s")) == 2 else 250.0) * J.num(D.PX); var NS = J.gp(L, "nodes"); var E = J.gp(L, "edges")
 	for a in J.keys(E):
@@ -2009,7 +2023,7 @@ static func tf_gpCheck(Tf, oc) -> void:
 	var nw = _pnow()
 	if not J.t(J.gp(Tf, "_gpT")): J.sp(Tf, "_gpT", {})
 	if oc != null and J.num(oc) < J.num(D.OCC_LINE) and J.len(_or(J.gp(J.gp(Tf, "sd"), "occH"), [])) >= J.num(D.OCC_MIN):
-		var pc = J.str(J.round(J.num(oc) * 100)); J.mc(Tf, "gpWarn", ["occ", T("佔領度得 " + pc + "%，跌咗落 50% 以下", "佔領度只有 " + pc + "%，跌到 50% 以下"), nw])
+		var pc = J.str(J.round(J.num(oc) * 100)); J.mc(Tf, "gpWarn", ["occ", TT("佔領度得 {n}%，跌咗落 50% 以下", "佔領度只有 {n}%，跌到 50% 以下", {"n": pc}), nw])
 	var bs = J.iter(_or(J.gp(Tf, "bosses"), []))
 	if bs.size():
 		var all = true
@@ -2028,7 +2042,7 @@ static func tf_startUlt(Tf, i) -> void:
 	var p = J.gp(J.gp(J.gp(Tf, "sd"), "posts"), J.num(i)); var g = ghost(J.gp(p, "g"))
 	if not J.t(g): return
 	p["en"] = 0.0; var nm = J.gp(J.gp(Tf, "ULT"), g.k)
-	if not J.t(nm): var s = J.str(g.name) + "・怨氣爆發"; nm = [s, s]
+	if not J.t(nm): var s = I18.F("{name}・怨氣爆發", {"name": J.str(g.name)}); nm = [s, s]
 	var sp = J.gp(J.gp(J.gp(Tf, "lay"), "posts"), J.num(i)); J.mc(Tf, "focusOn", [sp.x, sp.y])
 	if J.t(J.gp(Tf, "cam")): J.sp(Tf.cam, "user", 0.0)
 	J.sp(Tf, "ult", {"t": 0.0, "i": i, "k": g.k, "name": T(nm[0], nm[1]), "gname": g.name, "pw": power(g), "pm": _grow(g), "done": false, "fx": []}); J.sp(Tf, "shake", 0.5)
@@ -2162,9 +2176,9 @@ static func tf_drawMy(Tf) -> void:
 		c.font = "bold " + _px(11 * U) + " sans-serif"; c.textAlign = "left"; c.fillStyle = "#eadbbf"; c.lineWidth = 3; c.strokeStyle = "#000"
 		var s1 = ""
 		if rdy:
-			var tc = J.str(ceilf(J.num(q.t))); s1 = T("生人將至・" + tc + "秒後入場", "生人將至・" + tc + "秒後入場")
+			var tc = J.str(ceilf(J.num(q.t))); s1 = TT("生人將至・{n}秒後入場", "生人將至・{n}秒後入場", {"n": tc})
 		else:
-			var ms = J.str(q.made) + "/" + J.str(n); s1 = T("生人將至 " + ms, "生人將至 " + ms)
+			var ms = J.str(q.made) + "/" + J.str(n); s1 = TT("生人將至 {n}", "生人將至 {n}", {"n": ms})
 		c.strokeText(s1, bx0 + 8 * U, by0 + 14 * U); c.fillText(s1, bx0 + 8 * U, by0 + 13 * U)
 		if rdy: cr_bar(c, bx0 + 6 * U, by0 + 40 * U, bw - 12 * U, 4 * U, 1 - J.num(q.t) / 90.0, "#d9a441", "#c06a2c", U)
 		var tt = _pnow() / 1000.0; var NU = J.num(G("NPC_UNIT")) if has("NPC_UNIT") else 69.0
@@ -2177,7 +2191,7 @@ static func tf_drawMy(Tf) -> void:
 			c.strokeStyle = "rgba(200,190,170,0.35)"; c.setLineDash([3, 3]); c.beginPath(); c.ellipse(bx0 + 16 * U + j * qs, by0 + 30 * U, 7 * U, 10 * U, 0, 0, 7); c.stroke(); c.setLineDash([])
 	var x = bx + bw0 - 150 * U; var y = bh0 - 54 * U; cr_bar(c, x, y, 140 * U, 8 * U, e / 100.0, "#8f1f1f", "#b3372c", U)
 	c.font = "bold " + _px(10.5 * U) + " sans-serif"; c.textAlign = "left"; c.fillStyle = "#eadbbf"; c.lineWidth = 3.5; c.strokeStyle = "#000"
-	var es = J.str(e); var s = T("嚇人力 " + es + "/100（撳路人）", "嚇人力 " + es + "/100（點路人）"); c.strokeText(s, x, y - 4 * U); c.fillText(s, x, y - 4 * U)
+	var es = J.str(e); var s = TT("嚇人力 {n}/100（撳路人）", "嚇人力 {n}/100（點路人）", {"n": es}); c.strokeText(s, x, y - 4 * U); c.fillText(s, x, y - 4 * U)
 	var f = J.gp(Tf, "tapFx")
 	if J.t(f):
 		f["t"] = J.num(f.t) + 1 / 30.0; var a = maxf(0.0, 1 - J.num(f.t) / 0.5)
@@ -2336,7 +2350,7 @@ static func tf_drawLongBg(Tf) -> void:
 				c.drawImage(im, x, byy, bw0, bh0)
 				c.restore()
 		c.font = "bold " + _px(13 * U) + " sans-serif"; c.textAlign = "left"; c.lineWidth = 3; c.strokeStyle = "rgba(0,0,0,0.8)"
-		var lab = T("第", "第") + J.str(r + 1) + T("屏", "屏") + "・" + T(nm[0], nm[1]); c.strokeText(lab, x + 8, byy + bh0 * 0.115); c.fillStyle = "rgba(232,220,200,0.92)"; c.fillText(lab, x + 8, byy + bh0 * 0.115)
+		var lab = TT("第{n}屏・{name}", "第{n}屏・{name}", {"n": J.str(r + 1), "name": [T(nm[0], nm[1])]}, true); c.strokeText(lab, x + 8, byy + bh0 * 0.115); c.fillStyle = "rgba(232,220,200,0.92)"; c.fillText(lab, x + 8, byy + bh0 * 0.115)
 		if r >= UNL:
 			c.fillStyle = "rgba(5,6,8,0.82)"; c.fillRect(x, byy, bw0, bh0)
 			c.strokeStyle = "rgba(120,125,130,0.75)"; c.lineWidth = 4
@@ -2350,13 +2364,13 @@ static func tf_drawLongBg(Tf) -> void:
 			var okR = J.num(J.gp(sd, "scared")) >= J.num(need.rep); var okB = bd >= J.num(need.bd); var okC = J.num(J.gp(sd, "wal")) >= J.num(need.coin); var ok = okR and okB and okC
 			var bw = minf(bw0 * 0.6, 330 * U); var bh = 132 * U; var bx = x + 16 * U; var by = byy + bh0 * 0.42
 			c.fillStyle = "rgba(110,20,20,0.96)" if ok else "rgba(26,28,32,0.96)"; c.fillRect(bx, by, bw, bh); c.strokeStyle = "#ffd45a" if ok else "#666"; c.lineWidth = 3; c.strokeRect(bx, by, bw, bh)
-			c.fillStyle = "#f1e6d6"; c.textAlign = "center"; c.font = "900 " + _px(15 * U) + " sans-serif"; c.fillText(T(nm[0], nm[1]) + T("（鐵閘鎖住）", "（鐵閘鎖住）"), bx + bw / 2, by + 24 * U)
+			c.fillStyle = "#f1e6d6"; c.textAlign = "center"; c.font = "900 " + _px(15 * U) + " sans-serif"; c.fillText(TT("{name}（鐵閘鎖住）", "{name}（鐵閘鎖住）", {"name": [T(nm[0], nm[1])]}, true), bx + bw / 2, by + 24 * U)
 			c.font = "bold " + _px(12 * U) + " sans-serif"
 			var sr = J.str(J.gp(sd, "scared")) + "/" + J.str(need.rep); var sb = J.str(bd) + "%/" + J.str(need.bd) + "%"; var scn = J.str(need.coin)
-			var rows = [[okR, T("惡名（嚇走人數）" + sr, "惡名（嚇跑人數）" + sr)], [okB, T("主題建設度 " + sb, "主題建設度 " + sb)], [okC, T("擴闊生人入口：冥幣 " + scn, "擴闊生人入口：冥幣 " + scn)]]
+			var rows = [[okR, TT("惡名（嚇走人數）{n}", "惡名（嚇跑人數）{n}", {"n": sr})], [okB, TT("主題建設度 {n}", "主題建設度 {n}", {"n": sb})], [okC, TT("擴闊生人入口：冥幣 {n}", "擴闊生人入口：冥幣 {n}", {"n": scn})]]
 			for j in 3:
 				c.fillStyle = "#9ef0b0" if rows[j][0] else "#b9b2a6"
-				c.fillText(("✓" if rows[j][0] else "✗") + " " + rows[j][1], bx + bw / 2, by + (50 + j * 22) * U)
+				c.fillText(I18.F("{m} {t}", {"m": "✓" if rows[j][0] else "✗", "t": [rows[j][1]]}), bx + bw / 2, by + (50 + j * 22) * U)
 			c.fillStyle = "#ffe9a0" if ok else "#888"; c.font = "900 " + _px(13 * U) + " sans-serif"
 			c.fillText(((T("撳呢度開鐵閘！", "點這裡開鐵閘！") if ok else T("三樣齊晒先開到", "三項都達成才能開")) if r == UNL else T("要先開上一屏", "需先開上一屏")), bx + bw / 2, by + 122 * U)
 			if r == UNL: J.gp(Tf, "gates").append({"r": float(r), "need": need, "ok": ok, "x": (bx - bxx) / bw0, "y": (by - byy) / bh0, "w": bw / bw0, "h": bh / bh0})
@@ -2619,7 +2633,7 @@ static func tf_draw(Tf) -> void:
 			var L0 = J.gp(J.gp(_devL("puzzle", J.gp(p, "sz")), "lv"), lv - 1); var mx = J.num(L0[1]) * J.num(M.hp); var sv = J.num(J.gp(p, "solved")); var kk = (1 - sv / J.num(L0[4])) if sv > 0 else maxf(0.0, J.num(p.ph)) / mx
 			c.fillStyle = "rgba(0,0,0,0.7)"; c.fillRect(x0, y0 + ch - 9 * U, cw, 7 * U); c.fillStyle = "#6a6a7a" if sv > 0 else "#c084ff"; c.fillRect(x0, y0 + ch - 9 * U, cw * kk, 7 * U)
 			c.font = "bold " + _px(10 * U) + " sans-serif"; c.textAlign = "center"; c.fillStyle = "#bbb" if sv > 0 else "#f0dcff"; c.lineWidth = 3; c.strokeStyle = "#000"
-			var cs2 = J.str(ceilf(sv)); var tx2 = T("重置 " + cs2 + "秒", "重置 " + cs2 + "秒") if sv > 0 else J.str(maxf(0.0, J.round(J.num(p.ph)))) + "/" + J.str(J.round(mx)); c.strokeText(tx2, x, y0 + ch - 12 * U); c.fillText(tx2, x, y0 + ch - 12 * U)
+			var cs2 = J.str(ceilf(sv)); var tx2 = TT("重置 {n}秒", "重置 {n}秒", {"n": cs2}) if sv > 0 else J.str(maxf(0.0, J.round(J.num(p.ph)))) + "/" + J.str(J.round(mx)); c.strokeText(tx2, x, y0 + ch - 12 * U); c.fillText(tx2, x, y0 + ch - 12 * U)
 		elif role != "aura" and role != "slow" and not J.t(J.gp(p, "win")) and J.gp(p, "anim") == null:
 			var L0 = J.gp(J.gp(_devL(p.role, J.gp(p, "sz")), "lv"), lv - 1); var k = minf(1.0, J.num(J.gp(p, "cd")) / (J.num(L0[3]) * J.num(M.cd)))
 			if k < 1:
@@ -3174,7 +3188,7 @@ static func tf_drawSpecial(Tf) -> void:
 		_ghostDraw(c, B.g.k, gx, gy, sc, {"t": t, "walk": not J.t(F) and not sty, "pose": "idle" if (sty and not J.t(F) and not J.seq(B.get("ph"), "omen")) else pose, "pt": pt, "atk": J.t(F), "alpha": alpha, "flip": flip, "rot": rot})
 		var en = J.num(B.get("en", 0.0)); c.strokeStyle = "rgba(0,0,0,0.6)"; c.lineWidth = 5; c.beginPath(); c.arc(x, y + 14, 10, 0, 7); c.stroke(); c.strokeStyle = "#ffd45a" if en >= 100 else "#c084ff"; c.lineWidth = 3; c.beginPath(); c.arc(x, y + 14, 10, -1.57, -1.57 + 6.283 * en / 100); c.stroke()
 		c.font = "bold " + _px(11 * bw / 840.0) + " sans-serif"; c.textAlign = "center"; c.lineWidth = 3; c.strokeStyle = "#000"
-		var lab = J.str(B.g.name) + (T("・撳放大招！", "・點放大招！") if en >= 100 else (("・" + T(LN.n[0], LN.n[1])) if sty else "")); c.strokeText(lab, x, y - hh * 1.45); c.fillStyle = "#ffe9a0" if en >= 100 else "#e6c8ff"; c.fillText(lab, x, y - hh * 1.45)
+		var lab = (TT("{name}・撳放大招！", "{name}・點放大招！", {"name": J.str(B.g.name)}, true) if en >= 100 else (TT("{name}・{ult}", "{name}・{ult}", {"name": J.str(B.g.name), "ult": [T(LN.n[0], LN.n[1])]}, true) if sty else I18.S(J.str(B.g.name)))); c.strokeText(lab, x, y - hh * 1.45); c.fillStyle = "#ffe9a0" if en >= 100 else "#e6c8ff"; c.fillText(lab, x, y - hh * 1.45)
 		B["screen"] = [x, y - hh * 0.5]
 const TF_4P := {"drawLoreFx": 4, "drawSpecial": 0}
 
@@ -3182,9 +3196,9 @@ const TF_4P := {"drawLoreFx": 4, "drawSpecial": 0}
 static func _fx2(v) -> String: return J.str(J.mc(J.num(v), "toFixed", [2.0]))
 static func tf_statTxt(_Tf, role, sz, lv) -> Array:
 	var S0 = J.gp(J.gp(D.DEV, role), sz); var L0 = J.gp(J.gp(S0, "lv"), J.num(lv) - 1)
-	var s = func(v): return J.str(v) + T("秒", "秒")
+	var s = func(v): return TT("{n}秒", "{n}秒", {"n": J.str(v)}, true)
 	var r = J.str(role)
-	if r == "slow": return [[T("卡到陰・行慢", "卡到陰・行慢"), J.str(J.round(J.num(L0[5]) * 100)) + "%"], [T("範圍", "範圍"), J.str(J.gp(J.gp(S0, "area"), J.num(lv) - 1)) + T("格", "格")], [T("驚嚇值", "驚嚇值"), L0[2]]]
+	if r == "slow": return [[T("卡到陰・行慢", "卡到陰・行慢"), J.str(J.round(J.num(L0[5]) * 100)) + "%"], [T("範圍", "範圍"), TT("{n}格", "{n}格", {"n": J.str(J.gp(J.gp(S0, "area"), J.num(lv) - 1))}, true)], [T("驚嚇值", "驚嚇值"), L0[2]]]
 	if r == "puzzle": return [[T("鬼打牆強度", "鬼打牆強度"), L0[1]], [T("重新圍返", "重新圍起"), s.call(L0[4])], [T("驚嚇值", "驚嚇值"), L0[2]]]
 	if r == "aura": return [[T("驚嚇值", "驚嚇值"), L0[2]], [T("驚嚇頻率", "驚嚇頻率"), s.call(L0[3])], [T("範圍", "範圍"), J.gp(S0, "eff")]]
 	return [[T("驚嚇值", "驚嚇值"), L0[2]], [T("回靈速度", "回靈速度"), s.call(L0[3])], [T("範圍", "範圍"), T("全房", "全房") if r == "throw" else J.str(J.gp(S0, "check")) + "/" + J.str(J.gp(S0, "eff"))]]
@@ -3422,11 +3436,11 @@ static func tf_hud(Tf) -> void:
 	var bd = tf_build(Tf); J.sp(Tf, "bd", bd)
 	var oc0 = occOf(sd); var dr0 = devRate(sd); var OL = J.num(D.OCC_LINE)
 	var ocC = "#cfc4b0" if oc0 == null else ("#7dffb0" if J.num(oc0) >= OL else "#ff8a7a"); var ocS = "--" if oc0 == null else J.str(J.round(J.num(oc0) * 100)) + "%"
-	J.sp(lv, "innerHTML", T("主題建設度", "主題建設度") + " <b>" + J.str(bd) + "%</b>　" + T("路人膽量", "路人膽量") + " <b>Lv" + J.str(sd.lv) + "</b><br>" + T("單位收益", "單位收益") + " <b>" + J.str(tf_unit(Tf)) + "</b>　" + T("佔領度", "佔領度") + " <b style=\"color:" + ocC + "\">" + ocS + "</b>" + (("<br><span style=\"color:#ffd45a\">" + T("村莊發展", "村莊發展") + " +" + J.str(dr0) + "/" + T("分", "分") + "</span>") if J.num(dr0) > 0 else ""))
+	J.sp(lv, "innerHTML", T("主題建設度", "主題建設度") + " <b>" + J.str(bd) + "%</b>" + I18.gap() + T("路人膽量", "路人膽量") + " <b>Lv" + J.str(sd.lv) + "</b><br>" + T("單位收益", "單位收益") + " <b>" + J.str(tf_unit(Tf)) + "</b>" + I18.gap() + T("佔領度", "佔領度") + " <b style=\"color:" + ocC + "\">" + ocS + "</b>" + (("<br><span style=\"color:#ffd45a\">" + TT("村莊發展 +{n}/分", "村莊發展 +{n}/分", {"n": J.str(dr0)}, true) + "</span>") if J.num(dr0) > 0 else ""))
 	var q = J.gp(Tf, "q"); var qe = _q("#stt-q"); var en = _q("#stt-enter"); var qst = J.str(q.st)
 	if J.t(qe):
 		var ct = J.str(ceilf(J.num(q.t))); var mn = J.str(q.made) + "/" + J.str(q.n)
-		J.sp(qe, "textContent", T("下一組 " + ct + " 秒", "下一組 " + ct + " 秒") if qst == "gap" else (T("將至 " + mn, "將至 " + mn) if qst == "form" else T(J.str(q.n) + " 人・" + ct + " 秒自動入", J.str(q.n) + " 人・" + ct + " 秒自動進")))
+		J.sp(qe, "textContent", TT("下一組 {t} 秒", "下一組 {t} 秒", {"t": ct}) if qst == "gap" else (TT("將至 {n}", "將至 {n}", {"n": mn}) if qst == "form" else TT("{n} 人・{t} 秒自動入", "{n} 人・{t} 秒自動進", {"n": J.str(q.n), "t": ct})))
 	if J.t(en):
 		J.mc(J.gp(en, "classList"), "toggle", ["autoon", qst == "ready"]); J.mc(J.gp(en, "style"), "setProperty", ["--qk", J.mc(1 - J.num(q.t) / 90.0, "toFixed", [3.0]) if qst == "ready" else 0.0])
 	var spb = _q("#stt-sp")
@@ -3435,22 +3449,22 @@ static func tf_hud(Tf) -> void:
 		for id in J.iter(_or(J.gp(sd, "bosses"), [])):
 			var g = ghost(id)
 			if J.t(g): on.append(J.str(g.name))
-		var nms = "、".join(on)
-		J.sp(spb, "innerHTML", T("有名鬼<br><b>本圖已上場：" + nms + "</b>", "有名鬼<br><b>本圖已上場：" + nms + "</b>") if on.size() else T("有名鬼<br><b>派佢上場</b>", "有名鬼<br><b>派牠上場</b>"))
+		var nms = I18.join(on)
+		J.sp(spb, "innerHTML", TT("有名鬼<br><b>本圖已上場：{list}</b>", "有名鬼<br><b>本圖已上場：{list}</b>", {"list": [nms]}) if on.size() else T("有名鬼<br><b>派佢上場</b>", "有名鬼<br><b>派牠上場</b>"))
 	var bx = _q("#stt-box")
 	if J.t(bx):
 		var n = 1.0 if J.gp(s0, "box") == null else J.num(s0.box)
 		if n >= 1: J.sp(bx, "innerHTML", T("驚嚇盒<br><b>1/1</b>", "驚嚇盒<br><b>1/1</b>"))
 		else:
-			var m = J.str(ceilf((20 * 60000 - (now_ms() - J.num(J.gp(s0, "boxAt")))) / 60000.0)); J.sp(bx, "innerHTML", T("驚嚇盒<br><b>" + m + "分</b>", "驚嚇盒<br><b>" + m + "分</b>"))
+			var m = J.str(ceilf((20 * 60000 - (now_ms() - J.num(J.gp(s0, "boxAt")))) / 60000.0)); J.sp(bx, "innerHTML", TT("驚嚇盒<br><b>{n}分</b>", "驚嚇盒<br><b>{n}分</b>", {"n": m}))
 		J.sp(bx, "disabled", n < 1)
 	J.sp(coin, "textContent", T("本關冥幣", "本關冥幣") + " " + J.str(floorf(J.num(J.gp(sd, "wal")))))
 	var oc = occOf(sd); var dr = devRate(sd); var ocT
 	if oc == null:
-		var cnt = J.str(J.len(_or(J.gp(sd, "occH"), []))) + "/" + J.str(D.OCC_MIN); ocT = T("佔領度 計緊（" + cnt + "）", "佔領度 統計中（" + cnt + "）")
+		var cnt = J.str(J.len(_or(J.gp(sd, "occH"), []))) + "/" + J.str(D.OCC_MIN); ocT = TT("佔領度 計緊（{n}）", "佔領度 統計中（{n}）", {"n": cnt})
 	else:
 		var drs = J.str(dr)
-		ocT = T("佔領度", "佔領度") + " <b style=\"color:" + ("#7dffb0" if J.num(oc) >= OL else "#ff8a7a") + "\">" + J.str(J.round(J.num(oc) * 100)) + "%</b>" + (T("・村莊發展 +" + drs + "/分", "・村莊發展 +" + drs + "/分") if J.num(dr) > 0 else (T("・起咗設備先有發展收入", "・建了設備才有發展收入") if J.num(oc) >= OL else T("・過 50% 村莊先有發展收入", "・超過 50% 村莊才有發展收入")))
+		ocT = T("佔領度", "佔領度") + " <b style=\"color:" + ("#7dffb0" if J.num(oc) >= OL else "#ff8a7a") + "\">" + J.str(J.round(J.num(oc) * 100)) + "%</b>" + (TT("・村莊發展 +{n}/分", "・村莊發展 +{n}/分", {"n": drs}) if J.num(dr) > 0 else (T("・起咗設備先有發展收入", "・建了設備才有發展收入") if J.num(oc) >= OL else T("・過 50% 村莊先有發展收入", "・超過 50% 村莊才有發展收入")))
 	var hot = J.num(sd.hot); var k = hot / need if hot >= 0 else hot / -J.num(HOT.down); var bs = J.gp(bar, "style")
 	J.sp(bs, "width", J.str(absf(k) * 50) + "%"); J.sp(bs, "left", "50%" if k >= 0 else J.str(50 + k * 50) + "%"); J.sp(bar, "className", "up" if k >= 0 else "down")
 	var hv = tf_gpHave(Tf); var nd = J.mc(G("GP"), "turfNeed", [sd.lv])
@@ -3610,7 +3624,7 @@ static func tf_tap(Tf, e) -> void:
 		if J.t(scn) and _hyp(J.num(scn[0]) - x, J.num(scn[1]) - y) < J.num(b.w) * 0.09:
 			if J.num(B.en) >= 100 and not J.t(J.gp(Tf, "ult")):
 				B["en"] = 0.0; J.sp(J.gp(sd, "bEn"), J.gp(B.g, "id"), 0.0); var g = B.g; var pos = tf_bpos(Tf, B); var nm = J.gp(J.gp(Tf, "ULT"), g.k)
-				if not J.t(nm): nm = [J.str(g.name) + "・怨氣爆發", J.str(g.name) + "・怨氣爆發"]
+				if not J.t(nm): var s2 = I18.F("{name}・怨氣爆發", {"name": J.str(g.name)}); nm = [s2, s2]
 				tf_focusOn(Tf, pos[0], pos[1])
 				var U = {"t": 0.0, "i": -1.0, "pos": pos, "k": g.k, "name": T(nm[0], nm[1]), "gname": g.name, "pw": power(g), "pm": J.mc(G("GP"), "grow", [g]), "done": false, "fx": []}
 				var ex = J.gp(J.gp(Tf, "ULTT"), g.k)
@@ -3618,7 +3632,7 @@ static func tf_tap(Tf, e) -> void:
 					for kk in ex: U[kk] = ex[kk]
 				J.sp(Tf, "ult", U); J.sp(Tf, "shake", 0.5)
 			else:
-				var pc = J.str(J.round(J.num(B.en))); _toast(T(J.str(B.g.name) + "：能量 " + pc + "%（出招一次 +14）", J.str(B.g.name) + "：能量 " + pc + "%（出招一次 +14）"))
+				var pc = J.str(J.round(J.num(B.en))); _toast(TT("{name}：能量 {n}%（出招一次 +14）", "{name}：能量 {n}%（出招一次 +14）", {"name": J.str(B.g.name), "n": pc}))
 			return
 	if i >= 0 and (J.t(J.gp(Tf, "buildMode")) or (J.t(J.gp(sd.posts, float(i))) and J.t(J.gp(sd.posts[i], "role")))): J.mc(Tf, "pickRole", [float(i)]); return
 	var hh = J.num(b.h) * 0.034 * J.num(D.PPL); var best = null; var bd = 1e9
@@ -3699,7 +3713,7 @@ static func tf_sqPost(Tf, sq, win, smooth, shot, siteN) -> void:
 		var k = minf(1.0, (_pnow() - t0) / 1500.0); var e2 = 1 - pow(1 - k, 3)
 		for n2 in nums:
 			var v = J.round(J.num(J.gp(J.gp(n2, "dataset"), "n")) * e2)
-			J.sp(n2, "textContent", (J.str(J.mc(v / 10000.0, "toFixed", [1.0])) + T("萬", "萬")) if v >= 10000 else J.str(v))
+			J.sp(n2, "textContent", I18.big(v, T("萬", "萬")) if v >= 10000 else J.str(v))
 		if k < 1 and J.t(J.gp(el, "isConnected")): _raf(func(_x): upd.f.call())
 	upd.f.call()
 	var close = func(_t = null, _a = null):
@@ -3744,30 +3758,30 @@ static func tf_pickRole(Tf, i) -> void:
 			for t in typesOf(J.gp(g, "k")):
 				if J.seq(J.gp(D.ROLE_OF, J.str(t)), p.role): c2.append(g); break
 		var cand = (c1 + c2).slice(0, 6); var nmS = J.gp(J.gp(Dv, "n"), sz)
-		var h = "<div class=\"stp-card1\"><div class=\"stp-top\"><canvas data-pk=\"" + J.str(tf_devK(Tf, p)) + "\"></canvas><div><b>" + T(nmS[0], nmS[1]) + "</b><small>" + J.str(spot.n) + "・" + szT + "・Lv" + J.str(lv) + (T("（已到上限）", "（已達上限）") if lv >= cap else "") + "</small><i>" + T(Dv.desc[0], Dv.desc[1]) + "</i></div></div>"
-		for j in a.size(): h += "<p>" + J.str(a[j][0]) + "：" + J.str(a[j][1]) + ((" → <em>" + J.str(nx[j][1]) + "</em>") if nx != null else "") + "</p>"
+		var h = "<div class=\"stp-card1\"><div class=\"stp-top\"><canvas data-pk=\"" + J.str(tf_devK(Tf, p)) + "\"></canvas><div><b>" + T(nmS[0], nmS[1]) + "</b><small>" + I18.F("{pos}・{sz}・Lv{lv}", {"pos": [posN(spot)], "sz": [szT], "lv": J.str(lv)}) + (T("（已到上限）", "（已達上限）") if lv >= cap else "") + "</small><i>" + T(Dv.desc[0], Dv.desc[1]) + "</i></div></div>"
+		for j in a.size(): h += "<p>" + J.str(a[j][0]) + I18.colon() + J.str(a[j][1]) + ((" → <em>" + J.str(nx[j][1]) + "</em>") if nx != null else "") + "</p>"
 		var stS
 		if J.t(stf):
-			var M = tf_staffMul(Tf, p); stS = J.str(stf.name) + ("★" if J.t(J.gp(M, "named")) else "") + "（" + T("鬼力", "鬼力") + " " + J.str(J.gp(M, "pw")) + "：" + staffTxt(M) + "）"
+			var M = tf_staffMul(Tf, p); stS = TT("{name}（鬼力 {pw}：{eff}）", "{name}（鬼力 {pw}：{eff}）", {"name": J.str(stf.name) + ("★" if J.t(J.gp(M, "named")) else ""), "pw": J.str(J.gp(M, "pw")), "eff": [staffTxt(M)]}, true)
 		else: stS = T("未有（同類型雜鬼或者任何有名鬼都得；鬼力愈高，加持愈勁）", "未有（同類型雜鬼或任何有名鬼都可以；鬼力越高，加持越強）")
-		h += "<p>" + T("勵鬼加持", "勵鬼加持") + "：" + stS + "</p>"
+		h += "<p>" + T("勵鬼加持", "勵鬼加持") + I18.colon() + stS + "</p>"
 		h += "<p class=\"gp-note\">" + T("加持效果跟鬼力：返村升級隻鬼、練嚇功，呢度即刻勁啲。", "加持效果跟鬼力：回村升級鬼、練嚇功，這裡立即變強。") + "</p>"
 		var upT
 		if nx != null:
-			var lack = J.str(cost - coins); upT = T("冥幣唔夠（仲差 " + lack + "）", "冥幣不足（還差 " + lack + "）") if coins < cost else T("升級", "升級") + "　💴 " + J.str(cost)
+			var lack = J.str(cost - coins); upT = TT("冥幣唔夠（仲差 {n}）", "冥幣不足（還差 {n}）", {"n": lack}) if coins < cost else T("升級", "升級") + I18.gap() + "💴 " + J.str(cost)
 		else:
-			var cs = J.str(cap); upT = T("已滿級", "已滿級") if lv >= 5 else T("上限 Lv" + cs + "（開下一間房 +2）", "上限 Lv" + cs + "（開下一間房 +2）")
+			var cs = J.str(cap); upT = T("已滿級", "已滿級") if lv >= 5 else TT("上限 Lv{n}（開下一間房 +2）", "上限 Lv{n}（開下一間房 +2）", {"n": cs})
 		h += "<div class=\"stp-row\"><button class=\"stp-buy\" id=\"stp-up\" " + ("disabled" if (nx == null or coins < cost or J.num(J.gp(p, "build")) > 0) else "") + ">" + upT + "</button></div>"
 		var spS = J.str(J.gp(p, "spent"))
-		h += "<div class=\"stp-row\"><button id=\"stp-mv\">" + T("移位", "移位") + "</button><button id=\"stp-del\">" + T("拆走（退返 " + spS + "）", "拆除（退回 " + spS + "）") + "</button></div>"
+		h += "<div class=\"stp-row\"><button id=\"stp-mv\">" + T("移位", "移位") + "</button><button id=\"stp-del\">" + TT("拆走（退返 {n}）", "拆除（退回 {n}）", {"n": spS}) + "</button></div>"
 		h += "<div class=\"stp-row stp-staff\">"
 		if J.t(stf):
-			var sn = J.str(stf.name); h += "<button data-st=\"off\">" + T("叫 " + sn + " 唔使加持", "讓 " + sn + " 停止加持") + "</button>"
+			var sn = J.str(stf.name); h += "<button data-st=\"off\">" + TT("叫 {name} 唔使加持", "讓 {name} 停止加持", {"name": sn}) + "</button>"
 		else:
 			var bs = ""
 			for g in cand:
 				var M = staffOf(g, SPECIAL.has(J.gp(g, "k")))
-				bs += "<button data-st=\"" + J.str(g.id) + "\">" + T("叫", "叫") + " " + J.str(g.name) + " " + T("加持", "加持") + ("★" if J.t(M.named) else "") + "<small class=\"gp-sub\">" + T("鬼力", "鬼力") + " <b>" + J.str(M.pw) + "</b><br>" + T("驚嚇", "驚嚇") + " ×" + _fx2(M.atk) + "<br>" + T("回靈", "回靈") + " ×" + _fx2(M.cd) + "</small></button>"
+				bs += "<button data-st=\"" + J.str(g.id) + "\">" + TT("叫 {name} 加持", "叫 {name} 加持", {"name": J.str(g.name)}, true) + ("★" if J.t(M.named) else "") + "<small class=\"gp-sub\">" + T("鬼力", "鬼力") + " <b>" + J.str(M.pw) + "</b><br>" + T("驚嚇", "驚嚇") + " ×" + _fx2(M.atk) + "<br>" + T("回靈", "回靈") + " ×" + _fx2(M.cd) + "</small></button>"
 			h += bs if bs != "" else "<small>" + T("冇得閒嘅鬼可以加持", "沒有空閒的鬼可以加持") + "</small>"
 		h += "</div><div class=\"stp-row\"><button id=\"stp-x\">" + T("關閉", "關閉") + "</button></div></div>"
 		J.sp(el, "innerHTML", h)
@@ -3777,7 +3791,7 @@ static func tf_pickRole(Tf, i) -> void:
 		J.sp(J.mc(el, "querySelector", ["#stp-del"]), "onclick", func(_t = null, _a = null):
 			_walAdd(Tf, J.num(J.gp(p, "spent")))
 			if J.t(stf): J.sp(stf, "post", null)
-			sd.posts[ii] = null; close.call(); save_(); var s2 = J.str(J.gp(p, "spent")); _toast(T("拆咗，退返冥幣 " + s2, "已拆除，退回冥幣 " + s2)))
+			sd.posts[ii] = null; close.call(); save_(); var s2 = J.str(J.gp(p, "spent")); _toast(TT("拆咗，退返冥幣 {n}", "已拆除，退回冥幣 {n}", {"n": s2})))
 		J.sp(J.mc(el, "querySelector", ["#stp-mv"]), "onclick", func(_t = null, _a = null): J.sp(Tf, "moveFrom", float(ii)); close.call())
 		for bt in J.iter(J.mc(el, "querySelectorAll", ["[data-st]"])):
 			J.sp(bt, "onclick", func(_t = null, _a = null):
@@ -3790,19 +3804,19 @@ static func tf_pickRole(Tf, i) -> void:
 					if not J.t(g): return
 					if J.t(stf): J.sp(stf, "post", null)
 					p["staff"] = g.id; J.sp(g, "post", "street"); var gn = J.str(g.name)
-					_toast(T(gn + " 為「" + T(nmS[0], nmS[1]) + "」勵鬼加持！", gn + " 為「" + J.str(nmS[1]) + "」勵鬼加持！"))
+					_toast(TT("{name} 為「{dev}」勵鬼加持！", "{name} 為「{dev}」勵鬼加持！", {"name": gn, "dev": [T(nmS[0], nmS[1])] if (I18.xl() or DB.lang != "zh") else J.str(nmS[1])}))
 				close.call(); save_())
 	else:
 		var roles = J.iter(D.WALL_ROLES if J.t(J.gp(spot, "h")) else D.ROAD_ROLES); var far = J.t(J.gp(spot, "h")) and tf_wallFar(Tf, spot)
 		var HEX = J.gp(G("DevFx"), "HEX")
 		var ICO = {"trap": T("鬼拉腳", "鬼拉腳"), "puzzle": T("鬼打牆", "鬼打牆"), "slow": T("卡到陰", "卡到陰"), "scare": T("驚嚇", "驚嚇"), "aura": T("氛圍", "氛圍"), "throw": T("投擲", "投擲")}
-		var h = "<div class=\"stp-card2\"><div class=\"stp-h\">" + J.str(spot.n) + "・" + szT + "<small>" + (T("牆崗：只可以放 驚嚇／氛圍／投擲", "牆崗：只能放 驚嚇／氛圍／投擲") if J.t(J.gp(spot, "h")) else T("路崗：只可以放 鬼拉腳／鬼打牆／卡到陰", "路崗：只能放 鬼拉腳／鬼打牆／卡到陰")) + (T("・2格槽只放得落2格裝置", "・2格槽只放得下2格裝置") if sz == 2 else "") + (T("<br>呢格離條路遠，驚嚇搆唔到人，建議放氛圍或者投擲", "<br>這格離路遠，驚嚇碰不到人，建議放氛圍或投擲") if far else "") + "</small></div><div class=\"stp-two stp-three\">"
+		var h = "<div class=\"stp-card2\"><div class=\"stp-h\">" + I18.F("{pos}・{sz}", {"pos": [posN(spot)], "sz": [szT]}) + "<small>" + (T("牆崗：只可以放 驚嚇／氛圍／投擲", "牆崗：只能放 驚嚇／氛圍／投擲") if J.t(J.gp(spot, "h")) else T("路崗：只可以放 鬼拉腳／鬼打牆／卡到陰", "路崗：只能放 鬼拉腳／鬼打牆／卡到陰")) + (T("・2格槽只放得落2格裝置", "・2格槽只放得下2格裝置") if sz == 2 else "") + (T("<br>呢格離條路遠，驚嚇搆唔到人，建議放氛圍或者投擲", "<br>這格離路遠，驚嚇碰不到人，建議放氛圍或投擲") if far else "") + "</small></div><div class=\"stp-two stp-three\">"
 		for r in roles:
 			var Dv = J.gp(D.DEV, r); var pr = J.num(J.gp(J.gp(J.gp(Dv, sz), "lv"), 0.0)[0]); var st2 = tf_statTxt(Tf, r, sz, 1.0); var hx = J.str(J.gp(HEX, r)); var nmS = J.gp(J.gp(Dv, "n"), sz)
 			h += "<div class=\"stp-opt\"><div class=\"stp-frame\" style=\"border-color:" + hx + ";box-shadow:0 0 10px " + hx + "88,inset 0 0 8px " + hx + "55\"><canvas data-pk=\"" + J.str(Dv.k) + "\" data-dv=\"dv_" + J.str(r) + "_" + J.str(sz) + "\"></canvas></div><b>" + T(nmS[0], nmS[1]) + "</b><span class=\"stp-ico\" style=\"background:" + hx + ";color:#160c1e;font-weight:900\">" + J.str(ICO.get(J.str(r), "undefined")) + "</span>"
-			for q in st2: h += "<small>" + J.str(q[0]) + "：" + J.str(q[1]) + "</small>"
+			for q in st2: h += "<small>" + J.str(q[0]) + I18.colon() + J.str(q[1]) + "</small>"
 			var lack = J.str(pr - coins)
-			h += "<button class=\"stp-buy\" data-r=\"" + J.str(r) + "\" data-pr=\"" + J.str(pr) + "\" " + ("disabled" if coins < pr else "") + ">" + (T("差 " + lack + " 冥幣", "差 " + lack + " 冥幣") if coins < pr else "💴 " + J.str(pr)) + "</button></div>"
+			h += "<button class=\"stp-buy\" data-r=\"" + J.str(r) + "\" data-pr=\"" + J.str(pr) + "\" " + ("disabled" if coins < pr else "") + ">" + (TT("差 {n} 冥幣", "差 {n} 冥幣", {"n": lack}) if coins < pr else "💴 " + J.str(pr)) + "</button></div>"
 		h += "</div><button id=\"stp-x\" class=\"stp-x\">" + T("關閉", "關閉") + "</button></div>"
 		J.sp(el, "innerHTML", h)
 		for btn in J.iter(J.mc(el, "querySelectorAll", ["[data-r]"])):
@@ -3810,7 +3824,7 @@ static func tf_pickRole(Tf, i) -> void:
 				var ds = J.gp(btn, "dataset"); var r = J.str(J.gp(ds, "r")); var pr = J.num(J.gp(ds, "pr"))
 				if J.num(J.gp(sd, "wal")) < pr: return
 				_walAdd(Tf, -pr); sd.posts[ii] = {"g": "dev:" + r, "role": r, "sz": sz, "lv": 1.0, "build": 5.0, "spent": pr, "cd": 0.0}; close.call(); save_()
-				var nmS = J.gp(J.gp(J.gp(D.DEV, r), "n"), sz); _toast(T("開工建造：" + T(nmS[0], nmS[1]) + "（5秒）", "開始建造：" + J.str(nmS[1]) + "（5秒）")))
+				var nmS = J.gp(J.gp(J.gp(D.DEV, r), "n"), sz); _toast(TT("開工建造：{dev}（5秒）", "開始建造：{dev}（5秒）", {"dev": [T(nmS[0], nmS[1])] if (I18.xl() or DB.lang != "zh") else J.str(nmS[1])})))
 	_pk_canvases(el)
 	var x = J.mc(el, "querySelector", ["#stp-x"])
 	if J.t(x): J.sp(x, "onclick", func(_t = null, _a = null): close.call())
@@ -3831,11 +3845,11 @@ static func tf_specialPick(Tf) -> void:
 	if not J.t(el): el = J.S_document_("createElement", ["div"]); J.sp(el, "id", "stt-pick"); J.mc(J.gp(G("document"), "body"), "appendChild", [el])
 	var onN = []
 	for g in on: onN.append(J.str(g.name))
-	var ons = "、".join(onN); var BM = J.str(D.BOSS_MAX)
-	var h = "<div class=\"stp-card2\"><div class=\"stp-h\">" + T("有名鬼（每隻獨一無二）", "有名鬼（每隻獨一無二）") + "<small>" + (T("本圖已上場：" + ons, "本圖已上場：" + ons) if on.size() else T("唔使佔格，會喺1號房出現，沿成條路來回巡邏；附近有人就停低放招。", "不用佔格，會在1號房出現，沿整條路來回巡邏；附近有人就停下放招。")) + "<br>" + T("每張地圖最多 " + BM + " 隻；一隻鬼同一時間只可以喺一個地盤。", "每張地圖最多 " + BM + " 隻；一隻鬼同一時間只能在一個地盤。") + "</small></div><div class=\"stp-two stp-three\">"
+	var ons = I18.join(onN); var BM = J.str(D.BOSS_MAX)
+	var h = "<div class=\"stp-card2\"><div class=\"stp-h\">" + T("有名鬼（每隻獨一無二）", "有名鬼（每隻獨一無二）") + "<small>" + (TT("本圖已上場：{list}", "本圖已上場：{list}", {"list": [ons]}) if on.size() else T("唔使佔格，會喺1號房出現，沿成條路來回巡邏；附近有人就停低放招。", "不用佔格，會在1號房出現，沿整條路來回巡邏；附近有人就停下放招。")) + "<br>" + TT("每張地圖最多 {n} 隻；一隻鬼同一時間只可以喺一個地盤。", "每張地圖最多 {n} 隻；一隻鬼同一時間只能在一個地盤。", {"n": BM}) + "</small></div><div class=\"stp-two stp-three\">"
 	for g in list:
 		var o = isOn.call(g); var LO = tf_lore(Tf, g.k); var Kn = J.gp(LO, "n"); var Kr = J.str(J.gp(LO, "r")); var cd = J.str(J.mc(bossCD(g), "toFixed", [1.0]))
-		h += "<div class=\"stp-opt " + ("on" if o else "") + "\"><div class=\"stp-frame\"><canvas data-pk=\"" + J.str(g.k) + "\"></canvas></div><b>" + J.str(g.name) + "</b><span class=\"stp-ico\">" + T(Kn[0], Kn[1]) + "</span><small>" + T("範圍 " + Kr + "・停低 6 秒・冷卻 " + cd + " 秒", "範圍 " + Kr + "・停下 6 秒・冷卻 " + cd + " 秒") + "</small><small class=\"gp-sub\">" + T("鬼力", "鬼力") + " <b>" + J.str(J.mc(G("GP"), "pow", [g])) + "</b>・" + T("出招", "出招") + " " + J.str(J.round(bossDmg(g) * J.num(_or(J.gp(LO, "dmg"), 1.0)))) + "</small><button class=\"stp-buy\" data-sp=\"" + J.str(g.id) + "\" " + ("disabled" if (not o and on.size() >= J.num(D.BOSS_MAX)) else "") + ">" + (T("收工", "收工") if o else T("派佢上場", "派牠上場")) + "</button></div>"
+		h += "<div class=\"stp-opt " + ("on" if o else "") + "\"><div class=\"stp-frame\"><canvas data-pk=\"" + J.str(g.k) + "\"></canvas></div><b>" + J.str(g.name) + "</b><span class=\"stp-ico\">" + T(Kn[0], Kn[1]) + "</span><small>" + TT("範圍 {r}・停低 6 秒・冷卻 {cd} 秒", "範圍 {r}・停下 6 秒・冷卻 {cd} 秒", {"r": Kr, "cd": cd}) + "</small><small class=\"gp-sub\">" + T("鬼力", "鬼力") + " <b>" + J.str(J.mc(G("GP"), "pow", [g])) + "</b>・" + T("出招", "出招") + " " + J.str(J.round(bossDmg(g) * J.num(_or(J.gp(LO, "dmg"), 1.0)))) + "</small><button class=\"stp-buy\" data-sp=\"" + J.str(g.id) + "\" " + ("disabled" if (not o and on.size() >= J.num(D.BOSS_MAX)) else "") + ">" + (T("收工", "收工") if o else T("派佢上場", "派牠上場")) + "</button></div>"
 	h += "</div><button id=\"stp-x\" class=\"stp-x\">" + T("關閉", "關閉") + "</button></div>"
 	J.sp(el, "innerHTML", h)
 	for cv in J.iter(J.mc(el, "querySelectorAll", ["canvas[data-pk]"])):
@@ -3851,9 +3865,9 @@ static func tf_specialPick(Tf) -> void:
 				var nb = []
 				for x in J.iter(sd.bosses):
 					if not J.seq(x, g.id): nb.append(x)
-				sd["bosses"] = nb; J.sp(g, "post", null); var gn = J.str(g.name); _toast(T(gn + " 收工", gn + " 收工"))
+				sd["bosses"] = nb; J.sp(g, "post", null); var gn = J.str(g.name); _toast(TT("{name} 收工", "{name} 收工", {"name": gn}))
 			elif J.len(sd.bosses) < J.num(D.BOSS_MAX):
-				sd.bosses.append(g.id); J.sp(g, "post", "boss:" + J.str(J.gp(J.gp(Tf, "def"), "id"))); var gn = J.str(g.name); _toast(T("本圖已上場：" + gn, "本圖已上場：" + gn))
+				sd.bosses.append(g.id); J.sp(g, "post", "boss:" + J.str(J.gp(J.gp(Tf, "def"), "id"))); var gn = J.str(g.name); _toast(TT("本圖已上場：{name}", "本圖已上場：{name}", {"name": gn}))
 			J.mc(el, "remove", []); save_())
 	J.sp(J.mc(el, "querySelector", ["#stp-x"]), "onclick", func(_t = null, _a = null): J.mc(el, "remove", []))
 	_el_close(el, _pnow())
@@ -4077,7 +4091,7 @@ static func tf_drawUlt(Tf) -> void:
 		while fs > 14 and J.num(J.gp(c.measureText(nm), "width")) > Wd - (tx - bx) - 14: fs -= 2; c.font = "900 " + J.str(fs) + "px serif"
 		c.fillStyle = "#ffe9b0"; c.textAlign = "left"; c.lineWidth = 5; c.strokeStyle = "#2a0a30"
 		c.strokeText(nm, tx, y0 + bh * 0.5); c.fillText(nm, tx, y0 + bh * 0.5)
-		var sub = J.str(U.gname) + T("・大招", "・大招"); var fs2 = J.round(bh * 0.14); c.font = "bold " + J.str(fs2) + "px sans-serif"
+		var sub = TT("{name}・大招", "{name}・大招", {"name": J.str(U.gname)}, true); var fs2 = J.round(bh * 0.14); c.font = "bold " + J.str(fs2) + "px sans-serif"
 		while fs2 > 10 and J.num(J.gp(c.measureText(sub), "width")) > Wd - (tx - bx) - 14: fs2 -= 1; c.font = "bold " + J.str(fs2) + "px sans-serif"
 		c.fillStyle = "#d9c3ff"; c.fillText(sub, tx, y0 + bh * 0.78); c.restore()
 static func tf_drawUltNew(Tf, U, q) -> bool:

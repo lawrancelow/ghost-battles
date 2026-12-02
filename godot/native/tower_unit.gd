@@ -5,6 +5,7 @@
 # 注意：原碼 addRFear 嗰行 // 註解後面嘅 r.jumpT=0.5… 係註解，唔會行（照跟）
 extends RefCounted
 
+const I18 = preload("res://native/tower_i18n.gd")   # [i18n] 整句模板（繁中／粵語拼出嚟同改前一樣）
 const LIMIT := 80.0
 const BAN := 25.0
 const REIN := 6.0
@@ -171,8 +172,8 @@ func enterFromDoor(g, un) -> bool:
 func blockedMsg(g, un, why) -> void:
 	var I = un.get("iu"); var w = J.str(why); var t
 	if w == "deity": t = "呢度有神明鎮宅，要尊重，我哋唔入"
-	elif w == "ban": t = "呢戶啱啱被趕出嚟，佢哋開晒燈，" + J.str(ceil(J.num(I.ban))) + " 秒後先好再入"
-	elif w == "cd": t = "陰氣未回，" + J.str(ceil(J.num(I.cd))) + " 秒後先入得"
+	elif w == "ban": t = I18.F("呢戶啱啱被趕出嚟，佢哋開晒燈，{n} 秒後先好再入", {"n": J.str(ceil(J.num(I.ban)))})
+	elif w == "cd": t = I18.F("陰氣未回，{n} 秒後先入得", {"n": J.str(ceil(J.num(I.cd)))})
 	else:
 		var bm = J.gp(_a("BLOCKMSG"), w)
 		t = bm if J.t(bm) else "呢戶未入得"
@@ -216,10 +217,10 @@ func open_(g, un) -> void:
 		T["y"] = J.gp(sp, "y") if J.t(sp) else J.num(J.gp(lay, "floor")) - 60
 	var rooms = J.gp(lay, "rooms")
 	var tk = J.str(T.k)
-	if tk == "steal": T["t"] = "偷走" + J.str(T.o)
-	elif tk == "allout": T["t"] = "令全屋人走晒（嚇到佢哋奔出屋）"
-	elif tk == "room": T["t"] = ("趁住客沖緊涼，喺" + J.str(J.gp(rooms[3], "n")) + "嚇親佢") if J.str(T.room) == "bath" else "趁住客煮緊嘢食，喺廚房嚇親佢"
-	else: T["t"] = "趁住客睇緊電視，搞部電視" if J.str(T.get("spot")) == "tv" else ("趁住客打緊機，搞部電腦" if J.str(T.get("spot")) == "pc" else "趁住客聽緊收音機，搞部收音機")
+	if tk == "steal": T["t"] = I18.F("偷走{o}", {"o": J.str(T.o)})
+	elif tk == "allout": T["t"] = I18.S("令全屋人走晒（嚇到佢哋奔出屋）")
+	elif tk == "room": T["t"] = I18.F("趁住客沖緊涼，喺{room}嚇親佢", {"room": J.str(J.gp(rooms[3], "n"))}) if J.str(T.room) == "bath" else I18.S("趁住客煮緊嘢食，喺廚房嚇親佢")
+	else: T["t"] = I18.S("趁住客睇緊電視，搞部電視" if J.str(T.get("spot")) == "tv" else ("趁住客打緊機，搞部電腦" if J.str(T.get("spot")) == "pc" else "趁住客聽緊收音機，搞部收音機"))
 	var rs = J.iter(un.rs)
 	for i in rs.size():
 		if J.str(rs[i].get("state")) == "home": S.actors.append(mkActor(rs[i], i, true))
@@ -231,7 +232,7 @@ func open_(g, un) -> void:
 	S.cam["x"] = clamp_(J.num(S.gx) - 180, 0, J.num(J.gp(lay, "W"))); S["invT"] = 2.0
 	vis_on = true
 	var hh = J.gp(_a("HH"), J.str(un.hh))
-	msg("入咗" + J.str(J.gp(_a("FLN"), un.f)) + (J.str(J.gp(hh, "n")) if J.t(hh) else "住戶") + "：熄咗燈嘅房先好郁手；撳作怪點、撳住客嚇人。屋內任務：" + J.str(T.t), "#efdcb4"); S["msgT"] = 5.5
+	msg(I18.F("入咗{floor}{who}：熄咗燈嘅房先好郁手；撳作怪點、撳住客嚇人。屋內任務：{task}", {"floor": [I18.floor_name(J.gp(_a("FLN"), un.f))], "who": J.str(J.gp(hh, "n")) if J.t(hh) else "住戶", "task": [J.str(T.t)]}), "#efdcb4"); S["msgT"] = 5.5
 	if J.str(J.gp(J.gp(g, "d"), "key")) == "toyol" and J.t(un.get("beans")) and not J.t(un.get("beansDone")):
 		un["beansDone"] = true; S["stun"] = 2.6; wfl(J.num(S.gx), J.num(J.gp(lay, "floor")) - J.num(J.gp(lay, "ph")) - 30, "地下有綠豆！忍唔住坐低數……", "#b8f0a0")
 	if J.t(I.get("done")): S.task["done"] = true
@@ -274,11 +275,11 @@ func exit_(why) -> bool:
 	else: I["cd"] = 1.5
 	J.sp(g, "inUnit", null); J.sp(g, "node", un.did); var d = _node(un.did); J.sp(g, "x", J.gp(d, "x")); J.sp(g, "y", J.gp(d, "y")); J.sp(g, "to", null); J.sp(g, "auto", null); J.sp(g, "autoS", null); J.sp(g, "p", 0.0); J.sp(g, "still", 1.0); J.sp(g, "taskP", 0.0); J.sp(g, "mv", 0.0)
 	J.sp(g, "inv", maxf(J.num(J.gp(g, "inv")), 0.8 if w == "kick" else 1.4))
-	var t = ("被趕出屋！" + J.str(BAN) + " 秒內呢戶入唔到") if w == "kick" else ("陰氣唔夠，返出走廊透下" if w == "time" else "出咗屋")
+	var t = I18.F("被趕出屋！{n} 秒內呢戶入唔到", {"n": J.str(BAN)}) if w == "kick" else ("陰氣唔夠，返出走廊透下" if w == "time" else "出咗屋")
 	_flt(un.x, J.num(un.y) - 90, t, "#ffb0b0" if w == "kick" else "#9fd6bf")
 	if w == "kick":
 		J.sp(g0, "alert", J.num(J.gp(g0, "alert")) + 1); _fn("checkAlert", []); _fn("noise", [un.did, 2.0])
-		_fn("toast", [J.str(J.gp(_a("FLN"), un.f)) + "嗰戶開晒燈大嗌，鬼被趕返出走廊——全樓警覺 +1，保安聽到聲過嚟睇。"])
+		_fn("toast", [I18.F("{floor}嗰戶開晒燈大嗌，鬼被趕返出走廊——全樓警覺 +1，保安聽到聲過嚟睇。", {"floor": [I18.floor_name(J.gp(_a("FLN"), un.f))]})])
 	S = null; vis_on = false; ptr = null; return true
 
 # ---------------- 主推進 ----------------
@@ -394,7 +395,7 @@ func searchUpdate(dt: float) -> void:
 		if not J.t(S.flags.get("who" + str(near))):
 			S.flags["who" + str(near)] = 1.0; var k0 = itemsAt(near)[0]; var w = J.str(J.gp(_item(k0), "who"))
 			var nm = {"eking": "餓鬼", "toyol": "Toyol", "tianhua": "天花姐"}.get(w, "其他鬼")
-			wfl(J.num(S.search[near].x), J.num(S.search[near].y) - 50, J.str(J.gp(_item(k0), "n")) + "要" + nm + "先拎得", "#e6a85a")
+			wfl(J.num(S.search[near].x), J.num(S.search[near].y) - 50, I18.F("{item}要{who}先拎得", {"item": J.str(J.gp(_item(k0), "n")), "who": nm}), "#e6a85a")
 		return
 	var its = J.str(it)
 	if its != "doll" and its != "key" and its != "key2" and its != "lost" and J.iter(J.gp(g0, "bag")).size() >= J.num(_a("BAGMAX")):
@@ -406,7 +407,7 @@ func searchUpdate(dt: float) -> void:
 		var items = un.items; var ix = -1
 		for j in items.size(): if J.seq(items[j], it): ix = j; break
 		if ix >= 0:
-			items.remove_at(ix); _fn("takeItem", [g, it, un]); wfl(J.num(S.search[near].x), J.num(S.search[near].y) - 60, "搜到" + J.str(J.gp(_item(it), "n")) + "！", "#e6a85a")
+			items.remove_at(ix); _fn("takeItem", [g, it, un]); wfl(J.num(S.search[near].x), J.num(S.search[near].y) - 60, I18.F("搜到{item}！", {"item": J.str(J.gp(_item(it), "n"))}), "#e6a85a")
 
 func actorsUpdate(dt: float) -> void:
 	var lay = S.lay; var un = S.un; var door = J.num(J.gp(lay, "door")); var floor_ = J.num(J.gp(lay, "floor")); var ph = J.num(J.gp(lay, "ph"))
@@ -542,7 +543,7 @@ func thresholds(_dt: float) -> void:
 func trigger(p, auto: bool) -> bool:
 	var g = S.g; var Hd = HOT[J.str(p.k)]; var lay = S.lay; var rooms = J.gp(lay, "rooms")
 	if J.num(p.cd) > 0:
-		if not auto: wfl(J.num(p.x), J.num(p.y) - 40, Hd.v + "冷卻緊 " + J.str(ceil(J.num(p.cd))) + " 秒", "#ddd2bd")
+		if not auto: wfl(J.num(p.x), J.num(p.y) - 40, I18.F("{v}冷卻緊 {n} 秒", {"v": Hd.v, "n": J.str(ceil(J.num(p.cd)))}), "#ddd2bd")
 		return false
 	var pr = int(J.num(p.room))
 	if roomAt(J.num(S.gx)) != pr or absf(J.num(S.gx) - J.num(p.x)) > RANGE_HOT:
@@ -591,7 +592,7 @@ func taskDone() -> void:
 	I["done"] = true; S.task["done"] = true
 	_fn("addFear", [J.round(20 * J.num(J.gp(J.gp(g0, "mods"), "fear"))), S.un.x, J.num(S.un.y) - 110]); J.sp(g, "energy", minf(100.0, J.num(J.gp(g, "energy")) + 30))
 	J.sp(g0, "unitCoins", J.num(J.gp(g0, "unitCoins")) + 15); J.sp(g0, "unitTasks", J.num(J.gp(g0, "unitTasks")) + 1)
-	_fn("takeItem", [g, "doll", S.un]); msg("屋內任務完成：" + J.str(S.task.t) + "——怕意 +20、能量 +30、替身紙人 +1、冥幣 +15", "#b2d394"); S["msgT"] = 4.5
+	_fn("takeItem", [g, "doll", S.un]); msg(I18.F("屋內任務完成：{t}——怕意 +20、能量 +30、替身紙人 +1、冥幣 +15", {"t": [J.str(S.task.t)]}), "#b2d394"); S["msgT"] = 4.5
 	wfl(J.num(S.gx), J.num(J.gp(S.lay, "floor")) - J.num(J.gp(S.lay, "ph")) - 60, "任務完成！", "#b2d394")
 
 func taskCheck() -> void:
@@ -631,7 +632,7 @@ func scare(target = null) -> bool:
 		var far = nearestActor(2000)
 		if far != null:
 			scareAt(far); var hh = J.gp(_a("HH"), J.str(far.r.get("hh")))
-			wfl(J.num(S.gx), fy0, "飄過去嚇" + (J.str(J.gp(hh, "n")) if J.t(hh) else "住客"), "#e8a088"); return false
+			wfl(J.num(S.gx), fy0, I18.F("飄過去嚇{who}", {"who": J.str(J.gp(hh, "n")) if J.t(hh) else "住客"}), "#e8a088"); return false
 		wfl(J.num(S.gx), fy0, "屋入面冇人喇", "#ddd2bd"); return false
 	S["goX"] = null; S["pend"] = null; S["gdir"] = 1.0 if J.num(a.x) > J.num(S.gx) else -1.0; S["still"] = maxf(J.num(S.still), 0.12); S["gmv"] = 0.0
 	var gk = J.gp(J.gp(g, "d"), "key")
@@ -643,8 +644,8 @@ func strike(sc) -> void:
 	var a = sc.a; var r = a.r; var g = S.g; var gr = roomAt(J.num(a.x)); var lit = S.light[gr]; var lay = S.lay
 	if J.str(r.get("state")) != "home": return
 	var amt = 38.0; var tag = ""
-	if not lit: amt *= 1.5; tag = "黑暗中嚇加倍！"
-	if J.num(S.t) - J.num(a.hitT) < 5: amt *= 1.3; tag = (tag + " " if tag != "" else "") + "連環嚇！"
+	if not lit: amt *= 1.5; tag = I18.S("黑暗中嚇加倍！")
+	if J.num(S.t) - J.num(a.hitT) < 5: amt *= 1.3; tag = (tag + " " if tag != "" else "") + I18.S("連環嚇！")
 	a["prevAct"] = a.act; _fn("scareRes", [r, amt, g]); a["hitT"] = S.t; a["st"] = "cower"; a["cowT"] = 1.6; S["alert"] = J.num(S.alert) + (12.0 if lit else 5.0); S["calmT"] = 0.0; S["flash"] = 0.25
 	var floor_ = J.num(J.gp(lay, "floor")); var ph = J.num(J.gp(lay, "ph"))
 	if tag != "": wfl(J.num(a.x), floor_ - ph * 1.2, tag, "#e6a85a")
@@ -848,7 +849,7 @@ func draw() -> void:
 		if not S.light[i]: c.fillStyle = "rgba(4,4,14," + J.str(0.74 if J.num(S.dark[i]) > 0 else 0.6) + ")"; c.fillRect(a.x, a.y, b.x - a.x, b.y - a.y)
 		else:
 			var gr = c.createRadialGradient((a.x + b.x) / 2, a.y + 30, 10, (a.x + b.x) / 2, a.y + 30, (b.x - a.x) * 0.8); gr.addColorStop(0, "rgba(255,226,160,0.12)"); gr.addColorStop(1, "rgba(255,226,160,0)"); c.fillStyle = gr; c.fillRect(a.x, a.y, b.x - a.x, b.y - a.y)
-		txt(J.str(R.n) + ("・燈著" if S.light[i] else "・黑"), (a.x + b.x) / 2, a.y + 20, 12, "#e8d2a0" if S.light[i] else "#8a7e84")
+		txt(I18.F("{room}・燈著", {"room": J.str(R.n)}) if S.light[i] else I18.F("{room}・黑", {"room": J.str(R.n)}), (a.x + b.x) / 2, a.y + 20, 12, "#e8d2a0" if S.light[i] else "#8a7e84")
 	var dq = P(J.num(J.gp(lay, "door")), floor_, V); c.fillStyle = "rgba(120,255,190," + J.str(0.2 + 0.15 * sin(J.num(S.t) * 4)) + ")"; c.fillRect(dq.x - 16, dq.y - ph * V.s * 1.05, 32, ph * V.s * 1.05); txt("門口", dq.x, dq.y - ph * V.s * 1.05 - 6, 12, "#a9c79a")
 	for p in S.spots: drawSpot(p, V)
 	for i in S.search.size():
@@ -861,10 +862,10 @@ func draw() -> void:
 			if not cnt.has(ks): cnt[ks] = 0; ord.append(ks)
 			cnt[ks] += 1
 		var parts_ = []
-		for k in ord: parts_.append(J.str(J.gp(_item(k), "n")) + ("×" + str(cnt[k]) if cnt[k] > 1 else ""))
-		txt("✦" + " ".join(parts_), q.x, q.y - 12, 11, "#e6dcc6")
+		for k in ord: parts_.append(I18.S(J.str(J.gp(_item(k), "n"))) + ("×" + str(cnt[k]) if cnt[k] > 1 else ""))
+		txt(I18.F("✦{l}", {"l": [" ".join(parts_)]}), q.x, q.y - 12, 11, "#e6dcc6")
 	if J.str(S.task.k) == "steal" and not J.t(S.task.get("done")):
-		var tq = P(J.num(S.task.x), J.num(S.task.y), V); c.strokeStyle = "rgba(178,211,148," + J.str(0.6 + 0.3 * sin(J.num(S.t) * 5)) + ")"; c.lineWidth = 3; c.beginPath(); c.arc(tq.x, tq.y, 14, 0, 7); c.stroke(); txt("任務：" + J.str(S.task.o), tq.x, tq.y - 20, 12, "#b2d394")
+		var tq = P(J.num(S.task.x), J.num(S.task.y), V); c.strokeStyle = "rgba(178,211,148," + J.str(0.6 + 0.3 * sin(J.num(S.t) * 5)) + ")"; c.lineWidth = 3; c.beginPath(); c.arc(tq.x, tq.y, 14, 0, 7); c.stroke(); txt(I18.F("任務：{o}", {"o": J.str(S.task.o)}), tq.x, tq.y - 20, 12, "#b2d394")
 	var ord2 = []
 	for a in S.actors: if J.str(a.act) == "bed": ord2.append(a)
 	for a in S.actors: if J.str(a.act) != "bed": ord2.append(a)
@@ -888,7 +889,7 @@ func drawHUD(V: Dictionary, g0) -> void:
 	_fn("crPanel", [c, -8.0, -8.0, W + 16, T + 8, "paper"])
 	var fr = minf(1.0, J.num(J.gp(g0, "t")) / (J.num(_a("PHT")) * 3)); _fn("crBar", [c, 12.0, 8.0, W - 24, 13.0, fr, "dawn"])
 	var phase = J.num(J.gp(g0, "phase"))
-	txt(J.str(J.gp(_a("FLN"), un.f)) + "・" + (J.str(J.gp(hh, "n")) if J.t(hh) else "住戶") + "　" + (J.str(J.gp(_a("PH"), phase)) if phase < 3 else "天光") + "　屋內剩 " + J.str(maxf(0.0, ceil(J.num(S.limit)))) + " 秒", 12, 40, 14, "#e48a78" if J.num(S.limit) < 15 else "#efe5cf", "left", W - 120)
+	txt(I18.F("{floor}・{who}　{ph}　屋內剩 {n} 秒", {"floor": [I18.floor_name(J.gp(_a("FLN"), un.f))], "who": J.str(J.gp(hh, "n")) if J.t(hh) else "住戶", "ph": J.str(J.gp(_a("PH"), phase)) if phase < 3 else "天光", "n": J.str(maxf(0.0, ceil(J.num(S.limit))))}), 12, 40, 14, "#e48a78" if J.num(S.limit) < 15 else "#efe5cf", "left", W - 120)
 	txt("屋企人警覺", 12, 70, 13, "#e48a78" if J.num(S.alert) >= 70 else "#cfc4b0", "left"); _fn("crBar", [c, 98.0, 58.0, W - 216, 15.0, J.num(S.alert) / 100, "red"]); txt(J.str(J.round(J.num(S.alert))), 98 + (W - 216) / 2, 71, 11, "#efe5cf")
 	btn("out", W - 108, 32, 98, 52, "出屋", "moss")
 	var y0 = H - BOT; _fn("crPanel", [c, -8.0, y0, W + 16, BOT + 8, "paper"])
@@ -899,17 +900,17 @@ func drawHUD(V: Dictionary, g0) -> void:
 		var R = rooms[i]; var x = 10 + i * (tw + 6); var ppl = 0
 		for a in S.actors: if roomAt(J.num(a.x)) == i and J.str(a.st) != "run": ppl += 1
 		btn("room" + str(i), x, y0 + 8, tw, 36, "", "moss" if i == gr else ("rust" if S.light[i] else "ink"))
-		txt(J.str(R.n) + (" " + str(ppl) + "人" if ppl else ""), x + tw / 2, y0 + 24, 12, "#efe5cf", "center", tw - 6); txt("燈著" if S.light[i] else "黑", x + tw / 2, y0 + 39, 10, "#efdcb4" if S.light[i] else "#9a8e92", "center")
-	var T2 = S.task; txt(("✓ 任務完成：" if J.t(T2.get("done")) else "任務：") + J.str(T2.t), 12, y0 + 64, 13, "#b2d394" if J.t(T2.get("done")) else "#e8d2a0", "left", W - 24)
+		txt(I18.F("{room} {n}人", {"room": J.str(R.n), "n": str(ppl)}) if ppl else J.str(R.n), x + tw / 2, y0 + 24, 12, "#efe5cf", "center", tw - 6); txt("燈著" if S.light[i] else "黑", x + tw / 2, y0 + 39, 10, "#efdcb4" if S.light[i] else "#9a8e92", "center")
+	var T2 = S.task; txt(I18.F("✓ 任務完成：{t}" if J.t(T2.get("done")) else "任務：{t}", {"t": [J.str(T2.t)]}), 12, y0 + 64, 13, "#b2d394" if J.t(T2.get("done")) else "#e8d2a0", "left", W - 24)
 	var g = S.g; var bx = 10.0; var by = y0 + 76
-	btn("scare", bx, by, 104, 58, ("嚇！" + J.str(ceil(J.num(S.scCd)))) if J.num(S.scCd) > 0 and not J.t(S.sc) else "嚇！", "red")
+	btn("scare", bx, by, 104, 58, I18.F("嚇！{n}", {"n": J.str(ceil(J.num(S.scCd)))}) if J.num(S.scCd) > 0 and not J.t(S.sc) else "嚇！", "red")
 	var icd = J.num(J.gp(g, "invCd"))
-	btn("inv", bx + 112, by, 84, 58, ("隱身 " + J.str(ceil(icd))) if icd > 0 else "隱身", "violet", icd <= 0)
+	btn("inv", bx + 112, by, 84, 58, I18.F("隱身 {n}", {"n": J.str(ceil(icd))}) if icd > 0 else "隱身", "violet", icd <= 0)
 	var C = ctxBtn()
 	if C != null: btn("ctx", bx + 204, by, W - bx - 214, 58, C.t, C.tone, not (C.get("on") is bool and C.on == false))
 	else: txt("行近發光圈＝作怪點", bx + 204 + (W - bx - 214) / 2, by + 34, 12, "#9a8e92", "center", W - bx - 220)
 	var keys = J.gp(g0, "keys")
-	txt("怕意 " + J.str(J.gp(g0, "fear")) + "　收穫 " + str(J.iter(J.gp(g0, "bag")).size()) + "/" + J.str(_a("BAGMAX")) + "　紙人 " + J.str(J.gp(g0, "dolls")) + "/6　匙 紅" + J.str(J.num(J.gp(keys, "key"))) + " 黃" + J.str(J.num(J.gp(keys, "key2"))), 12, y0 + 156, 12, "#cfc4b0", "left", W - 24)
+	txt(I18.F("怕意 {fear}　收穫 {bag}/{max}　紙人 {dolls}/6　匙 紅{red} 黃{yellow}", {"fear": J.str(J.gp(g0, "fear")), "bag": str(J.iter(J.gp(g0, "bag")).size()), "max": J.str(_a("BAGMAX")), "dolls": J.str(J.gp(g0, "dolls")), "red": J.str(J.num(J.gp(keys, "key"))), "yellow": J.str(J.num(J.gp(keys, "key2")))}), 12, y0 + 156, 12, "#cfc4b0", "left", W - 24)
 	txt("拖動＝移動；撳作怪點／住客＝飄過去做；企定喺✦先搜得嘢", W / 2, H - 14, 12, "#9a8e92", "center", W - 16)
 
 func ctxBtn():
@@ -922,12 +923,23 @@ func ctxBtn():
 		if d < bd: bd = d; best = p
 	if best != null:
 		if J.num(best.cd) > 0: return {"k": "hot", "p": best, "t": HOT[J.str(best.k)].v + " " + J.str(ceil(J.num(best.cd))) + "s", "tone": "ink", "on": false}
-		return {"k": "hot", "p": best, "t": "作怪：" + HOT[J.str(best.k)].v, "tone": "rust"}
+		return {"k": "hot", "p": best, "t": I18.F("作怪：{v}", {"v": HOT[J.str(best.k)].v}), "tone": "rust"}
 	if J.num(S.searchI) >= 0: return {"k": "search", "t": "搜緊……企定", "tone": "ink", "on": false}
 	return null
 
 func wrapT(t: String, x: float, y: float, w: float, lh: float, col) -> void:
 	var ln = ""; var yy = y
+	if I18.xl():   # [i18n] 外語：先成句翻譯再斷行；英韓按空格斷
+		t = DB.tx(t)
+		if DB.loc in ["en", "ko"]:
+			for wd in t.split(" "):
+				var tt = wd if ln == "" else ln + " " + wd
+				if ln != "" and J.num(c.measureText(tt).width) > w:
+					txt(ln, x, yy, 13, col, "left"); ln = wd; yy += lh
+					if yy > y + lh * 1.5: ln = ""; break
+				else: ln = tt
+			if ln != "": txt(ln, x, yy, 13, col, "left")
+			return
 	for i in t.length():
 		var tt = ln + t[i]
 		if J.num(c.measureText(tt).width) > w:
@@ -1041,15 +1053,15 @@ func drawWorld(ctx) -> void:
 			var gr = ctx.createRadialGradient(x, y - 60, 2, x, y - 60, 46); gr.addColorStop(0, "rgba(220,60,40," + J.str(0.32 + 0.08 * sin(T * 2)) + ")"); gr.addColorStop(1, "rgba(220,60,40,0)"); ctx.fillStyle = gr; ctx.fillRect(x - 46, y - 106, 92, 92); ctx.fillStyle = "rgba(200,40,30,0.85)"; ctx.fillRect(x - 4, y - 104, 8, 4); continue
 		if not isHH(un): continue
 		var I = un.get("iu"); var tags = []
-		if J.t(I) and J.t(I.get("done")): tags.append("✓任務")
+		if J.t(I) and J.t(I.get("done")): tags.append(I18.S("✓任務"))
 		var rs = J.iter(un.rs)
 		if rs.size():
 			var allg = true
 			for r in rs: if not (J.str(r.get("state")) == "flee" or J.str(r.get("state")) == "gone"): allg = false; break
-			if allg: tags.append("走晒")
-		if J.t(I) and J.num(I.ban) > 0: tags.append("封 " + J.str(ceil(J.num(I.ban))) + "s")
+			if allg: tags.append(I18.S("走晒"))
+		if J.t(I) and J.num(I.ban) > 0: tags.append(I18.F("封 {n}s", {"n": J.str(ceil(J.num(I.ban)))}))
 		if tags.size():
-			ctx.font = "bold 11px " + FONT; ctx.textAlign = "center"; ctx.lineWidth = 3; ctx.strokeStyle = "#000"; var tt = " ".join(tags); ctx.strokeText(tt, x, y - 72); ctx.fillStyle = "#e48a78" if J.t(I) and J.num(I.ban) > 0 else "#b2d394"; ctx.fillText(tt, x, y - 72)
+			ctx.font = "bold 11px " + FONT; ctx.textAlign = "center"; ctx.lineWidth = 3; ctx.strokeStyle = "#000"; var tt = I18.F("{l}", {"l": [" ".join(tags)]}); ctx.strokeText(tt, x, y - 72); ctx.fillStyle = "#e48a78" if J.t(I) and J.num(I.ban) > 0 else "#b2d394"; ctx.fillText(tt, x, y - 72)
 		if not J.t(g) or J.t(J.gp(g, "home")) or J.t(J.gp(g, "out")) or J.t(J.gp(g, "inUnit")) or not is_same(un, nearU): continue
 		if not _is_true(enterable(g, un)): continue
 		ctx.save(); ctx.globalAlpha = 0.35 + 0.25 * sin(T * 5); ctx.fillStyle = "#78ffbe"; ctx.fillRect(x - 13, y - 62, 26, 58); ctx.restore()
@@ -1087,9 +1099,9 @@ func action(g, n):
 	if J.str(un.get("ot")) == "deity": return {"k": "unitRespect", "t": "（神明鎮宅：要尊重，唔入）"}
 	if not isHH(un): return null
 	var ok = enterable(g, un); var hh = J.gp(_a("HH"), J.str(un.hh))
-	if _is_true(ok): return {"k": "unitIn", "t": "入屋：" + (J.str(J.gp(hh, "n")) if J.t(hh) else "住戶"), "un": un}
+	if _is_true(ok): return {"k": "unitIn", "t": I18.F("入屋：{who}", {"who": J.str(J.gp(hh, "n")) if J.t(hh) else "住戶"}), "un": un}
 	if J.str(ok) == "ban" or J.str(ok) == "cd":
-		return {"k": "unitBan", "t": "（" + ("佢哋開晒燈守住" if J.str(ok) == "ban" else "陰氣未回") + "：" + J.str(ceil(J.num(un.iu.ban) if J.str(ok) == "ban" else J.num(un.iu.cd))) + " 秒）", "un": un}
+		return {"k": "unitBan", "t": I18.F("（佢哋開晒燈守住：{n} 秒）" if J.str(ok) == "ban" else "（陰氣未回：{n} 秒）", {"n": J.str(ceil(J.num(un.iu.ban) if J.str(ok) == "ban" else J.num(un.iu.cd)))}), "un": un}
 	return null
 
 func act(g, a) -> bool:
