@@ -1,0 +1,4313 @@
+[
+ {
+  "kind": "ctx",
+  "key": "ctx.toggle_off",
+  "zh_hant": "關",
+  "yue": "",
+  "refs": [
+   "ui/settings/settings_panel.gd _toggle",
+   "ui/perf_mode.gd:22",
+   "game/outpost/mv_plus.gd:574",
+   "game/outpost/mv_plus.gd:586"
+  ],
+  "note": "開關「關」（Off）。共用 key chatter.c56d81678d 嘅「關」係酒館隨機名嘅姓（英 Kwan），所以要分開（已有暫譯：{\"zh_Hans\": \"关\", \"en\": \"Off\", \"ja\": \"オフ\", \"ko\": \"끔\"}，請覆核）",
+  "used_now": [
+   "ui/settings/settings_panel.gd"
+  ],
+  "grp": "A",
+  "id": "ctx.toggle_off"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.toggle_on",
+  "zh_hant": "開",
+  "yue": "",
+  "refs": [
+   "ui/settings/settings_panel.gd _toggle",
+   "ui/perf_mode.gd:22"
+  ],
+  "note": "開關「開」（On），同 toggle_off 一對（已有暫譯：{\"zh_Hans\": \"开\", \"en\": \"On\", \"ja\": \"オン\", \"ko\": \"켬\"}，請覆核）",
+  "used_now": [
+   "ui/settings/settings_panel.gd"
+  ],
+  "grp": "A",
+  "id": "ctx.toggle_on"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.speed_slow",
+  "zh_hant": "慢",
+  "yue": "",
+  "refs": [
+   "game/settings/prefs.gd SPEED_NAME[0]"
+  ],
+  "note": "設置「文字速度」選項：慢（同技能圖示字「慢」＝減速共用 key ui.9aadfb4500，韓文譯咗「둔」）（已有暫譯：{\"zh_Hans\": \"慢\", \"en\": \"Slow\", \"ja\": \"遅い\", \"ko\": \"느리게\"}，請覆核）",
+  "used_now": [
+   "game/settings/prefs.gd speed_names()"
+  ],
+  "grp": "A",
+  "id": "ctx.speed_slow"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.speed_mid",
+  "zh_hant": "中",
+  "yue": "",
+  "refs": [
+   "game/settings/prefs.gd SPEED_NAME[1]"
+  ],
+  "note": "設置「文字速度」選項：中（「中」單字喺表入面係字典鍵，冇譯）（已有暫譯：{\"zh_Hans\": \"中\", \"en\": \"Normal\", \"ja\": \"ふつう\", \"ko\": \"보통\"}，請覆核）",
+  "used_now": [
+   "game/settings/prefs.gd speed_names()"
+  ],
+  "grp": "A",
+  "id": "ctx.speed_mid"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.speed_fast",
+  "zh_hant": "快",
+  "yue": "",
+  "refs": [
+   "game/settings/prefs.gd SPEED_NAME[2]"
+  ],
+  "note": "設置「文字速度」選項：快（同技能圖示字「快」＝加攻速共用 key ui.e6e99d0e57，韓文譯咗「가」）（已有暫譯：{\"zh_Hans\": \"快\", \"en\": \"Fast\", \"ja\": \"速い\", \"ko\": \"빠르게\"}，請覆核）",
+  "used_now": [
+   "game/settings/prefs.gd speed_names()"
+  ],
+  "grp": "A",
+  "id": "ctx.speed_fast"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.speed_instant",
+  "zh_hant": "即時",
+  "yue": "",
+  "refs": [
+   "game/settings/prefs.gd SPEED_NAME[3]"
+  ],
+  "note": "設置「文字速度」選項：即時（一下顯示整句）。簡中現有共用譯「实时」（real-time）唔啱文字速度（已有暫譯：{\"zh_Hans\": \"即时\", \"en\": \"Instant\", \"ja\": \"瞬間\", \"ko\": \"즉시\"}，請覆核）",
+  "used_now": [
+   "game/settings/prefs.gd speed_names()"
+  ],
+  "grp": "A",
+  "id": "ctx.speed_instant"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.fear_tag",
+  "zh_hant": "怕",
+  "yue": "",
+  "refs": [
+   "ui/scare_select/sc_select.gd:69",
+   "native/scare.gd:884",
+   "native/station.gd:151",
+   "native/station.gd:361",
+   "native/station.gd:560"
+  ],
+  "note": "鬼／路人「怕」標籤嘅顯示字（內部比較照用中文「怕」，internal_cmp）。日文 D36 定譯苦手（已有暫譯：{\"ja\": \"苦手\"}，請覆核）",
+  "used_now": [],
+  "grp": "A",
+  "id": "ctx.fear_tag"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.nofear_tag",
+  "zh_hant": "不怕",
+  "yue": "唔怕",
+  "refs": [
+   "game/rts/abil.gd:1379",
+   "game/rts/rts_sim.gd:244",
+   "native/rework.gd:249",
+   "native/station.gd:150",
+   "native/station.gd:361",
+   "native/station.gd:560"
+  ],
+  "note": "「不怕」標籤顯示字（內部比較照用中文）。日文 D36 定譯平気（已有暫譯：{\"ja\": \"平気\"}，請覆核）",
+  "used_now": [],
+  "grp": "A",
+  "id": "ctx.nofear_tag"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.idle_tag",
+  "zh_hant": "閒著",
+  "yue": "閒住",
+  "refs": [
+   "ui/main.gd:1140",
+   "ui/main.gd:1177",
+   "ui/menus/menus.gd:260",
+   "game/garrison/gr_panel.gd:289",
+   "game/garrison/gr_scene.gd:1034"
+  ],
+  "note": "鬼狀態「閒著」顯示字（內部比較照用中文，internal_cmp）。韓文 CONSOLIDATE 建議 한가함（已有暫譯：{\"ko\": \"한가함\"}，請覆核）",
+  "used_now": [],
+  "grp": "A",
+  "id": "ctx.idle_tag"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.level_tag",
+  "zh_hant": "等級",
+  "yue": "",
+  "refs": [
+   "ui/main.gd:1141",
+   "ui/menus/menus.gd:247",
+   "ui/menus/menus.gd:260",
+   "native/game.gd:1487"
+  ],
+  "note": "排序／篩選「等級」顯示字（內部比較照用中文，internal_cmp）（未譯）",
+  "used_now": [],
+  "grp": "A",
+  "id": "ctx.level_tag"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.daily_tag",
+  "zh_hant": "陰間日常",
+  "yue": "",
+  "refs": [
+   "ui/menus/menus.gd:440",
+   "native/presence.gd:647",
+   "native/skits.gd:485",
+   "native/skits.gd:623"
+  ],
+  "note": "「陰間日常」分類顯示字（內部比較照用中文，internal_cmp）。韓文 CONSOLIDATE 建議 저승 일상（已有暫譯：{\"ko\": \"저승 일상\"}，請覆核）",
+  "used_now": [],
+  "grp": "A",
+  "id": "ctx.daily_tag"
+ },
+ {
+  "kind": "ctx",
+  "key": "ctx.scare_stat",
+  "zh_hant": "驚嚇",
+  "yue": "",
+  "refs": [
+   "ui/scare_select/sc_select.gd:125",
+   "game/scare/sc_run.gd:303",
+   "native/scare_squad.gd:471"
+  ],
+  "note": "嚇人玩法數值標籤「驚嚇」（共用 key ui.e6a4bd6fc0 其他位係站崗陷阱類別，韓文譯 깜짝 놀래기；數值標籤韓文 CONSOLIDATE 建議 공포）（已有暫譯：{\"ko\": \"공포\"}，請覆核）",
+  "used_now": [],
+  "grp": "A",
+  "id": "ctx.scare_stat"
+ },
+ {
+  "kind": "boot",
+  "key": "ui.2978e9cd48",
+  "zh_hant": "下載語言包",
+  "yue": "",
+  "refs": [
+   "core/langpack.gd:180",
+   "core/langpack.gd:272"
+  ],
+  "note": "開機／語言包下載畫面（語言包未下載之前顯示，用目標語言）。暫譯：{\"zh_Hans\": \"下载语言包\", \"en\": \"Downloading language pack\", \"ja\": \"言語パックをダウンロード中\", \"ko\": \"언어 팩 다운로드 중\"}，請覆核",
+  "grp": "A",
+  "id": "ui.2978e9cd48"
+ },
+ {
+  "kind": "boot",
+  "key": "ui.4348ffb604",
+  "zh_hant": "下載失敗，請檢查網絡",
+  "yue": "",
+  "refs": [
+   "core/langpack.gd:174",
+   "core/langpack.gd:293"
+  ],
+  "note": "開機／語言包下載畫面（語言包未下載之前顯示，用目標語言）。暫譯：{\"zh_Hans\": \"下载失败，请检查网络\", \"en\": \"Download failed. Check your connection.\", \"ja\": \"ダウンロードに失敗しました。通信環境を確認してください\", \"ko\": \"다운로드에 실패했어요. 네트워크를 확인해 주세요\"}，請覆核",
+  "grp": "A",
+  "id": "ui.4348ffb604"
+ },
+ {
+  "kind": "boot",
+  "key": "ui.4d0b4688c7",
+  "zh_hant": "取消",
+  "yue": "",
+  "refs": [
+   "ui/main.gd:1382",
+   "core/langpack.gd:192",
+   "core/langpack.gd:196",
+   "core/langpack.gd:296"
+  ],
+  "note": "開機／語言包下載畫面（語言包未下載之前顯示，用目標語言）。暫譯：{\"zh_Hans\": \"取消\", \"en\": \"Cancel\", \"ja\": \"キャンセル\", \"ko\": \"취소\"}，請覆核",
+  "grp": "A",
+  "id": "ui.4d0b4688c7"
+ },
+ {
+  "kind": "boot",
+  "key": "ui.48651bb876",
+  "zh_hant": "先用繁體中文",
+  "yue": "",
+  "refs": [
+   "core/langpack.gd:186",
+   "core/langpack.gd:190",
+   "core/langpack.gd:296"
+  ],
+  "note": "開機／語言包下載畫面（語言包未下載之前顯示，用目標語言）。暫譯：{\"zh_Hans\": \"先用繁體中文\", \"en\": \"Use 繁體中文 for now\", \"ja\": \"今は繁體中文で遊ぶ\", \"ko\": \"일단 繁體中文으로 하기\"}，請覆核",
+  "grp": "A",
+  "id": "ui.48651bb876"
+ },
+ {
+  "kind": "boot",
+  "key": "ui.212649829e",
+  "zh_hant": "這個版本沒有這種語言",
+  "yue": "",
+  "refs": [
+   "core/langpack.gd:198",
+   "core/langpack.gd:293"
+  ],
+  "note": "開機／語言包下載畫面（語言包未下載之前顯示，用目標語言）。暫譯：{\"zh_Hans\": \"这个版本没有这种语言\", \"en\": \"This language isn't available in this version.\", \"ja\": \"このバージョンではこの言語を利用できません\", \"ko\": \"이 버전에서는 이 언어를 쓸 수 없어요\"}，請覆核",
+  "grp": "A",
+  "id": "ui.212649829e"
+ },
+ {
+  "kind": "boot",
+  "key": "ui.f32493c943",
+  "zh_hant": "　約 %s",
+  "yue": "",
+  "refs": [
+   "ui/launch.gd:143",
+   "ui/launch.gd:555"
+  ],
+  "note": "開機／語言包下載畫面（語言包未下載之前顯示，用目標語言）。暫譯：{\"zh_Hans\": \"　约 %s\", \"en\": \"  ~%s\", \"ja\": \"　約 %s\", \"ko\": \"　약 %s\"}，請覆核",
+  "grp": "A",
+  "id": "ui.f32493c943"
+ },
+ {
+  "kind": "image",
+  "key": "image.5bf6a3ef86",
+  "zh_hant": "拿督",
+  "yue": "",
+  "refs": [
+   "assets（cg_dato_plaque）"
+  ],
+  "note": "Dato' 金匾圖上字（外語出變體圖 assets/spr/cg_dato_plaque@<loc>.webp，tools/i18n/art_dato.py 由表重出）。暫用 glossary 定譯：{\"zh_Hans\": \"拿督\", \"en\": \"Dato'\", \"ja\": \"ダト\", \"ko\": \"다토\"}",
+  "grp": "A",
+  "id": "image.5bf6a3ef86"
+ },
+ {
+  "kind": "fem",
+  "key": "chatter.1316e7b03e",
+  "key_f": "chatter.1316e7b03e@f",
+  "zh_hant": "（裹了三條被子，再把阿福的被子也裹上）",
+  "yue": "（裹咗三張被，再裹埋阿福張被）",
+  "refs": [
+   "data/nat/bonds_data.json:.BOND_FEUDS[1].s1.b.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 chatter.1316e7b03e@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "(Wraps himself in three blankets, then takes Ah Fook's blanket too)"
+  },
+  "grp": "A",
+  "id": "chatter.1316e7b03e"
+ },
+ {
+  "kind": "fem",
+  "key": "chatter.5ad4c3a266",
+  "key_f": "chatter.5ad4c3a266@f",
+  "zh_hant": "結果村民以為阿福曠工，阿福被冼小姐警告了。對不起。",
+  "yue": "結果村民以為阿福曠工，阿福畀冼小姐警告。對唔住。",
+  "refs": [
+   "data/nat/chatter_data.json:.CHAT_DATA.named.n30_hanturaya[17][0]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 chatter.5ad4c3a266@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "So the villagers thought Ah Fook skipped work, and Ms. Sinn gave him a warning. Sorry."
+  },
+  "grp": "A",
+  "id": "chatter.5ad4c3a266"
+ },
+ {
+  "kind": "fem",
+  "key": "chatter.7d68dd0080",
+  "key_f": "chatter.7d68dd0080@f",
+  "zh_hant": "結果村民以為阿福曠工，阿福被冼小姐警告。對不起。",
+  "yue": "",
+  "refs": [
+   "data/nat/chatter_data.json:.CHAT_DATA.named.n30_hanturaya[17][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 chatter.7d68dd0080@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "So the villagers thought Ah Fook skipped work, and Ms. Sinn gave him a warning. Sorry."
+  },
+  "grp": "A",
+  "id": "chatter.7d68dd0080"
+ },
+ {
+  "kind": "fem",
+  "key": "chatter.8cd25ce936",
+  "key_f": "chatter.8cd25ce936@f",
+  "zh_hant": "阿福收到一封信，信封上寫著「機密・限本人拆閱」。還沒拆開，龐總已經飄到他身後了。",
+  "yue": "阿福收到一封信，信封寫住「機密・限本人拆閱」。拆開之前，龐總已經飄咗喺佢後面。",
+  "refs": [
+   "data/nat/presence_data.json:.PRES_TXT.issue[0][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 chatter.8cd25ce936@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Ah Fook receives a letter. The envelope reads \"CONFIDENTIAL: ADDRESSEE ONLY.\" Before he can open it, Boss Pong is already floating behind him.",
+   "zh_Hans": "阿福收到一封信，信封上写着“机密·限本人拆阅”。还没拆开，庞总已经飘到他身后了。"
+  },
+  "grp": "A",
+  "id": "chatter.8cd25ce936"
+ },
+ {
+  "kind": "fem",
+  "key": "chatter.a7f6963004",
+  "key_f": "chatter.a7f6963004@f",
+  "zh_hant": "進村順手把錢包還給阿福。",
+  "yue": "入村順手還返阿福個銀包。",
+  "refs": [
+   "data/nat/chatter_data.json:.CHAT_DATA.enter.xiaogui[1].toast"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 chatter.a7f6963004@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Gave Ah Fook his wallet back on the way in."
+  },
+  "grp": "A",
+  "id": "chatter.a7f6963004"
+ },
+ {
+  "kind": "fem",
+  "key": "chatter.c5c05a7988",
+  "key_f": "chatter.c5c05a7988@f",
+  "zh_hant": "（小小聲）阿福，他是不是笑死的那隻？",
+  "yue": "（細細聲）阿福，佢係咪笑死嗰隻？",
+  "refs": [
+   "data/nat/bonds_data.json:.BOND_RECRUIT.n30_xiaosi.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 chatter.c5c05a7988@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "(Whispering) Ah Fook, is he the one who died laughing?",
+   "zh_Hans": "（小小声）阿福，他是不是笑死的那只？"
+  },
+  "grp": "A",
+  "id": "chatter.c5c05a7988"
+ },
+ {
+  "kind": "fem",
+  "key": "chatter.e6cc85dd7c",
+  "key_f": "chatter.e6cc85dd7c@f",
+  "zh_hant": "阿福低頭看著自己的手。他看到了地面——是透過手看到的。",
+  "yue": "阿福低頭望自己隻手。佢見到地下，透過隻手見到。",
+  "refs": [
+   "data/nat/presence_data.json:.PRES_TXT.crisis[2][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 chatter.e6cc85dd7c@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Ah Fook looks down at his hands. He can see the floor. Through his own hands.",
+   "zh_Hans": "阿福低头看自己的手。他看见了地面，透过自己的手看见的。"
+  },
+  "grp": "A",
+  "id": "chatter.e6cc85dd7c"
+ },
+ {
+  "kind": "fem",
+  "key": "chatter.e781c70afd",
+  "key_f": "chatter.e781c70afd@f",
+  "zh_hant": "（轉頭）阿福，牠選了香蕉。",
+  "yue": "（轉頭）阿福，佢揀咗香蕉。",
+  "refs": [
+   "data/nat/bonds_data.json:.BOND_RECRUIT.n30_genderuwo.lines[5]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 chatter.e781c70afd@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "(Turning around) Ah Fook, he picked bananas."
+  },
+  "grp": "A",
+  "id": "chatter.e781c70afd"
+ },
+ {
+  "kind": "fem",
+  "key": "data.0735b008de",
+  "key_f": "data.0735b008de@f",
+  "zh_hant": "阿福：媽給你燒了一張麻將桌，連三個紙紮人一起陪你打。你以前說沒時間陪媽打，媽不怪你。這次你當莊，他們不會出老千，媽交代過了。——媽",
+  "yue": "阿福：媽燒張麻將枱俾你，連埋三個紙紮人陪你打。你以前話冇時間陪媽打，媽唔怪你。今次你做莊，佢哋唔會出千，媽交代咗。——媽",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[4].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.0735b008de@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "阿福：妈给你烧了一张麻将桌，连三个纸扎人一起陪你打。你以前说没时间陪妈打，妈不怪你。这次你当庄，他们不会出老千，妈交代过了。——妈"
+  },
+  "grp": "A",
+  "id": "data.0735b008de"
+ },
+ {
+  "kind": "fem",
+  "key": "data.0744784da6",
+  "key_f": "data.0744784da6@f",
+  "zh_hant": "陳大福先生：您之離職手續尚缺「離職面談」一項。本部已安排紙紮面談員一名，燒至您住所，請如實回答他的問題：「你為什麼要離開？」——黃總公司人事部",
+  "yue": "陳大福先生：您之離職手續尚欠「離職面談」一項。本部已安排紙紮面談員一名，燒至您住所，請如實回答佢嘅問題：「你點解要走？」——黃總公司人事部",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[24].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.0744784da6@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Dear Mr. Chan Tai Fook: Your resignation paperwork is still missing an \"exit interview.\" This department has arranged for one paper interviewer to be burned to your residence. Please answer his question truthfully: \"Why are you leaving?\" —Boss Wong's HR Department",
+   "zh_Hans": "陈大福先生：您之离职手续尚缺“离职面谈”一项。本部已安排纸扎面谈员一名，烧至您住所，请如实回答他的问题：“你为什么要离开？”——黄总公司人事部"
+  },
+  "grp": "A",
+  "id": "data.0744784da6"
+ },
+ {
+  "kind": "fem",
+  "key": "data.11eeade051",
+  "key_f": "data.11eeade051@f",
+  "zh_hant": "Kelvin：我也辭職了。走的那天我學你，在鍵盤上睡了一下，不是死，是真的很累。給你燒一張離職卡，全部同事都簽了名，連清潔阿姨都簽了。黃總沒簽，他說你還沒交接。——阿傑",
+  "yue": "Kelvin：我都辭職喇。走嗰日我學你咁，喺鍵盤上面瞓咗一陣，唔係死，係真係好攰。燒張離職卡俾你，全部同事都簽咗名，連清潔阿姐都簽。黃總冇簽，佢話你未交接。——阿傑",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[20].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.11eeade051@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Kelvin: I quit too. On my last day I copied you and slept on my keyboard for a bit. Not dead. Just really tired. Burning you a farewell card. Everyone signed it, even the cleaning auntie. Boss Wong didn't. He says you haven't done your handover yet. —Ah Kit",
+   "zh_Hans": "Kelvin：我也辞职了。走的那天我学你，在键盘上睡了一下，不是死，是真的很累。给你烧一张离职卡，全部同事都签了名，连清洁阿姨都签了。黄总没签，他说你还没交接。——阿杰"
+  },
+  "grp": "A",
+  "id": "data.11eeade051"
+ },
+ {
+  "kind": "fem",
+  "key": "data.1b918bec23",
+  "key_f": "data.1b918bec23@f",
+  "zh_hant": "阿福：我們畢業了。畢業典禮那天，台上念到你的名字，全場安靜了三秒，然後掌聲特別大。給你燒一張畢業紀念卡，全組都簽了名，連圖書館保安都簽了。——阿詩",
+  "yue": "阿福：我哋畢業喇。畢業禮嗰日，台上讀到你個名，全場靜咗三秒，之後拍手拍得好大聲。燒張畢業紀念卡俾你，全組都簽咗名，連圖書館保安都簽。——阿詩",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[20].f"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.1b918bec23@f；唔係指主角就唔使交。",
+  "langs": [
+   "ko"
+  ],
+  "current": {
+   "ko": "아복아: 우리 졸업했어. 졸업식 날, 단상에서 네 이름을 부르니까 강당 전체가 3초 동안 조용하다가, 박수가 유난히 크게 터졌어. 졸업 기념 카드 한 장 태워 보낸다. 조원 다 서명했고, 도서관 경비 아저씨도 했어. — 아시가"
+  },
+  "grp": "A",
+  "id": "data.1b918bec23"
+ },
+ {
+  "kind": "fem",
+  "key": "data.1fba489b76",
+  "key_f": "data.1fba489b76@f",
+  "zh_hant": "阿福：七月了，街口家家戶戶都在燒東西，媽怕你搶不到，特意早一天燒。這次燒了一間紙紮大屋，有冷氣、有大廳，夠你和你那群朋友住。你那群朋友有沒有飯吃？記得分給他們。——媽",
+  "yue": "阿福：七月喇，街口家家戶戶都燒嘢，媽驚你搶唔到，特登早一日燒。今次燒咗間紙紮大屋，有冷氣、有大廳，夠你同你班朋友住。你班朋友有冇飯食？記住分俾佢哋。——媽",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[46].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.1fba489b76@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "阿福：七月了，街口家家户户都在烧东西，妈怕你抢不到，特意早一天烧。这次烧了一间纸扎大屋，有冷气、有大厅，够你和你那群朋友住。你那群朋友有没有饭吃？记得分给他们。——妈"
+  },
+  "grp": "A",
+  "id": "data.1fba489b76"
+ },
+ {
+  "kind": "fem",
+  "key": "data.286ce6354e",
+  "key_f": "data.286ce6354e@f",
+  "zh_hant": "陳大福先生：恭喜您獲選本年度「最佳員工」。由於得獎人無法親自領獎，獎狀以紙紮形式送上。獎金已撥入公司福利基金，作為明年尾牙加菜之用。——黃總公司人事部",
+  "yue": "陳大福先生：恭喜您獲選本年度「最佳員工」。由於得獎人未能親身領獎，獎狀以紙紮形式送上。獎金已撥入公司福利基金，用作明年年夜飯加菜。——黃總公司人事部",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[25].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.286ce6354e@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Dear Mr. Chan Tai Fook: Congratulations on being named this year's \"Employee of the Year.\" As the winner is unable to collect the award in person, the certificate is being delivered in paper form. The prize money has been transferred to the company welfare fund to pay for extra dishes at next year's year-end dinner. —Boss Wong's HR Department"
+  },
+  "grp": "A",
+  "id": "data.286ce6354e"
+ },
+ {
+  "kind": "fem",
+  "key": "data.34da994ca2",
+  "key_f": "data.34da994ca2@f",
+  "zh_hant": "陳大福先生：農曆七月期間，公司二十三樓實施「無加班月」，所有同事須於九點前離開。本部特此感謝您多年來的「協助」。附上紙紮加班費單一張，金額照填。——黃總公司人事部",
+  "yue": "陳大福先生：農曆七月期間，公司二十三樓實施「無加班月」，所有同事九點前必須離開。本部特此感謝您多年來嘅「協助」。附上紙紮加班補水單一張，金額照填。——黃總公司人事部",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[47].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.34da994ca2@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Dear Mr. Chan Tai Fook: During the seventh lunar month, the 23rd floor is observing \"No Overtime Month.\" All staff must leave by 9 p.m. This department hereby thanks you for your years of \"assistance.\" Enclosed is one paper overtime claim form. Fill in the amount as usual. —Boss Wong's HR Department"
+  },
+  "grp": "A",
+  "id": "data.34da994ca2"
+ },
+ {
+  "kind": "fem",
+  "key": "data.3b01dae451",
+  "key_f": "data.3b01dae451@f",
+  "zh_hant": "陳大福先生：本部發現打卡系統每天早上八點五十九分仍為您打卡。經 IT 部調查，系統運作正常。為免影響您在下面的出勤紀錄，現將該部打卡機燒給您。請勿再回公司打卡，保安阿伯已經不敢值夜班了。——黃總公司人事部",
+  "yue": "陳大福先生：本部發現打卡系統每朝八點五十九分仍為您打卡。經 IT 部調查，系統運作正常。為免影響您喺下面嘅出勤紀錄，現將該部打卡機燒給您。請勿再返公司打卡，保安阿伯已經唔夠膽值夜。——黃總公司人事部",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[26].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.3b01dae451@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Dear Mr. Chan Tai Fook: This department has found that the time clock is still clocking you in at 8:59 every morning. IT has investigated and confirms the system is working normally. To avoid affecting your attendance record down there, the time clock in question is hereby burned to you. Please stop coming back to the office to clock in. Security Uncle no longer dares to work the night shift. —Boss Wong's HR Department"
+  },
+  "grp": "A",
+  "id": "data.3b01dae451"
+ },
+ {
+  "kind": "fem",
+  "key": "data.49882e37f7",
+  "key_f": "data.49882e37f7@f",
+  "zh_hant": "阿福：房子賣掉了。買家問為什麼這麼便宜，經紀說「有一點小故事」，他們還是買了。媽給你燒了一間一模一樣的紙紮排屋，連你房間的書桌都做了。你以後想回家，回這間就好，不用再開燈摔碗了。——媽",
+  "yue": "阿福：間屋賣咗喇。買家問點解咁平，經紀話「有少少故事」，佢哋照買。媽燒間一模一樣嘅紙紮排屋俾你，連你間房張書枱都整埋。你以後想返屋企，返呢間就得，唔使再開燈跌碗。——媽",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[10].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.49882e37f7@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "阿福：房子卖掉了。买家问为什么这么便宜，中介说“有一点小故事”，他们还是买了。妈给你烧了一间一模一样的纸扎排屋，连你房间的书桌都做了。你以后想回家，回这间就好，不用再开灯摔碗了。——妈"
+  },
+  "grp": "A",
+  "id": "data.49882e37f7"
+ },
+ {
+  "kind": "fem",
+  "key": "data.773c277acb",
+  "key_f": "data.773c277acb@f",
+  "zh_hant": "Kelvin：那次你生日，那個蛋糕你一口都沒吃到，因為他們叫你進去開會。我們現在補燒給你，蛋糕有點化了，是我們的心意。——阿傑",
+  "yue": "Kelvin：嗰次你生日，個蛋糕你一啖都冇食到，因為佢哋 call 咗你入去開會。我哋而家補燒俾你，個蛋糕有少少溶，係我哋嘅心意。——阿傑",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[21].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.773c277acb@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "Kelvin：那次你生日，那个蛋糕你一口都没吃到，因为他们叫你进去开会。我们现在补烧给你，蛋糕有点化了，是我们的心意。——阿杰"
+  },
+  "grp": "A",
+  "id": "data.773c277acb"
+ },
+ {
+  "kind": "fem",
+  "key": "data.b1599d0bbe",
+  "key_f": "data.b1599d0bbe@f",
+  "zh_hant": "阿福：聽說下面很熱，媽給你燒了一部冷氣機。紙紮店叫媽把電費單也一起燒，媽說不用，你下面又沒人收錢。他看著媽，沒說話。……是不是有人收的？有的話跟媽說。——媽",
+  "yue": "阿福：聽講下面好熱，媽燒部冷氣機俾你。紙紮舖叫媽燒埋張電費單，媽話唔使，你下面又冇人收錢。佢望住媽，唔出聲。……係咪有人收㗎？有就話媽知。——媽",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[3].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.b1599d0bbe@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Ah Fook: I heard it's hot down there, so Mom burned you an aircon. The paper shop man told Mom to burn the electric bill too. Mom said no need, nobody down there collects money. He looked at Mom and didn't say anything. ...Does somebody collect? If they do, tell Mom. —Mom",
+   "zh_Hans": "阿福：听说下面很热，妈给你烧了一台冷气机。纸扎店叫妈把电费单也一起烧，妈说不用，你下面又没人收钱。他看着妈，没说话。……是不是有人收的？有的话跟妈说。——妈"
+  },
+  "grp": "A",
+  "id": "data.b1599d0bbe"
+ },
+ {
+  "kind": "fem",
+  "key": "data.c4f0131664",
+  "key_f": "data.c4f0131664@f",
+  "zh_hant": "陳大福先生：根據公司紀錄，您尚有年假 47 天未休。按公司政策，年假不可兌換現金，亦不可結轉至下一年度，現以紙紮形式燒還您，請在下面盡情使用。——黃總公司人事部",
+  "yue": "陳大福先生：根據公司紀錄，您仍有年假 47 日未放。按公司政策，年假不可兌換現金，亦不可帶往下一年度，現以紙紮形式燒還您，請喺下面盡情使用。——黃總公司人事部",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[23].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.c4f0131664@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Dear Mr. Chan Tai Fook: According to company records, you have 47 days of unused annual leave. Per company policy, annual leave cannot be converted to cash or carried over to the next year. It is therefore being returned to you in paper form. Please enjoy it to the fullest down there. —Boss Wong's HR Department"
+  },
+  "grp": "A",
+  "id": "data.c4f0131664"
+ },
+ {
+  "kind": "fem",
+  "key": "data.d2e22139ba",
+  "key_f": "data.d2e22139ba@f",
+  "zh_hant": "阿福：媽煲了老火湯，冬瓜豬骨。紙紮店說湯燒不下去，媽就燒了個保溫壺，先把湯倒進去再燒。他說這樣不合規矩。媽說規矩是人定的，媽是你媽。——媽",
+  "yue": "阿福：媽煲咗老火湯，冬瓜豬骨。紙紮舖話湯燒唔到，媽就燒個保溫壺，湯倒咗落去先燒。佢話咁樣唔合規矩。媽話規矩係人定嘅，媽係你媽。——媽",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[9].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.d2e22139ba@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Ah Fook: Mom made slow-boiled soup, winter melon and pork bone. The paper shop said soup can't be burned, so Mom burned a thermos and poured the soup in first. He said that's against the rules. Mom said rules are made by people, and Mom is your mom. —Mom",
+   "zh_Hans": "阿福：妈煲了老火汤，冬瓜猪骨。纸扎店说汤烧不下去，妈就烧了个保温壶，先把汤倒进去再烧。他说这样不合规矩。妈说规矩是人定的，妈是你妈。——妈"
+  },
+  "grp": "A",
+  "id": "data.d2e22139ba"
+ },
+ {
+  "kind": "fem",
+  "key": "data.dc2d7e0323",
+  "key_f": "data.dc2d7e0323@f",
+  "zh_hant": "選今晚帶哪幾隻鬼：招式對上他們怕的東西，才嚇得到人。阿福一定去，另外最多帶{n}隻。",
+  "yue": "揀今晚帶邊幾隻鬼：招式啱佢哋怕嘅嘢，先嚇得到人。阿福一定去，另外最多帶{n}隻。",
+  "refs": [
+   "data/nat/scare_squad.json:.lang[139]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.dc2d7e0323@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "选今晚带哪几只鬼：招式对上他们怕的东西，才吓得到人。阿福一定去，另外最多带{n}只。"
+  },
+  "grp": "A",
+  "id": "data.dc2d7e0323"
+ },
+ {
+  "kind": "fem",
+  "key": "data.eb58f133f6",
+  "key_f": "data.eb58f133f6@f",
+  "zh_hant": "阿福：紙紮店老闆說，你下面現在蓋了個化寶爐，燒下去會直接送到你門口，不用再經地府銀行轉手，省手續費。媽先試試看。收到了就閃一下燈讓媽知道。——媽",
+  "yue": "阿福：紙紮舖老闆話，你下面而家起咗個化寶爐，燒落去會直接送到你門口，唔使再經地府銀行轉手，慳手續費。媽試吓先。收到就閃吓燈俾媽知。——媽",
+  "refs": [
+   "data/nat/joss.json:.LETTERS[0].t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 data.eb58f133f6@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Ah Fook: The man at the paper offerings shop says you've built a Joss Furnace down there now, so anything burned goes straight to your door. No more going through the Underworld Bank, no more service fees. Mom's trying it out first. If you get this, flicker the lights so Mom knows. —Mom"
+  },
+  "grp": "A",
+  "id": "data.eb58f133f6"
+ },
+ {
+  "kind": "fem",
+  "key": "fem.2b6d5a8792",
+  "key_f": "fem.2b6d5a8792@f",
+  "zh_hant": "少爺，他要別人的運，不要別人的椅子。",
+  "yue": "",
+  "refs": [
+   "data/fem.json"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 fem.2b6d5a8792@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Miss, he wants other people's luck, not other people's chairs.",
+   "zh_Hans": "大小姐，他要别人的运气，不要别人的椅子。"
+  },
+  "grp": "A",
+  "id": "fem.2b6d5a8792"
+ },
+ {
+  "kind": "fem",
+  "key": "fem.2fdc7c39f7",
+  "key_f": "fem.2fdc7c39f7@f",
+  "zh_hant": "少爺，他把水晶球擺在窗邊那個空位。",
+  "yue": "",
+  "refs": [
+   "data/fem.json"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 fem.2fdc7c39f7@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Miss, he put the crystal ball on that empty desk by the window.",
+   "zh_Hans": "大小姐，他把水晶球摆在窗边那个空位。"
+  },
+  "grp": "A",
+  "id": "fem.2fdc7c39f7"
+ },
+ {
+  "kind": "fem",
+  "key": "fem.70f0785d30",
+  "key_f": "fem.70f0785d30@f",
+  "zh_hant": "他一下來看到我，第一句不是「你好」。是：「阿福，那份 PPT 做完了沒有？」我說：「黃總，我們第一次見面。」他說：「那就是遲交。」",
+  "yue": "",
+  "refs": [
+   "data/fem.json"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 fem.70f0785d30@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "The moment he got down here and saw me, the first thing he said wasn't \"Hello.\" It was: \"Ah Fook, is that PPT done yet?\" I said: \"Boss Wong, this is the first time we've met.\" He said: \"Then it's overdue.\"",
+   "ko": "그 사람이 내려와서 절 보고 한 첫마디는 ‘안녕하세요’가 아니었어요. “아복 씨, 그 PPT 다 했어?” 제가 그랬죠. “황 대표님, 저희 처음 뵙는데요.” 그러자 그가, “그럼 기한 초과네.”",
+   "zh_Hans": "他一下来看到我，第一句不是“你好”。是：“阿福，那份 PPT 做完了没有？”我说：“黄总，我们第一次见面。”他说：“那就是迟交。”"
+  },
+  "grp": "A",
+  "id": "fem.70f0785d30"
+ },
+ {
+  "kind": "fem",
+  "key": "fem.927fae1aaa",
+  "key_f": "fem.927fae1aaa@f",
+  "zh_hant": "少爺，佢要人哋嘅運，唔要人哋張櫈。",
+  "yue": "",
+  "refs": [
+   "data/fem.json"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 fem.927fae1aaa@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Miss, he wants other people's luck, not other people's chairs."
+  },
+  "grp": "A",
+  "id": "fem.927fae1aaa"
+ },
+ {
+  "kind": "fem",
+  "key": "fem.de53c36c50",
+  "key_f": "fem.de53c36c50@f",
+  "zh_hant": "少爺，佢將個水晶球擺咗喺窗口嗰個空位。",
+  "yue": "",
+  "refs": [
+   "data/fem.json"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 fem.de53c36c50@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Miss, he put the crystal ball on that empty desk by the window."
+  },
+  "grp": "A",
+  "id": "fem.de53c36c50"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.13c22bc3fc",
+  "key_f": "quest.13c22bc3fc@f",
+  "zh_hant": "少爺，他連自己的影子都怕。",
+  "yue": "少爺，佢連自己影子都驚。",
+  "refs": [
+   "data/quests.json:.recruit.n30_xiasi[3][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.13c22bc3fc@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he's scared of his own shadow.",
+   "zh_Hans": "少爷，他连自己的影子都怕。"
+  },
+  "grp": "A",
+  "id": "quest.13c22bc3fc"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.16eca93c2b",
+  "key_f": "quest.16eca93c2b@f",
+  "zh_hant": "第二頁\n阿福：\n我的早安，\n他沒回，\n共1,024次。\n我不計較。",
+  "yue": "第二頁\n阿福：\n我嘅早晨，\n佢冇覆，\n共1,024次。\n我唔計較。",
+  "refs": [
+   "data/quests.json:.beats[6].diary.t"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.16eca93c2b@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Page 2\nAh Fook:\nMy good-mornings\nhe never answered:\n1,024 total.\nI don't keep score.",
+   "zh_Hans": "第二页\n阿福：\n我的早安，\n他没回，\n共1,024次。\n我不计较。"
+  },
+  "grp": "A",
+  "id": "quest.16eca93c2b"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.253d8f079c",
+  "key_f": "quest.253d8f079c@f",
+  "zh_hant": "阿福答應過老殭，要做一張站著也能睡的床。",
+  "yue": "阿福答應過老殭，要整一張企住都瞓得嘅床。",
+  "refs": [
+   "data/quests.json:.side[14].desc"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.253d8f079c@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Ah Fook promised Old Jiangshi a bed he can sleep in standing up."
+  },
+  "grp": "A",
+  "id": "quest.253d8f079c"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.3b86db51c0",
+  "key_f": "quest.3b86db51c0@f",
+  "zh_hant": "少爺，他的手好累。我做個籃子給他放頭好不好？",
+  "yue": "少爺，佢對手好攰。我整個籃俾佢擺個頭好唔好？",
+  "refs": [
+   "data/quests.json:.recruit.n30_wutou[3][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.3b86db51c0@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, his arms must be so tired. Could I make him a basket to put his head in?",
+   "zh_Hans": "少爷，他的手好累。我做个篮子给他放头好不好？"
+  },
+  "grp": "A",
+  "id": "quest.3b86db51c0"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.786931f2c2",
+  "key_f": "quest.786931f2c2@f",
+  "zh_hant": "少爺，他的酒壺裡面是水。",
+  "yue": "少爺，佢個酒壺入面係水。",
+  "refs": [
+   "data/quests.json:.recruit.n30_jiugui[3][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.786931f2c2@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, there's water in his flask.",
+   "zh_Hans": "少爷，他的酒壶里面是水。"
+  },
+  "grp": "A",
+  "id": "quest.786931f2c2"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.8001478d4e",
+  "key_f": "quest.8001478d4e@f",
+  "zh_hant": "少爺，晚上可以叫他站在村口當路燈。",
+  "yue": "少爺，夜晚可以叫佢企喺村口做路燈。",
+  "refs": [
+   "data/quests.json:.recruit.n30_diansi[3][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.8001478d4e@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, at night we could have him stand at the village entrance as a streetlight.",
+   "zh_Hans": "少爷，晚上可以叫他站在村口当路灯。"
+  },
+  "grp": "A",
+  "id": "quest.8001478d4e"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.91734b9bb5",
+  "key_f": "quest.91734b9bb5@f",
+  "zh_hant": "少爺，他說：不要給他湯圓。",
+  "yue": "少爺，佢話：唔好俾湯圓佢。",
+  "refs": [
+   "data/quests.json:.recruit.n30_yesi[1][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.91734b9bb5@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he says: don't give him any tangyuan.",
+   "zh_Hans": "少爷，他说：不要给他汤圆。"
+  },
+  "grp": "A",
+  "id": "quest.91734b9bb5"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.c5df2a08ff",
+  "key_f": "quest.c5df2a08ff@f",
+  "zh_hant": "少爺，他摔倒的時候，手上的包子沒掉。",
+  "yue": "少爺，佢跌低嗰陣，手上個包冇跌。",
+  "refs": [
+   "data/quests.json:.recruit.n30_maoshi[3][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.c5df2a08ff@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, when he fell, he didn't drop the bun in his hand.",
+   "zh_Hans": "少爷，他摔倒的时候，手上的包子没掉。"
+  },
+  "grp": "A",
+  "id": "quest.c5df2a08ff"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.cbeae3d291",
+  "key_f": "quest.cbeae3d291@f",
+  "zh_hant": "少爺，我們可以把他夾在書裡。",
+  "yue": "少爺，我哋可以將佢夾喺書度。",
+  "refs": [
+   "data/quests.json:.recruit.n30_xiangcai[3][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.cbeae3d291@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, we could press him in a book.",
+   "zh_Hans": "少爷，我们可以把他夹在书里。"
+  },
+  "grp": "A",
+  "id": "quest.cbeae3d291"
+ },
+ {
+  "kind": "fem",
+  "key": "quest.e164c270f6",
+  "key_f": "quest.e164c270f6@f",
+  "zh_hant": "少爺，我們可以叫他幫忙曬糯米。",
+  "yue": "少爺，我哋可以叫佢幫手曬糯米。",
+  "refs": [
+   "data/quests.json:.recruit.n30_hanba[3][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 quest.e164c270f6@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, we could ask him to help dry the sticky rice.",
+   "zh_Hans": "少爷，我们可以叫他帮忙晒糯米。"
+  },
+  "grp": "A",
+  "id": "quest.e164c270f6"
+ },
+ {
+  "kind": "fem",
+  "key": "story.00251a5a35",
+  "key_f": "story.00251a5a35@f",
+  "zh_hant": "少爺，他在這裡守了多久？",
+  "yue": "少爺，佢喺度守咗幾耐？",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_yecha.lines[6]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.00251a5a35@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, how long has he been guarding this place?",
+   "zh_Hans": "少爷，他在这里守了多久？"
+  },
+  "grp": "A",
+  "id": "story.00251a5a35"
+ },
+ {
+  "kind": "fem",
+  "key": "story.06e7009200",
+  "key_f": "story.06e7009200@f",
+  "zh_hant": "阿福拿了一塊貨品牌，寫了幾個字，掛在他脖子上。",
+  "yue": "阿福攞咗塊貨品牌，寫咗幾個字，掛喺佢條頸度。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[3].scene.lines[5]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.06e7009200@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Ah Fook takes a price tag, writes a few words on it, and hangs it around his neck.",
+   "ko": "아복은 상품 팻말 하나를 가져와 몇 글자 적더니, 그의 목에 걸어 주었다.",
+   "zh_Hans": "阿福拿了一块货品牌，写了几个字，挂在他脖子上。"
+  },
+  "grp": "A",
+  "id": "story.06e7009200"
+ },
+ {
+  "kind": "fem",
+  "key": "story.07704fd502",
+  "key_f": "story.07704fd502@f",
+  "zh_hant": "0247，是阿福斷氣那一刻的時間",
+  "yue": "",
+  "refs": [
+   "data/core.json:.SCENES.xo_ch2.lines[7]",
+   "data/nat/standup.json:.XO_SCENES.xo_ch2.lines[7]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.07704fd502@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "0247: the time Ah Fook drew his last breath"
+  },
+  "grp": "A",
+  "id": "story.07704fd502"
+ },
+ {
+  "kind": "fem",
+  "key": "story.0bcb824d6a",
+  "key_f": "story.0bcb824d6a@f",
+  "zh_hant": "少爺，他們在這裡等人送回老家。等到……路引上的字都褪色了。",
+  "yue": "少爺，佢哋喺度等人送返鄉下。等到……路引啲字都褪晒色。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[14].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.0bcb824d6a@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们在这里等人送回老家。等到……路引上的字都褪色了。"
+  },
+  "grp": "A",
+  "id": "story.0bcb824d6a"
+ },
+ {
+  "kind": "fem",
+  "key": "story.0cc9d2b689",
+  "key_f": "story.0cc9d2b689@f",
+  "zh_hant": "少爺，竹棚上面掛著一隻遊魂，不肯下來。",
+  "yue": "少爺，竹棚上面有隻遊魂掛住，唔肯落嚟。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[4].beats[6].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.0cc9d2b689@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Young Master, there's a Wandering Soul hanging on top of the scaffold. He won't come down."
+  },
+  "grp": "A",
+  "id": "story.0cc9d2b689"
+ },
+ {
+  "kind": "fem",
+  "key": "story.0dad87dad2",
+  "key_f": "story.0dad87dad2@f",
+  "zh_hant": "民間地府傳說的鬼卒「馬面」，與牛頭合稱「牛頭馬面」，負責押解亡魂；序章就是他審核阿福入職。",
+  "yue": "",
+  "refs": [
+   "data/nat/newghost.json:.GHOSTS.mamian.lore"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.0dad87dad2@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Horse-Face, a ghost runner of folk Underworld legend, paired with Ox-Head as \"Ox-Head and Horse-Face,\" escorting the souls of the dead. In the Prologue, he's the one who vets Ah Fook's onboarding.",
+   "zh_Hans": "民间地府传说的鬼卒“马面”，与牛头合称“牛头马面”，负责押解亡魂；序章就是他审核阿福入职。"
+  },
+  "grp": "A",
+  "id": "story.0dad87dad2"
+ },
+ {
+  "kind": "fem",
+  "key": "story.0e314cb8b2",
+  "key_f": "story.0e314cb8b2@f",
+  "zh_hant": "（聞了聞他的杯子）少爺……這杯是茶。",
+  "yue": "（索一索佢個杯）少爺……呢杯係茶。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_jiugui.lines[7]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.0e314cb8b2@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "(Sniffs his cup) Young Master... this is tea.",
+   "ko": "(그의 잔 냄새를 맡아 보고) 도련님…… 이거 차예요.",
+   "zh_Hans": "（闻了闻他的杯子）少爷……这杯是茶。"
+  },
+  "grp": "A",
+  "id": "story.0e314cb8b2"
+ },
+ {
+  "kind": "fem",
+  "key": "story.1022dd1dce",
+  "key_f": "story.1022dd1dce@f",
+  "zh_hant": "少爺，他們說……我們村這個位置挺好的。",
+  "yue": "少爺，佢哋話……我哋條村個位幾好喎。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[0].beats[27].scene.lines[2]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.1022dd1dce@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们说……我们村这个位置挺好的。"
+  },
+  "grp": "A",
+  "id": "story.1022dd1dce"
+ },
+ {
+  "kind": "fem",
+  "key": "story.1157ff70f5",
+  "key_f": "story.1157ff70f5@f",
+  "zh_hant": "少爺，我做個籃子給他放頭。",
+  "yue": "少爺，我整個籃俾佢擺個頭。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_wutou.lines[9]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.1157ff70f5@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, I'll make him a basket to keep his head in.",
+   "zh_Hans": "少爷，我做个篮子给他放头。"
+  },
+  "grp": "A",
+  "id": "story.1157ff70f5"
+ },
+ {
+  "kind": "fem",
+  "key": "story.128be495ce",
+  "key_f": "story.128be495ce@f",
+  "zh_hant": "保安伯迎面走過來，從阿福身上穿了過去，連腳步都沒停。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.op_guard.lines[3]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.128be495ce@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "The security guard walks straight toward Ah Fook—and straight through him, without missing a step."
+  },
+  "grp": "A",
+  "id": "story.128be495ce"
+ },
+ {
+  "kind": "fem",
+  "key": "story.15301f0221",
+  "key_f": "story.15301f0221@f",
+  "zh_hant": "少爺，他們在說什麼？",
+  "yue": "少爺，佢哋講緊乜？",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[3].beats[11].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.15301f0221@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们在说什么？"
+  },
+  "grp": "A",
+  "id": "story.15301f0221"
+ },
+ {
+  "kind": "fem",
+  "key": "story.1936129873",
+  "key_f": "story.1936129873@f",
+  "zh_hant": "少爺，他不想出來。",
+  "yue": "少爺，佢唔想出嚟。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_polong.lines[5]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.1936129873@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he doesn't want to come out.",
+   "zh_Hans": "少爷，他不想出来。"
+  },
+  "grp": "A",
+  "id": "story.1936129873"
+ },
+ {
+  "kind": "fem",
+  "key": "story.19dc4ee29c",
+  "key_f": "story.19dc4ee29c@f",
+  "zh_hant": "少爺，他一個都還沒吞下去。",
+  "yue": "少爺，佢一個都未吞落去。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_eguiking.lines[10]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.19dc4ee29c@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he hasn't swallowed a single one.",
+   "zh_Hans": "少爷，他一个都还没吞下去。"
+  },
+  "grp": "A",
+  "id": "story.19dc4ee29c"
+ },
+ {
+  "kind": "fem",
+  "key": "story.19e78daed5",
+  "key_f": "story.19e78daed5@f",
+  "zh_hant": "少爺，今晚已經有三個客人掉進河裡，幸好他們本來就是鬼。",
+  "yue": "少爺，今晚已經有三個客跌咗落河，好彩佢哋本身都係鬼。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[3].beats[14].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.19e78daed5@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，今晚已经有三个客人掉进河里，幸好他们本来就是鬼。"
+  },
+  "grp": "A",
+  "id": "story.19e78daed5"
+ },
+ {
+  "kind": "fem",
+  "key": "story.1a6ab786b1",
+  "key_f": "story.1a6ab786b1@f",
+  "zh_hant": "他就站在阿福面前，雙手遮住阿福的眼睛。",
+  "yue": "佢就企喺阿福面前，雙手揞住阿福對眼。",
+  "refs": [
+   "data/story_v2.json:.scenes.join_nw_guiamngaan.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.1a6ab786b1@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "He's standing right in front of Ah Fook, both hands over Ah Fook's eyes.",
+   "ko": "그는 아복 바로 앞에 서서, 두 손으로 아복의 눈을 가리고 있었다.",
+   "zh_Hans": "他就站在阿福面前，双手遮住阿福的眼睛。"
+  },
+  "grp": "A",
+  "id": "story.1a6ab786b1"
+ },
+ {
+  "kind": "fem",
+  "key": "story.1e24a9899b",
+  "key_f": "story.1e24a9899b@f",
+  "zh_hant": "少爺，他真的高了！",
+  "yue": "少爺，佢真係高咗！",
+  "refs": [
+   "data/core.json:.SCENES.xo_ch4.lines[4]",
+   "data/nat/standup.json:.XO_SCENES.xo_ch4.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.1e24a9899b@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he really did get taller!",
+   "zh_Hans": "少爷，他真的高了！"
+  },
+  "grp": "A",
+  "id": "story.1e24a9899b"
+ },
+ {
+  "kind": "fem",
+  "key": "story.212bf9c3c7",
+  "key_f": "story.212bf9c3c7@f",
+  "zh_hant": "少爺，他不是醉了，他背著一大罈酒，重得走不直。",
+  "yue": "少爺，佢唔係醉，佢背住埕酒，重到行唔直。",
+  "refs": [
+   "data/story_v2.json:.scenes.join_n30_jiugui.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.212bf9c3c7@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he isn't drunk. He's carrying a big jar of wine on his back, so heavy he can't walk straight.",
+   "zh_Hans": "少爷，他不是醉了，他背着一大坛酒，重得走不直。"
+  },
+  "grp": "A",
+  "id": "story.212bf9c3c7"
+ },
+ {
+  "kind": "fem",
+  "key": "story.2139ae8640",
+  "key_f": "story.2139ae8640@f",
+  "zh_hant": "少爺，他們喝了霧谷茶，忘了自己採過。",
+  "yue": "少爺，佢哋飲咗霧谷茶，唔記得自己採過。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[6].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.2139ae8640@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们喝了雾谷茶，忘了自己采过。"
+  },
+  "grp": "A",
+  "id": "story.2139ae8640"
+ },
+ {
+  "kind": "fem",
+  "key": "story.231d311982",
+  "key_f": "story.231d311982@f",
+  "zh_hant": "少爺，是趕路的鬼睡出來的。他們走到這裡，睡一會兒，又起來走。",
+  "yue": "少爺，係趕路嘅鬼瞓開嘅。佢哋行到呢度，瞓一陣，又起身行。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[8].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.231d311982@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，是赶路的鬼睡出来的。他们走到这里，睡一会儿，又起来走。"
+  },
+  "grp": "A",
+  "id": "story.231d311982"
+ },
+ {
+  "kind": "fem",
+  "key": "story.2549c6d7de",
+  "key_f": "story.2549c6d7de@f",
+  "zh_hant": "少爺，他整船的船員……都在水底站崗。",
+  "yue": "少爺，佢成船夥計……都喺水底企緊崗。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[3].beats[21].scene.lines[2]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.2549c6d7de@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, his whole crew... they're standing watch at the bottom of the river.",
+   "zh_Hans": "少爷，他整船的船员……都在水底站岗。"
+  },
+  "grp": "A",
+  "id": "story.2549c6d7de"
+ },
+ {
+  "kind": "fem",
+  "key": "story.25540a57cc",
+  "key_f": "story.25540a57cc@f",
+  "zh_hant": "（捧著阿福遞過去的包子，看了很久）大王還沒吃，我不吃。",
+  "yue": "（捧住阿福遞過去嘅包，望咗好耐）大王未食，我唔食。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[0].beats[23].scene.lines[0]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.25540a57cc@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "(holding the bun Ah Fook handed him, staring at it for a long time) The King hasn't eaten. I won't eat."
+  },
+  "grp": "A",
+  "id": "story.25540a57cc"
+ },
+ {
+  "kind": "fem",
+  "key": "story.283679184c",
+  "key_f": "story.283679184c@f",
+  "zh_hant": "少爺，他說了那句。",
+  "yue": "少爺，佢講咗嗰句。",
+  "refs": [
+   "data/quests.json:.beats[12].story.lines[5]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.283679184c@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he said it.",
+   "zh_Hans": "少爷，他说了那句。"
+  },
+  "grp": "A",
+  "id": "story.283679184c"
+ },
+ {
+  "kind": "fem",
+  "key": "story.28cf368538",
+  "key_f": "story.28cf368538@f",
+  "zh_hant": "（翻了翻欠單）少爺，這疊單子上每一個名字，他都追了幾百年……沒有一個還過。",
+  "yue": "（揭揭啲欠單）少爺，呢疊單上面每一個名，佢都追咗幾百年……冇一個還過。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_taozhai.lines[7]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.28cf368538@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "(Leafs through the IOUs) Young Master, he's been chasing every name in this stack for centuries... and not one has ever paid.",
+   "zh_Hans": "（翻了翻欠单）少爷，这叠单子上每一个名字，他都追了几百年……没有一个还过。"
+  },
+  "grp": "A",
+  "id": "story.28cf368538"
+ },
+ {
+  "kind": "fem",
+  "key": "story.2db67ad2e3",
+  "key_f": "story.2db67ad2e3@f",
+  "zh_hant": "少爺，他剛才一直躲在樹後面看。",
+  "yue": "少爺，佢頭先一直喺樹後面睇。",
+  "refs": [
+   "data/quests.json:.beats[1].story.lines[7]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.2db67ad2e3@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he was hiding behind a tree watching the whole time.",
+   "zh_Hans": "少爷，他刚才一直躲在树后面看。"
+  },
+  "grp": "A",
+  "id": "story.2db67ad2e3"
+ },
+ {
+  "kind": "fem",
+  "key": "story.2fe6e02e20",
+  "key_f": "story.2fe6e02e20@f",
+  "zh_hant": "阿福把手按在打卡機上，聻把手疊在阿福的手上。「嘀。」",
+  "yue": "",
+  "refs": [
+   "data/quests.json:.side[26].end.lines[0]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.2fe6e02e20@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Ah Fook presses his hand to the time clock. Ji lays his hand on top of Ah Fook's. \"Beep.\""
+  },
+  "grp": "A",
+  "id": "story.2fe6e02e20"
+ },
+ {
+  "kind": "fem",
+  "key": "story.32640a3129",
+  "key_f": "story.32640a3129@f",
+  "zh_hant": "佢倒吊喺村口樹上，要阿福答啱謎題先肯落嚟加入。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_n30_vetala_f.gag",
+   "data/story_v2.json:.scenes.join_n30_vetala.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.32640a3129@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "He hangs upside down from a tree at the gate and won't come down to join until Ah Fook answers his riddle."
+  },
+  "grp": "A",
+  "id": "story.32640a3129"
+ },
+ {
+  "kind": "fem",
+  "key": "story.3665fdcf66",
+  "key_f": "story.3665fdcf66@f",
+  "zh_hant": "阿福！兄弟！",
+  "yue": "",
+  "refs": [
+   "data/quests.json:.beats[1].story.lines[0]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.3665fdcf66@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Ah Fook! Bro!"
+  },
+  "grp": "A",
+  "id": "story.3665fdcf66"
+ },
+ {
+  "kind": "fem",
+  "key": "story.37ad3d6046",
+  "key_f": "story.37ad3d6046@f",
+  "zh_hant": "少爺，他那個包有四條腿。",
+  "yue": "少爺，佢個袋有四隻腳。",
+  "refs": [
+   "data/quests.json:.beats[24].story.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.37ad3d6046@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, his bag has four legs.",
+   "zh_Hans": "少爷，他那个包有四条腿。"
+  },
+  "grp": "A",
+  "id": "story.37ad3d6046"
+ },
+ {
+  "kind": "fem",
+  "key": "story.46835aaa16",
+  "key_f": "story.46835aaa16@f",
+  "zh_hant": "少爺，那個聲音是他自己的。",
+  "yue": "少爺，嗰個聲係佢自己嘅。",
+  "refs": [
+   "data/story_v2.json:.scenes.join_n30_danxiao.lines[2]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.46835aaa16@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, that sound was his own.",
+   "zh_Hans": "少爷，那个声音是他自己的。"
+  },
+  "grp": "A",
+  "id": "story.46835aaa16"
+ },
+ {
+  "kind": "fem",
+  "key": "story.484b51df40",
+  "key_f": "story.484b51df40@f",
+  "zh_hant": "佢要阿福出示證件先肯入村——入嘅係阿福自己條村。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_nw_yeleng_guard_f.gag",
+   "data/story_v2.json:.scenes.join_nw_yeleng_guard.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.484b51df40@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "He demands to see Ah Fook's ID before letting Ah Fook into the village. Ah Fook's own village."
+  },
+  "grp": "A",
+  "id": "story.484b51df40"
+ },
+ {
+  "kind": "fem",
+  "key": "story.4dd861ed4c",
+  "key_f": "story.4dd861ed4c@f",
+  "zh_hant": "少爺，我幫他把膠洗掉。",
+  "yue": "少爺，我幫佢洗走啲膠。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_jenglot.lines[5]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.4dd861ed4c@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, I'll wash the latex out for him.",
+   "zh_Hans": "少爷，我帮他把胶洗掉。"
+  },
+  "grp": "A",
+  "id": "story.4dd861ed4c"
+ },
+ {
+  "kind": "fem",
+  "key": "story.52c07e423e",
+  "key_f": "story.52c07e423e@f",
+  "zh_hant": "少爺，他扮成廠長，在廠門口巡夜。看到我們走近，就說我們偷膠。",
+  "yue": "少爺，佢扮緊廠長，喺廠門口巡更。見到我哋行近，就話我哋偷膠。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[1].beats[21].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.52c07e423e@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he's dressed up as the factory manager, patrolling the gate at night. When we get close, he says we're stealing rubber.",
+   "zh_Hans": "少爷，他扮成厂长，在厂门口巡夜。看到我们走近，就说我们偷胶。"
+  },
+  "grp": "A",
+  "id": "story.52c07e423e"
+ },
+ {
+  "kind": "fem",
+  "key": "story.532b092a5c",
+  "key_f": "story.532b092a5c@f",
+  "zh_hant": "佢加入前要阿福立字據保證唔會賣佢，字據仲要寫明「唔准叫佢變羊」。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_pg_songding_f.gag",
+   "data/story_v2.json:.scenes.join_pg_songding.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.532b092a5c@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Before joining, he makes Ah Fook sign a written promise not to sell him, including the clause \"no turning him into a sheep.\""
+  },
+  "grp": "A",
+  "id": "story.532b092a5c"
+ },
+ {
+  "kind": "fem",
+  "key": "story.5527b2c532",
+  "key_f": "story.5527b2c532@f",
+  "zh_hant": "少爺，他把自己嚇到了。",
+  "yue": "少爺，佢嚇親自己。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_danxiao.lines[7]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.5527b2c532@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he scared himself.",
+   "zh_Hans": "少爷，他把自己吓到了。"
+  },
+  "grp": "A",
+  "id": "story.5527b2c532"
+ },
+ {
+  "kind": "fem",
+  "key": "story.57955e7e99",
+  "key_f": "story.57955e7e99@f",
+  "zh_hant": "（拿著一本皮面小本子）嘻嘻，老闆！他的本子寫著：「阿福：沒回我 good morning，共 1,024 次」。",
+  "yue": "（拎住一本皮面簿仔）嘻嘻，老闆！佢個簿寫住：「阿福：冇回覆我 good morning，共 1,024 次」。",
+  "refs": [
+   "data/quests.json:.beats[6].story.lines[6]",
+   "data/quests.json:.beats[6].story.lines_f[7][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.57955e7e99@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "(Holding a small leather-bound notebook) Hee hee, Boss! His notebook says: \"Ah Fook: didn't reply to my good morning, 1,024 times total.\"",
+   "zh_Hans": "（拿着一本皮面小本子）嘻嘻，老板！他的本子写着：“阿福：没回我 good morning，共 1,024 次”。"
+  },
+  "grp": "A",
+  "id": "story.57955e7e99"
+ },
+ {
+  "kind": "fem",
+  "key": "story.5b46ebaef0",
+  "key_f": "story.5b46ebaef0@f",
+  "zh_hant": "少爺，他說要還錢，不過要收「退貨手續費」。",
+  "yue": "少爺，佢話要還錢，不過要收「退貨手續費」。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_toyol.lines[6]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.5b46ebaef0@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he says he'll give it back, but he's charging a \"return processing fee.\"",
+   "zh_Hans": "少爷，他说要还钱，不过要收“退货手续费”。"
+  },
+  "grp": "A",
+  "id": "story.5b46ebaef0"
+ },
+ {
+  "kind": "fem",
+  "key": "story.5cbb9c4197",
+  "key_f": "story.5cbb9c4197@f",
+  "zh_hant": "他的頭看著阿福，身體卻跟旁邊的燈柱握手。",
+  "yue": "佢個頭望住阿福，個身就同隔籬嘅燈柱握手。",
+  "refs": [
+   "data/story_v2.json:.scenes.join_nw_dullahan.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.5cbb9c4197@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "His head is looking at Ah Fook, but his body is shaking hands with the lamppost next to him.",
+   "ko": "그의 머리는 아복을 보고 있는데, 몸은 옆의 가로등과 악수를 하고 있었다.",
+   "zh_Hans": "他的头看着阿福，身体却跟旁边的灯柱握手。"
+  },
+  "grp": "A",
+  "id": "story.5cbb9c4197"
+ },
+ {
+  "kind": "fem",
+  "key": "story.5d3eaf3364",
+  "key_f": "story.5d3eaf3364@f",
+  "zh_hant": "加入畫面個名牌就喺阿福面前，阿福搵咗半分鐘都搵唔到。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_nw_guiamngaan.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.5d3eaf3364@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "His name tag is right in front of Ah Fook on the join screen. Ah Fook searches for half a minute and can't find it."
+  },
+  "grp": "A",
+  "id": "story.5d3eaf3364"
+ },
+ {
+  "kind": "fem",
+  "key": "story.5de0b2409f",
+  "key_f": "story.5de0b2409f@f",
+  "zh_hant": "少爺，你剛才砍那一刀……照理說他應該已經消失了。",
+  "yue": "少爺，你頭先斬嗰刀……照計佢應該已經消失咗。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_galah.lines[18]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.5de0b2409f@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, that chop you just did... by rights he should've vanished already.",
+   "zh_Hans": "少爷，你刚才砍那一刀……照理说他应该已经消失了。"
+  },
+  "grp": "A",
+  "id": "story.5de0b2409f"
+ },
+ {
+  "kind": "fem",
+  "key": "story.5ecded86a8",
+  "key_f": "story.5ecded86a8@f",
+  "zh_hant": "少爺，他們排了多久？",
+  "yue": "少爺，佢哋排咗幾耐？",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[5].beats[14].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.5ecded86a8@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们排了多久？"
+  },
+  "grp": "A",
+  "id": "story.5ecded86a8"
+ },
+ {
+  "kind": "fem",
+  "key": "story.5eec7259b9",
+  "key_f": "story.5eec7259b9@f",
+  "zh_hant": "少爺，黃總真的說他請客？",
+  "yue": "少爺，黃總真係話佢請？",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[5].beats[23].scene.lines[3]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.5eec7259b9@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, Boss Wong really said it's his treat?",
+   "zh_Hans": "少爷，黄总真的说他请客？"
+  },
+  "grp": "A",
+  "id": "story.5eec7259b9"
+ },
+ {
+  "kind": "fem",
+  "key": "story.65d396dcba",
+  "key_f": "story.65d396dcba@f",
+  "zh_hant": "少爺，他們不是賊，是走到一半沒了乾糧。",
+  "yue": "少爺，佢哋唔係賊，係行到一半冇乾糧。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[20].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.65d396dcba@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们不是贼，是走到一半没了干粮。"
+  },
+  "grp": "A",
+  "id": "story.65d396dcba"
+ },
+ {
+  "kind": "fem",
+  "key": "story.688eeac706",
+  "key_f": "story.688eeac706@f",
+  "zh_hant": "少爺，他說完就把領帶解了。",
+  "yue": "少爺，佢講完就除咗領呔。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[5].beats[21].scene.lines[2]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.688eeac706@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, the moment he said it, he loosened his tie.",
+   "zh_Hans": "少爷，他说完就把领带解了。"
+  },
+  "grp": "A",
+  "id": "story.688eeac706"
+ },
+ {
+  "kind": "fem",
+  "key": "story.6ae7b385e3",
+  "key_f": "story.6ae7b385e3@f",
+  "zh_hant": "後來我搬來落魄村。阿福說補償我一整片香蕉園，有地契。我問他地契在哪裡。他說：「燒給你了。紙的。」",
+  "yue": "",
+  "refs": [
+   "data/core.json:.STANDUP[7].lines[6]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.6ae7b385e3@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Later I moved to Rockbottom Village. Ah Fook gave me a whole banana plantation as compensation, with a land title. I asked him where the title was. He said, \"Burned it for you. It's paper.\"",
+   "zh_Hans": "后来我搬来落魄村。阿福说补偿我一整片香蕉园，有地契。我问他地契在哪里。他说：“烧给你了。纸的。”"
+  },
+  "grp": "A",
+  "id": "story.6ae7b385e3"
+ },
+ {
+  "kind": "fem",
+  "key": "story.6d5685c39d",
+  "key_f": "story.6d5685c39d@f",
+  "zh_hant": "少爺，拼好了……多了一根竹子。",
+  "yue": "少爺，拼完喇……多咗一條竹。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[1].beats[17].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.6d5685c39d@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Young Master, he's all put back together... with one bamboo stick left over."
+  },
+  "grp": "A",
+  "id": "story.6d5685c39d"
+ },
+ {
+  "kind": "fem",
+  "key": "story.6e82752523",
+  "key_f": "story.6e82752523@f",
+  "zh_hant": "少爺……他們跟我好像。",
+  "yue": "少爺……佢哋同我好似。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[5].beats[11].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.6e82752523@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷……他们跟我好像。"
+  },
+  "grp": "A",
+  "id": "story.6e82752523"
+ },
+ {
+  "kind": "fem",
+  "key": "story.6f58549728",
+  "key_f": "story.6f58549728@f",
+  "zh_hant": "少爺，他是倀鬼。被老虎吃掉之後，就要幫老虎帶路找人。",
+  "yue": "少爺，佢係倀鬼。俾老虎食咗之後，就要幫老虎帶路搵人。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_changgui.lines[5]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.6f58549728@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he's a Tiger's Thrall. Once a tiger eats you, you have to lead it to its next victim.",
+   "zh_Hans": "少爷，他是伥鬼。被老虎吃掉之后，就要帮老虎带路找人。"
+  },
+  "grp": "A",
+  "id": "story.6f58549728"
+ },
+ {
+  "kind": "fem",
+  "key": "story.72c026c00e",
+  "key_f": "story.72c026c00e@f",
+  "zh_hant": "少爺，他第一次沒出聲。",
+  "yue": "少爺，佢第一次冇聲出。",
+  "refs": [
+   "data/quests.json:.beats[18].story.lines[13]",
+   "data/quests.json:.beats[18].story.lines_f[13][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.72c026c00e@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, that's the first time he hasn't said anything.",
+   "zh_Hans": "少爷，他第一次没出声。"
+  },
+  "grp": "A",
+  "id": "story.72c026c00e"
+ },
+ {
+  "kind": "fem",
+  "key": "story.79e9fdcb18",
+  "key_f": "story.79e9fdcb18@f",
+  "zh_hant": "阿福行過蟻丘講咗句「借借」，佢感動到即刻跟住入村。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_nw_nuno_f.gag",
+   "data/story_v2.json:.scenes.join_nw_nuno.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.79e9fdcb18@f；唔係指主角就唔使交。",
+  "langs": [
+   "en",
+   "ko"
+  ],
+  "current": {
+   "en": "Ah Fook passes an anthill and says \"excuse me.\" He's so touched he follows Ah Fook straight into the village.",
+   "ko": "아복이 개밋둑을 지나며 “실례합니다” 한마디를 하자, 그는 감동해서 곧바로 따라 마을에 들어왔다."
+  },
+  "grp": "A",
+  "id": "story.79e9fdcb18"
+ },
+ {
+  "kind": "fem",
+  "key": "story.7a0c24eef6",
+  "key_f": "story.7a0c24eef6@f",
+  "zh_hant": "佢帶路帶阿福去村口，結果兩個行咗一晚先返到原地。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_n30_tikbalang.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.7a0c24eef6@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "He leads Ah Fook to the village gate. They walk all night and end up right back where they started."
+  },
+  "grp": "A",
+  "id": "story.7a0c24eef6"
+ },
+ {
+  "kind": "fem",
+  "key": "story.7b55ecc067",
+  "key_f": "story.7b55ecc067@f",
+  "zh_hant": "少爺，咖啡機的插頭被人拔了，旁邊貼著張紙。",
+  "yue": "少爺，咖啡機嘅插頭俾人拔咗，旁邊貼住張紙。",
+  "refs": [
+   "data/quests.json:.side[29].start.lines[0]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.7b55ecc067@f；唔係指主角就唔使交。",
+  "langs": [
+   "ko"
+  ],
+  "current": {
+   "ko": "도련님, 커피 머신 플러그가 뽑혀 있어요. 옆에 종이가 붙어 있고요."
+  },
+  "grp": "A",
+  "id": "story.7b55ecc067"
+ },
+ {
+  "kind": "fem",
+  "key": "story.7ed1e7deb6",
+  "key_f": "story.7ed1e7deb6@f",
+  "zh_hant": "少爺，他以為「休息」和「抽煙」是同一件事。",
+  "yue": "少爺，佢以為「休息」同「食煙」係同一樣嘢。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_yangui.lines[6]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.7ed1e7deb6@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he thinks \"taking a break\" and \"having a smoke\" are the same thing.",
+   "zh_Hans": "少爷，他以为“休息”和“抽烟”是同一件事。"
+  },
+  "grp": "A",
+  "id": "story.7ed1e7deb6"
+ },
+ {
+  "kind": "fem",
+  "key": "story.814d91ef82",
+  "key_f": "story.814d91ef82@f",
+  "zh_hant": "少爺，他們在點名……點完一次，又從頭點起。",
+  "yue": "少爺，佢哋點緊名……點完一次，又由頭點過。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[3].beats[18].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.814d91ef82@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们在点名……点完一次，又从头点起。"
+  },
+  "grp": "A",
+  "id": "story.814d91ef82"
+ },
+ {
+  "kind": "fem",
+  "key": "story.866944b393",
+  "key_f": "story.866944b393@f",
+  "zh_hant": "少爺，他沒罵你。是語言包翻得太直了。",
+  "yue": "少爺，佢冇鬧你。係個語言包譯得太直。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_tuimo.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.866944b393@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he isn't cussing you out. The language pack just translated it too literally.",
+   "zh_Hans": "少爷，他没骂你。是语言包翻得太直了。"
+  },
+  "grp": "A",
+  "id": "story.866944b393"
+ },
+ {
+  "kind": "fem",
+  "key": "story.890c386996",
+  "key_f": "story.890c386996@f",
+  "zh_hant": "本作原創（STORY_BIBLE 人物卡）：地府集團區域經理、阿福的直屬上司；口頭禪「我們是一個大家庭」，絕對不會認錯，所以永遠不會投降。立繪用老闆原有的圖（定案之前先用暫代圖）。",
+  "yue": "本作原創（STORY_BIBLE 人物卡）：地府集團區域經理、阿福直屬上司；口頭禪「我哋係一個大家庭」，絕對唔會認錯，所以永遠唔會投降。立繪用老闆原有圖（未定之前用暫代圖）。",
+  "refs": [
+   "data/nat/bm_recruit.json:.GHOSTS.bm_pang.lore",
+   "data/nat/newghost.json:.BOSS.bm_pang.lore"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.890c386996@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Original to this game: Regional Manager of the Underworld Group and Ah Fook's direct superior. Catchphrase: \"We are one big family.\" He never admits he's wrong, so he never surrenders."
+  },
+  "grp": "A",
+  "id": "story.890c386996"
+ },
+ {
+  "kind": "fem",
+  "key": "story.8d4bb9ccf3",
+  "key_f": "story.8d4bb9ccf3@f",
+  "zh_hant": "少爺，我看他的意思是：他想有人陪他玩。",
+  "yue": "少爺，我睇佢意思係：佢想有人陪佢玩。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_genderuwo.lines[11]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.8d4bb9ccf3@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, I think what he means is: he wants someone to play with him.",
+   "zh_Hans": "少爷，我看他的意思是：他想有人陪他玩。"
+  },
+  "grp": "A",
+  "id": "story.8d4bb9ccf3"
+ },
+ {
+  "kind": "fem",
+  "key": "story.8f2b486d89",
+  "key_f": "story.8f2b486d89@f",
+  "zh_hant": "說到第二句，他的聲音已經變成阿福的聲音。",
+  "yue": "講到第二句，佢把聲已經變咗阿福把聲。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_hanturaya_f.lines[2]",
+   "data/story_v2.json:.scenes.gi_hanturaya.lines[2]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.8f2b486d89@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "By his second sentence, his voice has already become Ah Fook's.",
+   "ko": "두 번째 말을 할 때쯤, 그의 목소리는 이미 아복의 목소리로 바뀌어 있었다.",
+   "zh_Hans": "说到第二句，他的声音已经变成阿福的声音。"
+  },
+  "grp": "A",
+  "id": "story.8f2b486d89"
+ },
+ {
+  "kind": "fem",
+  "key": "story.8f98f787fc",
+  "key_f": "story.8f98f787fc@f",
+  "zh_hant": "少爺，他好像很喜歡這輛車。",
+  "yue": "少爺，佢好似好鍾意呢架車。",
+  "refs": [
+   "data/core.json:.SCENES.xo_ch5.lines[7]",
+   "data/nat/standup.json:.XO_SCENES.xo_ch5.lines[7]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.8f98f787fc@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, I think he really likes this car.",
+   "zh_Hans": "少爷，他好像很喜欢这辆车。"
+  },
+  "grp": "A",
+  "id": "story.8f98f787fc"
+ },
+ {
+  "kind": "fem",
+  "key": "story.8ffc489d89",
+  "key_f": "story.8ffc489d89@f",
+  "zh_hant": "少爺，他們在林子裡繞了好多晚。趕屍匠不在，沒人叫停。",
+  "yue": "少爺，佢哋喺林入面兜咗好多晚。趕屍匠唔喺度，冇人叫停。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[17].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.8ffc489d89@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们在林子里绕了好多晚。赶尸匠不在，没人叫停。"
+  },
+  "grp": "A",
+  "id": "story.8ffc489d89"
+ },
+ {
+  "kind": "fem",
+  "key": "story.90c208dcd2",
+  "key_f": "story.90c208dcd2@f",
+  "zh_hant": "因為少爺包的時候，有加一點點眼淚。",
+  "yue": "因為少爺包嗰陣，加咗少少眼淚。",
+  "refs": [
+   "data/core.json:.SCENES.ch1_end.lines[1]",
+   "data/story_v2.json:.scenes.ch1_end.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.90c208dcd2@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Because the Young Master added a few tears while he was making them."
+  },
+  "grp": "A",
+  "id": "story.90c208dcd2"
+ },
+ {
+  "kind": "fem",
+  "key": "story.93e8d11e40",
+  "key_f": "story.93e8d11e40@f",
+  "zh_hant": "少爺……你認得他？",
+  "yue": "少爺……你認得佢？",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[5].beats[22].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.93e8d11e40@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master... you know him?",
+   "zh_Hans": "少爷……你认得他？"
+  },
+  "grp": "A",
+  "id": "story.93e8d11e40"
+ },
+ {
+  "kind": "fem",
+  "key": "story.94adfb00b1",
+  "key_f": "story.94adfb00b1@f",
+  "zh_hant": "少爺，他連手都伸不出來，怎麼當頭目？",
+  "yue": "少爺，佢連手都伸唔出，點樣做頭目？",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[1].beats[18].scene.lines[2]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.94adfb00b1@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he can't even get his hands out. How is he the boss?",
+   "zh_Hans": "少爷，他连手都伸不出来，怎么当头目？"
+  },
+  "grp": "A",
+  "id": "story.94adfb00b1"
+ },
+ {
+  "kind": "fem",
+  "key": "story.986575bc3b",
+  "key_f": "story.986575bc3b@f",
+  "zh_hant": "少爺，我們的鹹魚……是不是都跟他進貨的？",
+  "yue": "少爺，我哋啲鹹魚……係咪都係問佢入貨？",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[3].beats[19].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.986575bc3b@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, our salted fish... did we buy all of it from him?",
+   "zh_Hans": "少爷，我们的咸鱼……是不是都跟他进货的？"
+  },
+  "grp": "A",
+  "id": "story.986575bc3b"
+ },
+ {
+  "kind": "fem",
+  "key": "story.99f8676527",
+  "key_f": "story.99f8676527@f",
+  "zh_hant": "少爺，他沒手開門。",
+  "yue": "少爺，佢冇手開門。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[4].beats[1].scene.lines[7]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.99f8676527@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he has no hands to open the gate.",
+   "zh_Hans": "少爷，他没手开门。"
+  },
+  "grp": "A",
+  "id": "story.99f8676527"
+ },
+ {
+  "kind": "fem",
+  "key": "story.9b73886da9",
+  "key_f": "story.9b73886da9@f",
+  "zh_hant": "少爺，他們每個都好像還不知道自己死了。",
+  "yue": "少爺，佢哋個個都好似仲未知自己死咗。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[4].beats[1].scene.lines[3]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.9b73886da9@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们每个都好像还不知道自己死了。"
+  },
+  "grp": "A",
+  "id": "story.9b73886da9"
+ },
+ {
+  "kind": "fem",
+  "key": "story.9ba19d208d",
+  "key_f": "story.9ba19d208d@f",
+  "zh_hant": "少爺，這裡每份報紙都是他們出事的那一天。",
+  "yue": "少爺，呢度每份報紙都係佢哋出事嗰日。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[4].beats[9].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.9ba19d208d@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，这里每份报纸都是他们出事的那一天。"
+  },
+  "grp": "A",
+  "id": "story.9ba19d208d"
+ },
+ {
+  "kind": "fem",
+  "key": "story.9f688c04e9",
+  "key_f": "story.9f688c04e9@f",
+  "zh_hant": "少爺，他渾身熱烘烘的，可以幫我們曬糯米。",
+  "yue": "少爺，佢成身熱辣辣，可以幫我哋曬糯米。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_hanba.lines[5]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.9f688c04e9@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he's hot all over. He could dry our sticky rice for us.",
+   "zh_Hans": "少爷，他浑身热烘烘的，可以帮我们晒糯米。"
+  },
+  "grp": "A",
+  "id": "story.9f688c04e9"
+ },
+ {
+  "kind": "fem",
+  "key": "story.a0eb8ad394",
+  "key_f": "story.a0eb8ad394@f",
+  "zh_hant": "少爺，我聽得懂。紙紮舖每晚都有蟋蟀，我聽了很多年。",
+  "yue": "少爺，我識聽。紙紮舖晚晚都有蟋蟀，我聽咗好多年。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_pelesit.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.a0eb8ad394@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Young Master, I can understand him. There were crickets at the paper shop every night. I listened to them for years."
+  },
+  "grp": "A",
+  "id": "story.a0eb8ad394"
+ },
+ {
+  "kind": "fem",
+  "key": "story.a0fe8f74d2",
+  "key_f": "story.a0fe8f74d2@f",
+  "zh_hant": "佢坐喺阿福後面一齊入村，阿福一直覺得自己行得好重。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_nw_bonceng_f.gag",
+   "data/story_v2.json:.scenes.join_nw_bonceng.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.a0fe8f74d2@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "He rides into the village on Ah Fook's back. Ah Fook just keeps wondering why walking feels so heavy."
+  },
+  "grp": "A",
+  "id": "story.a0fe8f74d2"
+ },
+ {
+  "kind": "fem",
+  "key": "story.a61446b8de",
+  "key_f": "story.a61446b8de@f",
+  "zh_hant": "少爺，他想要一格車位。",
+  "yue": "少爺，佢想要一格車位。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[4].beats[19].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.a61446b8de@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he wants a parking space.",
+   "zh_Hans": "少爷，他想要一格车位。"
+  },
+  "grp": "A",
+  "id": "story.a61446b8de"
+ },
+ {
+  "kind": "fem",
+  "key": "story.a687de09c6",
+  "key_f": "story.a687de09c6@f",
+  "zh_hant": "佢拍阿福膊頭打招呼，阿福一回頭佢已經走咗去拍第二個。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_nw_paakbok_f.gag",
+   "data/story_v2.json:.scenes.join_nw_paakbok.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.a687de09c6@f；唔係指主角就唔使交。",
+  "langs": [
+   "en",
+   "ko"
+  ],
+  "current": {
+   "en": "He taps Ah Fook on the shoulder to say hi. By the time Ah Fook turns around, he's off tapping someone else.",
+   "ko": "아복의 어깨를 두드려 인사했다. 아복이 돌아보니, 그는 벌써 다른 사람 어깨를 치러 가고 없었다."
+  },
+  "grp": "A",
+  "id": "story.a687de09c6"
+ },
+ {
+  "kind": "fem",
+  "key": "story.a6ecbb48ae",
+  "key_f": "story.a6ecbb48ae@f",
+  "zh_hant": "他遞了一張簽收單給阿福。單上「客戶意見」那一格，已經勾了「非常滿意」。",
+  "yue": "佢遞張簽收單俾阿福。單上面「客戶意見」嗰格，已經剔咗「非常滿意」。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_maoshi_f.lines[8]",
+   "data/story_v2.json:.scenes.gi_maoshi.lines[8]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.a6ecbb48ae@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "He hands Ah Fook a delivery receipt. In the \"Customer Feedback\" box, \"Very Satisfied\" is already ticked.",
+   "ko": "그가 아복에게 수령 확인서를 내밀었다. ‘고객 의견’ 칸엔 이미 ‘매우 만족’에 체크가 되어 있었다.",
+   "zh_Hans": "他递了一张签收单给阿福。单上“客户意见”那一格，已经勾了“非常满意”。"
+  },
+  "grp": "A",
+  "id": "story.a6ecbb48ae"
+ },
+ {
+  "kind": "fem",
+  "key": "story.a727866fd7",
+  "key_f": "story.a727866fd7@f",
+  "zh_hant": "阿福幫他裝好下巴。字幕馬上接上了。",
+  "yue": "阿福幫佢裝好下巴。字幕即刻接返。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_jerangkung_f.lines[5]",
+   "data/story_v2.json:.scenes.gi_jerangkung.lines[5]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.a727866fd7@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Ah Fook fits his jaw back into place. The subtitle picks right back up.",
+   "zh_Hans": "阿福帮他装好下巴。字幕马上接上了。"
+  },
+  "grp": "A",
+  "id": "story.a727866fd7"
+ },
+ {
+  "kind": "fem",
+  "key": "story.a83028e4df",
+  "key_f": "story.a83028e4df@f",
+  "zh_hant": "少爺，他是《宋定伯捉鬼》裡的那隻鬼。被人揹進市集，變成了羊，賣了一千五百錢。",
+  "yue": "少爺，佢係《宋定伯捉鬼》入面嗰隻鬼。畀人揹入市集，變咗羊，賣咗一千五百錢。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[3].scene.lines[3]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.a83028e4df@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he's the ghost from \"Song Dingbo Catches a Ghost.\" Somebody carried him into the market, he turned into a sheep, and got sold for fifteen hundred coins.",
+   "zh_Hans": "少爷，他是《宋定伯捉鬼》里的那只鬼。被人背进市集，变成了羊，卖了一千五百钱。"
+  },
+  "grp": "A",
+  "id": "story.a83028e4df"
+ },
+ {
+  "kind": "fem",
+  "key": "story.a8c7112b28",
+  "key_f": "story.a8c7112b28@f",
+  "zh_hant": "少爺，你看不到下面，我念給你聽：他左腿貼著一張紙。",
+  "yue": "少爺，你望唔到落嚟，我讀俾你聽：佢左腳貼住張紙。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_galah.lines[21]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.a8c7112b28@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, you can't see down here, so I'll read it to you: there's a piece of paper stuck on his left leg.",
+   "zh_Hans": "少爷，你看不到下面，我念给你听：他左腿贴着一张纸。"
+  },
+  "grp": "A",
+  "id": "story.a8c7112b28"
+ },
+ {
+  "kind": "fem",
+  "key": "story.b587a12928",
+  "key_f": "story.b587a12928@f",
+  "zh_hant": "少爺，他們跟我一樣是紙紮的。差別是……我的臉有人畫過。",
+  "yue": "少爺，佢哋同我一樣係紙紮。分別係……我塊面有人畫過。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[0].beats[16].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.b587a12928@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们跟我一样是纸扎的。区别是……我的脸有人画过。"
+  },
+  "grp": "A",
+  "id": "story.b587a12928"
+ },
+ {
+  "kind": "fem",
+  "key": "story.b785bbf5d4",
+  "key_f": "story.b785bbf5d4@f",
+  "zh_hant": "少爺，他說得好開心。",
+  "yue": "少爺，佢講得好開心。",
+  "refs": [
+   "data/quests.json:.side[17].end.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.b785bbf5d4@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he sounds so happy telling it.",
+   "zh_Hans": "少爷，他说得好开心。"
+  },
+  "grp": "A",
+  "id": "story.b785bbf5d4"
+ },
+ {
+  "kind": "fem",
+  "key": "story.bd9f74242f",
+  "key_f": "story.bd9f74242f@f",
+  "zh_hant": "少爺，他在打呼。",
+  "yue": "少爺，佢打鼻鼾。",
+  "refs": [
+   "data/quests.json:.side[14].end.lines[3]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.bd9f74242f@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he's snoring.",
+   "zh_Hans": "少爷，他在打呼噜。"
+  },
+  "grp": "A",
+  "id": "story.bd9f74242f"
+ },
+ {
+  "kind": "fem",
+  "key": "story.c2a5e36296",
+  "key_f": "story.c2a5e36296@f",
+  "zh_hant": "少爺，屍隊前面多了一隻戴官帽的，跳得特別高。",
+  "yue": "少爺，屍隊前面多咗一隻戴官帽嘅，跳得特別高。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[4].scene.lines[2]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.c2a5e36296@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Young Master, there's a new one at the head of the corpse procession, wearing an official's hat. He hops extra high."
+  },
+  "grp": "A",
+  "id": "story.c2a5e36296"
+ },
+ {
+  "kind": "fem",
+  "key": "story.cf14731293",
+  "key_f": "story.cf14731293@f",
+  "zh_hant": "少爺，他沒有手開閘門。",
+  "yue": "少爺，佢冇手開閘。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[4].beats[18].scene.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.cf14731293@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he has no hands to open the barrier.",
+   "zh_Hans": "少爷，他没有手开闸门。"
+  },
+  "grp": "A",
+  "id": "story.cf14731293"
+ },
+ {
+  "kind": "fem",
+  "key": "story.d30505bcf8",
+  "key_f": "story.d30505bcf8@f",
+  "zh_hant": "（拿出打氣筒）少爺，我幫他打點氣。",
+  "yue": "（攞出氣泵）少爺，我幫佢泵返啲氣。",
+  "refs": [
+   "data/story_v2.json:.scenes.join_n30_xiangcai.lines[1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.d30505bcf8@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "(Takes out a pump) Young Master, I'll pump him up a little.",
+   "zh_Hans": "（拿出打气筒）少爷，我帮他打点气。"
+  },
+  "grp": "A",
+  "id": "story.d30505bcf8"
+ },
+ {
+  "kind": "fem",
+  "key": "story.d482eecbb5",
+  "key_f": "story.d482eecbb5@f",
+  "zh_hant": "少爺，他們說的是餓鬼王。",
+  "yue": "少爺，佢哋講緊餓鬼王。",
+  "refs": [
+   "data/quests.json:.side[2].start.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.d482eecbb5@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们说的是饿鬼王。"
+  },
+  "grp": "A",
+  "id": "story.d482eecbb5"
+ },
+ {
+  "kind": "fem",
+  "key": "story.d684e3c393",
+  "key_f": "story.d684e3c393@f",
+  "zh_hant": "少爺，他們說……要調職。",
+  "yue": "少爺，佢哋話……要調職。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[5].beats[18].scene.lines[0]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.d684e3c393@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们说……要调职。"
+  },
+  "grp": "A",
+  "id": "story.d684e3c393"
+ },
+ {
+  "kind": "fem",
+  "key": "story.d801dac7ef",
+  "key_f": "story.d801dac7ef@f",
+  "zh_hant": "少爺，他又來了。",
+  "yue": "少爺，佢又嚟喇。",
+  "refs": [
+   "data/story_v2.json:.scenes.c6_after.lines[7]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.d801dac7ef@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he's at it again.",
+   "zh_Hans": "少爷，他又来了。"
+  },
+  "grp": "A",
+  "id": "story.d801dac7ef"
+ },
+ {
+  "kind": "fem",
+  "key": "story.d86c9cd409",
+  "key_f": "story.d86c9cd409@f",
+  "zh_hant": "（撿起下巴）少爺，你幫他裝回去。",
+  "yue": "（執起個下巴）少爺，你幫佢裝返。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_jerangkung.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.d86c9cd409@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "(Picks up the jaw) Young Master, help him put it back on.",
+   "zh_Hans": "（捡起下巴）少爷，你帮他装回去。"
+  },
+  "grp": "A",
+  "id": "story.d86c9cd409"
+ },
+ {
+  "kind": "fem",
+  "key": "story.dd3340acfe",
+  "key_f": "story.dd3340acfe@f",
+  "zh_hant": "佢扮成阿福個樣入村，自己同自己握手歡迎自己。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_n30_hanturaya_f.gag",
+   "data/story_v2.json:.scenes.join_n30_hanturaya.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.dd3340acfe@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "He enters disguised as Ah Fook, and shakes hands with himself to welcome himself."
+  },
+  "grp": "A",
+  "id": "story.dd3340acfe"
+ },
+ {
+  "kind": "fem",
+  "key": "story.deec3ab298",
+  "key_f": "story.deec3ab298@f",
+  "zh_hant": "阿福一走進夢裡，發現媽媽在夢中……也在看直播。",
+  "yue": "",
+  "refs": [
+   "data/nat/skits.json:.SKITS[21].lines[2]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.deec3ab298@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "The moment Ah Fook steps into the dream, he finds Mom, in her own dream... also watching a livestream."
+  },
+  "grp": "A",
+  "id": "story.deec3ab298"
+ },
+ {
+  "kind": "fem",
+  "key": "story.df6b2d6e22",
+  "key_f": "story.df6b2d6e22@f",
+  "zh_hant": "少爺，他身上的補丁，每一塊都寫著一個人名。",
+  "yue": "少爺，佢身上啲補丁，每塊都寫住一個人名。",
+  "refs": [
+   "data/quests.json:.side[0].start.lines[3]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.df6b2d6e22@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, every patch on his clothes has a person's name on it.",
+   "zh_Hans": "少爷，他身上的补丁，每一块都写着一个人名。"
+  },
+  "grp": "A",
+  "id": "story.df6b2d6e22"
+ },
+ {
+  "kind": "fem",
+  "key": "story.e0aabb123c",
+  "key_f": "story.e0aabb123c@f",
+  "zh_hant": "佢想同阿福握手，一握兩隻手黐埋一齊。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_n30_dongsi_f.gag",
+   "data/story_v2.json:.scenes.join_n30_dongsi.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.e0aabb123c@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "He goes to shake Ah Fook's hand, and their two hands freeze together."
+  },
+  "grp": "A",
+  "id": "story.e0aabb123c"
+ },
+ {
+  "kind": "fem",
+  "key": "story.e50e6409af",
+  "key_f": "story.e50e6409af@f",
+  "zh_hant": "少爺，他又在搶功。",
+  "yue": "少爺，佢又搶功。",
+  "refs": [
+   "data/quests.json:.beats[18].story.lines[8]",
+   "data/quests.json:.beats[18].story.lines_f[8][1]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.e50e6409af@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he's taking credit again.",
+   "zh_Hans": "少爷，他又在抢功。"
+  },
+  "grp": "A",
+  "id": "story.e50e6409af"
+ },
+ {
+  "kind": "fem",
+  "key": "story.ee9953c59c",
+  "key_f": "story.ee9953c59c@f",
+  "zh_hant": "少爺，他喝完茶，忘了自己問過。",
+  "yue": "少爺，佢飲完茶，唔記得自己問過。",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[2].scene.lines[4]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.ee9953c59c@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he drank the tea and forgot he already asked.",
+   "zh_Hans": "少爷，他喝完茶，忘了自己问过。"
+  },
+  "grp": "A",
+  "id": "story.ee9953c59c"
+ },
+ {
+  "kind": "fem",
+  "key": "story.efcbacfeab",
+  "key_f": "story.efcbacfeab@f",
+  "zh_hant": "佢照住阿福入村，照到一半自己熄咗，要阿福反過嚟拎住佢。",
+  "yue": "",
+  "refs": [
+   "data/story_v2.json:.scenes.join_n30_chochin.gag"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.efcbacfeab@f；唔係指主角就唔使交。",
+  "langs": [
+   "ko"
+  ],
+  "current": {
+   "ko": "아복을 비추며 마을로 들어오다가 도중에 꺼져 버려서, 거꾸로 아복이 그를 들고 와야 했다."
+  },
+  "grp": "A",
+  "id": "story.efcbacfeab"
+ },
+ {
+  "kind": "fem",
+  "key": "story.f1d21ab8e8",
+  "key_f": "story.f1d21ab8e8@f",
+  "zh_hant": "少爺，他們說：沒人說「辛苦了」，就是要加班。",
+  "yue": "少爺，佢哋話：冇人講「辛苦晒」，即係要 OT。",
+  "refs": [
+   "data/story_v2.json:.scenes.gi_laojiang.lines[10]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.f1d21ab8e8@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "zh_Hans"
+  ],
+  "current": {
+   "zh_Hans": "少爷，他们说：没人说“辛苦了”，就是要加班。"
+  },
+  "grp": "A",
+  "id": "story.f1d21ab8e8"
+ },
+ {
+  "kind": "fem",
+  "key": "story.fa1bf73631",
+  "key_f": "story.fa1bf73631@f",
+  "zh_hant": "第二晚，他又來，又問同一句。阿福又答「快到了」。後來茶寮的招牌上，多了一行小字：「問路，免費。」",
+  "yue": "第二晚，佢又嚟，又問同一句。阿福又答「就快到喇」。後來茶寮塊招牌，多咗一行細字：「問路，免費。」",
+  "refs": [
+   "data/nat/mv_story.json:.MAPS[2].beats[2].scene.lines[8]"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 story.fa1bf73631@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "The next night he comes again, and asks the same thing. Ah Fook answers \"Almost there\" again. Later, a line of small print appears on the tea shack's sign: \"Directions: free.\"",
+   "ko": "이튿날 밤에도 그는 와서 같은 말을 물었다. 아복은 또 “거의 다 왔어요”라고 답했다. 나중에 찻집 간판에 작은 글씨 한 줄이 생겼다. ‘길 안내, 무료.’",
+   "zh_Hans": "第二晚，他又来，又问同一句。阿福又答“快到了”。后来茶寮的招牌上，多了一行小字：“问路，免费。”"
+  },
+  "grp": "A",
+  "id": "story.fa1bf73631"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.0aadac49d3",
+  "key_f": "ui.0aadac49d3@f",
+  "zh_hant": "少爺，他說買完不走，要跟我們出去打惡鬼。",
+  "yue": "少爺，佢話買完唔走，要跟我哋出去打惡鬼。",
+  "refs": [
+   "game/militia/ml_data.gd:438",
+   "game/militia/ml_data.gd:438"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.0aadac49d3@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, he says he's not leaving after he buys it. He wants to come out with us and fight evil ghosts.",
+   "zh_Hans": "少爷，他说买完不走，要跟我们出去打恶鬼。"
+  },
+  "grp": "A",
+  "id": "ui.0aadac49d3"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.1fcaf4ab26",
+  "key_f": "ui.1fcaf4ab26@f",
+  "zh_hant": "{n}，阿福私底下說，你是全村最容易被取代的鬼。他原話是：「隨便找一隻都行。」",
+  "yue": "{n}，阿福私底下話，你係全村最易替代嘅鬼。佢原話係：「隨便搵隻都得。」",
+  "refs": [
+   "native/rivals.gd:51"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.1fcaf4ab26@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "{n}, Ah Fook said in private that you're the most replaceable ghost in the village. His exact words: \"Any old ghost will do.\"",
+   "zh_Hans": "{n}，阿福私底下说，你是全村最容易被取代的鬼。他原话是：“随便找一只都行。”"
+  },
+  "grp": "A",
+  "id": "ui.1fcaf4ab26"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.30a08650e8",
+  "key_f": "ui.30a08650e8@f",
+  "zh_hant": "阿福自己運球上籃。Bryan 在籃下等了整場，沒人傳球給他。",
+  "yue": "",
+  "refs": [
+   "native/rivals.gd:55"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.30a08650e8@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Ah Fook drives for the layup himself. Bryan waits under the hoop the whole game. Nobody passes to him.",
+   "zh_Hans": "阿福自己运球上篮。Bryan 在篮下等了整场，没人传球给他。"
+  },
+  "grp": "A",
+  "id": "ui.30a08650e8"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.47fc3206f7",
+  "key_f": "ui.47fc3206f7@f",
+  "zh_hant": "阿福頂上：他膝蓋可以彎，所以要自己忍住。",
+  "yue": "",
+  "refs": [
+   "native/sports.gd:574"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.47fc3206f7@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Ah Fook steps in: his knees CAN bend, so he has to hold himself back.",
+   "zh_Hans": "阿福顶上：他膝盖可以弯，所以要自己忍住。"
+  },
+  "grp": "A",
+  "id": "ui.47fc3206f7"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.7ba8983183",
+  "key_f": "ui.7ba8983183@f",
+  "zh_hant": "少爺，村口雜貨店的伯伯找你。他說村裡有些人，卡在了那一晚。",
+  "yue": "少爺，村口雜貨店伯搵你。佢話條村有啲人，卡咗喺嗰一晚。",
+  "refs": [
+   "native/guide.gd:76"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.7ba8983183@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, the old uncle who runs the grocery at the village gate is looking for you. He says some people in the village are stuck in that night.",
+   "ko": "도련님, 마을 어귀 구멍가게 아저씨가 찾으세요. 마을에 그날 밤에 갇혀 버린 사람들이 있대요.",
+   "zh_Hans": "少爷，村口杂货店的伯伯找你。他说村里有些人，卡在了那一晚。"
+  },
+  "grp": "A",
+  "id": "ui.7ba8983183"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.804e331b14",
+  "key_f": "ui.804e331b14@f",
+  "zh_hant": "Bryan 比阿福高一個頭，假動作騙阿福起跳，再慢慢把球放進去。",
+  "yue": "",
+  "refs": [
+   "native/rivals.gd:57"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.804e331b14@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Bryan's a head taller than Ah Fook. He fakes Ah Fook into jumping, then slowly lays the ball in."
+  },
+  "grp": "A",
+  "id": "ui.804e331b14"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.8ce7624406",
+  "key_f": "ui.8ce7624406@f",
+  "zh_hant": "河童不在，阿福頂著一碟水游。",
+  "yue": "",
+  "refs": [
+   "native/sports.gd:583"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.8ce7624406@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "The Kappa isn't around, so Ah Fook swims with a dish of water on his head."
+  },
+  "grp": "A",
+  "id": "ui.8ce7624406"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.a05810c3bb",
+  "key_f": "ui.a05810c3bb@f",
+  "zh_hant": "天花姐不在，阿福倒掛（領帶垂下來了）。",
+  "yue": "",
+  "refs": [
+   "native/sports.gd:580"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.a05810c3bb@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Sister Ceiling isn't around, so Ah Fook hangs upside down (his tie dangling)."
+  },
+  "grp": "A",
+  "id": "ui.a05810c3bb"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.e4e1063ece",
+  "key_f": "ui.e4e1063ece@f",
+  "zh_hant": "吊死鬼不在，阿福用領帶頂上。",
+  "yue": "",
+  "refs": [
+   "native/sports.gd:577"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.e4e1063ece@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "The Hanged Ghost isn't around, so Ah Fook steps in with his necktie."
+  },
+  "grp": "A",
+  "id": "ui.e4e1063ece"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.eeea25d708",
+  "key_f": "ui.eeea25d708@f",
+  "zh_hant": "少爺，村口雜貨店伯找你。他說村裡有些人，卡在了那一晚。",
+  "yue": "",
+  "refs": [
+   "native/guide.gd:76"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.eeea25d708@f；唔係指主角就唔使交。簡中：繁中底本都寫「他」，女主模式繁中一樣係「他」→ 先交中文組（fem.json 補女主版句）",
+  "langs": [
+   "en",
+   "ko",
+   "zh_Hans"
+  ],
+  "current": {
+   "en": "Young Master, Old Uncle from the grocery at the village gate wants to see you. He says some folks in the village are stuck in that night.",
+   "ko": "도련님, 마을 어귀 구멍가게 아저씨가 찾으세요. 마을에 그날 밤에 갇혀 버린 사람들이 있대요.",
+   "zh_Hans": "少爷，村口杂货店伯找你。他说村里有些人，卡在了那一晚。"
+  },
+  "grp": "A",
+  "id": "ui.eeea25d708"
+ },
+ {
+  "kind": "fem",
+  "key": "ui.fb23eb155c",
+  "key_f": "ui.fb23eb155c@f",
+  "zh_hant": "阿福填了三天三夜，填到第三張才發現：需要第一張的正本，而正本附在第三張上。",
+  "yue": "",
+  "refs": [
+   "native/rivals.gd:413"
+  ],
+  "note": "女主版：句入面嘅男性代名詞（如果指主角）請改女性，交 ui.fb23eb155c@f；唔係指主角就唔使交。",
+  "langs": [
+   "en"
+  ],
+  "current": {
+   "en": "Ah Fook fills out forms for three days and three nights. On the third form he discovers it needs the original of the first, and the original is attached to the third."
+  },
+  "grp": "A",
+  "id": "ui.fb23eb155c"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕陳",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「陳」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"陈\", \"en\": \"Chan\", \"ja\": \"陳\", \"ko\": \"진\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Chan",
+   "ko": "진",
+   "ja": "陳",
+   "zh_Hans": "陈"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕陳"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕林",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「林」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"林\", \"en\": \"Lam\", \"ja\": \"林\", \"ko\": \"임\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Lam",
+   "ko": "임",
+   "ja": "林",
+   "zh_Hans": "林"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕林"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕黃",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「黃」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"黄\", \"en\": \"W\", \"ja\": \"黄\", \"ko\": \"황\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Wong",
+   "ko": "황",
+   "ja": "黃",
+   "zh_Hans": "黄"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕黃"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕李",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「李」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"李\", \"en\": \"Lee\", \"ja\": \"李\", \"ko\": \"이\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Lee",
+   "ko": "이",
+   "ja": "李",
+   "zh_Hans": "李"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕李"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕張",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「張」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"张\", \"en\": \"Cheung\", \"ja\": \"張\", \"ko\": \"장\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Cheung",
+   "ko": "장",
+   "ja": "張",
+   "zh_Hans": "张"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕張"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕王",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「王」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"王\", \"en\": \"王\", \"ja\": \"王\", \"ko\": \"王\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Ong",
+   "ko": "왕",
+   "ja": "王",
+   "zh_Hans": "王"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕王"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕吳",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「吳」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"吴\", \"en\": \"Ng\", \"ja\": \"呉\", \"ko\": \"오\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Ng",
+   "ko": "오",
+   "ja": "呉",
+   "zh_Hans": "吴"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕吳"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕劉",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「劉」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"刘\", \"en\": \"Lau\", \"ja\": \"劉\", \"ko\": \"유\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Lau",
+   "ko": "유",
+   "ja": "劉",
+   "zh_Hans": "刘"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕劉"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕蔡",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「蔡」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"蔡\", \"en\": \"Choi\", \"ja\": \"蔡\", \"ko\": \"채\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Choi",
+   "ko": "채",
+   "ja": "蔡",
+   "zh_Hans": "蔡"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕蔡"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕楊",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「楊」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"杨\", \"en\": \"Yeung\", \"ja\": \"楊\", \"ko\": \"양\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Yeung",
+   "ko": "양",
+   "ja": "楊",
+   "zh_Hans": "杨"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕楊"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕鄭",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「鄭」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"郑\", \"en\": \"Cheng\", \"ja\": \"鄭\", \"ko\": \"정\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Cheng",
+   "ko": "정",
+   "ja": "鄭",
+   "zh_Hans": "郑"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕鄭"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕何",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「何」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"何\", \"en\": \"Hoh\", \"ja\": \"何\", \"ko\": \"하\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Hoh",
+   "ko": "하",
+   "ja": "何",
+   "zh_Hans": "何"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕何"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕謝",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「謝」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"谢\", \"en\": \"Tse\", \"ja\": \"謝\", \"ko\": \"사\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Tse",
+   "ko": "사",
+   "ja": "謝",
+   "zh_Hans": "谢"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕謝"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕羅",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「羅」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"罗\", \"en\": \"Law\", \"ja\": \"羅\", \"ko\": \"나\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Law",
+   "ko": "나",
+   "ja": "羅",
+   "zh_Hans": "罗"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕羅"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕梁",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「梁」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"梁\", \"en\": \"Leung\", \"ja\": \"梁\", \"ko\": \"양\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Leung",
+   "ko": "량",
+   "ja": "梁",
+   "zh_Hans": "梁"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕梁"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕周",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「周」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"周\", \"en\": \"Chow\", \"ja\": \"周\", \"ko\": \"주\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Chow",
+   "ko": "주",
+   "ja": "周",
+   "zh_Hans": "周"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕周"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕許",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「許」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"许\", \"en\": \"Hui\", \"ja\": \"許\", \"ko\": \"허\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Hui",
+   "ko": "허",
+   "ja": "許",
+   "zh_Hans": "许"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕許"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕曾",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「曾」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"曾\", \"en\": \"Tsang\", \"ja\": \"曾\", \"ko\": \"증\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Tsang",
+   "ko": "증",
+   "ja": "曾",
+   "zh_Hans": "曾"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕曾"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕蕭",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「蕭」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"萧\", \"en\": \"Siew\", \"ja\": \"蕭\", \"ko\": \"소\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Siew",
+   "ko": "소",
+   "ja": "蕭",
+   "zh_Hans": "萧"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕蕭"
+ },
+ {
+  "zh_hant": "亂葬崗〔姓〕郭",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:39"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯「郭」呢個姓（「亂葬崗〔姓〕」係語境標記，唔好譯出嚟）。用喺「我姓{sn}。」同墓碑名（姓＋名）。**20 個姓譯出嚟必須互不相同（大細楷都唔可以撞）**，否則推理題會有兩個解。現行共用 key 譯法：{\"zh_Hans\": \"郭\", \"en\": \"Kwok\", \"ja\": \"郭\", \"ko\": \"곽\"}（英「黃」＝W、「王」冇譯；韓楊梁同為양，係要拆開嘅原因）。英文建議跟英文組 notes_p4（王＝Ong，大馬常見拼法；統籌例亦可 Wang）；韓文王＝왕、梁＝량。",
+  "proposed": {
+   "en": "Kwok",
+   "ko": "곽",
+   "ja": "郭",
+   "zh_Hans": "郭"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔姓〕郭"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕會計",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「會計」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Accountant",
+   "ja": "会計士",
+   "ko": "회계사",
+   "zh_Hans": "会计"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕會計"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕保安",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「保安」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Security Guard",
+   "ja": "警備員",
+   "ko": "경비원",
+   "zh_Hans": "保安"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕保安"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕外賣員",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「外賣員」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Delivery Rider",
+   "ja": "デリバリー配達員",
+   "ko": "배달 기사",
+   "zh_Hans": "外卖员"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕外賣員"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕補習老師",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「補習老師」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Tutor",
+   "ja": "塾講師",
+   "ko": "학원 강사",
+   "zh_Hans": "补习老师"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕補習老師"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕茶室頭手",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「茶室頭手」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Kopitiam Barista",
+   "ja": "コピティアムの店長",
+   "ko": "찻집 바리스타",
+   "zh_Hans": "茶室头手"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕茶室頭手"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕地產經紀",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「地產經紀」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Property Agent",
+   "ja": "不動産仲介",
+   "ko": "부동산 중개인",
+   "zh_Hans": "地产经纪"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕地產經紀"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕夜班護士",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「夜班護士」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Night-Shift Nurse",
+   "ja": "夜勤の看護師",
+   "ko": "야간 근무 간호사",
+   "zh_Hans": "夜班护士"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕夜班護士"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕羅里司機",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「羅里司機」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Lorry Driver",
+   "ja": "トラック運転手",
+   "ko": "트럭 기사",
+   "zh_Hans": "罗里司机"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕羅里司機"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕收銀員",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「收銀員」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Cashier",
+   "ja": "レジ係",
+   "ko": "계산원",
+   "zh_Hans": "收银员"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕收銀員"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕銀行櫃員",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「銀行櫃員」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Bank Teller",
+   "ja": "銀行の窓口係",
+   "ko": "은행 창구 직원",
+   "zh_Hans": "银行柜员"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕銀行櫃員"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕文員",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「文員」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Office Clerk",
+   "ja": "事務員",
+   "ko": "사무직",
+   "zh_Hans": "文员"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕文員"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕網約車司機",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「網約車司機」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "E-hailing Driver",
+   "ja": "配車アプリの運転手",
+   "ko": "택시 앱 기사",
+   "zh_Hans": "网约车司机"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕網約車司機"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕小販",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「小販」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "Hawker",
+   "ja": "屋台の店主",
+   "ko": "노점상",
+   "zh_Hans": "小贩"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕小販"
+ },
+ {
+  "zh_hant": "亂葬崗〔職業〕人事專員",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:40"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯職業名「人事專員」（〔〕語境標記唔譯）。顯示喺「我生前是{job}。」「{J}沒做過{job}。」等線索、墓碑卡「生前」欄、結算列。原本 GY_JOBS 鍵係 dict_key（照留中文），所以要另開。**14 個職業譯名必須互不相同**。建議名取自各語言 batch6 notes_p4（英文模板已寫成唔使冠詞；韓文模板「{job} 일을…」唔使助詞）。",
+  "proposed": {
+   "en": "HR Officer",
+   "ja": "人事担当",
+   "ko": "인사 담당자",
+   "zh_Hans": "人事专员"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔職業〕人事專員"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕榴槤",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「榴槤」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"榴莲\", \"en\": \"Durian\", \"ja\": \"ドリアン\", \"ko\": \"두리안\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "榴莲",
+   "en": "a durian",
+   "ja": "ドリアン",
+   "ko": "두리안"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕榴槤"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕麻將牌",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「麻將牌」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"麻将牌\", \"en\": \"mahjong tiles\", \"ja\": \"麻雀牌\", \"ko\": \"마작패\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "麻将牌",
+   "en": "mahjong tiles",
+   "ja": "麻雀牌",
+   "ko": "마작패"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕麻將牌"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕一封沒拆的公司信",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「一封沒拆的公司信」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"一封没拆的公司信\", \"en\": \"an unopened company letter\", \"ja\": \"未開封の会社からの手紙\", \"ko\": \"뜯지 않은 회사 편지 한 통\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "一封没拆的公司信",
+   "en": "an unopened company letter",
+   "ja": "未開封の会社からの手紙",
+   "ko": "뜯지 않은 회사 편지 한 통"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕一封沒拆的公司信"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕老花眼鏡",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「老花眼鏡」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"老花眼镜\", \"en\": \"reading glasses\", \"ja\": \"老眼鏡\", \"ko\": \"돋보기안경\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "老花眼镜",
+   "en": "reading glasses",
+   "ja": "老眼鏡",
+   "ko": "돋보기안경"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕老花眼鏡"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕麥芽飲品罐",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「麥芽飲品罐」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"麦芽饮品罐\", \"en\": \"a can of malt drink\", \"ja\": \"麦芽ドリンクの缶\", \"ko\": \"맥아 음료 캔\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "麦芽饮品罐",
+   "en": "a can of malt drink",
+   "ja": "麦芽ドリンクの缶",
+   "ko": "맥아 음료 캔"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕麥芽飲品罐"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕椰漿飯",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「椰漿飯」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"椰浆饭\", \"en\": \"Nasi Lemak\", \"ja\": \"ナシレマ\", \"ko\": \"나시르막\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "椰浆饭",
+   "en": "a packet of nasi lemak",
+   "ja": "ナシレマ",
+   "ko": "나시르막"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕椰漿飯"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕計算機",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「計算機」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"计算器\", \"en\": \"a calculator\", \"ja\": \"電卓\", \"ko\": \"계산기\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "计算器",
+   "en": "a calculator",
+   "ja": "電卓",
+   "ko": "계산기"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕計算機"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕粉筆",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「粉筆」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"粉笔\", \"en\": \"chalk\", \"ja\": \"チョーク\", \"ko\": \"분필\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "粉笔",
+   "en": "chalk",
+   "ja": "チョーク",
+   "ko": "분필"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕粉筆"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕安全帽",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「安全帽」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"安全帽\", \"en\": \"Safety Helmet\", \"ja\": \"ヘルメット\", \"ko\": \"헬멧\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "安全帽",
+   "en": "a safety helmet",
+   "ja": "ヘルメット",
+   "ko": "헬멧"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕安全帽"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕一串鑰匙",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「一串鑰匙」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"一串钥匙\", \"en\": \"a bunch of keys\", \"ja\": \"鍵束\", \"ko\": \"열쇠 꾸러미\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "一串钥匙",
+   "en": "a bunch of keys",
+   "ja": "鍵束",
+   "ko": "열쇠 꾸러미"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕一串鑰匙"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕舊手機",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「舊手機」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"旧手机\", \"en\": \"an old phone\", \"ja\": \"古い携帯電話\", \"ko\": \"낡은 휴대폰\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "旧手机",
+   "en": "an old phone",
+   "ja": "古い携帯電話",
+   "ko": "낡은 휴대폰"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕舊手機"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕萬字票",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「萬字票」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"万字票\", \"en\": \"a 4D ticket\", \"ja\": \"4Dくじ\", \"ko\": \"4D 복권\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "万字票",
+   "en": "a 4D ticket",
+   "ja": "4Dくじ",
+   "ko": "4D 복권"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕萬字票"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕紅包",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「紅包」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"红包\", \"en\": \"a red packet\", \"ja\": \"ご祝儀袋\", \"ko\": \"홍바오\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "红包",
+   "en": "a red packet",
+   "ja": "ご祝儀袋",
+   "ko": "홍바오"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕紅包"
+ },
+ {
+  "zh_hant": "亂葬崗〔祭品〕藍白拖鞋",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:41"
+   }
+  ],
+  "note": "亂葬崗推理題專用：只譯祭品「藍白拖鞋」（〔〕語境標記唔譯）。用喺「我的墳前，有人放了{off}。」「我的墳前放的不是{off}。」同墓碑下「祭品・」牌。**14 個祭品譯名必須互不相同**。現行共用 key 譯法：{\"zh_Hans\": \"蓝白拖鞋\", \"en\": \"blue-and-white slippers\", \"ja\": \"青と白のビーチサンダル\", \"ko\": \"파란 끈 슬리퍼\"}（榴槤／安全帽／椰漿飯係物品名大楷，句中讀落唔順，英文建議改冠詞小楷）。",
+  "proposed": {
+   "zh_Hans": "蓝白拖鞋",
+   "en": "blue-and-white slippers",
+   "ja": "青と白のビーチサンダル",
+   "ko": "파란 끈 슬리퍼"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔祭品〕藍白拖鞋"
+ },
+ {
+  "zh_hant": "亂葬崗〔年代〕二",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:42"
+   }
+  ],
+  "note": "亂葬崗推理題專用：年齡線索「我走的時候{d}十幾歲。」嘅 {d}（二＝20 幾歲）。要配返各語言現行模板：英「I died in my {d}.」→ twenties；日「死んだとき、私は{d}十代だった。」→ 漢數字 二；韓「저는 {d}0대에 떠났어요.」→ 阿拉伯數字 2；簡中 二。**七個年代譯出嚟必須互不相同**。舊做法借共用 key「二」（英 Two…、韓 2），英文唔通。",
+  "proposed": {
+   "en": "twenties",
+   "ja": "二",
+   "ko": "2",
+   "zh_Hans": "二"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔年代〕二"
+ },
+ {
+  "zh_hant": "亂葬崗〔年代〕三",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:42"
+   }
+  ],
+  "note": "亂葬崗推理題專用：年齡線索「我走的時候{d}十幾歲。」嘅 {d}（三＝30 幾歲）。要配返各語言現行模板：英「I died in my {d}.」→ thirties；日「死んだとき、私は{d}十代だった。」→ 漢數字 三；韓「저는 {d}0대에 떠났어요.」→ 阿拉伯數字 3；簡中 三。**七個年代譯出嚟必須互不相同**。舊做法借共用 key「三」（英 Two…、韓 2），英文唔通。",
+  "proposed": {
+   "en": "thirties",
+   "ja": "三",
+   "ko": "3",
+   "zh_Hans": "三"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔年代〕三"
+ },
+ {
+  "zh_hant": "亂葬崗〔年代〕四",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:42"
+   }
+  ],
+  "note": "亂葬崗推理題專用：年齡線索「我走的時候{d}十幾歲。」嘅 {d}（四＝40 幾歲）。要配返各語言現行模板：英「I died in my {d}.」→ forties；日「死んだとき、私は{d}十代だった。」→ 漢數字 四；韓「저는 {d}0대에 떠났어요.」→ 阿拉伯數字 4；簡中 四。**七個年代譯出嚟必須互不相同**。舊做法借共用 key「四」（英 Two…、韓 2），英文唔通。",
+  "proposed": {
+   "en": "forties",
+   "ja": "四",
+   "ko": "4",
+   "zh_Hans": "四"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔年代〕四"
+ },
+ {
+  "zh_hant": "亂葬崗〔年代〕五",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:42"
+   }
+  ],
+  "note": "亂葬崗推理題專用：年齡線索「我走的時候{d}十幾歲。」嘅 {d}（五＝50 幾歲）。要配返各語言現行模板：英「I died in my {d}.」→ fifties；日「死んだとき、私は{d}十代だった。」→ 漢數字 五；韓「저는 {d}0대에 떠났어요.」→ 阿拉伯數字 5；簡中 五。**七個年代譯出嚟必須互不相同**。舊做法借共用 key「五」（英 Two…、韓 2），英文唔通。",
+  "proposed": {
+   "en": "fifties",
+   "ja": "五",
+   "ko": "5",
+   "zh_Hans": "五"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔年代〕五"
+ },
+ {
+  "zh_hant": "亂葬崗〔年代〕六",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:42"
+   }
+  ],
+  "note": "亂葬崗推理題專用：年齡線索「我走的時候{d}十幾歲。」嘅 {d}（六＝60 幾歲）。要配返各語言現行模板：英「I died in my {d}.」→ sixties；日「死んだとき、私は{d}十代だった。」→ 漢數字 六；韓「저는 {d}0대에 떠났어요.」→ 阿拉伯數字 6；簡中 六。**七個年代譯出嚟必須互不相同**。舊做法借共用 key「六」（英 Two…、韓 2），英文唔通。",
+  "proposed": {
+   "en": "sixties",
+   "ja": "六",
+   "ko": "6",
+   "zh_Hans": "六"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔年代〕六"
+ },
+ {
+  "zh_hant": "亂葬崗〔年代〕七",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:42"
+   }
+  ],
+  "note": "亂葬崗推理題專用：年齡線索「我走的時候{d}十幾歲。」嘅 {d}（七＝70 幾歲）。要配返各語言現行模板：英「I died in my {d}.」→ seventies；日「死んだとき、私は{d}十代だった。」→ 漢數字 七；韓「저는 {d}0대에 떠났어요.」→ 阿拉伯數字 7；簡中 七。**七個年代譯出嚟必須互不相同**。舊做法借共用 key「七」（英 Two…、韓 2），英文唔通。",
+  "proposed": {
+   "en": "seventies",
+   "ja": "七",
+   "ko": "7",
+   "zh_Hans": "七"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔年代〕七"
+ },
+ {
+  "zh_hant": "亂葬崗〔年代〕八",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/graveyard.gd:42"
+   }
+  ],
+  "note": "亂葬崗推理題專用：年齡線索「我走的時候{d}十幾歲。」嘅 {d}（八＝80 幾歲）。要配返各語言現行模板：英「I died in my {d}.」→ eighties；日「死んだとき、私は{d}十代だった。」→ 漢數字 八；韓「저는 {d}0대에 떠났어요.」→ 阿拉伯數字 8；簡中 八。**七個年代譯出嚟必須互不相同**。舊做法借共用 key「八」（英 Two…、韓 2），英文唔通。",
+  "proposed": {
+   "en": "eighties",
+   "ja": "八",
+   "ko": "8",
+   "zh_Hans": "八"
+  },
+  "grp": "C",
+  "id": "亂葬崗〔年代〕八"
+ },
+ {
+  "zh_hant": "發現：{name}怕{word}！",
+  "yue": "",
+  "refs": [
+   {
+    "at": "native/scare.gd:885"
+   }
+  ],
+  "note": "樓裡有鬼（scare.gd）浮字：發現某人怕某種嚇法。原本係「發現：」＋人名＋「怕」＋嚇法詞＋「！」四段拼接（「怕」係 internal_cmp 共用 key，英文冇譯、韓文照留中文）。{name}＝人名（已譯），{word}＝嚇法詞（FEAR_WORD，已譯）。舊碎片譯法：英「Found: 」、日「発見：」、韓「발견: 」。日文組建議模板：発見：{name}は{word}が苦手！",
+  "proposed": {
+   "en": "Found: {name} is scared of {word}!",
+   "ja": "発見：{name}は{word}が苦手！",
+   "ko": "발견: {name}, {word}에 약함!",
+   "zh_Hans": "发现：{name}怕{word}！"
+  },
+  "grp": "C",
+  "id": "發現：{name}怕{word}！"
+ },
+ {
+  "zh_hant": "%s 的手機",
+  "yue": "",
+  "refs": [
+   "game/scare/sc_ops.gd:68"
+  ],
+  "note": "夜班嚇人：偷看手機視窗標題，%s＝人名（陳總、阿Ken…，已譯）。中文照原本拼接（名＋空格＋的手機）。譯者建議 英 %s's Phone、日 %sのスマホ、韓 %s의 휴대폰。en 舊碎片 '· Phone'；ja 舊碎片 'のスマホ'；ko 舊碎片 '휴대폰'；zh_Hans 舊碎片 '的手机'",
+  "grp": "D",
+  "id": "%s 的手機"
+ },
+ {
+  "zh_hant": "%s 的電腦",
+  "yue": "",
+  "refs": [
+   "game/scare/sc_ops.gd:149"
+  ],
+  "note": "同上，電腦視窗標題。建議 英 %s's Computer、日 %sのパソコン、韓 %s의 컴퓨터。en 舊碎片 '· Computer'；ja 舊碎片 'のパソコン'；ko 舊碎片 '컴퓨터'；zh_Hans 舊碎片 '的电脑'",
+  "grp": "D",
+  "id": "%s 的電腦"
+ },
+ {
+  "zh_hant": "傳訊息給 %s",
+  "yue": "",
+  "refs": [
+   "game/scare/sc_ops.gd:139"
+  ],
+  "note": "夜班嚇人：發訊息視窗標題，%s＝收件人。建議 日 %sにメッセージ、韓 %s에게 메시지。en 舊碎片 'Message to'；ja 舊碎片 'メッセージの送り先：'；ko 舊碎片 '받는 사람:'；zh_Hans 舊碎片 '传消息给'",
+  "grp": "D",
+  "id": "傳訊息給 %s"
+ },
+ {
+  "zh_hant": "冷卻 %d 秒",
+  "yue": "",
+  "refs": [
+   "game/scare/sc_ops.gd:114"
+  ],
+  "note": "招式冷卻倒數（%d＝秒）。建議 英 Cooldown %ds、日 クールタイム %d秒、韓 쿨타임 %d초（數字同초黐埋）。en 舊碎片 'Cooldown' + 's'；ja 舊碎片 'クールタイム' + '秒'；ko 舊碎片 '쿨타임' + '초'；zh_Hans 舊碎片 '冷却' + '秒'",
+  "grp": "D",
+  "id": "冷卻 %d 秒"
+ },
+ {
+  "zh_hant": "[b]%s[/b] 怕 %s",
+  "yue": "",
+  "refs": [
+   "ui/scare_select/sc_select.gd:69"
+  ],
+  "note": "揀嚇人隊：第一個 %s＝人名，第二個＝佢怕嘅嚇法清單（已按語言用、或 , 分隔）。「怕」本身係內部比較鍵，所以顯示改整句。建議 英 [b]%s[/b] fears %s、日 [b]%s[/b] は %s が苦手、韓 [b]%s[/b] 약점: %s。en 舊碎片 '怕'；ja 舊碎片 '苦手'；ko 舊碎片 '怕'；zh_Hans 舊碎片 '怕'",
+  "grp": "D",
+  "id": "[b]%s[/b] 怕 %s"
+ },
+ {
+  "zh_hant": "品質・藍",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「藍」，存檔／比較用嗰個單字唔郁）：藍色品質（普通雜鬼）。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「藍」key 係 dict_key 照留中文，所以另開呢條。",
+  "grp": "D",
+  "id": "品質・藍"
+ },
+ {
+  "zh_hant": "品質・紫",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「紫」，存檔／比較用嗰個單字唔郁）：紫色品質（稀有雜鬼）。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「紫」key 係 dict_key 照留中文，所以另開呢條。",
+  "grp": "D",
+  "id": "品質・紫"
+ },
+ {
+  "zh_hant": "品質・名",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「名」，存檔／比較用嗰個單字唔郁）：名鬼。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「名」key 係 dict_key 照留中文，所以另開呢條。",
+  "grp": "D",
+  "id": "品質・名"
+ },
+ {
+  "zh_hant": "品質・主",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「主」，存檔／比較用嗰個單字唔郁）：主角。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「主」key 係 dict_key 照留中文，所以另開呢條。",
+  "grp": "D",
+  "id": "品質・主"
+ },
+ {
+  "zh_hant": "品質・綠",
+  "yue": "",
+  "refs": [
+   "ui/loc_f.gd QUAL（名冊 menus.gd _qtag、巡陰收編訊息 pt_run.gd）"
+  ],
+  "note": "只喺外語顯示嘅品質標籤（中文照出單字「綠」，存檔／比較用嗰個單字唔郁）：綠色品質。名冊名字後面嘅細字，要好短（英文建議 1 個詞，例如 Blue／Purple／Famed／Lead／Green）。現時語言表「綠」key 係 dict_key 照留中文，所以另開呢條。",
+  "grp": "D",
+  "id": "品質・綠"
+ }
+]
