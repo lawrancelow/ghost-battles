@@ -111,16 +111,16 @@ static func goals(ci: int) -> Array:
 	return map_def(ci).get("goals", [])
 static func map_mul(ci: int) -> float: return float(map_def(ci).get("mul", 1.0))
 
-static func T(a) -> String:
-	if a is Array and a.size() >= 2: return str(a[0]) if DB.lang == "yue" else str(a[1])
-	return str(a) if a != null else ""
+static func T(a) -> String:   # [i18n] 外語：查表（LocF.tpl；中文／粵語原樣）
+	if a is Array and a.size() >= 2: return LocF.tpl(str(a[0]) if DB.lang == "yue" else str(a[1]))
+	return LocF.tpl(str(a)) if a != null else ""
 static func S(key: String, yue: String, zh: String) -> String:
 	var dflt = yue if DB.lang == "yue" else zh
 	var a = D().STRINGS.get(key)
-	if not (a is Array): return dflt
+	if not (a is Array): return LocF.tpl(dflt)
 	var s = T(a)
 	# 有格式位（%s／%d）嘅句：資料版格式位唔同就用預設，免得 % 報錯
-	if _fmt_sig(s) != _fmt_sig(dflt): return dflt
+	if _fmt_sig(s) != _fmt_sig(dflt): return LocF.tpl(dflt)
 	return s
 static func _fmt_sig(s: String) -> String:
 	var o = ""

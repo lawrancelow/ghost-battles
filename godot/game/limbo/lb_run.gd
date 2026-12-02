@@ -121,7 +121,7 @@ func _new_night() -> void:
 	A = {"x": sp.x, "y": sp.y, "fx": 1.0, "fy": 0.0, "yang": ymax(), "cd": 0.0, "sw": 0.0, "dash": 0.0, "dcd": 0.0, "hit": 0.0, "grab": 0.0, "light": false, "batt": 0.0, "dead": 0.0}
 	cam = Vector2(A.x, A.y)
 	galah_t = 25.0; bone_t = 40.0; spawn_t = 3.0
-	_msg(T(["第 %d 晚。23:00。水開始漲。" % int(st.night), "第 %d 晚。23:00。水開始漲。" % int(st.night)]))
+	_msg(LocF.t("第 %d 晚。23:00。水開始漲。", "第 %d 晚。23:00。水開始漲。", [int(st.night)]))
 
 func ymax() -> float:
 	var m = 100.0
@@ -365,7 +365,7 @@ func _upd_souls(dt: float) -> void:
 			Snd.play("chest")
 			var s = souls[it.soul]
 			if it.item == "shirt":
-				_msg(T(["拎到件衫（%d/3）" % int(inv.shirt), "拿到衣服（%d/3）" % int(inv.shirt)]))
+				_msg(LocF.t("拎到件衫（%d/3）", "拿到衣服（%d/3）", [int(inv.shirt)]))
 			else:
 				_msg(T(["拎到：", "拿到："]) + T(s.d.task.n))
 			_objective()
@@ -433,14 +433,14 @@ func _objective() -> void:
 	objective = ""
 	for id in souls:
 		var s = souls[id]
-		if s.state == "follow": objective = T(["帶%s返雜貨店" % s.d.name, "帶%s回雜貨店" % s.d.name]); return
+		if s.state == "follow": objective = LocF.t("帶%s返雜貨店", "帶%s回雜貨店", [s.d.name]); return
 	for id in souls:
 		var s = souls[id]
 		if s.state != "met": continue
 		var tk = s.d.task
 		match tk.t:
-			"fetch": objective = T(["搵%s，交俾%s" % [T(tk.n), s.d.name], "找%s，交給%s" % [T(tk.n), s.d.name]]) if not inv.has(tk.item) else T(["將%s交返俾%s" % [T(tk.n), s.d.name], "把%s交還給%s" % [T(tk.n), s.d.name]])
-			"collect": objective = T(["搵齊三件衫（%d/3）" % int(J.num(inv.get("shirt", 0))), "找齊三件衣服（%d/3）" % int(J.num(inv.get("shirt", 0)))])
+			"fetch": objective = LocF.t("搵%s，交俾%s", "找%s，交給%s", [T(tk.n), s.d.name]) if not inv.has(tk.item) else LocF.t("將%s交返俾%s", "把%s交還給%s", [T(tk.n), s.d.name])
+			"collect": objective = LocF.t("搵齊三件衫（%d/3）", "找齊三件衣服（%d/3）", [int(J.num(inv.get("shirt", 0)))])
 			"fetch_then_crank": objective = (T(["去更亭攞閘門鎖匙", "去更亭拿閘門鑰匙"]) if not inv.has("key") else (T(["去水閘轉開閘門（撳住）", "去水閘轉開閘門（按住）"]) if not gate_open else T(["同保安伯講", "跟保安伯說話"])))
 		return
 
@@ -536,7 +536,7 @@ func _upd_foes(dt: float) -> void:
 				if p.distance_to(goal) < 34 and not in_shop(goal.x, goal.y):
 					var s = f.tg
 					s.prev = s.state; s.state = "dragged"; f.drag = s; f.tg = null; f.grip = 0.0
-					_msg(T(["%s俾長手鬼捉住咗！追佢！" % s.d.name, "%s被長手鬼抓住了！快追！" % s.d.name]))
+					_msg(LocF.t("%s俾長手鬼捉住咗！追佢！", "%s被長手鬼抓住了！快追！", [s.d.name]))
 					Snd.play("crow"); continue
 		var dv2 = goal - p
 		var dist = dv2.length()
@@ -578,7 +578,7 @@ func _release(f: Dictionary, m: String) -> void:
 
 func _kill(f: Dictionary) -> void:
 	if not foes.has(f): return
-	if f.drag != null: _release(f, T(["打低咗長手鬼！%s冇事。" % f.drag.d.name, "打倒了長手鬼！%s沒事。" % f.drag.d.name]))
+	if f.drag != null: _release(f, LocF.t("打低咗長手鬼！%s冇事。", "打倒了長手鬼！%s沒事。", [f.drag.d.name]))
 	foes.erase(f)
 	drops.append({"x": f.x, "y": f.y, "n": f.d.ash, "t": 0.0})
 	fx.append({"k": "poof", "x": f.x, "y": f.y - f.d.h * 0.5, "t": 0.0, "life": 0.5})
@@ -586,7 +586,7 @@ func _kill(f: Dictionary) -> void:
 
 func _soul_lost(s: Dictionary) -> void:
 	s.state = "lost"; st.lost[s.id] = true
-	_msg(T(["%s俾拖咗落冥界牢……" % s.d.name, "%s被拖進了冥界牢……" % s.d.name]))
+	_msg(LocF.t("%s俾拖咗落冥界牢……", "%s被拖進了冥界牢……", [s.d.name]))
 	shake = 10.0; Snd.play("lose")
 	J.cl(J.G.get("save"), null, [])
 	_objective()
@@ -643,7 +643,7 @@ func _do(c: Dictionary) -> void:
 			_gain(c.c.loot)
 			var s = []
 			for k in c.c.loot: s.append("%s ×%d" % [T(D.MAT_NAME[k]), int(c.c.loot[k])])
-			_msg(T(["搜到：", "搜到："]) + "、".join(s)); Snd.play("chest")
+			_msg(T(["搜到：", "搜到："]) + LocF.join(s)); Snd.play("chest")
 			# 搜嘢有聲，附近嘅嘢會過嚟
 			for f in foes: if Vector2(f.x - A.x, f.y - A.y).length() < 500 and f.k != "galah": f.cd = minf(f.cd, 0.3)
 		"crank":
@@ -894,9 +894,9 @@ func _draw_shop(c: CanvasItem) -> void:
 	_tex_draw(c, "store", p.x, p.y + 8, 150.0)
 	_tex_draw(c, "npc_shop", p.x - 70, p.y + 14, 70.0, false)
 	var fnt = PtGfx.font(900)
-	var tw = fnt.get_string_size("雜貨店", HORIZONTAL_ALIGNMENT_LEFT, -1, 15).x + 16
+	var shop_t = LocF.s("雜貨店"); var tw = fnt.get_string_size(shop_t, HORIZONTAL_ALIGNMENT_LEFT, -1, 15).x + 16
 	c.draw_rect(Rect2(p.x - tw / 2, p.y - 160, tw, 22), Color("#7a2a1c")); c.draw_rect(Rect2(p.x - tw / 2, p.y - 160, tw, 22), Color("#1a0c06"), false, 2)
-	c.draw_string(fnt, Vector2(p.x - tw / 2 + 8, p.y - 143), "雜貨店", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color("#f4e2b0"))
+	c.draw_string(fnt, Vector2(p.x - tw / 2 + 8, p.y - 143), shop_t, HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color("#f4e2b0"))
 
 func _draw_item(c: CanvasItem, it: Dictionary) -> void:
 	var p = Vector2(it.x, it.y - 14 - sin(t * 3 + it.x) * 4)
@@ -1180,7 +1180,7 @@ func _btn(p: Control, s: String, f: Callable, on := true) -> Button:
 func _cost_s(cst: Dictionary) -> String:
 	var a = []
 	for k in cst: a.append("%s %d" % [T(D.MAT_NAME[k]), int(cst[k])])
-	return "、".join(a)
+	return LocF.join(a)
 func _can(cst: Dictionary) -> bool:
 	for k in cst: if J.num(st.mats.get(k, 0)) < cst[k]: return false
 	return true
@@ -1201,7 +1201,7 @@ func open_shop() -> void:
 		var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", int(8 * sc)); vb.add_child(hb)
 		if not own:
 			var cst = D.WPN_UNLOCK[id]
-			_btn(hb, T(["造（", "造（"]) + _cost_s(cst) + "）", func(): _pay(cst); st.own[id] = true; open_shop(), _can(cst))
+			_btn(hb, T(["造（", "造（"]) + _cost_s(cst) + LocF.close_for(T(["造（", "造（"])), func(): _pay(cst); st.own[id] = true; open_shop(), _can(cst))
 		else:
 			if J.str(st.wpn) != id: _btn(hb, T(["用", "用"]), func(): st.wpn = id; open_shop())
 			else: _btn(hb, T(["使用中", "使用中"]), func(): pass, false)
@@ -1211,9 +1211,9 @@ func open_shop() -> void:
 		if own and lv < 5: _lab(vb, "    " + T(["升級要：", "升級需要："]) + _cost_s(D.up_cost(lv)), 12, Color(0.65, 0.62, 0.55))
 	_lab(vb, T(["— 打造 —", "— 打造 —"]), 17, Color("#e8b04a"))
 	var bc = {"cloth": 1.0, "wood": 1.0}
-	_btn(vb, T(["包好玻璃樽 ×2（", "包好玻璃瓶 ×2（"]) + _cost_s(bc) + "）", func(): _pay(bc); st.mats.bottle = J.num(st.mats.get("bottle", 0)) + 2; Snd.play("craft"); open_shop(), _can(bc))
+	_btn(vb, T(["包好玻璃樽 ×2（", "包好玻璃瓶 ×2（"]) + _cost_s(bc) + LocF.close_for(T(["包好玻璃樽 ×2（", "包好玻璃瓶 ×2（"])), func(): _pay(bc); st.mats.bottle = J.num(st.mats.get("bottle", 0)) + 2; Snd.play("craft"); open_shop(), _can(bc))
 	var tc = {"iron": 2.0}
-	_btn(vb, T(["駁電芯 ×1（", "接電池 ×1（"]) + _cost_s(tc) + "）", func(): _pay(tc); st.mats.bat = J.num(st.mats.get("bat", 0)) + 1; Snd.play("craft"); open_shop(), _can(tc))
+	_btn(vb, T(["駁電芯 ×1（", "接電池 ×1（"]) + _cost_s(tc) + LocF.close_for(T(["駁電芯 ×1（", "接電池 ×1（"])), func(): _pay(tc); st.mats.bat = J.num(st.mats.get("bat", 0)) + 1; Snd.play("craft"); open_shop(), _can(tc))
 	_lab(vb, T(["— 救返嚟嘅人 —", "— 救回來的人 —"]), 17, Color("#e8b04a"))
 	var any = false
 	for id in D.SOULS:
@@ -1231,8 +1231,8 @@ func open_shop() -> void:
 func _end_panel(saved: Array, lost: Array) -> void:
 	var vb = _panel(T(["天光喇", "天亮了"]))
 	_lab(vb, T(["水退咗少少。條村又停返喺嗰一晚。", "水退了一點。村子又停回那一晚。"]), 15)
-	_lab(vb, T(["救返：", "救回："]) + ("、".join(saved) if saved.size() else T(["冇", "沒有"])), 15)
-	if lost.size(): _lab(vb, T(["俾拖走：", "被拖走："]) + "、".join(lost), 15, Color("#d8423a"))
+	_lab(vb, T(["救返：", "救回："]) + (LocF.join(saved) if saved.size() else T(["冇", "沒有"])), 15)
+	if lost.size(): _lab(vb, T(["俾拖走：", "被拖走："]) + LocF.join(lost), 15, Color("#d8423a"))
 	_btn(vb, T(["再落一晚", "再來一晚"]), func(): menu.queue_free(); menu = null; _new_night())
 	_btn(vb, T(["收工返村", "收工回村"]), func(): close_mode())
 

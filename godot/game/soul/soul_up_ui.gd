@@ -29,7 +29,7 @@ static func fuse_page(body: VBoxContainer, refresh: Callable) -> void:
 	var jps = []
 	for sy in load("res://game/rts/roles.gd").SYS_ZH:
 		if UP.jp(sy) > 0: jps.append("%s %d" % [sy, UP.jp(sy)])
-	body.add_child(UI._rich(L("精魄：", "精魄：") + ("、".join(jps) if jps.size() else L("未有", "還沒有")) + "　" + L("冥火：%d", "冥火：%d") % UP.mh(), 15, UI.INK))
+	body.add_child(UI._rich(L("精魄：", "精魄：") + (LocF.join(jps) if jps.size() else L("未有", "還沒有")) + "　" + L("冥火：%d", "冥火：%d") % UP.mh(), 15, UI.INK))
 	var lst = _owned()
 	if lst.is_empty(): body.add_child(UI._rich(L("未有名鬼。", "還沒有名鬼。"), 16, UI.DIM)); return
 	lst.sort_custom(func(a, b):

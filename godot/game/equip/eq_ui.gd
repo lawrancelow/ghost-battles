@@ -271,9 +271,9 @@ static func _fill_slot(body: VBoxContainer, gid: String, sl: String) -> void:
 	for si in EQ.set_info(gid):
 		var ds = []
 		for bb in si.on: ds.append(EQ.T(bb.get("d", ["", ""])))
-		body.add_child(_lbl(L("【%s】%d 件：", "【%s】%d 件：") % [si.name, si.n] + ("；".join(ds) if ds.size() else L("未夠 2 件", "未滿 2 件")), 13, Color("#6a4a20"), 900))
+		body.add_child(_lbl(L("【%s】%d 件：", "【%s】%d 件：") % [si.name, si.n] + (LocF.join(ds, "；") if ds.size() else L("未夠 2 件", "未滿 2 件")), 13, Color("#6a4a20"), 900))
 	var own = EQ.own_tags(k)
-	body.add_child(_lbl(L("本身標籤：%s　裝備最多補 1 個", "本身標籤：%s　裝備最多補 1 個") % ("、".join(own) if own.size() else L("冇", "無")), 13, UIKit.INKDIM))
+	body.add_child(_lbl(L("本身標籤：%s　裝備最多補 1 個", "本身標籤：%s　裝備最多補 1 個") % (LocF.join(own) if own.size() else L("冇", "無")), 13, UIKit.INKDIM))
 	var cur = str(EQ.worn(gid).get(sl, ""))
 	if cur != "":
 		var ub = _btn(L("卸下 %s", "卸下 %s") % EQ.name_of(cur), "", true, func():

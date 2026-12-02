@@ -714,7 +714,7 @@ func _build_chat(title: String, av, sub: String, story: bool, time := "", batt :
 	var lk = HBoxContainer.new(); lk.add_theme_constant_override("separation", 4)
 	var lock = PanelContainer.new(); lock.add_theme_stylebox_override("panel", UIKit.sb(MID, 8, Color(0, 0, 0, 0), 0, Vector4(10, 6, 10, 6)))
 	lock.size_flags_horizontal = Control.SIZE_SHRINK_CENTER; lock.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	var ltx = lab("🔒 " + ("訊息和通話皆已端對端加密。對話以外的人（包括 ApaKhabar）都無法讀取或收聽。" if _pre() else ("訊息已陰陽兩界加密。活人無法讀取，集團主席都唔得。" if DB.lang == "yue" else "訊息已陰陽兩界加密。活人無法讀取，集團主席也不行。")), 12, Color("#ffd279"))
+	var ltx = lab("🔒 " + (LocF.s("訊息和通話皆已端對端加密。對話以外的人（包括 ApaKhabar）都無法讀取或收聽。") if _pre() else ("訊息已陰陽兩界加密。活人無法讀取，集團主席都唔得。" if DB.lang == "yue" else LocF.s("訊息已陰陽兩界加密。活人無法讀取，集團主席也不行。"))), 12, Color("#ffd279"))
 	ltx.autowrap_mode = TextServer.AUTOWRAP_ARBITRARY; ltx.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; ltx.custom_minimum_size.x = 290
 	lock.add_child(ltx); body.add_child(lock)
 	var gap = Control.new(); gap.custom_minimum_size.y = 4; gap.mouse_filter = Control.MOUSE_FILTER_IGNORE; body.add_child(gap)

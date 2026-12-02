@@ -54,7 +54,7 @@ static func on_for(c: int) -> bool:
 static func on() -> bool: return on_for(ci())
 static func cur() -> Dictionary: return mdef(ci())
 static func zh() -> bool: return DB.lang != "yue"
-static func L(yue: String, zhs: String) -> String: return zhs if zh() else yue
+static func L(yue: String, zhs: String) -> String: return LocF.tpl(zhs) if zh() else yue   # [i18n] 外語查表（存檔鍵唔好用 L：見 enter() 嘅 sid2）
 static func T(a) -> String:
 	if a is Array and a.size() >= 2: return str(a[1]) if zh() else str(a[0])
 	return str(a) if a != null else ""
@@ -256,7 +256,7 @@ static func _start_battle(kind: String, zid: String) -> String:
 	var st0 = (stage as Dictionary).duplicate(true)
 	st0["name"] = nm
 	if not st0.has("boss"): st0["boss"] = str(st0.en[st0.en.size() - 1])
-	var sid2 = L("分區", "分區") + "·" + nm
+	var sid2 = "分區" + "·" + nm   # [i18n] 存檔鍵：固定用中文原字，唔經 L()（外語都唔會變）
 	st().exp = {"kind": kind, "ci": float(c), "id": zid, "bi": float(bi), "sid": sid2, "had": J.t(s.cleared.get(sid2))}
 	s.cleared[sid2] = true   # 當「再打」：唔出寶箱（同 mv_war 出征一樣）；結算後清返
 	var ET = J.G.get("ENEMY_T")   # 敵人表冇呢隻（例如 n30 鬼未登記）→ 用遊魂頂

@@ -29,8 +29,17 @@ static func scene(key: String) -> Dictionary:
 			if c == "f" and not f: continue
 		imap[oi] = ls.size()
 		var tx = str(l[1]) if yue or l.size() < 3 else str(l[2])
-		tx = tx.replace("{少爺}", "大小姐" if f else "少爺")
-		if tx.contains("{rebuilt}"): tx = tx.replace("{rebuilt}", cn_num(int(KG.metric("rebuilt"))))
+		if LocF.on():   # [i18n] 外語：先用帶佔位符嘅原句查譯文，再填該語言稱呼（Young Master／Miss…）同阿拉伯數字
+			tx = LocF.s(tx)
+			var H = DB.HERO_LOC.get(DB.loc, {})
+			var ttl = str(H.get("f" if f else "m", ["", "", "", ""])[3]) if not H.is_empty() else ""
+			if ttl == "": ttl = "大小姐" if f else "少爺"
+			tx = tx.replace("{少爺}", ttl).replace("{少爷}", ttl)
+			if tx.contains("{rebuilt}"): tx = tx.replace("{rebuilt}", str(int(KG.metric("rebuilt"))))
+			tx = LocF.ko(tx)
+		else:
+			tx = tx.replace("{少爺}", "大小姐" if f else "少爺")
+			if tx.contains("{rebuilt}"): tx = tx.replace("{rebuilt}", cn_num(int(KG.metric("rebuilt"))))
 		ls.append([str(l[0]), tx])
 	var out = {"style": "talk", "bg": "village", "title": str(sd.get("title", "")), "lines": ls}
 	var cg = cg_of(key, sd, imap, ls.size())
@@ -100,7 +109,7 @@ static func _fmt_t(s: float) -> String:
 static func _cost_txt(c: Dictionary) -> String:
 	var a = []
 	for k in c: a.append("%s %d" % [KG.mname(str(k)), int(J.num(c[k]))])
-	return "、".join(a)
+	return LocF.join(a)
 static func open(main, gid: String) -> void:
 	if main == null: return
 	if not KG.active(gid):
@@ -299,7 +308,7 @@ static func _label(gid: String, key: String) -> String:
 static func _add_txt(gid: String, add: Dictionary) -> String:
 	var a = []
 	for k in add: a.append("「%s」+%d" % [_label(gid, str(k)), int(J.num(add[k]))])
-	return "、".join(a)
+	return LocF.join(a)
 static func _bribe(main, gid: String, tier: String, to: String) -> void:
 	var o = KG.bribe(gid, tier, to)
 	if not o.get("ok"):
@@ -342,7 +351,7 @@ static func _submit(main, gid: String) -> void:
 	if J.t(o.get("banner")):
 		var a = []
 		for m in o.get("back", {}): a.append("%s ×%d" % [KG.mname(str(m)), int(J.num(o.back[m]))])
-		chain.append(["kpi_banner_down", (L("追回：%s", "追回：%s") % "、".join(a)) if a.size() else ""])
+		chain.append(["kpi_banner_down", (L("追回：%s", "追回：%s") % LocF.join(a)) if a.size() else ""])
 	_chain(main, chain, func():
 		if main.has_method("show_banner"): main.show_banner(L("考核達標！", "考核達標！"))
 		var nx = KG.active_gate()   # [pace] 下一位考核官有休息期：交代一句（提示，唔彈窗）

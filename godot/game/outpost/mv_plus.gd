@@ -50,7 +50,7 @@ static func T(a) -> String: return MD.T(a)
 static func S(key: String, yue: String, zh: String) -> String:
 	var a = D().STRINGS.get(key)
 	if a is Array: return T(a)
-	return yue if DB.lang == "yue" else zh
+	return yue if DB.lang == "yue" else LocF.tpl(zh)   # [i18n]
 static func map_d(ci: int) -> Dictionary:
 	for m in D().MAPS: if int(m.get("ci", -1)) == ci: return m
 	return {}
@@ -650,9 +650,9 @@ func sheet_rows(sc, sid: String) -> void:
 		var nm = J.str(J.gp(sim.ghost(gid), "name"))
 		var tg = []
 		for t0 in b.tags: tg.append(T(D().BOND_LINES.get(t0, ["", ""])))
-		parts.append("%s ×%.2f%s" % [nm, float(b.mul), ("（" + "、".join(tg) + "）") if tg.size() else ""])
-	var tx = S("sh_bond", "夥計：%s", "夥計：%s") % ("；".join(parts) if parts.size() else S("sh_none", "未派", "未派"))
-	if fit.size(): tx += "　" + S("sh_fit", "啱手：%s", "上手：%s") % "、".join(fit)
+		parts.append("%s ×%.2f%s" % [nm, float(b.mul), ("（" + LocF.join(tg) + "）") if tg.size() else ""])
+	var tx = S("sh_bond", "夥計：%s", "夥計：%s") % (LocF.join(parts, "；") if parts.size() else S("sh_none", "未派", "未派"))
+	if fit.size(): tx += "　" + S("sh_fit", "啱手：%s", "上手：%s") % LocF.join(fit)
 	sc.sheet_box.add_child(sc._wl(tx, 14, Color("#3d5a2a")))
 	var h = ps(sim).get("help")
 	if h is Dictionary and str(h.get("sid")) == sid:

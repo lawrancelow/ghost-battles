@@ -20,7 +20,7 @@ static func roster_txt() -> String:
 	for t in range(ML.TIERS.size() - 1, -1, -1):
 		var n = ML.n_of(t)
 		if n > 0: a.append("%s ×%d" % [ML.tier_name(t), n])
-	return "、".join(a) if a.size() else L("（未有：等遊魂嚟買兵器）", "（還沒有：等遊魂來買兵器）")
+	return LocF.join(a) if a.size() else L("（未有：等遊魂嚟買兵器）", "（還沒有：等遊魂來買兵器）")
 static func army_txt() -> String:
 	return L("出擊兵力 %d ＝ 陰兵 %d ＋ 遊魂兵 %d", "出擊兵力 %d ＝ 陰兵 %d ＋ 遊魂兵 %d") % [ML.army_pow(), ML.troop_pow(), ML.power()]
 

@@ -84,16 +84,16 @@ static func draw_strip(sc, ctx) -> void:
 	if not MK.is_open(cur):   # 未開街：鎖牌（畫面中間偏上，唔擋頂部）
 		var ly = y0 + STRIP_H + 26.0; var lw = sc.FW - 60.0
 		Art.rr(ctx, 30, ly, lw, 62, 10, "rgba(20,12,16,.88)", "#b8322a", 2.0)
-		sc._txt(ctx, MK.name(cur) + "　未開放", sc.FW / 2.0, ly + 20, 17, Color("#f3d68a"), "center", 900, 0, "serif")
+		sc._txt(ctx, LocF.s(MK.name(cur)) + LocF.s("　未開放"), sc.FW / 2.0, ly + 20, 17, Color("#f3d68a"), "center", 900, 0, "serif")
 		var gid = MK.kpi_gate(cur)
 		var kt = MK.lock_text(cur, ci)
-		if gid != "" and MK.KG().on() and MK.KG().active(gid): kt = ("撳呢度：%s 考核中" if MK.yue() else "點這裡：%s 考核中") % str(MK.KG().gate(gid).get("boss_n", ""))
+		if gid != "" and MK.KG().on() and MK.KG().active(gid): kt = ("撳呢度：%s 考核中" if MK.yue() else LocF.tpl("點這裡：%s 考核中")) % LocF.s(str(MK.KG().gate(gid).get("boss_n", "")))
 		sc._txt(ctx, kt, sc.FW / 2.0, ly + 44, 13, Color("#f5e8cc"), "center", 700, 0)
 		sc._btns["mk_lock"] = Rect2(30, ly, lw, 62)
 	elif MK.sids_on(ci, cur).is_empty():
 		var ly2 = y0 + STRIP_H + 26.0
 		Art.rr(ctx, 50, ly2, sc.FW - 100, 40, 10, "rgba(20,12,16,.8)", "#5e4a30", 1.5)
-		sc._txt(ctx, "本章呢條街未有貨" if MK.yue() else "本章這條街還沒有貨", sc.FW / 2.0, ly2 + 21, 13, Color("#f5e8cc"), "center", 700, 0)
+		sc._txt(ctx, "本章呢條街未有貨" if MK.yue() else LocF.s("本章這條街還沒有貨"), sc.FW / 2.0, ly2 + 21, 13, Color("#f5e8cc"), "center", 700, 0)
 
 static func go(sc, id: String) -> bool:
 	if not sc.sim.market_street(id): return false

@@ -305,7 +305,7 @@ static func settle(op) -> bool:
 		rep["first"] = g.first
 		if str(g.get("post", "")) != "": rep["post"] = g.post   # [post]
 		rep["head"] = L("首勝！", "首勝！") + title(e) if g.first else L("勝利　%s", "勝利　%s") % title(e)
-		rep["full"] = "，".join([str(rep.get("reward", ""))] + g.lines)
+		rep["full"] = LocF.join([str(rep.get("reward", ""))] + g.lines, "，")
 		rep["reward"] = L("冥幣 +%d　好評 +%d　棺材板 +%d", "冥幣 +%d　好評 +%d　棺材板 +%d") % [int(g.coin + 20.0 * float(e.lv)), int(8.0 * float(e.lv)), REW_PLANK[ri(e.ring)]]
 		var extra = []
 		if g.first_txt != "": extra.append(g.first_txt)
@@ -350,8 +350,8 @@ static func reward(e: Dictionary) -> Dictionary:
 			parts.append("%s ×%d" % [{"g": L("綠箱", "綠箱"), "b": L("藍箱", "藍箱"), "p": L("紫箱", "紫箱")}[k], cn[k]])
 		s.res["coins"] = have("coins") + FIRST_COIN * lv
 		out.coin += FIRST_COIN * lv
-		out.first_txt = L("首勝獎：%s", "首勝獎：%s") % "，".join(parts)
-		out.lines.append(L("首勝獎：%s，冥幣 +%d", "首勝獎：%s，冥幣 +%d") % ["，".join(parts), int(FIRST_COIN * lv)])
+		out.first_txt = L("首勝獎：%s", "首勝獎：%s") % LocF.join(parts, "，")
+		out.lines.append(L("首勝獎：%s，冥幣 +%d", "首勝獎：%s，冥幣 +%d") % [LocF.join(parts, "，"), int(FIRST_COIN * lv)])
 	# 極稀有（保底）
 	c["wins"] = J.num(c.wins) + 1
 	if roll_rare(c, r):
@@ -380,7 +380,7 @@ static func rare_text(r: int) -> String:
 			"tix": o.append("%s ×%d" % [L("收益×2卡", "收益×2卡") if x.id == "inc" else L("加速卡", "加速卡"), int(x.n)])
 			"gear": o.append(L("紙紮裝備（大）×%d", "紙紮裝備（大）×%d") % int(x.n))
 			"chest": o.append(L("紫箱 ×%d", "紫箱 ×%d") % int(x.n))
-	return "，".join(o)
+	return LocF.join(o, "，")
 static func give_rare(r: int) -> String:
 	var JO = load("res://game/joss/joss.gd")
 	var s = S()
@@ -398,7 +398,7 @@ static func give_rare(r: int) -> String:
 				if not (s.get("chests") is Dictionary): s["chests"] = {"g": 0, "b": 0, "p": 0}
 				s.chests[x.id] = int(J.num(s.chests.get(x.id, 0))) + int(x.n)
 	var t = rare_text(r)
-	return t + ("（%s）" % "、".join(o) if o.size() else "")
+	return t + ("（%s）" % LocF.join(o) if o.size() else "")
 
 # [integ] 行軍路線：mapx 有 route 就沿 route 行，否則用主線路線
 static func path_of(e: Dictionary, at: Vector2) -> PackedVector2Array:

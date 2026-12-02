@@ -291,7 +291,7 @@ func _draw_bld(ctx: Ctx, it: Dictionary, fk: float, walking: bool) -> void:
 	if sv.size():
 		var nms = []
 		for m in sv: nms.append(M.name(str(m)) if M.has_def(str(m)) else str(m))
-		var st = L("斷料：缺%s", "缺料：%s") % "、".join(nms)
+		var st = L("斷料：缺%s", "缺料：%s") % LocF.join(nms)
 		ctx.font = "900 14px sans-serif"; var sw = minf(ctx.measureText(st).width + 14.0, 120.0)
 		var a = 0.8 + sin(t * 4.0) * 0.2
 		ctx.globalAlpha = a

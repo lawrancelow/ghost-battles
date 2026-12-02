@@ -39,10 +39,10 @@ static func D() -> Dictionary:
 		rng.randomize()
 	return _D
 static func yue() -> bool: return DB.lang == "yue"
-static func T(yue_s: String, zh_s: String) -> String: return yue_s if yue() else zh_s
+static func T(yue_s: String, zh_s: String) -> String: return yue_s if yue() else LocF.tpl(zh_s)   # [i18n] 外語查表
 static func P(pair) -> String:
-	if pair is Array and pair.size() >= 2: return str(pair[0]) if yue() else str(pair[1])
-	return str(pair) if pair != null else ""
+	if pair is Array and pair.size() >= 2: return str(pair[0]) if yue() else LocF.tpl(str(pair[1]))   # [i18n] 外語查表
+	return LocF.tpl(str(pair)) if pair != null else ""
 static func STR(k: String) -> String: return P(D().STRINGS.get(k, ["", ""]))
 static func S() -> Variant:
 	var s = J.G.get("S")
@@ -112,6 +112,7 @@ static func collect_early(j: Dictionary, kind: String) -> Dictionary:
 	j["n"] = J.num(j.n) + 1; j["mode"] = "early"
 	var name = str(DB.hero().get("name", "")) if DB.has_method("hero") else ""
 	var txt = P(o.t).replace("阿仔／阿女", name if name != "" else ("阿女" if female() else "阿仔")).replace("孩子", name if name != "" else "孩子")
+	if LocF.on() and name != "": txt = txt.replace(LocF.s("阿仔／阿女"), name).replace(LocF.s("孩子"), name)   # [i18n] 外語：信入面嘅稱呼用譯好嘅 token 換
 	var labels = []
 	for x in rw: labels.append(str(x.label))
 	j.log.push_front({"id": "early", "t": now(), "r": "，".join(labels), "k": kind})

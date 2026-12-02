@@ -100,10 +100,10 @@ func _process(dt: float) -> void:
 	if _t >= 1.0: _t = 0.0; _render()
 
 static func key_of(res_key: String) -> String: return RES2MID.get(res_key, res_key)
-static func nm(k: String) -> String:
-	if k == "coins": return "冥幣"
-	if k == "troops": return "陰兵"
-	return M.name(k)
+static func nm(k: String) -> String:   # [i18n] 外語出譯名（中文原樣）
+	if k == "coins": return LocF.s("冥幣")
+	if k == "troops": return LocF.s("陰兵")
+	return LocF.s(M.name(k))
 static func tier_of(k: String) -> int:
 	if k in SW.EXTRA: return 0
 	return clampi(M.tier(k), 1, 4)
@@ -154,8 +154,8 @@ func _render() -> void:
 		var t = ""
 		for k in bn.slice(0, 2):
 			var r = SW.rate(k); var left = SW.amt(k) / maxf(0.01, r[1] - r[0])
-			t += ("\n" if t != "" else "") + "[b][color=#fff3c8]快不夠用：%s[/color][/b]　每分鐘 用 %s／產 %s，約 %s 後用完" % [nm(k), M.qty(snappedf(r[1], 0.1)), M.qty(snappedf(r[0], 0.1)), _dur(left * 60.0)]
-		t += "\n→ 派更多鬼去生產它的地方，或先暫停用它的台。"
+			t += ("\n" if t != "" else "") + LocF.f("[b][color=#fff3c8]快不夠用：%s[/color][/b]　每分鐘 用 %s／產 %s，約 %s 後用完", [nm(k), M.qty(snappedf(r[1], 0.1)), M.qty(snappedf(r[0], 0.1)), _dur(left * 60.0)])
+		t += LocF.s("\n→ 派更多鬼去生產它的地方，或先暫停用它的台。")
 		_alert.text = t; _alert.visible = true
 	else: _alert.visible = false
 	# 分段圖示格：有冇變（顯示嘅資源）先重砌，否則淨係更新數字（唔會跳返頂）
@@ -182,7 +182,7 @@ func _build(ks: Array) -> void:
 			var sub = UIKit.label(str(s[1]), 11, DIM); sub.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hh.add_child(sub)
 		var g = GridContainer.new(); g.columns = _cols; g.add_theme_constant_override("h_separation", 6); g.add_theme_constant_override("v_separation", 6); _body.add_child(g)
 		for k in L: g.add_child(_tile(k))
-	if hid > 0: _body.add_child(_lbl("還有 %d 種材料未解鎖（解鎖對應建築／台後會出現）。" % hid, 12, DIM))
+	if hid > 0: _body.add_child(_lbl(LocF.f("還有 %d 種材料未解鎖（解鎖對應建築／台後會出現）。", [hid]), 12, DIM))
 
 func _tile(k: String) -> Control:
 	var pc = PanelContainer.new(); pc.name = "Row_" + k; pc.size_flags_horizontal = Control.SIZE_EXPAND_FILL; pc.mouse_filter = Control.MOUSE_FILTER_STOP
@@ -206,7 +206,7 @@ func _upd(k: String, hot: bool) -> void:
 	var full = cap > 0 and a >= cap - 0.5
 	T.c.text = "[center][b][color=%s]%s[/color][/b]%s[/center]" % ["#b0281c" if full else "#2a160a", M.qty(floor(a)), ("[font_size=10]／%s[/font_size]" % M.qty(cap)) if cap > 0 and cap < 1e8 else ""]
 	if r[0] < 0.01 and r[1] < 0.01: T.r.text = "[center][color=#a89878]—[/color][/center]"
-	else: T.r.text = "[center][color=%s]%s%s／分[/color][/center]" % ["#2e7a3a" if net >= 0 else "#b0301f", "+" if net >= 0 else "−", M.qty(snappedf(absf(net), 0.1))]
+	else: T.r.text = LocF.f("[center][color=%s]%s%s／分[/color][/center]", ["#2e7a3a" if net >= 0 else "#b0301f", "+" if net >= 0 else "−", M.qty(snappedf(absf(net), 0.1))])
 	var pc: PanelContainer = T.pc; var is_sel = k == sel
 	var base = KS.box("card", Vector4(4, 5, 4, 6)) if KS.ok() else null
 	if base == null: base = UIKit.sb(Color(1, 0.96, 0.84, 0.5), 8, Color("#b89a52"), 1, Vector4(4, 5, 4, 6))
@@ -232,14 +232,14 @@ func _detail() -> void:
 	var nl = UIKit.label(nm(k), 18, Color("#3a1d10"), "serif", 900); top.add_child(nl)
 	var full = cap > 0 and a >= cap - 0.5
 	var al = UIKit.label(M.qty(floor(a)) + (("／" + M.qty(cap)) if cap > 0 and cap < 1e8 else ""), 18, Color("#b0281c") if full else Color("#2b1d12"), "sans", 800); top.add_child(al)
-	var rt = "每分鐘：[color=#2e7d3a]產 +%s[/color]　[color=#b0281c]用 %s[/color]　淨 %s%s" % [M.qty(snappedf(r[0], 0.1)), ("−" + M.qty(snappedf(r[1], 0.1))) if r[1] >= 0.05 else "0", "+" if net >= 0 else "−", M.qty(snappedf(absf(net), 0.1))]
-	if full: rt += "\n[color=#b0281c][b]倉庫滿了：再做也不會增加，請升級倉庫或賣掉[/b][/color]"
+	var rt = LocF.f("每分鐘：[color=#2e7d3a]產 +%s[/color]　[color=#b0281c]用 %s[/color]　淨 %s%s", [M.qty(snappedf(r[0], 0.1)), ("−" + M.qty(snappedf(r[1], 0.1))) if r[1] >= 0.05 else "0", "+" if net >= 0 else "−", M.qty(snappedf(absf(net), 0.1))])
+	if full: rt += LocF.s("\n[color=#b0281c][b]倉庫滿了：再做也不會增加，請升級倉庫或賣掉[/b][/color]")
 	_det_box.add_child(_rich(rt, 13))
 	var src = _uniq(SW.sources(k) + EXTRA_SRC.get(k, [])).slice(0, 4)
 	var use = _uniq(EXTRA_USE.get(k, []) + SW.uses(k)).slice(0, 5)
 	var ch = ""
-	if src.size(): ch += "[color=#6e5838]來自[/color] " + "、".join(src)
-	if use.size(): ch += ("　→　" if ch != "" else "") + "[color=#6e5838]用途[/color] " + "、".join(use)
+	if src.size(): ch += LocF.s("[color=#6e5838]來自[/color] ") + LocF.join(src.map(func(x): return LocF.s(x)))
+	if use.size(): ch += ("　→　" if ch != "" else "") + LocF.s("[color=#6e5838]用途[/color] ") + LocF.join(use.map(func(x): return LocF.s(x)))
 	if ch != "": _det_box.add_child(_rich(ch, 12))
 	if sell_price(k) > 0.0 and a >= 1.0 and load("res://game/onboard/prestall_story.gd").hui_met():   # [p74]［p75 見過紙紮輝先有］
 		var hb = HBoxContainer.new(); hb.alignment = BoxContainer.ALIGNMENT_END; hb.add_theme_constant_override("separation", 8); _det_box.add_child(hb)
@@ -248,16 +248,16 @@ func _detail() -> void:
 			if n == -1 and q <= 10.0: continue
 			var got = q * sell_price(k)
 			var yu = load("res://game/joss/joss.gd").yue()
-			var b = UIKit.btn((("賣 %s 畀輝哥" if yu else "賣 %s 給輝哥") % M.qty(q) if n == 10 else "全部賣") + "（+%s 冥幣）" % M.qty(got), "", true)
+			var b = UIKit.btn(((("賣 %s 畀輝哥" if yu else LocF.tpl("賣 %s 給輝哥")) % M.qty(q)) if n == 10 else LocF.s("全部賣")) + LocF.tpl("（+%s 冥幣）") % M.qty(got), "", true)
 			b.name = "Sell%s_%s" % [str(n), k]; b.add_theme_font_size_override("font_size", 13)
 			var kk: String = k; var qq: float = q
 			b.pressed.connect(func(): sell(kk, qq))
 			hb.add_child(b)
 
 static func _dur(sec: float) -> String:
-	if sec < 90.0: return "%d 秒" % int(maxf(1.0, sec))
-	if sec < 5400.0: return "%d 分鐘" % int(round(sec / 60.0))
-	return "%d 小時" % int(round(sec / 3600.0))
+	if sec < 90.0: return LocF.tpl("%d 秒") % int(maxf(1.0, sec))
+	if sec < 5400.0: return LocF.tpl("%d 分鐘") % int(round(sec / 60.0))
+	return LocF.tpl("%d 小時") % int(round(sec / 3600.0))
 
 # [p74] 紙紮輝收貨：材料換冥幣（平過自己用，但前期唔使等化寶爐）。每份價錢：一級 1、二級 3、三級 6、四級以上 10
 # 老闆 11-30：做成「賣小紙俾阿媽嘅無良紙紮鋪老闆」——陽間紙紮鋪喺陰間開咗收貨部，收平賣貴
@@ -288,7 +288,7 @@ func sell(k: String, q: float) -> void:
 	if m != null:
 		var line = HUI_LINES[randi() % HUI_LINES.size()]
 		var yue = load("res://game/joss/joss.gd").yue()
-		if m.has_method("show_toast"): m.show_toast(("紙紮輝收咗%s ×%s → 冥幣 +%s\n[color=#ffd08a]輝哥：%s[/color]" if yue else "紙紮輝收了%s ×%s → 冥幣 +%s\n[color=#ffd08a]輝哥：%s[/color]") % [nm(k), M.qty(q), M.qty(got), str(line[0] if yue else line[1])])
+		if m.has_method("show_toast"): m.show_toast(("紙紮輝收咗%s ×%s → 冥幣 +%s\n[color=#ffd08a]輝哥：%s[/color]" if yue else LocF.tpl("紙紮輝收了%s ×%s → 冥幣 +%s\n[color=#ffd08a]輝哥：%s[/color]")) % [nm(k), M.qty(q), M.qty(got), str(line[0] if yue else LocF.s(line[1]))])
 		if m.has_method("refresh"): m.refresh()
 	_render()
 

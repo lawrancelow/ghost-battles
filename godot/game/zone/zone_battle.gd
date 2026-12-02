@@ -774,8 +774,8 @@ func _update_ui(dt: float) -> void:
 		var w = []; for x in fear.w: w.append(_word(x))
 		var im = []; for x in fear.i: im.append(_word(x))
 		var nm = L(fe.name)
-		if marked != null: hint_l.text = ZD.L("%s 失神（%s）！即刻用另一種佢怕嘅（%s）＝連嚇", "%s 失神（%s）！馬上用另一種他怕的（%s）＝連嚇") % [nm, _word(marked), "、".join(w)]
-		else: hint_l.text = ZD.L("%s 怕%s　唔怕%s　先嚇到失神，再接另一種＝連嚇", "%s 怕%s　不怕%s　先嚇到失神，再接另一種＝連嚇") % [nm, "、".join(w), "、".join(im)]
+		if marked != null: hint_l.text = ZD.L("%s 失神（%s）！即刻用另一種佢怕嘅（%s）＝連嚇", "%s 失神（%s）！馬上用另一種他怕的（%s）＝連嚇") % [nm, _word(marked), LocF.join(w)]
+		else: hint_l.text = ZD.L("%s 怕%s　唔怕%s　先嚇到失神，再接另一種＝連嚇", "%s 怕%s　不怕%s　先嚇到失神，再接另一種＝連嚇") % [nm, LocF.join(w), LocF.join(im)]
 	for c in card_list:
 		var u = c.u; var en = J.num(u.get("energy", 0)); var ready := false; var dead := false
 		if c.kind == "hero": ready = en >= 100 and J.num(u.hp) > 0 and u.get("casting") == null; dead = J.num(u.hp) <= 0

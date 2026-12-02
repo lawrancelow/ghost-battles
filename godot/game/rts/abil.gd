@@ -460,14 +460,14 @@ static func describe(k) -> String:   # 自動生成描述（名冊／配搭 UI�
 				if p == "dmg": s = "傷害 ×%s" % str(snappedf(_v(fx, "mult", 1.0, 0), 0.01)) + ("（%d 段）" % int(J.num(fx.hits)) if J.num(fx.get("hits")) > 1 else "")
 				fs.append(s)
 		var tg = act.get("tg", {}); var sh = J.str(tg.get("shape", "single")) if tg is Dictionary else "single"
-		parts.append("%s：%s%s" % [J.str(act.get("name")), "範圍 " if sh != "single" else "", "、".join(fs)])
+		parts.append("%s：%s%s" % [J.str(act.get("name")), "範圍 " if sh != "single" else "", LocF.join(fs)])
 	var tg2 = tags_of(ks)
 	if tg2.size(): parts.append("應對：" + "".join(tg2))
 	var ms = mechs_of(ks)
-	if ms.size(): parts.append("機制：" + "、".join(ms))
+	if ms.size(): parts.append("機制：" + LocF.join(ms))
 	var sc = scares_of(ks)
 	if sc.size(): parts.append("嚇法：%s（%s系）" % [word(sc[0]), sys_of(ks)])
-	return "；".join(parts)
+	return LocF.join(parts, "；")
 
 # ================= 舊 SKILLS 自動轉換（ability.md 2.4） =================
 static func from_legacy(sk):
@@ -1376,13 +1376,13 @@ static func hit(sim, src: Dictionary, v: Dictionary, mult: float, c = null) -> f
 			var marked = v.get("fearT") is Dictionary and J.num(v.fearT.until) > sim.t
 			if sk:
 				if rw != null: mod *= 1 + 0.05 * (J.num(J.mc(rw, "drillLv", [src.get("k")])) - 1)
-				if f.i.has(tp): mod *= 0.6; tag = "不怕" + wd; tcol = "#9aa"
+				if f.i.has(tp): mod *= 0.6; tag = LocF.f("不怕%s", [wd]); tcol = "#9aa"
 				elif f.w.has(tp):
 					mod *= 1.35
-					if marked and v.fearT.t != tp: mod *= 1.8; chain = true; tag = "%s＋%s・連嚇" % [word(v.fearT.t), wd]; tcol = "#ffd84a"
-					else: tag = "怕%s・失神" % wd
+					if marked and v.fearT.t != tp: mod *= 1.8; chain = true; tag = LocF.f("%s＋%s・連嚇", [word(v.fearT.t), wd]); tcol = "#ffd84a"
+					else: tag = LocF.f("怕%s・失神", [wd])
 					v["fearT"] = {"t": tp, "until": sim.t + 3.2 + maxf(0.0, stat(sim, src, "daze_dur") - 1.0)}   # [ab] 合體技 kwaidan：失神 +1 秒
-				elif marked and v.fearT.t != tp: mod *= 1.3; tag = "追嚇"; tcol = "#ffe8a0"
+				elif marked and v.fearT.t != tp: mod *= 1.3; tag = LocF.s("追嚇"); tcol = "#ffe8a0"
 			else:   # 普攻也吃克制（counter.md 3.5）
 				if f.i.has(tp): mod *= 0.8
 				elif f.w.has(tp): mod *= 1.15

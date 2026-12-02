@@ -568,7 +568,7 @@ static func draw_over(c: CanvasItem, nv) -> void:
 			ctx.globalAlpha = 1.0
 		if r.intersects(vr):
 			var px = _name_px(nv)
-			var lb = _name(nv, z) + (ZD.L("（起點）", "（起點）") if tp == "village" and _rel(nv) >= 0.6 else "")
+			var lb = LocF.s(_name(nv, z)) + (LocF.s(ZD.L("（起點）", "（起點）")) if tp == "village" and _rel(nv) >= 0.6 else "")   # [i18n] 分段查表
 			if tp == "market" and _mk_plate_cut(c, ctx, lb, r.get_center().x, r.position.y + px * 1.3, px): continue   # [market 57]
 			_plate(ctx, lb, r.get_center().x, r.position.y + px * 1.3, px, _rgba(str(z.get("col", "#a8602a")), 0.92))
 	if not mbf: _stage_over(ctx, nv, vr, t)   # [outgate] 主線關卡：敵人企喺大排檔前面等
@@ -938,7 +938,7 @@ static func open_capture(main, zid: String) -> void:
 	R.call(ZD.L("陰兵戰力 ＝ 陰兵數 × 民宅加成（民宅每升一級 +8%）。陰兵由民宅嘅遊魂自願當，會慢慢多。", "陰兵戰力 ＝ 陰兵數 × 民宅加成（民宅每升一級 +8%）。陰兵由民宅的遊魂自願加入，會慢慢增加。"), 14)
 	var names = []
 	for b in ZD._zbids(z): names.append(_bname(b))
-	R.call(ZD.L("佔領之後：%s", "佔領之後：%s") % "、".join(names), 15)
+	R.call(ZD.L("佔領之後：%s", "佔領之後：%s") % LocF.join(names), 15)
 	if J.t(z.get("nofac")): R.call(ZD.L("二級廠：暫無（呢區嘅一級資源直接用）", "二級廠：暫無（這區的一級資源直接使用）"), 14)
 	if z.get("note") != null: R.call(ZD.T(z.note), 14)
 	for b in (z.get("shops", {}) as Dictionary):
@@ -1004,8 +1004,8 @@ static func eat_news(main) -> void:
 			else: rs.append(nm)
 		if main != null:   # 解霧：出 toast（唔用大橫額，免得蓋住霧散動畫）
 			var head = ZD.L("出村門外嘅路開咗！", "出村門外的路開了！") if mk.size() else (ZD.L("霧散咗！", "霧散了！") if wl.size() else ZD.L("發現新地方！", "發現新地方！"))
-			if main.has_method("show_toast"): main.show_toast(head + "、".join(mk + wl + rs))
-			else: main.show_banner(head + "、".join(mk + wl + rs))
+			if main.has_method("show_toast"): main.show_toast(head + LocF.join(mk + wl + rs))
+			else: main.show_banner(head + LocF.join(mk + wl + rs))
 	while ZD.NEWS.size():
 		var r = ZD.NEWS.pop_front()
 		if main == null: continue

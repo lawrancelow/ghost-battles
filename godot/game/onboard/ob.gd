@@ -90,7 +90,16 @@ static func note_txt(q) -> String:
 	var n = str(q.get("note", "")) if q is Dictionary and q.get("note") else ""
 	if n == "": return ""
 	var KG = load("res://game/kpi/kpi_data.gd")
-	if n.find("過勞鬼市集") >= 0 and KG.on() and not KG.is_open("market"):
+	var cut = n.find("過勞鬼市集") >= 0 and KG.on() and not KG.is_open("market")
+	if LocF.on():   # [i18n] 外語：用原句 key 查整句譯文，再刪走譯好嘅後綴（唔對譯文做中文 replace）
+		var t = LocF.s(n)
+		if cut:
+			for sfx in ["；出村門外的過勞鬼市集開放了", "；出村門外嘅過勞鬼市集開咗"]:
+				if n.contains(sfx):
+					var z = n.replace(sfx, "")
+					t = LocF.s(z) if DB.key_of(z) != null else t.replace(LocF.s(sfx), "")
+		return t
+	if cut:
 		n = n.replace("；出村門外的過勞鬼市集開放了", "").replace("；出村門外嘅過勞鬼市集開咗", "")
 	return n
 static var _done := false

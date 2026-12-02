@@ -330,7 +330,7 @@ func _draw_lpanel() -> void:
 	var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 卡住", "stuck": "⚠ 卡咗喺兩層中間", "unstick": "⚠ 重新起動"}.get(J.str(u.st), "")
 	var dest = []
 	for d in u.stops: dest.append(J.str(J.cl(L.lab, null, [d])))
-	var st = J.str(u.msg) if J.str(u.msg) != "" else ("%s 樓｜%s%s｜𨋢內 %d 人%s" % [J.str(J.cl(L.lab, null, [float(f)])), stTxt, ("｜去 " + "、".join(dest)) if dest.size() else "", inn, "" if tricks.size() else "（冇人一齊搭）"])
+	var st = J.str(u.msg) if J.str(u.msg) != "" else LocF.f("%s 樓｜%s%s｜𨋢內 %d 人%s", [J.str(J.cl(L.lab, null, [float(f)])), LocF.s(stTxt), (LocF.s("｜去 ") + LocF.join(dest)) if dest.size() else "", inn, "" if tricks.size() else LocF.s("（冇人一齊搭）")])   # [i18n] 整句模板（樓層用 B／G／數字，各語言通用）
 	_txt(ctx, st, W / 2, y0 + 26, 15, "#e6a85a", "center", W - 16)
 	# 樓層掣
 	var n = int(J.num(u.top)) + 1

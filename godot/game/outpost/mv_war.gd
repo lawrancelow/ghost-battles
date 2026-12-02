@@ -173,7 +173,7 @@ static func T(key: String, yue: String, zh: String) -> String:
 	var a = M.D().STRINGS.get(key)
 	if a is Array and a.size() >= 2:
 		var s = str(a[0]) if DB.lang == "yue" else str(a[1])
-		if MD._fmt_sig(s) == MD._fmt_sig(yue if DB.lang == "yue" else zh): return s
+		if MD._fmt_sig(s) == MD._fmt_sig(yue if DB.lang == "yue" else zh): return LocF.tpl(s)   # [i18n] 外語查表
 	return MD.S(key, yue, zh)
 const L_JOIN := [["件嘢好襯我，順手幫你睇場！", "這件很襯我，順便幫你看場！"], ["買咗你啲嘢，你個檔我罩！", "買了你的東西，你的攤我罩！"],
 	["死都死咗，仲驚咩孤魂？", "都死了，還怕什麼孤魂？"], ["著新衫唔打餐交，嘥咗。", "穿了新衣不打一架，浪費。"], ["我去圍欄企吓，當行街。", "我去圍欄站站，當逛街。"]]

@@ -35,7 +35,7 @@ static var hud_bot := 0.0   # 市集 HUD 底（畫面座標）：浮字唔好鑽
 const GAG := [["口吐白煙……", "口吐白煙……"], ["魂飛咗出去，又被自己扯返嚟", "魂飛了出去，又被自己扯回來"],
 	["趴喺蒸籠度扯鼻鼾", "趴在蒸籠上打呼"], ["口水流成條河", "口水流成一條河"]]
 
-static func L(y: String, z: String) -> String: return y if DB.lang == "yue" else z
+static func L(y: String, z: String) -> String: return y if DB.lang == "yue" else LocF.tpl(z)   # [i18n] 外語查表
 static func _bar_col(k: float) -> String:
 	if k >= 0.7: return "#e0503a"
 	if k >= 0.45: return "#e8b23a"
@@ -77,7 +77,7 @@ static func _draw_ot(sc, ctx, sid: String, at: Vector2, counter := false) -> voi
 	if down:
 		var pulse = 0.5 + 0.5 * sin(sc.t * 5.0)
 		Art.rr(ctx, x - 6, y, w + 12, h, 7, "rgba(160,30,24,%.2f)" % (0.75 + 0.2 * pulse), "#ffd0c0", 1.6)
-		sc._txt(ctx, L("趴低 %d" % int(ceil(float(o.get("down", 0.0)))), "趴下 %d" % int(ceil(float(o.get("down", 0.0))))), at.x, y + h / 2.0, 14, Color("#fff0e8"), "center", 900, 0)
+		sc._txt(ctx, L("趴低 %d", "趴下 %d") % int(ceil(float(o.get("down", 0.0)))), at.x, y + h / 2.0, 14, Color("#fff0e8"), "center", 900, 0)
 		# 餵包子掣
 		var fb = Rect2(at.x - 44, y + h + 4, 88, 26)
 		Art.rr(ctx, fb.position.x, fb.position.y, fb.size.x, fb.size.y, 7, "rgba(255,228,160,.95)", "#7a4a1a", 1.6)
@@ -303,7 +303,7 @@ static func _at(sc, wp: Vector2) -> Vector2:
 static func _sn(sid: String) -> String:   # 「攤名：」
 	if sid == "" or sid.begins_with("_"): return ""
 	var d = MD.st_def(sid).get("n")
-	return (str(d[1 if DB.lang != "yue" else 0]) + "：") if d is Array and d.size() >= 2 else ""
+	return (LocF.s(str(d[1 if DB.lang != "yue" else 0])) + LocF.p("：")) if d is Array and d.size() >= 2 else ""   # [i18n] 外語：譯名＋該語言冒號
 # 測試用：今格版面有冇問題（頂部牌互相重疊／出畫面／字闊過框／撞到 M1 頂部列／撞到「生產鏈」掣／加班牌撞到頂部牌）
 static func layout_bad(sc) -> Array:
 	var bad: Array = []

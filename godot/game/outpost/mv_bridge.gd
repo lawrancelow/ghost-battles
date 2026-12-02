@@ -112,10 +112,10 @@ static func intro_lines() -> Array:
 	for i in c: moved.append(map_name(i))
 	var l = [
 		["系統", T("通知：落魄村升級做「出殯巡遊・過勞鬼市集」！間紙紮大屋由抬棺鬼抬住，一張地圖接一張地圖咁擺檔。", "通知：落魄村升級成「出殯巡遊・過勞鬼市集」！紙紮大屋由抬棺鬼抬著，一張地圖接一張地圖地擺攤。")],
-		["系統", T("而家喺「%s」開檔：生產台做貨、客人排隊買、賺冥幣、完成目標；打低主線 Boss 就可以拔營去下一張圖。" % nm, "現在在「%s」開攤：生產台做貨、客人排隊買、賺冥幣、完成目標；打倒主線 Boss 就能拔營去下一張圖。" % nm)],
+		["系統", LocF.t0("而家喺「%s」開檔：生產台做貨、客人排隊買、賺冥幣、完成目標；打低主線 Boss 就可以拔營去下一張圖。", "現在在「%s」開攤：生產台做貨、客人排隊買、賺冥幣、完成目標；打倒主線 Boss 就能拔營去下一張圖。", [nm])],
 	]
 	if moved.size() > 0:
-		l.append(["系統", T("你打通咗嘅地圖（%s）當已經拔營，留低嘅檔已經變咗分村。" % "、".join(moved), "你打通了的地圖（%s）視為已拔營，留下的攤位已變成分村。" % "、".join(moved))])
+		l.append(["系統", LocF.t0("你打通咗嘅地圖（%s）當已經拔營，留低嘅檔已經變咗分村。", "你打通了的地圖（%s）視為已拔營，留下的攤位已變成分村。", [LocF.join(moved) if not LocF.on() else LocF.join(moved.map(func(x): return LocF.s(x)))])])
 	l.append(["旁白", T("槐木、糯米由營地採集；棺材鋪出棺材板、包子鋪出普通包子；普通包子送去大屋隨身嘅「嘆氣蒸籠」先蒸得成壽包。原本條村嘅建築全部喺大地圖底嘅「營地」（向下拉就見），跟大屋一齊搬。", "槐木、糯米由營地採集；棺材鋪出棺材板、包子鋪出普通包子；普通包子送去大屋隨身的「嘆氣蒸籠」才蒸得成壽包。原本村子的建築全部在大地圖底部的「營地」（往下拉就看到），跟大屋一起搬。")])   # [chain] [camp]
 	return l
 
@@ -129,7 +129,7 @@ static func map_name(c: int) -> String:
 	if o is Dictionary and o.get("MAPS") is Array and c >= 0 and c < o.MAPS.size():
 		var n2 = o.MAPS[c].get("name")
 		if n2 is Array and n2.size() >= 2: return str(n2[0]) if DB.lang == "yue" else str(n2[1])
-	return T("第 %d 張圖" % (c + 1), "第 %d 張圖" % (c + 1))
+	return LocF.t0("第 %d 張圖", "第 %d 張圖", [c + 1])
 
 # ---------------- 2. 台 ----------------
 # 而家呢張圖嘅台（已解鎖）：[{sid, lv, workers:[gh...]}]
@@ -210,7 +210,37 @@ const BTXT := {
 }
 static func quest_disp(_q, p: Array) -> Array: return p   # 進度照舊（後院建築係真等級）
 
-static func quest_text(q) -> String: return _qx_unify(_quest_text(q), q)   # [qaudit] 全部入口（任務條、任務面板、完成提示、解霧提示）用同一套字
+static func quest_text(q) -> String:
+	if LocF.on(): return _quest_text_loc(q)   # [i18n] 外語：直接查整句譯文（譯文已係統一後嘅講法），唔對譯文做中文 replace
+	return _qx_unify(_quest_text(q), q)
+
+# [i18n] 外語版任務字：同 _quest_text 一樣揀句，但每句用原文 key 查表；野外王「先打低頭目」後綴照加
+static func _quest_text_loc(q) -> String:
+	var txt = str(J.gp(q, "text"))
+	var out = LocF.s(txt)
+	if on() and q is Dictionary:
+		var t = str(q.get("t", ""))
+		var n = int(J.num(q.get("n", 1)))
+		if QTXT.has(t): out = LocF.f(QTXT[t][1], [n])
+		elif t == "build" and BTXT.has(str(q.get("b", ""))): out = LocF.s(BTXT[str(q.b)][1])
+		elif t == "bLevel" and str(q.get("b", "")) == "house": out = LocF.f("紙紮大屋擴建到 %d 級（升級鬼宅／拔營／升台）", [n])
+		elif t == "bLevel" and str(q.get("b", "")) == "store": out = LocF.f("大屋倉庫擴到 %d 級（升級倉庫／拔營／升台）", [n])
+		elif t == "stage" and txt.begins_with("夜班巡陰"):
+			var sid = str(q.get("s", "")); var nm = sid
+			var CH = J.G.get("CHAPTERS"); var p2 = sid.split("-")
+			if CH is Array and p2.size() == 2 and int(p2[0]) - 1 < CH.size() and CH[int(p2[0]) - 1].get("stages") is Array and int(p2[1]) - 1 < CH[int(p2[0]) - 1].stages.size():
+				nm = str(CH[int(p2[0]) - 1].stages[int(p2[1]) - 1].get("name", sid))
+			out = LocF.f("出村迎戰：%s（%s）", [nm, sid])
+		elif t == "assign" and str(q.get("go", "")) == "bun": out = LocF.s("派小紙去包子鋪打工")
+		elif t == "assign": out = LocF.f("派 %d 隻鬼去打工（營地或者生產台）", [n])
+		if t == "stage":
+			var ZDq = load("res://game/zone/zone_data.gd")
+			var tg = ZDq.stage_target()
+			if tg.has("zid") and str(tg.get("sid", "")) == str(q.get("s", "")):
+				var bn = ZDq.boss_next(str(tg.zid))
+				if bn >= 0 and bn < int(tg.get("bi", 0)):
+					out += LocF.f("（先打倒%s）", [ZDq.bosses(str(tg.zid))[bn].get("n", ["", ""])[1]])
+	return out   # [qaudit] 全部入口（任務條、任務面板、完成提示、解霧提示）用同一套字
 # [qaudit] 合一地圖已經冇「營地」：統一換做村子；野外王任務：王前面仲有頭目要先打，講清楚
 static func _qx_unify(s: String, q) -> String:
 	s = s.trim_prefix("營地：").replace("營地或者生產台", "村子或者過勞鬼市集").replace("營地建造", "建造").replace("（營地招魂台）", "（招魂台）").replace("（營地化寶爐）", "（化寶爐）")
@@ -335,7 +365,7 @@ static func mv_offline() -> float:
 	if sc != null and sc.visible and float(r.coins) > 0.0 and sc.has_method("_show_card"): sc._show_card(r)
 	var st = J.G.get("Story")
 	if parts.size() and st != null:
-		J.mc(st, "queue", [{"style": "sys", "lines": [["系統", T("親，你離開咗 %d 小時 %d 分鐘。後院同過勞鬼市集都冇偷懶（最多計 8 小時，上層貨要有下層料先做得）", "親，你離開了 %d 小時 %d 分鐘。後院和過勞鬼市集都沒有偷懶（最多計 8 小時，上層貨要有下層料才做得）") % [int(secs / 3600), int(fmod(secs, 3600) / 60)]], ["旁白", T("離線收益：", "離線收益：") + "，".join(parts)]]}])
+		J.mc(st, "queue", [{"style": "sys", "lines": [["系統", T("親，你離開咗 %d 小時 %d 分鐘。後院同過勞鬼市集都冇偷懶（最多計 8 小時，上層貨要有下層料先做得）", "親，你離開了 %d 小時 %d 分鐘。後院和過勞鬼市集都沒有偷懶（最多計 8 小時，上層貨要有下層料才做得）") % [int(secs / 3600), int(fmod(secs, 3600) / 60)]], ["旁白", T("離線收益：", "離線收益：") + LocF.join(parts, "，")]]}])
 	return float(r.coins)
 
 # 每 0.5 秒（main.refresh）叫：同步虛擬等級、計數、員工

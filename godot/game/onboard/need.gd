@@ -82,7 +82,7 @@ static func hint(cost) -> String:
 	for x in ls:
 		var h = how(x.k)
 		parts.append(("%s %d" % [x.name, int(x.short)]) + (("（%s）" % h) if h != "" else ""))
-	return T("還差 ", "還差 ") + "，".join(parts)
+	return T("還差 ", "還差 ") + LocF.join(parts, "，")
 
 # ---------------- 任務 ----------------
 static func quest_cost(q) -> Dictionary:
@@ -155,7 +155,7 @@ static func chain_hint(cost: Dictionary) -> String:
 			if h == "" and str(kk) == "m_bao": h = how("bao")
 		else: h = how(kk)
 		parts.append("%s %d" % [nm, int(ceil(need - have))] + (("（%s）" % h) if h != "" else ""))
-	return "" if parts.is_empty() else T("還差 ", "還差 ") + "，".join(parts)
+	return "" if parts.is_empty() else T("還差 ", "還差 ") + LocF.join(parts, "，")
 
 # 任務條短句：「（缺棺材板 59→棺材鋪）」
 static func quest_short(q) -> String:

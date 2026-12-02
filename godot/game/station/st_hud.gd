@@ -90,7 +90,7 @@ static func draw_my(c: CanvasItem, ctx: Ctx, Tf: Dictionary) -> void:
 		var bw = minf(W / 2 - 38 * U, 26 * U * n + 70 * U); var bx0 = J.num(sc.x) + 8 * U; var by0 = H - 104 * U
 		var qs = minf(26 * U, (bw - 26 * U) / maxf(1.0, n - 0.4))
 		panel(c, bx0, by0, bw, 46 * U, "gold" if ready else "violet", Color(26 / 255.0, 18 / 255.0, 22 / 255.0, 0.9), U, 31)
-		var s = T("生人將至・%d秒後入場" % ceili(J.num(q.t)), "生人將至・%d秒後入場" % ceili(J.num(q.t))) if ready else T("生人將至 %d/%d" % [int(J.num(q.made)), n], "生人將至 %d/%d" % [int(J.num(q.made)), n])
+		var s = LocF.t("生人將至・%d秒後入場", "生人將至・%d秒後入場", [ceili(J.num(q.t))]) if ready else LocF.t("生人將至 %d/%d", "生人將至 %d/%d", [int(J.num(q.made)), n])
 		text(c, s, bx0 + 8 * U, bx0 * 0 + by0 + 14 * U, 11 * U, Color("#eadbbf"), "left", 3)
 		if ready: bar(c, bx0 + 6 * U, by0 + 40 * U, bw - 12 * U, 4 * U, 1 - J.num(q.t) / 90.0, Color("#d9a441"), Color("#c06a2c"), U)
 		var tt = Time.get_ticks_msec() / 1000.0
@@ -110,7 +110,7 @@ static func draw_my(c: CanvasItem, ctx: Ctx, Tf: Dictionary) -> void:
 	var e = J.num(s0.get("tapE")) if s0 is Dictionary and s0.get("tapE") != null else 100.0
 	var x = J.num(sc.x) + W - 150 * U; var y = H - 54 * U
 	bar(c, x, y, 140 * U, 8 * U, e / 100.0, Color("#8f1f1f"), Color("#b3372c"), U)
-	text(c, T("嚇人力 %d/100（撳路人）" % int(e), "嚇人力 %d/100（點路人）" % int(e)), x, y - 4 * U, 10.5 * U, Color("#eadbbf"), "left", 3.5, 700)
+	text(c, LocF.t("嚇人力 %d/100（撳路人）", "嚇人力 %d/100（點路人）", [int(e)]), x, y - 4 * U, 10.5 * U, Color("#eadbbf"), "left", 3.5, 700)
 	var f = Tf.get("tapFx")
 	if f is Dictionary:
 		f.t = J.num(f.t) + 1.0 / 30.0; var a = maxf(0, 1 - J.num(f.t) / 0.5); var col = Color(170 / 255.0, 10 / 255.0, 30 / 255.0, a)

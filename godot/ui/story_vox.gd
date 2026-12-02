@@ -25,6 +25,9 @@ static func mood_of(text: String) -> String:
 	if t == "": return ""
 	if t.begins_with("……") or t.ends_with("……"): return "sigh"
 	if t.find("嘻") >= 0 or t.find("哈哈") >= 0 or t.find("呵呵") >= 0: return "laugh"
+	if LocF.on():   # [i18n] 外語譯文嘅笑聲（譯者用法：英 hee／haha／heh、日 ホホ／ハハ／フフ、韓 히히／하하／호호），唔分大小寫
+		for w in ["haha", "hehe", "hee hee", "heh heh", "hoho", "ホホ", "ハハ", "フフ", "ヒヒ", "히히", "하하", "호호", "哈哈", "嘻嘻", "呵呵"]:
+			if t.findn(w) >= 0: return "laugh"
 	var e = t.substr(maxi(0, t.length() - 3))
 	if e.find("？") >= 0 or e.find("?") >= 0: return "q"
 	if e.find("！") >= 0 or e.find("!") >= 0: return "ex"

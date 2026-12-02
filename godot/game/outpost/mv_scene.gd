@@ -1997,7 +1997,7 @@ func _route_txt(sid: String) -> String:
 	if users.size():
 		var nm = []
 		for u in users.slice(0, 2): nm.append(MD.T(MD.st_def(u).get("n")))
-		return MD.S("rtt_up", "上層要料優先：%s 用緊，庫存未夠 %s 就入倉，夠咗先賣", "上層要料優先：%s 在用，庫存未夠 %s 就入倉，夠了才賣") % ["、".join(nm), M.qty(ceil(sim.buffer_of(mid, sid)))]
+		return MD.S("rtt_up", "上層要料優先：%s 用緊，庫存未夠 %s 就入倉，夠咗先賣", "上層要料優先：%s 在用，庫存未夠 %s 就入倉，夠了才賣") % [LocF.join(nm), M.qty(ceil(sim.buffer_of(mid, sid)))]
 	if mid == "m_shoubao": return MD.S("rtt_bun", "壽包：客人等緊就先擺櫃台，其餘一件入倉一件出售", "壽包：客人在等就先擺櫃台，其餘一件入倉一件出售")
 	if M.is_item(mid): return MD.S("rtt_item", "戰鬥道具：庫存未夠 %d 件就入倉", "戰鬥道具：庫存未夠 %d 件就入倉") % int(sim.ITEM_KEEP)
 	return MD.S("rtt_sale", "冇台用呢樣貨：全部擺櫃台賣", "沒有台用這樣貨：全部擺櫃台賣")
@@ -2009,7 +2009,7 @@ func _mat_ic(mid: String, sz: float) -> Control:
 func _starve_txt(miss) -> String:
 	var nm = []
 	for mid in (miss if miss is Array else []): nm.append(M.name(str(mid)))
-	return MD.S("starve", "斷料：缺 %s", "斷料：缺 %s") % "、".join(nm)
+	return MD.S("starve", "斷料：缺 %s", "斷料：缺 %s") % LocF.join(nm)
 
 func _v(x: float) -> String: return MD.fmt(x) if x >= 100.0 else ("%.1f" % x).trim_suffix(".0")
 

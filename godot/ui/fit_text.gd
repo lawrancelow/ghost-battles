@@ -41,6 +41,7 @@ func _refit() -> void:
 		if sb != null: avail -= sb.get_margin(SIDE_LEFT) + sb.get_margin(SIDE_RIGHT)
 	var fs = base_size
 	if avail > 4 and f != null:
-		var w = f.get_string_size(shown, HORIZONTAL_ALIGNMENT_LEFT, -1, base_size).x
+		var w = 0.0   # [i18n D] 多行字（升級\n冥幣 50）逐行量，唔好當一行
+		for ln in shown.split("\n"): w = maxf(w, f.get_string_size(ln, HORIZONTAL_ALIGNMENT_LEFT, -1, base_size).x)
 		if w > avail: fs = maxi(int(floor(base_size * avail / w)), int(ceil(base_size * min_ratio)))
 	if c.get_theme_font_size("font_size") != fs: c.add_theme_font_size_override("font_size", fs)

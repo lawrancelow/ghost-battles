@@ -65,7 +65,7 @@ static func _bubble(t: String, bg: Color, right := false) -> Control:
 const TABS := ["msg", "photo", "search", "note"]
 static func _phone(vb: VBoxContainer, Sc, n, tab: String, got) -> void:
 	var O = ops().OPS[J.str(n.d.k)]; var A = O.apps; var TAB = ops().TAB
-	_head(vb, L(n.d.name) + " " + L("的手機"), Sc)
+	_head(vb, LocF.nf("%s 的手機", [n.d.name], L(n.d.name) + " " + L("的手機")), Sc)   # [i18n] 新模板（英 %s's Phone）
 	var tb = HBoxContainer.new(); tb.add_theme_constant_override("separation", 4); vb.add_child(tb)
 	for k in TABS:
 		var b = UIKit.btn(L(TAB[k]), "gold" if k == tab else "", true); b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -100,7 +100,7 @@ static func _phone(vb: VBoxContainer, Sc, n, tab: String, got) -> void:
 	if got is Array and got.size():
 		var gs = []
 		for x in got: gs.append(L(x))
-		vb.add_child(_txt("[color=#ffd84a]%s%s[/color]" % [L("得到情報："), "、".join(gs)], 13))
+		vb.add_child(_txt("[color=#ffd84a]%s%s[/color]" % [L("得到情報："), LocF.join(gs)], 13))
 	var msgs = O.get("msgs")
 	if msgs is Array and msgs.size():
 		var s = UIKit.btn(L("傳訊息嚇他"), "gold"); s.pressed.connect(func(): J.cl(ops().compose, null, [Sc, n])); vb.add_child(s)
@@ -111,10 +111,10 @@ static func _opt(Sc, n, o, locked: bool, kind: String, list) -> Control:
 	var cd = J.num(J.cl(ops().cdOf, null, [Sc, n, o.id])); var poor = J.num(Sc.mana) < J.num(o.cost)
 	var sub := ""
 	if locked: sub = L("需要情報：") + L(ops().INTEL_NAME.get(J.str(o.need), o.need)) + L("（先看他的手機）")
-	elif cd > 0: sub = L("冷卻") + " %d " % ceili(cd) + L("秒")
+	elif cd > 0: sub = LocF.nf("冷卻 %d 秒", [ceili(cd)], L("冷卻") + " %d " % ceili(cd) + L("秒"))
 	else:
 		sub = L("陰氣") + " %d" % int(J.num(o.cost))
-		if not (J.t(o.get("trap")) or J.t(o.get("warm"))): sub += "・" + L("算「") + L(js("FEAR_WORD").get(J.str(o.type))) + "」"
+		if not (J.t(o.get("trap")) or J.t(o.get("warm"))): sub += LocF.nf("・算「%s」", [L(js("FEAR_WORD").get(J.str(o.type)))], "・" + L("算「") + L(js("FEAR_WORD").get(J.str(o.type))) + "」")
 	var t = ("[b][color=#ffcf6a]%s[/color][/b]\n" % L(o.who)) if J.t(o.get("who")) else ""
 	t += "%s\n[font_size=11][color=#a898c0]%s[/color][/font_size]" % [L(o.text), sub]
 	var b = Button.new(); b.custom_minimum_size = Vector2(0, 52); b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -136,7 +136,7 @@ static func _hint(t: String) -> RichTextLabel: return _txt("[font_size=12]%s[/fo
 
 static func _compose(vb: VBoxContainer, Sc, n) -> void:
 	var O = ops().OPS[J.str(n.d.k)]; var I = J.cl(ops().intel, null, [Sc, n.d.k])
-	_head(vb, L("傳訊息給") + " " + L(n.d.name), Sc)
+	_head(vb, LocF.nf("傳訊息給 %s", [n.d.name], L("傳訊息給") + " " + L(n.d.name)), Sc)
 	var body = _scroll(vb)
 	body.add_child(_hint("選冒充誰、傳什麼。對準他怕的、用上情報，嚇得最狠；選錯了可能反效果。"))
 	for o in O.msgs:
@@ -146,7 +146,7 @@ static func _compose(vb: VBoxContainer, Sc, n) -> void:
 
 static func _pc(vb: VBoxContainer, Sc, n) -> void:
 	var P = ops().OPS[J.str(n.d.k)].pc
-	_head(vb, L(n.d.name) + " " + L("的電腦"), Sc)
+	_head(vb, LocF.nf("%s 的電腦", [n.d.name], L(n.d.name) + " " + L("的電腦")), Sc)
 	var mon = PanelContainer.new(); mon.add_theme_stylebox_override("panel", UIKit.sb(Color("#0e1a2a"), 6, Color("#3a5a7a"), 2, Vector4(10, 8, 10, 8)))
 	var ls = ["[b]%s[/b]" % L(P.title)]
 	for l in P.lines: ls.append(L(l))

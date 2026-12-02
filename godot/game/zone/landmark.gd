@@ -172,7 +172,7 @@ static func place_lock(pid: String) -> String:
 	var s = spot(pid)
 	var lk = str(s.get("lock", "")) if s != null else ""
 	if lk.contains("第一章"): return L("打完第一章（餓鬼王）先開", "打完第一章（餓鬼王）才開放")
-	return lk if lk != "" else L("未開放", "未開放")
+	return LocF.s(lk) if lk != "" else L("未開放", "未開放")   # [i18n] 資料字外語查表（比較照用原文）
 static func place_dot(pid: String) -> bool:
 	if pid == "back": return place_dot("scare") or place_dot("tower")
 	var G = J.G.get("Guide")
@@ -321,7 +321,7 @@ static func tick(main) -> void:
 		var ns = []
 		for lm in NEWS: ns.append(name_of(lm))
 		NEWS.clear()
-		main.show_toast(L("發現新地方！", "發現新地方！") + "、".join(ns))
+		main.show_toast(L("發現新地方！", "發現新地方！") + LocF.join(ns))
 	if ret.is_empty() or main == null: return
 	var nv = main.get("village")
 	var hidden = nv == null or not nv.is_visible_in_tree() or main.get_node_or_null("WmRun") != null
