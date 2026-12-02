@@ -512,6 +512,7 @@ func _re_text(t: String, old_rev: Array):
 					for y in _iy: _ky[_iy[y]] = y
 				if _ky.has(k): return N(_ky[k])
 		return N(src)
+	if D.get("LANG_ZH", {}).has(t): return L(t)   # 粵語模式 L(粵語原句) 交出嘅就係原句本身（冇記低）
 	return null
 var _ky := {}   # key → 粵語原文（切去粵語時用）
 
