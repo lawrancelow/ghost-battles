@@ -1,0 +1,1590 @@
+{
+"problems": [],
+"orphans": [
+[
+"ko/batch1/names_item.json",
+"長臂凍檸茶",
+"긴 팔 아이스 라임티"
+],
+[
+"ko/batch1/names_item.json",
+"凍檸茶",
+"아이스 라임티"
+],
+[
+"ko/batch1/names_item.json",
+"伸手執檸檬",
+"손 뻗어 라임 줍기"
+],
+[
+"ko/batch2/quest.json",
+"quest.39f0c1b811",
+"겁쟁이 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.b00c0e8c50",
+"덜렁이 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.bf62d4cf13",
+"골초 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.72d1b1fd80",
+"술고래 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.6c07b5b95a",
+"노름꾼 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.3833a7e51d",
+"빚쟁이 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.732427a9fa",
+"목매단 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.89977234be",
+"머리 없는 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.f160d5667e",
+"백골정"
+],
+[
+"ko/batch2/quest.json",
+"quest.4d79abe875",
+"산도깨비"
+],
+[
+"ko/batch2/quest.json",
+"quest.0c93c27add",
+"야차"
+],
+[
+"ko/batch2/quest.json",
+"quest.d4eff4de16",
+"한발"
+],
+[
+"ko/batch2/quest.json",
+"quest.edf7c7910b",
+"맷돌 돌리는 귀신"
+],
+[
+"ko/batch2/quest.json",
+"quest.8b9e7efbc7",
+"찌르! 찌르르! 찌르르르르!"
+],
+[
+"ko/batch2/quest.json",
+"quest.7c072a330e",
+"전 줄 안 서도 돼요. 이 가게 제 거예요."
+],
+[
+"ko/batch2/quest.json",
+"quest.15297932b1",
+"……그러니까 내가 돈 낼 필요는 없다는 거죠?"
+],
+[
+"ko/batch2/quest.json",
+"quest.5c5450262b",
+"없어요."
+],
+[
+"ko/batch2/quest.json",
+"quest.a14c82b1a5",
+"보여요. 저를 보고 있네요."
+],
+[
+"ko/batch2/quest.json",
+"quest.6bdf1388a1",
+"괜찮아요. 마을에 가서 천천히 생각해요."
+],
+[
+"ko/batch2/quest.json",
+"quest.50dda76ede",
+"그럼 먹을 건 뭐 있어?"
+],
+[
+"ko/batch2/quest.json",
+"quest.4d24905356",
+"……(한참 생각한다) ……왜 이제 말해?"
+],
+[
+"ko/batch2/quest.json",
+"quest.1cc0a3d99e",
+"그분은 진작 퇴근했어요."
+],
+[
+"ko/batch2/quest.json",
+"quest.73f2ee0922",
+"그럼 왜 안 돌아와요?"
+],
+[
+"ko/batch2/quest.json",
+"quest.bf2f5a697c",
+"혹시 버려졌어요?"
+],
+[
+"ko/batch2/quest.json",
+"quest.6af74018de",
+"그럼 딱이네. 집에 가는 길 비춰 줄게."
+],
+[
+"ko/batch2/quest.json",
+"quest.fdf9fda02a",
+"그런데도 찍어요?"
+],
+[
+"ko/batch2/quest.json",
+"quest.9e1f5dd8c3",
+"out n개를 만들 때마다 in 1회 차감. 작업대가 out(lv)개를 산출할 때마다 in × out(lv)"
+],
+[
+"ko/batch2/quest.json",
+"quest.69cef998dd",
+"ci: 이동 마을이 몇 번째 맵에 도착해야 건설 가능한지(0부터 셈); cost: 건물 건설에 필요한 재료"
+],
+[
+"ko/batch2/quest.json",
+"quest.9835a7a9e6",
+"안개골 찻잎을 마른 우물물에 우린다. 라임이 고상가옥 밑으로 떨어지면 매낙이 팔을 두 길이나 쭉 늘려 주워 "
+],
+[
+"ko/batch2/quest.json",
+"quest.eea3b71517",
+"생고무 시트 한 장으로 대나무 종이를 감싸면 두 개를 불 수 있다. 바람 넣는 분은 물속에 있다. 하나 불 "
+],
+[
+"ko/batch3/story_p1.json",
+"story.b57dbf1fc4",
+"검은 그림자에 약함: 점(聻)이 온 줄 앎(귀신은 점을 무서워한다)"
+],
+[
+"ko/batch3/story_p1.json",
+"story.8d403c5b6d",
+"입김 안 통함: 떠다니는 데 이미 익숙함"
+],
+[
+"ko/batch3/story_p1.json",
+"story.f6b71982e3",
+"종이에 약함: 주인의 계약 쪽지"
+],
+[
+"ko/batch3/story_p1.json",
+"story.527d05fe03",
+"검은 그림자에 약함: 주인이 돌아온 줄 앎"
+],
+[
+"ko/batch3/story_p1.json",
+"story.bedcafb096",
+"무서운 표정 안 통함: 자기가 제일 좋아하는 장난"
+],
+[
+"ko/batch3/story_p1.json",
+"story.36005f06cd",
+"냉기 안 통함: 시체는 원래 차가움"
+],
+[
+"ko/batch3/story_p1.json",
+"story.fe736efd33",
+"무서운 표정에 약함: 흉내 낸 게 바로 그의 죽은 얼굴"
+],
+[
+"ko/batch3/story_p1.json",
+"story.4d5f7cb5c4",
+"전화 안 통함: 바로 전화 때문에 죽었음"
+],
+[
+"ko/batch3/story_p1.json",
+"story.a3300e7fa4",
+"냉기 안 통함: 자기도 쓰는 수법이라 안 무서움"
+],
+[
+"ko/batch3/story_p1.json",
+"story.a6f11fbed3",
+"종이 안 통함: 자기가 바로 종이"
+],
+[
+"ko/batch3/story_p1.json",
+"story.1100f4839a",
+"불빛 안 통함: 24시간 불 켜 놓고 근무함"
+],
+[
+"ko/batch3/story_p1.json",
+"story.d7a12b949f",
+"전화에 약함: ‘회사 일 때문에 못 가’라던 그 전화"
+],
+[
+"ko/batch3/story_p1.json",
+"story.1c3a6a5498",
+"무서운 표정에 약함: 못생겼다고 놀리는 줄 앎"
+],
+[
+"ko/batch3/story_p1.json",
+"story.f21eb7b581",
+"괴성 안 통함: 비명은 원래 그녀들의 전매특허"
+],
+[
+"ko/batch3/story_p1.json",
+"story.5698df74a9",
+"무서운 표정 안 통함: 자기도 쓰는 수법이라 안 무서움"
+],
+[
+"ko/batch3/story_p1.json",
+"story.294ebf546f",
+"종이 안 통함: 자기도 쓰는 수법이라 안 무서움"
+],
+[
+"ko/batch3/story_p1.json",
+"story.3131328f3d",
+"검은 그림자 안 통함: 산속 밤은 그녀의 안방"
+],
+[
+"ko/batch3/story_p1.json",
+"story.f22a6c204e",
+"불빛 안 통함: 자기도 쓰는 수법이라 안 무서움"
+],
+[
+"ko/batch3/story_p1.json",
+"story.890d45baf1",
+"20:04|엄마, 나 죽은 거지, 4D 복권 회사 매니저로 간 게 아니에요"
+],
+[
+"ko/batch3/story_p1.json",
+"story.62680fdef1",
+"20:04|거기서 아는 사람 많잖니"
+],
+[
+"ko/batch3/story_p1.json",
+"story.10131320e5",
+"20:05|안 맞아도 네 탓 안 한다"
+],
+[
+"ko/batch3/story_p1.json",
+"story.9133cb5c64",
+"21:10|맞았다!!! 0247!!!"
+],
+[
+"ko/batch3/story_p1.json",
+"story.7f433b7c19",
+"21:12|……진짜 맞았어요?"
+],
+[
+"ko/batch3/story_p1.json",
+"story.540c373659",
+"21:12|아빠가 앞으로 일주일에 세 번 너 보러 산소에 간대"
+],
+[
+"ko/batch3/story_p1.json",
+"story.8a94b026f8",
+"21:13|살아 있을 땐 한 달에 전화 한 통도 안 하셨으면서"
+],
+[
+"ko/batch3/story_p1.json",
+"story.e57c2ae8e4",
+"21:13|아빠 요즘 너 엄청 보고 싶어 한다"
+],
+[
+"ko/batch3/story_p1.json",
+"story.d23dd1f6ab",
+"21:14|다음 회차도 알려 달래"
+],
+[
+"ko/batch3/story_p1.json",
+"story.e524d44c48",
+"21:15|그리고 네 학자금 대출 고지서가 집으로 왔길래, 같이 태워 보냈다"
+],
+[
+"ko/batch3/story_p1.json",
+"story.c3ffacb658",
+"21:15|엄마, 그렇게까지 효도 안 하셔도 돼요"
+],
+[
+"ko/batch3/story_p2.json",
+"story.e764f3909c",
+"단톡방에는 ‘네’ 하고 보낸 답장 밑에 누군가 한 줄을 더 남겨 놓았다. ‘과탑이 간 김에 서식도 좀 맞춰 "
+],
+[
+"ko/batch3/story_p2.json",
+"story.a3d99efa12",
+"아무리 먹어도 배부르지 않은"
+],
+[
+"ko/batch3/story_p2.json",
+"story.1f203a9451",
+"《좌전·문공 18년》: ‘진운씨에게 못난 자식이 있었으니, 먹고 마시는 데 탐욕스럽고 재물을 탐하였다…… 천"
+],
+[
+"ko/batch3/story_p2.json",
+"story.88b0a92ecc",
+"너희 마을 찐빵, 한입에 다 먹어 치워 주지. 찜통도 안 남길 거다."
+],
+[
+"ko/batch3/story_p2.json",
+"story.b14b8dd771",
+"캄풍 땅속의 터줏대감"
+],
+[
+"ko/batch3/story_p2.json",
+"story.a94b387163",
+"내 머리 위에 집을 지으면서, 나한테 물어보기는 했냐?"
+],
+[
+"ko/batch3/story_p2.json",
+"story.e403056593",
+"강시 등급의 정점"
+],
+[
+"ko/batch3/story_p2.json",
+"story.630737544f",
+"강시 영감은 고작 칠품, 나는 일품이니라. 나를 보거든 무릎 꿇고 뛰어라."
+],
+[
+"ko/batch3/story_p2.json",
+"story.69ac37083b",
+"바나나 나무 밑의 그 애는 내 후배야. 걔가 배운 건 다 나한테서 배운 거지."
+],
+[
+"ko/batch3/story_p2.json",
+"story.8044eae7ed",
+"밤에 빛나며 나는 머리"
+],
+[
+"ko/batch3/story_p2.json",
+"story.9f7f2d58c9",
+"너희 그 페낭갈은 식초에 담가야 한다며? 난 필요 없어. 나 혼자 빛나거든."
+],
+[
+"ko/batch3/story_p2.json",
+"story.1d1b4b5596",
+"본작 오리지널: 저승그룹 지역 본부장이자 아복의 직속 상사. 말버릇은 ‘우리는 한 가족이다’. 절대 잘못을 "
+],
+[
+"ko/batch3/story_p2.json",
+"story.13cb91e70c",
+"우리는 한 가족이지. 그러니 오늘 밤은, 자네들 온 가족이 함께 야근일세."
+],
+[
+"ko/batch3/story_p2.json",
+"story.b09a34f8cb",
+"술만 마시면 행패 부리는"
+],
+[
+"ko/batch3/story_p2.json",
+"story.fe9716a7d2",
+"일본 오에야마 ‘슈텐동자’ 전설(《오토기조시》 등): 술을 즐기던 귀신의 왕으로, 미나모토노 요리미쓰 일행이"
+],
+[
+"ko/batch3/story_p2.json",
+"story.1bdd09dacd",
+"너희 마을 명물이 찐빵이라고? 난 술만 마신다. 찐빵은 안 먹어."
+],
+[
+"ko/batch3/story_p2.json",
+"story.fdda0f1fb2",
+"도련님, 종이 인형도 출근은 해야죠. 누굴 치라고 하시면, 그 사람을 칠게요."
+],
+[
+"ko/batch3/story_p2.json",
+"story.7da4b04b9c",
+"찐빵! 찐빵 있으면 따라간다! 찐빵 없으면…… 그래도 일단 따라간다!"
+],
+[
+"ko/batch3/story_p2.json",
+"story.92f918bbe9",
+"사장님, 한 번만 만질게요. 딱 한 번만요. 마을 물건은 절대 손 안 대요."
+],
+[
+"ko/batch3/story_p2.json",
+"story.a69e445a21",
+"본관은 이백 년을 뛰었느니라. 오늘은 특별히 본관과 함께 뛰도록 허하노라."
+],
+[
+"ko/batch3/story_p2.json",
+"story.a9a318e6a1",
+"호호호…… 회사 일 때문에 못 온다고? 그럼 내가 갈게."
+],
+[
+"ko/batch3/story_p2.json",
+"story.ac3b1fa224",
+"사람 안 뽑아요? 저 엄청 빨리 뛰어요. 못 믿겠으면 보세요!"
+],
+[
+"ko/batch3/story_p2.json",
+"story.6fb3be8b85",
+"빨리빨리, 이거 한 입만 물고 나 식초에 담그러 가야 돼!"
+],
+[
+"ko/batch3/story_p2.json",
+"story.912dc0b0cc",
+"젊은이, 싸우고 나서 마시게. 마시고 나면 아픈 것도 다 잊는다네."
+],
+[
+"ko/batch3/story_p2.json",
+"story.ec284e3d19",
+"아이고…… 내 허리야. 다들 좀 비켜. 나 내려간다."
+],
+[
+"ko/batch3/story_p2.json",
+"story.bca9aabe73",
+"(중년 남자의 모습으로 둔갑해 카운터 앞에 서서) 주인님이 말씀하시길…… 아니, 말이 틀렸군. 말씀하신 주인"
+],
+[
+"ko/batch3/story_p2.json",
+"story.ce64e7d68f",
+"어떤 사역마는 주인이 떠난 줄도 몰라. 마지막으로 받은 명령대로, 끝없이 계속하지."
+],
+[
+"ko/batch3/story_p2.json",
+"story.18c64adcc1",
+"모른다. 내가 아는 건, 그날 이후로 그 애가 단 한 번도 손을 멈춘 적이 없다는 것뿐."
+],
+[
+"ko/batch3/story_p2.json",
+"story.9b1e6c864f",
+"캄풍 분촌은 내가 지켜 주마. 이번엔 주인이 시킨 게 아니라, 내가 하겠다고 한 거다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.c62208d23f",
+"그건 나 줘. 이렇게 오래 썼으니, 그것도 이제 내 뼈나 마찬가지야."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e8529e077f",
+"……슬리퍼 한 켤레. 뼈로 자갈길 걸으면, 많이 아파."
+],
+[
+"ko/batch3/story_p3.json",
+"story.1088b4e4bc",
+"원래 내 모습이 이거였구나. 그 사람 흉내를 이십 년 냈더니, 내 얼굴도 잊어버렸어."
+],
+[
+"ko/batch3/story_p3.json",
+"story.ed4bccc6a2",
+"난 그 애를 보고, 그 애는 전화기를 봐. 그 전화, 삼 년째 한 번도 안 울렸어."
+],
+[
+"ko/batch3/story_p3.json",
+"story.07004330bc",
+"고객님, 하구 바나나 농장 장사 개시! 이 지역 특산품: 바나나잎, 자반 생선, 라임, 그리고 먼 곳에서 떠"
+],
+[
+"ko/batch3/story_p3.json",
+"story.0ad70ef7f2",
+"긴 팔 아이스 라임티 노점이 문을 열었다. 매낙은 한 잔을 만들 때마다 먼저 문 앞에 한 잔을 놓아두고, 그"
+],
+[
+"ko/batch3/story_p3.json",
+"story.ddc7633389",
+"라임 하나가 또 고상가옥 밑으로 굴러떨어졌다. 매낙은 팔을 여섯 미터 넘게 쭉 뻗어 주워 올렸다. 처음부터 "
+],
+[
+"ko/batch3/story_p3.json",
+"story.9099b19cc9",
+"계산대 위에 주문서 한 장이 놓여 있었다. 글씨가 무척 단정했다. ‘아이스 라임티, 당 빼고. 기다리는 사람"
+],
+[
+"ko/batch3/story_p3.json",
+"story.5e352f1024",
+"……오늘 밤 계산대에 등 하나 켜 둬. 그 아이스 라임티도 평소대로 만들고."
+],
+[
+"ko/batch3/story_p3.json",
+"story.db81cdb047",
+"문 앞의 그 아이스 라임티, 오늘 밤엔 제가 마셨어요. ……막은 신경 안 쓸 거예요."
+],
+[
+"ko/batch3/story_p3.json",
+"story.3e2dabf29c",
+"말 안 통해도 돼"
+],
+[
+"ko/batch3/story_p3.json",
+"story.fdca955e78",
+"더 안 찍어도 돼"
+],
+[
+"ko/batch3/story_p3.json",
+"story.9c5852b8b9",
+"마을 최고의 절전왕: 야간 근무 때 아무도 불을 안 켜려고 해서, 자기가 직접 불이 됐다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.b9fcf300a2",
+"누가 척하는지 한눈에 꿰뚫어 본다. 회의 때 그녀가 앞줄에 앉으면 다들 제일 긴장한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.ade4fe0b27",
+"천 년 도력은 장난이 아니야. 네 그 가면, 난 한눈에 꿰뚫어 봐."
+],
+[
+"ko/batch3/story_p3.json",
+"story.521b7dbd75",
+"대나무 통 속의 외주 직원"
+],
+[
+"ko/batch3/story_p3.json",
+"story.ce1cd37ecb",
+"대나무 통에 사는 게 익숙해서, 어디로 파견하든 너무 넓다고 투덜댄다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.8d0da5dda1",
+"대나무 통은 쪽방보다 좁아. 꺼내서 일 시켜 주면, 오히려 내가 고맙지."
+],
+[
+"ko/batch3/story_p3.json",
+"story.89812db9b1",
+"팔꿈치로 기는데 네가 걷는 것보다 빠르다. 절대 그녀랑 달리기 시합 하지 마라."
+],
+[
+"ko/batch3/story_p3.json",
+"story.18e09df09b",
+"늙은 게 아니라, 얼어서 그래"
+],
+[
+"ko/batch3/story_p3.json",
+"story.9703d004b8",
+"온몸이 흰 털이라 겨울엔 옷이 필요 없다. 여름엔 에어컨 쐬려고 줄을 서야 한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.8886ffcd87",
+"내 털이 하얘진 건 늙어서가 아니라, 얼어서 그래. 핫팩 있어?"
+],
+[
+"ko/batch3/story_p3.json",
+"story.439951fc58",
+"태워도 안 타고, 묻어도 안 썩어"
+],
+[
+"ko/batch3/story_p3.json",
+"story.3f203c83c7",
+"뼈가 쇠보다 단단하다. 접골원 선생도 그를 보면 돈을 돌려준다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.2658890802",
+"태워도 안 타고, 묻어도 안 썩어. 내 뼈는 네 사장 입보다 더 단단해."
+],
+[
+"ko/batch3/story_p3.json",
+"story.656ac291ab",
+"어디로 가도 다시 여기"
+],
+[
+"ko/batch3/story_p3.json",
+"story.f9e7ccd4f7",
+"출근길을 삼십 년째 잘못 들었는데, 계속 회사가 이사 간 줄 알았다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.81fae22456",
+"가 봐, 가 봐. 열 바퀴를 더 돌아도, 넌 결국 내 앞으로 돌아올 거야."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e77da73060",
+"행렬을 잃어버린 인솔자"
+],
+[
+"ko/batch3/story_p3.json",
+"story.1490aa0c9d",
+"옷장에 옷은 한 벌도 없고, 전부 가죽이다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.cdb983daa5",
+"마을에서 빨래를 널려면, 먼저 그녀가 오늘 외출하는지부터 물어봐야 한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.17152e255a",
+"허물 한 번 벗으면 또 새사람이야. 너희 인간들한텐 이런 복지 없지."
+],
+[
+"ko/batch3/story_p3.json",
+"story.222ed62c3a",
+"달만 보면 침을 흘린다. 추석에는 가둬 둬야 한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e13ff1a3e1",
+"내가 달을 한 입 베어 먹었거든. 오늘 밤 너희는 내가 어디 있는지 잘 안 보일 거야."
+],
+[
+"ko/batch3/story_p3.json",
+"story.6a1048681c",
+"언제나 독박 쓰는 신세"
+],
+[
+"ko/batch3/story_p3.json",
+"story.f35c383fc7",
+"온몸이 흠뻑 젖어 있다. 회사에 사고가 터질 때마다 그가 물에 뛰어들어 대신 뒤집어써야 하니까."
+],
+[
+"ko/batch3/story_p3.json",
+"story.07c34a9e40",
+"괜찮아요, 이 독박은 제가 쓸게요. 먼저들 가세요."
+],
+[
+"ko/batch3/story_p3.json",
+"story.a7d07e6a83",
+"곡식 까부는 키를 날개로, 절굿공이를 꼬리로 쓴다. 나는 모양은 볼품없어도, 날긴 난다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.ac4c12d245",
+"키를 날개 삼아도 날 수 있는데, 넌 일 안 할 핑계가 또 뭐가 있어?"
+],
+[
+"ko/batch3/story_p3.json",
+"story.248db7a755",
+"나무 꼭대기의 시가 타임"
+],
+[
+"ko/batch3/story_p3.json",
+"story.0571069bcc",
+"하루 종일 나무 꼭대기에 앉아 커다란 시가를 피운다. 내려오라고 하면, 다 피울 때까지 기다려야 한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.8efa981d88",
+"필리핀 민간의 카프레(Kapre): 큰 나무 위에 살며 온몸이 검은 털로 덮인 거대한 괴물로, 손에는 늘 커"
+],
+[
+"ko/batch3/story_p3.json",
+"story.7a053c33f3",
+"일단 앉아서 한 모금 피워. 싸움은 그렇게 서두를 거 없어."
+],
+[
+"ko/batch3/story_p3.json",
+"story.3b078a60dc",
+"등불 들고 밤마실 오는 백골"
+],
+[
+"ko/batch3/story_p3.json",
+"story.19de28ae90",
+"이 등불 들고 몇백 년을 걸었어. 너를 비췄다면, 운 좋은 줄 알아."
+],
+[
+"ko/batch3/story_p3.json",
+"story.3f23f88762",
+"옛 극장 괴수 영화 출신. 절뚝절뚝 걷는 건 붕대를 너무 꽉 감아서다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.c38e4c1c6f",
+"붕대 감은 지 삼천 년인데 아직도 실밥을 못 뽑았어. 너희 병원 예약 대기, 진짜 너무하다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.73531c6345",
+"청명절에 태워 보낸 것. 월 요금도 약정도 없지만, 신호가 잡혔다 안 잡혔다 한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.5ba27f4076",
+"홍콩식 종이 제물: 청명절 성묘 때 조상께 태워 보내는 종이 휴대폰. 제2장에서 엄마가 태워 보낸 게 바로 "
+],
+[
+"ko/batch3/story_p3.json",
+"story.66686b9475",
+"종이로 만든 거라 번호판도, 기름도, 보험도 없다. 내리막에서 제일 빠르다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.23d8b58d96",
+"홍콩식 종이 제물: 조상이 타고 다니시라고 태워 보내는 종이 자동차. 제5장에서 엄마가 태워 보낸 ‘종이 스"
+],
+[
+"ko/batch3/story_p3.json",
+"story.8505a9a210",
+"종이 차도 교통 법규는 지켜야지. 근데 오늘 밤은 상향등 켤 거야."
+],
+[
+"ko/batch3/story_p3.json",
+"story.5fb8e37fd0",
+"수령하셨으면 반품 불가"
+],
+[
+"ko/batch3/story_p3.json",
+"story.a149d08bb2",
+"이승에서 태워 보낸 물건은 전부 그의 손을 거친다. 택배가 타서 재가 돼도 그대로 배송한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.a46eddf93f",
+"본작 오리지널 캐릭터: 저승그룹 물류팀. 이승의 유족이 태워 보낸 종이 공예품과 옷가지를 수취인 귀신에게 전"
+],
+[
+"ko/batch3/story_p3.json",
+"story.594c0c505c",
+"수령하셨으면 반품 불가. 배송 누락은 제가 책임집니다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.299fc037ee",
+"세 받을 집이 있으니 일 안 해도 된다. 아쉽게도 소유권은 이승에 있다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.3f7dcc9d1b",
+"삼 층 반에 옥상까지, 태워 보냈으니 대출도 없어. 폼 나지?"
+],
+[
+"ko/batch3/story_p3.json",
+"story.75587d2a8b",
+"펜 한 자루, 도장 하나. 결재해 줄지 말지는 전부 그의 기분에 달렸다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.ed26896339",
+"서류 한 칸 틀렸네요. 반려입니다. 다시 줄 서세요. 협상 없습니다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.a09bdbf64e",
+"번호표 나눠 주고, 도장 찍고, 번호 부르고. 삼백 년을 했는데 승진은 한 번도 못 했다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.11f67c0a15",
+"본작 오리지널 캐릭터: 이웃 떨이마을의 출입구 경비. 제일 중요한 건 ‘등록’이다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.bcba5d96b4",
+"등록했어요? 등록 안 했으면, 전원 출입구에 서 계세요."
+],
+[
+"ko/batch3/story_p3.json",
+"story.d36e8e964e",
+"한번 입을 열면 멈추질 않는다. 상대가 자기가 뭘 하려던 건지 잊어버릴 때까지 떠든다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.bb69da8735",
+"제 머리를 든 택배 기사"
+],
+[
+"ko/batch3/story_p3.json",
+"story.897fd1dd0f",
+"머리를 손에 들고 다녀서 시야가 제일 넓다. 목도리를 하려면 따로 사야 한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e75c36556b",
+"내 손에 든 머리가 방금 네 이름을 불렀어. 알아서 조심해."
+],
+[
+"ko/batch3/story_p3.json",
+"story.a844513afb",
+"저승 로비에서 번호표를 팔백 년째 나눠 주는데, 아직도 줄의 시작을 못 찾았다. 새치기하는 놈은 전부 뿔로 "
+],
+[
+"ko/batch3/story_p3.json",
+"story.dd02af839d",
+"저승차사 근무 중. 예약 없으면 전부 줄 서요. 새치기하면 뿔로 들이받아 내보냅니다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.d3f0c04ed5",
+"신입 귀신 심사를 팔백 년째 하고 있다. ‘일’이라는 말만 들리면 바로 장부를 덮는다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.85b46a2c41",
+"명부에 이름 있으면 아무리 빨리 뛰어도 소용없어. 난 발굽이 넷이거든."
+],
+[
+"ko/batch3/story_p3.json",
+"story.b812afc4d0",
+"추적하는 도깨비불 세 개로 나뉘어 목표 셋을 공격한다. 날아다니는 적도 맞히고, 숨어 있는 적도 비춰 낸다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.b73325f77a",
+"여우불이 비추면 분신이든 은신이든 전부 정체가 드러나고, 가짜는 한 대 더 맞는다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.5c352372eb",
+"대나무 통에서 튀어나와 주문을 외는 적에게 덤벼든다. 너무 물어 대서 뭘 쓰려던 건지 잊어버리게 한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.7a761c227c",
+"체력이 가장 적은 적에게 기어가 바닥에 끌어 넘어뜨린다. 체력이 충분히 낮으면 즉시 처형한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.a7e37828d3",
+"제자리에 버티고 서서 모든 공격을 받아 낸다. 주변의 덜 죽은 적과 소환된 적은 전부 흩어 버린다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.7d78006910",
+"범위 안의 적이 제자리를 맴돌다 벽에 부딪혀 걸음이 느려진다. 바닥의 발자국이 숨어 있는 적을 드러낸다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.22e78c281a",
+"구리 방울이 울리면 시체가 변한 적과 소환된 적이 전부 그 자리에 굳는다. 체력이 얼마 안 남은 적은 그대로"
+],
+[
+"ko/batch3/story_p3.json",
+"story.5bd461fdd5",
+"상대의 가죽을 벗겨 낸다. 버프와 위장이 원래대로 돌아가고, 잠시 입을 열지 못한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.115900203f",
+"적진에 찬비를 뿌린다. 비를 맞은 적은 느려지고, 기세가 계속 빠져나간다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.b5f5b305eb",
+"꼬리로 앞쪽 넓은 범위를 휩쓸어, 상처에 독을 스며들게 하고 피를 빨아 자신을 회복한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.2269596a1d",
+"손을 뻗어 후열에서 하나를 끌어내린다. 체력이 충분히 낮으면 그대로 대신 빠질 사람으로 끌고 간다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.914f19c928",
+"하늘로 솟구쳐 비행 적 무리에 부딪친다. 맞은 적은 전부 땅으로 떨어진다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.a0920bbf5f",
+"시가 연기 고리"
+],
+[
+"ko/batch3/story_p3.json",
+"story.d69bbb808f",
+"시가 연기 고리를 뿜어 아군을 감싼다. 고리 안의 아군은 홀림에 걸리지 않고, 고리 밖의 적은 연기를 들이마"
+],
+[
+"ko/batch3/story_p3.json",
+"story.0bd27d3066",
+"등롱을 치켜들어 후열의 적 하나를 비추고 공격한다. 그 적은 이후 받는 피해가 20% 늘어난다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.3a0cf1a72d",
+"붕대를 휘둘러 주변 한 바퀴를 묶는다. 꼼짝 못 하게 묶고, 체력 낮은 적은 하는 김에 포장해서 가져간다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e1a9c9c6d3",
+"전화를 연달아 몇 통 건다. 받은 적은 그대로 얼어붙어 스킬을 쓰지 못한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.80818de2ab",
+"상향등을 켜고 적진을 일직선으로 돌파하며 두 번 들이받는다. 숨어 있던 적은 전부 드러난다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.f6c020fc83",
+"후열로 택배 하나를 원거리 투척한다. 상대의 체력이 충분히 낮으면 일격에 저세상으로 보내 버린다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.f029b9f650",
+"반려"
+],
+[
+"ko/batch3/story_p3.json",
+"story.810fcf5b11",
+"큰 도장 쾅: 소환된 적과 시체가 되살아난 적은 일괄 ‘반려’. 숨어 있던 적은 즉시 정체가 드러난다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.17ad7f42c7",
+"번호표를 나눠 주고 번호를 부른다. 아군은 체력을 회복하고, 적은 번호 부르는 소리에 인내심이 바닥나 기세를"
+],
+[
+"ko/batch3/story_p3.json",
+"story.9ff2e69b65",
+"호루라기를 불어 막아선다. 주변 적은 전부 그에게 등록을 해야 하고, 달려들던 적은 즉시 다리가 풀린다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e39413dbe2",
+"가장 사나운 적에게 달라붙어 영업을 한다. 그 적은 3초 동안 아무 스킬도 쓰지 못한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.50f876fccc",
+"가장 강한 적의 이름을 외치고, 척추 채찍으로 두 번 연달아 후려친다. 방어 파괴에 처형까지."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e550f48b3e",
+"공동묘지에 흩어진 뼈. 부숴 놓으면 다시 작은 놈 몇 개로 조립된다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.0afe67068d",
+"태워 보냈지만 탈 사람이 없는 종이 말. 싸움이 시작되면 곧장 후열로 돌진한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.83832c33df",
+"강가의 물 괴물. 물속에서 튀어나와 사람을 물로 끌어들인다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.609cefbb59",
+"온몸에 붉은 옷을 입은 원귀. 그녀 근처에 서 있으면 기세조차 오르지 않는다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.5a9dd20103",
+"사장 심부름 다니는 꼬마 귀신. 한 번 부르면 동료 몇을 더 불러온다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.fc38c10347",
+"막 죽어서 아직 상황 파악이 안 된 새 귀신. 아직 무서운 걸 몰라서, 처음 몇 초는 겁줘도 소용없다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.28dfdefc8e",
+"흑무상과 백무상이 함께 출전: 전장의 적 전체를 놀라 튀어 오르게 한 뒤 세게 내리꽂는다. 내리꽂힌 적은 다"
+],
+[
+"ko/batch3/story_p3.json",
+"story.fe8f313454",
+"결재관＋순번 대기 직원 함께 출전: 적이 소환한 것도 줄을 서야 해서 소환 간격 +50%. 아군 체력 회복 "
+],
+[
+"ko/batch3/story_p3.json",
+"story.75d6453070",
+"강시 몰이꾼이 방울을 흔들고 강시 영감이 따라 뛴다: 일직선으로 세 번 연속 도약. 경로상의 적은 전부 놀라"
+],
+[
+"ko/batch3/story_p3.json",
+"story.80b6dabc1e",
+"민간 강시 등급: 흰 털 강시 → 한발. 강시 영감은 칠품 관리 강시"
+],
+[
+"ko/batch3/story_p3.json",
+"story.b3fd6aca21",
+"사역마 아무나 2마리: 소환물・분신 지속 시간 +50%. 아무나 3마리: 아군이 쓰러지면 사역마 공격력 +2"
+],
+[
+"ko/batch3/story_p3.json",
+"story.785536db67",
+"갓파가 물을 끼얹고 감전사 귀신이 방전: 전장 전체 연쇄 감전. 젖은 적은 피해 ×2."
+],
+[
+"ko/batch3/story_p3.json",
+"story.7262932e9c",
+"머리 두 개가 함께 굴러간다: 일직선으로 관통. 맞은 적은 자동으로 둘라한의 호명 대상이 된다(취약 25%)"
+],
+[
+"ko/batch3/story_p3.json",
+"story.2001b3e7c5",
+"엄마가 태워 보낸 것"
+],
+[
+"ko/batch3/story_p3.json",
+"story.3ba9bd54d1",
+"홍콩식 종이 제물. 본작에서 엄마가 태워 보낸 하인, 휴대폰, 스포츠카"
+],
+[
+"ko/batch3/story_p3.json",
+"story.1b2857c8ce",
+"둘이 함께 장난: 전장의 적 전체가 2.5초 동안 맴돈다(갈팡질팡하며 공격하지 못함)."
+],
+[
+"ko/batch3/story_p3.json",
+"story.4f9d0ee705",
+"둘이 함께 출전: 이동 속도 +20%. 전투 시작 후 5초 동안 적의 기세가 오르지 않는다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.7cb5800971",
+"얼어 죽은 귀신의 사인: 슬리퍼 신고 일본에 눈 구경 갔다가 유키온나를 만났다"
+],
+[
+"ko/batch3/story_p3.json",
+"story.ce90630ad9",
+"유키온나가 입김을 불고 얼어 죽은 귀신이 재채기: 전장 전체 1.5초 빙결. 얼어붙은 적은 체력 회복 정지."
+],
+[
+"ko/batch3/story_p3.json",
+"story.3a937ce152",
+"아메온나가 비를 뿌리고 카사오바케가 튀어나온다: 주변 한 바퀴의 적이 비에 젖어 느려지고, 기세 30 손실."
+],
+[
+"ko/batch3/story_p3.json",
+"story.0c3f3baeab",
+"외발로 선 화재 위험 요소"
+],
+[
+"ko/batch3/story_p3.json",
+"story.cacdb88f97",
+"난 외발로 서도 끄떡없지. 너희 진형은 글쎄다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.a4ef8dad11",
+"누가 옳은 말을 하면 그놈한테 달려든다. 말다툼할 땐 절대 제일 옳은 사람이 되지 마라."
+],
+[
+"ko/batch3/story_p3.json",
+"story.3af0c8c439",
+"누가 자기가 옳대? 앞으로 나와. 그놈부터 문다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.3af96e84b5",
+"일 년 내내 바다 밑에서 자다가, 섣달그믐에야 일어나 출근한다. 사람들이 폭죽 터뜨리고 붉은 종이 붙이는 걸"
+],
+[
+"ko/batch3/story_p3.json",
+"story.e638292e0e",
+"일 년에 딱 하루 출근하는데, 그게 오늘이야. 빨리 저것들 해치우자."
+],
+[
+"ko/batch3/story_p3.json",
+"story.5a70d4c87b",
+"숨 한 번 내쉬면 빌딩이 한 줄로 생겨난다. 아쉽게도 사용 승인을 받은 건물은 하나도 없다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.ba034b18df",
+"내가 숨 한 번 내쉬면 너도 살 집이 생겨. 단, 소유권은 포함 안 돼."
+],
+[
+"ko/batch3/story_p3.json",
+"story.2fa81cc42b",
+"전장 뒷정리 전문. 정리하고 나서 하는 김에 먹어 치운다. 청소비는 받은 적이 없다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.bd12189134",
+"싸움 끝나면 뒷정리는 내가 할게. 바닥에 있는 건 내가 다 맡지."
+],
+[
+"ko/batch3/story_p3.json",
+"story.d42730337e",
+"삭은 뼈, 이장을 바라다"
+],
+[
+"ko/batch3/story_p3.json",
+"story.630ee7c507",
+"오랜 세월 억지로 남의 일을 해 왔다. 가장 큰 소원은 누군가 뼈를 수습해 이장해 주는 것."
+],
+[
+"ko/batch3/story_p3.json",
+"story.ebcf0d4422",
+"내 뼈를 고향으로 보내 줘. 그럼 네 사람들을 찾아다 줄게."
+],
+[
+"ko/batch3/story_p3.json",
+"story.79354d933f",
+"기름값 안 드는 탈것"
+],
+[
+"ko/batch3/story_p3.json",
+"story.a4b03e0136",
+"태워 보낸 그날이 곧 새 차 뽑은 날. 등록비도 기름도 필요 없지만, 비를 제일 무서워한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.bedbd05a31",
+"태워 보냈으면 새 차야. 등록비도 없고, 기름도 안 넣어."
+],
+[
+"ko/batch3/story_p3.json",
+"story.6ca70bb4d4",
+"밤이면 머리가 혼자 거리 구경을 나갔다가 아침에야 돌아온다. 누가 친절하게 이불을 목 위까지 덮어 주는 게 "
+],
+[
+"ko/batch3/story_p3.json",
+"story.b9c2427c2d",
+"내 머리가 거리 구경 좀 다녀올게. 몸은 남아서 너 대신 지켜 줄 테니까."
+],
+[
+"ko/batch3/story_p3.json",
+"story.733a525441",
+"분명히 네 눈앞에 있는데"
+],
+[
+"ko/batch3/story_p3.json",
+"story.3eabcf9b7d",
+"네가 열쇠를 삼십 분이나 찾았는데 사실 책상 위에 있었지— 그때 그가 네 등 뒤에 서 있었다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.90eb0db7a7",
+"분명 날 보고 있는데, 왜 안 보이는 걸까? 이상하지 않아?"
+],
+[
+"ko/batch3/story_p3.json",
+"story.807acbd116",
+"무슨 말을 해도 아무도 못 알아들음"
+],
+[
+"ko/batch3/story_p3.json",
+"story.6f103a47fd",
+"회의에서 한 시간을 꼬박 떠들었는데 알아들은 사람이 하나도 없다. 본인도 모른다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.c6a98561a0",
+"우물우물…… “받아 줘서 고맙다”고 한 건데, 못 알아들었어?"
+],
+[
+"ko/batch3/story_p3.json",
+"story.e8b145d1c8",
+"사람만 보면 어깨를 툭 친다. 치고 나서 네가 돌아보면, 그는 이미 거기 없다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.7866c18fbd",
+"민간 속설: 사람의 정수리와 양어깨에는 ‘양화’가 하나씩 켜져 있다(속칭 ‘세 개의 등불’). 밤길에 누가 "
+],
+[
+"ko/batch3/story_p3.json",
+"story.058f76cca6",
+"어이, 형씨. (툭) ……어라, 네 등불 꺼졌네."
+],
+[
+"ko/batch3/story_p3.json",
+"story.d9d6ef8e34",
+"한밤중에 택시를 잡아 타고는 “저 앞에요”라고만 한다. 내리고 나서야 기사는 받은 돈이 지전이라는 걸 알게 "
+],
+[
+"ko/batch3/story_p3.json",
+"story.076828060b",
+"기사님, 저 앞까지요. 거스름돈은 됐어요."
+],
+[
+"ko/batch3/story_p3.json",
+"story.17105fec9e",
+"닭다리 대접할게(사실은 메뚜기)"
+],
+[
+"ko/batch3/story_p3.json",
+"story.4065b899f1",
+"손님 대접이 극진해서 사람을 산에 불러 닭다리를 먹인다. 다 먹고 나서야 메뚜기였다는 걸 안다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e9ffd28f84",
+"자, 닭다리 대접할게. 다 먹으면 산에 같이 산책 가자."
+],
+[
+"ko/batch3/story_p3.json",
+"story.d598f748f8",
+"일본 기후현 히다 일대의 전설: 회오리바람 속의 가마이타치는 셋이 한 조로, 하나가 사람을 넘어뜨리고, 하나"
+],
+[
+"ko/batch3/story_p3.json",
+"story.aacdc55de0",
+"우리 삼 형제, 밀고, 베고, 약 바르고. 원스톱 서비스야."
+],
+[
+"ko/batch3/story_p3.json",
+"story.5cd31548ab",
+"길 한가운데 서서 꿈쩍도 안 한다. 지나가려면 막대기로 그의 벽 밑동을 쓸 줄 알아야 한다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.b80f36fc72",
+"일본 규슈(지쿠젠, 부젠 일대) 전설: 밤길 앞에 갑자기 보이지 않는 벽이 나타나 좌우 어디로도 돌아갈 수 "
+],
+[
+"ko/batch3/story_p3.json",
+"story.d9749538fb",
+"앞에 길 없어. 지나가려면 내 발을 두드려 봐. 제대로 된 데를 두드려야 해."
+],
+[
+"ko/batch3/story_p3.json",
+"story.8c23827fb9",
+"더러울수록 신난다. 욕실 청소를 마다하지 않아서 마을에서 제일 인기 많은 직원이다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.e29ab81ac1",
+"더러울수록 난 신나. 마음껏 어질러."
+],
+[
+"ko/batch3/story_p3.json",
+"story.96b14bd8e8",
+"자고 일어나면 반대편"
+],
+[
+"ko/batch3/story_p3.json",
+"story.df53440d1a",
+"남의 베개를 뒤집어 놓는 게 전문이다. 자고 일어났더니 머리와 발이 뒤바뀌어 있다면, 그가 다녀간 것이다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.270b101f27",
+"자고 일어났는데 여기가 어딘지 모르겠다고? 고마워할 거 없어. 내가 한 거니까."
+],
+[
+"ko/batch3/story_p3.json",
+"story.0cb6e5e65f",
+"팔에 눈이 가득 돋은 소매치기"
+],
+[
+"ko/batch3/story_p3.json",
+"story.ac08e4f4a6",
+"팔에 눈이 백 쌍도 넘게 달려서, 누가 숨든 다 보인다. 아쉽게도 너무 많이 봐서 밤마다 잠을 못 잔다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.6551ce92b3",
+"나한테 눈이 백 쌍도 넘게 있거든. 누가 숨든 다 보여."
+],
+[
+"ko/batch3/story_p3.json",
+"story.adb9958c7f",
+"한 번 비춰 보면 다시는 못 봄"
+],
+[
+"ko/batch3/story_p3.json",
+"story.64f8f6443f",
+"낡은 구리 거울. 네 본모습을 비춰 낸다. 마을에서 그와 같이 사진 찍겠다는 사람이 없다."
+],
+[
+"ko/batch3/story_p3.json",
+"story.98b8dc4174",
+"일단 한번 비춰 봐. 비춰 보면 네가 뭔지 알게 될 테니까."
+],
+[
+"ko/batch3/story_p3.json",
+"story.576a63ad68",
+"날 내버려 둬"
+],
+[
+"ko/batch3/story_p3.json",
+"story.1dd88a214c",
+"똥개의 몸에 중년 직장인의 얼굴. 쳐다보면, 내버려 두라고 한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.942a77a27e",
+"날 내버려 둬. 설 자리는 알아서 찾을게."
+],
+[
+"ko/batch3/story_p4.json",
+"story.8576b4025e",
+"소머리에 거미 다리 한 무더기. 걸음은 빠른데 바지 사기가 힘들다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.c14745c991",
+"소머리도 나, 거미 다리도 나. 바지는 어떻게 고르냐고 묻지 마."
+],
+[
+"ko/batch3/story_p4.json",
+"story.804a9131f9",
+"늙은 고양이는 안 죽으면 갈라진다"
+],
+[
+"ko/batch3/story_p4.json",
+"story.18e87c9528",
+"아주 오래 키운 고양이라 꼬리가 두 갈래로 갈라졌다. 일 시키면 계속 자지만, 바닥에 쓰러진 녀석들한테 일 "
+],
+[
+"ko/batch3/story_p4.json",
+"story.11d64c6396",
+"야옹. 쓰러진 애들은 내가 일으켜서 한 바퀴 더 돌릴게."
+],
+[
+"ko/batch3/story_p4.json",
+"story.df60176c2b",
+"낮에는 평범한 직장인인데, 퇴근 시간만 되면 호랑이로 변한다. 사장도 감히 야근하라는 말을 못 한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.958806768b",
+"퇴근 시간만 되면, 난 사람이 아니라 호랑이야."
+],
+[
+"ko/batch3/story_p4.json",
+"story.5ee4f87751",
+"물구나무로 걷는 불덩이"
+],
+[
+"ko/batch3/story_p4.json",
+"story.97b8bcd4f0",
+"두 손으로 물구나무를 서서 걷고 두 발은 하늘을 향한다. 지나가는 곳마다 다들 불꽃놀이하는 줄 안다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.e495b6f1d7",
+"물구나무로 걷는 건 멋 부리는 게 아니야. 내 발이 진짜 위에 달려 있어."
+],
+[
+"ko/batch3/story_p4.json",
+"story.ad037e4e79",
+"얻어 타고 돈은 안 냄"
+],
+[
+"ko/batch3/story_p4.json",
+"story.2fea333288",
+"한밤중에 남의 오토바이 뒷자리만 골라 탄다. 갑자기 오토바이가 무거워졌다면, 그가 올라탄 거다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.6ddeae6417",
+"말레이어 bonceng(본쳉)은 오토바이 뒷자리에 얻어 타는 것을 말한다. 2011년 말레이시아 코미디 공포"
+],
+[
+"ko/batch3/story_p4.json",
+"story.2b7abc1a19",
+"태워 줘. 가는 길이잖아. 나 엄청 가벼워……진짜로."
+],
+[
+"ko/batch3/story_p4.json",
+"story.af0bf04b7c",
+"야생 바나나 나무에 산다. 배고픈 이는 나무 아래 와서 앉으면 된다. 단, 절대 그녀의 나무를 베지 말 것."
+],
+[
+"ko/batch3/story_p4.json",
+"story.2b05b6f10e",
+"배고프면 나무 아래 와서 앉아. 바나나는 먹어도 먹어도 남아."
+],
+[
+"ko/batch3/story_p4.json",
+"story.4bf79801cc",
+"상반신은 야간 근무, 하반신은 집에서 문 지키기. 퇴근하면 제때 돌아가서 다시 붙여야 한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.edf7126d9f",
+"하반신은 여기서 자리 맡고, 상반신은 일하러 간다. 분업이지."
+],
+[
+"ko/batch3/story_p4.json",
+"story.7a7ea96d23",
+"개밋둑에 사는 작은 노인. 지나가면서 “실례합니다” 한마디 안 하면, 그는 당신을 기억해 둔다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.1d91d4d4f2",
+"Tabi tabi po? 좋아, 예의 바르군. 지나가. 말 안 한 너, 거기 서."
+],
+[
+"ko/batch3/story_p4.json",
+"story.dec22c6673",
+"도깨비방망이를 들고 다니며 두드리기만 하면 뭐든 나온다. 씨름하자고 조르는 걸 제일 좋아하고, 지면 인정을 "
+],
+[
+"ko/batch3/story_p4.json",
+"story.7e08a81ce2",
+"이사할 때 일꾼 필요 없음"
+],
+[
+"ko/batch3/story_p4.json",
+"story.234af54de6",
+"그릇이며 접시며 의자가 저절로 날아다니고, 그는 옆에서 두 손 펼치고 모르는 척한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.b02ec5159a",
+"내가 던진 거 아니야. 저것들이 알아서 날아간 거라고."
+],
+[
+"ko/batch3/story_p4.json",
+"story.5210c148e7",
+"적진에 괴상한 불을 지펴, 불 속에 선 적을 천천히 태운다. 종이로 만든 녀석은 특히 빨리 탄다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.cc97ef4050",
+"가장 강한 적에게 달려들어 보호막을 물어뜯고, 덤으로 자신을 회복한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.20d7615c0a",
+"섣달그믐이 되면 모두가 그 녀석만 쳐다본다: 주변 적을 도발하고 자신은 가죽을 한 겹 두른다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.8cf7b84a2a",
+"환영을 토해 낸다: 건물을 본 적은 길을 잘못 들고, 기세도 흩어진다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.5a489d3caf",
+"체력이 가장 적은 적에게 달려들어, 일정 수준까지 깎이면 바로 거둬 가고 자신도 회복한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.5361712f75",
+"가장 크게 다친 아군을 회복하고, 혼 되돌리기 1회를 미리 예약해 둔다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.f135812abc",
+"종이 말 두 필이 적진을 일직선으로 돌파해, 부딪힌 적은 전부 다리가 풀린다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.9d87323019",
+"머리가 날아가 가장 먼 적을 물고, 몸은 제자리에 남아 적을 끌어들인다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.ae1e4c5eb1",
+"가장 강한 상대의 눈을 가린다: 엉뚱한 데로 걷게 하고, 공격을 끊고, 넘어뜨리기까지."
+],
+[
+"ko/batch3/story_p4.json",
+"story.2f4d8f2170",
+"진흙을 한입 내뿜어, 주변 적이 한동안 기술 이름을 외치지 못한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.cc2bdf8f3c",
+"상대 어깨 위의 등불을 쳐서 끈다: 버프와 보호막이 함께 사라지고, 빈사 상태면 바로 거둬 간다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.52ee149dc7",
+"택시를 잡아 적 후열로 곧장 날아가 공격을 끊는다. 요금은 그대로 받는다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.9ddc5cae43",
+"적의 입에 ‘닭다리’를 쑤셔 넣는다: 선 채로 먹고, 다 먹으면 다리가 풀리고 기세까지 사라진다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.0c07418bec",
+"벽을 세운다: 돌진해 온 적은 부딪혀 넘어지고, 주변 적은 전부 그 녀석만 노리게 된다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.64b89ddf07",
+"후열의 적 하나를 앞으로 ‘뒤집어’ 데려온다. 자다 깬 그는 여기가 어딘지 모른다. 빈사 상태면 혼이 몸으로"
+],
+[
+"ko/batch3/story_p4.json",
+"story.cd49cb3d9b",
+"백몇 쌍의 눈이 한꺼번에 뜬다: 전장에 숨은 적은 즉시 정체가 드러나고, 아군의 명중률이 오른다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.e4b6e851aa",
+"거울로 한 번 비춘다: 가장 강한 적의 정체를 드러내고 버프를 원상태로 되돌리며, 주변에 숨은 적까지 함께 "
+],
+[
+"ko/batch3/story_p4.json",
+"story.157445123d",
+"후열로 달려가 한 입 물면, 상대는 그대로 말문이 막혀 기술을 외치지 못한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.63d2da17ab",
+"소뿔로 들이받고 독을 뿜는다: 상대의 껍데기가 느슨해지고, 자신은 체력을 한 모금 회복한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.df75fccddf",
+"빈사 상태의 적을 거둬 가고, 해골 하나를 일으켜 함께 싸우게 한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.d008bfe9c5",
+"불덩이로 몸을 말아 적진을 굴러가며 태운다. 종이로 만든 녀석은 특히 빨리 탄다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.405e9457a0",
+"가장 강한 적의 등에 올라타 앉는다: 느려지고, 더 아프게 맞고, 회복도 못 한다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.a645fecd04",
+"바나나 나무를 한 그루 심는다: 그늘 아래 아군은 천천히 회복하고 보호막도 한 겹 얻는다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.4d3cdd706d",
+"개밋둑을 세운다: 가까이 온 적은 그와 셈을 치러야 한다. 느려지고, 공격이 약해지고, 체력이 계속 깎인다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.45763b7975",
+"방망이로 땅을 한 번 두드린다: 팀 전체 회복, 공격력 상승, 저승돈도 조금 떨어진다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.753e81a4d7",
+"그릇, 접시, 의자가 줄줄이 날아가 적 다섯을 튕겨 맞히고, 맞은 적은 두 걸음 물러난다."
+],
+[
+"ko/batch3/story_p4.json",
+"story.9b4eac1516",
+"창귀가 길을 트고 인호가 덮친다: 일직선으로 적진을 꿰뚫어, 부딪힌 적은 다리가 풀리고 출혈까지."
+],
+[
+"ko/batch3/story_p4.json",
+"story.921e45fed6",
+"둘이 함께 출전: 바나나 나무 그늘 회복량 +30%. 폰티아낙은 그늘 속에 숨는다(전투 시작 시 은신 3초)"
+],
+[
+"ko/batch3/story_p4.json",
+"story.3888ca9041",
+"07:02|구풍유 1+1, 필요한 분 PM 주세요"
+],
+[
+"ko/batch3/story_p4.json",
+"story.0492f7c9ef",
+"07:16|안내 말씀 드립니다: 본 방은 마을 업무 전용입니다. 아침 인사 이미지는 그만 보내 주세요. 협조"
+],
+[
+"ko/batch3/story_p4.json",
+"story.5de9cb1d54",
+"07:31|맹파 할멈, 오늘 아침에만 아침 인사 세 번 보내셨어요"
+],
+[
+"ko/batch3/story_p4.json",
+"story.c24bc48110",
+"07:33|그래서 답장은 했니?"
+],
+[
+"ko/batch3/story_p4.json",
+"story.c63a1a2763",
+"저 죽었는데요."
+],
+[
+"ko/batch3/story_p4.json",
+"story.441bcbb88e",
+"21:15|그리고 네 학자금 대출 고지서가 집으로 왔길래, 같이 태워 보냈다"
+],
+[
+"ko/batch6/ui_p6.json",
+"ui.6486867086",
+"대사 언어"
+]
+]
+}

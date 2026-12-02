@@ -60,6 +60,7 @@ func _ready() -> void:
 		b.custom_minimum_size = Vector2(0, 46); b.focus_mode = Control.FOCUS_NONE
 		b.add_theme_font_override("font", UIKit.font("sans", 900)); b.add_theme_font_size_override("font_size", 17)
 		var ii = i; b.pressed.connect(func(): _snd("click"); show_tab(ii)); tb.add_child(b); _tabs.append(b)
+		UIKit.fit(b, 0.7)   # [i18n] 頁籤：最多縮到 70%
 	vb.add_child(_line())
 	_scroll = ScrollContainer.new(); _scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL; _scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	var m = MarginContainer.new(); m.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -145,7 +146,7 @@ func _note(t: String) -> Label:
 func _row(title: String, ctrl: Control, desc := "") -> HBoxContainer:
 	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 10); hb.custom_minimum_size.y = 52
 	var lv = VBoxContainer.new(); lv.size_flags_horizontal = Control.SIZE_EXPAND_FILL; lv.alignment = BoxContainer.ALIGNMENT_CENTER; lv.add_theme_constant_override("separation", 0)
-	var t = UIKit.label(title, 17, C_TXT, "sans", 700); lv.add_child(t)
+	var t = UIKit.label(title, 17, C_TXT, "sans", 700); lv.add_child(t); UIKit.fit(t)   # [i18n]
 	if desc != "":
 		var d = UIKit.label(desc, 12, C_DIM); d.autowrap_mode = TextServer.AUTOWRAP_ARBITRARY; lv.add_child(d)
 	hb.add_child(lv)
@@ -170,6 +171,7 @@ func _seg(opts: Array, cur: int, cb: Callable, w := 56) -> HBoxContainer:
 		b.add_theme_font_override("font", UIKit.font("sans", 900)); b.add_theme_font_size_override("font_size", 15)
 		b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
 		var jj = j; b.pressed.connect(func(): _snd("click"); paint.call(jj); cb.call(jj)); hb.add_child(b); btns.append(b)
+		UIKit.fit(b, 0.7)   # [i18n]
 	paint.call(cur)
 	return hb
 
@@ -267,12 +269,47 @@ func _pc_rows() -> void:
 # ---------------- 劇情 ----------------
 func _tab_story() -> void:
 	_h("劇情")
-	_row("對白語言", _seg(["中文", "粵語"], 0 if DB.lang == "zh" else 1, func(j): _set_lang("zh" if j == 0 else "yue")))
+	_lang_row()
 	_row("文字速度", _seg(PF.SPEED_NAME, PF.text_speed, func(j): PF.set_text_speed(j), 50))
 	_row("自動播放", _toggle(PF.auto_play, func(v): PF.set_auto(v)), "一句講完自動翻頁；點畫面照樣可以快進")
 
 func _set_lang(l: String) -> void:
 	DB.set_lang(l)
+	var LG = J.G.get("LANG") if J.G is Dictionary else null
+	if LG != null: J.mc(LG, "set", [DB.lang])
+
+# [i18n] 語言：六個選項各用本身語言寫（唔經自動翻譯），撳即時切換，唔使重開
+func _lang_row() -> void:
+	var v = VBoxContainer.new(); v.name = "LangRow"; v.add_theme_constant_override("separation", 6)
+	v.add_child(UIKit.label("語言", 17, C_TXT, "sans", 700))
+	var g = GridContainer.new(); g.name = "LangGrid"; g.columns = 3
+	g.add_theme_constant_override("h_separation", 4); g.add_theme_constant_override("v_separation", 4)
+	var btns: Array = []
+	var paint = func():
+		for b in btns:
+			var on = str(b.get_meta("loc")) == DB.loc
+			var st = UIKit.sb(C_RED if on else Color(1, 1, 1, 0.35), 6, Color("#7a2a1e") if on else C_LINE, 1, Vector4(4, 6, 4, 6))
+			for k in ["normal", "hover", "pressed", "disabled"]: b.add_theme_stylebox_override(k, st)
+			var fg = Color("#fff3e0") if on else C_TXT
+			for k in ["font_color", "font_hover_color", "font_pressed_color"]: b.add_theme_color_override(k, fg)
+	for l in DB.LOCS:
+		var b = Button.new(); b.text = DB.LOC_NAME[l]; b.name = "Lang_" + l; b.set_meta("loc", l)
+		b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED   # 語言名永遠用本身語言
+		b.custom_minimum_size = Vector2(0, 42); b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; b.focus_mode = Control.FOCUS_NONE
+		b.add_theme_font_override("font", Ctx.langname_font("sans", 900)); b.add_theme_font_size_override("font_size", 15)
+		b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+		var ll = l
+		b.pressed.connect(func():
+			_snd("click")
+			if ll == DB.loc: return
+			_set_loc(ll); show_tab(tab))   # 重砌本頁（新語言）
+		g.add_child(b); btns.append(b)
+	paint.call()
+	v.add_child(g)
+	_body.add_child(v); _body.add_child(_line())
+
+func _set_loc(l: String) -> void:
+	DB.set_loc(l)
 	var LG = J.G.get("LANG") if J.G is Dictionary else null
 	if LG != null: J.mc(LG, "set", [DB.lang])
 

@@ -1,0 +1,1590 @@
+{
+"problems": [],
+"orphans": [
+[
+"en/batch1/names_item.json",
+"長臂凍檸茶",
+"Long-Arm Iced Lime Tea"
+],
+[
+"en/batch1/names_item.json",
+"凍檸茶",
+"Iced Lime Tea"
+],
+[
+"en/batch1/names_item.json",
+"伸手執檸檬",
+"Reaching for a Lime"
+],
+[
+"en/batch2/quest.json",
+"quest.39f0c1b811",
+"Scaredy Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.b00c0e8c50",
+"Klutz Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.bf62d4cf13",
+"Chain-Smoker Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.72d1b1fd80",
+"Drunk Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.6c07b5b95a",
+"Gambler Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.3833a7e51d",
+"Debt-Collector Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.732427a9fa",
+"Hanged Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.89977234be",
+"Headless Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.f160d5667e",
+"White Bone Demon"
+],
+[
+"en/batch2/quest.json",
+"quest.4d79abe875",
+"Shanxiao"
+],
+[
+"en/batch2/quest.json",
+"quest.0c93c27add",
+"Yaksha"
+],
+[
+"en/batch2/quest.json",
+"quest.d4eff4de16",
+"Hanba"
+],
+[
+"en/batch2/quest.json",
+"quest.edf7c7910b",
+"Millstone Ghost"
+],
+[
+"en/batch2/quest.json",
+"quest.8b9e7efbc7",
+"Chirp! Chirp chirp! Chirp chirp chirp chirp!"
+],
+[
+"en/batch2/quest.json",
+"quest.7c072a330e",
+"I don't need to line up. It's my shop."
+],
+[
+"en/batch2/quest.json",
+"quest.15297932b1",
+"...So I don't have to pay anything?"
+],
+[
+"en/batch2/quest.json",
+"quest.5c5450262b",
+"Nope."
+],
+[
+"en/batch2/quest.json",
+"quest.a14c82b1a5",
+"I see it. It's looking at me."
+],
+[
+"en/batch2/quest.json",
+"quest.6bdf1388a1",
+"That's fine. Come back to the village and think it over."
+],
+[
+"en/batch2/quest.json",
+"quest.50dda76ede",
+"So what's there to eat?"
+],
+[
+"en/batch2/quest.json",
+"quest.4d24905356",
+"...(thinks for a long time)... Why didn't you say so sooner?"
+],
+[
+"en/batch2/quest.json",
+"quest.1cc0a3d99e",
+"He clocked off a long time ago."
+],
+[
+"en/batch2/quest.json",
+"quest.73f2ee0922",
+"Then why hasn't he come home?"
+],
+[
+"en/batch2/quest.json",
+"quest.bf2f5a697c",
+"Did someone throw you away?"
+],
+[
+"en/batch2/quest.json",
+"quest.6af74018de",
+"Then I'm just what you need. I'll light your way home."
+],
+[
+"en/batch2/quest.json",
+"quest.fdf9fda02a",
+"Then why keep taking them?"
+],
+[
+"en/batch2/quest.json",
+"quest.9e1f5dd8c3",
+"Every n units of out consumes in once; each time a workbench"
+],
+[
+"en/batch2/quest.json",
+"quest.69cef998dd",
+"ci: which map (counting from 0) the moving village must reac"
+],
+[
+"en/batch2/quest.json",
+"quest.9835a7a9e6",
+"Misty Valley tea leaves brewed with Dry-Well Water. When a l"
+],
+[
+"en/batch2/quest.json",
+"quest.eea3b71517",
+"One raw rubber sheet wrapped around bamboo paper blows up tw"
+],
+[
+"en/batch3/story_p1.json",
+"story.b57dbf1fc4",
+"Fears shadows: thinks a Ji is coming (ghosts fear the Ji, th"
+],
+[
+"en/batch3/story_p1.json",
+"story.8d403c5b6d",
+"Unfazed by blowing: used to drifting around anyway"
+],
+[
+"en/batch3/story_p1.json",
+"story.f6b71982e3",
+"Fears paper: its master's contract slip"
+],
+[
+"en/batch3/story_p1.json",
+"story.527d05fe03",
+"Fears shadows: thinks its master is back"
+],
+[
+"en/batch3/story_p1.json",
+"story.bedcafb096",
+"Unfazed by funny faces: loves pulling them itself"
+],
+[
+"en/batch3/story_p1.json",
+"story.36005f06cd",
+"Unfazed by cold: corpses are cold already"
+],
+[
+"en/batch3/story_p1.json",
+"story.fe736efd33",
+"Fears funny faces: you're mimicking how he died"
+],
+[
+"en/batch3/story_p1.json",
+"story.4d5f7cb5c4",
+"Unfazed by phones: a phone is what killed them"
+],
+[
+"en/batch3/story_p1.json",
+"story.a3300e7fa4",
+"Unfazed by cold: it's his own trick, so why fear it"
+],
+[
+"en/batch3/story_p1.json",
+"story.a6f11fbed3",
+"Unfazed by paper: it's made of paper"
+],
+[
+"en/batch3/story_p1.json",
+"story.1100f4839a",
+"Unfazed by light: works 24 hours with the lights on"
+],
+[
+"en/batch3/story_p1.json",
+"story.d7a12b949f",
+"Fears phones: the \"can't get away from the office\" call"
+],
+[
+"en/batch3/story_p1.json",
+"story.1c3a6a5498",
+"Fears funny faces: mocking her looks"
+],
+[
+"en/batch3/story_p1.json",
+"story.f21eb7b581",
+"Unfazed by strange sounds: screaming is their trademark"
+],
+[
+"en/batch3/story_p1.json",
+"story.5698df74a9",
+"Unfazed by funny faces: it's her own trick, so why fear it"
+],
+[
+"en/batch3/story_p1.json",
+"story.294ebf546f",
+"Unfazed by paper: it's his own trick, so why fear it"
+],
+[
+"en/batch3/story_p1.json",
+"story.3131328f3d",
+"Unfazed by shadows: the forest at night is her home turf"
+],
+[
+"en/batch3/story_p1.json",
+"story.f22a6c204e",
+"Unfazed by light: it's its own trick, so why fear it"
+],
+[
+"en/batch3/story_p1.json",
+"story.890d45baf1",
+"20:04|Mom, I died. I didn't go manage a lottery company"
+],
+[
+"en/batch3/story_p1.json",
+"story.62680fdef1",
+"20:04|But you must know a lot of people down there"
+],
+[
+"en/batch3/story_p1.json",
+"story.10131320e5",
+"20:05|If it doesn't win, we won't blame you"
+],
+[
+"en/batch3/story_p1.json",
+"story.9133cb5c64",
+"21:10|WE WON!!! 0247!!!"
+],
+[
+"en/batch3/story_p1.json",
+"story.7f433b7c19",
+"21:12|...it actually won?"
+],
+[
+"en/batch3/story_p1.json",
+"story.540c373659",
+"21:12|Your dad says from now on he'll visit your grave three"
+],
+[
+"en/batch3/story_p1.json",
+"story.8a94b026f8",
+"21:13|When I was alive he didn't call me once a month"
+],
+[
+"en/batch3/story_p1.json",
+"story.e57c2ae8e4",
+"21:13|He misses you so much now"
+],
+[
+"en/batch3/story_p1.json",
+"story.d23dd1f6ab",
+"21:14|He says send the next number too"
+],
+[
+"en/batch3/story_p1.json",
+"story.e524d44c48",
+"21:15|Also, your student loan letter came to the house. I bu"
+],
+[
+"en/batch3/story_p1.json",
+"story.c3ffacb658",
+"21:15|Mom, you don't have to be that thoughtful"
+],
+[
+"en/batch3/story_p2.json",
+"story.e764f3909c",
+"In the group chat, after her \"ok,\" someone has added: \"Since"
+],
+[
+"en/batch3/story_p2.json",
+"story.a3d99efa12",
+"Never, Ever Full"
+],
+[
+"en/batch3/story_p2.json",
+"story.1f203a9451",
+"From the Zuo Zhuan (Duke Wen, Year 18): \"The Jinyun clan had"
+],
+[
+"en/batch3/story_p2.json",
+"story.88b0a92ecc",
+"Your village's buns? I'd finish them in one bite. I wouldn't"
+],
+[
+"en/batch3/story_p2.json",
+"story.b14b8dd771",
+"Boss of the Kampung Underground"
+],
+[
+"en/batch3/story_p2.json",
+"story.a94b387163",
+"You're building houses on top of my head. Did you ask me fir"
+],
+[
+"en/batch3/story_p2.json",
+"story.e403056593",
+"Top of the Jiangshi Ranks"
+],
+[
+"en/batch3/story_p2.json",
+"story.630737544f",
+"Old Jiangshi is only seventh rank. I'm first rank. When you "
+],
+[
+"en/batch3/story_p2.json",
+"story.69ac37083b",
+"The one under the banana tree is my junior. Everything she k"
+],
+[
+"en/batch3/story_p2.json",
+"story.8044eae7ed",
+"The Flying Glow-Head"
+],
+[
+"en/batch3/story_p2.json",
+"story.9f7f2d58c9",
+"Your Penanggal has to soak in vinegar? Not me. I glow on my "
+],
+[
+"en/batch3/story_p2.json",
+"story.1d1b4b5596",
+"Original to this game: Regional Manager of the Underworld Gr"
+],
+[
+"en/batch3/story_p2.json",
+"story.13cb91e70c",
+"We are one big family. So tonight, your whole family works o"
+],
+[
+"en/batch3/story_p2.json",
+"story.b09a34f8cb",
+"Shows Up Drunk, Starts Trouble"
+],
+[
+"en/batch3/story_p2.json",
+"story.fe9716a7d2",
+"From the Shuten-doji legend of Mount Oe, Japan (Otogizoshi a"
+],
+[
+"en/batch3/story_p2.json",
+"story.1bdd09dacd",
+"Your village is famous for buns? I only drink. I don't eat b"
+],
+[
+"en/batch3/story_p2.json",
+"story.fdda0f1fb2",
+"Young Master, even paper girls have to work. Point me at som"
+],
+[
+"en/batch3/story_p2.json",
+"story.7da4b04b9c",
+"Buns! Got buns, I'm yours! No buns... I'll tag along anyway!"
+],
+[
+"en/batch3/story_p2.json",
+"story.92f918bbe9",
+"Boss, just one touch. Just one. I promise I won't lay a fing"
+],
+[
+"en/batch3/story_p2.json",
+"story.a69e445a21",
+"This official has hopped for two hundred years. Today, you a"
+],
+[
+"en/batch3/story_p2.json",
+"story.a9a318e6a1",
+"Hee hee hee... Can't get away from the office? Then I'll com"
+],
+[
+"en/batch3/story_p2.json",
+"story.ac3b1fa224",
+"You hiring? I hop real fast. Don't believe me? Watch!"
+],
+[
+"en/batch3/story_p2.json",
+"story.6fb3be8b85",
+"Hurry, hurry! One more bite and I've got to get home and soa"
+],
+[
+"en/batch3/story_p2.json",
+"story.912dc0b0cc",
+"Young one, fight first, drink after. Once you drink, you won"
+],
+[
+"en/batch3/story_p2.json",
+"story.ec284e3d19",
+"Ow... my back... Stand back a bit, everyone. I'm coming down"
+],
+[
+"en/batch3/story_p2.json",
+"story.bca9aabe73",
+"(disguised as a middle-aged man, standing in front of the co"
+],
+[
+"en/batch3/story_p2.json",
+"story.ce64e7d68f",
+"Some familiars never find out their masters are gone. They k"
+],
+[
+"en/batch3/story_p2.json",
+"story.18c64adcc1",
+"I don't know. All I know is that from that day on, he never "
+],
+[
+"en/batch3/story_p2.json",
+"story.9b1e6c864f",
+"I'll look after the Kampung Branch Village for you. This tim"
+],
+[
+"en/batch3/story_p3.json",
+"story.c62208d23f",
+"Leave that one with me. I've used it so long, it counts as o"
+],
+[
+"en/batch3/story_p3.json",
+"story.e8529e077f",
+"...A pair of slippers. Bones on a gravel path. It hurts."
+],
+[
+"en/batch3/story_p3.json",
+"story.1088b4e4bc",
+"So this is what I really look like. Twenty years pretending "
+],
+[
+"en/batch3/story_p3.json",
+"story.ed4bccc6a2",
+"I watch him, and he watches the phone. That phone hasn't run"
+],
+[
+"en/batch3/story_p3.json",
+"story.07004330bc",
+"Dear, the Estuary Banana Grove is open for business! Local s"
+],
+[
+"en/batch3/story_p3.json",
+"story.0ad70ef7f2",
+"Long-Arm Iced Lime Tea opens. Every time Mae Nak finishes a "
+],
+[
+"en/batch3/story_p3.json",
+"story.ddc7633389",
+"Another lime rolls under the stilt house. Mae Nak stretches "
+],
+[
+"en/batch3/story_p3.json",
+"story.9099b19cc9",
+"A slip of paper has appeared on the counter, in very delicat"
+],
+[
+"en/batch3/story_p3.json",
+"story.5e352f1024",
+"...Leave a light on at the counter tonight. Make that iced l"
+],
+[
+"en/batch3/story_p3.json",
+"story.db81cdb047",
+"I drank the iced lime tea by the door myself tonight. ...Mak"
+],
+[
+"en/batch3/story_p3.json",
+"story.3e2dabf29c",
+"No Words Needed"
+],
+[
+"en/batch3/story_p3.json",
+"story.fdca955e78",
+"No More Retakes"
+],
+[
+"en/batch3/story_p3.json",
+"story.9c5852b8b9",
+"Most energy-efficient ghost in the village: nobody will swit"
+],
+[
+"en/batch3/story_p3.json",
+"story.b9fcf300a2",
+"One glance and she knows who's putting on an act. In meeting"
+],
+[
+"en/batch3/story_p3.json",
+"story.ade4fe0b27",
+"A thousand years of cultivation is no joke. That mask of you"
+],
+[
+"en/batch3/story_p3.json",
+"story.521b7dbd75",
+"Outsourced from a Bamboo Tube"
+],
+[
+"en/batch3/story_p3.json",
+"story.ce1cd37ecb",
+"So used to living in a bamboo tube that wherever you send hi"
+],
+[
+"en/batch3/story_p3.json",
+"story.8d0da5dda1",
+"A bamboo tube's tighter than a subdivided flat. Let me out t"
+],
+[
+"en/batch3/story_p3.json",
+"story.89812db9b1",
+"Crawls on her elbows faster than you can walk. Never, ever r"
+],
+[
+"en/batch3/story_p3.json",
+"story.18e09df09b",
+"Not Old, Just Cold"
+],
+[
+"en/batch3/story_p3.json",
+"story.9703d004b8",
+"White fur all over, so no clothes needed in winter. In summe"
+],
+[
+"en/batch3/story_p3.json",
+"story.8886ffcd87",
+"My fur's not white because I'm old. It's because I'm cold. G"
+],
+[
+"en/batch3/story_p3.json",
+"story.439951fc58",
+"Won't Burn, Won't Rot"
+],
+[
+"en/batch3/story_p3.json",
+"story.3f203c83c7",
+"Bones harder than iron. Even bonesetters give him a refund o"
+],
+[
+"en/batch3/story_p3.json",
+"story.2658890802",
+"Won't burn, won't rot. My bones are harder than your boss is"
+],
+[
+"en/batch3/story_p3.json",
+"story.656ac291ab",
+"Every Road Leads Back Here"
+],
+[
+"en/batch3/story_p3.json",
+"story.f9e7ccd4f7",
+"Took the wrong way to work for thirty years. He still thinks"
+],
+[
+"en/batch3/story_p3.json",
+"story.81fae22456",
+"Go on, keep walking. Ten more laps and you'll still end up r"
+],
+[
+"en/batch3/story_p3.json",
+"story.e77da73060",
+"Lost His Own Procession"
+],
+[
+"en/batch3/story_p3.json",
+"story.1490aa0c9d",
+"Not a single piece of clothing in her wardrobe. All skins."
+],
+[
+"en/batch3/story_p3.json",
+"story.cdb983daa5",
+"If the village wants to hang laundry, someone has to ask her"
+],
+[
+"en/batch3/story_p3.json",
+"story.17152e255a",
+"Shed one skin and I'm brand new. You humans don't get that k"
+],
+[
+"en/batch3/story_p3.json",
+"story.222ed62c3a",
+"Drools whenever he sees the moon. He has to be locked up at "
+],
+[
+"en/batch3/story_p3.json",
+"story.e13ff1a3e1",
+"I took a bite out of the moon. Tonight you won't be able to "
+],
+[
+"en/batch3/story_p3.json",
+"story.6a1048681c",
+"Always the One Who Takes the Fall"
+],
+[
+"en/batch3/story_p3.json",
+"story.f35c383fc7",
+"Soaking wet from head to toe, because every time something g"
+],
+[
+"en/batch3/story_p3.json",
+"story.07c34a9e40",
+"No problem. I'll take the fall for this one. You all go on a"
+],
+[
+"en/batch3/story_p3.json",
+"story.a7d07e6a83",
+"Winnowing baskets for wings, a rice pestle for a tail. Doesn"
+],
+[
+"en/batch3/story_p3.json",
+"story.ac4c12d245",
+"If I can fly with winnowing baskets for wings, what's YOUR e"
+],
+[
+"en/batch3/story_p3.json",
+"story.248db7a755",
+"Treetop Cigar Break"
+],
+[
+"en/batch3/story_p3.json",
+"story.0571069bcc",
+"Sits up in a tree puffing a big cigar all day. Want him to c"
+],
+[
+"en/batch3/story_p3.json",
+"story.8efa981d88",
+"Kapre of Philippine folklore: a towering, hairy black giant "
+],
+[
+"en/batch3/story_p3.json",
+"story.7a053c33f3",
+"Sit down, have a smoke first. No need to rush a fight."
+],
+[
+"en/batch3/story_p3.json",
+"story.3b078a60dc",
+"Skeleton Calling by Lantern"
+],
+[
+"en/batch3/story_p3.json",
+"story.19de28ae90",
+"I've carried this lantern for centuries. If its light falls "
+],
+[
+"en/batch3/story_p3.json",
+"story.3f23f88762",
+"Got his start in old-cinema monster movies. He limps because"
+],
+[
+"en/batch3/story_p3.json",
+"story.c38e4c1c6f",
+"Three thousand years in bandages and the stitches still aren"
+],
+[
+"en/batch3/story_p3.json",
+"story.73531c6345",
+"Burned down to him at Qingming. No monthly fee, no contract."
+],
+[
+"en/batch3/story_p3.json",
+"story.5ba27f4076",
+"A Hong Kong-style paper offering: paper phones burned for an"
+],
+[
+"en/batch3/story_p3.json",
+"story.66686b9475",
+"Made of paper: no license plate, no fuel, no insurance. Fast"
+],
+[
+"en/batch3/story_p3.json",
+"story.23d8b58d96",
+"A Hong Kong-style paper offering: paper cars burned so ances"
+],
+[
+"en/batch3/story_p3.json",
+"story.8505a9a210",
+"Paper or not, I obey the rules of the road. But tonight, I'm"
+],
+[
+"en/batch3/story_p3.json",
+"story.5fb8e37fd0",
+"Once It's Signed For, No Returns"
+],
+[
+"en/batch3/story_p3.json",
+"story.a149d08bb2",
+"Everything burned from the living world passes through his h"
+],
+[
+"en/batch3/story_p3.json",
+"story.a46eddf93f",
+"Original to this game: Underworld Group Logistics Department"
+],
+[
+"en/batch3/story_p3.json",
+"story.594c0c505c",
+"Once it's signed for, no returns. If I miss a delivery, that"
+],
+[
+"en/batch3/story_p3.json",
+"story.299fc037ee",
+"With a building to collect rent on, he doesn't need to work."
+],
+[
+"en/batch3/story_p3.json",
+"story.3f7dcc9d1b",
+"Three and a half stories plus a rooftop. Burned down with no"
+],
+[
+"en/batch3/story_p3.json",
+"story.75587d2a8b",
+"One pen, one stamp. Approved or not depends entirely on his "
+],
+[
+"en/batch3/story_p3.json",
+"story.ed26896339",
+"One box filled in wrong and it goes back. Get back in line. "
+],
+[
+"en/batch3/story_p3.json",
+"story.a09bdbf64e",
+"Handing out numbers, stamping, calling the next number. Thre"
+],
+[
+"en/batch3/story_p3.json",
+"story.11f67c0a15",
+"Original to this game: the gate guard at neighboring Bargain"
+],
+[
+"en/batch3/story_p3.json",
+"story.bcba5d96b4",
+"Are you registered? If not, stand right there at the gate."
+],
+[
+"en/batch3/story_p3.json",
+"story.d36e8e964e",
+"Once he starts talking, he can't stop. Talks until his oppon"
+],
+[
+"en/batch3/story_p3.json",
+"story.bb69da8735",
+"Courier, Head in Hand"
+],
+[
+"en/batch3/story_p3.json",
+"story.897fd1dd0f",
+"Holding his head in his hand gives him the widest field of v"
+],
+[
+"en/batch3/story_p3.json",
+"story.e75c36556b",
+"The head in my hand just called your name. Watch yourself."
+],
+[
+"en/batch3/story_p3.json",
+"story.a844513afb",
+"Eight hundred years handing out numbered tickets in the Unde"
+],
+[
+"en/batch3/story_p3.json",
+"story.dd02af839d",
+"Ghost bailiff on duty. No appointment, get in line. Cut in l"
+],
+[
+"en/batch3/story_p3.json",
+"story.d3f0c04ed5",
+"Eight hundred years vetting new ghosts. The moment he hears "
+],
+[
+"en/batch3/story_p3.json",
+"story.85b46a2c41",
+"Your name's on the list. Run as fast as you like. I've got f"
+],
+[
+"en/batch3/story_p3.json",
+"story.b812afc4d0",
+"Splits into three homing ghost fires that strike three targe"
+],
+[
+"en/batch3/story_p3.json",
+"story.b73325f77a",
+"One flash of foxfire and every clone and invisible enemy is "
+],
+[
+"en/batch3/story_p3.json",
+"story.5c352372eb",
+"Bursts out of the bamboo tube and pounces on the caster, bit"
+],
+[
+"en/batch3/story_p3.json",
+"story.7a761c227c",
+"Crawls toward the enemy with the lowest HP and drags them to"
+],
+[
+"en/batch3/story_p3.json",
+"story.a7e37828d3",
+"Stands his ground and soaks up every attack. Anything nearby"
+],
+[
+"en/batch3/story_p3.json",
+"story.7d78006910",
+"Enemies in the area walk in circles into walls and slow down"
+],
+[
+"en/batch3/story_p3.json",
+"story.22e78c281a",
+"One ring of the bronze bell freezes every reanimated corpse "
+],
+[
+"en/batch3/story_p3.json",
+"story.5bd461fdd5",
+"Peels off the enemy's skin: their buffs and disguises are st"
+],
+[
+"en/batch3/story_p3.json",
+"story.115900203f",
+"Brings a cold rain down on the enemy lines. Anyone caught in"
+],
+[
+"en/batch3/story_p3.json",
+"story.b5f5b305eb",
+"One sweep of the tail hits a wide area in front. Venom seeps"
+],
+[
+"en/batch3/story_p3.json",
+"story.2269596a1d",
+"Reaches into the back row and pulls one down. If they're low"
+],
+[
+"en/batch3/story_p3.json",
+"story.914f19c928",
+"Soars up and rams a group of flying enemies. Everyone hit cr"
+],
+[
+"en/batch3/story_p3.json",
+"story.a0920bbf5f",
+"Cigar Smoke Ring"
+],
+[
+"en/batch3/story_p3.json",
+"story.d69bbb808f",
+"Blows a cigar smoke ring over his allies. Inside the ring, t"
+],
+[
+"en/batch3/story_p3.json",
+"story.0bd27d3066",
+"Raises the lantern to target one enemy in the back row. That"
+],
+[
+"en/batch3/story_p3.json",
+"story.3a0cf1a72d",
+"Flings bandages around everyone nearby, tying them up so the"
+],
+[
+"en/batch3/story_p3.json",
+"story.e1a9c9c6d3",
+"Calls several times in a row. Whoever picks up freezes compl"
+],
+[
+"en/batch3/story_p3.json",
+"story.80818de2ab",
+"Charges straight through the enemy lines with high beams on,"
+],
+[
+"en/batch3/story_p3.json",
+"story.f6c020fc83",
+"Lobs a parcel into the enemy back row. If the target's low e"
+],
+[
+"en/batch3/story_p3.json",
+"story.f029b9f650",
+"Denied"
+],
+[
+"en/batch3/story_p3.json",
+"story.810fcf5b11",
+"One slam of the big seal: anything summoned or reanimated is"
+],
+[
+"en/batch3/story_p3.json",
+"story.17ad7f42c7",
+"Hands out numbers and calls them: allies heal. Enemies get c"
+],
+[
+"en/batch3/story_p3.json",
+"story.9ff2e69b65",
+"Blows his whistle and intercepts: every nearby enemy has to "
+],
+[
+"en/batch3/story_p3.json",
+"story.e39413dbe2",
+"Latches onto the fiercest enemy with a sales pitch. For thre"
+],
+[
+"en/batch3/story_p3.json",
+"story.50f876fccc",
+"Calls out the name of the strongest enemy and lashes them tw"
+],
+[
+"en/batch3/story_p3.json",
+"story.e550f48b3e",
+"Scattered bones from a mass grave. Break them apart and they"
+],
+[
+"en/batch3/story_p3.json",
+"story.0afe67068d",
+"A paper horse burned down with no one to ride it. The moment"
+],
+[
+"en/batch3/story_p3.json",
+"story.83832c33df",
+"A riverside water monster. Lunges up from the bottom and dra"
+],
+[
+"en/batch3/story_p3.json",
+"story.609cefbb59",
+"A vengeful ghost dressed all in red. Stand near her and you "
+],
+[
+"en/batch3/story_p3.json",
+"story.5a9dd20103",
+"An imp who runs errands for the boss. Call one, and he'll ca"
+],
+[
+"en/batch3/story_p3.json",
+"story.fc38c10347",
+"A freshly dead ghost who still hasn't figured out what's goi"
+],
+[
+"en/batch3/story_p3.json",
+"story.28dfdefc8e",
+"Black and White Impermanence both on the field: all enemies "
+],
+[
+"en/batch3/story_p3.json",
+"story.fe8f313454",
+"Approvals Officer + Waiting-List Clerk together: enemy summo"
+],
+[
+"en/batch3/story_p3.json",
+"story.75d6453070",
+"The corpse driver rings the bell and Old Jiangshi hops along"
+],
+[
+"en/batch3/story_p3.json",
+"story.80b6dabc1e",
+"Folk jiangshi ranks: White-Haired Jiangshi -> Hanba. Old Jia"
+],
+[
+"en/batch3/story_p3.json",
+"story.b3fd6aca21",
+"Any 2 familiars: summons and clones last +50%. Any 3: when a"
+],
+[
+"en/batch3/story_p3.json",
+"story.785536db67",
+"Kappa splashes, Short-Circuit Ghost discharges: chain lightn"
+],
+[
+"en/batch3/story_p3.json",
+"story.7262932e9c",
+"Two heads roll out together: pierces in a straight line, and"
+],
+[
+"en/batch3/story_p3.json",
+"story.2001b3e7c5",
+"Sent Down by Mom"
+],
+[
+"en/batch3/story_p3.json",
+"story.3ba9bd54d1",
+"Hong Kong-style paper offerings; in this game, the maid, pho"
+],
+[
+"en/batch3/story_p3.json",
+"story.1b2857c8ce",
+"The two pull a prank together: all enemies walk in circles f"
+],
+[
+"en/batch3/story_p3.json",
+"story.4f9d0ee705",
+"Both on the field: move speed +20%; for the first 5 sec of b"
+],
+[
+"en/batch3/story_p3.json",
+"story.7cb5800971",
+"Frostbite Ghost's cause of death: went to Japan in slippers "
+],
+[
+"en/batch3/story_p3.json",
+"story.ce90630ad9",
+"Yuki-onna breathes, Frostbite Ghost sneezes: the whole field"
+],
+[
+"en/batch3/story_p3.json",
+"story.3a937ce152",
+"Ame-onna brings the rain, Kasa-obake hops out: a ring of ene"
+],
+[
+"en/batch3/story_p3.json",
+"story.0c3f3baeab",
+"One-Legged Fire Hazard"
+],
+[
+"en/batch3/story_p3.json",
+"story.cacdb88f97",
+"I can stand steady on one leg. Can't say the same for your f"
+],
+[
+"en/batch3/story_p3.json",
+"story.a4ef8dad11",
+"Whoever's being reasonable, he pounces on. In an argument, n"
+],
+[
+"en/batch3/story_p3.json",
+"story.3af0c8c439",
+"Who says they're right? Step forward. I'll bite you first."
+],
+[
+"en/batch3/story_p3.json",
+"story.3af96e84b5",
+"Sleeps at the bottom of the sea all year and only gets up fo"
+],
+[
+"en/batch3/story_p3.json",
+"story.e638292e0e",
+"One day of work a year, and today's the day. Let's wrap thes"
+],
+[
+"en/batch3/story_p3.json",
+"story.5a70d4c87b",
+"One breath and a whole row of buildings appears. Shame none "
+],
+[
+"en/batch3/story_p3.json",
+"story.ba034b18df",
+"One breath from me and you've got a building to live in. Tit"
+],
+[
+"en/batch3/story_p3.json",
+"story.2fa81cc42b",
+"Specializes in cleaning up after battles, and eats what's le"
+],
+[
+"en/batch3/story_p3.json",
+"story.bd12189134",
+"When the fighting's done, I'll clean up. Everything on the f"
+],
+[
+"en/batch3/story_p3.json",
+"story.d42730337e",
+"Bones Awaiting Reburial"
+],
+[
+"en/batch3/story_p3.json",
+"story.630ee7c507",
+"Forced to do others' bidding for years. Her greatest wish is"
+],
+[
+"en/batch3/story_p3.json",
+"story.ebcf0d4422",
+"Take my bones home for me, and I'll bring your people back f"
+],
+[
+"en/batch3/story_p3.json",
+"story.79354d933f",
+"The Ride That Needs No Gas"
+],
+[
+"en/batch3/story_p3.json",
+"story.a4b03e0136",
+"Brand new the day it's burned down. No license fee, no gas. "
+],
+[
+"en/batch3/story_p3.json",
+"story.bedbd05a31",
+"Burn it down and it's a brand-new ride. No road tax, no gas."
+],
+[
+"en/batch3/story_p3.json",
+"story.6ca70bb4d4",
+"At night his head goes out for a stroll on its own and only "
+],
+[
+"en/batch3/story_p3.json",
+"story.b9c2427c2d",
+"My head's going out to walk around town. My body'll stay her"
+],
+[
+"en/batch3/story_p3.json",
+"story.733a525441",
+"Right in Front of You"
+],
+[
+"en/batch3/story_p3.json",
+"story.3eabcf9b7d",
+"You spent half an hour looking for your keys, and they were "
+],
+[
+"en/batch3/story_p3.json",
+"story.90eb0db7a7",
+"You're looking right at me. So why can't you see me? Weird, "
+],
+[
+"en/batch3/story_p3.json",
+"story.807acbd116",
+"Nobody Understands a Word He Says"
+],
+[
+"en/batch3/story_p3.json",
+"story.6f103a47fd",
+"Talked for a whole hour in a meeting and not a single person"
+],
+[
+"en/batch3/story_p3.json",
+"story.c6a98561a0",
+"Mrrbl mrrbl... I said \"thanks for having me.\" You didn't get"
+],
+[
+"en/batch3/story_p3.json",
+"story.e8b145d1c8",
+"Pats everyone on the shoulder. By the time you turn around, "
+],
+[
+"en/batch3/story_p3.json",
+"story.7866c18fbd",
+"Folk belief: every person has a \"yang fire\" on top of the he"
+],
+[
+"en/batch3/story_p3.json",
+"story.058f76cca6",
+"Hey, buddy. (Tap) ...Huh, your lamp went out."
+],
+[
+"en/batch3/story_p3.json",
+"story.d9d6ef8e34",
+"Flags down a taxi in the middle of the night and only ever s"
+],
+[
+"en/batch3/story_p3.json",
+"story.076828060b",
+"Driver, just up ahead. Keep the change."
+],
+[
+"en/batch3/story_p3.json",
+"story.17105fec9e",
+"Treats You to Chicken Drumsticks (Actually Grasshoppers)"
+],
+[
+"en/batch3/story_p3.json",
+"story.4065b899f1",
+"Hospitable to a fault. Invites people into the hills for chi"
+],
+[
+"en/batch3/story_p3.json",
+"story.e9ffd28f84",
+"Come, my treat, chicken drumsticks. After that, I'll take yo"
+],
+[
+"en/batch3/story_p3.json",
+"story.d598f748f8",
+"A legend from the Hida region of Gifu Prefecture, Japan: the"
+],
+[
+"en/batch3/story_p3.json",
+"story.aacdc55de0",
+"Us three brothers: push, slash, ointment. One-stop service."
+],
+[
+"en/batch3/story_p3.json",
+"story.5cd31548ab",
+"Stands in the middle of the road and won't budge. If you wan"
+],
+[
+"en/batch3/story_p3.json",
+"story.b80f36fc72",
+"A legend from Kyushu (around Chikuzen and Buzen): walking at"
+],
+[
+"en/batch3/story_p3.json",
+"story.d9749538fb",
+"No road ahead. If you want past, tap my feet. And it has to "
+],
+[
+"en/batch3/story_p3.json",
+"story.8c23827fb9",
+"The dirtier it is, the happier he is. Most popular employee "
+],
+[
+"en/batch3/story_p3.json",
+"story.e29ab81ac1",
+"The dirtier the better. Go ahead, make a mess."
+],
+[
+"en/batch3/story_p3.json",
+"story.96b14bd8e8",
+"You Wake Up at the Other End"
+],
+[
+"en/batch3/story_p3.json",
+"story.df53440d1a",
+"Specializes in flipping people's pillows. Wake up with your "
+],
+[
+"en/batch3/story_p3.json",
+"story.270b101f27",
+"Woke up and don't know where you are? Don't thank me. That w"
+],
+[
+"en/batch3/story_p3.json",
+"story.0cb6e5e65f",
+"The Many-Eyed Pickpocket"
+],
+[
+"en/batch3/story_p3.json",
+"story.ac08e4f4a6",
+"Over a hundred pairs of eyes on her arms. Whoever's hiding, "
+],
+[
+"en/batch3/story_p3.json",
+"story.6551ce92b3",
+"A hundred-odd pairs of eyes. Whoever's hiding, I can see the"
+],
+[
+"en/batch3/story_p3.json",
+"story.adb9958c7f",
+"One Look Is All You'll Dare"
+],
+[
+"en/batch3/story_p3.json",
+"story.64f8f6443f",
+"An old bronze mirror that shows your true form. Nobody in th"
+],
+[
+"en/batch3/story_p3.json",
+"story.98b8dc4174",
+"Have a look first. After that, you'll know what you really a"
+],
+[
+"en/batch3/story_p3.json",
+"story.576a63ad68",
+"Leave Me Alone"
+],
+[
+"en/batch3/story_p3.json",
+"story.1dd88a214c",
+"The body of a mutt, the face of a middle-aged office worker."
+],
+[
+"en/batch3/story_p4.json",
+"story.942a77a27e",
+"Leave me alone. I'll find my own spot."
+],
+[
+"en/batch3/story_p4.json",
+"story.8576b4025e",
+"A bull's head on a whole tangle of spider legs. Walks fast. "
+],
+[
+"en/batch3/story_p4.json",
+"story.c14745c991",
+"The bull head's me. The spider legs are me too. Don't ask ho"
+],
+[
+"en/batch3/story_p4.json",
+"story.804a9131f9",
+"Old Cats Don't Die, They Fork"
+],
+[
+"en/batch3/story_p4.json",
+"story.18e87c9528",
+"A cat kept so long its tail forked in two. Tell it to work a"
+],
+[
+"en/batch3/story_p4.json",
+"story.11d64c6396",
+"Meow. The ones who dropped? I'll get them up for another rou"
+],
+[
+"en/batch3/story_p4.json",
+"story.df60176c2b",
+"An ordinary office worker by day. The minute it's quitting t"
+],
+[
+"en/batch3/story_p4.json",
+"story.958806768b",
+"Once it's quitting time, I'm not a person anymore. I'm a tig"
+],
+[
+"en/batch3/story_p4.json",
+"story.5ee4f87751",
+"The Handstand Fireball"
+],
+[
+"en/batch3/story_p4.json",
+"story.97b8bcd4f0",
+"Walks on his hands with his feet in the air. Wherever he pas"
+],
+[
+"en/batch3/story_p4.json",
+"story.e495b6f1d7",
+"I don't walk on my hands to show off. My feet really are up "
+],
+[
+"en/batch3/story_p4.json",
+"story.ad037e4e79",
+"Rides Pillion, Never Pays"
+],
+[
+"en/batch3/story_p4.json",
+"story.2fea333288",
+"Late at night he rides on the back of other people's motorcy"
+],
+[
+"en/batch3/story_p4.json",
+"story.6ddeae6417",
+"Bonceng is Malay for riding pillion, hitching a ride on the "
+],
+[
+"en/batch3/story_p4.json",
+"story.2b7abc1a19",
+"Give me a lift? It's on your way. I'm really light... honest"
+],
+[
+"en/batch3/story_p4.json",
+"story.af0bf04b7c",
+"Lives in a wild banana tree. If you're hungry, come sit unde"
+],
+[
+"en/batch3/story_p4.json",
+"story.2b05b6f10e",
+"Hungry? Come sit under the tree. More bananas than you can e"
+],
+[
+"en/batch3/story_p4.json",
+"story.4bf79801cc",
+"Her top half works the night shift; her bottom half stays ho"
+],
+[
+"en/batch3/story_p4.json",
+"story.edf7126d9f",
+"Bottom half saves the spot, top half goes to work. Teamwork."
+],
+[
+"en/batch3/story_p4.json",
+"story.7a7ea96d23",
+"A tiny old man who lives in an anthill. Walk past without sa"
+],
+[
+"en/batch3/story_p4.json",
+"story.1d91d4d4f2",
+"Tabi tabi po? Good. Polite. Off you go. You, the one who did"
+],
+[
+"en/batch3/story_p4.json",
+"story.dec22c6673",
+"Carries a magic club: one whack and things appear. Loves cha"
+],
+[
+"en/batch3/story_p4.json",
+"story.7e08a81ce2",
+"Moving? No Movers Needed"
+],
+[
+"en/batch3/story_p4.json",
+"story.234af54de6",
+"Plates and chairs fly around on their own while he stands ne"
+],
+[
+"en/batch3/story_p4.json",
+"story.b02ec5159a",
+"I didn't throw it. That stuff flew over there by itself."
+],
+[
+"en/batch3/story_p4.json",
+"story.5210c148e7",
+"Lights eerie fires among the enemy. Anyone standing in them "
+],
+[
+"en/batch3/story_p4.json",
+"story.cc97ef4050",
+"Pounces on the strongest enemy, bites through their shield, "
+],
+[
+"en/batch3/story_p4.json",
+"story.20d7615c0a",
+"On New Year's Eve, all eyes are on him: taunts nearby enemie"
+],
+[
+"en/batch3/story_p4.json",
+"story.8cf7b84a2a",
+"Breathes out a mirage: enemies who see the buildings take a "
+],
+[
+"en/batch3/story_p4.json",
+"story.5a489d3caf",
+"Pounces on the enemy with the least HP. Once they're low eno"
+],
+[
+"en/batch3/story_p4.json",
+"story.5361712f75",
+"Heals the most injured ally and reserves one revive for them"
+],
+[
+"en/batch3/story_p4.json",
+"story.f135812abc",
+"Two paper horses charge straight through the enemy line. Eve"
+],
+[
+"en/batch3/story_p4.json",
+"story.9d87323019",
+"The head flies off to bite the farthest enemy while the body"
+],
+[
+"en/batch3/story_p4.json",
+"story.ae1e4c5eb1",
+"Covers the strongest enemy's eyes: they wander aimlessly, th"
+],
+[
+"en/batch3/story_p4.json",
+"story.2f4d8f2170",
+"Spits a mouthful of mud. Nearby enemies briefly can't get th"
+],
+[
+"en/batch3/story_p4.json",
+"story.cc2bdf8f3c",
+"Taps out the lamps on an enemy's shoulders: buffs and shield"
+],
+[
+"en/batch3/story_p4.json",
+"story.52ee149dc7",
+"Hails a cab straight to the enemy back row and interrupts th"
+],
+[
+"en/batch3/story_p4.json",
+"story.9ddc5cae43",
+"Stuffs a \"drumstick\" into an enemy's mouth: they stand there"
+],
+[
+"en/batch3/story_p4.json",
+"story.0c07418bec",
+"Raises a wall: whoever charges into it falls flat, and nearb"
+],
+[
+"en/batch3/story_p4.json",
+"story.64b89ddf07",
+"\"Flips\" one back-row enemy to the front. They wake up with n"
+],
+[
+"en/batch3/story_p4.json",
+"story.cd49cb3d9b",
+"A hundred-odd pairs of eyes open at once: every hidden enemy"
+],
+[
+"en/batch3/story_p4.json",
+"story.e4b6e851aa",
+"One flash of the mirror: the strongest enemy is exposed, the"
+],
+[
+"en/batch3/story_p4.json",
+"story.157445123d",
+"Dashes into the back row and bites. The target is left speec"
+],
+[
+"en/batch3/story_p4.json",
+"story.63d2da17ab",
+"Gores with its horns, then sprays venom: the target's armor "
+],
+[
+"en/batch3/story_p4.json",
+"story.df75fccddf",
+"Finishes off low-HP enemies, then raises a skeleton to help "
+],
+[
+"en/batch3/story_p4.json",
+"story.d008bfe9c5",
+"Curls into a fireball and rolls through the enemy line, burn"
+],
+[
+"en/batch3/story_p4.json",
+"story.405e9457a0",
+"Jumps on the strongest enemy's back and rides along: they mo"
+],
+[
+"en/batch3/story_p4.json",
+"story.a645fecd04",
+"Plants a banana tree: allies in its shade slowly heal and ga"
+],
+[
+"en/batch3/story_p4.json",
+"story.4d3cdd706d",
+"Raises an anthill: enemies who come close have to answer to "
+],
+[
+"en/batch3/story_p4.json",
+"story.45763b7975",
+"Strikes the ground with his club: the whole team heals and h"
+],
+[
+"en/batch3/story_p4.json",
+"story.753e81a4d7",
+"Plates and chairs go flying, bouncing off five enemies. Anyo"
+],
+[
+"en/batch3/story_p4.json",
+"story.9b4eac1516",
+"The thrall leads, the tiger pounces: a straight-line lunge t"
+],
+[
+"en/batch3/story_p4.json",
+"story.921e45fed6",
+"Both on the field: Banana Shade healing +30%; Pontianak hide"
+],
+[
+"en/batch3/story_p4.json",
+"story.3888ca9041",
+"07:02|Medicated oil buy 1 free 1, PM me if you want"
+],
+[
+"en/batch3/story_p4.json",
+"story.0492f7c9ef",
+"07:16|Friendly reminder: this group is for village matters o"
+],
+[
+"en/batch3/story_p4.json",
+"story.5de9cb1d54",
+"07:31|Meng Po, you've sent good morning three times this mor"
+],
+[
+"en/batch3/story_p4.json",
+"story.c24bc48110",
+"07:33|So did you reply yet?"
+],
+[
+"en/batch3/story_p4.json",
+"story.c63a1a2763",
+"I'm dead."
+],
+[
+"en/batch3/story_p4.json",
+"story.441bcbb88e",
+"21:15|Also, your student loan letter came to the house. I bu"
+],
+[
+"en/batch6/ui_p6.json",
+"ui.6486867086",
+"Dialogue Language"
+]
+]
+}

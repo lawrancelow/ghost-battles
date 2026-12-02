@@ -1,0 +1,102 @@
+{
+ "fonts/i18n/ja/sans_r.woff2": {
+  "bytes": 817116,
+  "glyphs_cmap": 2571
+ },
+ "fonts/i18n/ja/sans_b.woff2": {
+  "bytes": 831868,
+  "glyphs_cmap": 2571
+ },
+ "fonts/i18n/ja/sans_k.woff2": {
+  "bytes": 817716,
+  "glyphs_cmap": 2571
+ },
+ "fonts/i18n/ja/serif_b.woff2": {
+  "bytes": 1151968,
+  "glyphs_cmap": 2571
+ },
+ "fonts/i18n/ja/serif_k.woff2": {
+  "bytes": 1097276,
+  "glyphs_cmap": 2571
+ },
+ "fonts/i18n/ko/sans_r.woff2": {
+  "bytes": 300084,
+  "glyphs_cmap": 2123
+ },
+ "fonts/i18n/ko/sans_b.woff2": {
+  "bytes": 303152,
+  "glyphs_cmap": 2123
+ },
+ "fonts/i18n/ko/sans_k.woff2": {
+  "bytes": 299196,
+  "glyphs_cmap": 2123
+ },
+ "fonts/i18n/ko/serif_b.woff2": {
+  "bytes": 531044,
+  "glyphs_cmap": 2123
+ },
+ "fonts/i18n/ko/serif_k.woff2": {
+  "bytes": 454360,
+  "glyphs_cmap": 2123
+ },
+ "fonts/i18n/zh_Hans/sans_r.woff2": {
+  "bytes": 840336,
+  "glyphs_cmap": 3079
+ },
+ "fonts/i18n/zh_Hans/sans_b.woff2": {
+  "bytes": 854504,
+  "glyphs_cmap": 3079
+ },
+ "fonts/i18n/zh_Hans/sans_k.woff2": {
+  "bytes": 840028,
+  "glyphs_cmap": 3079
+ },
+ "fonts/i18n/zh_Hans/serif_b.woff2": {
+  "bytes": 1159600,
+  "glyphs_cmap": 3079
+ },
+ "fonts/i18n/zh_Hans/serif_k.woff2": {
+  "bytes": 1113744,
+  "glyphs_cmap": 3079
+ },
+ "fonts/i18n/latin/sans_r.woff2": {
+  "bytes": 17232,
+  "glyphs_cmap": 253
+ },
+ "fonts/i18n/latin/sans_b.woff2": {
+  "bytes": 17432,
+  "glyphs_cmap": 253
+ },
+ "fonts/i18n/latin/sans_k.woff2": {
+  "bytes": 17276,
+  "glyphs_cmap": 253
+ },
+ "fonts/i18n/latin/serif_b.woff2": {
+  "bytes": 24228,
+  "glyphs_cmap": 253
+ },
+ "fonts/i18n/latin/serif_k.woff2": {
+  "bytes": 23732,
+  "glyphs_cmap": 253
+ },
+ "fonts/i18n/langnames/sans_r.woff2": {
+  "bytes": 6592,
+  "glyphs_cmap": 20
+ },
+ "fonts/i18n/langnames/sans_b.woff2": {
+  "bytes": 6508,
+  "glyphs_cmap": 20
+ },
+ "fonts/i18n/langnames/sans_k.woff2": {
+  "bytes": 6680,
+  "glyphs_cmap": 20
+ },
+ "fonts/i18n/langnames/serif_b.woff2": {
+  "bytes": 10076,
+  "glyphs_cmap": 20
+ },
+ "fonts/i18n/langnames/serif_k.woff2": {
+  "bytes": 9928,
+  "glyphs_cmap": 20
+ }
+}

@@ -440,6 +440,7 @@ func _sub_btn(text: String, gear: bool) -> Control:
 	l.add_theme_font_override("font", UIKit.font("serif", 900)); l.add_theme_font_size_override("font_size", 19)
 	l.add_theme_color_override("font_color", GOLD); l.add_theme_color_override("font_outline_color", Color("#1a0f0a")); l.add_theme_constant_override("outline_size", 5)
 	l.mouse_filter = Control.MOUSE_FILTER_IGNORE; hb.add_child(l)
+	UIKit.fit(l, 0.75, true)   # [i18n] 外語字長：縮字、撐滿按鈕
 	return b
 
 # ---------------- 入場 ----------------

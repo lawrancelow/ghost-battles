@@ -16,6 +16,14 @@ const KS = preload("res://ui/kit_skin.gd")   # [uikit] A 款 UI 套件
 static func font(kind := "sans", weight := 400) -> Font:
 	return Ctx.font_res("serif" if kind == "serif" else "sans-serif", weight)
 
+# [i18n] 外語字太長自動縮字（最多 80%，再長截尾）；繁中／粵語完全唔改
+static func fit(c: Control, min_ratio := 0.8, expand := false) -> Control:
+	if c == null or c.has_node("FitText"): return c
+	var ft = load("res://ui/fit_text.gd").new(); ft.name = "FitText"
+	ft.base_size = c.get_theme_font_size("font_size"); ft.min_ratio = min_ratio; ft.expand = expand
+	c.add_child(ft)
+	return c
+
 static func sb(bg: Color, radius := 0, border := Color(0, 0, 0, 0), bw := 0, pad := Vector4(0, 0, 0, 0)) -> StyleBoxFlat:
 	var s = StyleBoxFlat.new(); s.bg_color = bg
 	s.set_corner_radius_all(radius)

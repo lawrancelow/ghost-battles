@@ -3,14 +3,16 @@ extends Node
 
 var D = {}
 var RIGS = {}
-var lang = "zh"   # 'zh' 中文 | 'yue' 粵語
+var lang = "zh"   # 'zh' 中文 | 'yue' 粵語（遊戲邏輯照舊只睇呢個；外語模式 lang＝"zh"，即先照舊得出繁中句，再喺出口查表）
 
 func _ready() -> void:
 	D = _load("res://data/core.json")
 	RIGS = _load("res://data/rigs.json")
 	fem_load()
 	var cfg = ConfigFile.new()
-	if cfg.load("user://settings.cfg") == OK: lang = cfg.get_value("ui", "dialogue_lang", "zh")
+	var cfg_ok = cfg.load("user://settings.cfg") == OK
+	if cfg_ok: lang = cfg.get_value("ui", "dialogue_lang", "zh")
+	loc_init(cfg, cfg_ok)
 
 func _load(p: String) -> Dictionary:
 	var f = FileAccess.open(p, FileAccess.READ)
@@ -22,6 +24,11 @@ func t(name: String) -> Variant: return D.get(name)
 # 先查 LANG_ZH（用粵語原句做 key），之後先經 N() 換主角名（次序唔可以倒轉）
 func L(s: Variant) -> Variant:
 	if not (s is String): return s
+	if foreign:   # [i18n] 外語：照中文模式揀繁中句（LANG_ZH），之後 N() 查表＋換名
+		var zz = D.get("LANG_ZH", {}).get(s)
+		if zz == null or zz == "": zz = s
+		if not _iz.has(zz) and _iy.has(s): return N(s)
+		return N(zz)
 	if lang != "zh":
 		var y = D.get("LANG_YUE", {}).get(s)   # [opening] 中文原句嘅粵語版（story_v2.json "yue"；未填就照出中文）
 		return N(y if y != null and y != "" else s)
@@ -71,6 +78,12 @@ func hero() -> Dictionary:
 func hero_female() -> bool: return str(hero().get("sex", "m")) == "f"
 
 func N(s: Variant) -> Variant:
+	if not (s is String) or s == "": return s
+	if foreign or pseudo: return _nf(s)   # [i18n] 外語／偽語言：先翻譯再換名
+	return _n_zh(s)
+
+# 中文／粵語原本嘅 N()：換主角名、女主版整句（一字未改，粵語、繁中行為不變）
+func _n_zh(s: Variant) -> Variant:
 	if not (s is String) or s == "": return s
 	if s.contains("{"): s = s.replace("{主角}", "阿福").replace("{主角全名}", "陳大福")   # [opening] 文案誤寫佔位符：統一當「阿福」再換名，畫面永遠唔出花括號
 	var h = hero()
@@ -151,9 +164,247 @@ func hero_apply(h: Dictionary, S = null) -> void:
 	S["hero"] = h.duplicate()
 	for gh in S.get("ghosts", []):
 		if gh is Dictionary and str(gh.get("id", "")) == "afu": gh["name"] = str(h.get("name", "阿福"))
-	_nc.clear(); _nsig = ""
+	_nc.clear(); _nsig = ""; _fc.clear()
 
+# 舊接口（「中文／粵語」兩個選項）：zh → 繁體中文
 func set_lang(v: String) -> void:
-	lang = "yue" if v == "yue" else "zh"
-	var cfg = ConfigFile.new(); cfg.load("user://settings.cfg")
-	cfg.set_value("ui", "dialogue_lang", lang); cfg.save("user://settings.cfg")
+	set_loc("yue" if v == "yue" else "zh_Hant")
+
+# ======================= 多語言（i18n 第一期，2026-12-02） =======================
+# 方案見 ghost-battles/i18n/ARCH.md 第三節：自家 JSON 語言表、原文當索引。
+# - loc：zh_Hant（＝舊 zh）／yue／zh_Hans／en／ja／ko。lang 仍然只有 "zh"／"yue"，全部現有邏輯照舊。
+# - 繁中、粵語：完全行返舊路（N→_n_zh），唔載入任何語言表，唔裝 Translation。
+# - 外語：N()／L() 先照舊得出繁中句 → index 查 key → 取譯文（女主模式先查 key@f，再查女主版中文句嘅譯文）→ 換名；
+#   查唔到就退回繁中（同中文模式一樣換名）並記入 miss（缺譯清單）。
+# - 顯示層（Label／Button 等 Control 自動翻譯、Ctx.fillText、DOM 文字節點）再查一次完整句：tx()。
+# - index["disp"]：程式比較用／字典鍵（internal_cmp、dict_key）只喺顯示層換，N()/L() 唔換，免得壞邏輯。
+signal loc_changed(l: String)
+const LOCS := ["zh_Hans", "zh_Hant", "yue", "en", "ja", "ko"]   # 設置面板次序
+const LOC_NAME := {"zh_Hans": "简体中文", "zh_Hant": "繁體中文", "yue": "粵語", "en": "English", "ja": "日本語", "ko": "한국어"}
+const LOC_TABLE := ["zh_Hans", "en", "ja", "ko"]   # 要查語言表嘅語言
+const TR_LOCALE := {"zh_Hans": "zh_CN", "en": "en", "ja": "ja", "ko": "ko", "pseudo": "eo"}
+# 主角名各語言寫法：[名, 全名, 英文名, 稱呼]（m＝男主預設、f＝女主預設）；玩家自改嘅名照用玩家寫法
+const HERO_LOC := {
+	"en": {"m": ["Ah Fook", "Chan Tai Fook", "Kelvin", "Young Master"], "f": ["Ah Wai", "Chan Ka Wai", "", "Miss"]},
+	"ja": {"m": ["阿福", "陳大福", "ケルヴィン", "坊ちゃま"], "f": ["阿慧", "陳嘉慧", "", "お嬢さま"]},
+	"ko": {"m": ["아복", "진대복", "켈빈", "도련님"], "f": ["아혜", "진가혜", "", "아가씨"]},
+	"zh_Hans": {"m": ["阿福", "陈大福", "Kelvin", "少爷"], "f": ["阿慧", "陈嘉慧", "", "大小姐"]},
+}
+var loc := "zh_Hant"
+var foreign := false     # 而家係咪查表語言（zh_Hans／en／ja／ko）
+var pseudo := false      # 偽語言（自檢用）：查得到嘅句加長 60%
+var loc_src := ""        # 開機語言由邊度嚟：env／cfg／migrate／existing／test／os
+var miss := {}           # 缺譯：原文 → 出現次數（只記含中文字、又唔係已譯文字嘅句）
+var _tt := {}            # 當前語言表 key → 譯文
+var _iz := {}            # 繁中原文 → key
+var _iy := {}            # 粵語原文 → key
+var _disp := {}          # 只喺顯示層換嘅 key
+var _out := {}           # 當前語言全部譯文（避免譯完再查一次；已譯文字唔當缺譯）
+var _fc := {}            # 外語 N() 快取
+var _fsig := ""
+var _tables_loc := ""
+var _tr_obj: Translation = null
+var _tr_on := false
+var _os_locale := ""
+var _cjk: RegEx = null
+
+func loc_init(cfg: ConfigFile, cfg_ok: bool) -> void:
+	var l := ""
+	var env = OS.get_environment("GB_LANG")
+	if env in LOCS: l = env; loc_src = "env"
+	elif cfg_ok and cfg.has_section_key("ui", "lang") and str(cfg.get_value("ui", "lang")) in LOCS: l = str(cfg.get_value("ui", "lang")); loc_src = "cfg"
+	elif cfg_ok and cfg.has_section_key("ui", "dialogue_lang"): l = "yue" if str(cfg.get_value("ui", "dialogue_lang")) == "yue" else "zh_Hant"; loc_src = "migrate"   # 舊設定 zh＝繁中
+	elif _existing_player(): l = "zh_Hant"; loc_src = "existing"   # 舊玩家（有存檔／設定）唔好因為手機語言突然變
+	elif OS.get_environment("GB_TEST") != "": l = "zh_Hant"; loc_src = "test"   # 自動測試照舊用繁中
+	else:
+		l = loc_from_os(OS.get_locale()); loc_src = "os"
+		var c2 = ConfigFile.new(); c2.load("user://settings.cfg")   # 第一次開：記低，之後唔再跟手機
+		c2.set_value("ui", "lang", l); c2.set_value("ui", "dialogue_lang", "yue" if l == "yue" else "zh"); c2.save("user://settings.cfg")
+	_set_loc_raw(l)
+	if foreign or _tr_on or Ctx.xl: _apply_loc(false)   # 開機：繁中／粵語乜都唔做
+
+static func loc_from_os(os_loc: String) -> String:
+	var s = os_loc.replace("-", "_")
+	var lo = s.to_lower()
+	if lo.begins_with("yue"): return "yue"
+	if lo.begins_with("zh"):
+		if lo.contains("hans") or lo.ends_with("_cn") or lo.ends_with("_sg") or lo.contains("_cn_") or lo.contains("_sg_"): return "zh_Hans"
+		return "zh_Hant"   # zh_TW／zh_HK／zh_MO／zh_Hant／淨係 zh：繁中（同舊版預設一致）
+	if lo.begins_with("ja"): return "ja"
+	if lo.begins_with("ko"): return "ko"
+	return "en"   # 英文及其他語言
+
+func _existing_player() -> bool:
+	for p in ["user://localStorage.json", "user://save.json", "user://settings.cfg"]:
+		if FileAccess.file_exists(p): return true
+	return false
+
+func _set_loc_raw(l: String) -> void:
+	loc = l if l in LOCS else "zh_Hant"
+	lang = "yue" if loc == "yue" else "zh"
+	foreign = loc in LOC_TABLE
+	_fc.clear(); _fsig = ""
+
+# 即時切換語言（設置面板）；save＝寫入 settings.cfg（ui/lang＋舊 ui/dialogue_lang，舊版本讀得返）
+func set_loc(l: String, save := true) -> void:
+	var was = loc
+	_set_loc_raw(l)
+	if save:
+		var cfg = ConfigFile.new(); cfg.load("user://settings.cfg")
+		cfg.set_value("ui", "lang", loc); cfg.set_value("ui", "dialogue_lang", lang); cfg.save("user://settings.cfg")
+	_apply_loc(was != loc)
+
+func set_pseudo(on: bool) -> void:
+	pseudo = on; _fc.clear(); _fsig = ""
+	_apply_loc(true)
+
+func _apply_loc(changed: bool) -> void:
+	if foreign or pseudo: _load_index()
+	if foreign: _load_table(loc)
+	else: _tt = {}; _out = {}; _tables_loc = ""
+	Ctx.xl = foreign or pseudo
+	Ctx.set_font_loc(loc)
+	_tr_install()
+	if changed and is_inside_tree():
+		var root = get_tree().root
+		root.propagate_notification(NOTIFICATION_TRANSLATION_CHANGED)
+		root.propagate_notification(Control.NOTIFICATION_THEME_CHANGED)
+		var m = root.get_node_or_null("Main")
+		if m != null and m.has_method("refresh"): m.call_deferred("refresh")   # 頂欄、任務欄等由 N() 砌好嘅字重砌
+		loc_changed.emit(loc)
+
+func _read_json_br(base: String) -> Variant:
+	if FileAccess.file_exists(base + ".br"):
+		var b = FileAccess.get_file_as_bytes(base + ".br")
+		var r = b.decompress_dynamic(-1, FileAccess.COMPRESSION_BROTLI)
+		if r.size() > 0: return JSON.parse_string(r.get_string_from_utf8())
+	if FileAccess.file_exists(base): return JSON.parse_string(FileAccess.get_file_as_string(base))
+	push_error("[i18n] 缺語言表 " + base)
+	return null
+
+func _load_index() -> void:
+	if not _iz.is_empty(): return
+	var o = _read_json_br("res://data/i18n/index.json")
+	if not (o is Dictionary): return
+	_iz = o.get("zh", {}); _iy = o.get("yue", {})
+	_disp = {}
+	for k in o.get("disp", []): _disp[k] = true
+	_cjk = RegEx.create_from_string("[\\x{3400}-\\x{9fff}\\x{f900}-\\x{faff}]")   # 漢字
+
+func _load_table(l: String) -> void:
+	if _tables_loc == l: return
+	var o = _read_json_br("res://data/i18n/%s.json" % l)
+	_tt = o if o is Dictionary else {}
+	_out = {}
+	for k in _tt: _out[_tt[k]] = true
+	_tables_loc = l
+
+func _tr_install() -> void:
+	var on = foreign or pseudo
+	if _os_locale == "": _os_locale = TranslationServer.get_locale()
+	if on:
+		if _tr_obj == null: _tr_obj = load("res://core/i18n_tr.gd").new()
+		_tr_obj.locale = TR_LOCALE.get(loc if foreign else "pseudo", "en")
+		if not _tr_on: TranslationServer.add_translation(_tr_obj); _tr_on = true
+		TranslationServer.set_locale(_tr_obj.locale)
+	elif _tr_on:
+		TranslationServer.remove_translation(_tr_obj); _tr_on = false
+		TranslationServer.set_locale(_os_locale)
+
+func key_of(s: String) -> Variant:
+	var k = _iz.get(s)
+	return k if k != null else _iy.get(s)
+
+var _recent: Array = []   # 最近交出去嘅譯文（打字機效果逐字顯示嘅半句唔當缺譯）
+func _keep_recent(r: String) -> void:
+	if r.length() < 2: return
+	_recent.append(r)
+	if _recent.size() > 48: _recent.pop_front()
+
+func _miss_add(s: String) -> void:
+	if miss.size() >= 5000 or _out.has(s) or LOC_NAME.values().has(s): return
+	if _cjk == null or _cjk.search(s) == null: return   # 冇漢字（假名、韓文、英文）＝已經係譯文（或者打字機半句），唔當缺譯
+	for r in _recent: if r.contains(s): return
+	miss[s] = int(miss.get(s, 0)) + 1
+
+# 偽語言：加長 60%（用返句入面嘅字循環），前後加記號方便睇到邊句冇經查表
+func _pz(s: String) -> String:
+	var n = int(ceil(s.length() * 0.6))
+	var plain = s
+	if s.contains("<") or s.contains("["): plain = RegEx.create_from_string("<[^>]*>|\\[[^\\]]*\\]").sub(s, "", true)
+	if plain.length() == 0: return s
+	var ext = ""
+	for i in n: ext += plain[i % plain.length()]
+	return "⟦" + s + ext + "⟧"
+
+# 外語 N()：先翻譯（女主：key@f → 女主版中文句嘅譯文 → 男主版譯文），再換名
+func _nf(s: String) -> String:
+	if s.contains("{"): s = s.replace("{主角}", "阿福").replace("{主角全名}", "陳大福")
+	var h = hero()
+	var sig = "%s|%s|%s|%s|%s|%s" % [loc, pseudo, h.get("name", ""), h.get("full", ""), h.get("en", ""), h.get("sex", "")]
+	if sig != _fsig: _fc.clear(); _fsig = sig
+	var c = _fc.get(s)
+	if c != null: return c
+	var k = key_of(s)
+	var r = null
+	if k != null and not _disp.has(k):
+		if foreign:
+			if str(h.get("sex", "m")) == "f":
+				r = _tt.get(k + "@f")
+				if r == null:
+					var fs = FEM.get(s)
+					if fs != null:
+						var k2 = key_of(fs)
+						if k2 != null: r = _tt.get(k2)
+			if r == null: r = _tt.get(k)
+			if r == null: _miss_add(s)
+			else: r = _rename_loc(r, h); _keep_recent(r)
+		else:
+			r = _pz(str(_n_zh(s)))   # 偽語言（繁中／粵語底）
+	elif k == null and foreign: _miss_add(s)
+	if r == null: r = _n_zh(s)   # 退回繁中：同中文模式一樣換名、女主版
+	if _fc.size() > 6000: _fc.clear()
+	_fc[s] = r
+	return r
+
+func _rename_loc(r: String, h: Dictionary) -> String:
+	if h.is_empty(): return r
+	var f = str(h.get("sex", "m")) == "f"
+	var nm = str(h.get("name", "阿福")); var full = str(h.get("full", "")); var en = str(h.get("en", ""))
+	if nm == "阿福" and not f and full in ["", "陳大福"] and en in ["", "Kelvin"]: return r
+	var H = HERO_LOC.get(loc)
+	if H == null: return r
+	var M: Array = H.m; var F: Array = H.f
+	var dn = M[0] if nm == "阿福" else (F[0] if nm == "阿慧" else nm)
+	if nm == "": dn = F[0] if f else M[0]
+	var dfull = M[1] if full == "陳大福" else (F[1] if full == "陳嘉慧" else full)
+	if full == "": dfull = dn
+	var den = M[2] if en == "Kelvin" else en
+	if en == "": den = dn
+	r = r.replace(M[1], dfull).replace(M[2], den)
+	if loc == "zh_Hans": r = r.replace("阿福哥", dn + ("姐" if f else "哥"))
+	r = r.replace(M[0], dn)
+	if f:
+		r = r.replace(M[3], F[3])
+		if loc == "en": r = r.replace("young master", "miss")
+	return r
+
+# 顯示層查表（Control 自動翻譯、Ctx.fillText、DOM 文字節點）：只查完整句
+func tx(s: String) -> String:
+	if not (foreign or pseudo) or s == "": return s
+	var k = key_of(s)
+	if k == null:
+		if foreign: _miss_add(s)
+		return s
+	if not foreign: return _pz(s)
+	var r = null
+	var h = hero()
+	if str(h.get("sex", "m")) == "f": r = _tt.get(k + "@f")
+	if r == null: r = _tt.get(k)
+	if r == null: _miss_add(s); return s
+	r = _rename_loc(r, h); _keep_recent(r)
+	return r
+
+# 自檢用：而家語言表覆蓋（有幾多 key 有譯文）
+func loc_stats() -> Dictionary:
+	return {"loc": loc, "foreign": foreign, "pseudo": pseudo, "src": loc_src, "keys": _iz.size() + _iy.size(), "table": _tt.size(), "miss": miss.size()}

@@ -820,15 +820,15 @@ func _sync_chain() -> void:
 	var sh = CB.shown()
 	if sh.is_empty(): return
 	var ws = CB.work_states()
-	if not zone: _static("cb_fence", CB.FENCE_Y, [DB.lang], false, func(ctx): _fence(ctx))   # [zone2] 分區地圖冇「後院拓展地」舊柵欄（之前喺分區地圖都畫咗出嚟）
+	if not zone: _static("cb_fence", CB.FENCE_Y, [DB.loc], false, func(ctx): _fence(ctx))   # [zone2] 分區地圖冇「後院拓展地」舊柵欄（之前喺分區地圖都畫咗出嚟）
 	for b in sh:
 		if CB.CF.is_field(b): _sync_field(b); continue   # [village2] 資源田：一個個資源點＋田名牌
 		var p = CB.pos(b); var st = str(ws.get(b, "idle")); var lvv = CB.lv(b); var un = CB.unlocked(b)
 		if zone and _fogged_res(p): continue   # [fogfix] 未佔領（黑霧）資源區入面嘅加工廠／地盤牌唔畫（之前透過黑霧撞住鎖／戰力字）
 		var bb: String = b
 		if st == "work" and lvv > 0 and CB.art_tex(b) != null:   # [perf] 開工：建築烘成圖，冒煙／材料粒子每格照畫
-			_static("cb_" + b, p.y, [lvv, st, un, DB.lang], true, func(ctx): _chain_bld(ctx, bb, p.x, p.y, lvv, "", un), func(ctx): _chain_fx(ctx, bb, p.x, p.y))
-		else: _static("cb_" + b, p.y, [lvv, st, un, DB.lang], st == "work" or st == "starve", func(ctx): _chain_bld(ctx, bb, p.x, p.y, lvv, st, un))
+			_static("cb_" + b, p.y, [lvv, st, un, DB.loc], true, func(ctx): _chain_bld(ctx, bb, p.x, p.y, lvv, "", un), func(ctx): _chain_fx(ctx, bb, p.x, p.y))
+		else: _static("cb_" + b, p.y, [lvv, st, un, DB.loc], st == "work" or st == "starve", func(ctx): _chain_bld(ctx, bb, p.x, p.y, lvv, st, un))
 
 # [village2] 資源田：每個資源點一個靜態節點（y 排序，同槐樹一樣阿福／鬼可以企喺前後）
 func _sync_field(b: String) -> void:
@@ -846,7 +846,7 @@ func _sync_field(b: String) -> void:
 	var sp = CF.sign_pos(b); var nw = CB.workers(b).size()
 	var b2 = b
 	if zone and _fogged_res(sp): return   # [fogfix] 未佔領（黑霧）資源區入面嘅田名牌唔畫
-	_static("cs_" + b, sp.y, [lvv, un, nw, DB.lang], false, func(ctx): CF.draw_sign(ctx, b2, lvv, un, nw))
+	_static("cs_" + b, sp.y, [lvv, un, nw, DB.loc], false, func(ctx): CF.draw_sign(ctx, b2, lvv, un, nw))
 
 func _fogged_res(p: Vector2) -> bool:
 	var fz = ZD.zone_at(p)

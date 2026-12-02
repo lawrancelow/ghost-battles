@@ -525,6 +525,15 @@ func drawTriangles(tex: Texture2D, pts: PackedVector2Array, uvs: PackedVector2Ar
 
 # ---------------- 文字 ----------------
 static var _fonts = {}
+# [i18n] 每個字型角色（sans_r／sans_b／sans_k／serif_b／serif_k）一個 FontVariation，base_font 按語言換：
+#   繁中／粵語＝原本 fonts/*.otf（繁中子集，原樣）；簡中／日／韓＝fonts/i18n/<loc>/*.woff2（Noto CJK SC／JP／KR 子集，OFL），缺字退繁中；
+#   英文＝fonts/i18n/latin（拉丁＋標點），缺字退繁中。換語言只改 base_font，已建立嘅 Label 等即時跟。
+static var xl := false          # 外語／偽語言：fillText／strokeText／measureText 查表（DB.tx）
+static var _floc := "zh_Hant"
+static var _fv := {}            # 角色 → FontVariation
+static var _ff := {}            # 路徑 → FontFile（已設 fallbacks）
+static var _theme_done := false
+const FONT_ROLES := ["sans_r", "sans_b", "sans_k", "serif_b", "serif_k"]
 static func font_res(family: String, weight: int) -> Font:
 	var serif = family.to_lower().contains("serif") and not family.to_lower().contains("sans-serif") or family.contains("Song") or family.contains("STSong")
 	if family.contains("PingFang") or family.contains("Noto Sans"): serif = false
@@ -533,11 +542,65 @@ static func font_res(family: String, weight: int) -> Font:
 	var file = ""
 	if serif: file = "serif_k" if weight >= 900 else "serif_b"
 	else: file = "sans_k" if weight >= 900 else ("sans_b" if weight >= 600 else "sans_r")
-	var fnt: Font = load("res://fonts/%s.otf" % file)
-	if not _fonts.has("emoji"): _fonts["emoji"] = load("res://fonts/emoji.ttf")
-	if fnt is FontFile and fnt.fallbacks.is_empty(): fnt.fallbacks = [_fonts["emoji"]]
+	var fnt: Font = _role_font(file)
 	_fonts[key] = fnt
 	return fnt
+
+static func _emoji() -> Font:
+	if not _fonts.has("emoji"): _fonts["emoji"] = load("res://fonts/emoji.ttf")
+	return _fonts["emoji"]
+
+# 繁中原字型（同舊版同一個資源、同一個後備 emoji）。注意：唔好再加後備字型，Font.draw_string 嘅行高會跟後備字型變，Ctx 畫字會郁半粒像素
+static func _tc(file: String) -> FontFile:
+	var fnt: FontFile = load("res://fonts/%s.otf" % file)
+	if fnt.fallbacks.is_empty(): fnt.fallbacks = [_emoji()]
+	return fnt
+
+# 設置面板六個語言名（简体中文／한국어 等繁中、英文字型冇嘅字）：角色字型＋語言名小字庫做後備，只畀嗰六粒掣用
+static func langname_font(kind := "sans", weight := 400) -> Font:
+	var base = font_res("serif" if kind == "serif" else "sans-serif", weight)
+	var file = ""
+	if kind == "serif": file = "serif_k" if weight >= 900 else "serif_b"
+	else: file = "sans_k" if weight >= 900 else ("sans_b" if weight >= 600 else "sans_r")
+	var k = "langname_" + file
+	if _fonts.has(k): return _fonts[k]
+	var fv := FontVariation.new(); fv.base_font = base
+	var ln = "res://fonts/i18n/langnames/%s.woff2" % file
+	if ResourceLoader.exists(ln):
+		var fb: Array[Font] = [load(ln)]
+		fv.fallbacks = fb
+	_fonts[k] = fv
+	return fv
+
+static func _loc_file(file: String, l: String) -> Font:
+	if l == "zh_Hant" or l == "yue": return _tc(file)
+	var dir = "latin" if l == "en" else l
+	var p = "res://fonts/i18n/%s/%s.woff2" % [dir, file]
+	if _ff.has(p): return _ff[p]
+	if not ResourceLoader.exists(p): return _tc(file)
+	var f: FontFile = load(p)
+	var fb: Array[Font] = [_tc(file), _emoji()]
+	f.fallbacks = fb
+	_ff[p] = f
+	return f
+
+static func _role_font(file: String) -> Font:
+	if _fv.has(file): return _fv[file]
+	var fv := FontVariation.new()
+	fv.base_font = _loc_file(file, _floc)
+	_fv[file] = fv
+	return fv
+
+static func set_font_loc(l: String) -> void:
+	_floc = l
+	for file in _fv: (_fv[file] as FontVariation).base_font = _loc_file(file, l)
+	# 冇自己設字型嘅 Control 用預設主題字型（project.godot gui/theme/custom_font＝sans_r.otf）：第一次換語言先改做角色字型
+	if not _theme_done and l != "zh_Hant" and l != "yue":
+		var th = ThemeDB.get_default_theme()
+		var f = _role_font("sans_r")
+		if th != null: th.default_font = f
+		ThemeDB.fallback_font = f
+		_theme_done = true
 
 static var _fcache = {}
 func _parse_font() -> Array:
@@ -556,6 +619,7 @@ func _parse_font() -> Array:
 	return r
 
 func measureText(s: String) -> Dictionary:
+	if xl: s = DB.tx(s)
 	var fr = _parse_font()
 	var f: Font = fr[0]; var sz: float = fr[1]
 	var w = f.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, int(round(sz))).x * sz / maxf(1.0, round(sz))
@@ -579,6 +643,7 @@ func _text_origin(s: String, x: float, y: float) -> Vector2:
 
 func fillText(s: Variant, x: float, y: float, _maxw = null) -> void:
 	var str_s = str(s)
+	if xl: str_s = DB.tx(str_s)   # [i18n] 直接畫字出口：完整句查表
 	var c = _a(col(fillStyle) if not (fillStyle is Grad) else (fillStyle as Grad).avg())
 	if c.a <= 0.001: return
 	var fr = _parse_font(); var f: Font = fr[0]; var sz: float = fr[1]
@@ -589,6 +654,7 @@ func fillText(s: Variant, x: float, y: float, _maxw = null) -> void:
 
 func strokeText(s: Variant, x: float, y: float, _maxw = null) -> void:
 	var str_s = str(s)
+	if xl: str_s = DB.tx(str_s)   # [i18n] 直接畫字出口：完整句查表
 	var c = _a(col(strokeStyle) if not (strokeStyle is Grad) else (strokeStyle as Grad).avg())
 	if c.a <= 0.001: return
 	var fr = _parse_font(); var f: Font = fr[0]; var sz: float = fr[1]

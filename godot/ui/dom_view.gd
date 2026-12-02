@@ -175,6 +175,7 @@ func _layout(el: El, pcs: Dictionary, cb: Rect2, pcb_pos: Rect2, depth: int, x: 
 			if k.tagName == "#TEXT":
 				var t = J.str(k.props.get("textContent", "")).strip_edges()
 				if t == "": continue
+				if Ctx.xl: t = DB.tx(t)   # [i18n] DOM 文字節點：完整句查表
 				var tb2 = _text_layout(k, cs, inner_w, t)
 				var one_line = tb2[2] <= fs * 2.0
 				if one_line: tb2 = _text_layout(k, cs, 10000.0, t)
@@ -349,7 +350,9 @@ func _flex(el: El, cs: Dictionary, inner_w: float, inner_h: float, cb_pos: Rect2
 			var avail = inner_w if col else (((inner_w - gapc * (ncols - 1)) / ncols) if grid else inner_w)
 			if caps.has(k): avail = caps[k]; k.props["_capw"] = caps[k]
 			if k.tagName == "#TEXT":
-				var tb = _text_layout(k, cs, avail, J.str(k.props.get("textContent", "")).strip_edges())
+				var tt = J.str(k.props.get("textContent", "")).strip_edges()
+				if Ctx.xl: tt = DB.tx(tt)   # [i18n]
+				var tb = _text_layout(k, cs, avail, tt)
 				var tbx = Box.new(); tbx.el = k; tbx.cs = cs; tbx.kind = "text"; tbx.lines = tb[0]; tbx.alpha = alpha; tbx.depth = depth; tbx.zkey = cs.get("_zkey", [])
 				tbx.w = tb[1]; tbx.h = tb[2]; boxes.append(tbx)
 				placed.append([k, 0.0, 0.0, tb[1] if not col else tb[2], tb[2] if not col else tb[1], 0.0, tbx]); continue
@@ -521,7 +524,7 @@ func _flush_line(lines: Array, cur: Array, w: float, y: float, maxw: float, alig
 
 func _collect_runs(el: El, cs: Dictionary, runs: Array) -> void:
 	for k in el.children:
-		if k.tagName == "#TEXT": runs.append([J.str(k.props.get("textContent", "")), cs])
+		if k.tagName == "#TEXT": runs.append([DB.tx(J.str(k.props.get("textContent", ""))) if Ctx.xl else J.str(k.props.get("textContent", "")), cs])   # [i18n]
 		elif k.tagName == "BR": runs.append(["\n", cs])
 		else:
 			var kcs = Css.computed(k, cs)

@@ -1,0 +1,110 @@
+{
+ "_note": "覆蓋率＝遊戲查得到嘅 key（index 主 key）有幾多有譯文；female＝key@f 女主版數",
+ "source": "即場重抽",
+ "dup_texts": 0,
+ "reachable": 23486,
+ "disp_only": 184,
+ "langs": {
+  "zh_Hans": {
+   "files": 22,
+   "entries": 23485,
+   "orphans": 331,
+   "translated": 23484,
+   "female": 0,
+   "missing": 2,
+   "pct": 99.99,
+   "pct_chars": 100.0,
+   "dup_fill": 0,
+   "problems": {
+    "brace_extra": 1
+   },
+   "by_cat": {
+    "chatter": "6008/6008",
+    "data": "3080/3080",
+    "fem": "357/357",
+    "image": "0/1",
+    "names_ghost": "307/307",
+    "names_item": "1666/1666",
+    "quest": "754/754",
+    "story": "4725/4725",
+    "ui": "6587/6588"
+   }
+  },
+  "en": {
+   "files": 26,
+   "entries": 23485,
+   "orphans": 317,
+   "translated": 23485,
+   "female": 0,
+   "missing": 1,
+   "pct": 100.0,
+   "pct_chars": 100.0,
+   "dup_fill": 0,
+   "problems": {},
+   "by_cat": {
+    "chatter": "6008/6008",
+    "data": "3080/3080",
+    "fem": "357/357",
+    "image": "0/1",
+    "names_ghost": "307/307",
+    "names_item": "1666/1666",
+    "quest": "754/754",
+    "story": "4725/4725",
+    "ui": "6588/6588"
+   }
+  },
+  "ja": {
+   "files": 27,
+   "entries": 23611,
+   "orphans": 323,
+   "translated": 23485,
+   "female": 126,
+   "missing": 1,
+   "pct": 100.0,
+   "pct_chars": 100.0,
+   "dup_fill": 0,
+   "problems": {},
+   "by_cat": {
+    "chatter": "6008/6008",
+    "data": "3080/3080",
+    "fem": "357/357",
+    "image": "0/1",
+    "names_ghost": "307/307",
+    "names_item": "1666/1666",
+    "quest": "754/754",
+    "story": "4725/4725",
+    "ui": "6588/6588"
+   }
+  },
+  "ko": {
+   "files": 26,
+   "entries": 23485,
+   "orphans": 317,
+   "translated": 23485,
+   "female": 0,
+   "missing": 1,
+   "pct": 100.0,
+   "pct_chars": 100.0,
+   "dup_fill": 0,
+   "problems": {},
+   "by_cat": {
+    "chatter": "6008/6008",
+    "data": "3080/3080",
+    "fem": "357/357",
+    "image": "0/1",
+    "names_ghost": "307/307",
+    "names_item": "1666/1666",
+    "quest": "754/754",
+    "story": "4725/4725",
+    "ui": "6588/6588"
+   }
+  }
+ },
+ "files": {
+  "en.json.br": 535771,
+  "index.json.br": 638455,
+  "ja.json.br": 558606,
+  "ko.json.br": 555431,
+  "zh_Hans.json.br": 491359
+ }
+}
