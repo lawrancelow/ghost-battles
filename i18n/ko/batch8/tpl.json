@@ -7,7 +7,7 @@
  "ctx.speed_instant": "즉시",
  "ctx.fear_tag": "약점",
  "ctx.nofear_tag": "안 통함",
- "ctx.idle_tag": "한가함",
+ "ctx.idle_tag": "대기 중",
  "ctx.level_tag": "레벨",
  "ctx.daily_tag": "저승 일상",
  "ctx.scare_stat": "공포",
