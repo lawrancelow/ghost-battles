@@ -1,6 +1,6 @@
 # 程序組第二期 A 組報告：基建收尾（2026-12-02）
 
-分支 `i18n`（worktree `/home/claude/wt/i18n`），由第一期 0104eec 開。commit：`7cbf53e`（主體）、`b55ea9e`（粵語原句重砌）、`__FINAL__`（開機畫面外語縮字、文字速度掣闊度、報告）。
+分支 `i18n`（worktree `/home/claude/wt/i18n`），由第一期 0104eec 開。commit：`7cbf53e`（主體）、`b55ea9e`（粵語原句重砌）、`d071f99`（開機畫面外語縮字、文字速度外語版面、設置說明斷行）。
 **冇 push、冇上線、冇郁 keystore、冇郁 B/C/D 範圍嘅檔。**
 
 ---
@@ -74,6 +74,11 @@
 - **Logo**：英文、韓文 Logo 下面疊遊戲名副題（跟語言表：Ghost Battles／과로귀 대작전；正式名 D29 未定，改表即跟）；日文、簡中睇得明漢字 Logo，唔疊。
 - **Dato' 金匾**：story_cg.gd 屬 D 範圍，所以唔疊字，改做按語言換圖：`Spr.key_for()` 外語時有 `<key>@<loc>` 就用（core/spr_impl.gd）。`tools/i18n/art_dato.py` 抹走「拿督」（連雕刻陰影，逐行借木紋）、用 Noto Serif CJK Black 寫同款鎏金浮雕字，出 `cg_dato_plaque@en／ja／ko.webp`（英 Dato'、日 ダト、韓 다토＝glossary 定譯，暫入 prog_extra；簡中同繁中都係「拿督」唔使換）。截圖 `docs/qa/i18n2A/dato_*.png`。**美術組／老闆如要更靚可以直接換呢三張圖**。
 
+### 收尾（d071f99）
+- `ui/launch.gd`：開機畫面狀態字外語時按畫面闊度縮字（19 → 最細 12；縮到 12 仍超出會出界，暫時冇見到咁長嘅句）；繁中粵語唔郁。
+- `ui/settings/settings_panel.gd`：外語「文字速度」四粒掣原本放標題右邊用闊度 0，但 fit_text 外語會開 clip_text，掣冇最小闊度 → 壓扁成四條幼線（前同事 14:37 截圖見到）。改為外語時同「解析度」一樣：標題下面一行、四粒掣平均分滿（每粒約 80px）；繁中粵語照舊放右邊、闊 50，版面不變。另外語設置說明改 WORD_SMART 斷行（英文之前喺字中間斷 "afterea ch"），繁中粵語照舊 ARBITRARY。
+- `i18n_a2_test.gd` 加檢查：外語有 SpeedSeg、每粒掣 ≥ 60px；繁中冇 SpeedSeg。
+
 ### 7. 字型
 - 鬼母語原句泰文、天城文：Noto Sans Thai／Devanagari（SIL OFL 1.1，原檔＋OFL.txt 放 `tools/i18n/fonts_src/`），只收遊戲用到嘅字（泰 24、天城 19），保留排版特性，五個角色各一份（合共約 30 KB），做**外語字型**後備（Ctx._loc_file）。**繁中／粵語字型冇加後備**（第一期證實加後備會郁行高），繁中粵語照舊靠手機系統字型。
 - 第一期提嘅符號 ✕✦▸⏱▾⚑：唔喺 Noto CJK，未處理（繁中都係靠系統字型，同舊版一樣）。
@@ -91,11 +96,25 @@
 - glyphs（用第一期 index 揀字，五個字型角色＋主題字型＋Ctx.fillText 共 10 版）：同改造前 `/tmp/gl_base` **逐點一樣**。
 - cmp 截圖（繁中、粵語 × 標題／設置／村莊／對白／劇情回顧／名冊／商店／寶箱／圖鑑）：同第一期一樣，差異只喺會郁嘅位（主角待機、霧、螢火）同第一期已知嘅設置語言列；`/tmp/A/cmp_new/`。
 
-**A 組自檢** `tools/tests/i18n_a2_test.gd`（截圖 `/home/claude/docs/qa/i18n2A/`）：__A2__
+**A 組自檢** `tools/tests/i18n_a2_test.gd`（截圖 `/home/claude/docs/qa/i18n2A/`）：**ok=137 bad=0，SCRIPT ERROR 0**（d071f99，編輯器）
 - 內容：K() 四語＋繁粵原字、未登記 fallback 唔會譯成姓、切語言重砌（en→ja→粵→ko→繁中，N/L/Lf/K 四種）、金匾六語圖鍵、編輯器唔使下載、開機細表、開機小字庫四語零缺字、泰文／天城文後備、繁中字型後備冇變、標題主掣／副題六語＋開住即時切換、設置開關／文字速度五語＋開住切語言重砌、語言包下載畫面（進度／失敗）、開機畫面五語。
 
-**回歸**（打包版用 7cbf53e 匯出 `/tmp/A/newA`；編輯器版用最新 HEAD）：
-__REG__
+**回歸**（打包版用最終 d071f99 重新匯出 `/tmp/A/newF`（prep.sh，0.10.2）；編輯器版＝d071f99）：
+
+| 測試 | 結果 |
+|---|---|
+| 打包版一條龍 男主（GB_BQ=1） | ok=8 bad=0 issues=0，SE 0，截圖 157 |
+| 打包版一條龍 女主（OB_FEM=1） | ok=8 bad=0 issues=0，SE 0，截圖 151 |
+| 打包版自檢 34 項（繁中）＋ full_run | 34 項全 OK，SE 0；full done 325 秒，SE 0 |
+| 打包版自檢 34 項（日文開機 GB_LANG=ja） | 34 項全 OK，SE 0 |
+| i18n_test unit／shots | ok=120／26，bad 0 |
+| settings_test logic／ui | ok=16／32，bad 0 |
+| market_test／joss_test | ok=144／76，bad 0 |
+| p87bgm_test／p85bq_test（ed56） | ok=13／32，bad 0 |
+| i18n_test cmp（繁中、粵語 10 個畫面，`/tmp/A/cmp_fin/`）同 cmp_new 比 | 設置兩頁只差面板外背景動畫（y≈946–964）；標題、村莊、對白差異全部係會郁嘅位（主角待機、霧、螢火）；商店 0 差異。繁中粵語版面不變 |
+
+（前同事打包版一條龍男女主用 7cbf53e 都過咗：ok=8 bad=0。）
+語言包模擬更新流程冇重跑：收尾只改開機畫面外語縮字同設置版面，冇郁 langpack.gd／DB／打包工具；補丁大小只多幾 KB（d071f99 Linux.pck 比 7cbf53e 大 1,216 bytes），離上限仍有約 1.3 MB。**正式出補丁時請統籌用最終 commit 重跑 `prep.sh → mk_langpacks.py`**（`/tmp/A/patch/` 係 7cbf53e 版）。
 
 ## 四、檔案
 - 新：`core/langpack.gd`、`tools/i18n/{mk_langpacks.py,build_boot.py,ctx_keys.json,art_blank.py,art_dato.py,mk_new_templates_A.py,new_templates_A.json,fonts_src/}`、`tools/tests/i18n_a2_test.gd`、`assets/spr/btn_blank2.webp`、`assets/spr/cg_dato_plaque@{en,ja,ko}.webp`、`fonts/i18n/{boot,thai,deva}/`
@@ -108,3 +127,4 @@ __REG__
 3. `ghost-battles/i18n/tools/extract.py`（專案外副本）冇改；用專案內 `tools/i18n/extract.py`。
 4. 語言包下載畫面失敗時標題仍寫「下載語言包」，下一行寫失敗原因——如要分開標題可以再改。
 5. 開機畫面第一次（舊 launch.gd）仍係繁中，屬熱更新限制。
+6. 設置分頁掣日文「ストーリー」截尾成「ストー…」（分頁掣窄，fit_text 縮到 70% 仍放唔落）；可以考慮日文用短譯（例如「物語」）——屬翻譯組／統籌決定，冇改。

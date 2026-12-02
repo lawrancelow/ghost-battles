@@ -360,3 +360,8 @@
 - 源 eeafbb4（＝hotfix60＝p78）：頭七大遊行美術組 GhostBattles_NoFeet.zip — 12 隻死因鬼無腳版（腰上逐像素同原圖、尺寸不變）；data/n30_rigs_def.json 12 隻 legs→tail（冇 loco 嘅車禍／榴槤／夜死改 float，蛇毒 snake 掛 body）。測試 tools/tests/p90nf_test.gd（3 組 30/0，截圖 docs/shots/p90/nf/）。
 - 驗收：男女一條龍 8/0、自檢 34、full SE 0、回歸 bgm 13、market 144、bq 32、joss 76、settings 16 全過（nf90 重跑因排隊被跳過，同碼已喺開發版跑過 30/0）。
 - md5 1193856f4c0ffc7cc8184b4cb4e201e9；101,872,000 bytes。
+
+## 2026-12-02 16:xx 多語言版合併（老闆：完成手上工作後打包上傳，之後全組暫停，老闆親測）
+- wt/i18n 分支 i18n＝e579a92：A(d071f99)＋B(65251d7)＋C(a1c372c)＋D(efc55ee)＋p84(p90 eeafbb4) 合併零衝突；第八批 dictkey＋模板（tpl_main／tpl_fem_f）入表；build_tables 保留 B 組 old_fragments_B（新 201 條 B 模板未譯，外語用舊碎片）；覆蓋 98.9%；字型子集重出 10.65MB。
+- 發佈：prep.sh（SRCREPO=wt/i18n）→ mk_langpacks.py（唔好用 mkpatch.sh）。
+- 未做（老闆測完再定）：B 組 201 新模板翻譯、ARCH_TODO_prog 剩餘小項、中文組確認事項。
