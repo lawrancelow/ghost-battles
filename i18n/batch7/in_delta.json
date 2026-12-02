@@ -1,0 +1,1465 @@
+[
+ {
+  "key": "quest.67755a5975",
+  "cat": "quest",
+  "zh_hant": "每做 n 件 out 扣一次 in；工作台每轉出 out(lv) 件，扣 in × out(lv) ÷ n；不夠一輪就等材料",
+  "yue": "每做 n 件 out 扣一次 in；台每轉出 out(lv) 件，扣 in × out(lv) ÷ n；唔夠一轉就等料",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/chain.json:.RULES.recipe",
+    "ctx": "key=recipe"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "每做 n 件 out 扣一次 in；工作台每转出 out(lv) 件，扣 in × out(lv) ÷ n；不够一轮就等材料",
+  "chars": 22
+ },
+ {
+  "key": "quest.887e97bfc9",
+  "cat": "quest",
+  "zh_hant": "ci：移動村要到第幾張地圖（從 0 起算）才能建造；cost：建造建築需要的材料",
+  "yue": "ci：移動村去到第幾張圖（0 起）先起得；cost：起建築要嘅材料",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/chain.json:.RULES.unlock",
+    "ctx": "key=unlock"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "ci：移动村要到第几张地图（从 0 起算）才能建造；cost：建造建筑需要的材料",
+  "chars": 26
+ },
+ {
+  "key": "quest.8c7bf99b1c",
+  "cat": "quest",
+  "zh_hant": "霧谷茶葉沖枯井水；青檸掉到高腳屋底下，Mae Nak 把手伸長兩丈撿上來，所以每杯都是剛撿的。",
+  "yue": "霧谷茶葉沖枯井水；青檸跌咗落高腳屋底，Mae Nak 隻手伸長兩丈執返上嚟，所以杯杯都係啱啱執嘅。",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/nat/chain.json:.MATS.m_ningmengcha.how",
+    "ctx": "key=how"
+   },
+   {
+    "at": "data/nat/outpost.json:.STATIONS.st_ningmeng.how",
+    "ctx": "key=how"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "雾谷茶叶冲枯井水；青柠掉到高脚屋底下，Mae Nak 把手伸长两丈捡上来，所以每杯都是刚捡的。",
+  "chars": 35
+ },
+ {
+  "key": "quest.626707ce46",
+  "cat": "quest",
+  "zh_hant": "一片生膠片包住竹紙能吹兩個；吹氣的那位在水底，每吹一個要喝一杯凍青檸茶才夠力氣，你只聽到他說「放心，不會沉」。",
+  "yue": "一塊生膠片包竹紙吹得兩個；吹氣嗰個喺水底，每吹一個要飲杯凍青檸茶先夠氣，你淨係聽到佢講「放心，唔會沉」。",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/nat/chain.json:.MATS.m_jiushengquan.how",
+    "ctx": "key=how"
+   },
+   {
+    "at": "data/nat/outpost.json:.STATIONS.st_jiushengquan.how",
+    "ctx": "key=how"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "一片生胶片包住竹纸能吹两个；吹气的那位在水底，每吹一个要喝一杯冻青柠茶才够力气，你只听到他说「放心，不会沉」。",
+  "chars": 48
+ },
+ {
+  "key": "names_item.42cf01c4b4",
+  "cat": "names_item",
+  "zh_hant": "再來一盤",
+  "yue": "再嚟一碟",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/abil.json:.ABIL.n30_chengsi.act.name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "再来一盘",
+  "chars": 4
+ },
+ {
+  "key": "names_item.c075777cc4",
+  "cat": "names_item",
+  "zh_hant": "Duckson 紙紮吹風機",
+  "yue": "Duckson 紙紮風筒",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.GOODS.m_c4_duckson.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "Duckson 纸扎吹风机",
+  "chars": 5
+ },
+ {
+  "key": "names_item.cca7501117",
+  "cat": "names_item",
+  "zh_hant": "Neckflip 陰間串流年卡",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.GOODS.m_c5_neckflip.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "Neckflip 阴间串流年卡",
+  "chars": 6
+ },
+ {
+  "key": "names_item.42adaa62fa",
+  "cat": "names_item",
+  "zh_hant": "簽到打卡槍",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.GOODS.m_c6_dakaqiang.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "签到打卡枪",
+  "chars": 5
+ },
+ {
+  "key": "names_item.e8c24342d7",
+  "cat": "names_item",
+  "zh_hant": "炸香蕉攤",
+  "yue": "炸香蕉檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_zhaxiangjiao.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "炸香蕉摊",
+  "chars": 4
+ },
+ {
+  "key": "names_item.4e8b0b4939",
+  "cat": "names_item",
+  "zh_hant": "碼頭工人背心攤",
+  "yue": "碼頭工人背心檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_beixin.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "码头工人背心摊",
+  "chars": 7
+ },
+ {
+  "key": "names_item.5fd03fd6a6",
+  "cat": "names_item",
+  "zh_hant": "可峇雅紙衫攤",
+  "yue": "可峇雅紙衫檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_kebaya.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "可峇雅纸衫摊",
+  "chars": 6
+ },
+ {
+  "key": "names_item.2c2acdf1fb",
+  "cat": "names_item",
+  "zh_hant": "香蕉莖盾攤",
+  "yue": "香蕉莖盾檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_jingdun.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "香蕉茎盾摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.55007de382",
+  "cat": "names_item",
+  "zh_hant": "鐵釘護頸攤",
+  "yue": "鐵釘護頸檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_tieding.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "铁钉护颈摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.0ba45c6bdd",
+  "cat": "names_item",
+  "zh_hant": "白花髮夾攤",
+  "yue": "白花髮夾檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_baihua.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "白花发夹摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.66b8eb69d1",
+  "cat": "names_item",
+  "zh_hant": "紅鞋鞋扣攤",
+  "yue": "紅鞋鞋扣檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_xiekou.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "红鞋鞋扣摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.a30c14d0e0",
+  "cat": "names_item",
+  "zh_hant": "Duckson 紙紮吹風機攤",
+  "yue": "Duckson 紙紮風筒檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_duckson.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "Duckson 纸扎吹风机摊",
+  "chars": 6
+ },
+ {
+  "key": "names_item.02dd06dcaa",
+  "cat": "names_item",
+  "zh_hant": "Lui Char 熱帶限定款攤",
+  "yue": "Lui Char 熱帶限定款檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c4_luichar.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "Lui Char 热带限定款摊",
+  "chars": 6
+ },
+ {
+  "key": "names_item.40a2c266f1",
+  "cat": "names_item",
+  "zh_hant": "白粥配鹹蛋攤",
+  "yue": "白粥鹹蛋檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c5_baizhou.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "白粥配咸蛋摊",
+  "chars": 6
+ },
+ {
+  "key": "names_item.6f48037306",
+  "cat": "names_item",
+  "zh_hant": "紗籠攤",
+  "yue": "紗籠檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c5_shalong.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "纱笼摊",
+  "chars": 3
+ },
+ {
+  "key": "names_item.221ed85a61",
+  "cat": "names_item",
+  "zh_hant": "免綁裹屍布攤",
+  "yue": "免綁裹屍布檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c5_lalian.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "免绑裹尸布摊",
+  "chars": 6
+ },
+ {
+  "key": "names_item.f918306279",
+  "cat": "names_item",
+  "zh_hant": "玻璃碎罐攤",
+  "yue": "玻璃碎罐檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c5_bolizui.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "玻璃碎罐摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.45ef55df70",
+  "cat": "names_item",
+  "zh_hant": "荊棘欄柵攤",
+  "yue": "荊棘欄柵檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c5_jingji.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "荆棘栏栅摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.e97fedc33c",
+  "cat": "names_item",
+  "zh_hant": "墳頭定位香囊攤",
+  "yue": "墳頭定位香囊檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c5_xiangnang.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "坟头定位香囊摊",
+  "chars": 7
+ },
+ {
+  "key": "names_item.06878803c8",
+  "cat": "names_item",
+  "zh_hant": "飛頭頸圈攤",
+  "yue": "飛頭頸圈檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c5_jingquan.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "飞头颈圈摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.5111f4fdb3",
+  "cat": "names_item",
+  "zh_hant": "Neckflip 年卡攤",
+  "yue": "Neckflip 年卡檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c5_neckflip.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "Neckflip 年卡摊",
+  "chars": 3
+ },
+ {
+  "key": "names_item.1ecbae649e",
+  "cat": "names_item",
+  "zh_hant": "員工餐券攤",
+  "yue": "員工飯票檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_canquan.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "员工餐券摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.1173d972ba",
+  "cat": "names_item",
+  "zh_hant": "加班便當攤",
+  "yue": "加班飯盒檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_biandang.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "加班饭盒摊",
+  "zhs_rules": [
+   "便当→饭盒"
+  ],
+  "chars": 5
+ },
+ {
+  "key": "names_item.758708e80f",
+  "cat": "names_item",
+  "zh_hant": "晉升禮服攤",
+  "yue": "晉升禮服檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_lifu.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "晋升礼服摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.f67d70371d",
+  "cat": "names_item",
+  "zh_hant": "公文夾盾攤",
+  "yue": "文件夾盾檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_wenjia.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "公文夹盾摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.956209b9e8",
+  "cat": "names_item",
+  "zh_hant": "簽到打卡槍攤",
+  "yue": "簽到打卡槍檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_dakaqiang.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "签到打卡枪摊",
+  "chars": 6
+ },
+ {
+  "key": "names_item.6f2122f1da",
+  "cat": "names_item",
+  "zh_hant": "員工證吊繩攤",
+  "yue": "員工證掛繩檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_diaosheng.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "员工证吊绳摊",
+  "chars": 6
+ },
+ {
+  "key": "names_item.e550182d52",
+  "cat": "names_item",
+  "zh_hant": "晉升胸章攤",
+  "yue": "升職襟章檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_xiongzhang.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "晋升胸章摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.2b9d97c83a",
+  "cat": "names_item",
+  "zh_hant": "Lui Char 董事會限量款攤",
+  "yue": "Lui Char 董事會限量款檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_luichar.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "Lui Char 董事会限量款摊",
+  "chars": 7
+ },
+ {
+  "key": "names_item.5a7b21bf26",
+  "cat": "names_item",
+  "zh_hant": "Tehlah 集團專車攤",
+  "yue": "Tehlah 集團專車檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c6_tehlah.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "Tehlah 集团专车摊",
+  "chars": 5
+ },
+ {
+  "key": "names_item.192aed9894",
+  "cat": "names_item",
+  "zh_hant": "Tehlah 紙紮電動轎攤",
+  "yue": "Tehlah 紙紮電動轎檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/market_goods_live.json:.STATIONS.st_c3_tehlah.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "Tehlah 纸扎电动轿摊",
+  "chars": 6
+ },
+ {
+  "key": "names_item.3fbbd54603",
+  "cat": "names_item",
+  "zh_hant": "長臂凍青檸茶",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/market_ops.json:.goods.3.food[4].n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/nat/outpost.json:.STATIONS.st_ningmeng.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "长臂冻青柠茶",
+  "chars": 6
+ },
+ {
+  "key": "names_item.4ff0bfda0c",
+  "cat": "names_item",
+  "zh_hant": "凍青檸茶",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/nat/chain.json:.MATS.m_ningmengcha.n",
+    "ctx": "key=n"
+   },
+   {
+    "at": "data/nat/outpost.json:.GOODS.m_ningmengcha.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "冻青柠茶",
+  "chars": 4
+ },
+ {
+  "key": "names_item.3883229d94",
+  "cat": "names_item",
+  "zh_hant": "夾過來",
+  "yue": "夾過嚟",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/patrol.json:.GEAR.STY.pull.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "夹过来",
+  "chars": 3
+ },
+ {
+  "key": "names_item.efc4880692",
+  "cat": "names_item",
+  "zh_hant": "連頭都不要",
+  "yue": "頭都唔要",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.SUB.n30_wutou.name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "连头都不要",
+  "chars": 5
+ },
+ {
+  "key": "names_item.bebffa26fc",
+  "cat": "names_item",
+  "zh_hant": "伸手執青檸",
+  "yue": "",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.SUB.n30_maenak.name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "伸手执青柠",
+  "chars": 5
+ },
+ {
+  "key": "names_item.515b8e3b65",
+  "cat": "names_item",
+  "zh_hant": "你是不是這個樣子",
+  "yue": "你係咪呢個樣",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.SUB.n30_nopperabo.name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "你是不是这个样子",
+  "chars": 8
+ },
+ {
+  "key": "names_item.429a40cd66",
+  "cat": "names_item",
+  "zh_hant": "我漂亮嗎",
+  "yue": "我靚唔靚",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.SUB.n30_kuchisake.name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "我漂亮吗",
+  "chars": 4
+ },
+ {
+  "key": "names_item.a230380df0",
+  "cat": "names_item",
+  "zh_hant": "猜猜我是誰",
+  "yue": "估下我係邊個",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.SUB.nw_guiamngaan.name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "猜猜我是谁",
+  "chars": 5
+ },
+ {
+  "key": "names_item.4f53849bf5",
+  "cat": "names_item",
+  "zh_hant": "通宵不用睡",
+  "yue": "通宵唔使瞓",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.afu[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "通宵不用睡",
+  "chars": 5
+ },
+ {
+  "key": "names_item.925aebb272",
+  "cat": "names_item",
+  "zh_hant": "嚇到動不了",
+  "yue": "驚到郁唔到",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_danxiao[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "吓到动不了",
+  "chars": 5
+ },
+ {
+  "key": "names_item.09695bfd51",
+  "cat": "names_item",
+  "zh_hant": "沒頭沒腦",
+  "yue": "冇頭冇腦",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_wutou[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "没头没脑",
+  "chars": 4
+ },
+ {
+  "key": "names_item.d01c3d9c7a",
+  "cat": "names_item",
+  "zh_hant": "三打不死",
+  "yue": "三打唔死",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_baigujing[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "三打不死",
+  "chars": 4
+ },
+ {
+  "key": "names_item.9faf1e9f55",
+  "cat": "names_item",
+  "zh_hant": "不怕爆竹",
+  "yue": "唔怕爆竹",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_shanxiao[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "不怕爆竹",
+  "chars": 4
+ },
+ {
+  "key": "names_item.d8f0e27b0c",
+  "cat": "names_item",
+  "zh_hant": "凡人看不見",
+  "yue": "凡人睇唔到",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_bunian[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "凡人看不见",
+  "chars": 5
+ },
+ {
+  "key": "names_item.feed4380eb",
+  "cat": "names_item",
+  "zh_hant": "壓得喘不過氣",
+  "yue": "壓到透唔到氣",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_phiam[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "压得喘不过气",
+  "chars": 6
+ },
+ {
+  "key": "names_item.1a032d4c55",
+  "cat": "names_item",
+  "zh_hant": "夜夜來坐",
+  "yue": "夜夜嚟坐",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_phiam[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "夜夜来坐",
+  "chars": 4
+ },
+ {
+  "key": "names_item.726c0d8f37",
+  "cat": "names_item",
+  "zh_hant": "等你回來",
+  "yue": "等你返嚟",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_maenak[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "等你回来",
+  "chars": 4
+ },
+ {
+  "key": "names_item.dab3beeb36",
+  "cat": "names_item",
+  "zh_hant": "答不出就害怕",
+  "yue": "答唔到就驚",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_vetala[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "答不出就害怕",
+  "chars": 6
+ },
+ {
+  "key": "names_item.40eb92b478",
+  "cat": "names_item",
+  "zh_hant": "碟子不乾就不停",
+  "yue": "碟唔乾就唔停",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_kappa[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "碟子不干就不停",
+  "chars": 7
+ },
+ {
+  "key": "names_item.6905a1adc0",
+  "cat": "names_item",
+  "zh_hant": "沒臉見人",
+  "yue": "冇面見人",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_nopperabo[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "没脸见人",
+  "chars": 4
+ },
+ {
+  "key": "names_item.385682dbc1",
+  "cat": "names_item",
+  "zh_hant": "嚇死人不用本錢",
+  "yue": "嚇死人唔使本",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.n30_xiasi[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "吓死人不用本钱",
+  "chars": 7
+ },
+ {
+  "key": "names_item.50369d4a3a",
+  "cat": "names_item",
+  "zh_hant": "等你來換",
+  "yue": "等你嚟換",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_tisi[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "等你来换",
+  "chars": 4
+ },
+ {
+  "key": "names_item.11bbca0b33",
+  "cat": "names_item",
+  "zh_hant": "沒訊號",
+  "yue": "冇訊號",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_zzphone[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "没讯号",
+  "chars": 3
+ },
+ {
+  "key": "names_item.5654b34f18",
+  "cat": "names_item",
+  "zh_hant": "燒下來的",
+  "yue": "燒落嚟嘅",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_zzcar[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "烧下来的",
+  "chars": 4
+ },
+ {
+  "key": "names_item.ba95302470",
+  "cat": "names_item",
+  "zh_hant": "不批就是不批",
+  "yue": "唔批就唔批",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_shenpi[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "不批就是不批",
+  "chars": 6
+ },
+ {
+  "key": "names_item.9322d0553b",
+  "cat": "names_item",
+  "zh_hant": "怎麼吃都不飽",
+  "yue": "食極唔飽",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.bm_taotie[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "怎么吃都不饱",
+  "chars": 6
+ },
+ {
+  "key": "names_item.6f27ed2faa",
+  "cat": "names_item",
+  "zh_hant": "不怕紅",
+  "yue": "唔怕紅",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_nian[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "不怕红",
+  "chars": 3
+ },
+ {
+  "key": "names_item.fb6307ac34",
+  "cat": "names_item",
+  "zh_hant": "天亮就回來",
+  "yue": "天光返嚟",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_luotoumin[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "天亮就回来",
+  "chars": 5
+ },
+ {
+  "key": "names_item.2726397821",
+  "cat": "names_item",
+  "zh_hant": "不要回頭",
+  "yue": "唔好回頭",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_paakbok[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "不要回头",
+  "chars": 4
+ },
+ {
+  "key": "names_item.b54b4f654c",
+  "cat": "names_item",
+  "zh_hant": "下了車",
+  "yue": "落咗車",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_dikseigwai[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "下了车",
+  "chars": 3
+ },
+ {
+  "key": "names_item.a1a8be0311",
+  "cat": "names_item",
+  "zh_hant": "過不去",
+  "yue": "行唔過",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_nurikabe[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "过不去",
+  "chars": 3
+ },
+ {
+  "key": "names_item.6bcd1938f8",
+  "cat": "names_item",
+  "zh_hant": "連污垢都不剩",
+  "yue": "垢都冇",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_akaname[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "连污垢都不剩",
+  "chars": 6
+ },
+ {
+  "key": "names_item.b8047c23f3",
+  "cat": "names_item",
+  "zh_hant": "醒來換了位置",
+  "yue": "醒嚟換咗位",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_makuragaeshi[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "醒来换了位置",
+  "chars": 6
+ },
+ {
+  "key": "names_item.2069da76d2",
+  "cat": "names_item",
+  "zh_hant": "偷東西偷到長出眼睛",
+  "yue": "偷嘢偷到出眼",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_dodomeki[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "偷东西偷到长出眼睛",
+  "chars": 9
+ },
+ {
+  "key": "names_item.87e575b39d",
+  "cat": "names_item",
+  "zh_hant": "整屋東西都在動",
+  "yue": "成屋嘢郁",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_poltergeist[0].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "整屋东西都在动",
+  "chars": 7
+ },
+ {
+  "key": "names_item.862d139c40",
+  "cat": "names_item",
+  "zh_hant": "鬧得沒覺睡",
+  "yue": "搞到冇覺瞓",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/skills2.json:.PERK.nw_poltergeist[1].name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "闹得没觉睡",
+  "chars": 5
+ },
+ {
+  "key": "names_item.eeac2e69d8",
+  "cat": "names_item",
+  "zh_hant": "收了的攤位",
+  "yue": "收咗嘅檔",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/street.json:.DATA4.rooms.alley.posts[2].n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "收了的摊位",
+  "chars": 5
+ },
+ {
+  "key": "names_item.8101d7984f",
+  "cat": "names_item",
+  "zh_hant": "小腳印・床底搶東西",
+  "yue": "細腳印・床底搶嘢",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/tower_data.json:.MV.toyol.n",
+    "ctx": "key=n"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "小脚印・床底抢东西",
+  "chars": 8
+ },
+ {
+  "key": "names_ghost.c7b9a97456",
+  "cat": "names_ghost",
+  "zh_hant": "鬼死了之後變成的鬼",
+  "yue": "鬼死咗之後嘅鬼",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.pg_ji.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/nat/patrol_ghosts.json:.GHOSTS.pg_ji.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "鬼死了之后变成的鬼",
+  "chars": 9
+ },
+ {
+  "key": "names_ghost.4d470e60a9",
+  "cat": "names_ghost",
+  "zh_hant": "交往七年，他只會回「哦」",
+  "yue": "拍拖七年，佢只係回「哦」",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/core.json:.GHOSTS.pg_ex.title",
+    "ctx": "key=title"
+   },
+   {
+    "at": "data/nat/patrol_ghosts.json:.GHOSTS.pg_ex.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "交往七年，他只会回「哦」",
+  "chars": 9
+ },
+ {
+  "key": "names_ghost.e55b4b3020",
+  "cat": "names_ghost",
+  "zh_hant": "排了三十年的隊",
+  "yue": "排咗三十年隊",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.GHOSTS.lg_egs_bing.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "排了三十年的队",
+  "chars": 7
+ },
+ {
+  "key": "names_ghost.fc15813d35",
+  "cat": "names_ghost",
+  "zh_hant": "肚子就是飯鍋",
+  "yue": "個肚就係飯鑊",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.GHOSTS.lg_egs_tank.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "肚子就是饭锅",
+  "chars": 6
+ },
+ {
+  "key": "names_ghost.e098426346",
+  "cat": "names_ghost",
+  "zh_hant": "包子還沒出籠就沒了",
+  "yue": "包子未出籠已經冇咗",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.GHOSTS.lg_egs_elite.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "包子还没出笼就没了",
+  "chars": 9
+ },
+ {
+  "key": "names_ghost.4f9e074afc",
+  "cat": "names_ghost",
+  "zh_hant": "下半身是個漩渦",
+  "yue": "下身係個漩渦",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.GHOSTS.lg_sgj_king.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "下半身是个漩涡",
+  "chars": 7
+ },
+ {
+  "key": "names_ghost.412efabde4",
+  "cat": "names_ghost",
+  "zh_hant": "沒頭，不怕嚇",
+  "yue": "冇頭唔怕嚇",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.GHOSTS.lg_jsj_wutou.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "没头，不怕吓",
+  "chars": 5
+ },
+ {
+  "key": "names_ghost.bbbac10690",
+  "cat": "names_ghost",
+  "zh_hant": "帳簿算盤一起來",
+  "yue": "賬簿算盤一齊嚟",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.GHOSTS.lg_dpl_elite.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "帐簿算盘一起来",
+  "chars": 7
+ },
+ {
+  "key": "names_ghost.f0a28bb58a",
+  "cat": "names_ghost",
+  "zh_hant": "看場鬼",
+  "yue": "睇場鬼",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.GHOSTS.lg_dpl_boss2.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/legion.json:.ENEMY_T.lg_dpl_boss2[2]",
+    "ctx": "key=lg_dpl_boss2"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "看场鬼",
+  "chars": 3
+ },
+ {
+  "key": "names_ghost.59b72b3f68",
+  "cat": "names_ghost",
+  "zh_hant": "對講機不離手",
+  "yue": "對講機唔離手",
+  "speaker": "",
+  "n_refs": 1,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.GHOSTS.lg_dpl_boss2.title",
+    "ctx": "key=title"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "对讲机不离手",
+  "chars": 6
+ },
+ {
+  "key": "names_ghost.629b4021a3",
+  "cat": "names_ghost",
+  "zh_hant": "站過來",
+  "yue": "企埋嚟",
+  "speaker": "",
+  "n_refs": 2,
+  "refs": [
+   {
+    "at": "data/nat/legion.json:.SKILLS.lg_dpl_tank.name",
+    "ctx": "key=name"
+   },
+   {
+    "at": "data/nat/legion.json:.ABIL.lg_dpl_tank.act.name",
+    "ctx": "key=name"
+   }
+  ],
+  "flags": [],
+  "zh_hans_draft": "站过来",
+  "chars": 3
+ }
+]
