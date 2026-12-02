@@ -27,17 +27,23 @@ func L(s: Variant) -> Variant:
 	if foreign:   # [i18n] 外語：照中文模式揀繁中句（LANG_ZH），之後 N() 查表＋換名
 		var zz = D.get("LANG_ZH", {}).get(s)
 		if zz == null or zz == "": zz = s
-		if not _iz.has(zz) and _iy.has(s): return N(s)
-		return N(zz)
+		var out = N(s) if (not _iz.has(zz) and _iy.has(s)) else N(zz)
+		if out is String and out != s: _rev_put(_revL, out, s)   # [i18n2] 切語言時重砌已顯示嘅字
+		return out
 	if lang != "zh":
 		var y = D.get("LANG_YUE", {}).get(s)   # [opening] 中文原句嘅粵語版（story_v2.json "yue"；未填就照出中文）
-		return N(y if y != null and y != "" else s)
+		var oy = N(y if y != null and y != "" else s)
+		if oy != s: _rev_put(_revL, oy, s)   # [i18n2] 只記低（切語言重砌用），輸出唔變
+		return oy
 	var z = D.get("LANG_ZH", {}).get(s)
-	return N(z if z != null and z != "" else s)
+	var oz = N(z if z != null and z != "" else s)
+	if oz != s: _rev_put(_revL, oz, s)   # [i18n2] 只記低（切語言重砌用），輸出唔變
+	return oz
 
 func Lf(s: String, v: Dictionary = {}) -> String:
 	var r: String = L(s)
 	for k in v: r = r.replace("{" + k + "}", N(str(v[k])))
+	if foreign or pseudo: _rev_put(_revF, r, [s, v])   # [i18n2]
 	return r
 
 # ---------------- 主角名／性別：顯示時替換（2026-11-18 大改版 A 線） ----------------
@@ -220,6 +226,10 @@ func loc_init(cfg: ConfigFile, cfg_ok: bool) -> void:
 		l = loc_from_os(OS.get_locale()); loc_src = "os"
 		var c2 = ConfigFile.new(); c2.load("user://settings.cfg")   # 第一次開：記低，之後唔再跟手機
 		c2.set_value("ui", "lang", l); c2.set_value("ui", "dialogue_lang", "yue" if l == "yue" else "zh"); c2.save("user://settings.cfg")
+	# [i18n2] 簡中／日／韓要語言包：已下載就掛上；未有（或者補丁更新咗要重下）就先用繁中，開機自動下載，好咗即時切換
+	if not lp().usable(l) and not lp().mount(l):
+		want_loc = l; l = "zh_Hant"
+		_auto_fetch.call_deferred()
 	_set_loc_raw(l)
 	if foreign or _tr_on or Ctx.xl: _apply_loc(false)   # 開機：繁中／粵語乜都唔做
 
@@ -246,19 +256,26 @@ func _set_loc_raw(l: String) -> void:
 	_fc.clear(); _fsig = ""
 
 # 即時切換語言（設置面板）；save＝寫入 settings.cfg（ui/lang＋舊 ui/dialogue_lang，舊版本讀得返）
+#   [i18n2] 簡中／日／韓語言包未下載：彈下載畫面，下載好先切（失敗／取消＝留喺而家語言）；完成發 loc_changed
 func set_loc(l: String, save := true) -> void:
+	if l in LOCS and not lp().usable(l) and not lp().mount(l):
+		_fetch_then(l, save, false); return
+	want_loc = ""
 	var was = loc
+	var old_rev = [_rev, _revL, _revF, _revK]
 	_set_loc_raw(l)
 	if save:
 		var cfg = ConfigFile.new(); cfg.load("user://settings.cfg")
 		cfg.set_value("ui", "lang", loc); cfg.set_value("ui", "dialogue_lang", lang); cfg.save("user://settings.cfg")
-	_apply_loc(was != loc)
+	_rev = {}; _revL = {}; _revF = {}; _revK = {}
+	if was in ["zh_Hant", "yue"] and loc in ["zh_Hant", "yue"] and not pseudo: old_rev = []   # 繁中↔粵語：同改造前一樣（唔重砌），唔郁原有行為
+	_apply_loc(was != loc, old_rev)
 
 func set_pseudo(on: bool) -> void:
 	pseudo = on; _fc.clear(); _fsig = ""
 	_apply_loc(true)
 
-func _apply_loc(changed: bool) -> void:
+func _apply_loc(changed: bool, old_rev: Array = []) -> void:
 	if foreign or pseudo: _load_index()
 	if foreign: _load_table(loc)
 	else: _tt = {}; _out = {}; _tables_loc = ""
@@ -267,8 +284,10 @@ func _apply_loc(changed: bool) -> void:
 	_tr_install()
 	if changed and is_inside_tree():
 		var root = get_tree().root
+		if not old_rev.is_empty(): _relabel(root, old_rev)   # [i18n2] 已砌好嘅字（由 N()/L()/Lf()/K() 出）即時換做新語言
 		root.propagate_notification(NOTIFICATION_TRANSLATION_CHANGED)
 		root.propagate_notification(Control.NOTIFICATION_THEME_CHANGED)
+		_redraw(root)   # Ctx 直接畫字嘅畫面重畫
 		var m = root.get_node_or_null("Main")
 		if m != null and m.has_method("refresh"): m.call_deferred("refresh")   # 頂欄、任務欄等由 N() 砌好嘅字重砌
 		loc_changed.emit(loc)
@@ -365,6 +384,7 @@ func _nf(s: String) -> String:
 	if r == null: r = _n_zh(s)   # 退回繁中：同中文模式一樣換名、女主版
 	if _fc.size() > 6000: _fc.clear()
 	_fc[s] = r
+	if r != s: _rev_put(_rev, r, s)   # [i18n2] 切語言時重砌已顯示嘅字
 	return r
 
 func _rename_loc(r: String, h: Dictionary) -> String:
@@ -408,3 +428,113 @@ func tx(s: String) -> String:
 # 自檢用：而家語言表覆蓋（有幾多 key 有譯文）
 func loc_stats() -> Dictionary:
 	return {"loc": loc, "foreign": foreign, "pseudo": pseudo, "src": loc_src, "keys": _iz.size() + _iy.size(), "table": _tt.size(), "miss": miss.size()}
+
+
+# ======================= 第二期 A 組（2026-12-02） =======================
+# ---- 語言包（core/langpack.gd）----
+var _lp: Node = null
+var want_loc := ""       # 開機想用、但語言包未到嘅語言（下載緊；好咗即時切換）
+func lp() -> Node:
+	if _lp == null or not is_instance_valid(_lp):
+		_lp = load("res://core/langpack.gd").new(); _lp.name = "LangPack"
+		add_child(_lp)
+	return _lp
+
+func _auto_fetch() -> void:
+	if want_loc == "": return
+	_fetch_then(want_loc, false, true)
+
+var _fetch_cb := Callable()
+func _fetch_then(l: String, save: bool, startup: bool) -> void:
+	var p = lp()
+	if _fetch_cb.is_valid() and p.done.is_connected(_fetch_cb): p.done.disconnect(_fetch_cb)
+	_fetch_cb = func(ll, ok):
+		if ll != l: return
+		if p.done.is_connected(_fetch_cb): p.done.disconnect(_fetch_cb)
+		if ok: set_loc(l, save)
+		else:
+			want_loc = ""
+			loc_changed.emit(loc)   # 設置面板等：重畫返而家語言（揀咗都冇切到）
+	p.done.connect(_fetch_cb)
+	p.fetch(l, startup)
+
+# ---- 一字多義：K()（ctx key）----
+# 同一句中文兩個意思（例：「關」＝開關 Off／姓關 Kwan；「快」＝文字速度 Fast／技能圖示字）：顯示位用獨立 key「ctx.<id>」，內部比較照用中文。
+#   繁中／粵語：原樣回傳 zh（粵語有 yue 就用 yue），同舊寫法一樣，唔經 N()。
+#   外語：ctx.<id> 譯文（女主先查 ctx.<id>@f）→ alt（意思啱嘅另一句中文）嘅譯文 → 原中文（記缺譯；寧願出中文都唔出錯義）。
+#   新 id 登記入 tools/i18n/ctx_keys.json（build_tables.py 入表；翻譯組按 new_templates_A.json 譯）。
+#   注意：繁中交出去嘅「關」如果之後切去外語，顯示層自動翻譯會當普通字譯（姓）——用 K() 嘅畫面切語言時要重砌（設置面板會）。
+func K(id: String, zh: String, yue := "", alt := "") -> String:
+	if not foreign:
+		var s0 = yue if (lang == "yue" and yue != "") else zh
+		return _pz(s0) if pseudo else s0
+	var r = null
+	var h = hero()
+	if str(h.get("sex", "m")) == "f": r = _tt.get("ctx." + id + "@f")
+	if r == null: r = _tt.get("ctx." + id)
+	if r == null and alt != "":
+		var k = key_of(alt)
+		if k != null: r = _tt.get(k)
+	if r == null:   # 未有譯文：出中文（加零寬字，顯示層自動翻譯唔會再將佢譯成另一個意思）
+		_miss_add(zh); r = zh + KEEP_MARK
+	else: r = _rename_loc(str(r), h)
+	_rev_put(_revK, r, [id, zh, yue, alt])
+	return r
+
+# ---- 切語言即時刷新 ----
+# 外語時 N()/L()/Lf()/K() 交出去嘅字記低「譯文 → 原本參數」；切語言時行一次成棵樹，
+# Label／Button／RichTextLabel 嘅字如果係舊語言交出去嘅，就用同一組參數喺新語言再砌一次。
+# （繁中、粵語交出去嘅字本身就係原文，自動翻譯會處理，唔使記；拼接成嘅長句記唔到，靠各畫面自己 refresh）
+var _rev := {}
+var _revL := {}
+var _revF := {}
+var _revK := {}
+func _rev_put(m: Dictionary, out: String, src) -> void:
+	if m.size() > 30000: m.clear()
+	m[out] = src
+
+func _re_text(t: String, old_rev: Array):
+	if t == "": return null
+	var mL: Dictionary = old_rev[1]; var mF: Dictionary = old_rev[2]; var mK: Dictionary = old_rev[3]; var mN: Dictionary = old_rev[0]
+	if mK.has(t):
+		var a = mK[t]
+		return K(a[0], a[1], a[2], a[3])
+	if mF.has(t):
+		var b = mF[t]
+		return Lf(b[0], b[1])
+	if mL.has(t): return L(mL[t])
+	if mN.has(t):
+		var src = str(mN[t])
+		if lang == "yue":   # 粵語：同一個 key 有粵語原文就用粵語（T(粵, 中) 寫法嘅字）
+			var k = key_of(src)
+			if k != null:
+				if _ky.is_empty():
+					for y in _iy: _ky[_iy[y]] = y
+				if _ky.has(k): return N(_ky[k])
+		return N(src)
+	return null
+var _ky := {}   # key → 粵語原文（切去粵語時用）
+
+var relabel_count := 0   # 自檢用：上次切語言換咗幾多個字
+func _relabel(root: Node, old_rev: Array) -> void:
+	relabel_count = 0
+	var empty = true
+	for m in old_rev: if not (m as Dictionary).is_empty(): empty = false
+	if empty: return
+	var st: Array = [root]
+	while not st.is_empty():
+		var n: Node = st.pop_back()
+		for c in n.get_children(): st.append(c)
+		if n is Label or n is Button or n is RichTextLabel:
+			var nt = _re_text(str(n.text), old_rev)
+			if nt != null and str(nt) != str(n.text): n.text = str(nt); relabel_count += 1
+		if n is Control and (n as Control).tooltip_text != "":
+			var tt = _re_text((n as Control).tooltip_text, old_rev)
+			if tt != null: (n as Control).tooltip_text = str(tt)
+
+func _redraw(root: Node) -> void:
+	var st: Array = [root]
+	while not st.is_empty():
+		var n: Node = st.pop_back()
+		for c in n.get_children(): st.append(c)
+		if n is CanvasItem: (n as CanvasItem).queue_redraw()

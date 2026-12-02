@@ -2,41 +2,40 @@
  "_note": "覆蓋率＝遊戲查得到嘅 key（index 主 key）有幾多有譯文；female＝key@f 女主版數",
  "source": "即場重抽",
  "dup_texts": 0,
- "reachable": 23486,
+ "reachable": 23490,
  "disp_only": 184,
  "langs": {
   "zh_Hans": {
    "files": 22,
-   "entries": 23485,
+   "entries": 23490,
    "orphans": 331,
-   "translated": 23484,
+   "translated": 23490,
    "female": 0,
-   "missing": 2,
-   "pct": 99.99,
+   "missing": 0,
+   "pct": 100.0,
    "pct_chars": 100.0,
    "dup_fill": 0,
-   "problems": {
-    "brace_extra": 1
-   },
+   "problems": {},
    "by_cat": {
     "chatter": "6008/6008",
     "data": "3080/3080",
     "fem": "357/357",
-    "image": "0/1",
+    "image": "1/1",
     "names_ghost": "307/307",
     "names_item": "1666/1666",
     "quest": "754/754",
     "story": "4725/4725",
-    "ui": "6587/6588"
-   }
+    "ui": "6592/6592"
+   },
+   "ctx": "6/12"
   },
   "en": {
    "files": 26,
-   "entries": 23485,
+   "entries": 23490,
    "orphans": 317,
-   "translated": 23485,
+   "translated": 23490,
    "female": 0,
-   "missing": 1,
+   "missing": 0,
    "pct": 100.0,
    "pct_chars": 100.0,
    "dup_fill": 0,
@@ -45,21 +44,22 @@
     "chatter": "6008/6008",
     "data": "3080/3080",
     "fem": "357/357",
-    "image": "0/1",
+    "image": "1/1",
     "names_ghost": "307/307",
     "names_item": "1666/1666",
     "quest": "754/754",
     "story": "4725/4725",
-    "ui": "6588/6588"
-   }
+    "ui": "6592/6592"
+   },
+   "ctx": "6/12"
   },
   "ja": {
    "files": 27,
-   "entries": 23611,
+   "entries": 23616,
    "orphans": 323,
-   "translated": 23485,
+   "translated": 23490,
    "female": 126,
-   "missing": 1,
+   "missing": 0,
    "pct": 100.0,
    "pct_chars": 100.0,
    "dup_fill": 0,
@@ -68,21 +68,22 @@
     "chatter": "6008/6008",
     "data": "3080/3080",
     "fem": "357/357",
-    "image": "0/1",
+    "image": "1/1",
     "names_ghost": "307/307",
     "names_item": "1666/1666",
     "quest": "754/754",
     "story": "4725/4725",
-    "ui": "6588/6588"
-   }
+    "ui": "6592/6592"
+   },
+   "ctx": "8/12"
   },
   "ko": {
    "files": 26,
-   "entries": 23485,
+   "entries": 23490,
    "orphans": 317,
-   "translated": 23485,
+   "translated": 23490,
    "female": 0,
-   "missing": 1,
+   "missing": 0,
    "pct": 100.0,
    "pct_chars": 100.0,
    "dup_fill": 0,
@@ -91,20 +92,21 @@
     "chatter": "6008/6008",
     "data": "3080/3080",
     "fem": "357/357",
-    "image": "0/1",
+    "image": "1/1",
     "names_ghost": "307/307",
     "names_item": "1666/1666",
     "quest": "754/754",
     "story": "4725/4725",
-    "ui": "6588/6588"
-   }
+    "ui": "6592/6592"
+   },
+   "ctx": "9/12"
   }
  },
  "files": {
-  "en.json.br": 535771,
-  "index.json.br": 638455,
-  "ja.json.br": 558606,
-  "ko.json.br": 555431,
-  "zh_Hans.json.br": 491359
+  "en.json.br": 535924,
+  "index.json.br": 638552,
+  "ja.json.br": 559065,
+  "ko.json.br": 555437,
+  "zh_Hans.json.br": 491554
  }
 }

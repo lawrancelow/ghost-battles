@@ -579,7 +579,11 @@ static func _loc_file(file: String, l: String) -> Font:
 	if _ff.has(p): return _ff[p]
 	if not ResourceLoader.exists(p): return _tc(file)
 	var f: FontFile = load(p)
-	var fb: Array[Font] = [_tc(file), _emoji()]
+	var fb: Array[Font] = [_tc(file)]
+	for sc in ["thai", "deva"]:   # [i18n2] 鬼母語原句（泰文、天城文）後備；繁中粵語字型唔加（會郁行高）
+		var sp = "res://fonts/i18n/%s/%s.woff2" % [sc, file]
+		if ResourceLoader.exists(sp): fb.append(load(sp))
+	fb.append(_emoji())
 	f.fallbacks = fb
 	_ff[p] = f
 	return f

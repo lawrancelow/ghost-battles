@@ -79,9 +79,10 @@ class Overlay extends CanvasLayer:
 			rt.set_meta("gb_orient_l", 1)
 			var fo = func(): rt.content_scale_aspect = Window.CONTENT_SCALE_ASPECT_EXPAND if rt.size.x > rt.size.y else Window.CONTENT_SCALE_ASPECT_KEEP_WIDTH
 			rt.size_changed.connect(fo); fo.call()
+		_loc = _boot_loc()
 		_build()
 		if passive:
-			text("載入遊戲中…"); stage(0.0, 0.96); return
+			text(_bt("載入遊戲中…")); stage(0.0, 0.96); return
 		if Engine.has_meta("gb_live"):   # 已經換過真正代碼（例如有人轉返去 main.tscn）：直接入遊戲
 			_load_game(); return
 		if boot == null or str(boot.get("status")) == "off":   # 編輯器／網頁版：冇熱更新
@@ -90,8 +91,189 @@ class Overlay extends CanvasLayer:
 		_hold_boot()
 		_check()
 
+	# ================= [i18n2] 開機畫面自帶細表（語言包／語言表未載入之前用） =================
+	# 語言：GB_LANG → settings.cfg ui/lang → 舊 ui/dialogue_lang → 有存檔／測試＝繁中 → 手機語言（同 DB.loc_init 一樣）
+	# 繁中、粵語：原句照出（同舊版逐字一樣）。表由 tools/i18n/build_boot.py 由語言表生成（翻譯組譯文），唔好手改。
+	var _loc := "zh_Hant"
+	func _bt(s: String) -> String:
+		if _loc == "zh_Hant" or _loc == "yue": return s
+		var m = BOOT.get(s)
+		return str(m.get(_loc, s)) if m is Dictionary else s
+
+	func _boot_loc() -> String:
+		var all = ["zh_Hans", "zh_Hant", "yue", "en", "ja", "ko"]
+		var env = OS.get_environment("GB_LANG")
+		if env in all: return env
+		var c = ConfigFile.new()
+		if c.load("user://settings.cfg") == OK:
+			if c.has_section_key("ui", "lang") and str(c.get_value("ui", "lang")) in all: return str(c.get_value("ui", "lang"))
+			if c.has_section_key("ui", "dialogue_lang"): return "yue" if str(c.get_value("ui", "dialogue_lang")) == "yue" else "zh_Hant"
+		for p in ["user://localStorage.json", "user://save.json", "user://settings.cfg"]:
+			if FileAccess.file_exists(p): return "zh_Hant"
+		if OS.get_environment("GB_TEST") != "": return "zh_Hant"
+		var lo = OS.get_locale().replace("-", "_").to_lower()
+		if lo.begins_with("yue"): return "yue"
+		if lo.begins_with("zh"):
+			if lo.contains("hans") or lo.ends_with("_cn") or lo.ends_with("_sg") or lo.contains("_cn_") or lo.contains("_sg_"): return "zh_Hans"
+			return "zh_Hant"
+		if lo.begins_with("ja"): return "ja"
+		if lo.begins_with("ko"): return "ko"
+		return "en"
+
+	# <boot-table>
+	const BOOT := {
+		"%d 分鐘": {
+			"en": "%d min",
+			"ja": "%d分",
+			"ko": "%d분",
+			"zh_Hans": "%d 分钟"
+		},
+		"%d 秒": {
+			"en": "%ds",
+			"ja": "%d秒",
+			"ko": "%d초",
+			"zh_Hans": "%d 秒"
+		},
+		"　%s MB/秒": {
+			"en": "  %s MB/s",
+			"ja": "　%s MB/秒",
+			"ko": "　%s MB/초",
+			"zh_Hans": "　%s MB/秒"
+		},
+		"　約 %s": {
+			"en": "  ~%s",
+			"ja": "　残り約 %s",
+			"ko": "　약 %s",
+			"zh_Hans": "　约 %s"
+		},
+		"・更新 %d": {
+			"en": " · Update %d",
+			"ja": "・更新 %d",
+			"ko": "・업데이트 %d",
+			"zh_Hans": "·更新 %d"
+		},
+		"下載更新中…（更新 %d）": {
+			"en": "Downloading update... (Update %d)",
+			"ja": "アップデートをダウンロード中…（更新 %d）",
+			"ko": "업데이트 다운로드 중… (업데이트 %d)",
+			"zh_Hans": "下载更新中…（更新 %d）"
+		},
+		"先玩": {
+			"en": "Play Now",
+			"ja": "このまま遊ぶ",
+			"ko": "일단 플레이",
+			"zh_Hans": "先玩"
+		},
+		"先玩目前的版本": {
+			"en": "Play Current Version",
+			"ja": "現在のバージョンで遊ぶ",
+			"ko": "현재 버전으로 플레이",
+			"zh_Hans": "先玩目前的版本"
+		},
+		"安裝更新中…": {
+			"en": "Installing update...",
+			"ja": "アップデートをインストール中…",
+			"ko": "업데이트 설치 중…",
+			"zh_Hans": "安装更新中…"
+		},
+		"更新下載失敗（%s）": {
+			"en": "Update download failed (%s)",
+			"ja": "アップデートのダウンロードに失敗しました（%s）",
+			"ko": "업데이트 다운로드 실패 (%s)",
+			"zh_Hans": "更新下载失败（%s）"
+		},
+		"更新已下載，重開遊戲後生效": {
+			"en": "Update downloaded. It takes effect after you restart the game",
+			"ja": "アップデートをダウンロードしました。ゲームを再起動すると反映されます",
+			"ko": "업데이트를 받았어요. 게임을 다시 시작하면 적용돼요",
+			"zh_Hans": "更新已下载，重开游戏后生效"
+		},
+		"校驗更新中…": {
+			"en": "Verifying update...",
+			"ja": "アップデートを検証中…",
+			"ko": "업데이트 검증 중…",
+			"zh_Hans": "校验更新中…"
+		},
+		"檔案不完整": {
+			"en": "Incomplete file",
+			"ja": "ファイルが不完全です",
+			"ko": "파일이 불완전함",
+			"zh_Hans": "文件不完整"
+		},
+		"檢查更新中…": {
+			"en": "Checking for updates...",
+			"ja": "アップデートを確認中…",
+			"ko": "업데이트 확인 중…",
+			"zh_Hans": "检查更新中…"
+		},
+		"準備好了！": {
+			"en": "Ready!",
+			"ja": "準備完了！",
+			"ko": "준비 완료!",
+			"zh_Hans": "准备好了！"
+		},
+		"無法開始下載": {
+			"en": "Couldn't start the download",
+			"ja": "ダウンロードを開始できません",
+			"ko": "다운로드를 시작할 수 없음",
+			"zh_Hans": "无法开始下载"
+		},
+		"網絡不穩定，重新連接中…": {
+			"en": "Unstable connection. Reconnecting...",
+			"ja": "ネットワークが不安定です。再接続中…",
+			"ko": "네트워크 불안정, 다시 연결 중…",
+			"zh_Hans": "网络不稳定，重新连接中…"
+		},
+		"網絡沒有反應": {
+			"en": "No response from the network",
+			"ja": "ネットワークの応答がありません",
+			"ko": "네트워크 응답 없음",
+			"zh_Hans": "网络没有反应"
+		},
+		"載入遊戲中…": {
+			"en": "Loading game...",
+			"ja": "ゲームを読み込み中…",
+			"ko": "게임 불러오는 중…",
+			"zh_Hans": "加载游戏中…"
+		},
+		"連不上更新伺服器，先用目前的版本": {
+			"en": "Can't reach the update server. Using the current version for now",
+			"ja": "更新サーバーに接続できません。現在のバージョンで起動します",
+			"ko": "업데이트 서버에 연결할 수 없어 현재 버전으로 실행해요",
+			"zh_Hans": "连不上更新服务器，先用目前的版本"
+		},
+		"遊戲檔案有問題（%s），請重新安裝": {
+			"en": "Game files are damaged (%s). Please reinstall",
+			"ja": "ゲームファイルに問題があります（%s）。再インストールしてください",
+			"ko": "게임 파일에 문제가 있어요 (%s). 다시 설치해 주세요",
+			"zh_Hans": "游戏文件有问题（%s），请重新安装"
+		},
+		"遊戲檔案有問題（主畫面），請重新安裝": {
+			"en": "Game files are damaged (main screen). Please reinstall",
+			"ja": "ゲームファイルに問題があります（メイン画面）。再インストールしてください",
+			"ko": "게임 파일에 문제가 있어요 (메인 화면). 다시 설치해 주세요",
+			"zh_Hans": "游戏文件有问题（主画面），请重新安装"
+		},
+		"重試": {
+			"en": "Retry",
+			"ja": "再試行",
+			"ko": "다시 시도",
+			"zh_Hans": "重试"
+		}
+	}
+	# </boot-table>
+
 	# ================= 介面 =================
-	func _font(f: String) -> Font: return load("res://fonts/%s.otf" % f)
+	func _font(f: String) -> Font:
+		var base: Font = load("res://fonts/%s.otf" % f)
+		if not (_loc in ["zh_Hans", "ja", "ko"]): return base   # 繁中／粵語／英文：同舊版一樣
+		# [i18n2] 簡中／日／韓：語言包未掛（開機畫面喺語言包之前），用繁中字型＋該語言開機小字庫（只收呢個畫面用到嘅字）
+		var p = "res://fonts/i18n/boot/%s/%s.woff2" % [_loc, f]
+		if not ResourceLoader.exists(p): return base
+		var fv := FontVariation.new(); fv.base_font = ResourceLoader.load(p, "", ResourceLoader.CACHE_MODE_IGNORE) as Font   # 該語言字形先（日文唔借繁中字形），冇嘅字退繁中
+		var fb: Array[Font] = [base]
+		fv.fallbacks = fb
+		return fv
 
 	func _lab(sz: int, col: Color, f := "sans_b") -> Label:
 		var l = Label.new(); l.add_theme_font_override("font", _font(f)); l.add_theme_font_size_override("font_size", sz)
@@ -218,10 +400,10 @@ class Overlay extends CanvasLayer:
 	# main.gd：模塊載入接手
 	func handoff() -> float:
 		var p = target
-		stage(p, 0.96); text("載入遊戲中…"); detail(""); return p
+		stage(p, 0.96); text(_bt("載入遊戲中…")); detail(""); return p
 
 	func finish() -> void:
-		stage(1.0, 1.0); prog(1.0); shown = 1.0; text("準備好了！"); detail("")
+		stage(1.0, 1.0); prog(1.0); shown = 1.0; text(_bt("準備好了！")); detail("")
 		set_process(true)
 		await get_tree().create_timer(0.35).timeout
 		var tw = create_tween(); tw.tween_property(root_c, "modulate:a", 0.0, 0.3)
@@ -233,7 +415,7 @@ class Overlay extends CanvasLayer:
 
 	func ver_label() -> String:
 		var cv = int(boot.get("content_ver")) if boot else 0
-		var s = "v%s%s" % [base, ("・更新 %d" % cv) if cv > 0 else ""]
+		var s = "v%s%s" % [base, (_bt("・更新 %d") % cv) if cv > 0 else ""]
 		Engine.set_meta("gb_ver", s)
 		if ver_l: ver_l.text = s
 		return s
@@ -285,7 +467,7 @@ class Overlay extends CanvasLayer:
 		return u if u != "" else DEFAULT_URL
 
 	func _check() -> void:
-		text("檢查更新中…"); detail(""); stage(0.0, 0.04, true)
+		text(_bt("檢查更新中…")); detail(""); stage(0.0, 0.04, true)
 		var info = null
 		for i in 2:
 			info = await _get_json(_url())
@@ -293,7 +475,7 @@ class Overlay extends CanvasLayer:
 			await get_tree().create_timer(0.8).timeout
 		if not (info is Dictionary):
 			_release_boot()
-			text("連不上更新伺服器，先用目前的版本"); detail("")
+			text(_bt("連不上更新伺服器，先用目前的版本")); detail("")
 			if boot: boot.set("status", "offline")
 			await get_tree().create_timer(0.7).timeout
 			_activate(); return
@@ -327,7 +509,7 @@ class Overlay extends CanvasLayer:
 	func _download() -> void:
 		_unask()
 		var size = int(entry.get("size", 0))
-		text("下載更新中…（更新 %d）" % int(entry.ver))
+		text(_bt("下載更新中…（更新 %d）") % int(entry.ver))
 		stage(0.04, 0.58)
 		var tmp = DIR + "/" + TMP
 		dl_from = 0
@@ -349,7 +531,7 @@ class Overlay extends CanvasLayer:
 		dl_last_b = 0; dl_last_t = Time.get_ticks_msec(); spd_b = dl_from; spd_t = dl_last_t; speed = 0.0
 		print("[launch] download ", entry.url, " from ", dl_from)
 		if http.request(str(entry.url), hd) != OK:
-			http.queue_free(); http = null; _dl_fail("無法開始下載"); return
+			http.queue_free(); http = null; _dl_fail(_bt("無法開始下載")); return
 		_dl_tick()
 
 	func _dl_tick() -> void:
@@ -359,7 +541,7 @@ class Overlay extends CanvasLayer:
 		var now = Time.get_ticks_msec()
 		if got != dl_last_b: dl_last_b = int(got); dl_last_t = now
 		elif now - dl_last_t > 30000:   # 30 秒都冇新數據：當斷線
-			http.cancel_request(); var h0 = http; http = null; h0.queue_free(); _dl_fail("網絡沒有反應"); return
+			http.cancel_request(); var h0 = http; http = null; h0.queue_free(); _dl_fail(_bt("網絡沒有反應")); return
 		if now - spd_t >= 700:
 			var inst = (got - spd_b) / ((now - spd_t) / 1000.0)
 			speed = inst if speed <= 0 else lerpf(speed, inst, 0.35)
@@ -368,9 +550,9 @@ class Overlay extends CanvasLayer:
 			prog(got / size)
 			var s = "%s / %s MB" % [_mb(got), _mb(size)]
 			if speed > 1024:
-				s += "　%s MB/秒" % ("%.2f" % (speed / 1048576.0))
+				s += _bt("　%s MB/秒") % ("%.2f" % (speed / 1048576.0))
 				var left = (size - got) / speed
-				if left >= 1: s += "　約 %s" % (("%d 秒" % int(ceil(left))) if left < 90 else ("%d 分鐘" % int(ceil(left / 60.0))))
+				if left >= 1: s += _bt("　約 %s") % ((_bt("%d 秒") % int(ceil(left))) if left < 90 else (_bt("%d 分鐘") % int(ceil(left / 60.0))))
 			detail(s)
 
 	func _dl_done(result: int, code: int, _hd, _body) -> void:
@@ -388,8 +570,8 @@ class Overlay extends CanvasLayer:
 		prog(1.0)
 		if await _md5(tmp) != str(entry.md5):
 			DirAccess.remove_absolute(tmp)
-			_dl_fail("檔案不完整"); return
-		stage(0.58, 0.61); text("安裝更新中…")
+			_dl_fail(_bt("檔案不完整")); return
+		stage(0.58, 0.61); text(_bt("安裝更新中…"))
 		await get_tree().process_frame
 		var fn = str(entry.file).get_file()
 		var dst = DIR + "/" + fn
@@ -397,7 +579,7 @@ class Overlay extends CanvasLayer:
 		DirAccess.rename_absolute(tmp, dst)
 		_save({"base": base, "ver": int(entry.ver), "file": fn, "lv": int(entry.ver)})   # 舊補丁下次開機先刪（而家仲掛住）
 		if not ProjectSettings.load_resource_pack(dst, true):
-			_ask("更新已下載，重開遊戲後生效", [["先玩", true, func(): _unask(); _activate()]]); return
+			_ask(_bt("更新已下載，重開遊戲後生效"), [[_bt("先玩"), true, func(): _unask(); _activate()]]); return
 		print("[launch] patch ", entry.ver, " loaded in-session")
 		if boot: boot.set("content_ver", int(entry.ver)); boot.set("status", "latest")
 		ver_label(); prog(1.0)
@@ -405,7 +587,7 @@ class Overlay extends CanvasLayer:
 
 	# 分幀計 md5（大補丁喺手機要一兩秒，唔好成個畫面停住）
 	func _md5(path: String) -> String:
-		text("校驗更新中…"); detail("")
+		text(_bt("校驗更新中…")); detail("")
 		var f = FileAccess.open(path, FileAccess.READ)
 		if f == null: return ""
 		var hc = HashingContext.new(); hc.start(HashingContext.HASH_MD5)
@@ -431,19 +613,19 @@ class Overlay extends CanvasLayer:
 		print("[launch] download failed ", why)
 		tries += 1
 		if tries <= 2:   # 自己再試兩次（續傳）
-			text("網絡不穩定，重新連接中…"); detail(why)
+			text(_bt("網絡不穩定，重新連接中…")); detail(why)
 			await get_tree().create_timer(1.5).timeout
 			_download(); return
-		_ask("更新下載失敗（%s）" % why, [
-			["重試", true, func(): tries = 0; _download()],
-			["先玩目前的版本", false, func():
+		_ask(_bt("更新下載失敗（%s）") % why, [
+			[_bt("重試"), true, func(): tries = 0; _download()],
+			[_bt("先玩目前的版本"), false, func():
 				_unask(); _release_boot()
 				if boot: boot.set("status", "dlfail"); boot.set("_err", why)
 				_activate()]])
 
 	# ================= 換上真正代碼、入遊戲 =================
 	func _activate() -> void:
-		_unask(); text("載入遊戲中…"); detail("")
+		_unask(); text(_bt("載入遊戲中…")); detail("")
 		stage(target, target + 0.06)
 		await get_tree().process_frame
 		var root = get_tree().root
@@ -452,7 +634,7 @@ class Overlay extends CanvasLayer:
 			var n = root.get_node_or_null(LIVE[i][0])
 			var scr = load(LIVE[i][1])
 			if n == null or not (scr is Script) or not scr.can_instantiate():
-				_ask("遊戲檔案有問題（%s），請重新安裝" % LIVE[i][0], []); return
+				_ask(_bt("遊戲檔案有問題（%s），請重新安裝") % LIVE[i][0], []); return
 			todo.append([n, scr])
 			prog(float(i + 1) / LIVE.size() * 0.5)
 		# 同引擎開機一樣：先全部掛上腳本，再逐個（照次序）入樹、行 _ready
@@ -467,11 +649,11 @@ class Overlay extends CanvasLayer:
 		_load_game()
 
 	func _load_game() -> void:
-		text("載入遊戲中…")
+		text(_bt("載入遊戲中…"))
 		stage(target, target + 0.06, true)
 		await get_tree().process_frame
 		var ps = load(GAME) as PackedScene
-		if ps == null: _ask("遊戲檔案有問題（主畫面），請重新安裝", []); return
+		if ps == null: _ask(_bt("遊戲檔案有問題（主畫面），請重新安裝"), []); return
 		prog(1.0)
 		print("[launch] game scene loaded ", Time.get_ticks_msec(), "ms")
 		get_tree().change_scene_to_packed(ps)

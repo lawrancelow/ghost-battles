@@ -10,6 +10,9 @@ var audit = null        # [p47] 測試：{key: 次數}（空手稽查：記低�
 func _ready() -> void:
 	var f = FileAccess.open("res://assets/spr_manifest.json", FileAccess.READ)
 	if f: _man = JSON.parse_string(f.get_as_text())
+	for k in _man:   # [i18n2] 按語言換圖：<key>@<loc>（例：cg_dato_plaque@en，金匾字）
+		var i = str(k).find("@")
+		if i > 0: _lv[str(k).substr(0, i)] = true
 
 func ok(k: String) -> bool:
 	return _man.has(k)
@@ -26,7 +29,11 @@ func fem_ok() -> bool: return _man.has("afuf")
 
 const HERO_FULL := {"afu": 1, "afuf": 1, "afu_body": 1, "afuf_body": 1}   # [p47] 主角手持兵器整張圖
 var _ace = null   # [p44] 王牌晉級立繪（game/soul/ace_art.gd）
+var _lv := {}   # [i18n2] 有語言版本嘅圖鍵
 func key_for(k: String) -> String:
+	if _lv.has(k) and DB.foreign:
+		var lk = k + "@" + str(DB.loc)
+		if _man.has(lk): return lk
 	if _ace == null: _ace = load("res://game/soul/ace_art.gd")
 	if _ace.STAGES.has(k) or _ace.NWP.has(k): return _ace.map(k)   # [p44] 王牌階段圖／軍團空手圖
 	if not k.contains("afu"): return k

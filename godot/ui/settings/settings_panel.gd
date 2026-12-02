@@ -73,6 +73,7 @@ func _ready() -> void:
 	_toast.anchor_left = 0.08; _toast.anchor_right = 0.92; _toast.anchor_top = 1; _toast.anchor_bottom = 1; _toast.offset_top = -120; _toast.offset_bottom = -70
 	_toast.visible = false; _toast.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(_toast)
 	show_tab(tab)
+	if DB.has_signal("loc_changed"): DB.loc_changed.connect(_on_loc)
 	# 彈出動畫
 	pn.modulate.a = 0; pn.scale = Vector2(0.96, 0.96)
 	var tw = create_tween().set_parallel(); tw.tween_property(pn, "modulate:a", 1.0, 0.16); tw.tween_property(pn, "scale", Vector2.ONE, 0.18).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
@@ -176,7 +177,8 @@ func _seg(opts: Array, cur: int, cb: Callable, w := 56) -> HBoxContainer:
 	return hb
 
 func _toggle(on: bool, cb: Callable) -> HBoxContainer:
-	return _seg(["關", "開"], 1 if on else 0, func(j): cb.call(j == 1), 52)
+	# [i18n2] 「關／開」用獨立 key（ctx.toggle_off／on）：共用嘅「關」英文會譯成姓 Kwan
+	return _seg([DB.K("toggle_off", "關"), DB.K("toggle_on", "開")], 1 if on else 0, func(j): cb.call(j == 1), 52)
 
 func _slider(k: String) -> HBoxContainer:
 	var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 8)
@@ -270,7 +272,7 @@ func _pc_rows() -> void:
 func _tab_story() -> void:
 	_h("劇情")
 	_lang_row()
-	_row("文字速度", _seg(PF.SPEED_NAME, PF.text_speed, func(j): PF.set_text_speed(j), 50))
+	_row("文字速度", _seg(PF.speed_names(), PF.text_speed, func(j): PF.set_text_speed(j), 50))   # [i18n2] 慢／中／快／即時：獨立 key（ctx.speed_*）
 	_row("自動播放", _toggle(PF.auto_play, func(v): PF.set_auto(v)), "一句講完自動翻頁；點畫面照樣可以快進")
 
 func _set_lang(l: String) -> void:
@@ -302,7 +304,7 @@ func _lang_row() -> void:
 		b.pressed.connect(func():
 			_snd("click")
 			if ll == DB.loc: return
-			_set_loc(ll); show_tab(tab))   # 重砌本頁（新語言）
+			_set_loc(ll))   # [i18n2] 切好（或者語言包下載完）發 loc_changed → _on_loc 重砌本頁
 		g.add_child(b); btns.append(b)
 	paint.call()
 	v.add_child(g)
@@ -310,8 +312,13 @@ func _lang_row() -> void:
 
 func _set_loc(l: String) -> void:
 	DB.set_loc(l)
+
+# [i18n2] 語言真係切咗（即時，或者語言包下載完）：通知網頁版 LANG、重砌本頁
+func _on_loc(_l: String) -> void:
+	if not is_inside_tree() or is_queued_for_deletion(): return
 	var LG = J.G.get("LANG") if J.G is Dictionary else null
 	if LG != null: J.mc(LG, "set", [DB.lang])
+	show_tab(tab)
 
 # ---------------- 存檔 ----------------
 func _tab_save() -> void:

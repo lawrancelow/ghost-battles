@@ -13,6 +13,12 @@ const BUS := {"music": "Music", "sfx": "SFX", "voice": "Voice"}
 const MUSIC_TRIM := 0.45
 const SPEED_SEC := [0.05, 0.028, 0.014, 0.0]   # 每個字幾秒；0 ＝ 即時
 const SPEED_NAME := ["慢", "中", "快", "即時"]
+const SPEED_ID := ["speed_slow", "speed_mid", "speed_fast", "speed_instant"]
+# [i18n2] 顯示用：外語用獨立 key（「快／慢」同技能圖示字共用、「中」係字典鍵）；繁中粵語同 SPEED_NAME 一樣
+static func speed_names() -> Array:
+	var out: Array = []
+	for i in SPEED_NAME.size(): out.append(DB.K(SPEED_ID[i], SPEED_NAME[i]))
+	return out
 const FPS_OPTS := [30, 60]
 
 static var _loaded := false

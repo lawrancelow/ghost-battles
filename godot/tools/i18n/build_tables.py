@@ -45,6 +45,7 @@ LOCS = {'zh_Hans': 'zh_hans', 'en': 'en', 'ja': 'ja', 'ko': 'ko'}   # 遊戲語�
 CATS = ['story', 'fem', 'chatter', 'quest', 'names_ghost', 'names_item', 'ui', 'data', 'image']
 CAT_PRI = {c: i for i, c in enumerate(['names_ghost', 'names_item', 'story', 'quest', 'ui', 'data', 'chatter', 'fem', 'image'])}
 KEY = re.compile(r'^(%s)\.[0-9a-f]{10}(@f)?$' % '|'.join(CATS))
+CTX_KEY = re.compile(r'^ctx\.[a-z0-9_]+(@f)?$')   # [第二期 A] 一字多義獨立 key（DB.K），登記喺 ctx_keys.json
 SKIP_NAME = re.compile(r'(_before_|work|flagged|_src|notes|review|^_)')
 PRINTF = re.compile(r'%(?:%|[-+0#]?\d*(?:\.\d+)?[sdfixXoc])')   # GDScript「%」格式化用到嘅；唔收空格旗標（"45% damage" 唔係佔位符）
 BRACE = re.compile(r'\{[A-Za-z_一-鿿][^{}]{0,12}\}')
@@ -93,13 +94,19 @@ def main():
     trans = {}      # loc -> {key: text}
     stats_in = {}
     orphans = {}
+    ctx = {k: v for k, v in json.load(open(os.path.join(HERE, 'ctx_keys.json'), encoding='utf-8')).items() if not k.startswith('_')}
+    ctx_tr = {}
     for loc, ldir in LOCS.items():
-        strong = {}; weak = {}; orph = []; nfile = 0
+        strong = {}; weak = {}; orph = []; nfile = 0; cstrong = {}
         for p in tr_files(ldir):
             d = json.load(open(p, encoding='utf-8')); nfile += 1
             fem_file = os.path.basename(p).endswith('_f.json')
             for k, v in d.items():
                 if not isinstance(v, str): continue
+                if CTX_KEY.match(k):   # ctx.<id>：翻譯組正式譯文
+                    if k.split('@')[0][4:] in ctx and v.strip(): cstrong[k] = v
+                    else: orph.append([os.path.relpath(p, TR), k, v[:60]])
+                    continue
                 if KEY.match(k):
                     kk = k
                     if fem_file and not kk.endswith('@f'): kk += '@f'
@@ -114,6 +121,9 @@ def main():
         for z, m in extra.get('tr', {}).items():   # 程序組新加介面字（未經翻譯組）：只補冇譯文嘅
             for kk in by_zh.get(z, []):
                 if not t.get(kk) and m.get(loc): t[kk] = m[loc]
+        ct = {('ctx.' + i): e['tr'][loc] for i, e in ctx.items() if e.get('tr', {}).get(loc)}   # 暫譯
+        ct.update(cstrong)
+        ctx_tr[loc] = ct
         trans[loc] = t; orphans[loc] = orph
         stats_in[loc] = {'files': nfile, 'entries': len(t), 'orphans': len(orph)}
 
@@ -167,6 +177,8 @@ def main():
                                  pct_chars=round(100.0 * chars_ok / max(1, chars_tot), 2), dup_fill=dupfill,
                                  problems=collections.Counter(p['kind'] for p in probs),
                                  by_cat={c: '%d/%d' % (bycat_ok[c], bycat[c]) for c in sorted(bycat)})
+        out.update(ctx_tr[loc])
+        cov['langs'][loc]['ctx'] = '%d/%d' % (len([k for k in ctx_tr[loc] if '@' not in k]), len(ctx))
         write_table(loc + '.json', dict(sorted(out.items())))
         json.dump([{'key': k, 'cat': items[k]['cat'], 'zh': items[k]['zh_hant'], 'flags': items[k].get('flags', []),
                     'at': (items[k].get('refs') or [{}])[0].get('at', '')} for k in miss],

@@ -100,6 +100,8 @@ func _ready() -> void:
 		l.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.7)); l.add_theme_constant_override("shadow_offset_y", 4)
 		l.anchor_right = 1; l.offset_top = 70; l.offset_bottom = 140; l.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(l)
 	_build_buttons()
+	_logo_subtitle()
+	if DB.has_signal("loc_changed"): DB.loc_changed.connect(_on_loc)
 	# 版本號（測試員報問題時用）
 	ver_l = UIKit.label("", 11, Color(1, 1, 1, 0.5)); ver_l.name = "Ver"; ver_l.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	ver_l.anchor_left = 1; ver_l.anchor_right = 1; ver_l.anchor_top = 1; ver_l.anchor_bottom = 1; ver_l.offset_left = -420; ver_l.offset_right = -8; ver_l.offset_top = -20; ver_l.offset_bottom = -4
@@ -400,6 +402,7 @@ func _press(b: Control, f: Callable) -> void:
 func _main_btn(text: String, old_key: String) -> Control:
 	var w = 330.0
 	var base = null   # 老闆揀咗 btn_new2／btn_cont2（毛筆「加班」黃牌）；btn_main 未採用
+	if _xl(): base = tex("btn_blank2")   # [i18n2] 外語：同一塊黃牌木板（程序抹走字，tools/i18n/art_blank.py）＋疊譯文；繁中粵語照用原圖
 	var t2: Texture2D = base if base != null else tex(old_key + "2")
 	if t2 == null: t2 = tex(old_key)
 	if t2 == null:
@@ -413,7 +416,36 @@ func _main_btn(text: String, old_key: String) -> Control:
 		l.add_theme_font_override("font", UIKit.font("serif", 900)); l.add_theme_font_size_override("font_size", 30)
 		l.add_theme_color_override("font_color", CREAM); l.add_theme_color_override("font_outline_color", Color("#2a1810")); l.add_theme_constant_override("outline_size", 8)
 		l.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); l.offset_left = w * 0.16; l.mouse_filter = Control.MOUSE_FILTER_IGNORE; tb.add_child(l)
+		l.offset_right = -w * 0.05; l.name = "Txt"
+		UIKit.fit(l, 0.55)   # 長譯文（Start New Game 等）縮字
 	return tb
+
+# [i18n2] 外語（同偽語言）：圖上中文字改疊字
+func _xl() -> bool: return bool(DB.get("foreign")) or bool(DB.get("pseudo"))
+
+# [i18n2] Logo 副題：英、韓玩家睇唔明漢字 Logo，Logo 下面疊遊戲名譯文（正式名未定，跟語言表；日文、簡中睇得明唔疊）
+var _logo_sub: Label
+func _logo_subtitle() -> void:
+	if _logo_sub != null and is_instance_valid(_logo_sub): _logo_sub.queue_free(); _logo_sub = null
+	if _logo == null or not (str(DB.get("loc")) in ["en", "ko"]): return
+	var l = Label.new(); l.name = "LogoSub"; l.text = "過勞鬼大作戰"; l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	l.add_theme_font_override("font", UIKit.font("serif", 900)); l.add_theme_font_size_override("font_size", 30)
+	l.add_theme_color_override("font_color", CREAM); l.add_theme_color_override("font_outline_color", Color("#3a0d0a")); l.add_theme_constant_override("outline_size", 10)
+	l.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.6)); l.add_theme_constant_override("shadow_offset_y", 3)
+	l.anchor_left = 0; l.anchor_right = 1; l.anchor_top = 1; l.anchor_bottom = 1; l.offset_top = -30; l.offset_bottom = 12
+	l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_logo.add_child(l); _logo_sub = l
+	UIKit.fit(l, 0.6)
+
+# [i18n2] 切語言（設置面板，或者語言包下載完）：重砌圖上字嘅主按鈕、Logo 副題
+func _on_loc(_l: String) -> void:
+	if not is_inside_tree() or _vb == null: return
+	var old = _vb; old.name = "Btns_old"; remove_child(old); old.queue_free()
+	btn_cont = null; btn_new = null
+	_build_buttons(); _logo_subtitle(); _layout()
+	for b in [btn_cont, btn_new]:
+		if b == null: continue
+		var tw2 = b.create_tween().set_loops(); tw2.tween_property(b, "rotation", deg_to_rad(-1.0), 1.6).set_trans(Tween.TRANS_SINE); tw2.tween_property(b, "rotation", deg_to_rad(1.0), 1.6).set_trans(Tween.TRANS_SINE)
 
 func _sub_btn(text: String, gear: bool) -> Control:
 	var w = 176.0; var h = 52.0

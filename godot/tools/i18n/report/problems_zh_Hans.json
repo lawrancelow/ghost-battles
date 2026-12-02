@@ -1,12 +1,5 @@
 {
-"problems": [
-{
-"key": "ui.2d3b9e03f8",
-"kind": "brace_extra",
-"zh": "{少爺}",
-"tr": "{少爷}"
-}
-],
+"problems": [],
 "orphans": [
 [
 "zh_hans/batch1/names_item.json",
