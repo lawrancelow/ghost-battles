@@ -1,166 +1,154 @@
 {
  "fonts/i18n/ja/sans_r.woff2": {
-  "bytes": 816728,
-  "glyphs_cmap": 2571
+  "bytes": 785756,
+  "glyphs_cmap": 2490
  },
  "fonts/i18n/ja/sans_b.woff2": {
-  "bytes": 831556,
-  "glyphs_cmap": 2571
+  "bytes": 799848,
+  "glyphs_cmap": 2490
  },
  "fonts/i18n/ja/sans_k.woff2": {
-  "bytes": 818292,
-  "glyphs_cmap": 2571
+  "bytes": 785972,
+  "glyphs_cmap": 2490
  },
  "fonts/i18n/ja/serif_b.woff2": {
-  "bytes": 1151072,
-  "glyphs_cmap": 2571
+  "bytes": 1107404,
+  "glyphs_cmap": 2490
  },
  "fonts/i18n/ja/serif_k.woff2": {
-  "bytes": 1096720,
-  "glyphs_cmap": 2571
+  "bytes": 1053668,
+  "glyphs_cmap": 2490
  },
  "fonts/i18n/ko/sans_r.woff2": {
-  "bytes": 300108,
-  "glyphs_cmap": 2123
+  "bytes": 201828,
+  "glyphs_cmap": 1863
  },
  "fonts/i18n/ko/sans_b.woff2": {
-  "bytes": 302764,
-  "glyphs_cmap": 2123
+  "bytes": 204480,
+  "glyphs_cmap": 1863
  },
  "fonts/i18n/ko/sans_k.woff2": {
-  "bytes": 299300,
-  "glyphs_cmap": 2123
+  "bytes": 200216,
+  "glyphs_cmap": 1863
  },
  "fonts/i18n/ko/serif_b.woff2": {
-  "bytes": 531116,
-  "glyphs_cmap": 2123
+  "bytes": 387032,
+  "glyphs_cmap": 1863
  },
  "fonts/i18n/ko/serif_k.woff2": {
-  "bytes": 454768,
-  "glyphs_cmap": 2123
+  "bytes": 313248,
+  "glyphs_cmap": 1863
  },
  "fonts/i18n/zh_Hans/sans_r.woff2": {
-  "bytes": 840580,
-  "glyphs_cmap": 3079
+  "bytes": 821688,
+  "glyphs_cmap": 3036
  },
  "fonts/i18n/zh_Hans/sans_b.woff2": {
-  "bytes": 853504,
-  "glyphs_cmap": 3079
+  "bytes": 833416,
+  "glyphs_cmap": 3036
  },
  "fonts/i18n/zh_Hans/sans_k.woff2": {
-  "bytes": 839700,
-  "glyphs_cmap": 3079
+  "bytes": 820168,
+  "glyphs_cmap": 3036
  },
  "fonts/i18n/zh_Hans/serif_b.woff2": {
-  "bytes": 1158812,
-  "glyphs_cmap": 3079
+  "bytes": 1131404,
+  "glyphs_cmap": 3036
  },
  "fonts/i18n/zh_Hans/serif_k.woff2": {
-  "bytes": 1113556,
-  "glyphs_cmap": 3079
+  "bytes": 1085556,
+  "glyphs_cmap": 3036
  },
  "fonts/i18n/latin/sans_r.woff2": {
-  "bytes": 17196,
+  "bytes": 17236,
   "glyphs_cmap": 253
  },
  "fonts/i18n/latin/sans_b.woff2": {
-  "bytes": 17432,
+  "bytes": 17508,
   "glyphs_cmap": 253
  },
  "fonts/i18n/latin/sans_k.woff2": {
-  "bytes": 17252,
+  "bytes": 17260,
   "glyphs_cmap": 253
  },
  "fonts/i18n/latin/serif_b.woff2": {
-  "bytes": 24420,
+  "bytes": 24260,
   "glyphs_cmap": 253
  },
  "fonts/i18n/latin/serif_k.woff2": {
-  "bytes": 23756,
+  "bytes": 23792,
   "glyphs_cmap": 253
  },
  "fonts/i18n/langnames/sans_r.woff2": {
-  "bytes": 6592,
+  "bytes": 6588,
   "glyphs_cmap": 20
  },
  "fonts/i18n/langnames/sans_b.woff2": {
-  "bytes": 6504,
+  "bytes": 6508,
   "glyphs_cmap": 20
  },
  "fonts/i18n/langnames/sans_k.woff2": {
-  "bytes": 6672,
+  "bytes": 6680,
   "glyphs_cmap": 20
  },
  "fonts/i18n/langnames/serif_b.woff2": {
-  "bytes": 10076,
+  "bytes": 10164,
   "glyphs_cmap": 20
  },
  "fonts/i18n/langnames/serif_k.woff2": {
-  "bytes": 9928,
+  "bytes": 9920,
   "glyphs_cmap": 20
  },
  "fonts/i18n/boot/ja/sans_r.woff2": {
-  "bytes": 47560,
-  "glyphs_cmap": 225
+  "bytes": 48076,
+  "glyphs_cmap": 226
  },
  "fonts/i18n/boot/ja/sans_b.woff2": {
-  "bytes": 47816,
-  "glyphs_cmap": 225
+  "bytes": 48088,
+  "glyphs_cmap": 226
  },
  "fonts/i18n/boot/ja/sans_k.woff2": {
-  "bytes": 46952,
-  "glyphs_cmap": 225
- },
- "fonts/i18n/boot/ja/serif_b.woff2": {
-  "bytes": 68044,
-  "glyphs_cmap": 225
+  "bytes": 47132,
+  "glyphs_cmap": 226
  },
  "fonts/i18n/boot/ja/serif_k.woff2": {
-  "bytes": 65188,
-  "glyphs_cmap": 225
+  "bytes": 65356,
+  "glyphs_cmap": 226
  },
  "fonts/i18n/boot/ko/sans_r.woff2": {
-  "bytes": 22316,
-  "glyphs_cmap": 205
+  "bytes": 22468,
+  "glyphs_cmap": 207
  },
  "fonts/i18n/boot/ko/sans_b.woff2": {
-  "bytes": 22476,
-  "glyphs_cmap": 205
+  "bytes": 22564,
+  "glyphs_cmap": 207
  },
  "fonts/i18n/boot/ko/sans_k.woff2": {
-  "bytes": 22736,
-  "glyphs_cmap": 205
- },
- "fonts/i18n/boot/ko/serif_b.woff2": {
-  "bytes": 41352,
-  "glyphs_cmap": 205
+  "bytes": 22724,
+  "glyphs_cmap": 207
  },
  "fonts/i18n/boot/ko/serif_k.woff2": {
-  "bytes": 38544,
-  "glyphs_cmap": 205
+  "bytes": 38760,
+  "glyphs_cmap": 207
  },
  "fonts/i18n/boot/zh_Hans/sans_r.woff2": {
-  "bytes": 33116,
-  "glyphs_cmap": 191
+  "bytes": 33296,
+  "glyphs_cmap": 193
  },
  "fonts/i18n/boot/zh_Hans/sans_b.woff2": {
-  "bytes": 33208,
-  "glyphs_cmap": 191
+  "bytes": 33200,
+  "glyphs_cmap": 193
  },
  "fonts/i18n/boot/zh_Hans/sans_k.woff2": {
-  "bytes": 32960,
-  "glyphs_cmap": 191
- },
- "fonts/i18n/boot/zh_Hans/serif_b.woff2": {
-  "bytes": 47880,
-  "glyphs_cmap": 191
+  "bytes": 33072,
+  "glyphs_cmap": 193
  },
  "fonts/i18n/boot/zh_Hans/serif_k.woff2": {
-  "bytes": 46872,
-  "glyphs_cmap": 191
+  "bytes": 47056,
+  "glyphs_cmap": 193
  },
  "fonts/i18n/thai/sans_r.woff2": {
-  "bytes": 2780,
+  "bytes": 2748,
   "glyphs_cmap": 24
  },
  "fonts/i18n/thai/sans_b.woff2": {
@@ -180,7 +168,7 @@
   "glyphs_cmap": 24
  },
  "fonts/i18n/deva/sans_r.woff2": {
-  "bytes": 3460,
+  "bytes": 3456,
   "glyphs_cmap": 19
  },
  "fonts/i18n/deva/sans_b.woff2": {

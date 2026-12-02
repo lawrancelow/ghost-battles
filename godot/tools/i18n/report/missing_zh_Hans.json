@@ -1,1 +1,2125 @@
-[]
+[
+{
+"key": "ui.013201e312",
+"cat": "ui",
+"zh": "{少爷}",
+"flags": [
+"placeholder"
+],
+"at": "game/kpi/kpi_ui.gd:37"
+},
+{
+"key": "ui.01bfae91f5",
+"cat": "ui",
+"zh": "言語パックをダウンロード中",
+"flags": [],
+"at": "core/langpack.gd:182"
+},
+{
+"key": "ui.01d23352a8",
+"cat": "ui",
+"zh": "{nm}到門口了！",
+"flags": [],
+"at": "native/street.gd:1385"
+},
+{
+"key": "ui.02a266b833",
+"cat": "ui",
+"zh": "{f}樓，唔該",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower_lift.gd:207"
+},
+{
+"key": "ui.03a0d0af64",
+"cat": "ui",
+"zh": "{n} 分鐘",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:406"
+},
+{
+"key": "ui.03e3e1cb2b",
+"cat": "ui",
+"zh": "{name}畀人收服咗，佢身上 {n} 件收穫冇埋。",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:1085"
+},
+{
+"key": "ui.07a61e8d96",
+"cat": "ui",
+"zh": "呢戶啱啱被趕出嚟，佢哋開晒燈，{n} 秒後先好再入",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower_unit.gd:175"
+},
+{
+"key": "ui.07d37c1641",
+"cat": "ui",
+"zh": "{g}出手（{t}）：−{d}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:471"
+},
+{
+"key": "ui.0a33e4e6e7",
+"cat": "ui",
+"zh": "差 {n} 冥幣",
+"flags": [],
+"at": "native/street.gd:3819"
+},
+{
+"key": "ui.0a7182c257",
+"cat": "ui",
+"zh": "检查更新中…",
+"flags": [],
+"at": "ui/launch.gd:207"
+},
+{
+"key": "ui.0aa71103ee",
+"cat": "ui",
+"zh": "驚嚇盒已用，{n} 分鐘後回復",
+"flags": [],
+"at": "native/street.gd:2003"
+},
+{
+"key": "ui.0ad7bcfa56",
+"cat": "ui",
+"zh": "替身紙人 {n}/6",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:743"
+},
+{
+"key": "ui.0b9de1c70a",
+"cat": "ui",
+"zh": "·更新 %d",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:153"
+},
+{
+"key": "ui.0d3bc6b0dd",
+"cat": "ui",
+"zh": "万",
+"flags": [],
+"at": "native/i18n_fmt.gd:103"
+},
+{
+"key": "ui.0e2e1f0f7d",
+"cat": "ui",
+"zh": "叫 {name} 加持",
+"flags": [],
+"at": "native/street.gd:3784"
+},
+{
+"key": "ui.0f442529de",
+"cat": "ui",
+"zh": "藍箱 ×1",
+"flags": [],
+"at": "game/patrol/pt_run.gd:1221"
+},
+{
+"key": "ui.0f44324ff3",
+"cat": "ui",
+"zh": "被趕出屋！{n} 秒內呢戶入唔到",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower_unit.gd:278"
+},
+{
+"key": "ui.0f68f88765",
+"cat": "ui",
+"zh": "收服故事碎片：{n}/{m}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2602"
+},
+{
+"key": "ui.1096979038",
+"cat": "ui",
+"zh": "　残り約 %s",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:145"
+},
+{
+"key": "ui.158838cf63",
+"cat": "ui",
+"zh": "返到陰間嘅鬼：{n} 隻",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:2602"
+},
+{
+"key": "ui.159fa1f83a",
+"cat": "ui",
+"zh": "{name} 為「{dev}」勵鬼加持！",
+"flags": [],
+"at": "native/street.gd:3807"
+},
+{
+"key": "ui.1621ecb743",
+"cat": "ui",
+"zh": "讓 {name} 停止加持",
+"flags": [],
+"at": "native/street.gd:3779"
+},
+{
+"key": "ui.162a6a972e",
+"cat": "ui",
+"zh": "网络不稳定，重新连接中…",
+"flags": [],
+"at": "ui/launch.gd:225"
+},
+{
+"key": "ui.16da05defa",
+"cat": "ui",
+"zh": "叮——（{f} 樓𨋢門自己開咗）",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower_lift.gd:189"
+},
+{
+"key": "ui.178aefe4e0",
+"cat": "ui",
+"zh": "穩定倒數 {n} 小時",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:384"
+},
+{
+"key": "ui.179e5a52e3",
+"cat": "ui",
+"zh": "有名鬼<br><b>本圖已上場：{list}</b>",
+"flags": [],
+"at": "native/street.gd:3453"
+},
+{
+"key": "ui.19723359b1",
+"cat": "ui",
+"zh": "放大招：{ult}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2553"
+},
+{
+"key": "ui.1beb48128e",
+"cat": "ui",
+"zh": "<div class=\"sc-entry stn-entry\"><div><b>陽間地盤・站崗</b><small>",
+"flags": [
+"concat_fragment"
+],
+"at": "native/station.gd:485"
+},
+{
+"key": "ui.1c1cff8617",
+"cat": "ui",
+"zh": "下载失败，请检查网络",
+"flags": [],
+"at": "core/langpack.gd:178"
+},
+{
+"key": "ui.1c2807b070",
+"cat": "ui",
+"zh": "アップデートをダウンロード中…（更新 %d）",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:157"
+},
+{
+"key": "ui.1cfb35d199",
+"cat": "ui",
+"zh": "加载游戏中…",
+"flags": [],
+"at": "ui/launch.gd:237"
+},
+{
+"key": "ui.1d9e16521f",
+"cat": "ui",
+"zh": "支線完成！{t}——怕意 +25、三隻鬼能量 +30。",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1938"
+},
+{
+"key": "ui.1e35671dcb",
+"cat": "ui",
+"zh": "怕{list}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:701"
+},
+{
+"key": "ui.20206adb44",
+"cat": "ui",
+"zh": "佔領 {n} 張地圖",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:485"
+},
+{
+"key": "ui.22164acdca",
+"cat": "ui",
+"zh": "入咗{floor}{who}：熄咗燈嘅房先好郁手；撳作怪點、撳住客嚇人。屋內任務：{task}",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower_unit.gd:235"
+},
+{
+"key": "ui.22a6432067",
+"cat": "ui",
+"zh": "{tip}（能量滿！再點頭像放大招）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2728"
+},
+{
+"key": "ui.2334b3d8f7",
+"cat": "ui",
+"zh": "このまま遊ぶ",
+"flags": [],
+"at": "ui/launch.gd:163"
+},
+{
+"key": "ui.25c3c031ce",
+"cat": "ui",
+"zh": "入屋：{who}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:1102"
+},
+{
+"key": "ui.263f2250b7",
+"cat": "ui",
+"zh": "替身遁走 {n}/6",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2556"
+},
+{
+"key": "ui.264e8e4d9a",
+"cat": "ui",
+"zh": "{name}・怨氣爆發",
+"flags": [
+"placeholder"
+],
+"at": "native/street.gd:2045"
+},
+{
+"key": "ui.269a251845",
+"cat": "ui",
+"zh": "隊友打氣 +{n}%",
+"flags": [],
+"at": "native/street.gd:1197"
+},
+{
+"key": "ui.271ad0aada",
+"cat": "ui",
+"zh": "嚇走{n}",
+"flags": [],
+"at": "native/street.gd:765"
+},
+{
+"key": "ui.2805cd3711",
+"cat": "ui",
+"zh": "建議鬼力 {n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2271"
+},
+{
+"key": "ui.2880c8af40",
+"cat": "ui",
+"zh": "アップデートをインストール中…",
+"flags": [],
+"at": "ui/launch.gd:175"
+},
+{
+"key": "ui.289d997142",
+"cat": "ui",
+"zh": "今晚有{nm}來踩場！",
+"flags": [],
+"at": "native/street.gd:1146"
+},
+{
+"key": "ui.29d7951063",
+"cat": "ui",
+"zh": "收集到故事碎片——{story}（要正規經陰門返去先帶得走）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1205"
+},
+{
+"key": "ui.2a46115018",
+"cat": "ui",
+"zh": "惡名（嚇跑人數）{n}",
+"flags": [],
+"at": "native/street.gd:2370"
+},
+{
+"key": "ui.2aa6c700a6",
+"cat": "ui",
+"zh": "{name}的怪談",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:58"
+},
+{
+"key": "ui.2b25183fa7",
+"cat": "ui",
+"zh": "收穫全部冇晒：{n} 件",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:2604"
+},
+{
+"key": "ui.2b47d1222a",
+"cat": "ui",
+"zh": "飄埋去嚇{who}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1280"
+},
+{
+"key": "ui.2e0cefff01",
+"cat": "ui",
+"zh": "驚嚇盒<br><b>{n}分</b>",
+"flags": [],
+"at": "native/street.gd:3459"
+},
+{
+"key": "ui.2f0f74c087",
+"cat": "ui",
+"zh": "<b>{g}</b>在{place}被{e}趕走了，崗位被搶。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:245"
+},
+{
+"key": "ui.2f149f922f",
+"cat": "ui",
+"zh": "下载更新中…（更新 %d）",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:159"
+},
+{
+"key": "ui.2f2da7f47e",
+"cat": "ui",
+"zh": "アップデートを確認中…",
+"flags": [],
+"at": "ui/launch.gd:205"
+},
+{
+"key": "ui.2f983575fa",
+"cat": "ui",
+"zh": "游戏文件有问题（主画面），请重新安装",
+"flags": [],
+"at": "ui/launch.gd:255"
+},
+{
+"key": "ui.3096ffacd3",
+"cat": "ui",
+"zh": "{bldg}（{n} 層＋地庫＋天台）：鬆手企定先嚇得人、搜得嘢。保安唔係捉鬼師傅——附身電器、敲水管、叫𨋢可以引開佢哋。左上細地圖撳一下睇全棟。",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:219"
+},
+{
+"key": "ui.30bcc7ccc4",
+"cat": "ui",
+"zh": "見慣度 <b>{h}</b> / 10",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:387"
+},
+{
+"key": "ui.3118ccf8fe",
+"cat": "ui",
+"zh": "冥幣不足（還差 {n}）",
+"flags": [],
+"at": "native/street.gd:3771"
+},
+{
+"key": "ui.3485f24d7c",
+"cat": "ui",
+"zh": "已拆除，退回冥幣 {n}",
+"flags": [],
+"at": "native/street.gd:3794"
+},
+{
+"key": "ui.353c2dadd8",
+"cat": "ui",
+"zh": "被捉住！（{n}/3）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1089"
+},
+{
+"key": "ui.35f2075930",
+"cat": "ui",
+"zh": "⚑ {e}（{w}）騷擾中",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:398"
+},
+{
+"key": "ui.37d211c328",
+"cat": "ui",
+"zh": "{g}出手（{t}），對方{tag}：−{d}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:471"
+},
+{
+"key": "ui.397a810b99",
+"cat": "ui",
+"zh": "嚇功 Lv{lv}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:430"
+},
+{
+"key": "ui.3a1cf43887",
+"cat": "ui",
+"zh": "你嘅鬼力 {team}／建議 {need}",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:2275"
+},
+{
+"key": "ui.3a6ac92121",
+"cat": "ui",
+"zh": "<b>{g}</b> 在{place}的怪談升級為「{lv}」：{legend}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:278"
+},
+{
+"key": "ui.3ad5c1498d",
+"cat": "ui",
+"zh": "偷了 {n} 冥幣",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:148"
+},
+{
+"key": "ui.3b8a094676",
+"cat": "ui",
+"zh": "陰門 {n}s",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2555"
+},
+{
+"key": "ui.3c8c8a0395",
+"cat": "ui",
+"zh": "{name}・大招",
+"flags": [],
+"at": "native/street.gd:4094"
+},
+{
+"key": "ui.3cd16d72b8",
+"cat": "ui",
+"zh": "夜冷村派了{e}到<b>{place}</b>，正在騷擾我方的鬼",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:225"
+},
+{
+"key": "ui.3d472ab83e",
+"cat": "ui",
+"zh": "屋內任務完成：{t}——怕意 +20、能量 +30、替身紙人 +1、冥幣 +15",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:595"
+},
+{
+"key": "ui.3edc6bf8a7",
+"cat": "ui",
+"zh": "下一組 {t} 秒",
+"flags": [],
+"at": "native/street.gd:3443"
+},
+{
+"key": "ui.40abb6b496",
+"cat": "ui",
+"zh": "又係{floor}？",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:1865"
+},
+{
+"key": "ui.425e9c050f",
+"cat": "ui",
+"zh": "鬼打牆被 {n} 個人合力衝破！",
+"flags": [],
+"at": "native/street.gd:1539"
+},
+{
+"key": "ui.42a1958cb6",
+"cat": "ui",
+"zh": "站崗的鬼不能同時在村裡幹活。站崗累積的業績已換成合約 KPI <b>{n}</b> 點。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:410"
+},
+{
+"key": "ui.43c5396a5e",
+"cat": "ui",
+"zh": "偷到{item}！",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:746"
+},
+{
+"key": "ui.443e340054",
+"cat": "ui",
+"zh": "{bldg}嘅故事（{n}/{m}）",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:2587"
+},
+{
+"key": "ui.44f42fb7f9",
+"cat": "ui",
+"zh": "要{n}連嚇",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:701"
+},
+{
+"key": "ui.456a496b37",
+"cat": "ui",
+"zh": "隱身 {n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2549"
+},
+{
+"key": "ui.46040f35c9",
+"cat": "ui",
+"zh": "这个版本没有这种语言",
+"flags": [],
+"at": "core/langpack.gd:202"
+},
+{
+"key": "ui.46647c6812",
+"cat": "ui",
+"zh": "牆位{n}",
+"flags": [
+"placeholder"
+],
+"at": "native/street.gd:465"
+},
+{
+"key": "ui.46fd32441c",
+"cat": "ui",
+"zh": "佔領度只有 {n}%，跌到 50% 以下",
+"flags": [],
+"at": "native/street.gd:2026"
+},
+{
+"key": "ui.48dd48166e",
+"cat": "ui",
+"zh": "嚇法：{list}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:430"
+},
+{
+"key": "ui.48fc36fff0",
+"cat": "ui",
+"zh": "驚嚇 ×{atk}・回靈 ×{cd}",
+"flags": [],
+"at": "native/street.gd:500"
+},
+{
+"key": "ui.4ab5a954d2",
+"cat": "ui",
+"zh": "漏掉太多人，傳說冷了，難度降回 Lv{lv}",
+"flags": [],
+"at": "native/street.gd:739"
+},
+{
+"key": "ui.4b378b8639",
+"cat": "ui",
+"zh": "把{e}從{place}趕走了！",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:369"
+},
+{
+"key": "ui.4b9ded7e3d",
+"cat": "ui",
+"zh": "怕意 {fear}　收穫 {bag}/{max}　紙人 {dolls}/6　匙 紅{red} 黃{yellow}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:913"
+},
+{
+"key": "ui.4bd93e5dfd",
+"cat": "ui",
+"zh": "範圍 {r}・停下 6 秒・冷卻 {cd} 秒",
+"flags": [],
+"at": "native/street.gd:3852"
+},
+{
+"key": "ui.4c4bff07e8",
+"cat": "ui",
+"zh": "嚇破膽要 ≥{p} 才開始計穩定",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:384"
+},
+{
+"key": "ui.4c4e7ada46",
+"cat": "ui",
+"zh": "對講機：「管理處！{floor}有怪事！」警覺 +1",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1878"
+},
+{
+"key": "ui.4d8c85f63c",
+"cat": "ui",
+"zh": "{name}：能量 {n}%（出招一次 +14）",
+"flags": [],
+"at": "native/street.gd:3635"
+},
+{
+"key": "ui.4dfde081f6",
+"cat": "ui",
+"zh": "　约 %s",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:147"
+},
+{
+"key": "ui.4e92910155",
+"cat": "ui",
+"zh": "將至 {n}",
+"flags": [],
+"at": "native/street.gd:3443"
+},
+{
+"key": "ui.504c8fc71c",
+"cat": "ui",
+"zh": "アップデートを検証中…",
+"flags": [],
+"at": "ui/launch.gd:193"
+},
+{
+"key": "ui.5213848aa0",
+"cat": "ui",
+"zh": "再試行",
+"flags": [],
+"at": "ui/launch.gd:259"
+},
+{
+"key": "ui.521c0171ba",
+"cat": "ui",
+"zh": "アップデートをダウンロードしました。ゲームを再起動すると反映されます",
+"flags": [],
+"at": "ui/launch.gd:187"
+},
+{
+"key": "ui.528bf04952",
+"cat": "ui",
+"zh": "{place}附近開始有人講起「{legend}」。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:61"
+},
+{
+"key": "ui.52d8514513",
+"cat": "ui",
+"zh": "派鬼到陽間各張地圖站崗，嚇路過的人。路人會越來越難嚇，但見慣度最高 10；在 10 也頂得住、而且連續 {h} 小時嚇破膽 ≥{p}，地盤就穩定。夜冷村的 Bryan 會來搶崗位、搶功、騷擾你的鬼。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:410"
+},
+{
+"key": "ui.54a1529f50",
+"cat": "ui",
+"zh": "{n}格",
+"flags": [],
+"at": "native/street.gd:3201"
+},
+{
+"key": "ui.55bf01be31",
+"cat": "ui",
+"zh": "嚇破膽要 ≥{p} 才開始計穩定（現在 {now}）",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:631"
+},
+{
+"key": "ui.56962d45bf",
+"cat": "ui",
+"zh": "開始建造：{dev}（5秒）",
+"flags": [],
+"at": "native/street.gd:3827"
+},
+{
+"key": "ui.56fd6c9312",
+"cat": "ui",
+"zh": "全樓警覺：{n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2602"
+},
+{
+"key": "ui.57b809b642",
+"cat": "ui",
+"zh": "<b>{name}</b> 地盤穩定了！見慣度封頂也頂得住，之後固定產出，離線照算。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:254"
+},
+{
+"key": "ui.57f22037f7",
+"cat": "ui",
+"zh": "適合：{w}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:392"
+},
+{
+"key": "ui.5cfc274862",
+"cat": "ui",
+"zh": "偷走{o}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:220"
+},
+{
+"key": "ui.5d35747d01",
+"cat": "ui",
+"zh": "最近 {n} 人",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:632"
+},
+{
+"key": "ui.5ed5255c6d",
+"cat": "ui",
+"zh": "帶走一半收穫：{n} 件（留低 {lost} 件）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2603"
+},
+{
+"key": "ui.60c1737ff3",
+"cat": "ui",
+"zh": "鬼打牆重新圍起！{n} 個人又繞回頭",
+"flags": [],
+"at": "native/street.gd:1516"
+},
+{
+"key": "ui.612ff2844c",
+"cat": "ui",
+"zh": "ネットワークが不安定です。再接続中…",
+"flags": [],
+"at": "ui/launch.gd:223"
+},
+{
+"key": "ui.61f4003932",
+"cat": "ui",
+"zh": "嚇跑！冥幣+{n}",
+"flags": [],
+"at": "native/street.gd:1110"
+},
+{
+"key": "ui.627c9a4d39",
+"cat": "ui",
+"zh": "{room}・黑",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:852"
+},
+{
+"key": "ui.6429357b76",
+"cat": "ui",
+"zh": "本圖已上場：{list}",
+"flags": [],
+"at": "native/street.gd:3849"
+},
+{
+"key": "ui.643fd7fb4e",
+"cat": "ui",
+"zh": "趁住客沖緊涼，喺{room}嚇親佢",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower_unit.gd:222"
+},
+{
+"key": "ui.64f0ae4eac",
+"cat": "ui",
+"zh": "{name}被收服！",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1082"
+},
+{
+"key": "ui.65eda7a33b",
+"cat": "ui",
+"zh": "^(.*?)　(前期|中期|後期)?(?:（(.*)後）)?$",
+"flags": [],
+"at": "ui/menus/menus.gd:393"
+},
+{
+"key": "ui.66fdc573a9",
+"cat": "ui",
+"zh": "本圖已上場：{name}",
+"flags": [],
+"at": "native/street.gd:3870"
+},
+{
+"key": "ui.690c50587d",
+"cat": "ui",
+"zh": "第 {n} 段",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:134"
+},
+{
+"key": "ui.697f1058e7",
+"cat": "ui",
+"zh": "更新已下载，重开游戏后生效",
+"flags": [],
+"at": "ui/launch.gd:189"
+},
+{
+"key": "ui.6a1d212c7d",
+"cat": "ui",
+"zh": "一掃光！攞到 {n} 件",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1350"
+},
+{
+"key": "ui.6a997ee49b",
+"cat": "ui",
+"zh": "連鎖！隔籬 {n} 個醒晒",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1850"
+},
+{
+"key": "ui.6c9f9e3dd6",
+"cat": "ui",
+"zh": "Use 繁體中文 for now",
+"flags": [],
+"at": "core/langpack.gd:187"
+},
+{
+"key": "ui.6e4b6ea800",
+"cat": "ui",
+"zh": "地盤發展收入：村莊冥幣 +{n}（{m} 分鐘）",
+"flags": [],
+"at": "native/street.gd:839"
+},
+{
+"key": "ui.6ef250acf6",
+"cat": "ui",
+"zh": "文件不完整",
+"flags": [],
+"at": "ui/launch.gd:201"
+},
+{
+"key": "ui.6efa25e1ed",
+"cat": "ui",
+"zh": "{floor}嗰戶開晒燈大嗌，鬼被趕返出走廊——全樓警覺 +1，保安聽到聲過嚟睇。",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower_unit.gd:282"
+},
+{
+"key": "ui.6f3e532a7f",
+"cat": "ui",
+"zh": "佔領度 統計中（{n}）",
+"flags": [],
+"at": "native/street.gd:3464"
+},
+{
+"key": "ui.705b10d3f8",
+"cat": "ui",
+"zh": "⚑ {e}（{w}）佔了這個崗位",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:398"
+},
+{
+"key": "ui.7510864248",
+"cat": "ui",
+"zh": "傳說名氣 {v}",
+"flags": [],
+"at": "native/street.gd:1256"
+},
+{
+"key": "ui.758d959dcf",
+"cat": "ui",
+"zh": "（陰氣未回：{n} 秒）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:1104"
+},
+{
+"key": "ui.781d53550c",
+"cat": "ui",
+"zh": "傳說名氣 +{v}・冥幣 +{n}",
+"flags": [],
+"at": "native/street.gd:1252"
+},
+{
+"key": "ui.78314d31f5",
+"cat": "ui",
+"zh": "{hint}：？？？（嚇走「✦故事」戶或者完成支線）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2590"
+},
+{
+"key": "ui.78d1d5821f",
+"cat": "ui",
+"zh": "ネットワークの応答がありません",
+"flags": [],
+"at": "ui/launch.gd:229"
+},
+{
+"key": "ui.7b6c9f53b5",
+"cat": "ui",
+"zh": "路位{n}",
+"flags": [
+"placeholder"
+],
+"at": "native/street.gd:465"
+},
+{
+"key": "ui.7b85cdbff4",
+"cat": "ui",
+"zh": "下载语言包",
+"flags": [],
+"at": "core/langpack.gd:184"
+},
+{
+"key": "ui.7ba6a23616",
+"cat": "ui",
+"zh": "{room}・燈著",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:852"
+},
+{
+"key": "ui.7bf54feb81",
+"cat": "ui",
+"zh": "怕意 +{n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1207"
+},
+{
+"key": "ui.7cc401426b",
+"cat": "ui",
+"zh": "支線完成：{t}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1938"
+},
+{
+"key": "ui.7cc857b7c1",
+"cat": "ui",
+"zh": "任務：{t}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:904"
+},
+{
+"key": "ui.7d1dce0d91",
+"cat": "ui",
+"zh": "夜冷村派了{e}到<b>{place}</b>",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:225"
+},
+{
+"key": "ui.7e5da6a278",
+"cat": "ui",
+"zh": "現在のバージョンで遊ぶ",
+"flags": [],
+"at": "ui/launch.gd:169"
+},
+{
+"key": "ui.7f50ef8486",
+"cat": "ui",
+"zh": "氣勢 {n}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:396"
+},
+{
+"key": "ui.838e9cf6e7",
+"cat": "ui",
+"zh": "・村莊發展 +{n}/分",
+"flags": [],
+"at": "native/street.gd:3467"
+},
+{
+"key": "ui.83c83ecc6d",
+"cat": "ui",
+"zh": "更新下载失败（%s）",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:183"
+},
+{
+"key": "ui.86184ad31e",
+"cat": "ui",
+"zh": "夜冷村 {p}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:632"
+},
+{
+"key": "ui.86b28b41bf",
+"cat": "ui",
+"zh": "今晚{bldg}第 {tier} 級：建議鬼力 {need}，我哋三隻合共 {team}，夠晒膽！",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:179"
+},
+{
+"key": "ui.8837ccd073",
+"cat": "ui",
+"zh": "封 {n}s",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:1062"
+},
+{
+"key": "ui.8903abe103",
+"cat": "ui",
+"zh": "帶走全部收穫：{n} 件",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2602"
+},
+{
+"key": "ui.8980e38ff1",
+"cat": "ui",
+"zh": "ダウンロードを開始できません",
+"flags": [],
+"at": "ui/launch.gd:217"
+},
+{
+"key": "ui.89d006dd7c",
+"cat": "ui",
+"zh": "嚇！{n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:906"
+},
+{
+"key": "ui.8b2f984b25",
+"cat": "ui",
+"zh": "陰門死守 {n} 秒",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2525"
+},
+{
+"key": "ui.8d81ef3724",
+"cat": "ui",
+"zh": "村莊發展收入 +{n}/分",
+"flags": [],
+"at": "native/street.gd:755"
+},
+{
+"key": "ui.8dccaf5581",
+"cat": "ui",
+"zh": "經過 {n} 個路人：我方嚇破膽 {me} 個，夜冷村搶走 {en} 個。合約 KPI +{kpi}。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:407"
+},
+{
+"key": "ui.8fa1ece547",
+"cat": "ui",
+"zh": "{room} {n}人",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:903"
+},
+{
+"key": "ui.9074f58a2f",
+"cat": "ui",
+"zh": "今は繁體中文で遊ぶ",
+"flags": [],
+"at": "core/langpack.gd:188"
+},
+{
+"key": "ui.91431323f9",
+"cat": "ui",
+"zh": "派一隻鬼到 <b>{place}</b>。這個崗位適合「{w}」。路人：{list}。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:425"
+},
+{
+"key": "ui.92f5fbb4d0",
+"cat": "ui",
+"zh": "网络没有反应",
+"flags": [],
+"at": "ui/launch.gd:231"
+},
+{
+"key": "ui.98ce59c2e4",
+"cat": "ui",
+"zh": "目標：{who}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2695"
+},
+{
+"key": "ui.9a10550688",
+"cat": "ui",
+"zh": "Bryan 佔{n}",
+"flags": [],
+"at": "native/street.gd:765"
+},
+{
+"key": "ui.9a9d450ccd",
+"cat": "ui",
+"zh": "飄過去嚇{who}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:635"
+},
+{
+"key": "ui.9b5511bb25",
+"cat": "ui",
+"zh": "交還{thing}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1901"
+},
+{
+"key": "ui.9d2c6363fe",
+"cat": "ui",
+"zh": "羅盤保安膽量 -1（剩 {n}）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1298"
+},
+{
+"key": "ui.9ffc115357",
+"cat": "ui",
+"zh": "散咗{floor}嘅麻雀局（四個都嚇走）",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:437"
+},
+{
+"key": "ui.a15156d01e",
+"cat": "ui",
+"zh": "校验更新中…",
+"flags": [],
+"at": "ui/launch.gd:195"
+},
+{
+"key": "ui.a18199c7d4",
+"cat": "ui",
+"zh": "擴闊生人入口：冥幣 {n}",
+"flags": [],
+"at": "native/street.gd:2370"
+},
+{
+"key": "ui.a2019637f6",
+"cat": "ui",
+"zh": "嚇走{floor}拍門嘅收數佬",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:434"
+},
+{
+"key": "ui.a3d35c5c5f",
+"cat": "ui",
+"zh": "噹……（{floor}都聽到）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1972"
+},
+{
+"key": "ui.a49837cfb3",
+"cat": "ui",
+"zh": "嚇唔到——{why}",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:1282"
+},
+{
+"key": "ui.a54ce16717",
+"cat": "ui",
+"zh": "收到冥幣 +{n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2609"
+},
+{
+"key": "ui.a5627b3164",
+"cat": "ui",
+"zh": "部𨋢自己落咗去{floor}……",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:1966"
+},
+{
+"key": "ui.a6716334f8",
+"cat": "ui",
+"zh": "生人將至 {n}",
+"flags": [],
+"at": "native/street.gd:2181"
+},
+{
+"key": "ui.a6cf777710",
+"cat": "ui",
+"zh": "怪談成形：{legend}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:62"
+},
+{
+"key": "ui.a7ff7902c1",
+"cat": "ui",
+"zh": "我方 {p}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:632"
+},
+{
+"key": "ui.a85a79031d",
+"cat": "ui",
+"zh": "收穫 {bag}/{max}　紙人 {dolls}/6　匙 紅{red} 黃{yellow}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2529"
+},
+{
+"key": "ui.a927aeef6d",
+"cat": "ui",
+"zh": "故事碎片冇得帶走（{n} 塊留咗喺樓入面）",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:2603"
+},
+{
+"key": "ui.a9e0a2b40c",
+"cat": "ui",
+"zh": "任務：{o}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:868"
+},
+{
+"key": "ui.ab193037ed",
+"cat": "ui",
+"zh": "生人將至・{n}秒後入場",
+"flags": [],
+"at": "native/street.gd:2179"
+},
+{
+"key": "ui.ae7a4e3e27",
+"cat": "ui",
+"zh": "ゲームファイルに問題があります（%s）。再インストールしてください",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:247"
+},
+{
+"key": "ui.aea908ee99",
+"cat": "ui",
+"zh": "ファイルが不完全です",
+"flags": [],
+"at": "ui/launch.gd:199"
+},
+{
+"key": "ui.b08d91cc87",
+"cat": "ui",
+"zh": "夜冷村・{e}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:687"
+},
+{
+"key": "ui.b33bb1cd45",
+"cat": "ui",
+"zh": "安装更新中…",
+"flags": [],
+"at": "ui/launch.gd:177"
+},
+{
+"key": "ui.b6688def47",
+"cat": "ui",
+"zh": "{ph}　天光 {n}%",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2526"
+},
+{
+"key": "ui.b6d28289b3",
+"cat": "ui",
+"zh": "搵返{floor}婆婆嘅{thing}",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:430"
+},
+{
+"key": "ui.b75f5be1db",
+"cat": "ui",
+"zh": "陰氣未回，{n} 秒後先入得",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:176"
+},
+{
+"key": "ui.b76be40607",
+"cat": "ui",
+"zh": "%d分",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:127"
+},
+{
+"key": "ui.b8549ff1e9",
+"cat": "ui",
+"zh": "收集罐滿了！冥幣 +{n}",
+"flags": [],
+"at": "native/street.gd:1108"
+},
+{
+"key": "ui.b91970b993",
+"cat": "ui",
+"zh": "ゲームを読み込み中…",
+"flags": [],
+"at": "ui/launch.gd:235"
+},
+{
+"key": "ui.b9a46e4091",
+"cat": "ui",
+"zh": "主題建設度 {n}",
+"flags": [],
+"at": "native/street.gd:2370"
+},
+{
+"key": "ui.ba34fa547f",
+"cat": "ui",
+"zh": "搜到{item}！",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:410"
+},
+{
+"key": "ui.bd8feece21",
+"cat": "ui",
+"zh": "揀咗「{t}」：{d}",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:1370"
+},
+{
+"key": "ui.be41c393ea",
+"cat": "ui",
+"zh": "收集到故事碎片——{story}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:1980"
+},
+{
+"key": "ui.be972936d6",
+"cat": "ui",
+"zh": "游戏文件有问题（%s），请重新安装",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:249"
+},
+{
+"key": "ui.bf0e7b4104",
+"cat": "ui",
+"zh": "{name}・點放大招！",
+"flags": [],
+"at": "native/street.gd:3191"
+},
+{
+"key": "ui.bf90ebfdc9",
+"cat": "ui",
+"zh": "箱",
+"flags": [
+"concat_fragment"
+],
+"at": "ui/loc_f.gd:177"
+},
+{
+"key": "ui.c0c2f522a3",
+"cat": "ui",
+"zh": "收到{item}（{n}/{max}）",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:752"
+},
+{
+"key": "ui.c21f539c73",
+"cat": "ui",
+"zh": "このバージョンではこの言語を利用できません",
+"flags": [],
+"at": "core/langpack.gd:200"
+},
+{
+"key": "ui.c3296f844a",
+"cat": "ui",
+"zh": "{n}秒",
+"flags": [],
+"at": "native/street.gd:3199"
+},
+{
+"key": "ui.c557cf5528",
+"cat": "ui",
+"zh": "怕意 {n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2528"
+},
+{
+"key": "ui.c565d98e8d",
+"cat": "ui",
+"zh": "无法开始下载",
+"flags": [],
+"at": "ui/launch.gd:219"
+},
+{
+"key": "ui.c569915baa",
+"cat": "ui",
+"zh": "{n} 人・{t} 秒自動進",
+"flags": [],
+"at": "native/street.gd:3443"
+},
+{
+"key": "ui.c631370e38",
+"cat": "ui",
+"zh": "{floor}有個收數佬拍門大嗌，屋企人嚇到唔敢出聲……嚇走佢！",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:1987"
+},
+{
+"key": "ui.c813c8ea76",
+"cat": "ui",
+"zh": "（佢哋開晒燈守住：{n} 秒）",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower_unit.gd:1104"
+},
+{
+"key": "ui.c9187c0417",
+"cat": "ui",
+"zh": "{name} 收工",
+"flags": [],
+"at": "native/street.gd:3868"
+},
+{
+"key": "ui.c951d1c05b",
+"cat": "ui",
+"zh": "準備完了！",
+"flags": [],
+"at": "ui/launch.gd:211"
+},
+{
+"key": "ui.c9a1ee5374",
+"cat": "ui",
+"zh": "拆除（退回 {n}）",
+"flags": [],
+"at": "native/street.gd:3776"
+},
+{
+"key": "ui.ca1c3da2a2",
+"cat": "ui",
+"zh": "{v}冷卻緊 {n} 秒",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:546"
+},
+{
+"key": "ui.cc7461bbb8",
+"cat": "ui",
+"zh": "{ph}到喇——巡邏加派，越近天光人越精。",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:614"
+},
+{
+"key": "ui.cd33ca643a",
+"cat": "ui",
+"zh": "每張地圖最多 {n} 隻；一隻鬼同一時間只能在一個地盤。",
+"flags": [],
+"at": "native/street.gd:3849"
+},
+{
+"key": "ui.cfa79cce56",
+"cat": "ui",
+"zh": "放了 {n} 個人進來！",
+"flags": [],
+"at": "native/street.gd:1417"
+},
+{
+"key": "ui.d463077fc1",
+"cat": "ui",
+"zh": "等滿 90 秒，{n} 個人自己走進來",
+"flags": [],
+"at": "native/street.gd:1417"
+},
+{
+"key": "ui.d78a80fc32",
+"cat": "ui",
+"zh": "%d 分钟",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:129"
+},
+{
+"key": "ui.d7e065738e",
+"cat": "ui",
+"zh": "今晚怕意總共：{n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2602"
+},
+{
+"key": "ui.d7fe098948",
+"cat": "ui",
+"zh": "일단 繁體中文으로 하기",
+"flags": [],
+"at": "core/langpack.gd:189"
+},
+{
+"key": "ui.d9bc37378d",
+"cat": "ui",
+"zh": "搵到失物！帶返去俾嘅主人",
+"flags": [
+"yue_only"
+],
+"at": "native/tower.gd:750"
+},
+{
+"key": "ui.d9f2c5f6ec",
+"cat": "ui",
+"zh": "搵返{floor}伯伯嘅{thing}",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:430"
+},
+{
+"key": "ui.da0158c8a5",
+"cat": "ui",
+"zh": "今晚{bldg}第 {tier} 級：建議鬼力 {need}，我哋三隻合共 {team}——唔夠喎，小心啲！打唔過就返村升級。",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:179"
+},
+{
+"key": "ui.da3626a6b8",
+"cat": "ui",
+"zh": "准备好了！",
+"flags": [],
+"at": "ui/launch.gd:213"
+},
+{
+"key": "ui.da9c965ffc",
+"cat": "ui",
+"zh": "ゲームファイルに問題があります（メイン画面）。再インストールしてください",
+"flags": [],
+"at": "ui/launch.gd:253"
+},
+{
+"key": "ui.db0a87b08b",
+"cat": "ui",
+"zh": "鬼力 {n}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:430"
+},
+{
+"key": "ui.e05269c9db",
+"cat": "ui",
+"zh": "{n}冷卻中",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_lift.gd:339"
+},
+{
+"key": "ui.e28478cf5d",
+"cat": "ui",
+"zh": "上限 Lv{n}（開下一間房 +2）",
+"flags": [],
+"at": "native/street.gd:3773"
+},
+{
+"key": "ui.e2d53a6d3a",
+"cat": "ui",
+"zh": "重试",
+"flags": [],
+"at": "ui/launch.gd:261"
+},
+{
+"key": "ui.e314a2c804",
+"cat": "ui",
+"zh": "威力 {n}",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:430"
+},
+{
+"key": "ui.e394a44828",
+"cat": "ui",
+"zh": "⚠ 今晚有{nm}來踩場！再過一組就到，快點佈置好設備！",
+"flags": [],
+"at": "native/street.gd:1145"
+},
+{
+"key": "ui.e3b46f62da",
+"cat": "ui",
+"zh": "你不在的 {t}裡",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:407"
+},
+{
+"key": "ui.e66165845b",
+"cat": "ui",
+"zh": "{name}（鬼力 {pw}：{eff}）",
+"flags": [],
+"at": "native/street.gd:3765"
+},
+{
+"key": "ui.e6958087bc",
+"cat": "ui",
+"zh": "天光後・追兵第 {n} 輪",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2526"
+},
+{
+"key": "ui.e77bd7f464",
+"cat": "ui",
+"zh": "搵到{thing}！帶返去俾{floor}嘅主人",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:750"
+},
+{
+"key": "ui.e794de9b37",
+"cat": "ui",
+"zh": "我方 {me}　夜冷村 {en}　沒嚇到 {none}（最近 {n} 個路人）",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:386"
+},
+{
+"key": "ui.e7c5f03917",
+"cat": "ui",
+"zh": "{floor}・{who}　{ph}　屋內剩 {n} 秒",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:892"
+},
+{
+"key": "ui.e8c371ae3f",
+"cat": "ui",
+"zh": "重置 {n}秒",
+"flags": [],
+"at": "native/street.gd:2636"
+},
+{
+"key": "ui.e944d7c2b8",
+"cat": "ui",
+"zh": "冷卻中 {n} 秒",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:570"
+},
+{
+"key": "ui.ea12874897",
+"cat": "ui",
+"zh": "アップデートのダウンロードに失敗しました（%s）",
+"flags": [
+"placeholder"
+],
+"at": "ui/launch.gd:181"
+},
+{
+"key": "ui.ea5445e4d2",
+"cat": "ui",
+"zh": "驚嚇盒！畫面裡 {n} 個人全部嚇跑",
+"flags": [],
+"at": "native/street.gd:2011"
+},
+{
+"key": "ui.eaf297b924",
+"cat": "ui",
+"zh": "偷到 {n}",
+"flags": [],
+"at": "native/street.gd:1848"
+},
+{
+"key": "ui.eb658f1591",
+"cat": "ui",
+"zh": "　警覺 {n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2527"
+},
+{
+"key": "ui.ec24f722ab",
+"cat": "ui",
+"zh": "用{key}開咗門",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:737"
+},
+{
+"key": "ui.ed93d1be06",
+"cat": "ui",
+"zh": "<b>Bryan 親自站崗</b>：{place}。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:233"
+},
+{
+"key": "ui.edbaa8b474",
+"cat": "ui",
+"zh": "傳說越傳越廣！路人難度升到 Lv{lv}",
+"flags": [],
+"at": "native/street.gd:734"
+},
+{
+"key": "ui.eecf3d6abb",
+"cat": "ui",
+"zh": "ダウンロードに失敗しました。通信環境を確認してください",
+"flags": [],
+"at": "core/langpack.gd:176"
+},
+{
+"key": "ui.f08220a1c9",
+"cat": "ui",
+"zh": "咦？我副{thing}點解會喺張枱度嘅？多謝晒……",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:1935"
+},
+{
+"key": "ui.f0e1c6c1dd",
+"cat": "ui",
+"zh": "连不上更新服务器，先用目前的版本",
+"flags": [],
+"at": "ui/launch.gd:243"
+},
+{
+"key": "ui.f15d7981cc",
+"cat": "ui",
+"zh": "{name}（鐵閘鎖住）",
+"flags": [],
+"at": "native/street.gd:2367"
+},
+{
+"key": "ui.f189802d8c",
+"cat": "ui",
+"zh": "第{n}屏・{name}",
+"flags": [],
+"at": "native/street.gd:2353"
+},
+{
+"key": "ui.f30ce1b07e",
+"cat": "ui",
+"zh": "{item}要{who}先拎得",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:398"
+},
+{
+"key": "ui.f3ef1c8368",
+"cat": "ui",
+"zh": "全樓警覺 +{n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:544"
+},
+{
+"key": "ui.f4256b60eb",
+"cat": "ui",
+"zh": "三隻合共鬼力 {n}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2267"
+},
+{
+"key": "ui.f4f02f0e4b",
+"cat": "ui",
+"zh": "村莊發展 +{n}/分",
+"flags": [],
+"at": "native/street.gd:3439"
+},
+{
+"key": "ui.f5a48d8e02",
+"cat": "ui",
+"zh": "<b>{name}</b> 撐不住，不再穩定。",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:257"
+},
+{
+"key": "ui.f6455c9b30",
+"cat": "ui",
+"zh": "連環跌倒 ×{n}！",
+"flags": [],
+"at": "native/street.gd:1613"
+},
+{
+"key": "ui.f787b2598a",
+"cat": "ui",
+"zh": "作怪：{v}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:926"
+},
+{
+"key": "ui.f7d0925b58",
+"cat": "ui",
+"zh": "{n} 小時",
+"flags": [
+"placeholder"
+],
+"at": "native/station.gd:406"
+},
+{
+"key": "ui.f8c0dcdef2",
+"cat": "ui",
+"zh": "嚇人力 {n}/100（點路人）",
+"flags": [],
+"at": "native/street.gd:2194"
+},
+{
+"key": "ui.fa9bf36778",
+"cat": "ui",
+"zh": "跌咗收穫 -{n}",
+"flags": [
+"placeholder",
+"yue_only"
+],
+"at": "native/tower.gd:1102"
+},
+{
+"key": "ui.fbe791d532",
+"cat": "ui",
+"zh": "故事 {n}/{m}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2530"
+},
+{
+"key": "ui.fea2ce9827",
+"cat": "ui",
+"zh": "更新サーバーに接続できません。現在のバージョンで起動します",
+"flags": [],
+"at": "ui/launch.gd:241"
+},
+{
+"key": "ui.ff10b1113a",
+"cat": "ui",
+"zh": "✓ 任務完成：{t}",
+"flags": [
+"placeholder"
+],
+"at": "native/tower_unit.gd:904"
+},
+{
+"key": "ui.ff4c550f28",
+"cat": "ui",
+"zh": "用替身紙人遁走：{n} 隻鬼",
+"flags": [
+"placeholder"
+],
+"at": "native/tower.gd:2603"
+}
+]

@@ -312,6 +312,11 @@
 "21:15|Mom, you don't have to be that thoughtful"
 ],
 [
+"en/batch3/story_p1.json",
+"story.81d4aecdad",
+"名"
+],
+[
 "en/batch3/story_p2.json",
 "story.e764f3909c",
 "In the group chat, after her \"ok,\" someone has added: \"Since"
@@ -390,6 +395,21 @@
 "en/batch3/story_p2.json",
 "story.1bdd09dacd",
 "Your village is famous for buns? I only drink. I don't eat b"
+],
+[
+"en/batch3/story_p2.json",
+"story.c5b36f6bc2",
+"靈"
+],
+[
+"en/batch3/story_p2.json",
+"story.ddc717e77e",
+"煞"
+],
+[
+"en/batch3/story_p2.json",
+"story.50c9bc342d",
+"凡"
 ],
 [
 "en/batch3/story_p2.json",
@@ -1582,9 +1602,119 @@
 "21:15|Also, your student loan letter came to the house. I bu"
 ],
 [
+"en/batch4/chatter_p6.json",
+"chatter.c7b16c7c46",
+"王"
+],
+[
+"en/batch4/chatter_p6.json",
+"chatter.ba96bf8c29",
+"藍"
+],
+[
+"en/batch4/chatter_p6.json",
+"chatter.01caea5810",
+"紫"
+],
+[
+"en/batch6/ui_p1.json",
+"ui.7b55aaa670",
+"Down %d"
+],
+[
+"en/batch6/ui_p2.json",
+"ui.5a7a5ce464",
+"  <b>Blue Chest x1</b>"
+],
+[
+"en/batch6/ui_p3.json",
+"ui.092d54b523",
+"Common Soul"
+],
+[
+"en/batch6/ui_p3.json",
+"ui.8e5f592d80",
+"Spirit"
+],
+[
+"en/batch6/ui_p3.json",
+"ui.855477f569",
+"Wraith"
+],
+[
+"en/batch6/ui_p3.json",
+"ui.b6578811c1",
+"Ghost King"
+],
+[
+"en/batch6/ui_p3.json",
+"ui.44520f7454",
+"M"
+],
+[
+"en/batch6/ui_p6.json",
+"ui.57fb4b0f16",
+"Blue Chest"
+],
+[
+"en/batch6/ui_p6.json",
+"ui.2208178d70",
+"Purple Chest"
+],
+[
 "en/batch6/ui_p6.json",
 "ui.6486867086",
 "Dialogue Language"
+],
+[
+"en/batch8/dictkey.json",
+"story.81d4aecdad",
+"Famous"
+],
+[
+"en/batch8/dictkey.json",
+"story.c5b36f6bc2",
+"Spirit"
+],
+[
+"en/batch8/dictkey.json",
+"story.ddc717e77e",
+"Wraith"
+],
+[
+"en/batch8/dictkey.json",
+"story.50c9bc342d",
+"Common"
+],
+[
+"en/batch8/dictkey.json",
+"chatter.ba96bf8c29",
+"Blue"
+],
+[
+"en/batch8/dictkey.json",
+"chatter.01caea5810",
+"Purple"
+],
+[
+"en/batch8/dictkey.json",
+"chatter.c7b16c7c46",
+"Ghost King"
+],
+[
+"en/batch8/tpl_main.json",
+"品質・藍",
+"Blue"
+],
+[
+"en/batch8/tpl_main.json",
+"品質・紫",
+"Purple"
+],
+[
+"en/batch8/tpl_main.json",
+"品質・綠",
+"Green"
 ]
 ]
 }

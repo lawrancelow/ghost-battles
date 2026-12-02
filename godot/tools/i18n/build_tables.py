@@ -68,7 +68,7 @@ def load_source():
 
 def tr_files(ldir):
     fs = []
-    for b in range(1, 8):
+    for b in range(1, 9):
         for p in sorted(glob.glob(os.path.join(TR, ldir, 'batch%d' % b, '*.json'))):
             if SKIP_NAME.search(os.path.basename(p)): continue
             fs.append(p)
@@ -81,6 +81,12 @@ def printf_seq(s):
 
 def main():
     items, srcdir = load_source()
+    # [統籌 12-02] B 組改模板後舊碎片 key 唔再喺碼出現，但新模板未譯前外語要靠佢哋拼字：保留
+    ofp = os.path.join(HERE, 'old_fragments_B.json')
+    if os.path.exists(ofp):
+        for e in json.load(open(ofp, encoding='utf-8')):
+            if e['key'] not in items:
+                items[e['key']] = {'key': e['key'], 'cat': e['key'].split('.')[0], 'zh_hant': e['zh_hant'], 'yue': e.get('yue', ''), 'refs': [{'at': r} for r in e.get('old_refs', [])], 'flags': [], 'chars': len(e['zh_hant'])}
     extra = json.load(open(os.path.join(HERE, 'prog_extra.json'), encoding='utf-8'))
     skip = set(extra.get('skip', []))
     for k in [k for k, e in items.items() if e['zh_hant'] in skip and all(r.get('at', '').startswith(('core/db_impl.gd', 'ui/settings/settings_panel.gd')) for r in e.get('refs', []))]:
