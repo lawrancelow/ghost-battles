@@ -4,6 +4,7 @@
 #  2) SKITS：陰間日常短劇資料（data/nat/skits.json；give 記做 {__rwd:{資源:基數}}，發獎時再乘 rwd）
 #  3) Skits：觸發、存檔（S.skit）、重溫
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const ONE := {"wave": 1.4, "bow": 1.2, "startle": 1.3, "eek": 0.8, "laugh": 1.7, "boo": 0.95, "reach": 0.6, "stretch": 2.0, "spin": 2.2, "shake": 1.8, "look": 2.0, "dizzy": 2.2, "backrub": 2.6, "bump": 0.8}
 const OVERLAYS := ["#sheet", "#battle", "#scare", "#world", "#gyard", "#gstreet", "#dlg", "#phone", "#title", "#su-pick", "#webov"]
@@ -614,7 +615,7 @@ static func play_skit(sk, replay = false) -> bool:
 			J.sp(J.gp(s, "seen"), sk.id, 1.0); J.sp(J.gp(s, "cyc"), sk.id, 1.0); J.sp(s, "last", sk.id); J.sp(s, "n", J.num(J.gp(s, "n")) + 1)
 		if not replay and first and J.t(res) and not J.t(J.gp(res, "skipped")) and J.t(J.gp(res, "choice")):
 			var txt = reward(sk, J.gp(res, "choice"))
-			if txt != "": J.mc(_g("Fx"), "toast", ["陰間日常：<b>" + txt + "</b>"])
+			if txt != "": J.mc(_g("Fx"), "toast", [I.t("陰間日常：<b>") + txt + "</b>"])
 			var UI = _g("UI"); if UI != null and J.t(J.gp(UI, "refresh")): J.mc(UI, "refresh", [])
 		var sv = _g("save"); if sv != null: J.cl(sv, null, [])
 	if J.t(sk.get("form")):
@@ -678,7 +679,7 @@ static func story_hook() -> void:
 	var s = st(); var list = SKITS.filter(func(k): return J.t(J.gp(J.gp(s, "seen"), k.id)))
 	var btns = "".join(list.map(func(k): return "<button class=\"btn wide\" data-skit=\"%s\">%s</button>" % [J.str(k.id), J.str(_L(k.title))]))
 	var div = _doc("createElement", ["div"])
-	J.sp(div, "innerHTML", "<h4 class=\"stand-h\">陰間日常</h4><p class=\"desc\">在村子裡玩，偶爾會上演一段。看過的可以在這裡重溫（%d/%d）。</p><div class=\"slist\">%s</div>" % [list.size(), SKITS.size(), btns if btns != "" else "<p class=\"desc\">還沒看過。在村子裡多玩一會兒。</p>"])
+	J.sp(div, "innerHTML", I.f("<h4 class=\"stand-h\">陰間日常</h4><p class=\"desc\">在村子裡玩，偶爾會上演一段。看過的可以在這裡重溫（%d/%d）。</p><div class=\"slist\">%s</div>", [list.size(), SKITS.size(), btns if btns != "" else "<p class=\"desc\">還沒看過。在村子裡多玩一會兒。</p>"]))
 	J.mc(J.gp(hr, "parentNode"), "insertBefore", [div, hr])
 	for b in J.iter(J.mc(div, "querySelectorAll", ["[data-skit]"])):
 		J.sp(b, "onclick", func(_t, _a):

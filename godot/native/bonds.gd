@@ -1,6 +1,7 @@
 # 原生改寫自 bonds.js（收服劇情＋冤家）；劇本喺 bonds_data（BOND_RECRUIT、BOND_FEUDS）
 # 介面同轉譯版一樣：J.G["Bonds"]（連 patches.js 加嘅 _n.story/rec/feud）；init() 包 joinGhost、Rivals.tick、GhostStreet.battleBuffs、UI.openStory
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const ART3 := {"阿福": "afu", "冼小姐": "npc_hr", "龐總": "npc_kpiboss", "Bryan": "npc_rival"}
 const LOOK := {"龐總": {"base": "ag:inspect", "talk": "ag:tap"}, "Bryan": {"base": "ag:spin", "talk": "ag:dribble"}, "冼小姐": {"base": "ag:clip", "talk": "ag:glasses"}}
@@ -131,7 +132,7 @@ static func play_recruit(k, cb, opt) -> bool:
 	if not J.t(opt): opt = {}
 	var R = J.str(J.gp(opt, "r")) if J.t(J.gp(opt, "r")) else reactor(k, d.get("r"))
 	var map = {"新": gname(k), "R": gname(R)}
-	var title = "%s入村" % gname(k)
+	var title = I.f("%s入村", [gname(k)])
 	var fin = func(_t, a): if J.t(cb): J.cl(cb, null, [J.arg(a, 0)]); return null
 	var f = J.str(d.get("f"))
 	if f == "chat" or f == "news" or f == "sys":
@@ -144,7 +145,7 @@ static func play_recruit(k, cb, opt) -> bool:
 			if hm.mm > 59: hm.mm -= 60; hm.hh += 1
 			lines.append([who, t if who == "旁白" else "%02d:%02d|%s" % [hm.hh, hm.mm, J.str(t)]])
 		var sc
-		if f == "chat": sc = {"style": "chat", "title": "落魄村村民群", "group": "%s、%s、阿福…" % [gname(k), gname(R)], "av": ["村", "#3f6a5a"], "lines": lines}
+		if f == "chat": sc = {"style": "chat", "title": "落魄村村民群", "group": I.f("%s、%s、阿福…", [gname(k), gname(R)]), "av": ["村", "#3f6a5a"], "lines": lines}
 		elif f == "news": sc = {"style": "news", "title": "陰間新聞台", "lines": lines}
 		else: sc = {"style": "sys", "title": "陰司系統通知", "lines": lines}
 		J.mc(_g("Story"), "queue", [sc, func(_t, _a): J.cl(fin, null, [{"skipped": false}]); return null])
@@ -177,7 +178,7 @@ static func feud_scene(F: Dictionary, stage: int, picks, cb, _replay) -> void:
 		if stage == 1: return conv([TO_BE], map)
 		var e = end_of(picks2); var out = conv(F.end[e], map)
 		var re = {A: "pose:strike", Bn: "pose:strike"} if e == "rivals" else null
-		out.append(["旁白", "【冤家結局：%s】" % END_ZH[e], null, re, "joss" if e == "friends" else ("shake" if e == "rivals" else "flash")])
+		out.append(["旁白", I.f("【冤家結局：%s】", [END_ZH[e]]), null, re, "joss" if e == "friends" else ("shake" if e == "rivals" else "flash")])
 		return out
 	var opt = func(k):
 		var o = s[k]
@@ -185,10 +186,10 @@ static func feud_scene(F: Dictionary, stage: int, picks, cb, _replay) -> void:
 			var p = J.arg(a, 0)
 			return finish.call([p] if stage == 1 else (picks if picks is Array else []) + [p])}
 	var xl = (s.x.label[1] if s.x.label.size() > 1 and J.t(s.x.label[1]) else s.x.label[0]) if J.t(s.x.get("label")) else "交俾第三方"
-	var ca = {"label": "站%s那邊" % A}; ca.merge(opt.call("a"))
-	var cb_ = {"label": "站%s那邊" % Bn}; cb_.merge(opt.call("b"))
+	var ca = {"label": I.f("站%s那邊", [A])}; ca.merge(opt.call("a"))
+	var cb_ = {"label": I.f("站%s那邊", [Bn])}; cb_.merge(opt.call("b"))
 	var cc = {"label": xl}; cc.merge(opt.call("x"))
-	var choice = {"q": "%s和%s吵起來了。阿福站哪一邊？" % [A, Bn], "a": ca, "b": cb_, "c": cc, "plain": true}
+	var choice = {"q": I.f("%s和%s吵起來了。阿福站哪一邊？", [A, Bn]), "a": ca, "b": cb_, "c": cc, "plain": true}
 	var cast = [[A, F.a], ["阿福", "afu"], [Bn, F.b], [X, ART3[X], LOOK[X].duplicate()]]
 	var Th = _g("Theater")
 	J.mc(Th, "play", [{"tag": "冤家", "title": "%s（%d／2）" % [J.str(T(F.title)), stage], "bg": "village", "cast": cast, "xs": [0.15, 0.4, 0.85, 0.63], "lines": lines, "choice": choice}, cb])
@@ -233,9 +234,9 @@ static func play_feud(id, cb, opt) -> bool:
 
 static func end_toast(F, e) -> String:
 	var A = gname(F.a); var Bn = gname(F.b)
-	if e == "friends": return "冤家和好：<b>%s＋%s</b>，同隊出陣攻擊、生命 +8%%" % [A, Bn]
-	if e == "rivals": return "冤家變死對頭：<b>%s／%s</b>，同隊出陣攻擊 −3%%（還會在戰場上吵架）" % [A, Bn]
-	return "同仇敵愾：<b>%s＋%s</b>，同隊出陣開場能量 +25" % [A, Bn]
+	if e == "friends": return I.f("冤家和好：<b>%s＋%s</b>，同隊出陣攻擊、生命 +8%%", [A, Bn])
+	if e == "rivals": return I.f("冤家變死對頭：<b>%s／%s</b>，同隊出陣攻擊 −3%%（還會在戰場上吵架）", [A, Bn])
+	return I.f("同仇敵愾：<b>%s＋%s</b>，同隊出陣開場能量 +25", [A, Bn])
 
 static func feud_ready(F) -> bool:
 	if not owned(F.a) or not owned(F.b) or not art(F.a) or not art(F.b) or not art(ART3[XWHO[J.str(F.x)]]): return false
@@ -285,13 +286,13 @@ static func battle_fx(units) -> void:
 		for u in J.iter(units): if J.num(J.gp(u, "side")) == 0 and (J.str(J.gp(u, "k")) == J.str(F.a) or J.str(J.gp(u, "k")) == J.str(F.b)): us.append(u)
 		if e == "friends":
 			for u in us: J.sp(u, "atk", J.num(J.gp(u, "atk")) * 1.08); J.sp(u, "maxhp", J.num(J.gp(u, "maxhp")) * 1.08); J.sp(u, "hp", J.num(J.gp(u, "hp")) * 1.08)
-			msgs.append("冤家同隊 %s＋%s：攻擊、生命 +8%%" % [gname(F.a), gname(F.b)])
+			msgs.append(I.f("冤家同隊 %s＋%s：攻擊、生命 +8%%", [gname(F.a), gname(F.b)]))
 		elif e == "united":
 			for u in us: J.sp(u, "energy", minf(100, J.num(J.gp(u, "energy")) + 25))
-			msgs.append("同仇敵愾 %s＋%s：開場能量 +25" % [gname(F.a), gname(F.b)])
+			msgs.append(I.f("同仇敵愾 %s＋%s：開場能量 +25", [gname(F.a), gname(F.b)]))
 		else:
 			for u in us: J.sp(u, "atk", J.num(J.gp(u, "atk")) * 0.97)
-			msgs.append("死對頭同隊 %s／%s：攻擊 −3%%" % [gname(F.a), gname(F.b)])
+			msgs.append(I.f("死對頭同隊 %s／%s：攻擊 −3%%", [gname(F.a), gname(F.b)]))
 			var FF = F
 			var say = func(n: int):
 				var Bt = _g("Battle")
@@ -314,7 +315,7 @@ static func bond_line(k) -> String:
 		var f = b.feud.get(J.str(F.id))
 		if not J.t(f) or not J.t(f.get("st")): continue
 		var o = F.b if J.str(F.a) == ks else F.a
-		out.append("冤家：%s（%s）" % [gname(o), END_ZH[f.end] if J.t(f.get("end")) else "吵架中"])
+		out.append(I.f("冤家：%s（%s）", [gname(o), END_ZH[f.end] if J.t(f.get("end")) else "吵架中"]))
 	return "　".join(out)
 
 static func paint_roster() -> void:
@@ -350,11 +351,11 @@ static func story_hook() -> void:
 		var f = b.feud.get(J.str(F.id))
 		if J.t(f) and J.num(f.get("st")) >= 1: fds.append(F)
 	var div = J.S_document_("createElement", ["div"])
-	var h = "<h4 class=\"stand-h\">收服劇情・冤家</h4><p class=\"desc\">收服名鬼後會上演入村劇情；有些鬼天生不和，日後會吵起來（%d/%d）。</p><div class=\"slist\">" % [fds.size(), _feuds().size()]
-	for k in rec: h += "<button class=\"btn wide\" data-brec=\"%s\">%s入村</button>" % [k, gname(k)]
+	var h = I.f("<h4 class=\"stand-h\">收服劇情・冤家</h4><p class=\"desc\">收服名鬼後會上演入村劇情；有些鬼天生不和，日後會吵起來（%d/%d）。</p><div class=\"slist\">", [fds.size(), _feuds().size()])
+	for k in rec: h += I.f("<button class=\"btn wide\" data-brec=\"%s\">%s入村</button>", [k, gname(k)])
 	for F in fds:
 		var f = b.feud[J.str(F.id)]
-		h += "<button class=\"btn wide\" data-bfeud=\"%s\">冤家：%s（%s）</button>" % [J.str(F.id), J.str(T(F.title)), END_ZH[f.end] if J.t(f.get("end")) else "吵架中"]
+		h += I.f("<button class=\"btn wide\" data-bfeud=\"%s\">冤家：%s（%s）</button>", [J.str(F.id), J.str(T(F.title)), END_ZH[f.end] if J.t(f.get("end")) else "吵架中"])
 	h += ("" if rec.size() + fds.size() > 0 else "<p class=\"desc\">還沒有。去收服幾隻名鬼吧。</p>") + "</div>"
 	J.sp(div, "innerHTML", h)
 	J.mc(J.gp(hr, "parentNode"), "insertBefore", [div, hr])

@@ -2,6 +2,7 @@
 # 介面同轉譯版一樣：J.G["Presence"]（連 patches.js 加嘅 _n.panel/offer、__nat_chip 小牌、__nat_menu 面板）
 # 存檔：S.presence / S.contract 格式不變
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const DAY := 864e5
 const HOUR := 36e5
@@ -133,13 +134,13 @@ static func update() -> void:
 			if not (p.get("rest") is Dictionary): p["rest"] = {}
 			if v <= TU.COUNT and not J.t(p.rest.get(id)):
 				p.rest[id] = 1.0
-				_toast("<b>%s</b> 太耐冇出場，去咗休養（三圍略降）。帶佢出去打、或者送壽包，就會返嚟。" % J.str(g.name) if not zh() else "<b>%s</b> 太久沒出場，去休養了（三圍略降）。帶他出去打、或送壽包，就會回來。" % J.str(g.name))
+				_toast(I.f("<b>%s</b> 太耐冇出場，去咗休養（三圍略降）。帶佢出去打、或者送壽包，就會返嚟。", [I.nm(g.name)]) if not zh() else I.f("<b>%s</b> 太久沒出場，去休養了（三圍略降）。帶他出去打、或送壽包，就會回來。", [I.nm(g.name)]))
 			elif v > TU.WARN and J.t(p.rest.get(id)): p.rest.erase(id)
 			continue
 		if v <= TU.WARN and not J.t(p.warn.get(id)): p.warn[id] = 1.0; new_warn.append(g)
 		if v <= TU.COUNT and J.t(p.warn.get(id)) and not J.t(p.cd.get(id)):
 			p.cd[id] = now + TU.CD_DAYS * DAY
-			_toast("<b>%s</b> 存在感只剩 %s：魂飛魄散倒數 %s 日" % [J.str(g.name), J.str(J.round(v)), J.str(TU.CD_DAYS)])
+			_toast(I.f("<b>%s</b> 存在感只剩 %s：魂飛魄散倒數 %s 日", [I.nm(g.name), J.str(J.round(v)), J.str(TU.CD_DAYS)]))
 		if J.t(p.cd.get(id)) and now >= J.num(p.cd[id]) and v <= TU.COUNT and not _has_scene("farewell", g): scenes.append({"kind": "farewell", "g": g})
 	if new_warn.size() > 0: scenes.append({"kind": "mail", "list": new_warn})
 	# 新一日：嚇過人嘅地點仲有傳說流傳
@@ -204,7 +205,7 @@ static func night_end(d):
 	var pts = kpi_of(d)
 	if J.str(c.state) == "active": c["kpi"] = J.num(c.kpi) + pts
 	if J.str(c.state) == "crisis" and stars >= 1: c.crisis["ok"] = true
-	_toast("回陽間收工：全村存在感 +%s%s%s" % [J.str(ripple), ("，出動的鬼再 +%s" % J.str(sq)) if sq != 0 else "", ("；合約 KPI +%s" % J.str(pts)) if J.str(c.state) == "active" else ""])
+	_toast(I.f("回陽間收工：全村存在感 +%s%s%s", [J.str(ripple), (I.f("，出動的鬼再 +%s", [J.str(sq)])) if sq != 0 else "", (I.f("；合約 KPI +%s", [J.str(pts)])) if J.str(c.state) == "active" else ""]))
 	_save()
 	return {"ripple": ripple, "squad": sq, "pts": pts}
 static func kpi_of(d) -> float:
@@ -293,20 +294,20 @@ static func run_scene(s: Dictionary) -> void:
 		"issue":
 			stage(TX.issue, null, "試用期合約", "合約", func():
 				new_period(3); _done()
-				_toast("試用期合約：<b>%s 日</b>內 KPI %s。右下角可以查看合約。" % [J.str(J.num(R[0].days) + 3), J.str(R[0].target)]))
+				_toast(I.f("試用期合約：<b>%s 日</b>內 KPI %s。右下角可以查看合約。", [J.str(J.num(R[0].days) + 3), J.str(R[0].target)])))
 		"taunt":
 			c["taunted"] = true; stage(_rnd(TX.taunt), null, "Bryan 的冷嘲熱諷", "合約", done)
 		"promote":
 			var top = J.num(c.rank) >= R.size() - 1; var nr = mini(int(J.num(c.rank)) + 1, R.size() - 1)
 			var lines = TX.renew if top else TX.promote[nr]
-			stage(lines, null, "年度考核" if top else "升職：%s" % J.str(R[nr].name), "合約", func():
+			stage(lines, null, "年度考核" if top else I.f("升職：%s", [I.nm(R[nr].name)]), "合約", func():
 				c.hist.append({"rank": c.rank, "ok": true, "at": clock()})
 				if not top:
 					c["rank"] = float(nr)
 					if nr == 3: J.cl(_g("give"), null, [{"coins": 3000.0}])
 				else: J.cl(_g("give"), null, [{"coins": 2000.0}])
 				new_period(0); _done()
-				_toast("年度考核過關：花紅 冥幣 2000" if top else "升職：<b>%s</b>　解鎖：%s" % [J.str(R[nr].name), J.str(R[nr].unlock)]))
+				_toast("年度考核過關：花紅 冥幣 2000" if top else I.f("升職：<b>%s</b>　解鎖：%s", [I.nm(R[nr].name), J.str(R[nr].unlock)])))
 		"crisis":
 			c.hist.append({"rank": c.rank, "ok": false, "at": clock()}); c["state"] = "crisis"; c["crisis"] = {"end": clock() + 3 * DAY, "ok": false}
 			var a = _afu()
@@ -321,8 +322,8 @@ static func run_scene(s: Dictionary) -> void:
 			c.crisis["end"] = clock() + 3 * DAY; stage(TX.crisis_more, null, "延期", "合約", done)
 		"mail":
 			var names = []
-			for g in s.list: if _idx(_ghosts(), g) >= 0 and val(g) <= TU.WARN: names.append(J.str(g.name))
-			var list = "、".join(names)
+			for g in s.list: if _idx(_ghosts(), g) >= 0 and val(g) <= TU.WARN: names.append(I.nm(g.name))
+			var list = I.join(names, "、")
 			if list == "": _done(); return
 			var ls = []
 			for l in TX.warn_mail: ls.append([l[0], J.str(T(l)).replace("{list}", list)])
@@ -330,9 +331,9 @@ static func run_scene(s: Dictionary) -> void:
 		"farewell":
 			var g = s.g
 			if _idx(_ghosts(), g) < 0 or val(g) > TU.COUNT or resting_kind(g): _done(); return   # [soul] 名鬼唔散
-			stage(_rnd(_g("PRES_FAREWELL")), g, "%s・魂飛魄散" % J.str(g.name), "道別", func(): vanish(g); _done())
+			stage(_rnd(_g("PRES_FAREWELL")), g, I.f("%s・魂飛魄散", [I.nm(g.name)]), "道別", func(): vanish(g); _done())
 		"amnesia":
-			stage(_rnd(_g("PRES_AMNESIA")), s.g, "%s・失憶回歸" % J.str(s.g.name), "重新招魂", done)
+			stage(_rnd(_g("PRES_AMNESIA")), s.g, I.f("%s・失憶回歸", [I.nm(s.g.name)]), "重新招魂", done)
 		_: _done()
 
 # ---------- 魂飛魄散／重新招魂 ----------
@@ -350,7 +351,7 @@ static func vanish(g) -> void:
 	S["team"] = nt
 	if J.str(S.get("adviser")) == id: S["adviser"] = null
 	p.p.erase(id); p.warn.erase(id); p.cd.erase(id); p.haunt.erase(id)
-	_toast("<b>%s</b> 魂飛魄散了。可以在招魂台重新招魂（會失憶）。" % J.str(g.name))
+	_toast(I.f("<b>%s</b> 魂飛魄散了。可以在招魂台重新招魂（會失憶）。", [I.nm(g.name)]))
 	_save(); J.mc(_g("UI"), "refresh", [])
 
 static func resummon(i, silent = false):
@@ -408,7 +409,7 @@ static func bar(v: float) -> String:
 static func badge(g) -> String:
 	var v = val(g); var d = days_left(g)
 	if resting(g): return "<b style=\"color:#8a6a2a\">休養中（帶佢出去打／送壽包就返嚟）</b>" if not zh() else "<b style=\"color:#8a6a2a\">休養中（帶他出去打／送壽包就回來）</b>"   # [soul]
-	if d != null: return "<b style=\"color:#c0392b\">魂飛魄散倒數 %s 日</b>" % J.str(d)
+	if d != null: return I.f("<b style=\"color:#c0392b\">魂飛魄散倒數 %s 日</b>", [J.str(d)])
 	if v <= TU.WARN: return "<b style=\"color:#c0392b\">⚠ 存在感不足</b>"
 	if v < TU.FADE: return "<span style=\"color:#9a7a3a\">變淡中</span>"
 	return ""
@@ -430,7 +431,7 @@ static func paint_sheet() -> void:
 				for x in _ghosts(): if J.str(x.name) == J.str(J.gp(nmb, "textContent")): g = x; break
 		if g == null: continue
 		var v = val(g)
-		var e = J.S_document_("createElement", ["small"]); J.sp(e, "className", "tr presln"); J.sp(e, "innerHTML", "存在感 %s%s%s" % [J.str(J.round(v)), bar(v), badge(g)]); J.mc(main, "appendChild", [e])
+		var e = J.S_document_("createElement", ["small"]); J.sp(e, "className", "tr presln"); J.sp(e, "innerHTML", I.f("存在感 %s%s%s", [J.str(J.round(v)), bar(v), badge(g)])); J.mc(main, "appendChild", [e])
 		var cv = J.mc(c, "querySelector", ["canvas"])
 		if J.t(cv): J.sp(J.gp(cv, "style"), "opacity", alpha_of(g))
 		if is_afu(g) and J.num(cst().rank) >= 5: J.sp(J.gp(c, "style"), "boxShadow", "0 0 0 2px #d9b440, 0 0 10px rgba(217,180,64,.55)"); J.sp(J.gp(c, "style"), "borderRadius", "10px")
@@ -440,7 +441,7 @@ static func paint_sheet() -> void:
 		if p.gone.is_empty(): return
 		var d = J.S_document_("createElement", ["div"]); J.sp(d, "id", "pres-gone")
 		var h = "<h4 class=\"stand-h\">魂飛魄散名單</h4><p class=\"desc\">淡走了的鬼，招魂台上還留著寫有他們名字的黃紙。重新招魂費用跟招魂一樣；回來的會失憶（等級剩一半，冤家關係重新開始）。</p>"
-		for i in p.gone.size(): h += "<div class=\"row\"><span>%s　Lv%s</span><button class=\"btn sm gold\" data-regone=\"%d\">重新招魂</button></div>" % [J.str(p.gone[i].name), J.str(p.gone[i].lv), i]
+		for i in p.gone.size(): h += I.f("<div class=\"row\"><span>%s　Lv%s</span><button class=\"btn sm gold\" data-regone=\"%d\">重新招魂</button></div>", [I.nm(p.gone[i].name), J.str(p.gone[i].lv), i])
 		J.sp(d, "innerHTML", h)
 		J.mc(J.gp(J.mc(rc, "closest", [".row"]), "parentNode"), "appendChild", [d])
 		for b in J.iter(J.mc(d, "querySelectorAll", ["[data-regone]"])):
@@ -458,18 +459,18 @@ static func panel_html() -> String:
 	var h = ""
 	if J.str(c.state) == "none": h += "<p class=\"desc\">打完第一章後，龐總會來跟你簽試用期合約。</p>"
 	else:
-		h += "<p class=\"desc\">職級：<b>%s</b>%s</p>" % [J.str(R[rank].name), "（年度考核）" if rank >= R.size() - 1 else ""]
+		h += I.f("<p class=\"desc\">職級：<b>%s</b>%s</p>", [I.nm(R[rank].name), "（年度考核）" if rank >= R.size() - 1 else ""])
 		if J.str(c.state) == "active":
 			var left = maxf(0, (J.num(c.end) - now) / DAY); var pr = minf(1, J.num(c.kpi) / J.num(c.target))
-			h += "<p class=\"desc\">KPI %s／%s<span style=\"display:block;height:10px;border-radius:5px;background:rgba(0,0,0,.18);overflow:hidden;margin:4px 0\"><i style=\"display:block;height:100%%;width:%s%%;background:#d9a441\"></i></span>剩下 <b>%s</b> 日</p>" % [J.str(c.kpi), J.str(c.target), J.str(pr * 100), _fix1(left)]
-		else: h += "<p class=\"desc\" style=\"color:#c0392b\"><b>淡化危機</b>：%s 日內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束。</p>" % _fix1(maxf(0, (J.num(c.crisis.end) - now) / DAY))
+			h += I.f("<p class=\"desc\">KPI %s／%s<span style=\"display:block;height:10px;border-radius:5px;background:rgba(0,0,0,.18);overflow:hidden;margin:4px 0\"><i style=\"display:block;height:100%%;width:%s%%;background:#d9a441\"></i></span>剩下 <b>%s</b> 日</p>", [J.str(c.kpi), J.str(c.target), J.str(pr * 100), _fix1(left)])
+		else: h += I.f("<p class=\"desc\" style=\"color:#c0392b\"><b>淡化危機</b>：%s 日內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束。</p>", [_fix1(maxf(0, (J.num(c.crisis.end) - now) / DAY))])
 		var nx = R[rank + 1] if rank + 1 < R.size() else null
-		h += "<p class=\"desc\">%s</p>" % (("下一級：<b>%s</b>　解鎖：%s" % [J.str(nx.name), J.str(nx.unlock)]) if nx != null else "已經是最高職級。每期過關有花紅。")
+		h += "<p class=\"desc\">%s</p>" % ((I.f("下一級：<b>%s</b>　解鎖：%s", [I.nm(nx.name), J.str(nx.unlock)])) if nx != null else "已經是最高職級。每期過關有花紅。")
 		h += "<p class=\"desc\">KPI 怎樣算：每晚回陽間，每顆星 10 分；傳說熱度每級 5 分（最多 25）；有驚嚇值 5 分；被道士請走扣 5 分。另外陽間地盤每日收租（每 3 個地盤 +1），奪回被搶的地盤 +4。</p>"
-	h += "<h4 class=\"stand-h\">村裡的存在感</h4><p class=\"desc\">鬼要有人記得才存在。每天自然流失 %s；回陽間一晚全村 +%s～%s，出動的鬼更多。上台講棟篤笑、打贏仗、在陰間日常出場也有少少。</p>" % [_fix1(TU.DECAY * perk("decay")), J.str(TU.RIPPLE), J.str(TU.RIPPLE + TU.RIPPLE_STAR * 3 + perk("ripple"))]
+	h += I.f("<h4 class=\"stand-h\">村裡的存在感</h4><p class=\"desc\">鬼要有人記得才存在。每天自然流失 %s；回陽間一晚全村 +%s～%s，出動的鬼更多。上台講棟篤笑、打贏仗、在陰間日常出場也有少少。</p>", [_fix1(TU.DECAY * perk("decay")), J.str(TU.RIPPLE), J.str(TU.RIPPLE + TU.RIPPLE_STAR * 3 + perk("ripple"))])
 	var p = st()
-	if clock() < J.num(p.grace): h += "<p class=\"desc\">新功能保護期：還有 %s 日不會流失。</p>" % _fix1((J.num(p.grace) - clock()) / DAY)
-	h += "<p class=\"desc\">上供品：用 %s 個壽包替一隻鬼上供，存在感 +%s（每隻鬼每日一次）。壽包 %s</p>" % [J.str(OFFER.buns), J.str(OFFER.add), J.str(J.cl(_g("fmt"), null, [_S().res.buns]))]
+	if clock() < J.num(p.grace): h += I.f("<p class=\"desc\">新功能保護期：還有 %s 日不會流失。</p>", [_fix1((J.num(p.grace) - clock()) / DAY)])
+	h += I.f("<p class=\"desc\">上供品：用 %s 個壽包替一隻鬼上供，存在感 +%s（每隻鬼每日一次）。壽包 %s</p>", [J.str(OFFER.buns), J.str(OFFER.add), J.str(J.cl(_g("fmt"), null, [_S().res.buns]))])
 	var od = p.get("offered") if J.t(p.get("offered")) else {}; var today = gday(clock())
 	for g in _sorted_by_val():
 		var done = J.num(od.get(J.str(g.id))) == today and od.get(J.str(g.id)) != null
@@ -494,7 +495,7 @@ static func offer(id) -> void:
 	if p.offered.get(gid) != null and J.num(p.offered[gid]) == today: return
 	if J.num(S.res.get("buns")) < OFFER.buns: _toast("壽包不夠"); return
 	S.res["buns"] = J.num(S.res.buns) - OFFER.buns; p.offered[gid] = today; set_(g, val(g) + OFFER.add)
-	_toast("替 <b>%s</b> 上供：存在感 +%s" % [J.str(g.name), J.str(OFFER.add)]); _save()
+	_toast(I.f("替 <b>%s</b> 上供：存在感 +%s", [I.nm(g.name), J.str(OFFER.add)])); _save()
 
 static func open_panel() -> void:
 	var nm = _g("__nat_menu")
@@ -514,8 +515,8 @@ static func bind_panel() -> void:
 static func _chip_html(c) -> String:
 	var now = clock(); var warn_n = 0
 	for g in _ghosts(): if not is_afu(g) and val(g) <= TU.WARN: warn_n += 1
-	if J.str(c.state) == "crisis": return "<b>淡化危機</b>　剩 %s 日" % _fix1(maxf(0, (J.num(c.crisis.end) - now) / DAY))
-	return "<b>%s</b>　KPI %s/%s　剩 %s 日%s" % [J.str(_ranks()[int(J.num(c.rank))].name), J.str(c.kpi), J.str(c.target), _fix1(maxf(0, (J.num(c.end) - now) / DAY)), ("<br>⚠ %d 隻鬼存在感不足" % warn_n) if warn_n else ""]
+	if J.str(c.state) == "crisis": return I.f("<b>淡化危機</b>　剩 %s 日", [_fix1(maxf(0, (J.num(c.crisis.end) - now) / DAY))])
+	return I.f("<b>%s</b>　KPI %s/%s　剩 %s 日%s", [I.nm(_ranks()[int(J.num(c.rank))].name), J.str(c.kpi), J.str(c.target), _fix1(maxf(0, (J.num(c.end) - now) / DAY)), (I.f("<br>⚠ %d 隻鬼存在感不足", [warn_n])) if warn_n else ""])
 
 static func hud() -> void:
 	var doc = _g("document")

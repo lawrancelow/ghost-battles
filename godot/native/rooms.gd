@@ -1,6 +1,7 @@
 # 原生改寫自 rooms.js（回陽間・二十三樓全景 OFFMAP：房間、站位、附身道具、電燈冷氣、小地圖）
 # 座標表照原公式即場計；補丁照保留：鏡頭外唔畫（vis）、__nat_scSky、__nat_om（sc_fast.gd 原生畫）
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const SH := 1024.0
 const PXU := 1165.0
@@ -391,7 +392,7 @@ static func map_html() -> String:
 	var parts = []
 	for r in ROOMS:
 		parts.append("<div class=\"scm-r\" data-r=\"%s\" style=\"left:%s%%;width:%s%%\"><span>%s</span></div>" % [s_(r.k), s_(n_(r.x0) / WW * 100), s_((n_(r.x1) - n_(r.x0)) / WW * 100), s_(SHORT.get(J.str(r.k), r.name))])
-	return "<div id=\"sc-map\">%s<i id=\"scm-view\"></i><div id=\"scm-dots\"></div></div><button id=\"sc-follow\" class=\"\" title=\"鏡頭跟住點中嘅人（預設關：唔好自己捲走個畫面）\">跟</button>" % "".join(parts)
+	return I.f("<div id=\"sc-map\">%s<i id=\"scm-view\"></i><div id=\"scm-dots\"></div></div><button id=\"sc-follow\" class=\"\" title=\"鏡頭跟住點中嘅人（預設關：唔好自己捲走個畫面）\">跟</button>", ["".join(parts)])
 
 static func doc(f: String, a: Array): return J.S_document_(f, a)
 static func map_tick(S) -> void:

@@ -2,6 +2,7 @@
 # 資料：data/nat/standup.json（由網頁原碼抽出，品牌名已換；XO_AFTER 加咗 epilogue → c6_after）
 # 接駁同 JS 一樣：包 Story.queue（串場）、GhostStreet.mul／renderPanel、UI.openStory；每 4 秒喺村裡預告新節目
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const FILL := ["egui", "youhun", "zombie", "shuigui", "zhiren", "xiaozhi"]
 const NAMES := {"egui": "餓鬼", "youhun": "遊魂阿強", "zombie": "殭屍兵", "shuigui": "水鬼", "zhiren": "紙人偶", "xiaozhi": "小紙", "n30_xiaosi": "笑死鬼"}
@@ -109,7 +110,7 @@ static func play(id, opt = null) -> bool:
 	if b == null: return false
 	var o = opt if opt is Dictionary else {}
 	var s = st(); var first = s != null and not J.t(J.gp(J.gp(s, "seen"), b.id))
-	var sc = {"mode": "standup", "tag": "棟篤笑", "title": J.str(b.who) + "《" + J.str(_L(b.title)) + "》", "bg": "street", "banner": "棟篤笑・今晚開咪",
+	var sc = {"mode": "standup", "tag": "棟篤笑", "title": I.nm(b.who) + (I.title(J.str(_L(b.title))) if I.on() else "《" + J.str(_L(b.title)) + "》"), "bg": "street", "banner": "棟篤笑・今晚開咪",
 		"cast": [[b.who, b.k, {"face": false}]], "aud": audience(b), "lines": beats(b), "react": func(_t, a): react(J.arg(a, 0)); return null}
 	J.mc(_g("Theater"), "play", [sc, func(_t, a):
 		var res = J.arg(a, 0)
@@ -122,7 +123,7 @@ static func play(id, opt = null) -> bool:
 		if first and not J.t(o.get("replay")):
 			var r = J.cl(_g("give"), null, [{"coins": J.cl(_g("rwd"), null, [40.0])}])
 			msg = J.str(r) + "<br>" + msg
-		J.mc(_g("Fx"), "toast", ["棟篤笑：<b>" + msg + "</b>"])
+		J.mc(_g("Fx"), "toast", [I.t("棟篤笑：<b>") + msg + "</b>"])
 		_save(); var UI = _g("UI"); if UI != null: J.mc(UI, "refresh", [])
 		if J.t(o.get("after")): J.cl(o.after, null, [])
 		return null])
@@ -148,10 +149,10 @@ static func open_picker(on_close = null) -> void:
 		var o = ok(b); var sn = J.t(J.gp(J.gp(s, "seen"), b.id))
 		items += "<button class=\"sp-it %s\" data-id=\"%s\" %s><canvas data-k=\"%s\" width=\"112\" height=\"112\"></canvas><span><b>%s</b><small>%s</small></span>%s</button>" % [
 			"" if o else "off", J.str(b.id), "" if o else "disabled", J.str(b.k) if o else "",
-			(J.str(b.who) + "《" + J.str(_L(b.title)) + "》") if o else "？？？",
-			("改編自 " + J.str(b.src)) if o else ("解鎖：" + J.str(b.hint)),
+			(I.nm(b.who) + (I.title(J.str(_L(b.title))) if I.on() else "《" + J.str(_L(b.title)) + "》")) if o else "？？？",
+			(I.t("改編自 ") + J.str(b.src)) if o else (I.t("解鎖：") + J.str(b.hint)),
 			"<em>新</em>" if (o and not sn) else ""]
-	J.sp(el, "innerHTML", "<div class=\"sp-h\"><b>冥街夜市・棟篤笑</b><button class=\"btn sm\" id=\"sp-x\">離開</button></div>\n      <p class=\"sp-sub\">夜市盡頭有個小舞台，村裡的鬼輪流上台。看完會「笑到肚痛」：村民工作速度 +10%，持續 10 分鐘。第一次看另有冥幣。" + (("<br>今晚有 <b>%d</b> 段還沒看。" % n) if n > 0 else "") + "</p>\n      <div class=\"sp-list\">" + items + "</div>")
+	J.sp(el, "innerHTML", I.t("<div class=\"sp-h\"><b>冥街夜市・棟篤笑</b><button class=\"btn sm\" id=\"sp-x\">離開</button></div>\n      <p class=\"sp-sub\">夜市盡頭有個小舞台，村裡的鬼輪流上台。看完會「笑到肚痛」：村民工作速度 +10%，持續 10 分鐘。第一次看另有冥幣。") + ((I.f("<br>今晚有 <b>%d</b> 段還沒看。", [n])) if n > 0 else "") + "</p>\n      <div class=\"sp-list\">" + items + "</div>")
 	J.mc(J.gp(el, "classList"), "add", ["on"])
 	for c in J.iter(J.mc(el, "querySelectorAll", ["canvas[data-k]"])):
 		var k = J.gp(J.gp(c, "dataset"), "k")
@@ -194,7 +195,7 @@ static func install() -> void:
 					if s == null: s = {"seen": {}}
 					var n = _new_count(s)
 					var b = _doc("createElement", ["button"]); J.sp(b, "className", "btn gold wide su-wide")
-					J.sp(b, "innerHTML", "棟篤笑・今晚開咪" + (("<small>（%d 段新節目）</small>" % n) if n > 0 else ""))
+					J.sp(b, "innerHTML", I.t("棟篤笑・今晚開咪") + ((I.f("<small>（%d 段新節目）</small>", [n])) if n > 0 else ""))
 					J.sp(b, "onclick", func(_t, _a): _snd("click"); open_picker(); return null)
 					J.mc(J.gp(chips, "parentNode"), "insertBefore", [b, J.gp(chips, "nextSibling")])
 			return r)
@@ -218,8 +219,8 @@ static func _story_page() -> void:
 		for b in BITS:
 			var sn = J.t(J.gp(J.gp(s, "seen"), b.id))
 			btns += "<button class=\"btn wide %s\" data-su=\"%s\" %s>%s</button>" % ["" if sn else "ghost", J.str(b.id), "" if sn else "disabled",
-				("<small>%s</small>　%s" % [J.str(b.who), J.str(_L(b.title))]) if sn else ("？？？（" + ("到冥街夜市觀看" if ok(b) else J.str(b.hint)) + "）")]
-		J.sp(div, "innerHTML", "<h4 class=\"stand-h\">冥街夜市・棟篤笑</h4><p class=\"desc\">在冥街夜市看過的節目，可以在這裡重溫。</p><div class=\"slist\">" + btns + "</div>")
+				("<small>%s</small>　%s" % [I.nm(b.who), J.str(_L(b.title))]) if sn else ("？？？" + I.paren(I.t("到冥街夜市觀看" if ok(b) else J.str(b.hint))))]
+		J.sp(div, "innerHTML", I.t("<h4 class=\"stand-h\">冥街夜市・棟篤笑</h4><p class=\"desc\">在冥街夜市看過的節目，可以在這裡重溫。</p><div class=\"slist\">") + btns + "</div>")
 		J.mc(J.gp(hr, "parentNode"), "insertBefore", [div, hr])
 		for x in J.iter(J.mc(div, "querySelectorAll", ["[data-su]"])):
 			J.sp(x, "onclick", func(_t, _a):
@@ -229,9 +230,9 @@ static func _story_page() -> void:
 				return null)
 	var snd = _doc("getElementById", ["sndbtn"])
 	var LANG = _g("LANG")
-	if J.t(snd) and LANG != null and not J.t(_doc("getElementById", ["langbtn"])):
+	if J.t(snd) and LANG != null and not J.t(_doc("getElementById", ["langbtn"])) and not I.on():   # [i18n] 中／粵切換只限中文（外語由設置「語言」揀）
 		var lb = _doc("createElement", ["button"]); J.sp(lb, "className", "btn wide"); J.sp(lb, "id", "langbtn")
-		var lab = func(): J.sp(lb, "textContent", "對白：" + ("中文（點擊切換為粵語）" if J.str(J.gp(LANG, "cur")) == "zh" else "粵語（點擊切換為中文）"))
+		var lab = func(): J.sp(lb, "textContent", I.t("對白：") + ("中文（點擊切換為粵語）" if J.str(J.gp(LANG, "cur")) == "zh" else "粵語（點擊切換為中文）"))
 		lab.call()
 		J.sp(lb, "onclick", func(_t, _a): J.mc(LANG, "toggle", []); lab.call(); _snd("click"); return null)
 		J.mc(J.gp(snd, "parentNode"), "insertBefore", [lb, J.gp(snd, "nextSibling")])
@@ -247,7 +248,7 @@ static func _announce() -> void:
 	for b in BITS:
 		if ok(b) and not J.t(J.gp(J.gp(s, "ann"), b.id)) and not J.t(J.gp(J.gp(s, "seen"), b.id)):
 			J.sp(J.gp(s, "ann"), b.id, 1.0)
-			var msg = "冥街夜市・棟篤笑：<b>%s《%s》</b>今晚登台。<br><small>%s → 冥街夜市 → 棟篤笑</small>" % [J.str(b.who), J.str(_L(b.title)), "無名義山" if zon else "出村"]
+			var msg = I.f("冥街夜市・棟篤笑：<b>%s《%s》</b>今晚登台。<br><small>%s → 冥街夜市 → 棟篤笑</small>", [I.nm(b.who), J.str(_L(b.title)), I.t("無名義山" if zon else "出村")])
 			var mn = Engine.get_main_loop().root.get_node_or_null("Main") if Engine.get_main_loop() is SceneTree else null
 			if mn != null and mn.has_method("show_toast"): mn.show_toast(JSBridge.html2bb(msg), true)   # [p71] 順帶通知：面板開住唔疊
 			else: J.mc(_g("Fx"), "toast", [msg])   # [landmark]

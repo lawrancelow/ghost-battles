@@ -33,6 +33,13 @@ const GY_OFFERS := ["榴槤", "麻將牌", "一封沒拆的公司信", "老花�
 const GY_SURN := ["陳", "林", "黃", "李", "張", "王", "吳", "劉", "蔡", "楊", "鄭", "何", "謝", "羅", "梁", "周", "許", "曾", "蕭", "郭"]
 const GY_GIVEN := ["美玲", "志強", "國華", "秀英", "家豪", "淑芬", "偉明", "亞清", "文傑", "麗珠", "金水", "月娥", "俊傑", "寶珠", "德福", "玉蘭", "振興", "素貞", "建國", "惠敏"]
 const GY_DEC := ["", "", "二", "三", "四", "五", "六", "七", "八"]
+# [i18n] 亂葬崗專用顯示 key（同 GY_SURN／GY_JOBS 鍵次序／GY_OFFERS／GY_DEC 逐位對應）：外語先用，中文模式直接顯示原字。
+# 單字姓、數字、職業名喺其他地方係共用 key（例如英文「黃」＝W、「王」唔譯、「二」＝Two；韓文楊梁同係양），推理要一對一，所以另開。
+# 譯唔到 → 退回共用 key；開局再由 _disp_ok() 驗證顯示後仍然一對一、碑文包含關係同中文一致，唔啱就換一個盤面。
+const GY_SURN_K := ["亂葬崗〔姓〕陳", "亂葬崗〔姓〕林", "亂葬崗〔姓〕黃", "亂葬崗〔姓〕李", "亂葬崗〔姓〕張", "亂葬崗〔姓〕王", "亂葬崗〔姓〕吳", "亂葬崗〔姓〕劉", "亂葬崗〔姓〕蔡", "亂葬崗〔姓〕楊", "亂葬崗〔姓〕鄭", "亂葬崗〔姓〕何", "亂葬崗〔姓〕謝", "亂葬崗〔姓〕羅", "亂葬崗〔姓〕梁", "亂葬崗〔姓〕周", "亂葬崗〔姓〕許", "亂葬崗〔姓〕曾", "亂葬崗〔姓〕蕭", "亂葬崗〔姓〕郭"]
+const GY_JOB_K := ["亂葬崗〔職業〕會計", "亂葬崗〔職業〕保安", "亂葬崗〔職業〕外賣員", "亂葬崗〔職業〕補習老師", "亂葬崗〔職業〕茶室頭手", "亂葬崗〔職業〕地產經紀", "亂葬崗〔職業〕夜班護士", "亂葬崗〔職業〕羅里司機", "亂葬崗〔職業〕收銀員", "亂葬崗〔職業〕銀行櫃員", "亂葬崗〔職業〕文員", "亂葬崗〔職業〕網約車司機", "亂葬崗〔職業〕小販", "亂葬崗〔職業〕人事專員"]
+const GY_OFFER_K := ["亂葬崗〔祭品〕榴槤", "亂葬崗〔祭品〕麻將牌", "亂葬崗〔祭品〕一封沒拆的公司信", "亂葬崗〔祭品〕老花眼鏡", "亂葬崗〔祭品〕麥芽飲品罐", "亂葬崗〔祭品〕椰漿飯", "亂葬崗〔祭品〕計算機", "亂葬崗〔祭品〕粉筆", "亂葬崗〔祭品〕安全帽", "亂葬崗〔祭品〕一串鑰匙", "亂葬崗〔祭品〕舊手機", "亂葬崗〔祭品〕萬字票", "亂葬崗〔祭品〕紅包", "亂葬崗〔祭品〕藍白拖鞋"]
+const GY_DEC_K := ["", "", "亂葬崗〔年代〕二", "亂葬崗〔年代〕三", "亂葬崗〔年代〕四", "亂葬崗〔年代〕五", "亂葬崗〔年代〕六", "亂葬崗〔年代〕七", "亂葬崗〔年代〕八"]
 const GY_TPL := {
 	"job_is": ["我生前是{job}。", "每天上班、下班……我是{job}。"],
 	"job_not": ["我生前不是{job}。", "我沒做過{job}。"],
@@ -153,6 +160,10 @@ static func _rep1(s: String, pat: String, val) -> String:
 
 static func text(c: Dictionary, r: Rng) -> String:
 	var tp: Array = GY_TPL[c.t]; var s: String = tp[int(floor(r.next() * tp.size()))]
+	return _fill(s, c)
+
+# 中文句（邏輯用：去重、唯一解）；同原本 text() 逐字一樣
+static func _fill(s: String, c: Dictionary) -> String:
 	var Jt = GY_TAGS[int(J.num(c.j))] if c.get("j") != null else ""
 	var v = c.get("v")
 	var vv = v
@@ -165,6 +176,130 @@ static func text(c: Dictionary, r: Rng) -> String:
 	s = _rep1(s, "{dir}", {"up": "上面", "down": "下面", "left": "左邊", "right": "右邊"}.get(v))
 	s = _rep1(s, "{when}", "早走" if typeof(v) == TYPE_STRING and v == "early" else "晚走")
 	return s
+
+# ================= [i18n] 顯示層（外語） =================
+# 題目照中文生成、照中文驗證唯一解；外語只係顯示。中文／粵語：以下全部原字奉還（Y.p 就係邏輯題目本身）。
+static func _fx() -> bool: return DB.foreign or DB.pseudo
+static func _tr(s) -> String: return J.str(DB.N(J.str(s))) if _fx() else J.str(s)
+# 專用 key：有譯就用，冇就退回共用 key
+static func _ck(ck: String, zh: String) -> String:
+	if not DB.foreign: return _tr(zh)
+	var r = J.str(DB.N(ck))
+	if r != ck and r != "": return r
+	var f = _tr(zh)
+	return DB.tx(zh) if f == zh else f   # 共用 key 係 dict_key（例如職業「保安」）：N() 唔換，顯示層 tx() 先有譯文
+static func sn_d(zh) -> String:
+	var i = GY_SURN.find(J.str(zh))
+	return _ck(GY_SURN_K[i], J.str(zh)) if i >= 0 else _tr(zh)
+static func job_d(zh) -> String:
+	var i = GY_JOBS.keys().find(J.str(zh))
+	return _ck(GY_JOB_K[i], J.str(zh)) if i >= 0 else _tr(zh)
+static func off_d(zh) -> String:
+	var i = GY_OFFERS.find(J.str(zh))
+	return _ck(GY_OFFER_K[i], J.str(zh)) if i >= 0 else _tr(zh)
+static func dec_d(v) -> String:
+	var i = int(J.num(v))
+	return _ck(GY_DEC_K[i], GY_DEC[i]) if i >= 2 and i < GY_DEC.size() else J.str(GY_DEC[clampi(i, 0, GY_DEC.size() - 1)])
+static func _given_d(zh: String) -> String: return _tr(zh)
+# 姓＋名（英文中間加空格）
+static func name_d(full) -> String:
+	var s = J.str(full)
+	if not _fx() or s.length() < 2: return s
+	var sn = sn_d(s.substr(0, 1)); var gv = _given_d(s.substr(1))
+	return sn + (" " if DB.loc == "en" else "") + gv
+# 分隔號「・」：英文 " · "、簡中「·」（跟譯文）
+static func sep() -> String:
+	if not DB.foreign: return "・"
+	return " · " if DB.loc == "en" else ("·" if DB.loc == "zh_Hans" else "・")
+# 引號「」：英韓用 “”
+static func quot(s: String) -> String:
+	if DB.foreign and DB.loc in ["en", "ko"]: return "“" + s + "”"
+	return "「" + s + "」"
+# 逗號接句（獎勵＋額外冥幣）
+static func comma() -> String:
+	if not DB.foreign: return "，"
+	return ", " if DB.loc in ["en", "ko"] else ("、" if DB.loc == "ja" else "，")
+
+# 線索句：搵返生成時用咗邊個模板（同一類型唔同模板中文句一定唔同），再用該模板嘅譯文填顯示值
+static func _ti_of(c: Dictionary, line: String) -> int:
+	var tp: Array = GY_TPL[c.t]
+	for i in tp.size(): if _fill(tp[i], c) == line: return i
+	return 0
+static func line_d(c: Dictionary, line: String) -> String:
+	if not _fx(): return line
+	var s = _tr(GY_TPL[c.t][_ti_of(c, line)])
+	var v = c.get("v")
+	var ri = int(J.num(v)) if (v is float or v is int) else -1
+	if s.contains("{job}"): s = _rep1(s, "{job}", job_d(v))
+	if s.contains("{off}"): s = _rep1(s, "{off}", off_d(v))
+	if s.contains("{q}"): s = _rep1(s, "{q}", _tr(v))
+	if s.contains("{d}"): s = _rep1(s, "{d}", dec_d(v))
+	if s.contains("{sn}"): s = _rep1(s, "{sn}", sn_d(v))
+	if s.contains("{row}"): s = _rep1(s, "{row}", _tr(GY_ROWW[ri]) if ri >= 0 and ri < 3 else "")
+	if s.contains("{side}"): s = _rep1(s, "{side}", _tr(GY_SIDEW[ri]) if ri >= 0 and ri < 3 and GY_SIDEW[ri] != null else "")
+	if s.contains("{J}"): s = _rep1(s, "{J}", GY_TAGS[int(J.num(c.j))] if c.get("j") != null else "")
+	if s.contains("{dir}"): s = _rep1(s, "{dir}", _tr({"up": "上面", "down": "下面", "left": "左邊", "right": "右邊"}.get(v, "")))
+	if s.contains("{when}"): s = _rep1(s, "{when}", _tr("早走" if typeof(v) == TYPE_STRING and v == "early" else "晚走"))
+	return s
+
+# 已經係譯文嘅句（填好值）：登記做「已譯」，免得 DB.N()／顯示層當缺譯
+static func _mark(s: String) -> String:
+	if DB.foreign: DB._out[s] = true
+	return s
+
+# 題目嘅顯示版（GyPanel／GyEnd／畫布讀 Y.p）。中文／粵語：直接用邏輯題目（同一個物件，行為不變）
+static func localize(p: Dictionary) -> Dictionary:
+	if not _fx() or p.is_empty(): return p
+	var q = {}
+	for k in p: if k != "graves" and k != "souls": q[k] = p[k]
+	var gs = []
+	for g in p.graves:
+		var d = (g as Dictionary).duplicate(true)
+		d["name"] = _mark(name_d(g.name)); d["job"] = _mark(job_d(g.job)); d["ep"] = _mark(_tr(g.ep)); d["off"] = _mark(off_d(g.off))
+		d["sn"] = _mark(sn_d(J.str(g.name).substr(0, 1)))
+		d["chip"] = _mark(d.sn + _tr("家墳前"))   # 魂掣細字「X家墳前」（GyPanel 請改讀 chip）
+		gs.append(d)
+	q["graves"] = gs
+	var ss = []
+	for s in p.souls:
+		var d = (s as Dictionary).duplicate()
+		var ls = []
+		for i in s.lines.size(): ls.append(_mark(line_d(s.clues[i], J.str(s.lines[i]))))
+		d["lines"] = ls
+		ss.append(d)
+	q["souls"] = ss
+	return q
+
+# 外語開局驗證：顯示之後推理仍然一對一（唔啱就由 gen() 換下一個盤面）
+#  ① 同一晚各墳嘅姓／職業／祭品顯示互不相同；② 年代顯示一對一；③ 全部線索句顯示互不相同；
+#  ④ 每條碑文線索（quote／quote_not）對每一座墳：「碎片譯文在碑文譯文入面」⇔ 中文（大小寫都查）
+static func disp_ok(p: Dictionary) -> bool:
+	if not DB.foreign or p.is_empty(): return true
+	var seen = {}
+	for g in p.graves:
+		for k in ["sn", "job", "off"]:
+			var zh = J.str(g.name).substr(0, 1) if k == "sn" else J.str(g.get(k))
+			var dv = sn_d(zh) if k == "sn" else (job_d(zh) if k == "job" else off_d(zh))
+			var kk = k + "|" + dv.to_lower()
+			if seen.has(kk) and seen[kk] != zh: return false
+			seen[kk] = zh
+	for dz in range(2, GY_DEC.size()):
+		var kk = "dec|" + dec_d(dz).to_lower()
+		if seen.has(kk) and seen[kk] != str(dz): return false
+		seen[kk] = str(dz)
+	var lines = {}
+	for s in p.souls:
+		for i in s.lines.size():
+			var c = s.clues[i]
+			var t = line_d(c, J.str(s.lines[i]))
+			if lines.has(t): return false
+			lines[t] = 1
+			if J.str(c.t) == "quote" or J.str(c.t) == "quote_not":
+				var q = J.str(c.v); var Q = _tr(q)
+				for g in p.graves:
+					var E = _tr(g.ep); var a = J.str(g.ep).contains(q)
+					if E.contains(Q) != a or E.to_lower().contains(Q.to_lower()) != a: return false
+	return true
 
 static func shuffle(a: Array, r: Rng) -> Array:
 	var i = a.size() - 1
@@ -179,6 +314,7 @@ static func gen(night: float, seed: float) -> Dictionary:
 	for tries in 400:
 		var r = Rng.new(float(_u32(int(seed))) + tries * 7919)
 		var p = try_gen(L, r)
+		if not p.is_empty() and not disp_ok(p): continue   # [i18n] 外語顯示後唔再一對一：換下一個（中文／粵語永遠過）
 		if not p.is_empty():
 			p["level"] = float(level); p["night"] = night; p["seed"] = seed; p["tries"] = float(tries)
 			return p
@@ -407,7 +543,9 @@ static func ensure() -> Dictionary:
 
 static func open_() -> void:
 	var y = ensure(); _save()
-	Y["p"] = gen(J.num(y.night), J.num(y.seed))
+	Y["pz"] = gen(J.num(y.night), J.num(y.seed))   # 邏輯題目（中文）
+	Y["p"] = localize(Y.pz)                       # 顯示版（中文／粵語＝同一個物件）
+	_loc_hook()
 	var p = Y.p; var n = p.souls.size()
 	Y.merge({"active": true, "t": 0.0, "tries": 0.0, "phase": "play", "sel": null, "view": {"k": "soul", "i": 0.0}, "drag": null, "parts": [], "crows": [], "crowT": 4.0, "bub": null, "restT": 0.0, "guide": false}, true)
 	var souls = []
@@ -423,7 +561,7 @@ static func open_() -> void:
 		stones.append(st)
 	Y["stones"] = stones
 	var el = _el("#gyard"); J.mc(J.gp(el, "classList"), "add", ["on"])
-	J.sp(el, "innerHTML", "<div id=\"gy-top\"><button class=\"btn sm ghost\" id=\"gy-quit\">收工</button><b>亂葬崗・第 %s 夜</b><span id=\"gy-tries\"></span><button class=\"btn sm\" id=\"gy-rule\">規矩</button></div>\n      <div id=\"gy-hint\"></div><div id=\"gy-stage\"><canvas id=\"gy-cvs\"></canvas></div>\n      <div id=\"gy-panel\"><div id=\"gy-chips\"></div><div id=\"gy-info\"></div><div class=\"gy-acts\"><button class=\"btn\" id=\"gy-reset\">全部退回</button><button class=\"btn gold\" id=\"gy-go\">送他們安息</button></div></div><div id=\"gy-end\"></div>" % J.str(y.night))
+	J.sp(el, "innerHTML", _tr("<div id=\"gy-top\"><button class=\"btn sm ghost\" id=\"gy-quit\">收工</button><b>亂葬崗・第 %s 夜</b><span id=\"gy-tries\"></span><button class=\"btn sm\" id=\"gy-rule\">規矩</button></div>\n      <div id=\"gy-hint\"></div><div id=\"gy-stage\"><canvas id=\"gy-cvs\"></canvas></div>\n      <div id=\"gy-panel\"><div id=\"gy-chips\"></div><div id=\"gy-info\"></div><div class=\"gy-acts\"><button class=\"btn\" id=\"gy-reset\">全部退回</button><button class=\"btn gold\" id=\"gy-go\">送他們安息</button></div></div><div id=\"gy-end\"></div>") % J.str(y.night))
 	_onclick("#gy-quit", func():
 		if J.str(Y.phase) != "play": return
 		if not J.t(J.cl(_g("confirmInline"), null, [_el("#gy-quit"), "確定收工？"])): return
@@ -450,11 +588,20 @@ static func open_() -> void:
 	J.mc(_g("Sound"), "setMode", ["story"]); _snd("crow", -0.6)
 	render_panel(); resize()
 	if not J.t(y.get("seen")): y["seen"] = 1.0; _save(); hint("點魂，聽他記得什麼；點墓碑，看碑文。把每個魂拖到自己的墳前（或先點魂再點墳）。方位怎麼算，按右上「規矩」。", 14)
-	else: hint("今晚 %d 個魂%s。" % [n, ("，%d 座墳（有一座不是他們的）" % p.graves.size()) if p.graves.size() > n else ""], 5)
+	else: hint(_tr("今晚 %d 個魂%s。") % [n, (_tr("，%d 座墳（有一座不是他們的）") % p.graves.size()) if p.graves.size() > n else ""], 5)
 	var nm = _g("__nat_mini")
 	Y["_nat"] = nm != null and J.t(J.cl(nm, null, [Y, "#gy-stage", "#gyard", "_nd", "", "#gy-panel"]))
 	var tok = {}; Y["_tok"] = tok; Y["last"] = J.S_performance_("now", [])
 	_raf(tok)
+
+# [i18n] 開住亂葬崗時切語言：重砌顯示版（題目本身唔變）
+static var _hooked := false
+static func _loc_hook() -> void:
+	if _hooked: return
+	_hooked = true
+	DB.loc_changed.connect(func(_l):
+		if J.t(Y.get("active")) and Y.get("pz") is Dictionary:
+			Y["p"] = localize(Y.pz); render_panel())
 
 static func _raf(tok) -> void:
 	var raf = _g("requestAnimationFrame")
@@ -596,10 +743,10 @@ static func submit() -> void:
 	for j in n: Y.souls[j]["rx"] = {"k": "hurt", "t": -j * 0.08, "dur": 1.3}
 	_snd("lose")
 	if J.num(Y.tries) >= 2:
-		Y["phase"] = "fail"; say("還是不對……只有 %d 個擺對了。天快亮了。" % k, 3)
+		Y["phase"] = "fail"; say(_tr("還是不對……只有 %d 個擺對了。天快亮了。") % k, 3)
 		J.F_setTimeout([func(_t = null, _a = null): finish(false, k), 1900.0])
 	else:
-		say("他們不肯躺下。只有 %d 個擺對了。" % k, 4.5); hint("只有 %d 個擺對了（不告訴你是哪幾個）。還有一次機會。" % k, 8)
+		say(_tr("他們不肯躺下。只有 %d 個擺對了。") % k, 4.5); hint(_tr("只有 %d 個擺對了（不告訴你是哪幾個）。還有一次機會。") % k, 8)
 	render_panel()
 
 static func say(text: String, sec := 3.0) -> void: Y["bub"] = {"text": text, "life": sec, "max": sec}
@@ -625,7 +772,7 @@ static func finish(ok: bool, k: int) -> void:
 		if perfect: rw["chest"] = "b" if night >= 5 else "g"
 	else: rw = {"coins": maxf(5.0, 8.0 * k), "exp": 2.0 * k}
 	var got = J.str(J.cl(_g("give"), null, [rw])); var stay = ""
-	var p = Y.p
+	var p = Y.get("pz", Y.p); var pd = Y.p   # 邏輯（存檔名、職業鍵）／顯示
 	if ok:
 		y["best"] = maxf(J.num(y.best), night)
 		for s in p.souls: y.rested.append(p.graves[int(s.grave)].name)
@@ -634,24 +781,24 @@ static func finish(ok: bool, k: int) -> void:
 			var s = p.souls[int(floor(randf() * n))]; var nm = J.str(p.graves[int(s.grave)].name)
 			var has_youhun = false
 			for g in S.ghosts: if J.str(g.k) == "youhun": has_youhun = true
-			if not has_youhun: stay = "%s（%s）回頭看了一眼：「村子裡……還缺人嗎？」" % [J.str(s.tag), nm]; Y["_join"] = true
+			if not has_youhun: stay = _tr("%s（%s）回頭看了一眼：「村子裡……還缺人嗎？」") % [J.str(s.tag), name_d(nm)]; Y["_join"] = true
 			else:
-				stay = "%s（%s）本來想留下，可是村裡已經有遊魂了。他把身上的冥幣都留給你。" % [J.str(s.tag), nm]
-				got += "，" + J.str(J.cl(_g("give"), null, [{"coins": 30.0}]))
+				stay = _tr("%s（%s）本來想留下，可是村裡已經有遊魂了。他把身上的冥幣都留給你。") % [J.str(s.tag), name_d(nm)]
+				got += comma() + J.str(J.cl(_g("give"), null, [{"coins": 30.0}]))
 		if stay == "" and _g("N30W") != null:
 			var v = J.mc(_g("N30W"), "graveVisit", [])
 			if J.t(v): stay = J.str(J.gp(v, "text")); Y["_joinK"] = J.gp(v, "k")
 	y["night"] = night + 1; y["seed"] = 1 + floor(randf() * 2e9); _save()
 	var rows = ""; var end_rows = []
 	for i in p.souls.size():
-		var s = p.souls[i]; var g = p.graves[int(s.grave)]; var wrong = Y.souls[i].place == null or J.num(Y.souls[i].place) != J.num(s.grave)
-		var b = ("「%s」" % J.str(GY_JOBS[g.job].last)) if ok else ("%s%s那座%s" % ["其實睡在" if wrong else "睡在", J.str(GY_SPOTS[g.spot].name), "" if wrong else "，你擺對了"])
-		var a = "%s・%s・%s–%s" % [J.str(g.name), J.str(g.job), J.str(g.birth), J.str(g.death)]
+		var s = p.souls[i]; var g = p.graves[int(s.grave)]; var gd = pd.graves[int(s.grave)]; var wrong = Y.souls[i].place == null or J.num(Y.souls[i].place) != J.num(s.grave)
+		var b = _mark(quot(_tr(J.str(GY_JOBS[g.job].last))) if ok else (_tr("%s%s那座%s") % [_tr("其實睡在" if wrong else "睡在"), _tr(J.str(GY_SPOTS[g.spot].name)), "" if wrong else _tr("，你擺對了")]))
+		var a = _mark("%s%s%s%s%s–%s" % [J.str(gd.name), sep(), J.str(gd.job), sep(), J.str(g.birth), J.str(g.death)])
 		rows += "<li><b style=\"color:%s\">%s</b> <span>%s<br><small>%s</small></span></li>" % [GY_COLORS[i], J.str(s.tag), a, b]
 		end_rows.append({"tag": s.tag, "col": GY_COLORS[i], "a": a, "b": b})
 	var title = ("一次就全對" if perfect else "都安息了") if ok else "天亮了"
 	var word = ("陰司 KPI 系統：零投訴，五星好評。" if perfect else "陰司 KPI 系統：有投訴，但最後都結案了。") if ok else "陰司 KPI 系統：未結案。他們明晚還會在這裡等。"
-	J.sp(_el("#gy-end"), "innerHTML", "<div class=\"gy-card\"><h3>%s</h3><p class=\"desc\">%s</p><ul class=\"gy-who\">%s</ul>%s<p class=\"desc\">獎勵：%s</p><div class=\"gy-acts\"><button class=\"btn\" id=\"gy-back\">回村子</button><button class=\"btn gold\" id=\"gy-next\">下一夜</button></div></div>" % [title, word, rows, ("<p class=\"desc gy-stay\">%s</p>" % stay) if stay != "" else "", got])
+	J.sp(_el("#gy-end"), "innerHTML", _tr("<div class=\"gy-card\"><h3>%s</h3><p class=\"desc\">%s</p><ul class=\"gy-who\">%s</ul>%s<p class=\"desc\">獎勵：%s</p><div class=\"gy-acts\"><button class=\"btn\" id=\"gy-back\">回村子</button><button class=\"btn gold\" id=\"gy-next\">下一夜</button></div></div>") % [title, word, rows, ("<p class=\"desc gy-stay\">%s</p>" % stay) if stay != "" else "", got])
 	Y["_endRows"] = end_rows; Y["_endInfo"] = {"title": title, "word": word, "stay": stay, "got": got}
 	var ge = _g("__nat_gyEnd")
 	if not (J.t(Y.get("_nat")) and ge != null and J.t(J.cl(ge, null, [Y]))): J.mc(J.gp(_el("#gy-end"), "classList"), "add", ["on"])
@@ -668,12 +815,12 @@ static func finish(ok: bool, k: int) -> void:
 static func render_panel() -> void:
 	if not J.t(Y.get("active")) or _el("#gy-panel") == null: return
 	var tries = int(J.num(Y.tries))
-	J.sp(_el("#gy-tries"), "innerHTML", "機會 %s%s" % ["●".repeat(maxi(0, 2 - tries)), "○".repeat(tries)])
+	J.sp(_el("#gy-tries"), "innerHTML", _tr("機會 %s%s") % ["●".repeat(maxi(0, 2 - tries)), "○".repeat(tries)])
 	var chips = ""; var v = Y.view
 	for s in Y.souls:
 		var g = Y.p.graves[int(s.place)] if s.place != null else null
 		var si = J.num(s.i)
-		chips += "<button class=\"gy-chip %s %s\" data-i=\"%s\" style=\"--c:%s\"><b>%s</b><small>%s</small></button>" % ["sel" if Y.sel != null and J.num(Y.sel) == si else "", "on" if J.str(v.k) == "soul" and J.num(v.get("i")) == si else "", J.str(si), s.col, s.tag, (J.str(g.name).substr(0, 1) + "家墳前") if g != null else "還沒安置"]
+		chips += "<button class=\"gy-chip %s %s\" data-i=\"%s\" style=\"--c:%s\"><b>%s</b><small>%s</small></button>" % ["sel" if Y.sel != null and J.num(Y.sel) == si else "", "on" if J.str(v.k) == "soul" and J.num(v.get("i")) == si else "", J.str(si), s.col, s.tag, (J.str(g.get("chip", J.str(g.name).substr(0, 1) + "家墳前"))) if g != null else "還沒安置"]
 	var ce = _el("#gy-chips"); J.sp(ce, "innerHTML", chips)
 	for b in J.iter(J.mc(ce, "querySelectorAll", [".gy-chip"])):
 		var bb = b
@@ -690,19 +837,19 @@ static func render_panel() -> void:
 	elif J.str(v.k) == "grave":
 		var vi = int(J.num(v.i)); var g = Y.p.graves[vi]; var c = card(g); var who = null
 		for s in Y.souls: if s.place != null and int(s.place) == vi: who = s; break
-		var note = ("<b style=\"color:%s\">%s</b> 站在這座墳前。" % [who.col, who.tag]) if who != null else ("" if Y.sel != null else "先點一個魂，再點這座墳，就能把他送過來。")
-		h = "<div class=\"gy-grave\"><div class=\"gy-gh\"><b>%s</b><span>%s</span><em>%s</em></div>\n        <p><i>生前</i>%s</p><p><i>碑文</i>%s</p><p><i>祭品</i>%s</p>\n        <p class=\"gy-note\">%s</p></div>" % [c.name, c.years, GY_SPOTS[g.spot].name, c.job, c.ep, c.off, note]
+		var note = (_tr("<b style=\"color:%s\">%s</b> 站在這座墳前。") % [who.col, who.tag]) if who != null else ("" if Y.sel != null else "先點一個魂，再點這座墳，就能把他送過來。")
+		h = _tr("<div class=\"gy-grave\"><div class=\"gy-gh\"><b>%s</b><span>%s</span><em>%s</em></div>\n        <p><i>生前</i>%s</p><p><i>碑文</i>%s</p><p><i>祭品</i>%s</p>\n        <p class=\"gy-note\">%s</p></div>") % [c.name, c.years, _tr(GY_SPOTS[g.spot].name), c.job, c.ep, c.off, note]
 	else:
 		var vi = int(J.num(v.i)); var s = Y.souls[vi]; var d = Y.p.souls[vi]
 		var li = ""
 		for l in d.lines: li += "<li>%s</li>" % l
-		h = "<div class=\"gy-soul\"><div class=\"gy-sh\" style=\"--c:%s\"><b>%s</b><span>%s</span></div><ul>%s</ul></div>" % [s.col, s.tag, "選好了：點一座墳，把他送過去" if Y.sel != null and J.num(Y.sel) == J.num(s.i) else "他記得的事", li]
+		h = "<div class=\"gy-soul\"><div class=\"gy-sh\" style=\"--c:%s\"><b>%s</b><span>%s</span></div><ul>%s</ul></div>" % [s.col, s.tag, _tr("選好了：點一座墳，把他送過去" if Y.sel != null and J.num(Y.sel) == J.num(s.i) else "他記得的事"), li]
 	J.sp(_el("#gy-info"), "innerHTML", h)
 	var go = _el("#gy-go"); var ap = all_placed()
 	J.sp(go, "disabled", J.str(Y.phase) != "play" or not ap)
 	var miss = 0
 	for s in Y.souls: if s.place == null: miss += 1
-	J.sp(go, "textContent", "送他們安息" if ap else "送他們安息（差 %d）" % miss)
+	J.sp(go, "textContent", _tr("送他們安息") if ap else _tr("送他們安息（差 %d）") % miss)
 	J.sp(_el("#gy-reset"), "disabled", J.str(Y.phase) != "play")
 
 # ---------- 每一幀 ----------
@@ -774,9 +921,7 @@ static func draw(t: float) -> void:
 	if J.t(Y.get("guide")):
 		for k in GY_SPOTS:
 			var sp = GY_SPOTS[k]; var p = pt(sp.x, sp.y)
-			var parts = [GY_ROWW[int(sp.row)].replace("那座", "")]
-			if sp.side != 1: parts.append(GY_SIDEW[int(sp.side)])
-			var lab = "・".join(parts) + ("・牌坊旁" if k == "D" else "")
+			var lab = _guide_lab(k, sp)
 			ctx.font = "800 %dpx sans-serif" % int(J.round(13 * u)); ctx.textAlign = "center"
 			var w = J.num(ctx.measureText(lab).width) + 12
 			ctx.fillStyle = "rgba(20,14,30,.82)"; ctx.beginPath(); ctx.roundRect(p.x - w / 2, p.y + 14 * u, w, 20 * u, 6); ctx.fill(); ctx.fillStyle = "#ffe9a8"; ctx.fillText(lab, p.x, p.y + 29 * u)
@@ -846,17 +991,20 @@ static func draw_stone(ctx: Ctx, g: Dictionary, gi: int, t: float) -> void:
 		ctx.strokeStyle = "#26232a"; ctx.lineWidth = 2.4 * u; path.call(); ctx.stroke()
 		ctx.fillStyle = "#4a4e55"; ctx.fillRect(x - 5 * u, r.by - 7 * u, w + 10 * u, 7 * u); ctx.strokeRect(x - 5 * u, r.by - 7 * u, w + 10 * u, 7 * u)
 	var name = J.str(g.name)
+	var nl = _name_cells(name)   # [i18n] 直寫：中日韓逐字；英文逐個字（word）一行，橫寫縮到碑面闊度
 	if tab != null:
-		var n = name.length(); var fs = minf(tab.w * 0.62, (tab.bot - tab.top) / (n + 0.6))
+		var n = nl.size(); var fs = minf(tab.w * 0.62, (tab.bot - tab.top) / (n + 0.6))
 		ctx.font = "900 %spx \"Songti TC\",\"Noto Serif CJK TC\",serif" % J.str(fs); ctx.textAlign = "center"; ctx.textBaseline = "middle"
+		if nl.size() != name.length(): fs = _fit_fs(ctx, nl, fs, tab.w * 0.98, "900 %spx \"Songti TC\",\"Noto Serif CJK TC\",serif")
 		var y1 = (tab.top + tab.bot) / 2 - (n - 1) * fs * 0.52
 		for k in n:
-			var yy = y1 + k * fs * 1.04; ctx.fillStyle = "rgba(255,255,255,.3)"; ctx.fillText(name[k], tab.cx + 0.7, yy + 0.7); ctx.fillStyle = "#8a1e16"; ctx.fillText(name[k], tab.cx, yy)
+			var yy = y1 + k * fs * 1.04; ctx.fillStyle = "rgba(255,255,255,.3)"; ctx.fillText(nl[k], tab.cx + 0.7, yy + 0.7); ctx.fillStyle = "#8a1e16"; ctx.fillText(nl[k], tab.cx, yy)
 		ctx.textBaseline = "alphabetic"
 	else:
 		var fs = J.round(12.5 * u); ctx.font = "900 %spx \"Songti TC\",\"Noto Serif CJK TC\",serif" % J.str(fs); ctx.textAlign = "center"
-		for k in name.length():
-			var yy = r.y + 20 * u + k * (fs + 1); ctx.fillStyle = "rgba(255,255,255,.25)"; ctx.fillText(name[k], r.cx + 0.8, yy + 0.8); ctx.fillStyle = "#1e1c22"; ctx.fillText(name[k], r.cx, yy)
+		if nl.size() != name.length(): fs = _fit_fs(ctx, nl, fs, r.w * 0.96, "900 %spx \"Songti TC\",\"Noto Serif CJK TC\",serif")
+		for k in nl.size():
+			var yy = r.y + 20 * u + k * (fs + 1); ctx.fillStyle = "rgba(255,255,255,.25)"; ctx.fillText(nl[k], r.cx + 0.8, yy + 0.8); ctx.fillStyle = "#1e1c22"; ctx.fillText(nl[k], r.cx, yy)
 	if tab == null:
 		for k in range(-1, 2):
 			var hx = r.cx + k * 5 * u - r.w * 0.66; var hy = r.by + 2 * u
@@ -865,10 +1013,36 @@ static func draw_stone(ctx: Ctx, g: Dictionary, gi: int, t: float) -> void:
 	if view: ctx.strokeStyle = "rgba(255,230,140,.9)"; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.roundRect(r.x - 6 * u, r.y - 6 * u, r.w + 12 * u, r.h + 8 * u, 10 * u); ctx.stroke()
 	if J.t(g.get("off")):
 		var fs = maxf(11.0, J.round(11.5 * u)); ctx.font = "800 %spx \"PingFang TC\",\"Noto Sans CJK TC\",sans-serif" % J.str(fs); ctx.textAlign = "center"; ctx.textBaseline = "middle"
-		var txt = "祭品・" + J.str(g.off); var tw = J.num(ctx.measureText(txt).width) + 12 * u; var th = fs + 8 * u; var ty = r.by + 10 * u + th / 2
+		var txt = _tr("祭品・") + J.str(g.off); var tw = J.num(ctx.measureText(txt).width) + 12 * u; var th = fs + 8 * u; var ty = r.by + 10 * u + th / 2
 		ctx.fillStyle = "rgba(250,240,214,.94)"; ctx.strokeStyle = "#6b4a2b"; ctx.lineWidth = 1.6 * u; ctx.beginPath(); ctx.roundRect(r.cx - tw / 2, ty - th / 2, tw, th, 5 * u); ctx.fill(); ctx.stroke()
 		ctx.fillStyle = "#3a2614"; ctx.fillText(txt, r.cx, ty + 0.5); ctx.textBaseline = "alphabetic"
 	ctx.restore()
+
+# [i18n] 墓碑名分格：有空格（英文）就一個字一行，否則逐個字（中日韓直寫，同原本一樣）
+static func _name_cells(name: String) -> Array:
+	if name.contains(" "): return Array(name.split(" ", false))
+	var a = []
+	for k in name.length(): a.append(name[k])
+	return a
+
+static func _fit_fs(ctx: Ctx, cells: Array, fs: float, maxw: float, font: String) -> float:
+	var w = 0.0
+	for c in cells: w = maxf(w, J.num(ctx.measureText(c).width))
+	if w > maxw and w > 0:
+		fs = fs * maxw / w; ctx.font = font % J.str(fs)
+	return fs
+
+# [i18n] 方位提示牌（規矩模式）：中文同原本逐字一樣「上排・左側」「正中間」「下排・左側・牌坊旁」
+static func _guide_lab(k: String, sp: Dictionary) -> String:
+	if not _fx():
+		var parts = [GY_ROWW[int(sp.row)].replace("那座", "")]
+		if sp.side != 1: parts.append(GY_SIDEW[int(sp.side)])
+		return "・".join(parts) + ("・牌坊旁" if k == "D" else "")
+	var ps = [_tr(["上排", "正中間", "下排"][int(sp.row)])]
+	if sp.side != 1: ps.append(_tr(GY_SIDEW[int(sp.side)]))
+	var lab = sep().join(ps)
+	if k == "D": lab += _tr("・牌坊旁")   # 譯文自帶分隔號（英「 · by the archway」）
+	return _mark(lab)
 
 static func draw_soul(ctx: Ctx, s: Dictionary, t: float, rest_k: float) -> void:
 	var u = unit(); var hh = soul_h(); var dr = Y.get("drag")
@@ -902,9 +1076,15 @@ static func rgba(hex, a: float) -> String:
 static func bubble(ctx: Ctx, text: String, x: float, y: float, a: float) -> void:
 	var u = unit(); ctx.save(); ctx.globalAlpha = a; ctx.font = "700 %spx sans-serif" % J.str(J.round(14 * u))
 	var maxw = J.num(Y.W) * 0.62; var lines = []; var cur = ""
-	for ch in text:
-		if J.num(ctx.measureText(cur + ch).width) > maxw: lines.append(cur); cur = ch
-		else: cur += ch
+	if DB.foreign and DB.loc in ["en", "ko"]:   # [i18n] 有空格嘅語言按詞換行（中日照舊逐字）
+		for wd in text.split(" ", false):
+			var nx = wd if cur == "" else cur + " " + wd
+			if cur != "" and J.num(ctx.measureText(nx).width) > maxw: lines.append(cur); cur = wd
+			else: cur = nx
+	else:
+		for ch in text:
+			if J.num(ctx.measureText(cur + ch).width) > maxw: lines.append(cur); cur = ch
+			else: cur += ch
 	lines.append(cur)
 	var lh = 19 * u; var mw = 0.0
 	for l in lines: mw = maxf(mw, J.num(ctx.measureText(l).width))

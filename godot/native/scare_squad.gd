@@ -4,6 +4,7 @@
 extends RefCounted
 
 const PI := 3.141592653589793
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 static var SIG := {}
 static var CN := ["零", "一", "兩", "三", "四", "五", "六"]
 const MAXSQ_BASE := 3.0
@@ -209,8 +210,8 @@ static func resolve(Sc, B: Dictionary, n) -> void:
 	if wits.size():
 		B["st"] = "flee"; B["dir"] = -1.0 if n_(B.x) < n_(J.gp(OM(), "WW")) / 2 else 1.0; J.sp(J.gp(Sc, "night"), "bryanOut", 1.0); J.sp(Sc, "kpi", n_(J.gp(Sc, "kpi")) + 40)
 		var names = PackedStringArray()
-		for w in wits: names.append(J.str(J.gp(J.gp(w, "d"), "name")))
-		J.mc(Sc, "float", [B.x, n_(B.y) - 0.3, Lf("Bryan 穿崩！俾{n}望到，走佬 +40", {"n": "、".join(names)}), "#c9a0ff", 2.2])
+		for w in wits: names.append(I.nm(J.gp(J.gp(w, "d"), "name")))
+		J.mc(Sc, "float", [B.x, n_(B.y) - 0.3, Lf("Bryan 穿崩！俾{n}望到，走佬 +40", {"n": I.join(Array(names), "、")}), "#c9a0ff", 2.2])
 		bryan_say(Sc, "衰咗……走先！")
 		for w in wits:
 			if not J.t(J.gp(J.gp(w, "d"), "guard")):
@@ -417,7 +418,7 @@ static func finish(Sc, stars, quit) -> String:
 		J.str(Lx("嚇到靈探 KOL")) if J.t(N.inf) else "", J.str(Lx("俾 KOL 拍到")) if J.t(N.filmed) else "", Lf("Bryan 搶咗 {n} 次", {"n": N.stole}) if J.t(N.stole) else "", J.str(Lx("Bryan 穿崩走佬")) if J.t(N.bryanOut) else ""]
 	var ex2 = PackedStringArray()
 	for s in ex: if s != "": ex2.append(s)
-	var extra = "・".join(ex2)
+	var extra = I.join(Array(ex2), "・")
 	var pct = jround((n_(after.heat) - n_(after.prev)) / (n_(after.next) - n_(after.prev)) * 100) if after.next != null else 100.0
 	var upt = ""
 	if up: upt = "<p class=\"scl-up\">%s%s</p>" % [J.str(Lx("傳說升級！")), J.str(Lx(LVTWIST[int(after.lv) - 1])) if LVTWIST[int(after.lv) - 1] != null else ""]
@@ -445,16 +446,16 @@ static func open(siteId) -> void:
 		var S = S_()
 		var sc0 = J.gp(S, "scare"); var best = J.gp(J.gp(sc0, "best"), siteId) if J.t(sc0) else null; best = best if J.t(best) else 0.0
 		var st = int(n_(J.mc(Scare, "starsOf", [siteId, best]))); var lg = legend(siteId)
-		var h = "<p class=\"desc\">%s。%s</p>" % [J.str(J.gp(site, "name")), Lf("揀今晚帶邊幾隻鬼：招式啱佢哋怕嘅嘢，先嚇得到人。阿福一定去，另外最多帶{n}隻。", {"n": CN[int(max_sq())]})]
-		h += "<p class=\"desc\">最高紀錄：%s　%s%s　｜　%s Lv%s「%s」</p>" % [J.str(best), "★".repeat(st), "☆".repeat(3 - st), J.str(Lx("都市傳說")), J.str(lg.lv), J.str(lg.name)]
+		var h = I.f("<p class=\"desc\">%s。%s</p>", [I.t(J.gp(site, "name")), Lf("揀今晚帶邊幾隻鬼：招式啱佢哋怕嘅嘢，先嚇得到人。阿福一定去，另外最多帶{n}隻。", {"n": (str(int(max_sq())) if I.on() else CN[int(max_sq())])})])
+		h += I.f("<p class=\"desc\">最高紀錄：%s　%s%s　｜　%s Lv%s「%s」</p>", [J.str(best), "★".repeat(st), "☆".repeat(3 - st), J.str(Lx("都市傳說")), J.str(lg.lv), I.t(lg.name)])
 		var who = PackedStringArray()
 		for d in nps:
 			var ws = PackedStringArray()
 			for t in J.iter(J.gp(d, "weak")):
 				var hide = J.iter(J.gp(d, "hide")) if J.t(J.gp(d, "hide")) else []
 				var kn = J.gp(J.gp(Scare, "known") if J.t(J.gp(Scare, "known")) else {}, J.gp(d, "k"))
-				ws.append("？" if hide.has(t) and not J.t(J.mc(kn if J.t(kn) else new_set(), "has", [t])) else J.str(J.gp(FW, t)))
-			who.append("<span><b>%s</b> 怕 %s</span>" % [J.str(J.gp(d, "name")), "、".join(ws)])
+				ws.append("？" if hide.has(t) and not J.t(J.mc(kn if J.t(kn) else new_set(), "has", [t])) else I.t(J.gp(FW, t)))
+			who.append(I.f("<span><b>%s</b> 怕 %s</span>", [I.nm(J.gp(d, "name")), I.join(Array(ws), "、")]))
 		h += "<div class=\"sq-who\">%s</div>" % "".join(who)
 		var card = func(k, fixed: bool) -> String:
 			var g = J.gp(SG, k); var ts = J.iter(J.gp(g, "types")) if J.t(J.gp(g, "types")) else [J.gp(g, "type")]
@@ -464,18 +465,18 @@ static func open(siteId) -> void:
 			for t in ts: if immCount.call(t) <= 0: im = false
 			var pw = J.mc(GP, "pow", [J.mc(J.iter(J.gp(S, "ghosts")), "find", [func(_t, a): return J.str(J.gp(a[0], "k")) == "afu"])]) if J.str(k) == "afu" else J.mc(GP, "kindPow", [k])
 			var tw = PackedStringArray()
-			for t in ts: tw.append(J.str(J.gp(FW, t)))
+			for t in ts: tw.append(I.t(J.gp(FW, t)))
 			var cost = J.gp(g, "cost")
 			return "<button class=\"sq-g %s %s\" data-k=\"%s\" %s><canvas data-por=\"%s\"></canvas><b>%s</b><small>%s</small><small class=\"gp-sub\">%s %s<br>%s ×%s</small><i>%s%s・%s</i>%s</button>" % [
 				"on" if fixed or chosen.has(k) else "", "good" if w >= 2 else ("bad" if im else ""), J.str(k), "disabled" if fixed else "", J.str(k), J.str(J.gp(g, "name")), J.str(J.gp(g, "skill")),
-				J.str(Lx("鬼力")), J.str(pw), J.str(Lx("驚嚇")), "%.2f" % (1 + 0.35 * (n_(J.mc(Scare, "gpq", [k])) - 1)), "／".join(tw), "・全場" if J.t(J.gp(g, "aoe")) else "", J.str(cost if J.t(cost) else 35.0), "<em>%d人怕</em>" % w if w else ""]
+				J.str(Lx("鬼力")), J.str(pw), J.str(Lx("驚嚇")), "%.2f" % (1 + 0.35 * (n_(J.mc(Scare, "gpq", [k])) - 1)), "／".join(tw), I.t("・全場") if J.t(J.gp(g, "aoe")) else "", J.str(cost if J.t(cost) else 35.0), I.f("<em>%d人怕</em>", [w]) if w else ""]
 		var cards = card.call("afu", true)
 		for k in opts: cards += card.call(k, false)
 		h += "<div class=\"sq-grid\">%s</div>" % cards
 		var nm = PackedStringArray()
 		for k in chosen: nm.append(J.str(J.gp(J.gp(SG, k), "name")))
 		var RW = _g("Rework")
-		h += "<p class=\"desc\">%s %d/%s：%s</p>%s<button class=\"btn gold wide\" id=\"sc-go\">出發，回陽間</button>" % [J.str(Lx("已揀")), chosen.size(), J.str(max_sq()), "、".join(nm) if nm.size() else "—", J.str(J.mc(RW, "kitHTML", [])) if RW != null else ""]
+		h += I.f("<p class=\"desc\">%s %d/%s：%s</p>%s<button class=\"btn gold wide\" id=\"sc-go\">出發，回陽間</button>", [J.str(Lx("已揀")), chosen.size(), J.str(max_sq()), I.join(Array(nm).map(func(x): return I.nm(x)), "、") if nm.size() else "—", J.str(J.mc(RW, "kitHTML", [])) if RW != null else ""])
 		return h
 	var Q = func(sel): return J.cl(_g("$"), null, [sel])
 	var bind = [null]
@@ -489,7 +490,7 @@ static func open(siteId) -> void:
 				var k = J.gp(J.gp(bb, "dataset"), "k")
 				if chosen.has(k): chosen.remove_at(chosen.find(k))
 				elif chosen.size() < max_sq(): chosen.append(k)
-				else: J.mc(_g("Fx"), "toast", [Lf("最多帶{n}隻", {"n": CN[int(max_sq())]})]); return null
+				else: J.mc(_g("Fx"), "toast", [Lf("最多帶{n}隻", {"n": (str(int(max_sq())) if I.on() else CN[int(max_sq())])})]); return null
 				var body = Q.call("#sheet .sh-body"); var scv = J.gp(body, "scrollTop"); J.sp(body, "innerHTML", render.call()); J.sp(body, "scrollTop", scv); bind[0].call()
 				return null)
 		J.sp(Q.call("#sc-go"), "onclick", func(_t = null, _a = null):

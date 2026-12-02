@@ -1,6 +1,7 @@
 # 原生改寫自 rework.js（嚇法相剋、嚇功、舊地盤、回陽間供品／道具箱，接駁戰鬥同回陽間）
 # 介面同轉譯版一樣：J.G["Rework"]；init() 照包 Battle.hit／start／finish、Scare.start／useGhost／useProp
 extends RefCounted
+const I = preload("res://native/i18n_fmt.gd")   # [i18n] 先查表後格式化、按語言標點
 
 const DAY := 864e5
 const HOUR := 36e5
@@ -83,7 +84,7 @@ static func _words(a: Array, sep: String) -> String:
 	return sep.join(o)
 static func fear_line(k) -> String:
 	var f = fear_of(k)
-	return "怕%s　不怕%s" % [_words(f.w, "、"), _words(f.i, "、")]
+	return I.f("怕%s　不怕%s", [_words(f.w, "、"), _words(f.i, "、")])
 static func enemy_hint(en) -> String:
 	var seen = []
 	for e in J.iter(en): if not seen.has(e): seen.append(e)
@@ -94,7 +95,7 @@ static func enemy_hint(en) -> String:
 	return out
 static func team_hint(g) -> String:
 	var ts = types_of(g.get("k"))
-	return ("嚇法：%s　嚇功 Lv%d" % [_words(ts, "／"), drill_lv(g.get("k"))]) if J.t(ts) else ""
+	return (I.f("嚇法：%s　嚇功 Lv%d", [_words(ts, "／"), drill_lv(g.get("k"))])) if J.t(ts) else ""
 
 # ---------- 嚇功 ----------
 static func drill_xp(k) -> float:
@@ -160,7 +161,7 @@ static func turf_tick() -> void:
 			if P != null and pres != 0:
 				for g in S.ghosts: if J.str(g.k) != "afu": J.mc(P, "add", [g, pres])
 			t["gain"] = kpi
-			toast("地盤收租：%d 個地盤%s，全村存在感 +%d" % [h.size(), ("，合約 KPI +%s" % J.str(kpi)) if kpi != 0 else "", int(round(pres))])
+			toast(I.f("地盤收租：%d 個地盤%s，全村存在感 +%d", [h.size(), (I.f("，合約 KPI +%s", [J.str(kpi)])) if kpi != 0 else "", int(round(pres))]))
 	if not J.t(t.get("next")): t["next"] = now + (8 + randf() * 6) * HOUR
 	if now >= J.num(t.next):
 		t["next"] = now + (8 + randf() * 6) * HOUR
@@ -173,23 +174,23 @@ static func turf_tick() -> void:
 			if pool.size() > 0:
 				var sid = pool[int(floor(randf() * pool.size()))]
 				var gi = int(floor(randf() * GANGS.size())); t.lost[sid] = now; t.gang[sid] = float(gi)
-				toast("<b>%s</b> 被%s搶走了！到「地盤」奪回。" % [J.str(stage_of(sid).name), GANGS[gi].name])
+				toast(I.f("<b>%s</b> 被%s搶走了！到「地盤」奪回。", [I.nm(stage_of(sid).name), GANGS[gi].name]))
 
 static func turf_tag(sid) -> String:
 	var S = _S(); var s = J.str(sid)
 	if not (S.get("cleared") is Dictionary) or not J.t(S.cleared.get(s)) or _g("Station") != null: return ""
 	var t = turf()
-	if J.t(t.lost.get(s)): return "<em class=\"rw-lost\">被%s搶走</em>" % GANGS[int(J.num(t.gang.get(s)))].name
+	if J.t(t.lost.get(s)): return I.f("<em class=\"rw-lost\">被%s搶走</em>", [GANGS[int(J.num(t.gang.get(s)))].name])
 	return "<em class=\"rw-own\">我方地盤</em>"
 
 static func turf_head() -> String:
 	var t = turf(); var h = held()
-	var s = "<div class=\"rw-turf\"><b>陽間地盤 %d</b><small>每日收租：合約 KPI +%d，全村存在感 +%d。打下一關就多一個地盤；鄰村鬼幫會不時來搶。</small>" % [h.size(), mini(8, h.size() / 3), int(round(minf(6, h.size() * 0.4)))]
+	var s = I.f("<div class=\"rw-turf\"><b>陽間地盤 %d</b><small>每日收租：合約 KPI +%d，全村存在感 +%d。打下一關就多一個地盤；鄰村鬼幫會不時來搶。</small>", [h.size(), mini(8, h.size() / 3), int(round(minf(6, h.size() * 0.4)))])
 	var Lf = _g("L")
 	for sid in t.lost:
 		var g = GANGS[int(J.num(t.gang.get(sid)))]
 		var line = J.str(J.cl(Lf, null, [g.line])) if Lf != null else g.line
-		s += "<p class=\"rw-raid\">⚑ <b>%s</b>（%s）被%s搶走：<br><i>%s</i></p>" % [J.str(stage_of(sid).name), sid, g.name, line]
+		s += I.f("<p class=\"rw-raid\">⚑ <b>%s</b>（%s）被%s搶走：<br><i>%s</i></p>", [I.nm(stage_of(sid).name), sid, g.name, line])
 	return s + "</div>"
 
 static func retake(sid) -> void:
@@ -203,7 +204,7 @@ static func retake(sid) -> void:
 		for id in S.team:
 			var g = J.cl(_g("ghostById"), null, [id])
 			if J.t(g): J.mc(P, "add", [g, 6.0])
-	toast("奪回地盤：<b>%s</b>%s，出陣的鬼存在感 +6" % [J.str(stage_of(s).name), ("　合約 KPI +%d" % kp) if kp else ""])
+	toast(I.f("奪回地盤：<b>%s</b>%s，出陣的鬼存在感 +6", [I.nm(stage_of(s).name), (I.f("　合約 KPI +%d", [kp])) if kp else ""]))
 
 # ---------- 回陽間的供品與道具 ----------
 static func kit_html() -> String:
@@ -213,7 +214,7 @@ static func kit_html() -> String:
 	for k in KITS:
 		var K = KITS[k]; var on = J.t(S.scareKit.get(k)); var ok = J.t(J.cl(_g("canPay"), null, [K.cost]))
 		o += "<button class=\"rw-kb %s %s\" data-kit=\"%s\"><b>%s</b><small>%s</small><i>%s</i></button>" % ["on" if on else "", "" if ok else "dim", k, K.name, J.str(J.cl(_g("costText"), null, [K.cost])), K.desc]
-	return "<div class=\"rw-kit\"><p class=\"desc\"><b>帶上村裡的產出</b>（出發時扣）：</p>%s</div>" % o
+	return I.f("<div class=\"rw-kit\"><p class=\"desc\"><b>帶上村裡的產出</b>（出發時扣）：</p>%s</div>", [o])
 static func bind_kit(root) -> void:
 	for b in J.iter(J.mc(root, "querySelectorAll", ["[data-kit]"])):
 		var bb = b
@@ -246,11 +247,11 @@ static func init() -> void:
 		var m = mult * (1 + 0.05 * (drill_lv(src.k) - 1)); var tag = null; var col = "#e8d0ff"; var chain = false
 		var bt = J.num(J.gp(this_, "t"))
 		var marked = J.t(v.get("fearT")) and J.num(v.fearT.until) > bt
-		if f.i.has(t): m *= 0.6; tag = "不怕" + word(t); col = "#9aa"
+		if f.i.has(t): m *= 0.6; tag = I.t("不怕") + word(t); col = "#9aa"
 		elif f.w.has(t):
 			m *= 1.35
-			if marked and v.fearT.t != t: m *= 1.8; chain = true; tag = "%s＋%s・連嚇" % [word(v.fearT.t), word(t)]; col = "#ffd84a"
-			else: tag = "怕%s・失神" % word(t)
+			if marked and v.fearT.t != t: m *= 1.8; chain = true; tag = I.f("%s＋%s・連嚇", [word(v.fearT.t), word(t)]); col = "#ffd84a"
+			else: tag = I.f("怕%s・失神", [word(t)])
 			v["fearT"] = {"t": t, "until": bt + 3.2}
 		elif marked and v.fearT.t != t: m *= 1.3; tag = "追嚇"; col = "#ffe8a0"
 		var dmg = J.cl(oh, this_, [src, v, m, sk])
@@ -261,7 +262,7 @@ static func init() -> void:
 			J.sp(this_, "combo", J.num(J.gp(this_, "combo")) + 1 if J.num(J.gp(this_, "comboT")) > 0 else 1.0)
 			J.sp(this_, "comboT", 3.0); J.sp(this_, "comboPop", 1.0)
 			var H = J.gp(this_, "H")
-			J.mc(J.gp(this_, "fx"), "push", [{"x": 195.0, "y": (J.num(H) if J.t(H) else 640.0) * 0.3, "text": "連嚇 ×%s！" % J.str(J.num(J.gp(this_, "combo")) + 1), "col": "#ffd84a", "t": 0.0, "life": 1.2, "center": true}])
+			J.mc(J.gp(this_, "fx"), "push", [{"x": 195.0, "y": (J.num(H) if J.t(H) else 640.0) * 0.3, "text": I.f("連嚇 ×%s！", [J.str(J.num(J.gp(this_, "combo")) + 1)]), "col": "#ffd84a", "t": 0.0, "life": 1.2, "center": true}])
 		return dmg
 	var os = Battle.start
 	Battle["start"] = func(this_, a):
@@ -273,7 +274,7 @@ static func init() -> void:
 			for u in J.iter(J.gp(this_, "units")):
 				if J.num(u.get("side")) == 1: u["hp"] = J.num(u.hp) * 1.15; u["maxhp"] = J.num(u.maxhp) * 1.15; u["atk"] = J.num(u.atk) * 1.1
 			var tt = J.cl(_g("$"), null, ["#b-title"])
-			if tt != null: J.sp(tt, "textContent", "奪回地盤　" + J.str(J.gp(J.gp(this_, "stage"), "name")))
+			if tt != null: J.sp(tt, "textContent", I.t("奪回地盤　") + J.str(J.gp(J.gp(this_, "stage"), "name")))
 		return r
 	var of_ = Battle.finish
 	Battle["finish"] = func(this_, a):
@@ -299,8 +300,8 @@ static func init() -> void:
 		if kit.size() > 0:
 			J.cl(_g("save"), null, [])
 			var names = []
-			for k in kit: names.append(KITS[k].name)
-			J.mc(this_, "toast", ["帶上：" + "、".join(names)])
+			for k in kit: names.append(I.t(KITS[k].name))
+			J.mc(this_, "toast", [I.t("帶上：") + I.join(names, "、")])
 		return r
 	var oug = Scare.useGhost
 	Scare["useGhost"] = func(this_, a):
