@@ -205,7 +205,7 @@ In human words, please.
 @@552 R
 撳一下繼續 ▸=>Tap to continue ▸
 @@553
-Meaning: go scare people in the living world. Item one: "Living-World Patrol."
+Meaning: go scare people in the living world. Item one: "Living-World Sentry."
 @@554
 There are a few turfs in the living world, and I've already secured our spots. You send ghosts to stand guard there. When passersby walk past, scare them.
 @@555
@@ -240,7 +240,7 @@ Clock out? Scare enough and the map expands. A second room opens, then a third. 
 @@569
 (Points at the map outside the window) See for yourself.
 @@570
-This card right here: Living-World Patrol.
+This card right here: Living-World Sentry.
 @@571
 With the frame flashing like that, it'd be hard to miss.
 @@572
@@ -286,7 +286,7 @@ Don't get the wrong idea. Next month's baseline is this month's number. Meeting 
 @@592
 The projector shuts off. The fan keeps whirring.
 @@593
-Patrol Rule #1: orange tiles are path posts—place Ankle-Grab, Ghost Wall or Possessed there. Purple tiles hug the wall—place Scare, Aura or Throw there.
+Sentry Rule #1: orange tiles are path posts—place Ankle-Grab, Ghost Wall or Possessed there. Purple tiles hug the wall—place Scare, Aura or Throw there.
 @@594
 Once a Ghost Wall closes around them, passersby walk in circles and can't find their way out. If they break through together, you'll have to wait for it to close in again.
 @@595

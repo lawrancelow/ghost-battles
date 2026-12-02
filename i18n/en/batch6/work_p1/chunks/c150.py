@@ -1,7 +1,7 @@
 T={
-150:"Cold Chill",
+150:"Possessed",
 151:"Throw",
-152:"Ankle Grab",
+152:"Ankle-Grab",
 153:"Flashlight",
 154:"主播",
 155:"Hsss—",
@@ -63,7 +63,7 @@ T={
 211:"Assign: ",
 212:"Now: ",
 213:"Each Famous Ghost does one job at a time. Pick a new duty and they'll leave their old one automatically.",
-214:"[color=#c2362b]They're working outside the village (Living-World Patrol, Haunted Floors, etc.). Recall them from there first.[/color]",
+214:"[color=#c2362b]They're working outside the village (Living-World Sentry, Haunted Building, etc.). Recall them from there first.[/color]",
 215:"Squad (5 max)",
 216:"Already in the squad.",
 217:"Open slot",

@@ -30,7 +30,7 @@
 | 冥通快遞／冥通急件車／Pocong 速遞 | Netherlink Express／Netherlink Rush Truck／Pocong Express | 新梗名 |
 | 交更簿／分村日誌／補給線／存糧倉 | Shift Log／Branch Village Log／Supply Line／Granary | |
 | 招牌（升級稱號） | signboard | |
-| 子時（高峰） | Hour of the Rat | |
+| 子時（高峰） | Witching Hour（審稿改，跟 batch1 子時＝Witching Hour） | |
 | 加工／訂製／回收 | Refine／Order／Recycle | |
 | 名品／絕品／專屬物／王牌技 | Famous (gear)／Legendary／Signature／Ace Skill | 跟 J1 品級 |
 | 同聲同氣（裝備） | Kindred Scare | |
@@ -51,7 +51,7 @@
 | 二十三樓 | 23rd Floor | |
 | 鬼力 | Ghost Power | 跟前批 ghost power |
 | 力／智／武 | Strength／Intelligence／Might | J1 |
-| 卡到陰／鬼拉腳／投擲／氛圍 | Cold Chill／Ankle Grab／Throw／Aura | 街道角色圖示 |
+| 卡到陰／鬼拉腳／投擲／氛圍 | Possessed／Ankle-Grab／Throw／Aura（審稿改，跟 batch1） | 街道角色圖示 |
 | limbo（陰陽交界）：陳婆婆、洗衫嬸、雜貨店伯、老張 | Granny Chan、Laundry Auntie、sundry shop uncle、Old Cheung | 保安伯＝Security Uncle |
 | 長手鬼／拉腳鬼／冥界牢／陽氣／怨灰 | Long-Arm Ghost／Ankle-Grabber／Netherworld Prison／Yang (yang energy)／Grudge Ash | |
 | 陰陽交界 | Between Worlds | |

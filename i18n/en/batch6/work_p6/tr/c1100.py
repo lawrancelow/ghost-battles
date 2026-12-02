@@ -91,7 +91,7 @@ T={
 1189:"Gear Room",
 1190:"+\nLead Supervisor",
 1191:"Members [b]%d[/b] / Headcount %s (better Cottages, more headcount)  Ghost troops: %s squads (25 per squad, max 4)",
-1192:"(No idle common ghosts in the village. Summon some at the Summoning Altar first, or recruit them on patrol.)",
+1192:"(No idle stray ghosts in the village. Summon some at the Summoning Altar first, or recruit them on patrol.)",
 1193:"%d are on assignment and staying in the village to work. ",
 1194:"%d are off sick from overwork (they'll slowly recover resting in the village). ",
 1195:"[color=#c2362b][b]%d poached by Bryan[/b][/color]: beat Bryan's department on patrol to win them back.",

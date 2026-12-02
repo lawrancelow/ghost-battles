@@ -1,0 +1,75 @@
+300	Tap a resource node on the ground to %s by hand (+%d each time; regrows %d s after gathering)
+301	Used for: %s
+302	Conquer "%s" first
+303	Requires "%s" at Lv%d (can only be built in this zone)
+304	Mobile Village: %d stations
+305	Produces: %s (Tier 1 Raw Material)%sOutput per slot x%.1f  Slots %d  Now %s +%.1f/min
+306	Uses: %s x2 -> %s x1%sSlots %d  Now %s +%.1f/min (uses %s %.1f/min)%sBlue chests can give %s %d
+307	Uses: %s x1 -> %s x2%sSlots %d  Now %s +%.1f/min (uses %s %.1f/min)%s%s become %s once sent to the Mobile Village's "Sighing Steamer"
+308	Clear Land
+309	Depends on ghost level
+310	%s cleared! You can assign ghosts
+311	Can't make it
+312	Per batch: %s -> %s
+313	Missing: %s (gather/make it first)
+314	Makes %s (depends on level)
+315	Visit the Camp (bottom of the big map)
+316	Visit the Backyard (expansion buildings)
+317	Backyard Expansion Buildings (Tier 1 Raw Materials / Tier 2 Semi-Finished)
+318	Can build
+319	Unlocks on Map %d
+320	Produces: %s
+321	Produces %s (depends on level)
+322	 (depends on level)
+323	The village must reach Map %d to gather here
+324	%s hasn't grown back yet...
+325	draw water
+326	cut bamboo
+327	cut bamboo
+328	%s +%d  Reviews +1
+329	%s storage full
+330	knock down coconuts
+331	knock down coconuts
+332	tap rubber
+333	pick tea
+334	bundle straw
+335	bundle straw
+336	cut banana leaves
+337	haul the net
+338	haul the net
+339	pick up newspapers
+340	pick up newspapers
+341	scoop toner
+342	gather
+343	No ghosts working
+344	Not cleared
+345	Unlocks on Map %d
+346	Unlocks on Map %d
+347	Unlocks on Map %d, "%s"
+348	Unlocks on Map %d, "%s"
+349	This station doesn't have it yet
+350	This station doesn't have it yet
+351	Mobile Village "%s" isn't open yet
+352	Mobile Village "%s" isn't open yet
+353	"%s" isn't built in the Backyard yet
+354	"%s" isn't built in the Backyard yet
+355	Nowhere to make it yet
+356	Production Chain
+357	Raw Materials
+358	Semi-Finished
+359	Top-Tier Goods
+360	Body
+361	Legs
+362	Head
+363	Tap an item to see what goes into it and what it makes
+364	Tap an item to see its inputs and outputs
+365	New!
+366	All gathered by Backyard gathering buildings
+367	Made from raw materials by Backyard processing buildings
+368	Made from raw materials by Backyard processing buildings
+369	Made at Mobile Village stations from the tier below
+370	Made at Mobile Village stations from the tier below
+371	 | %d total, %d unlocked
+372	Nothing on this tier yet.
+373	Nothing on this tier yet.
+374	No production chain data yet (data/nat/chain.json).

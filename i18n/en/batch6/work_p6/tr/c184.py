@@ -84,7 +84,7 @@ T={
 266:"2 tiles",
 267:"1 tile",
 268:" (max)",
-269:"None (any ghost of the same type, or any Famous Ghost; the higher the Ghost Power, the stronger the boost)",
+269:"None (any stray ghost of the same type, or any Famous Ghost; the higher the Ghost Power, the stronger the boost)",
 270:"Ghost Boost",
 271:"Boost strength follows Ghost Power: level up ghosts or train their Scare back in the village, and they get stronger here instantly.",
 272:"Not enough Hell Money (short ",

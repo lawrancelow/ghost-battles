@@ -74,7 +74,7 @@ T={
 572:" owner",
 573:"The more I eat, the hungrier I get...",
 574:"Got ",
-575:"Building alert 3: Management sends in a \"Compass Guard\"—each scare only chips a little off his nerve. Use closed doors and detours to avoid him.",
+575:"Building alert 3: Management sends in a \"Compass Security Guard\"—each scare only chips a little off his nerve. Use closed doors and detours to avoid him.",
 576:"Building alert 6: The \"Mirror Priest\" is here—don't face his mirror head-on. Get behind him to scare him.",
 577:"Building alert 10: The Taoist master and the \"Paper Stand-In Array\" are coming up—only one of the three priests is real. Guess which one to scare.",
 578:"The Yin Gate's open and the yin energy's gone—guards incoming!",

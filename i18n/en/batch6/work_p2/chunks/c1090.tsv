@@ -63,8 +63,8 @@
 1152	Fight %s (%s)
 1153	From the %s, a band of %s is on its way! Target: %s  %d s
 1154	 (Lose it again and it breaks!)
-1155	Ghost troops can't hold! %s is almost at %s. Go fight them now%s  %d s
-1156	%s has surrounded %s! Fight them yourself now, or work stops%s  %d s
+1155	Ghost troops can't hold! %s are almost at %s. Go fight them now%s  %d s
+1156	%s have surrounded %s! Fight them yourself now, or work stops%s  %d s
 1157	Stopped %s
 1158	Broken · Tap to Repair
 1159	! %s incoming

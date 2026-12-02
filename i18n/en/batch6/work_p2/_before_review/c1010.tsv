@@ -1,0 +1,80 @@
+1010	(Side quest "The IOU Ledger": drive off the little ghosts in the village %d/%d)
+1011	Those little footprints on the ground lead all the way behind the stilt house. There's a Toyol nest back there.
+1012	Those little footprints on the ground lead all the way behind the stilt house. There's a Toyol nest back there.
+1013	(Side quest "The IOU Ledger": go to the Toyol den and get the piggy bank back)
+1014	(Side quest "The IOU Ledger": go to the Toyol den and get the piggy bank back)
+1015	(Old Uncle writes entry no. %d in the IOU ledger: "Ah Fook." %s)
+1016	You've already run a tab today. Come back tomorrow.
+1017	You've already run a tab today. Come back tomorrow.
+1018	Get closer to the sundry shop before talking to Old Uncle
+1019	Putting it on the tab again today? Writing it down, writing it down.
+1020	Putting it on the tab again today? Writing it down, writing it down.
+1021	This book has the whole village's names in it. Yours is written at the very end.
+1022	This book has the whole village's names in it. Yours is written at the very end.
+1023	That little ghost sits by the door every night now, hugging the piggy bank, not saying a word. I let him be.
+1024	That little ghost sits by the door every night now, hugging the piggy bank, not saying a word. I let him be.
+1025	You ghosts have to go to work too? Must be tough. Have a bottle of soda first.
+1026	You ghosts have to go to work too? Must be tough. Have a bottle of soda first.
+1027	I'm not scared of ghosts. What scares me is someone leaving and nobody keeping their accounts.
+1028	The buns are still hot. Take them to your crew.
+1029	The buns are still hot. Take them to your crew.
+1030	 (Ending)
+1031	%s Field Office
+1032	Not occupied yet
+1033	Closed for restructuring. Win a fight to take it back first
+1034	Can't find this ghost
+1035	The Village Chief can't leave
+1036	They're working outside the village
+1037	%s Counterattack
+1038	Field Office
+1039	Counterattack
+1040	Leader %s Souls +%d (%s)%s
+1041	No counterattack right now
+1042	Not enough longevity buns (need %d)
+1043	On Leave
+1044	%s  Ring %d
+1045	Office Head: vacant (no Office Head, no income)
+1046	With an Office Head: %d Hell Money, %d coffin boards per hour
+1047	Office Head: %s  Lv%d (%s)
+1048	Famous Ghost: auto-deposit
+1049	Regular ghost: collect cash yourself
+1050	%d Hell Money, %d coffin boards per hour
+1051	 (personal defense bonus x%s)
+1052	 (Office Head on strike: go to the Tavern and hand out supper)
+1053	 (Office Head is hungry, output halved)
+1054	Cash box: auto-deposit, no need to collect
+1055	Cash box: Hell Money %d/%d  Coffin boards %d/%d (stops when full)
+1056	Defense %d  Gang attack %d (%s)
+1057	Can hold
+1058	Can't hold. Fight them yourself or hand out buns
+1059	Counterattack leader: %s. Beat them yourself for Souls + %d min of output x%s
+1060	Lost it: cash box down %d%%, Office Head sent back to the village, closed until you win once
+1061	Buy Them Off with Buns (%d longevity buns)
+1062	Who should be Office Head? (They'll be moved off their current job):
+1063	No ghosts to assign. Recruit a regular ghost at the Tavern, or subdue a Famous Ghost at the Altar.
+1064	Famous Ghost
+1065	Regular Ghost
+1066	Assign Office Head
+1067	Change Office Head
+1068	Recall to Village
+1069	Close
+1070	Cash box: Hell Money +%d  Coffin boards +%d
+1071	Closed for restructuring: win this fight to take it back (enemy at only 80% strength)
+1072	Regular stronghold: win to occupy it as a Field Office. With an Office Head: %d Hell Money, %d coffin boards per hour
+1073	Guaranteed first-clear drop: %s Souls x%d
+1074	Famous Ghost stronghold: can't be occupied. Fight again once the Famous Ghost is back from leave (%s grade: leave %s)
+1075	Famous Ghost %s. Fight now: stand-in boss, no main soul
+1076	Souls per fight: 
+1077	%s h
+1078	%s x%d %s%%
+1079	Field Office Open!
+1080	%s is open. Tap the wooden sign and assign a ghost as Office Head to start earning Hell Money and coffin boards automatically.
+1081	%s has been retaken and is open again. Remember to assign an Office Head again.
+1082	The Office Head can't hold! A gang is charging %s. Tap the red bar above to fight them yourself, or tap the wooden sign to buy them off with buns.
+1083	Counterattack Repelled!
+1084	%s held. For the next %d minutes, output x%s.
+1085	The hungry ghosts took %d longevity buns and left. %s is fine.
+1086	The Office Head drove off the counterattack alone. %s is fine.
+1087	Field Office Closed for Restructuring!
+1088	%s was taken back: the cash box lost %d Hell Money and %d coffin boards, and the Office Head went back to the village. Win once more to retake it.
+1089	Vacant: tap to assign an Office Head

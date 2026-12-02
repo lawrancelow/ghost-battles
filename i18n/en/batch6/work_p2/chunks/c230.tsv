@@ -66,5 +66,5 @@
 295	You can make it by hand ("Make by Hand" below). Assigned ghosts work automatically; each ghost's output depends on their "%s" (30 pts = 1 unit)
 296	Only produces with ghosts assigned; each ghost's output depends on their "%s" (30 pts = 1 unit)
 297	Available once the village reaches %s (Map %d)
-298	After "Clearing" it, you can assign ghosts to gather automatically. Higher levels add more slots.
+298	After you tap "Clear Land", you can assign ghosts to gather automatically. Higher levels add more slots.
 299	Once built, assign ghosts to work it. Higher levels add more slots.

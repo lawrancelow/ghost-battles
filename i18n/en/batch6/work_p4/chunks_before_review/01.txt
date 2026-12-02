@@ -1,0 +1,314 @@
+@@0
+Everything here's a priceless antique. Your offer had better be priceless too.
+@@1
+Sizing you up
+@@2
+Deal
+@@3 R
+出價 =>Offer␠
+ 冥幣=> Hell Money
+@@4 R
+標價 =>Asking␠
+收藏家收購 =>Collector pays␠
+<b>小鬼</b>=><b>Imp</b>
+<span>臉色</span>=><span>Mood</span>
+第 %s/3 次出價　侮辱 %s/3%s=>Offer %s/3 · Insults %s/3%s
+@@5
+Go on. Name your price.
+@@6
+ (Not enough Hell Money)
+@@7
+<button class="btn wide" id="gs-back2">See Other Items</button>
+@@8
+Sorry, sorry!
+@@9
+Oops, bumped you. Sorry.
+@@10
+ (The Collector took it for %s. You %s %s.)
+@@11
+gained
+@@12
+lost
+@@13
+%s%s Hell Money
+@@14
+Paige: Welcome! You can burn anything here—except overtime forms.
+@@15
+Paige: New stock today. I folded so much my fingers nearly snapped—my paper fingers.
+@@16
+Three insults? Get out! And don't come back tonight!
+@@17
+Out!
+@@18
+Imp: What are you staring at? Make an offer or stop blocking my stall.
+@@19
+Imp: My prices are fixed. ...Fine, we can haggle.
+@@20
+ ...Three tries and still no deal. This one's going back on the shelf!
+@@21
+Haggle Stall
+@@22
+White Impermanence: Fortune at First Sight! Trading Hell Money today, or trading in your life?
+@@23
+White Impermanence: Fortune at First Sight~ Hot tips are free. Losses are on you.
+@@24 R
+<b>白無常</b>一見生財！小道消息：「%s」=><b>White Impermanence</b>Fortune at First Sight! Hot tip: "%s"
+地府科技（今日）=>Underworld Tech (Today)
+持有 %s 股（上限 %s）　市值 %s　%s　手續費 %s%%（買賣都收）=>Holding %s shares (max %s) · Value %s · %s · Fee %s%% (on buys and sells)
+>買 10<=>>Buy 10<
+>買 1<=>>Buy 1<
+>賣 10<=>>Sell 10<
+>賣 1<=>>Sell 1<
+>全賣<=>>Sell All<
+價格每天換一次。白無常的小道消息說的是「明天」，他從來沒說錯過——只是不保證漲多少。=>Prices change once a day. White Impermanence's hot tips are always about "tomorrow." He's never been wrong—he just never promises by how much.
+@@25
+Hungry Ghost King: Sit! Eat! You need your strength to get yelled at by the boss!
+@@26
+Hungry Ghost King: One bowl each! No eating from your neighbor's bowl! (He is eating from his neighbor's bowl.)
+@@27
+(The fog in the alley seems to be watching you.)
+@@28
+Bought %s shares
+@@29
+Fortune at First Sight! You've got a good eye!
+@@30
+Bets are placed, hands off~
+@@31
+Kung hei fat choy! And if you lose, don't come crying to me.
+@@32
+Sold +%s
+@@33
+Fortune at First Sight! Turned a profit, didn't you~
+@@34
+Lost money? Even the Underworld has its bagholders.
+@@35
+A ghost in a suit shoves a flyer at you: "Underworld direct sales! Earn 100 million Hell Money a month within three months! Seminar fee: only 60."
+@@36
+Attend Seminar
+@@37
+Three hours later, the main point turns out to be: please bring three more people to the seminar. You've learned a valuable lesson.
+@@38
+6 days ago
+@@39
+Say "I'm late for my reincarnation"
+@@40
+He shouts after you: "You'll regret this!" You don't.
+@@41
+I'm Full
+@@42
+Eat %s
+@@43 R
+<b>餓鬼王</b>=><b>Hungry Ghost King</b>
+@@44
+Full? Then move it! There are ghosts waiting in line!
+@@45
+One bowl per customer! Eat up so you've got the strength for your next fight!
+@@46 R
+肚子裡：=>In your belly:␠
+（下一場出征生效，再點會換掉）=> (takes effect in your next battle; ordering again replaces it)
+@@47
+A brand-new ghost, just arrived, clutches a document folder and trembles: "Excuse me... how do I get to the Reincarnation Office? It's my first day."
+@@48
+Eat! Then go fight!
+@@49
+Good, right? I want some too... Can I have a bite?
+@@50
+Soup refills are free. The bowl stays here!
+@@51
+Walk Him There
+@@52
+He tells you all about his slide deck the whole way there. The office says he filled in his form wrong and has to line up again—but at least he didn't get lost on the way.
+@@53 R
+今晚巷子裡已經沒有別的事了。下次再來看看。=>Nothing else is happening in the alley tonight. Come back another time.
+@@54
+Result:␠
+@@55
+Hell Money Exchange
+@@56
+Charge 20 Hell Money for a Map
+@@57
+It's a beautiful map. Your conscience twinges once. Only once.
+@@58
+ (%s Hell Money)
+@@59
+There's a neat stack of Hell Money on the ground. Next to it, a note: "Whoever takes this works overtime."
+@@60
+Pick It Up
+@@61
+Hell Money acquired. Somewhere in the distance, someone shouts: "Right, meeting tomorrow at 7 a.m." ...Probably a coincidence.
+@@62
+Hell Money −%s
+@@63
+%s joined
+@@64
+Hand It to Black Impermanence on Patrol
+@@65
+Black Impermanence says, "Rare." He hands you a green chest, then puts the Hell Money in his own pocket.
+@@66
+An overtime ghost is crouched in the corner, crying: "My slides didn't save, and they're due tomorrow morning..."
+@@67
+Help Him Redo It
+@@68
+You work until the rooster crows. The boss takes one look and says, "Let's go back to the first version." At least he's stopped crying. Now he's laughing.
+@@69
+Hand Him Some Tissues
+@@70
+He blows his nose, says thanks, and keeps crying. Sometimes just being there is enough.
+@@71
+There's a fortune-telling stall at the mouth of the alley: "Never wrong. 50 Hell Money a reading."
+@@72
+Get a Reading
+@@73
+"In your next life... you'll still be a wage slave." But he says you've got windfall luck tonight, and hands you a blue chest.
+@@74
+Don't Buy It
+@@75
+He nods behind your back: "Called that one too."
+@@76
+Supper Stall
+@@77
+A ghost in sunglasses flashes open his coat: "Gray-market ghost troops. Thirty for 80 Hell Money. No questions asked."
+@@78
+Buy a Batch
+@@79
+Thirty ghost troops line up and follow you home. One of them asks, "Do we get worker's insurance?"
+@@80
+Report Him to Ox-Head on Patrol
+@@81
+Ox-Head hauls him away. On his way out, he says, "Brother, I'm just a working stiff too."
+@@82
+The mahjong table at the end of the alley is one player short: "Come on, just one round!"
+@@83
+Sit In for a Round
+@@84
+All three of them win with pure-suit hands, and you lose 40 Hell Money. As you leave, they pat you on the back: "You're a great guy. We'll call you again."
+@@85
+"My wife's waiting for me"
+@@86
+The three ghosts say in unison: "Fearing your wife is good. Men who fear their wives get rich."
+@@87
+In the fog, a tiny stall is selling "Living-World WiFi Passwords," 30 Hell Money each.
+@@88
+Buy One
+@@89
+The password is 12345678. You connect and see your old coworkers asking in the group chat: "Ah Fook's gone. Who's taking over his work?" ...No one replies.
+@@90
+Never Mind
+@@91
+You decide not to check the group chat tonight. It's the healthiest decision you've made since you died.
+@@92
+Rec.
+@@93
+Not enough ghost power (recommended: %s). Go back to the village, level up your ghosts, train their Scare at Scare School, and take another shot!
+@@94
+Ghost power too low (recommended: %s). Head back to the village, level up your ghosts, train their Scare at Scare School, and try again!
+@@95
+Can't win? Ghost power is only your team's average: fielding fewer than 3 ghosts or too few ghost troops can still cost you the fight. Bring one more ghost, top up your troops, or go back to level up and train Scare.
+@@96
+bottom left
+@@97
+bottom right
+@@98
+above
+@@99
+below
+@@100
+to the left of
+@@101
+to the right of
+@@102
+before
+@@103
+after
+@@104
+會計
+@@105
+Counted other people's money my whole life
+@@106
+my whole life
+@@107
+other people's money
+@@108
+The books finally balance
+@@109
+balance
+@@110
+The books... balance.
+@@111
+Guarded the main gate for thirty years; clocked out on time today
+@@112
+main gate
+@@113
+clocked out on time
+@@114
+Everyone's gone home, so I'm going home too
+@@115
+going home
+@@116
+I can turn off the lights now.
+@@117
+外賣員
+@@118
+This order, finally delivered
+@@119
+delivered
+@@120
+This order
+@@121
+Rain or shine, please rate five stars
+@@122
+five stars
+@@123
+Rain or shine
+@@124
+This order... delivered.
+@@125
+補習老師
+@@126
+The bell has rung. Class dismissed, no more extra lessons
+@@127
+Class dismissed
+@@128
+no more extra lessons
+@@129
+Exam syllabus: none
+@@130
+Exam syllabus
+@@131
+No homework today.
+@@132
+茶室頭手
+@@133
+Last cup, no sugar
+@@134
+no sugar
+@@135
+Last cup
+@@136
+The stove fire's out, and I'm off duty too
+@@137
+stove fire
+@@138
+Kopi-O, no sugar.
+@@139
+地產經紀
+@@140
+This plot: freehold, no resale
+@@141
+freehold
+@@142
+no resale
+@@143
+First-class feng shui, near the MRT station
+@@144
+feng shui
+@@145
+MRT station
+@@146
+This unit... I'm keeping for myself.
+@@147
+Shift change. This time I'm really sleeping
+@@148
+Shift change
+@@149
+really sleeping

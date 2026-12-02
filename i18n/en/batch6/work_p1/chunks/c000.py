@@ -127,7 +127,7 @@ T={
 125:"Staff are on edge the moment they clock in",
 126:"A ghost-hunter KOL comes up to livestream a ghost hunt",
 127:"The Taoist master shows up earlier",
-128:"All eyes on the city: Heat +20%",
+128:"The whole city's watching: Heat +20%",
 129:"Ghost-Hunter KOL · Kiki",
 130:"Ghost-hunting streamer · 200K subscribers",
 131:"This is the pantry. They say the microwave dings by itself...",

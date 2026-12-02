@@ -5,7 +5,7 @@ src=open('/home/claude/wt/int/godot/native/graveyard.gd',encoding='utf-8').read(
 d=json.load(open(R+'batch6/in_4.json')); o=json.load(open(R+'en/batch6/ui_p4.json'))
 z2e={e['zh']:o.get(e['key']) for e in d}
 # 外部（其他 part）碎片假定譯法
-EXT={'下一位':'Next','好評':'good reviews'}
+EXT={'下一位':'Next, Please','好評':'Reviews'}  # 審稿 12-02：改用實際共用 key 譯法（batch1 names_item 下一位＝Next, Please；batch6 p6 main.gd:481 好評＝Reviews）
 jobs=re.findall(r'"([^"]+)": \{"ep": \[\["([^"]+)", \[([^\]]*)\]\], \["([^"]+)", \[([^\]]*)\]\]\]',src)
 eps=[];frags=[]
 for j,e1,k1,e2,k2 in jobs:

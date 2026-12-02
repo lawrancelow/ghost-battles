@@ -181,7 +181,7 @@ The mahjong table at the end of the alley is one player short: "Come on, just on
 @@83
 Sit In for a Round
 @@84
-All three of them win with pure-suit hands, and you lose 40 Hell Money. As you leave, they pat you on the back: "You're a great guy. We'll call you again."
+All three of them win with pure-suit hands, and you lose 40 Hell Money. As you leave, they pat you on the back: "You're good people. We'll call you again."
 @@85
 "My wife's waiting for me"
 @@86
@@ -199,11 +199,11 @@ You decide not to check the group chat tonight. It's the healthiest decision you
 @@92
 Rec.
 @@93
-Not enough ghost power (recommended: %s). Go back to the village, level up your ghosts, train their Scare at Scare School, and take another shot!
+Not enough Ghost Power (recommended: %s). Go back to the village, level up your ghosts, train their Scare at Scare School, and take another shot!
 @@94
-Ghost power too low (recommended: %s). Head back to the village, level up your ghosts, train their Scare at Scare School, and try again!
+Ghost Power too low (recommended: %s). Head back to the village, level up your ghosts, train their Scare at Scare School, and try again!
 @@95
-Can't win? Ghost power is only your team's average: fielding fewer than 3 ghosts or too few ghost troops can still cost you the fight. Bring one more ghost, top up your troops, or go back to level up and train Scare.
+Can't win? Ghost Power is only your team's average: fielding fewer than 3 ghosts or too few ghost troops can still cost you the fight. Bring one more ghost, top up your troops, or go back to level up and train Scare.
 @@96
 bottom left
 @@97

@@ -81,7 +81,7 @@ Score!
 @@352
 WARNING
 @@353
-Leave docked!
+Docking your leave!
 @@354
 Could you move a bit? You're in my shot.
 @@355
@@ -203,7 +203,7 @@ HP +
 @@412
 % · Self ATK +
 @@413 R
-用冥幣、棺材板和執念打造。武器、衣服、掛繩都可以隨時換給別的角色戴。加成會帶到所有玩法（鬼力）。=>Crafted with Hell Money, coffin boards and obsessions. Weapons, clothing and lanyards can be moved to another character at any time. Bonuses carry over to every mode (ghost power).
+用冥幣、棺材板和執念打造。武器、衣服、掛繩都可以隨時換給別的角色戴。加成會帶到所有玩法（鬼力）。=>Crafted with Hell Money, coffin boards and obsessions. Weapons, clothing and lanyards can be moved to another character at any time. Bonuses carry over to every mode (Ghost Power).
 @@414
 <span><b>Boards</b>␠
 @@415

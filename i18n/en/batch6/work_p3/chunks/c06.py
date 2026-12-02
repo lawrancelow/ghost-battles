@@ -72,7 +72,7 @@ T={
 580:"Stray Souls %d",
 581:"%s's yellow paper is still at the Altar: you can summon them again",
 582:"【Altar Now Open】",
-583:"Altar (Summoning Platform)",
+583:"Summoning Altar",
 584:"Collect souls to recruit Famous Ghosts and promote them; you can also spend Hell Money and longevity buns to summon common ghosts.",
 585:"【%s】hands you %d more souls (%d/%d)",
 586:"【%s】handed you %d souls: sign the onboarding contract at the Altar and they officially join Rockbottom Village!",

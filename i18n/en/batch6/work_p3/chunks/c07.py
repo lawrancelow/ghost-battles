@@ -1,7 +1,7 @@
 T={
 600:"—Ah Fook (rarely gives compliments)",
 601:"%s is hereby hired as a Rockbottom Village employee.",
-602:"Three-month probation. No Labor Day off.",
+602:"Three-month probation. No public holidays.",
 603:"Signed: Ah Fook",
 604:"Promote",
 605:"Village Seal",
@@ -65,7 +65,7 @@ T={
 663:"Sec.",
 664:"%s: effective today, appointed as 【%s】.",
 665:"\"Good work. Keep it up.\" —Ah Fook (a rare moment)",
-666:"Three-month probation, no Labor Day off. —Ah Fook",
+666:"Three-month probation, no public holidays. —Ah Fook",
 667:"No Famous Ghosts yet.",
 668:"Duplicate souls go toward promotions: each rank raises stats and the level cap by +%d. Stray Souls can stand in for souls (tier value x2 each).",
 669:"Already a Partner Ghost: further souls auto-convert to Stray Souls.",

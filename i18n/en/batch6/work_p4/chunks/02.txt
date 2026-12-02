@@ -35,7 +35,7 @@ Next... there is no next.
 @@167
 銀行櫃員
 @@168
-Take a number. Next, please
+Take a number. Next, Please
 @@169
 Take a number
 @@170
@@ -67,7 +67,7 @@ arrived
 @@183
 Destination
 @@184
-Passenger dropped off; please leave good reviews
+Passenger dropped off. Reviews appreciated
 @@185
 dropped off
 @@186

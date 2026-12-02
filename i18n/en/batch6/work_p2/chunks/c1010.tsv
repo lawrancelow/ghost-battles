@@ -25,7 +25,7 @@
 1034	Can't find this ghost
 1035	The Village Chief can't leave
 1036	They're working outside the village
-1037	%s Counterattack
+1037	%sCounterattack
 1038	Field Office
 1039	Counterattack
 1040	Leader %s Souls +%d (%s)%s
@@ -62,7 +62,7 @@
 1071	Closed for restructuring: win this fight to take it back (enemy at only 80% strength)
 1072	Regular stronghold: win to occupy it as a Field Office. With an Office Head: %d Hell Money, %d coffin boards per hour
 1073	Guaranteed first-clear drop: %s Souls x%d
-1074	Famous Ghost stronghold: can't be occupied. Fight again once the Famous Ghost is back from leave (%s grade: leave %s)
+1074	Famous Ghost stronghold: can't be occupied. Fight again once the Famous Ghost is back from leave (%s tier: leave %s)
 1075	Famous Ghost %s. Fight now: stand-in boss, no main soul
 1076	Souls per fight: 
 1077	%s h

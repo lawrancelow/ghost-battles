@@ -1,0 +1,285 @@
+@@605
+<b>%s</b> hasn't been in action for too long and has gone off to rest (stats down slightly). Take them out to fight, or give them longevity buns, and they'll come back.
+@@606
+<b>%s</b> hasn't appeared in ages and has gone off to rest (stats slightly lowered). Take them into a fight or give them longevity buns, and they'll return.
+@@607
+<b>%s</b> is down to %s Presence: soul scatters in %s days
+@@608
+Back from the living world: village Presence +%s%s%s
+@@609
+, ghosts who went out +%s more
+@@610
+; contract KPI +%s
+@@611
+Paige, Meng Po, Hungry Ghost King, Toyol...
+@@612
+Probation Contract
+@@613
+Contract
+@@614
+Probation Contract: within <b>%s days</b>, reach a KPI of %s. Check your contract at the bottom right.
+@@615
+Bryan's Snark
+@@616
+Annual Review
+@@617
+Promotion: %s
+@@618
+Annual Review passed: bonus of 2,000 Hell Money
+@@619
+Promotion: <b>%s</b> · Unlocked: %s
+@@620
+Fading Crisis
+@@621
+Remembered
+@@622
+Ah Fook has been remembered: contract day count reset
+@@623
+Extension
+@@624
+%s · Soul Scattered
+@@625
+Farewell
+@@626
+%s · Returns with Amnesia
+@@627
+<b>%s</b>'s soul has scattered. You can re-summon them at the Summoning Altar (they'll lose their memory).
+@@628
+Stray ghost slots full
+@@629
+Not enough Hell Money or longevity buns
+@@630
+<b style="color:#8a6a2a">Resting (take them to fight / give them buns to bring them back)</b>
+@@631
+<b style="color:#8a6a2a">Resting (fight with them or give them buns and they'll be back)</b>
+@@632
+<b style="color:#c0392b">Soul scatters in %s days</b>
+@@633
+<b style="color:#c0392b">⚠ Low Presence</b>
+@@634
+<span style="color:#9a7a3a">Fading</span>
+@@635
+Presence %s%s%s
+@@636 R
+魂飛魄散名單=>Scattered Souls
+淡走了的鬼，招魂台上還留著寫有他們名字的黃紙。重新招魂費用跟招魂一樣；回來的會失憶（等級剩一半，冤家關係重新開始）。=>The yellow papers bearing the names of faded ghosts are still on the Summoning Altar. Re-summoning costs the same as summoning. Those who return lose their memory (half their level, and rivalries start over).
+@@637 R
+　Lv=> Lv
+>重新招魂<=>>Re-summon<
+@@638
+<p class="desc">After you clear Chapter 1, Boss Pong will come to sign a probation contract with you.</p>
+@@639 R
+職級：=>Rank:␠
+@@640 R
+KPI %s／%s=>KPI %s / %s
+剩下 <b>%s</b> 日=><b>%s</b> days left
+@@641 R
+<b>淡化危機</b>：%s 日內回陽間完成一晚（一星或以上），阿福就會被記起。不會遊戲結束。=><b>Fading Crisis</b>: complete one night in the living world (one star or better) within %s days, and Ah Fook will be remembered. It's not game over.
+@@642
+Next rank: <b>%s</b> · Unlocks: %s
+@@643 R
+KPI 怎樣算：每晚回陽間，每顆星 10 分；傳說熱度每級 5 分（最多 25）；有驚嚇值 5 分；被道士請走扣 5 分。另外陽間地盤每日收租（每 3 個地盤 +1），奪回被搶的地盤 +4。=>How KPI is scored: each night in the living world earns 10 per star; Legend Buzz earns 5 per level (max 25); scoring any Fright earns 5; getting driven out by a Taoist priest costs 5. Living-world turf also pays rent daily (+1 per 3 turfs), and retaking a seized turf earns +4.
+@@644 R
+村裡的存在感=>Village Presence
+鬼要有人記得才存在。每天自然流失 %s；回陽間一晚全村 +%s～%s，出動的鬼更多。上台講棟篤笑、打贏仗、在陰間日常出場也有少少。=>A ghost only exists while someone remembers it. Presence drains by %s each day; one night in the living world gives the whole village +%s to %s, and more for the ghosts who went. Doing stand-up, winning battles and showing up in everyday Underworld life help a little too.
+@@645
+<p class="desc">New-feature grace period: no Presence drain for %s more days.</p>
+@@646
+<p class="desc">Offerings: use %s longevity buns to make an offering for one ghost, Presence +%s (once per ghost per day). Buns: %s</p>
+@@647
+Offering made for <b>%s</b>: Presence +%s
+@@648
+<b>Fading Crisis</b> · %s days left
+@@649
+<b>%s</b> · KPI %s/%s · %s days left%s
+@@650
+<br>⚠ Ghosts low on Presence: %d
+@@651
+Drifting is second nature; a breath does nothing
+@@652
+Stomach growls louder than you do
+@@653
+Corpses are cold to begin with
+@@654
+Used to soaking in water
+@@655
+Already scary-looking enough
+@@656
+Turf rent: %d turfs%s, village Presence +%d
+@@657
+, contract KPI +%s
+@@658
+<b>%s</b> was seized by %s! Retake it under "Turf."
+@@659
+Stomach's been drumming for five hundred years
+@@660
+<em class="rw-lost">Seized by %s</em>
+@@661
+<em class="rw-own">Our Turf</em>
+@@662 R
+陽間地盤 %d=>Living-World Turf %d
+每日收租：合約 KPI +%d，全村存在感 +%d。打下一關就多一個地盤；鄰村鬼幫會不時來搶。=>Daily rent: contract KPI +%d, village Presence +%d. Each stage you clear adds a turf; ghost gangs from neighboring villages raid from time to time.
+@@663
+Never minds the noise when stealing money
+@@664 R
+（%s）被%s搶走：=> (%s) seized by %s:
+@@665
+Spent two hundred years lying in a coffin
+@@666
+Turf retaken: <b>%s</b>%s, Presence +6 for deployed ghosts
+@@667
+ · contract KPI +%d
+@@668
+The laugh is her trademark
+@@669 R
+<b>帶上村裡的產出</b>（出發時扣）：=><b>Bring village goods</b> (deducted on departure):
+@@670
+Wrapped up tight
+@@671
+A flying head is scarier than you
+@@672
+Tongue's longer than yours
+@@673
+Drags iron chains all day
+@@674
+Only fears ringing phones and new paperwork
+@@675
+Retake Turf:␠
+@@676
+Offerings
+@@677
++30 starting yin energy
+@@678
+Bringing:␠
+@@679
+Prop Box
+@@680
+Prop cooldowns halved
+@@681
+Neighbor Village · Bargain Bin Village
+@@682
+Bryan: "This spot? Bargain Bin Village is taking over, bro. You take your time running, we'll take our time scaring."
+@@683
+Unlicensed Ghost Gang
+@@684
+A bunch of unlicensed ghosts plant a flag: "We call the shots here now. And we'll be doing the KPI math."
+@@685
+Out-of-Towner Ghost Alliance
+@@686
+A pack of out-of-town ghosts: "Nobody's scared of us where we're from, so we're borrowing your patch for a bit."
+@@687
+Immune to its own tricks
+@@688
+Weak to %s · Immune to %s
+@@689
+Scares: %s · Scare Lv%d
+@@690
+批。
+@@691
+駁回
+@@692
+警告信
+@@693
+未達標
+@@694
+差少少
+@@695
+失禮
+@@696
+沒用
+@@697
+不達標
+@@698
+罰
+@@699
+轉述
+@@700
+別說是我說的
+@@701
+不值
+@@702
+私底下
+@@703
+細細聲
+@@704
+假波
+@@705
+助攻！
+@@706
+沖茶點計
+@@707
+承讓
+@@708
+我投進的
+@@709
+3 out of 10
+@@710
+ trees
+@@711
+Chop pagoda trees by hand
+@@712
+ times
+@@713
+Harvest sticky rice by hand
+@@714
+Make longevity buns by hand
+@@715
+Make coffin boards by hand
+@@716
+ buns
+@@717
+Longevity buns in the Warehouse
+@@718
+Clear new stages
+@@719
+Next month, the whole village's KPI must grow by three hundred percent.
+@@720
+"Boss Pong, so what was last month's baseline?"
+@@721
+(Checks tablet) Rockbottom Village only opened last month... The baseline is zero.
+@@722
+What's three times zero?
+@@723
+...I'll go back and align on that.
+@@724
+Starting today, every ghost in the village works nine to five.
+@@725
+"No problem. Nine to five: 9 p.m. to 5 a.m."
+@@726
+...So, the same as now?
+@@727
+The same. But now there's a system.
+@@728
+Good. I'll put it in the report: institutionalization achieved.
+@@729
+Every ghost must submit a handwritten daily report every day. In triplicate.
+@@730
+"That needs paper. Paper has to be burned down here, and burning costs Hell Money. Has the budget been approved?"
+@@731
+The budget...
+@@732
+No budget, no paper. No paper, no daily reports.
+@@733
+(Puts the tablet away) We'll revisit this project next quarter.
+@@734
+I want you to work harder, and work smarter, and have work-life balance.
+@@735
+"Pick two out of three. Which two do you pick, Boss Pong?"
+@@736
+...Harder and smarter.
+@@737
+What about balance?
+@@738
+...Smarter and balance.
+@@739
+What about harder?
+@@740
+Boss Pong stands there thinking for an hour, until it's time to clock out.
+@@741
+Before Qingming, I want to see satisfaction go up among families in the living world.
+@@742
+"Sure. I'll have the families fill out surveys. The surveys get burned down here, the answers get burned back up—and you'll approve the handling fee on each one?"
+@@743
+How much is the fee to burn them back up?
+@@744
+Cross-realm transfer fee: fifteen percent.

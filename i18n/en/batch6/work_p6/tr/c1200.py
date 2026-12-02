@@ -49,7 +49,7 @@ T={
 1247:"Picked",
 1248:"Bring village produce",
 1249:"deducted on departure",
-1250:"Depart for the Living World",
+1250:"Go: Back to the Living World",
 1251:"Off = mute everything",
 1252:"Master Volume",
 1253:"Music",

@@ -14,7 +14,7 @@ T={
 766:"Pale teal-white",
 767:"Skin Peel (Painted Skin only)",
 768:"Ivory white + pale purple",
-769:"Fatty",
+769:"Boss Pong",
 770:"Backline Blink",
 771:"Energy Siphon",
 772:"Area Root",

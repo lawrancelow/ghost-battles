@@ -1,7 +1,7 @@
 T={
 420:"Pound on the Door",
 421:"Bangs on thin air: \"Open up! Pay up!\"",
-422:"Paint the Red Letter",
+422:"Slap On Red Paint",
 423:"Dips the paintbrush and slaps a \"DEBT\" on the ground.",
 424:"Shake Shake Shake",
 425:"Hugs itself, shaking hard, sweat pouring.",

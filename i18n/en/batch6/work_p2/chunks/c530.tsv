@@ -9,7 +9,7 @@
 538	Signature ingredients sell for 10% more
 539	Signature ingredients sell +10%
 540	2 big orders, rewards x1.5
-541	Signature Dish %s
+541	%s Signature Dish
 542	The borrowed foreman went back
 543	Exchange rate back to normal
 544	Exchange rate back to normal
@@ -50,7 +50,7 @@
 579	No goods to hand over
 580	Not enough ingredients
 581	Not enough ingredients
-582	Crew: %s
+582	Staff: %s
 583	None assigned
 584	Good fit: %s
 585	Good fit: %s

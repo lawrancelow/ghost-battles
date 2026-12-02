@@ -1,0 +1,70 @@
+230	Then I'll try not to fall apart.
+231	You sent a paper doll to make buns? She's pretty good at it.
+232	You sent a paper doll to make buns? She's pretty good at it.
+233	Dear, buildings with ghosts assigned keep working even when you walk away~ Next step: upgrade the Lumber Yard, so you don't have to chop the trees yourself!
+234	Dear, buildings with ghosts assigned keep working even when you walk away~ Next step: upgrade the Lumber Yard, so you don't have to chop the trees yourself!
+235	Ghosts Lining Up at the Gate
+236	Smoke from the Bun Shop drifts out past the village gate. A crowd of Wandering Souls lines up at the door.
+237	Smoke from the Bun Shop drifts out past the village gate. A crowd of Wandering Souls lines up at the door.
+238	We heard you've got buns? We haven't had anything hot in ages.
+239	...I'm dead and I still have to run a business?
+240	Past the village gate there's the Overworked Ghost Market. The Sighing Steamer there turns ordinary buns into longevity buns. They love those.
+241	Past the village gate there's the Overworked Ghost Market. The Sighing Steamer there turns ordinary buns into longevity buns. They love those.
+242	Dear, where there's demand, there's a market! The bubble over a customer's head is what they want. If it's on the counter, they'll take it. They pay, you get Hell Money~
+243	Dear, where there's demand, there's a market! The bubble over a customer's head is what they want. If it's on the counter, they'll take it. They pay, you get Hell Money~
+244	The First Night
+245	Just before the Overworked Ghost Market closes, three scrawny lost souls outside the fence smell the buns and start rattling the railings.
+246	Just before the Overworked Ghost Market closes, three scrawny lost souls outside the fence smell the buns and start rattling the railings.
+247	They... look really hungry.
+248	If you're hungry, get in line and buy something. Why rattle the fence?
+249	If you're hungry, get in line and buy something. Why rattle the fence?
+250	Intruders detected! Protecting assets means protecting KPIs! Tap them and drive them off!
+251	Intruders detected! Protecting assets means protecting KPIs! Tap them and drive them off!
+252	The First Night · Taking Over Rockbottom
+253	Tap a pagoda tree, chop 3
+254	Tap a pagoda tree, chop 3
+255	Tap the Sticky Rice Paddy, harvest 3 times
+256	Tap the Sticky Rice Paddy, harvest 3 times
+257	Tap the "Coffin Shop" sign to rebuild
+258	Tap the "Coffin Shop" sign to rebuild
+259	Tap Coffin Shop -> "Make by Hand"\n4 pagoda wood makes 2 coffin boards
+260	Tap Coffin Shop -> "Make by Hand"\n4 pagoda wood makes 2 coffin boards
+261	Tap the "Bun Shop" sign to rebuild
+262	Tap the "Bun Shop" sign to rebuild
+263	Tap Bun Shop -> "Make by Hand"\n4 sticky rice makes 2 plain buns
+264	Tap Bun Shop -> "Make by Hand"\n4 sticky rice makes 2 plain buns
+265	Tap Bun Shop -> "Assign" -> pick Paige\nStaff make it by hand; the foreman just gets them started
+266	Tap Bun Shop -> "Assign" -> pick Paige\nStaff make it by hand; the foreman just gets them started
+267	Tap Lumber Yard -> "Upgrade"\nWith a ghost assigned, it keeps working when you leave
+268	Tap Lumber Yard -> "Upgrade"\nWith a ghost assigned, it keeps working when you leave
+269	Keep chopping, harvesting and making goods\nLevel up when Reviews are full
+270	Keep chopping, harvesting and making goods\nLevel up when Reviews are full
+271	Tap the Sighing Steamer to steam longevity buns\nBubble over a customer = what they want
+272	Tap the lost souls outside the fence to drive them off
+273	Tap the lost souls outside the fence to drive them off
+274	Tap "Sortie" and head out to fight 1-1
+275	Tap "Sortie" and head out to fight 1-1
+276	Still need %s %d\nGet it from %s (gold frame) first
+277	Sell 10 goods at the Overworked Ghost Market and earn 25 Hell Money
+278	Fed Wandering Souls come back. Keep the counter stocked
+279	Fight off the lost souls' first raid
+280	Ghosts will show up at random from now on. Ghosts on night watch and ghost troops will defend for you automatically
+281	Make plain buns by hand 3 times at the Bun Shop
+282	The village's Wandering Souls volunteer as ghost troops (Troops +60); the Overworked Ghost Market outside the village gate is now open
+283	; the Overworked Ghost Market outside the village gate is now open
+284	; the Overworked Ghost Market outside the village gate is now open
+285	Challenge: %s
+286	Fight: %s
+287	Produces: [b]%s[/b] (Tier 1 Raw Material)
+288	Uses: %s  ->  Produces: [b]%s[/b]
+289	Per minute: no ghosts working (make by hand, or assign ghosts to automate)
+290	Per minute: no ghosts working (assign ghosts to produce)
+291	Per minute: %s
+292	 (uses %s)
+293	Out of materials! Waiting on: %s
+294	Stock: %s %s  Output per slot x%.1f  Slots %d
+295	You can make it by hand ("Make by Hand" below). Assigned ghosts work automatically; each ghost's output depends on their "%s" (30 pts = 1 unit)
+296	Only produces with ghosts assigned; each ghost's output depends on their "%s" (30 pts = 1 unit)
+297	Available once the village reaches %s (Map %d)
+298	After "Clearing" it, you can assign ghosts to gather automatically. Higher levels add more slots.
+299	Once built, assign ghosts to work it. Higher levels add more slots.

@@ -1,0 +1,75 @@
+375	No production chain data yet (data/nat/chain.json).
+376	 (Backyard)
+377	Map %d
+378	 · Camp broken
+379	Stock %s  |  %s Hell Money each
+380	Locked: %s
+381	Made at: %s
+382	Made at: %s
+383	Made from: raw material, gathered
+384	Made from:
+385	Used for: %s
+386	Used for: nothing above it needs this; sell it straight to ghosts
+387	Gear: ATK +%s  DEF +%s  HP +%s
+388	Battle Item: %s
+389	▼ What it's made from (down to raw materials)
+390	▼ What it's made from (down to raw materials)
+391	It's a raw material itself
+392	▲ What it can become (up to the top tier)
+393	▲ What it can become (up to the top tier)
+394	Already top tier; sell it straight to ghosts
+395	 (Locked)
+396	  Gathered at: %s
+397	  %s (uses %s)
+398	Good odds
+399	Might lose
+400	A bit risky
+401	Very dangerous
+402	About %d steps
+403	Pick a target: the camera takes you there and Ah Fook walks over. Once there, tap the big button at the bottom to fight.
+404	No targets to fight right now. Finishing main quests opens up more places.
+405	Distance: %s
+406	Unlocks after "Turf"
+407	Tap to enter
+408	Ghost Troops %d / Recommended %d
+409	Ghost Power %d / Sure Win %d
+410	Troops %d / Recommended %d
+411	Notice: Rockbottom Village has been upgraded to "Funeral Procession · Overworked Ghost Market"! The Coffin-Bearer Ghosts carry the Paper Mansion, setting up shop one map after another.
+412	You're now open for business at "%s": stations make goods, customers line up to buy, you earn Hell Money and hit your targets. Beat the main quest Boss to break camp and move to the next map.
+413	You're now open for business at "%s": stations make goods, customers line up to buy, you earn Hell Money and hit your targets. Beat the main quest Boss to break camp and move to the next map.
+414	The maps you've cleared (%s) count as camp broken. The stalls you left behind are now branch villages.
+415	The maps you've cleared (%s) count as camp broken. The stalls you left behind are now branch villages.
+416	Pagoda wood and sticky rice are gathered at the Camp; the Coffin Shop makes coffin boards and the Bun Shop makes plain buns. Plain buns only become longevity buns in the "Sighing Steamer" that travels with the Mansion. All the original village buildings are at the "Camp" at the bottom of the big map (scroll down to see it), and they move with the Mansion.
+417	Make plain buns by hand %d times at the Bun Shop
+418	Build at Camp: Bun Shop (makes plain buns)
+419	Build at Camp: Bun Shop (makes plain buns)
+420	Build the Warehouse (or break camp once / get Overworked Ghost Market stations to 20 levels in total)
+421	Build the Warehouse (or break camp once / get Overworked Ghost Market stations to 20 levels in total)
+422	Beat the Hungry Ghost King to unlock the Summoning Altar
+423	Beat the Hungry Ghost King to unlock the Summoning Altar
+424	Reach Lv 6 (Camp Joss Furnace)
+425	Build at Camp
+426	 (Camp Summoning Altar)
+427	 (Summoning Altar)
+428	 (Camp Joss Furnace)
+429	 (Joss Furnace)
+430	 (beat %s first)
+431	Expand the Paper Mansion to Lv %d (upgrade the Haunted House / break camp / upgrade stations)
+432	Expand the Mansion Warehouse to Lv %d (upgrade the Warehouse / break camp / upgrade stations)
+433	Head out and fight: %s (%s)
+434	Send Paige to work at the Bun Shop
+435	Send %d ghosts to work (Camp or stations)
+436	Dear, you were away for %d h %d min. The Backyard and the Overworked Ghost Market didn't slack off at all (up to 8 hours counted; higher-tier goods need lower-tier materials to be made)
+437	Camp
+438	The original village
+439	Out of materials: %s
+440	Chop
+441	Reap
+442	Make
+443	Not built
+444	Tap to build
+445	Not enough materials
+446	Ah Fook is busy. Hang on
+447	The trees haven't grown back yet (%d s)
+448	The rice isn't ripe yet (%d s)
+449	Now a regular!

@@ -5,7 +5,7 @@ T={
 781:"Short %d Hell Money",
 782:"Buy a Drink  Hell Money %d",
 783:"Ah ",
-784:"House guardian %s/%s",
+784:"Break Guardian %s/%s",
 785:"Needs a key",
 786:"Next door's still calm",
 787:"Door's open!",
