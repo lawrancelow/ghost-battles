@@ -269,6 +269,12 @@ func _glyphs(t, scr: String, tofu: Dictionary, blanks: Array) -> void:
 			if u < 0x21 or u in [0x3000, 0x200b, 0x2060, 0xfe0f, 0x200d, 0xa0]: continue
 			if not f.has_char(u): tofu[ch] = scr
 
+func _close_all(m) -> void:
+	if m.has_method("close_sheet"): m.close_sheet()
+	for nm in ["StoreView", "SettingsPanel"]:
+		var v = m.get_node_or_null(nm)
+		if v != null: v.queue_free()
+
 func _scenes() -> Array:
 	var cands: Array = []
 	for e in DB.D.SCENE_ORDER:
@@ -302,7 +308,7 @@ func _visit(t, m, tag: String, stats: Dictionary, first: bool) -> void:
 	for i in 16:
 		if m.story.cur != null: m.story.skip_scene()
 		await _w(t, 0.25)
-	if m.has_method("close_sheet"): m.close_sheet()
+	_close_all(m)
 	await _w(t, 1.2)
 	await _shot(t, tag + "_3village"); _overflow(t, "village", ovf); _glyphs(t, "village", tofu, blanks)
 	# 對白
@@ -320,7 +326,7 @@ func _visit(t, m, tag: String, stats: Dictionary, first: bool) -> void:
 	for pg in [["6roster", func(): MN.open_roster()], ["7store", func(): m.open_store()], ["8chest", func(): MN.open_chest()], ["9codex", func(): MN.open_codex()]]:
 		pg[1].call(); await _w(t, 1.2)
 		await _shot(t, tag + "_" + pg[0]); _overflow(t, pg[0], ovf); _glyphs(t, pg[0], tofu, blanks)
-		if m.has_method("close_sheet"): m.close_sheet()
+		_close_all(m)
 		await _w(t, 0.5)
 	# 劇情回顧頁
 	m.open_story(); await _w(t, 0.8)
@@ -436,7 +442,7 @@ func glyphs(t) -> void:
 		if OS.get_environment("I18N_RAWFONT") == "2":
 			for k in Ctx._fonts.keys():
 				var ff = Ctx._fonts[k]
-				if ff is FontFile and ff.resource_path.ends_with(".otf"): var fb: Array[Font] = [Ctx._emoji()]; ff.fallbacks = fb
+				if ff is FontFile and ff.resource_path.ends_with(".otf"): var fb: Array[Font] = [load("res://fonts/emoji.ttf")]; ff.fallbacks = fb
 		Ctx._fcache.clear()
 	var idx = JSON.parse_string(FileAccess.get_file_as_string("/home/claude/wt/i18n/godot/tools/i18n/tables/index.json"))
 	var zs: Array = idx.zh.keys(); var ys: Array = idx.yue.keys()
@@ -468,3 +474,39 @@ func glyphs(t) -> void:
 	_p("glyph pages %d" % page); ok += 1
 	_done()
 
+
+# 開機就係某語言（GB_LANG=en 等）：唔經即時切換，睇村莊／對白有冇殘留繁中（分辨「切換後未刷新」同「真係未接」）
+func fresh(t) -> void:
+	OUT = "/home/claude/docs/qa/i18n/fresh/"
+	DirAccess.make_dir_recursive_absolute(OUT)
+	var m = await _boot(t)
+	report = {"mode": "fresh_" + DB.loc}
+	_ck(DB.loc == OS.get_environment("GB_LANG") and DB.loc_src == "env", "GB_LANG 開機語言唔啱 %s/%s" % [DB.loc, DB.loc_src])
+	var st = {"ovf": [], "tofu": {}, "blanks": []}
+	await _visit(t, m, "fresh_" + DB.loc, st, true)
+	var mk = DB.miss.keys()
+	report["miss_n"] = mk.size(); report["miss"] = mk.slice(0, 120); report["overflow"] = st.ovf
+	_p("%s 開機：缺譯／未接 %d、爆框 %d" % [DB.loc, mk.size(), st.ovf.size()])
+	for x in mk.slice(0, 40): _p("   缺 %s" % x)
+	_done()
+
+# 效能：繁中模式 N()／L() 同 Ctx 量字（舊版都行得），比較改造前後
+func bench(t) -> void:
+	await _boot(t)
+	var idx = JSON.parse_string(FileAccess.get_file_as_string("/home/claude/wt/i18n/godot/tools/i18n/tables/index.json"))
+	var ks: Array = idx.zh.keys().slice(0, 4000)
+	DB.set_lang("zh")
+	var res = {}
+	for rep in 3:
+		var t0 = Time.get_ticks_usec()
+		for r in 10:
+			for s in ks: DB.N(s); DB.L(s)
+		var t1 = Time.get_ticks_usec()
+		var cv = Control.new(); t.get_tree().root.add_child(cv)
+		var ctx = Ctx.new(cv); ctx.font = "bold 14px sans-serif"
+		for r in 5:
+			for s in ks: ctx.measureText(s)
+		var t2 = Time.get_ticks_usec(); cv.queue_free()
+		res["NL_ms_%d" % rep] = (t1 - t0) / 1000.0; res["measure_ms_%d" % rep] = (t2 - t1) / 1000.0
+	_p("bench %s" % [res]); ok += 1
+	_done()
