@@ -365,3 +365,9 @@
 - wt/i18n 分支 i18n＝e579a92：A(d071f99)＋B(65251d7)＋C(a1c372c)＋D(efc55ee)＋p84(p90 eeafbb4) 合併零衝突；第八批 dictkey＋模板（tpl_main／tpl_fem_f）入表；build_tables 保留 B 組 old_fragments_B（新 201 條 B 模板未譯，外語用舊碎片）；覆蓋 98.9%；字型子集重出 10.65MB。
 - 發佈：prep.sh（SRCREPO=wt/i18n）→ mk_langpacks.py（唔好用 mkpatch.sh）。
 - 未做（老闆測完再定）：B 組 201 新模板翻譯、ARCH_TODO_prog 剩餘小項、中文組確認事項。
+
+## 補丁 91（2026-12-02 18:4x 上架）多語言版
+- 源 i18n dc4a756（＝hotfix60＝p78）：A/B/C/D 合併＋p89/p90＋第八批譯文；語言包四個（en 1.64MB、ko 2.87、zh_Hans 5.85、ja 6.11）按需下載，英文同 index 都改入語言包（補丁 104,478,080，上限餘 0.38MB——下個補丁一定要出新底包 0.10.3 或者再減）。
+- 驗收：打包版男女一條龍 8/0、自檢 34、full SE 0；編輯版回歸 bgm 13、market 144、bq 32、joss 76、settings 16、p90nf 10、i18n unit 289/0、shots 26/0；英文語言包模擬（剝走英文檔嘅底包→伺服器下載→掛上→英文標題）通過。
+- main 5981501；md5 32ab3eb18133c31bb193b0dd41e068f2。
+- 老闆指示：上傳後全組暫停，老闆親測。未做：B 組 201 新模板翻譯、ARCH_TODO_prog 餘項、中文組確認事項、新底包。
