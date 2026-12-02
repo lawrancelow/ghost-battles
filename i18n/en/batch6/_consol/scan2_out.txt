@@ -1,0 +1,188 @@
+## 棺材板：在棺材鋪把2槐木做成1板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。
+    b6p1 ui.fba6cf8638 Coffin Boards: made at the Coffin Shop, 2 pagoda wood into 1 board (high-Strength ghosts work faster). Blue chests drop them too. Used to build and upgrade buildings.
+    b6p6 ui.2aad039a9f Coffin Boards: the Coffin Shop turns 2 Pagoda Wood into 1 board (high-Strength ghosts work faster). Blue Chests drop them too. Used to build and upgrade buildings.
+## 糯米：村長親手收割，或派鬼怪去糯米田割稻。
+    b6p1 ui.285507b69b Sticky Rice: harvest it yourself as Village Chief, or send ghosts to the Sticky Rice Paddy.
+    b6p6 ui.86180050a5 Sticky Rice: the Village Chief harvests by hand, or send ghosts to the Sticky Rice Paddy.
+## 槐木：村長親手砍樹，或派鬼怪去伐木場伐木。
+    b6p1 ui.2737c28ffb Pagoda Wood: chop trees yourself as Village Chief, or send ghosts to the Lumber Yard.
+    b6p6 ui.a59387c1f2 Pagoda Wood: the Village Chief chops trees by hand, or send ghosts to the Lumber Yard.
+## 鬼力
+    b6p1 ui.fff1e450cc Ghost Power
+    b6p5 ui.ae92209699 · Ghost Power
+    b6p6 ui.4c2be80588 GP
+## 全部資源
+    b6p1 ui.5cd0f50fef All
+    b6p6 ui.73de94b4cb All Items
+## 任務完成：%s%s
+    b6p1 ui.2f3cd7d6ec Quest complete: %s %s
+    b6p3 ui.c2dc4c76a2 Quest complete: %s%s
+## 未開放
+    b6p2 ui.f207806f78 · Not open yet
+    b6p3 ui.f01c589eeb Locked
+## 冷卻緊
+    b6p2 ui.5a3bac3778 Cooling down
+    b6p6 ui.ee4250d9c3 recharging:
+## 冷卻中
+    b6p2 ui.b2b3288584 Cooling down
+    b6p5 ui.491423b66e Cooldown
+## 夜冷村
+    b6p2 ui.4e016151fd Bargain Bin Village
+    b6p5 ui.df24bf9a53 · Bargain Bin Village
+    b6p5 ui.26596946b1 Bargain Bin ·
+    b6p5 ui.c4e8e38815 Bargain Bin
+## 地頭
+    b6p2 ui.3748cda017 Turf
+    b6p4 ui.53bd5ef7a6 Turf bosses
+## 前排
+    b6p3 ui.19d48f4cf1 Front Row
+    b6p3 ui.af291fe843 front row
+## 後排
+    b6p3 ui.691bd4c369 Back Row
+    b6p3 ui.39fbc4dd01 back row
+## 隱身
+    b6p3 ui.da172f0bc3 隱身
+    b6p6 ui.43ce638a6e Stealth
+## 分
+    b6p3 ui.0d7416e2e2 min
+    b6p6 ui.7548d04a41 m
+## 封
+    b6p3 ui.4bcc52c184 X
+    b6p6 ui.c65089c2c9 Sealed
+## 不怕
+    b6p3 ui.6fa8d03860 不怕
+    b6p5 ui.65ac8988e2 Not scared
+## 傳訊息嚇他
+    b6p3 ui.6f95ab9e2b Text Him a Scare
+    b6p5 ui.01e3243ff7 Text Them a Scare
+## 冥幣
+    b6p3 ui.941097f650 Hell Money
+    b6p4 ui.c76f718eaa Hell $
+    b6p5 ui.fb801e778f Hell Money
+## 主線%s
+    b6p3 ui.7561164143 Main %s
+    b6p3 ui.ea2a4b036f Main%s
+## 新
+    b6p3 ui.7b8a6bebd3 新
+    b6p5 ui.85ef151719 New
+## 冤家：%s（%s）
+    b6p3 ui.0670d6db2e Frenemies: %s (%s)
+    b6p6 ui.811c5822f7 Feud: %s (%s)
+## 還沒有。去收服幾隻名鬼吧。
+    b6p3 ui.d068a553f0 None yet. Go recruit a few Famous Ghosts.
+    b6p6 ui.204a63a131 Nothing yet. Go recruit a few Famous Ghosts.
+## 小提示：箱子不會過期。先把對應的建築升高，再開，收穫更多。
+    b6p3 ui.a4cd88b76e Tip: chests never expire. Upgrade the matching building first, then open them for more loot.
+    b6p6 ui.0aa08d2588 Tip: chests never expire. Upgrade the matching building first, then open them for more.
+## 看過的劇情，可以在這裡重溫。
+    b6p3 ui.04a4690f1c Stories you've watched can be replayed here.
+    b6p6 ui.7840959f25 Rewatch story scenes you've already seen here.
+## %s升到Lv%s
+    b6p3 ui.c2c946382e %s upgraded to Lv %s
+    b6p6 ui.3c9bdeb759 %s upgraded to Lv%s
+## 鬼節宴請來了稀客%s（紫）！好評+150
+    b6p3 ui.03e374e611 The Ghost Festival Feast drew a rare guest, %s (purple)! Reviews +150
+    b6p6 ui.f90a273a8f The Ghost Festival Feast drew a rare guest: %s (purple)! Reviews +150
+## 鬼節宴賓客滿座，可惜村裡住不下了。客人留下一個紫箱就走了。好評+150
+    b6p3 ui.6c180e9db8 The Ghost Festival Feast is packed, but the village has no room left. The guest left a Purple Chest and went. Reviews +150
+    b6p6 ui.45db92fd99 The Ghost Festival Feast was packed, but the village has no room left. The guests left a Purple Chest and went on their way. Reviews +150
+## （建好民宅，遊魂才會來）
+    b6p3 ui.be78033a50 (Build a Cottage first, or the Wandering Souls won't come)
+    b6p6 ui.f7fcdc3572 (Build Cottages and Wandering Souls will come)
+## 新鬼圖鑑：已收服%d/%d。未收服的會註明在哪裡出沒。
+    b6p4 ui.7e55ed07c9 New Ghost Codex: %d/%d tamed. Untamed ghosts show where they can be found.
+    b6p6 ui.582afeb0e0 New Ghost Codex: recruited %d/%d. Unrecruited ones show where they turn up.
+## 另有%d隻未出沒
+    b6p4 ui.11aaa3c310 · %d more not yet sighted
+    b6p6 ui.38dbb8f101 %d more yet to appear
+## 已收服
+    b6p4 ui.8129ebcdbe Tamed ·
+    b6p6 ui.8bfa1e4efe Recruited
+## 帶部門出去巡邏。打倒的遊魂：送去投胎（冥幣＋執念）或遞合約收編（要編制和壽包）。部門主管和區域總監就是主線關卡。
+    b6p4 ui.c3e6a33cb7 Take your department out on patrol. Defeated Wandering Souls can be sent to reincarnate (Hell Money + obsessions) or handed a contract and recruited (costs headcount and longevity buns). Department Heads and Regional Dir
+    b6p6 ui.e1703e4279 Take your department out on patrol. Defeated Wandering Souls: send them to reincarnate (Hell Money + Obsession) or hand them a contract to recruit (needs headcount and Longevity Buns). Department heads and regional direc
+## ＋帶隊主管
+    b6p4 ui.77eb9f62a8 +Squad Leader
+    b6p6 ui.ad62dea06f + Lead Supervisor
+## 主線
+    b6p4 ui.788ac520a6 · Main
+    b6p6 ui.f70cf5348f Main
+## 選帶隊主管（最多3隻）。主管不佔編制，倒下25秒後自動歸隊。
+    b6p4 ui.4f5da5be6b Choose Squad Leaders (up to 3). Leaders don't take up headcount, and they rejoin automatically 25 seconds after going down.
+    b6p6 ui.e6b331c409 Pick lead supervisors (up to 3). Supervisors don't use headcount and rejoin 25s after going down.
+## 第
+    b6p4 ui.dae828fe4f No.
+    b6p6 ui.f495347d6a #
+## 用冥幣、棺材板和執念打造。武器、衣服、掛繩都可以隨時換給別的角色戴。加成會帶到所有玩法（鬼力）。
+    b6p4 ui.62dbd6421e Crafted with Hell Money, coffin boards and obsessions. Weapons, clothing and lanyards can be moved to another character at any time. Bonuses carry over to every mode (Ghost Power).
+    b6p6 ui.934186a245 Forged with Hell Money, Coffin Boards and Obsession. Weapons, clothing and lanyards can be swapped to other characters anytime. Bonuses carry into every mode (Ghost Power).
+## 還沒有。在下面打造。
+    b6p4 ui.7b4e67add9 None yet. Craft some below.
+    b6p6 ui.7463b7b898 None yet. Forge one below.
+## 打造
+    b6p4 ui.6191fc942a Craft
+    b6p6 ui.935f99034b Forge
+## 巡到這區才解鎖
+    b6p4 ui.138ca6d403 Unlocks when you patrol this area
+    b6p6 ui.c86197d673 Unlocks when you patrol this zone
+## 陰間版
+    b6p4 ui.fb3d4847a4 Underworld Edition
+    b6p6 ui.a3b39c6af8 Underworld Ed.
+## 開始新遊戲
+    b6p4 ui.d32f5d4b54 New Game
+    b6p6 ui.6f08827da0 Start New Game
+## 最近
+    b6p4 ui.8c73d90eca Recently
+    b6p5 ui.d274a49336 Last
+## ⚠存在感不足
+    b6p4 ui.40dc7644f3 ⚠ Low Presence
+    b6p6 ui.12f16f9e4f ⚠ Presence Shortfall
+## 打完第一章後，龐總會來跟你簽試用期合約。
+    b6p4 ui.a8e3f8c38e After you clear Chapter 1, Boss Pong will come to sign a probation contract with you.
+    b6p6 ui.8c71885170 After Chapter 1, Boss Pong will come to sign a probation contract with you.
+## 下一級：%s解鎖：%s
+    b6p4 ui.0687285ae0 Next rank: %s · Unlocks: %s
+    b6p6 ui.87a6895344 Next rank: %s Unlocks: %s
+## KPI怎樣算：每晚回陽間，每顆星10分；傳說熱度每級5分（最多25）；有驚嚇值5分；被道士請走扣5分。另外陽間地盤每日收租（每3個地盤+1），奪回被搶的地盤+4。
+    b6p4 ui.1c792dcd56 How KPI is scored: each night in the living world earns 10 per star; Legend Buzz earns 5 per level (max 25); scoring any Fright earns 5; getting driven out by a Taoist priest costs 5. Living-world turf also pays rent dai
+    b6p6 ui.d4fb9cbb51 How KPI is scored: each night in the living world, 10 pts per star; Legend Buzz 5 pts per level (max 25); 5 pts for any Scare value; -5 if a Taoist sends you packing. Plus daily rent from living-world turf (+1 per 3 turf
+## 新功能保護期：還有%s日不會流失。
+    b6p4 ui.061607f0a6 New-feature grace period: no Presence drain for %s more days.
+    b6p6 ui.7ff9883092 New-feature grace period: no loss for %s more days.
+## 龐總KPI：時限內達標有獎勵，未達標有輕微懲罰。時限只計算你在村子裡遊玩的時間。謠言：8分鐘後自行消散。
+    b6p5 ui.1069a7422d Boss Pong KPI: meet the target within the time limit for a reward; miss it for a small penalty. The time limit only counts time you spend playing in the village.Rumor: fades on its own after 8 minutes.
+    b6p6 ui.8411eeb56d Boss Pong KPI: hit the target in time for a reward; miss it for a light penalty. The timer only counts your playtime in the village. Rumors: fade on their own after 8 minutes.
+## 跳過▸▸
+    b6p5 ui.364283045f Skip >>
+    b6p6 ui.31b5620de9 Skip ▸▸
+## 還沒看過。在村子裡多玩一會兒。
+    b6p5 ui.0b91410d38 Nothing yet. Spend a little more time in the village.
+    b6p6 ui.93e89b1e7a None seen yet. Spend a bit more time in the village.
+## 陰間運動會：靠鬼自己的怪癖比賽。每項每日第一次贏過Bryan的紀錄，出賽的鬼存在感+12、全村+3、合約KPI+2、冥幣60。
+    b6p5 ui.f2c64894c3 Underworld Sports Day: ghosts compete using their own quirks. The first time each day you beat Bryan's record in an event, the competing ghost gets Presence +12, the whole village +3, Contract KPI +2, and 60 Hell Money.
+    b6p6 ui.f51c3474ce Underworld Sports Day: ghosts compete using their own quirks. The first time each day you beat Bryan's record in an event, the competing ghost gets Presence +12, the whole village +3, contract KPI +2, and 60 Hell Money.
+## 紙人
+    b6p5 ui.822d4379cb Paper Doll
+    b6p6 ui.2425f2b465 Paper dolls
+## 在
+    b6p5 ui.5a842bf311 at
+    b6p5 ui.317062dcb5 's legend in
+## 人
+    b6p5 ui.9b3247b7e4 people
+    b6p6 ui.4912771a42 ppl
+## 怕
+    b6p5 ui.dbdf919a00 Fears
+    b6p6 ui.bc1c58b84b 怕
+## 要
+    b6p5 ui.8d50d3f438 Needs
+    b6p6 ui.93e27107a1 needs
+## 建議鬼力
+    b6p6 ui.73d69334e5 Suggested GP
+    b6p6 ui.f7452dae76 Suggested Ghost Power
+## 鬼力%d
+    b6p6 ui.3b9e3604c2 GP %d
+    b6p6 ui.1ec087b05d Ghost Power %d
+## 正在輸入…
+    b6p6 ui.2b3484e8e2 is typing...
+    b6p6 ui.afffdaaf46 typing...
+groups 61

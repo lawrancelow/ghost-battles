@@ -1,6 +1,6 @@
 {
  "quest.67755a5975": "Every n units of out consumes in once; each time a workbench turns out out(lv) units, it deducts in * out(lv) / n; if there isn't enough for a full round, it waits for materials",
- "quest.887e97bfc9": "ci: which map (counting from 0) the moving village must reach before this can be built; cost: materials needed to build it",
+ "quest.887e97bfc9": "ci: which map (counting from 0) the Moving Village must reach before this can be built; cost: materials needed to build it",
  "quest.8c7bf99b1c": "Misty Valley tea leaves brewed with Dry-Well Water. When a lime rolls under the stilt house, Mae Nak stretches her arm twenty feet to fetch it, so every glass comes freshly picked.",
  "quest.626707ce46": "One raw rubber sheet wrapped around bamboo paper blows up two rings. The one doing the blowing is underwater, and needs a glass of Iced Lime Tea per ring to have enough breath. All you hear is him saying, \"Relax, it won't sink.\"",
  "names_item.42cf01c4b4": "One More Plate",

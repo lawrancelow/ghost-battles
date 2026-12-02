@@ -1,0 +1,2 @@
+dup keys across b6: 0
+groups 0
