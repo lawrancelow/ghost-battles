@@ -393,7 +393,15 @@ class Overlay extends CanvasLayer:
 		fake = false
 		target = maxf(target, lo + (hi - lo) * clampf(f, 0, 1))
 
-	func text(s: String) -> void: if status_l: status_l.text = s
+	func text(s: String) -> void:
+		if not status_l: return
+		status_l.text = s
+		if _loc == "zh_Hant" or _loc == "yue": return   # 繁中粵語：同舊版一樣
+		# [i18n2] 外語句長：縮字到放得落（最細 12）
+		var f: Font = status_l.get_theme_font("font"); var avail = get_viewport().get_visible_rect().size.x * 0.94
+		var fs = 19
+		while fs > 12 and f.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x > avail: fs -= 1
+		status_l.add_theme_font_size_override("font_size", fs)
 
 	func detail(s: String) -> void: if detail_l: detail_l.text = s
 

@@ -179,6 +179,11 @@ func all(t) -> void:
 		var w2 = {"zh_Hant": ["關", "開", "中", "即時"], "en": ["Off", "On", "Normal", "Instant"], "ja": ["オフ", "オン", "ふつう", "瞬間"], "ko": ["끔", "켬", "보통", "즉시"], "zh_Hans": ["关", "开", "中", "即时"]}[lg]
 		for x in w2: _ck(texts.has(x), "%s 設置劇情頁冇「%s」：%s" % [lg, x, texts])
 		_ck(not texts.has("Kwan") and not texts.has("関"), "%s 設置仲有姓「關」" % lg)
+		# 文字速度：外語放標題下面成行，每粒掣夠闊（唔好壓扁）；繁中照舊 50 闊放右邊
+		var ss = sp.find_child("SpeedSeg", true, false)
+		_ck((ss != null) == (lg != "zh_Hant"), "%s 文字速度版面唔啱（SpeedSeg=%s）" % [lg, ss != null])
+		if ss != null:
+			for b in ss.get_children(): _ck(b.size.x >= 60, "%s 文字速度掣太窄 %s：%.0f" % [lg, DB.tx(str(b.text)), b.size.x])
 		await _shot(t, "set_story_" + lg)
 		# 設置開住切語言：本頁即時重砌
 		if lg == "en":

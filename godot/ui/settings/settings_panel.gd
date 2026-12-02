@@ -149,7 +149,7 @@ func _row(title: String, ctrl: Control, desc := "") -> HBoxContainer:
 	var lv = VBoxContainer.new(); lv.size_flags_horizontal = Control.SIZE_EXPAND_FILL; lv.alignment = BoxContainer.ALIGNMENT_CENTER; lv.add_theme_constant_override("separation", 0)
 	var t = UIKit.label(title, 17, C_TXT, "sans", 700); lv.add_child(t); UIKit.fit(t)   # [i18n]
 	if desc != "":
-		var d = UIKit.label(desc, 12, C_DIM); d.autowrap_mode = TextServer.AUTOWRAP_ARBITRARY; lv.add_child(d)
+		var d = UIKit.label(desc, 12, C_DIM); d.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART if DB.foreign else TextServer.AUTOWRAP_ARBITRARY; lv.add_child(d)   # [i18n2] 外語按字詞斷行（英文唔好喺字中間斷）
 	hb.add_child(lv)
 	ctrl.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(ctrl)
 	_body.add_child(hb); _body.add_child(_line())
@@ -272,7 +272,14 @@ func _pc_rows() -> void:
 func _tab_story() -> void:
 	_h("劇情")
 	_lang_row()
-	_row("文字速度", _seg(PF.speed_names(), PF.text_speed, func(j): PF.set_text_speed(j), 50))   # [i18n2] 慢／中／快／即時：獨立 key（ctx.speed_*）
+	# [i18n2] 慢／中／快／即時：獨立 key（ctx.speed_*）
+	if DB.foreign:   # 外語字長：好似解析度咁，四粒掣放標題下面平均分滿成行（放喺標題右邊會壓扁）
+		var sv = VBoxContainer.new(); sv.add_theme_constant_override("separation", 6); sv.custom_minimum_size.y = 52
+		var sl = UIKit.label("文字速度", 17, C_TXT, "sans", 700); sv.add_child(sl); UIKit.fit(sl)
+		var sseg = _seg(PF.speed_names(), PF.text_speed, func(j): PF.set_text_speed(j), 0); sseg.name = "SpeedSeg"
+		sv.add_child(sseg); _body.add_child(sv); _body.add_child(_line())
+	else:
+		_row("文字速度", _seg(PF.speed_names(), PF.text_speed, func(j): PF.set_text_speed(j), 50))
 	_row("自動播放", _toggle(PF.auto_play, func(v): PF.set_auto(v)), "一句講完自動翻頁；點畫面照樣可以快進")
 
 func _set_lang(l: String) -> void:
