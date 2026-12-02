@@ -9,9 +9,9 @@ Which night?
 @@317
 The night of the big flood. They don't know anything happened to them. They're still doing whatever they were doing that night.
 @@318
-And something wants to drag them under. Go out the village gate, to the place on the map called "the Yin-Yang Border."
+And something wants to drag them under. Go out the village gate, to the place on the map called "Between Worlds."
 @@319
-Rescue Souls at the Yin-Yang Border
+Rescue Souls Between Worlds
 @@320
 At the mouth of the alley, %s (%s) is staring at you: "%s"
 @@321
@@ -25,7 +25,7 @@ Nod and Walk On
 @@325
 %s steps out from behind a grave: "%s" They say they want to come back to the village with you.
 @@326 R
-新鬼圖鑑：已收服 %d/%d。未收服的會註明在哪裡出沒。=>New Ghost Codex: %d/%d tamed. Untamed ghosts show where they can be found.
+新鬼圖鑑：已收服 %d/%d。未收服的會註明在哪裡出沒。=>New Ghost Codex: %d/%d recruited. Unrecruited ghosts show where they can be found.
 @@327
 <button class="btn wide" id="cxback">Back to Roster</button>
 @@328
@@ -40,16 +40,16 @@ Late
 )
 @@333 R
 >野鬼出沒<=>>Wild Ghosts Sighted<
-打完第一章，各處開始有野鬼出沒，打贏就可以收服。=>Clear Chapter 1 and wild ghosts start turning up all over. Beat one to tame it.
+打完第一章，各處開始有野鬼出沒，打贏就可以收服。=>Clear Chapter 1 and wild ghosts start turning up all over. Beat one to recruit it.
 @@334 R
-野鬼出沒・打贏就收服=>Wild Ghosts · Beat Them to Tame Them
-每隻野鬼第一次打贏，就會跟你回村。已收服的可以再戰，賺冥幣。日本妖怪在冥街夜市的暗巷出沒。=>Each wild ghost follows you home the first time you beat it. Tamed ghosts can be fought again for Hell Money. Japanese yokai haunt the back alley of the Ghost Street Night Market.
+野鬼出沒・打贏就收服=>Wild Ghosts · Beat Them to Recruit Them
+每隻野鬼第一次打贏，就會跟你回村。已收服的可以再戰，賺冥幣。日本妖怪在冥街夜市的暗巷出沒。=>Each wild ghost follows you home the first time you beat it. Recruited ghosts can be fought again for Hell Money. Japanese yokai haunt the back alley of the Ghost Street Night Market.
 @@335
  · %d more not yet sighted
 @@336 R
 %s需村長 Lv%s　%s=>%sNeeds Chief Lv%s · %s
 @@337
-Tamed ·␠
+Recruited ·␠
 @@338
 %s: %s appears!
 @@339
@@ -131,7 +131,7 @@ Also, departments are not to work themselves into burnout. If you do... that's y
 @@377 R
 帶部門出去巡邏。打倒的遊魂：<b>送去投胎</b>（冥幣＋執念）或<b>遞合約</b>收編（要編制和壽包）。部門主管和區域總監就是主線關卡。=>Take your department out on patrol. Defeated Wandering Souls can be <b>sent to reincarnate</b> (Hell Money + obsessions) or <b>handed a contract</b> and recruited (costs headcount and longevity buns). Department Heads and Regional Directors are the main-quest stages.
 @@378
-<span><b>Buns</b>␠
+<span><b>Longevity Buns</b>␠
 @@379 R
 <b>我的部門</b>=><b>My Department</b>
 >裝備房<=>>Gear Room<

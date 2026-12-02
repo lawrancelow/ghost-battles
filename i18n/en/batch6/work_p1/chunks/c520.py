@@ -105,7 +105,7 @@ T={
 623:"Guarding the village from raids",
 624:"[center][color=%s]%s%s/min[/color][/center]",
 625:"Joss Furnace parcels from the living",
-626:"Selling materials to Paper Fai (All)",
+626:"Selling materials to Paper Fai (All Items)",
 627:"Selling goods at the Overworked Ghost Market",
 628:"Clearing stages",
 629:"Opening purple chests",

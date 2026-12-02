@@ -1,4 +1,4 @@
-# 《過勞鬼大作戰》英文術語表 (EN Glossary) v6 — 2026-12-02（第五批跨 part 統一後；v5 第四批統一；v4 第三批統一；v3 跨批同步；v2 2026-11-30）
+# 《過勞鬼大作戰》英文術語表 (EN Glossary) v7 — 2026-12-02（第六批介面跨 part 統一後；v6 第五批統一；v5 第四批統一；v4 第三批統一；v3 跨批同步；v2 2026-11-30）
 
 > 狀態：**定** = 英文組定譯；**提** = 提案，人名／遊戲名等要老闆拍板；**待** = 未見上下文，等程序組抽字後補。
 > 改動任何「定」條目都要同步通知審稿和其他語種組。
@@ -31,7 +31,7 @@
 | 中文 | 英文 | 短版 (UI) | 狀態 | 理由 |
 |---|---|---|---|---|
 | 冥幣 | **Hell Money**（不加 s） | Hell $ | 定 | 英文世界真實叫法，紙錢上印 "Hell Bank Note"，本身就好笑 |
-| 好評 | **good reviews** | Reviews ★ | 定 | 打工＋評分文化，跟「五星好評」一致 |
+| 好評 | **good reviews** | Reviews（介面共用 key＝**Reviews**，唔加 ★） | 定（v7） | 打工＋評分文化，跟「五星好評」一致。**亂葬崗依賴鎖（D36）**：介面「好評」＝Reviews 唔准改，改咗要重跑 batch6/work_p4/gycheck.py |
 | 五星好評 | **five-star rating** | — | 定 | |
 | 陰兵 | **ghost troops** | Troops | 定 | |
 | 戰力 | **Power** | Power | 定 | 手遊通用 |
@@ -40,7 +40,7 @@
 | 陽間包裹 | **parcels from the living** | Parcels | 定 | |
 | 紙紮 | **paper effigy**（物件）／**paper offerings**（店／行業） | — | 定 | 學術及新聞通行講法 |
 | 衣箱 | **Wardrobe** | Wardrobe | 定 | |
-| 全部資源 | **All**（暫定短版；備選 Items / Stock） | All | 提 | 頂欄按鈕實測約 49px、12 號字，"All Resources" 放不下。**程序組請量寬度後定稿**；教學句（hui_meet #31）和 onboard/need.gd 提示要用同一字串 |
+| 全部資源 | **All Items**（頂欄按鈕 main.gd:500 兩行「All⏎Items」） | All⏎Items | 定（v7） | 頁標題、教學句（「點頂欄 "All Items"」）、第三批名片句全部跟按鈕。勿用：單字 "All"（filter chip「全部」＝All 係另一個掣） |
 | 收貨部 | **buying counter** | — | 定 | |
 | 派遣 | **Dispatch** | Dispatch | 定 | |
 | 任務 / 主線 | **Quest / Main quest** | Quest | 定 | |
@@ -310,7 +310,7 @@ Ghost Fire、Fox Spirit、White-Haired Jiangshi、Unrotting Bones、Ghost Wall�
 | 中文 | 英文 | 備註 |
 |---|---|---|
 | 嚇氣 | Fear | 跟 batch1 Fear Drain |
-| 霸體／隱／分身／迷魂／屍變 | Unstoppable／Stealth／Clone／charm／Reanimating | 機制 dict_key 照留中文，顯示層程序組對應 |
+| 霸體／隱／分身／迷魂／屍變 | Unstoppable／Stealth／Clone／**confusion (Confused)**／Reanimating | 機制 dict_key 照留中文，顯示層程序組對應。v7：迷魂＝Confused（D34），迷惑先係 Charmed；舊 charm 已清 |
 | 腳軟 | weak in the knees（狀態） | 勿用 weak at the knees；程序組同戰鬥 UI 狀態名對齊 |
 | 斬殺 | finish off／execute | |
 | 七品 | Seventh Rank（標題）／seventh rank | 唔用 Seventh Grade |
@@ -439,7 +439,7 @@ Ghost Fire、Fox Spirit、White-Haired Jiangshi、Unrotting Bones、Ghost Wall�
 | 戰鬥狀態 定身／封口／驚逃／嘲諷／護盾／斬殺／大招／讀條 | root／silence／flee in fear／taunt／shield／execute／ultimate／channel | | 程序組介面如已有狀態字串以介面為準 |
 | 免疫控制／易傷（受傷 +X%） | immune to crowd control／take +X% damage | | |
 | 屬性 力／智／武 | Strength／Intelligence／Might | | 嚇功＝Scare；陰氣＝yin energy；巡陰＝Night Patrol |
-| 機制警告 MECH | 再生 Regen／分身 clones／反傷 reflect damage (thorns)／召喚 minion／嚇氣光環 Fear Aura／屍變 rises again／散骨 bone-scatter／殼 Shell／突襲 ambush／迷魂 charm／隱 invisible／霸體 Unstoppable／飛 Airborne | | 軍團主題用短版：Regen / Lifesteal、Drag / Rush、Thorns / Fears Fire 等 |
+| 機制警告 MECH | 再生 Regen／分身 clones／反傷 reflect damage (thorns)／召喚 minion／嚇氣光環 Fear Aura／屍變 rises again／散骨 bone-scatter／殼 Shell／突襲 ambush／迷魂 confusion（D34，狀態名 Confused；迷惑＝Charmed）／隱 invisible／霸體 Unstoppable／飛 Airborne | | 軍團主題用短版：Regen / Lifesteal、Drag / Rush、Thorns / Fears Fire 等 |
 | 洩氣 | deflate | | |
 | 拔營／分村／地頭王 | Break Camp（動作 breaking camp）／branch village／turf boss | | |
 | 市集考核 | Market Inspection N | | |
@@ -495,3 +495,79 @@ Ghost Fire、Fox Spirit、White-Haired Jiangshi、Unrotting Bones、Ghost Wall�
 | 本將軍／本王／朕 | this general／this prince／Our（帝王第一人稱複數） | | 本官＝this official |
 | 時間溫度 | 36-degree Celsius heat；4 degrees | ° 符號 | 字型冇 ° |
 
+## K. 第六批（介面 ui p1–p6）新定譯名（統籌 12-02 跨 part 統一後，定）
+
+> 依據 DECISIONS 34–36、六份 notes／review、batch6/CONSOLIDATE.md。「勿用」欄＝第六批或之前出現過、已統一走嘅譯法，之後任何批次唔好再用。介面窄位用「短版」。
+
+### K1. 老闆／統籌定案（D34、D36）
+| 中文 | 英文 | 短版 | 勿用 | 備註 |
+|---|---|---|---|---|
+| 回陽間（玩法名、標題、按鈕） | **Back to the Living World** | To the Living（只限窄位） | Living World · …（標題漏 Back to）、Go: Back to… | 句子入面照講 the living world；「出發，回陽間」按鈕＝Head Back to the Living World；回陽間・夜班＝Back to the Living World · Night Shift |
+| 陽間站崗（玩法名） | **Living-World Sentry**；站崗＝sentry duty／post ghosts on guard | Sentry | **Living-World Patrol**、Patrol（指站崗時）、patrols | batch1 names_item 已改；站崗守則＝Sentry Rule；陽間地盤・站崗＝Living-World Turf · Sentry；陽間街・站崗＝Living-World Street · Sentry。Patrol 只留畀巡陰／巡邏 |
+| 樓裡有鬼（玩法名） | **Haunted Building** | | Ghost in the Building、Haunted Floors | |
+| 鬼力 | **Ghost Power** | GP（tower 頭像 pill、juice 數字等窄位） | ghost power（細楷） | 第四批鬥嘴句 16 條已改大寫 |
+| 品級六階（品） | **Common Soul／Spirit／Wraith／Ghost King／Nether Lord／Shadow Emperor**；品級＝**Tier** | | grade（指品時） | 下品／中品／上品＝Low／Mid／High（grade）；「每品分下中上」＝Each tier has Low, Mid and High grades；框色灰藍紫金 |
+| 迷魂／迷惑（狀態） | **Confused**（confusion）／**Charmed** | | charm（指迷魂時） | 第三、五批 6 處 charm 已改 confusion／confused |
+| 鬼潮 | **ghost wave**（迎戰鬼潮＝Face the Ghost Wave；鬼潮頭目＝Ghost Wave Leader） | | Ghost Tide | 陰潮入夜＝Yin Tide at Night、夜潮＝night rush 另計 |
+| 名聲（市集） | **Fame** | | Reputation | batch1 名聲等級＝Fame Level |
+| 移動村 | **Moving Village** | | Mobile Village、traveling village | 移動村開工（崗位）＝Moving Village Duty |
+| 雜鬼 | **stray ghost(s)**；雜鬼名額＝Stray ghost slots；祭壇分頁「招雜鬼」＝Stray Ghosts | | generic ghost、common ghost、Commons、some random ghost | 同散魂 Stray Souls、孤魂 lost soul 分開 |
+| 帶隊主管 | **Squad Leader(s)**（主管＝Leaders） | | Team Lead（指帶隊主管時）、Lead Supervisor | batch2 任務句已改；Team Lead 只係職級（主任）／組長 |
+| 招降／收服（我方招名鬼、野鬼） | **Recruit／Recruited**（未收服＝not recruited） | | Tamed、tame、subdue（指我方時）、win them over | tower.gd 鬼被道士「收服」＝subdued（另一意思，照留）；酒館「招」普通鬼＝Hire |
+| 陰陽交界 | **Between Worlds**（去陰陽交界救人＝Rescue Souls Between Worlds） | | the Yin-Yang Border | 全庫只第六批有（4:2 多數）；亦避開陰陽通關署＝Underworld Border Control |
+| 子時（時段） | **Witching Hour**；子時→丑時→寅時＝Witching Hour → 1-3 AM → 3-5 AM；子時到寅時（上班時間）＝11 p.m. to 5 a.m. | | Hour of the Rat | batch1 子時＝Witching Hour |
+| 壽包 | **Longevity Buns**（標籤大寫；句中 longevity buns 可） | | Buns（單用指壽包時） | 普通包子＝Plain Bun(s) |
+| 三分／七分／十分（快樂指數） | **3 out of 10／7 out of 10／10 out of 10** | | Three／Seven／Ten | Bryan 投籃「三分！」＝Three!（籃球三分波，唔同嘢） |
+| 胖（vfx_cat 圖示，底本錯字） | **Boss Pong**（＝龐總） | | Fatty | 中文組確認底本 |
+| Mae Nak 待機「摘芒果」 | **Reach for a Lime** | Reach for a Mango | | D5／D18；中文底本交中文組改 |
+| 亂葬崗依賴鎖 | 下一位＝**Next, Please**；好評＝**Reviews** | | | 改任何相關 key 必須重跑 batch6/work_p4/gycheck.py（0 不符先算數） |
+
+### K2. 系統、建築、介面
+| 中文 | 英文 | 勿用 | 備註 |
+|---|---|---|---|
+| 全部資源（頂欄按鈕／頁標題） | All Items（按鈕兩行 All⏎Items） | All（指全部資源時） | 見 B 表 |
+| 鬼宅（建築、介面） | Haunted House | | 故事描述照 A 表細楷 the haunted house |
+| 祭壇（招魂台） | Summoning Altar（短稱 the Altar） | Summoning Platform | batch1 招魂台 |
+| 陰兵兵營／防衛隊長／清剿隊長 | Ghost Troop Barracks（Barracks）／Defense Captain／Sweep Captain | | 野外清剿＝Wild Sweep；待命＝Standby；攻佔＝Takeover（兵營）／Capture（出擊） |
+| 分村／管事／幫工 | branch village／Head／Helper | | 管事避開職級 Manager |
+| 孤魂 | **lost soul(s)** | stray soul（指孤魂時） | 全庫多數；Stray Souls 留畀散魂 |
+| 魂魄／散魂／精魄／冥火 | Souls（貨幣名大寫）／Stray Souls／Essence／Netherfire | | 主魂／副魂＝Primary／Secondary；本鬼魂魄＝own souls |
+| 招降／升職／融合／突破／分解 | Recruit／Promote／Fuse／Breakthrough／Dismantle | | 祭壇分頁 |
+| 職業 坦克／戰士／刺客／射手／法師／輔助（醫） | Tank／Warrior／Assassin／Marksman／Mage／Support（Healer） | | |
+| 陣容／一鍵上陣／軍師／王牌／王牌技 | Lineup／Auto Team／Strategist／Ace／Ace Skill | | 天生王牌＝born ace |
+| 羈絆／冤家／和好／死對頭／同仇敵愾 | Bonds／**Frenemies**／Made Up／Archrivals／**United Front** | Feud(s)、United front、United against a common foe | 收服劇情・冤家＝Recruitment Stories · Frenemies |
+| 職級 試用／正式／主任／合夥人 | Temp Ghost／Permanent Ghost／Team Lead／Partner Ghost | | 駐點主任＝Office Head（另一職位） |
+| 據點／駐點辦事處／圈 | Stronghold／Field Office／Ring；近郊／荒野／深處／絕地＝Outskirts／Wilds／Deep Wilds／Deadlands | | 反撲＝Counterattack |
+| 出擊／親征／迎擊／守村／王戰／王座重遊 | Sortie／Lead Assault／Intercept（迎擊惡鬼＝Intercept Evil Ghosts）／Defend Village／Boss Fight／Throne Rematch | Repel Evil Ghosts | 擊退惡鬼（結果）＝Evil Ghosts Repelled |
+| 魔王 | Demon King(s) | overlords | |
+| 打造（裝備房） | **Craft**（打造了＝Crafted） | Forge | 裝備房＝Gear Room |
+| 名品／絕品／專屬物 | Famous (gear)／Legendary／Signature | | J1 裝備品級 |
+| 戰鬥狀態（頭頂） | Rooted、Slow、Vulnerable、Armor Break、Wounded、Fleeing、Guard、Fear Locked、Burn、Poison、Clawed、Airborne、Dazed、ATK Up／Down、Swift、Fortified、Heal Boost、Taunting／Taunted、Sluggish、Weak in the Knees、Fright Leap、Confused、Charmed | | 屬性短寫 STR／INT／MGT |
+| 畫大餅（巡陰技能掣） | **Pie in the Sky** | Big Promises | 跟第二批任務名（Use Pie in the Sky 2 times）；掣 58px 圓，程序組量 |
+| 夥計 | Staff | | batch1 夥計打瞌睡 Staff Dozing Off |
+| 出擊兵力／建議戰力 | Sortie Power／Recommended Power | | |
+| 生產鏈／原料／半成品／頂級貨 | Production Chain／Raw Materials／Semi-Finished／Top-Tier Goods | | 開墾＝Clear Land；親手做／派人＝Make by Hand／Assign |
+| 招牌菜／領班／大單 | Signature Dish（%s Signature Dish，%s＝Bronze／Silver／Gold）／Foreman／Big order | | |
+| 走數鬼／義勇軍 | Dine-and-Dasher／Militia | | |
+| 巡陰 部門／地頭／地頭王／秘境／暗路／殘頁／地標 | Department／Turf／Turf Boss／Hidden Realm／Secret Path／Lost Pages／Landmark | | 執念＝Obsession；過勞（數值）＝Burnout；編制＝headcount |
+| 部門主管／區域總監 | Department Head／Regional Director | | 主線關卡 |
+| 夜班巡陰計劃 | Night Patrol Program | | 巡陰＝Night Patrol |
+| 存在感不足 | **Presence Shortfall**（⚠ 標籤） | Low Presence | 跟 I3 存在感不足警告；休養中／變淡中＝Resting／Fading |
+| 魂飛魄散（名單／倒數） | Scattered Souls／Soul scatters in N days | | 失憶回歸＝Returns with Amnesia；重新招魂＝Re-summon |
+| 陽間地盤／收租／奪回地盤 | Living-World Turf／rent／Retake Turf | | 見慣度＝Jadedness；嚇破膽＝Terrified；氣勢＝Morale |
+| 怪談等級 傳聞／都市傳說／經典 | Rumor／Urban Legend／Classic | | 傳說熱度＝Legend Buzz（scare_squad）；傳說名氣＝Legend Fame（street.gd hot，兩樣嘢） |
+| 驚嚇值 | 夜班結算／KPI 句＝**Scare Score**；街道裝置屬性欄＝Scare | Fright（指驚嚇值時）、Scare value | 恐懼 +N（浮字）＝Fright +N；穿崩＝Busted／Exposure；陰德＝Karma |
+| 設備／裝置（街道塔防、站崗嚇人裝置） | **prop(s)** | devices、gear（指設備時） | 設備被封＝Prop sealed!；gear 留畀裝備 |
+| 勵鬼加持／加持 | Ghost Boost／boost | | 路崗／牆崗＝Path post／Wall post |
+| 膽量（路人） | Nerve | | 羅盤保安＝Compass Security Guard（窄位浮字 Compass Guard） |
+| 陰氣（嚇人頂欄條） | Yin（Not enough Yin）；其他標籤 Yin Energy | | J1 句中 yin energy |
+| 野鬼出沒 | Wild Ghosts Sighted（・打贏就收服＝ · Beat Them to Recruit Them） | Wild Ghosts About | |
+| 新鬼圖鑑 | New Ghost Codex | | |
+| 冥街夜市攤 | Haggle Stall／Hell Money Exchange／Supper Stall | | 收藏家＝Collector |
+| 亂葬崗 | Mass Graves · Night N；碑文＝Epitaph；祭品＝Offering；送他們安息＝Lay Them to Rest | | 職業／姓／年齡／祭品顯示表交程序組（D34 同音姓） |
+| 陰間運動會 | Underworld Sports Day | | 四項：Jiangshi Long Jump／Tongue vs. Neck Tug-of-War／Ceiling Hang Endurance／Kappa Swim |
+| 茅山道士／現代捉鬼師／貧道 | Maoshan Taoist／Modern Ghost Hunter／this humble Taoist | Ghostbuster | |
+| 巡夜的（黑無常、牛頭） | on Night Watch | on Patrol | 避同 Night Patrol 混 |
+| 打工仔／四眼妹（頭像） | Wage Slave／Four-Eyes | | |
+| 社交平台戲仿 陰聞／夜遊誌／ApaKhabar | SpookFeed／Night Walk Diary／ApaKhabar | | 集團主席＝the Chairman |
+| 流暢模式／爽感特效／安全畫面模式 | Smooth Mode／Juicy Effects／Safe Display Mode | | |

@@ -18,7 +18,7 @@ T={
 656:"Goods",
 657:"Tier 3+ · Sell at the market / use for upgrades",
 658:"Currency · Troops",
-659:"All",
+659:"All Items",
 660:"Tier 1",
 661:"Tier 2",
 662:"Tier 3",

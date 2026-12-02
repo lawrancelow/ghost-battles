@@ -40,7 +40,7 @@ T={
 38:"鬼臉",
 39:"凍",
 40:"Other",
-41:"Loves pulling faces itself",
+41:"They love pulling faces themselves",
 42:"The master's contract note",
 43:"Thinks the master is back",
 44:"Mock how ugly they are",

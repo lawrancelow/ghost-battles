@@ -201,7 +201,7 @@ I'm addressing our future headcount. Whether these seats are filled next quarter
 @@550
 The Group is officially launching the Living-World Business Expansion Plan. The Underworld market is saturated. Growth has to come from the living world.
 @@551
-In human words, please.
+Say it like a human, please.
 @@552 R
 撳一下繼續 ▸=>Tap to continue ▸
 @@553
@@ -221,7 +221,7 @@ Look at the tiles. Each type of tile takes its own type of ghost. Put one in the
 @@560
 So can I place the same little ghost more than once?
 @@561
-Ordinary ghosts are a dime a dozen, so repeats are fine. The ones with names are different: three per map at most, and they can boost devices too. Scarcity creates value.
+Ordinary ghosts are a dime a dozen, so repeats are fine. The ones with names are different: three per map at most, and they can boost props too. Scarcity creates value.
 @@562 R
 <b>龐總（%d/%d）</b>=><b>Boss Pong (%d/%d)</b>
 撳一下%s ▸=>Tap: %s ▸
@@ -292,9 +292,9 @@ Once a Ghost Wall closes around them, passersby walk in circles and can't find t
 @@595
 Upgrades cost Hell Money. If you can't afford one, the button turns gray. The faster the recharge speed, the more often they strike.
 @@596
-Stray ghosts or Famous Ghosts can boost devices. Famous Ghost boosts are the strongest.
+Stray ghosts or Famous Ghosts can boost props. Famous Ghost boosts are the strongest.
 @@597
-Cardboard boxes and carts block line of sight. The Security Uncle's flashlight can shut down your devices—watch out for him.
+Cardboard boxes and carts block line of sight. The Security Uncle's flashlight can shut down your props—watch out for him.
 @@598
 Start from the ground floor and scare your way up one floor at a time. No skipping floors.
 @@599

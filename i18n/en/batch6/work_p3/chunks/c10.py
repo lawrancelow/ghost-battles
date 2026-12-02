@@ -45,7 +45,7 @@ T={
 893:"Dear, shipping fees are non-refundable. Enjoy your patrol~",
 894:"Dear, no refunds on shipping. Happy patrolling~",
 895:"Back to Battle",
-896:"Face the Ghost Tide",
+896:"Face the Ghost Wave",
 897:"Engage",
 898:"Auto ON",
 899:"Auto OFF",

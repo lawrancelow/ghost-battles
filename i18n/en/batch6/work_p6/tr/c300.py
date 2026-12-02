@@ -81,7 +81,7 @@ T={
 379:"Nobody's home on this floor",
 380:"Facing the mirror head-on, can't scare! Go around behind",
 381:"Paper stand-in!",
-382:"Compass guard nerve -1 (left: ",
+382:"Compass Guard: nerve -1 (left: ",
 383:"BOO!",
 384:" #",
 385:" Fragment",

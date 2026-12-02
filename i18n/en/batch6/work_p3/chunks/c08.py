@@ -36,7 +36,7 @@ T={
 724:"  %s-type Essence %d/%d",
 725:"Fused into %s",
 726:"【%s】fused into %s!",
-727:"Breakthrough: after reaching Partner Ghost, use this ghost's souls + Netherfire to break through star levels (★1-★5). Each star gives stats +6%; ★1 Main Skill upgrade, ★2 Secondary Skill upgrade, ★3 advanced portrait, ★4 Secondary Skill upgrade again, ★5 Main Skill upgrade again. Star caps: Common Soul 1, Spirit 3, Wraith 4, Ghost King 5. Netherfire drops from wild bosses, overlords and Ring 4 strongholds.",
+727:"Breakthrough: after reaching Partner Ghost, use this ghost's souls + Netherfire to break through star levels (★1-★5). Each star gives stats +6%; ★1 Main Skill upgrade, ★2 Secondary Skill upgrade, ★3 advanced portrait, ★4 Secondary Skill upgrade again, ★5 Main Skill upgrade again. Star caps: Common Soul 1, Spirit 3, Wraith 4, Ghost King 5. Netherfire drops from wild bosses, Demon Kings and Ring 4 strongholds.",
 728:"Next star ★%d: Own souls %d/%d  Netherfire %d/%d  Hell Money %d",
 729:"Breakthrough!",
 730:"【%s】broke through to ★%d!",

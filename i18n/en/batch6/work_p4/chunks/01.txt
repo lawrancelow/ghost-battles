@@ -72,7 +72,7 @@ Bought %s shares
 @@29
 Fortune at First Sight! You've got a good eye!
 @@30
-Bets are placed, hands off~
+No more bets~
 @@31
 Kung hei fat choy! And if you lose, don't come crying to me.
 @@32
@@ -141,7 +141,7 @@ Hell Money −%s
 @@63
 %s joined
 @@64
-Hand It to Black Impermanence on Patrol
+Hand It to Black Impermanence on Night Watch
 @@65
 Black Impermanence says, "Rare." He hands you a green chest, then puts the Hell Money in his own pocket.
 @@66
@@ -173,7 +173,7 @@ Buy a Batch
 @@79
 Thirty ghost troops line up and follow you home. One of them asks, "Do we get worker's insurance?"
 @@80
-Report Him to Ox-Head on Patrol
+Report Him to Ox-Head on Night Watch
 @@81
 Ox-Head hauls him away. On his way out, he says, "Brother, I'm just a working stiff too."
 @@82

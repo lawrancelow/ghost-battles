@@ -47,7 +47,7 @@ T={
 465:"Body goes see-through, then solid again. Golden specks float around it.",
 466:"Smell the Flower",
 467:"Bows its head to smell the flower on it, closes its eyes and smiles.",
-468:"Reach for a Mango",
+468:"Reach for a Lime",
 469:"A long arm shoots up, plucks something from the air, pulls it back and sniffs it.",
 470:"Hum and Sway",
 471:"Sways gently side to side, humming.",

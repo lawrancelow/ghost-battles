@@ -28,7 +28,7 @@
 1037	%sCounterattack
 1038	Field Office
 1039	Counterattack
-1040	Leader %s Souls +%d (%s)%s
+1040	Leader %s: Souls +%d (%s)%s
 1041	No counterattack right now
 1042	Not enough longevity buns (need %d)
 1043	On Leave
@@ -51,7 +51,7 @@
 1060	Lost it: cash box down %d%%, Office Head sent back to the village, closed until you win once
 1061	Buy Them Off with Buns (%d longevity buns)
 1062	Who should be Office Head? (They'll be moved off their current job):
-1063	No ghosts to assign. Recruit a regular ghost at the Tavern, or subdue a Famous Ghost at the Altar.
+1063	No ghosts to assign. Hire a regular ghost at the Tavern, or recruit a Famous Ghost at the Altar.
 1064	Famous Ghost
 1065	Regular Ghost
 1066	Assign Office Head

@@ -1,0 +1,334 @@
+@@150
+No need to wake me anymore
+@@151
+wake me
+@@152
+Next shift... it's all yours.
+@@153
+羅里司機
+@@154
+A million kilometers on the road, finally parked
+@@155
+parked
+@@156
+A million kilometers
+@@157
+No more traffic jams ahead
+@@158
+traffic jams
+@@159
+Engine... off.
+@@160
+收銀員
+@@161
+Here's your small change, no need to thank me
+@@162
+small change
+@@163
+no need to thank me
+@@164
+Clocking off, cash drawer counted
+@@165
+cash drawer
+@@166
+Next... there is no next.
+@@167
+銀行櫃員
+@@168
+Take a number. Next, Please
+@@169
+Take a number
+@@170
+This counter is temporarily closed
+@@171
+temporarily closed
+@@172
+This counter... is temporarily closed.
+@@173
+文員
+@@174
+Half a life of photocopying, and finally the original is filed
+@@175
+the original is filed
+@@176
+photocopying
+@@177
+Seen, no reply
+@@178
+Seen
+@@179
+This one... needs no more edits.
+@@180
+網約車司機
+@@181
+Destination: arrived
+@@182
+arrived
+@@183
+Destination
+@@184
+Passenger dropped off. Reviews appreciated
+@@185
+dropped off
+@@186
+Destination... reached.
+@@187
+小販
+@@188
+Closing the stall a bit early today
+@@189
+Closing the stall
+@@190
+a bit early
+@@191
+Sold out, come early tomorrow
+@@192
+come early tomorrow
+@@193
+Sold out... for today.
+@@194
+人事專員
+@@195
+Your resignation has been approved
+@@196
+resignation
+@@197
+approved
+@@198
+Congratulations, you're permanent now; never to be renewed
+@@199
+permanent
+@@200
+never to be renewed
+@@201
+This time, I approved it myself.
+@@202
+mahjong tiles
+@@203
+an unopened company letter
+@@204
+reading glasses
+@@205
+a can of malt drink
+@@206
+a calculator
+@@207
+chalk
+@@208
+a bunch of keys
+@@209
+an old phone
+@@210
+a 4D ticket
+@@211
+a red packet
+@@212
+blue-and-white slippers
+@@213
+Chow
+@@214
+Siew
+@@215
+Mei Ling
+@@216
+Chi Keung
+@@217
+Kwok Wah
+@@218
+Sau Ying
+@@219
+Ka Hou
+@@220
+Suk Fun
+@@221
+Wai Ming
+@@222
+Ah Ching
+@@223
+Man Kit
+@@224
+Lai Chu
+@@225
+Kam Sui
+@@226
+Yuet Ngo
+@@227
+Chun Kit
+@@228
+Po Chu
+@@229
+Tak Fook
+@@230
+Yuk Lan
+@@231
+Chun Hing
+@@232
+So Ching
+@@233
+Kin Kwok
+@@234
+Wai Man
+@@235
+My job in life: {job}.
+@@236
+Clock in, clock out, every day... My job: {job}.
+@@237
+My job in life wasn't {job}.
+@@238
+{job}? Never was one.
+@@239
+{J}'s job in life wasn't {job}.
+@@240
+{J} never held the job {job}.
+@@241
+Someone left {off} at my grave.
+@@242
+I remember {off} lying at my grave.
+@@243
+Whatever's at my grave, it isn't {off}.
+@@244
+All I remember of my epitaph is "{q}".
+@@245
+My epitaph has "{q}" in it.
+@@246 R
+>收工<=>>Clock Out<
+<b>亂葬崗・第 %s 夜</b>=><b>Mass Graves · Night %s</b>
+>規矩<=>>Rules<
+>全部退回<=>>Reset All<
+>送他們安息<=>>Lay Them to Rest<
+@@247
+My epitaph doesn't have "{q}" in it.
+@@248
+I died in my {d}.
+@@249
+My surname is {sn}.
+@@250
+Tap a soul to hear what they remember; tap a tombstone to read its epitaph. Drag each soul to their own grave (or tap a soul, then a grave). For how positions work, tap "Rules" at the top right.
+@@251
+Tonight: %d souls%s.
+@@252
+, %d graves (one isn't theirs)
+@@253
+I rest in the {row}.
+@@254
+I don't rest in the {row}.
+@@255
+I rest on the {side}.
+@@256
+I don't rest on the {side}.
+@@257
+I rest in the grave by the archway.
+@@258
+I don't rest in the grave by the archway.
+@@259
+My grave is {dir} {J}'s.
+@@260
+{J} and I rest in the same row.
+@@261
+I died {when} {J} did.
+@@262
+top row
+@@263
+center grave
+@@264
+bottom row
+@@265
+left side
+@@266
+right side
+@@267
+Everything they remember is true
+@@268
+Each night, only one arrangement works. If you get it wrong, one of your deductions went wrong.
+@@269
+Rows (high/low)
+@@270
+Top row = the top two graves (top left, top right). The center grave is a row of its own. Bottom row = the bottom two graves (bottom left, bottom right).
+@@271
+Still wrong... only %d placed correctly. Dawn is coming.
+@@272
+Sides (left/right)
+@@273
+Left side = top left, bottom left. Right side = top right, bottom right. The center grave is on neither the left side nor the right side.
+@@274
+They won't lie down. Only %d placed correctly.
+@@275
+Only %d placed correctly (not telling you which). One more chance.
+@@276
+Above / below
+@@277
+Compares rows only: the top row is above the center grave, and the center grave is above the bottom row. Graves in the same row are never above or below each other, and graves don't have to line up vertically.
+@@278
+All correct. Go on—you're off the clock.
+@@279
+Left of / right of
+@@280
+Compares sides only: the left side is to the left of the center grave, and the center grave is to the left of the right side. Graves on the same side are never left or right of each other, and graves don't have to line up horizontally.
+@@281
+Same row
+@@282
+Both graves are in the top row, or both are in the bottom row.
+@@283
+%s (%s) looks back: "Is the village... still hiring?"
+@@284
+%s (%s) wanted to stay, but the village already has a Wandering Soul. They leave you all the Hell Money they had on them.
+@@285
+The grave by the archway
+@@286
+The bottom-left grave (right next to the stone archway).
+@@287
+%s %s grave%s
+@@288
+Actually rests in the
+@@289
+Rests in the
+@@290
+—you got it right
+@@291
+Age (twenties, thirties...)
+@@292
+Year of death minus year of birth.
+@@293
+Perfect on the First Try
+@@294
+All at Rest
+@@295
+Netherworld KPI System: Zero complaints. Five-star rating.
+@@296
+Netherworld KPI System: Complaints were filed, but every case is closed.
+@@297
+Netherworld KPI System: Case unresolved. They'll be waiting here again tomorrow night.
+@@298 R
+獎勵：=>Rewards:␠
+>回村子<=>>Back to Village<
+>下一夜<=>>Next Night<
+@@299
+Died before / after
+@@300
+Compares years of death: earlier / later.
+@@301
+The "Epitaph" line on a tombstone card. Words in "quotes" appear in the epitaph exactly, word for word.
+@@302
+Chances %s%s
+@@303
+Only graves with tombstones count
+@@304
+Empty ground without a tombstone isn't a grave. Sometimes there's an extra grave whose occupant found peace long ago—it doesn't belong to any of tonight's souls.
+@@305 R
+ 站在這座墳前。=> is standing at this grave.
+@@306 R
+<i>生前</i>=><i>In life</i>
+<i>碑文</i>=><i>Epitaph</i>
+<i>祭品</i>=><i>Offering</i>
+@@307
+top left
+@@308
+那座
+@@309
+ · by the archway
+@@310
+top right
+@@311
+Offering ·␠
+@@312
+center

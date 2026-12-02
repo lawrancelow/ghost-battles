@@ -1,0 +1,80 @@
+610	Get %s to Lv%d to unlock
+611	Get %s to Lv%d to unlock
+612	Output per run
+613	Make time
+614	Make time
+615	%.1fs
+616	Price each
+617	Price each
+618	No materials needed
+619	Stock %s
+620	Have %s
+621	All to Storage
+622	Sell All
+623	Auto Route
+624	All finished goods go to storage (counter only once storage is full)
+625	All finished goods go to storage (counter only once storage is full)
+626	All finished goods go on the counter to sell
+627	Higher-tier needs first: %s uses this; store until stock reaches %s, then sell
+628	Higher-tier needs first: %s uses this; store until stock reaches %s, then sell
+629	Longevity buns: to the counter first if customers are waiting; otherwise one to storage, one for sale
+630	Longevity buns: to the counter first if customers are waiting; otherwise one to storage, one for sale
+631	Battle items: store until stock reaches %d
+632	No station uses this: all goes on the counter to sell
+633	No station uses this: all goes on the counter to sell
+634	Out of materials: need %s
+635	Reach Lv%d: %s + Quality ★%d (Milestone %d/%d)
+636	No foreman: with no staff, you tap the station yourself to start and collect
+637	No foreman: with no staff, you tap the station yourself to start and collect
+638	Auto-start, auto-collect cash, makes goods 25% faster
+639	\nNo staff right now: the foreman works slowly alone. Hire staff and several work together for far more output
+640	\nNo staff right now: the foreman works slowly alone. Hire staff and several work together for far more output
+641	Next station ready to unlock: %s
+642	Reach Lv%d to unlock the next station: %s
+643	Produce %s more to reach Lv%d (total %s/%s)
+644	Produce %s more to reach Lv%d (total %s/%s)
+645	Total output %s/%s: enough, ready to level up
+646	+%d Lv
+647	To Lv%d
+648	Not enough output\n%s more needed
+649	+ Assign Ghost
+650	Guard the Fence
+651	%s Foreman
+652	Assign Ghost: %s
+653	No ghosts to assign. Summon more at the Summoning Altar first.
+654	No ghosts to assign. Summon more at the Summoning Altar first.
+655	Idle
+656	Working in the Mobile Village (will be moved here)
+657	Working
+658	Waited too long, I'm out!
+659	Waited too long, I'm out!
+660	Stored +%s
+661	Restocked from storage +%s
+662	Customers waiting! Tap the station and switch to "Sell All"
+663	Customers waiting! Tap the station and switch to "Sell All"
+664	 reached Lv%d
+665	 reached Lv%d
+666	Income x%d!
+667	New Stall Open
+668	New Stall Open
+669	Goal Complete
+670	Income x2 is on!
+671	Income x2 is on!
+672	Speed x2 is on!
+673	Speed x2 is on!
+674	Arrived
+675	Break Camp!
+676	Night Watch Station
+677	Hell Money %d  Income/sec %.1f
+678	Funeral Procession · Overworked Ghost Market · %s (%d/%d)
+679	Goal: open all stations %d/%d  +  beat this map's main quest Boss %s
+680	  -> longevity buns
+681	  -> coffin boards
+682	  -> ghost troops
+683	%s Lv%d  Staff %d%s
+684	Unlock %d
+685	Upgrade %d
+686	Break Camp to the Next Map
+687	No idle ghosts to assign.
+688	Steamer Station
+689	Coffin Board Workshop

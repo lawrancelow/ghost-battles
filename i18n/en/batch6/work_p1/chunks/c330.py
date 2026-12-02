@@ -32,7 +32,7 @@ T={
 360:"Bobs its own head up and down twice by hand, like saying hello.",
 361:"Flex",
 362:"Arms squeeze in, chest puffs out, red fur bristles.",
-363:"Fork Back-Scratch",
+363:"Trident Back-Scratch",
 364:"Reaches the steel trident behind its back and scratches up and down, squirming with eyes half-shut in bliss.",
 365:"Roar at the Sky",
 366:"Head thrown back: \"ROAR!\" The trident thumps the ground.",

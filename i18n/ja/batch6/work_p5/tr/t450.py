@@ -1,5 +1,5 @@
 T = {
-450: "<em>%d人が苦手</em>",
+450: "<em>%d人に効く</em>",
 451: "<p class=\"desc\">%s %d/%s：%s</p>%s<button class=\"btn gold wide\" id=\"sc-go\">出発、この世へ</button>",
 452: "社長室だよ、シーッ……",
 453: "みんな、いいねとシェアよろしく！",

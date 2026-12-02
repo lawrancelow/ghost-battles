@@ -43,7 +43,7 @@ T={
 641:"Fuse",
 642:"Breakthrough",
 643:"Stray Souls",
-644:"Commons",
+644:"Stray Ghosts",
 645:"Not enough souls",
 646:"Needs Altar Lv%d",
 647:"Not enough %s",

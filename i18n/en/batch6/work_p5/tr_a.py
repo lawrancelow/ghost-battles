@@ -25,7 +25,7 @@ T={
 23:"One \"Copy that\" from Ah Fook, and the whole village works overtime with him. Penalty: village-wide work speed -15% (5 minutes).",
 24:"Me again. Don't be scared. Being scared won't help. The numbers don't go up because you're scared.",
 25:"Surprise inspection. I don't make appointments. Make one and you'd prepare. Prepare, and the numbers aren't real.",
-26:"I was just passing by. Places I pass by usually get a few layoffs on the way.",
+26:"I was just passing by. I usually lay off a few people while I'm at it.",
 27:"I'm in a good mood today, so I'm only checking the KPI. Not you.",
 28:"KPI Check",
 29:"Boss Pong: A Request",

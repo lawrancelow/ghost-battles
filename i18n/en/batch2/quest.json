@@ -116,7 +116,7 @@
  "quest.24cf476109": "Discover 1 new landmark on patrol",
  "quest.6fa0515ca3": "Ram enemies with Dash 10 times",
  "quest.351c5c0629": "Use Pie in the Sky 2 times on patrol",
- "quest.6a6ad8416e": "Have your Team Lead use skills 5 times",
+ "quest.6a6ad8416e": "Have your Squad Leader use skills 5 times",
  "quest.4aca3ea3bc": "Finish one patrol without Ah Fook going down (at least 10 KOs)",
  "quest.179b84bb82": "Dear colleague~ Today's tasks have been assigned. Can't finish them? That's fine. More will be assigned tomorrow.",
  "quest.aab38b26ca": "Dear colleague~ Per Handbook Article 7, daily tasks are voluntary. Per Article 8, skipping them requires a written self-review.",
@@ -778,5 +778,9 @@
  "quest.7e98287b23": "Mei Mei, Boss Chan's secretary: terrified of smudged makeup and ghosts in her phone. Scare her off and she'll call in a Taoist master—and burn you her favorite brand while she's at it.",
  "quest.17138dbb0d": "Siu Ching from IT: calls everything a bug. Scare her until she admits it's not a bug, and she'll burn you a blind box.",
  "quest.362547b922": "Cleaning Auntie: lights and noises don't faze her—you'll need your face and your breath. Scare her off and her son will burn you a trendy tumbler.",
- "quest.696e6d92b2": "Boss Chan, the new boss: clutches a crystal ball and blames everything on feng shui. Scare him off and he'll call in a master, then burn you lavish gifts to beg you to spare the company."
+ "quest.696e6d92b2": "Boss Chan, the new boss: clutches a crystal ball and blames everything on feng shui. Scare him off and he'll call in a master, then burn you lavish gifts to beg you to spare the company.",
+ "quest.67755a5975": "Every n units of out consumes in once; each time a workbench turns out out(lv) units, it deducts in * out(lv) / n; if there isn't enough for a full round, it waits for materials",
+ "quest.887e97bfc9": "ci: which map (counting from 0) the Moving Village must reach before this can be built; cost: materials needed to build it",
+ "quest.8c7bf99b1c": "Misty Valley tea leaves brewed with Dry-Well Water. When a lime rolls under the stilt house, Mae Nak stretches her arm twenty feet to fetch it, so every glass comes freshly picked.",
+ "quest.626707ce46": "One raw rubber sheet wrapped around bamboo paper blows up two rings. The one doing the blowing is underwater, and needs a glass of Iced Lime Tea per ring to have enough breath. All you hear is him saying, \"Relax, it won't sink.\""
 }

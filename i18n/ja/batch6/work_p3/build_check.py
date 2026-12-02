@@ -12,11 +12,12 @@ for f in sorted(glob.glob('t*.tsv')):
         tr[i]=t.replace('\\n','\n')
 out={}; probs=[]
 KEEP={'dict_key','internal_cmp'}
+KEEP_OVERRIDE={'ui.6fa8d03860'}  # 統籌 12-02 DECISIONS 36：不怕＝平気（顯示用；程序比較請用原文）
 for i,e in enumerate(d):
     if i not in tr: probs.append(('missing',i,e['zh'])); continue
     t=tr[i]
     if KEEP & set(e['flags']):
-        if t!=e['zh']: probs.append(('keep-zh',i,e['zh'],t))
+        if t!=e['zh'] and e['key'] not in KEEP_OVERRIDE: probs.append(('keep-zh',i,e['zh'],t))
     out[e['key']]=t
     if not t.strip(): probs.append(('empty',i))
     ph=lambda s: re.findall(r'%[-0-9.]*[sdf%]',s)

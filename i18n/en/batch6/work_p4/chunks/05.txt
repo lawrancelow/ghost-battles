@@ -49,13 +49,13 @@ Stray ghost slots full
 @@629
 Not enough Hell Money or longevity buns
 @@630
-<b style="color:#8a6a2a">Resting (take them to fight / give them buns to bring them back)</b>
+<b style="color:#8a6a2a">Resting (take them to fight / give them longevity buns to bring them back)</b>
 @@631
-<b style="color:#8a6a2a">Resting (fight with them or give them buns and they'll be back)</b>
+<b style="color:#8a6a2a">Resting (fight with them or give them longevity buns and they'll be back)</b>
 @@632
 <b style="color:#c0392b">Soul scatters in %s days</b>
 @@633
-<b style="color:#c0392b">⚠ Low Presence</b>
+<b style="color:#c0392b">⚠ Presence Shortfall</b>
 @@634
 <span style="color:#9a7a3a">Fading</span>
 @@635
@@ -78,7 +78,7 @@ KPI %s／%s=>KPI %s / %s
 @@642
 Next rank: <b>%s</b> · Unlocks: %s
 @@643 R
-KPI 怎樣算：每晚回陽間，每顆星 10 分；傳說熱度每級 5 分（最多 25）；有驚嚇值 5 分；被道士請走扣 5 分。另外陽間地盤每日收租（每 3 個地盤 +1），奪回被搶的地盤 +4。=>How KPI is scored: each night in the living world earns 10 per star; Legend Buzz earns 5 per level (max 25); scoring any Fright earns 5; getting driven out by a Taoist priest costs 5. Living-world turf also pays rent daily (+1 per 3 turfs), and retaking a seized turf earns +4.
+KPI 怎樣算：每晚回陽間，每顆星 10 分；傳說熱度每級 5 分（最多 25）；有驚嚇值 5 分；被道士請走扣 5 分。另外陽間地盤每日收租（每 3 個地盤 +1），奪回被搶的地盤 +4。=>How KPI is scored: each night in the living world earns 10 per star; Legend Buzz earns 5 per level (max 25); any Scare Score earns 5; getting driven out by a Taoist priest costs 5. Living-world turf also pays rent daily (+1 per 3 turfs), and retaking a seized turf earns +4.
 @@644 R
 村裡的存在感=>Village Presence
 鬼要有人記得才存在。每天自然流失 %s；回陽間一晚全村 +%s～%s，出動的鬼更多。上台講棟篤笑、打贏仗、在陰間日常出場也有少少。=>A ghost only exists while someone remembers it. Presence drains by %s each day; one night in the living world gives the whole village +%s to %s, and more for the ghosts who went. Doing stand-up, winning battles and showing up in everyday Underworld life help a little too.

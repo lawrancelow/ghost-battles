@@ -343,3 +343,5 @@
 - 第六批 介面 6588 條（簡中增量 602）：四語譯完，審稿進行中。
 - DECISIONS 共 34 條（大部分統籌裁定，冇新增要老闆拍板）；程序組事項全部記入 i18n/ARCH_TODO_prog.md。
 - 未做：程序接入（i18n 分支語言表合併、拼接碎片改整句模板、dict_key 顯示表、L()/T() 包裝）；遊戲正式名英日韓（第 29 條待老闆定）。
+- 12-02 09:xx 第六批四語審稿＋跨 part 統一完成（en 117、ja 67、ko 65 條統一改動，亂葬崗 gycheck 三語 0 不符）；第七批 84 條四語譯審完並併入 batch1/batch2（names_item 1711、names_ghost 318、quest 784）。DECISIONS 至 37 條。程序組事項見各語言 batch6/CONSOLIDATE.md 及 ARCH_TODO_prog.md；中文組：vfx_cat「胖」→龐、Mae Nak 摘芒果→青檸（待機）、第四批 7 句芒果對白待定、rb.gd 佔位對白、突破說明矛盾。
+- 12-02 08:28 老闆：背景音樂整體細聲唔好壓過音效 → [p89] Music 音軌 ×0.45（源 wt/int aa7e270），驗收中。

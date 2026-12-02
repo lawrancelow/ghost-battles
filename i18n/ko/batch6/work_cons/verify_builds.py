@@ -18,6 +18,7 @@ for p in range(1,7):
     r=subprocess.run(['python3']+CMD[p],cwd=w,capture_output=True,text=True)
     tail=(r.stdout+r.stderr).strip().split('\n')
     errs=[l for l in tail if l.startswith('ERR') or 'Error' in l or 'missing' in l and not l.startswith('src')]
+    if errs: print(f'p{p} build 訊息:', errs[:10])
     if not os.path.exists(f'{S}/ko/batch6/ui_p{p}.json'):
         print(f'p{p}: build 冇寫輸出', tail[-8:]); ok=False; continue
     a=json.load(open(f'{S}/ko/batch6/ui_p{p}.json')); b=json.load(open(f'{R}/ko/batch6/ui_p{p}.json'))

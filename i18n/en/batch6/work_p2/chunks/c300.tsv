@@ -2,10 +2,10 @@
 301	Used for: %s
 302	Conquer "%s" first
 303	Requires "%s" at Lv%d (can only be built in this zone)
-304	Mobile Village: %d stations
+304	Moving Village: %d stations
 305	Produces: %s (Tier 1 Raw Material)%sOutput per slot x%.1f  Slots %d  Now %s +%.1f/min
 306	Uses: %s x2 -> %s x1%sSlots %d  Now %s +%.1f/min (uses %s %.1f/min)%sBlue chests can give %s %d
-307	Uses: %s x1 -> %s x2%sSlots %d  Now %s +%.1f/min (uses %s %.1f/min)%s%s become %s once sent to the Mobile Village's "Sighing Steamer"
+307	Uses: %s x1 -> %s x2%sSlots %d  Now %s +%.1f/min (uses %s %.1f/min)%s%s become %s once sent to the Moving Village's "Sighing Steamer"
 308	Clear Land
 309	Depends on ghost level
 310	%s cleared! You can assign ghosts
@@ -49,8 +49,8 @@
 348	Unlocks on Map %d, "%s"
 349	This station doesn't have it yet
 350	This station doesn't have it yet
-351	Mobile Village "%s" isn't open yet
-352	Mobile Village "%s" isn't open yet
+351	Moving Village "%s" isn't open yet
+352	Moving Village "%s" isn't open yet
 353	"%s" isn't built in the Backyard yet
 354	"%s" isn't built in the Backyard yet
 355	Nowhere to make it yet
@@ -67,8 +67,8 @@
 366	All gathered by Backyard gathering buildings
 367	Made from raw materials by Backyard processing buildings
 368	Made from raw materials by Backyard processing buildings
-369	Made at Mobile Village stations from the tier below
-370	Made at Mobile Village stations from the tier below
+369	Made at Moving Village stations from the tier below
+370	Made at Moving Village stations from the tier below
 371	 | %d total, %d unlocked
 372	Nothing on this tier yet.
 373	Nothing on this tier yet.
