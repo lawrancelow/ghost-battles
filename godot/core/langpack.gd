@@ -40,7 +40,7 @@ func usable(loc: String) -> bool:
 	return _have_files(loc)
 
 func _have_files(loc: String) -> bool:
-	return FileAccess.file_exists("res://data/i18n/%s.json.br" % loc) and ResourceLoader.exists("res://fonts/i18n/%s/sans_r.woff2" % loc)
+	return FileAccess.file_exists("res://data/i18n/%s.json.br" % loc) and ResourceLoader.exists("res://fonts/i18n/%s/sans_r.woff2" % ("latin" if loc == "en" else loc))
 
 func _state() -> Dictionary:
 	var p = DIR + "/state.json"
