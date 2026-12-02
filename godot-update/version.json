@@ -58,16 +58,40 @@
   },
   "0.10.2": {
    "android": {
-    "ver": 90,
-    "file": "p_0102_android_90.pck",
-    "md5": "1193856f4c0ffc7cc8184b4cb4e201e9",
-    "size": 101872000
+    "ver": 91,
+    "file": "p_0102_android_91.pck",
+    "md5": "32ab3eb18133c31bb193b0dd41e068f2",
+    "size": 104478080
    },
    "linux": {
-    "ver": 90,
-    "file": "p_0102_linux_90.pck",
-    "md5": "1193856f4c0ffc7cc8184b4cb4e201e9",
-    "size": 101872000
+    "ver": 91,
+    "file": "p_0102_linux_91.pck",
+    "md5": "32ab3eb18133c31bb193b0dd41e068f2",
+    "size": 104478080
+   }
+  }
+ },
+ "lang": {
+  "0.10.2": {
+   "lang_0102_zh_Hans_4f0b3351.pck": {
+    "loc": "zh_Hans",
+    "md5": "4f0b3351131fe245c247199f01ceadb0",
+    "size": 5850656
+   },
+   "lang_0102_ja_5ecc8434.pck": {
+    "loc": "ja",
+    "md5": "5ecc8434544e0330ac53201015df9eab",
+    "size": 6113568
+   },
+   "lang_0102_ko_94e906d3.pck": {
+    "loc": "ko",
+    "md5": "94e906d3eda666990e61b2e1811f2741",
+    "size": 2873760
+   },
+   "lang_0102_en_214b7255.pck": {
+    "loc": "en",
+    "md5": "214b7255f59dc41340484849632c67f7",
+    "size": 1644000
    }
   }
  }
