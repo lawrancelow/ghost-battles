@@ -1,0 +1,400 @@
+#1000 ui.108bdd23c8 [concat_fragment,placeholder] 
+  ZH: '同仇敵愾 %s＋%s：開場能量 +25'
+  YUE: ''
+  @native/bonds.gd:291: msgs.append("同仇敵愾 %s＋%s：開場能量 +25" % [gname(F.a), gname(F.b)])
+#1001 ui.07ab88fd5f [concat_fragment,placeholder] 
+  ZH: '死對頭同隊 %s／%s：攻擊 −3%%'
+  YUE: ''
+  @native/bonds.gd:294: msgs.append("死對頭同隊 %s／%s：攻擊 −3%%" % [gname(F.a), gname(F.b)])
+#1002 ui.eafffb0926 [] 
+  ZH: '吵架中'
+  YUE: ''
+  @native/bonds.gd:317: out.append("冤家：%s（%s）" % [gname(o), END_ZH[f.end] if J.t(f.get("end")) else "吵架中"])
+#1003 ui.ccb912df07 [concat_fragment,placeholder] 
+  ZH: '<h4 class="stand-h">收服劇情・冤家</h4><p class="desc">收服名鬼後會上演入村劇情；有些鬼天生不和，日後會吵起來（%d/%d）。</p><div class="slist">'
+  YUE: ''
+  @native/bonds.gd:353: var h = "<h4 class=\"stand-h\">收服劇情・冤家</h4><p class=\"desc\">收服名鬼後會上演入村劇情；有些鬼天生不和，日後會吵起來（%d/%d）。</p><div class=\"slist\">" % [fds.size(), _feuds().size()]
+#1004 ui.ccfe27504a [concat_fragment,placeholder] 
+  ZH: '<button class="btn wide" data-brec="%s">%s入村</button>'
+  YUE: ''
+  @native/bonds.gd:354: for k in rec: h += "<button class=\"btn wide\" data-brec=\"%s\">%s入村</button>" % [k, gname(k)]
+#1005 ui.0670d6db2e [concat_fragment,placeholder] 
+  ZH: '<button class="btn wide" data-bfeud="%s">冤家：%s（%s）</button>'
+  YUE: ''
+  @native/bonds.gd:357: h += "<button class=\"btn wide\" data-bfeud=\"%s\">冤家：%s（%s）</button>" % [J.str(F.id), J.str(T(F.title)), END_ZH[f.end] if J.t(f.get("end")) else "吵架中"]
+#1006 ui.d068a553f0 [] 
+  ZH: '<p class="desc">還沒有。去收服幾隻名鬼吧。</p>'
+  YUE: ''
+  @native/bonds.gd:358: h += ("" if rec.size() + fds.size() > 0 else "<p class=\"desc\">還沒有。去收服幾隻名鬼吧。</p>") + "</div>"
+#1007 ui.7cd47d65fe [] 
+  ZH: '和好'
+  YUE: ''
+  @native/bonds.gd:9: const END_ZH := {"friends": "和好", "rivals": "死對頭", "united": "同仇敵愾"}
+#1008 ui.d41ba20cb7 [] 
+  ZH: '死對頭'
+  YUE: ''
+  @native/bonds.gd:9: const END_ZH := {"friends": "和好", "rivals": "死對頭", "united": "同仇敵愾"}
+#1009 ui.c19d53f6d6 [] 
+  ZH: '同仇敵愾'
+  YUE: ''
+  @native/bonds.gd:9: const END_ZH := {"friends": "和好", "rivals": "死對頭", "united": "同仇敵愾"}
+#1010 ui.12b398fe17 [] 
+  ZH: '新同事'
+  YUE: ''
+  @native/chatter.gd:136: if not J.t(nn): nn = "新同事"
+#1011 ui.bb3e1c7f3c [concat_fragment] 
+  ZH: '新鬼入村・'
+  YUE: ''
+  @native/chatter.gd:324: J.sp(_q(el, ".gj-t"), "textContent", "新鬼入村・" + J.str(J.gp(g, "name")) + (("（" + J.str(a.label) + "）") if a != null else ""))
+#1012 ui.3279105654 [concat_fragment] 
+  ZH: '性格：'
+  YUE: ''
+  @native/chatter.gd:440: J.sp(el, "textContent", "性格：" + J.str(a.label) + "　「" + sample(g) + "」")
+#1013 ui.bd31cc0b7b [] 
+  ZH: '叮！'
+  YUE: ''
+  @native/daily_hero.gd:534: ctx.save(); ctx.translate(bx, by); ctx.scale(pop, pop); say(ctx, "叮！", 0, 0, s * 0.13, "#d8402e", bk, -dr * s * 0.1, s * 0.2); ctx.restore()
+#1014 ui.f7c90d0a0b [] 
+  ZH: '老闆：今晚加班'
+  YUE: ''
+  @native/daily_hero.gd:538: say(ctx, "老闆：今晚加班", cx, y, s * 0.1, "#3a2a2e", mk, pp.x + dr * s * 0.08, pp.y - s * 0.02)
+#1015 ui.8d0dba23f9 [] 
+  ZH: '唉——'
+  YUE: ''
+  @native/daily_hero.gd:541: crayonText(ctx, "唉——", m.x + dr * s * (0.5 + sk * 0.08), m.y - s * 0.12 + sk * s * 0.04, s * 0.17, "#cfe0ff", cl(bell(at, 4.75, 6.1) * 2))
+#1016 ui.80f8a7a505 [] 
+  ZH: '啵'
+  YUE: ''
+  @native/daily_hero.gd:598: crayonText(ctx, "啵", n.x + dr * s * 0.18, n.y + s * 0.02 - pk * s * 0.05, s * 0.13, "#cdeeff", cl(bell(at, 0.02, 0.5) * 2))
+#1017 ui.b1a71f49ec [] 
+  ZH: '抓到！'
+  YUE: ''
+  @native/daily_plaza.gd:680: ch["fxTxt"] = {"s": "抓到！", "t": 0.0}; G["pause"] = 1.0
+#1018 ui.832d639a9e [] 
+  ZH: '嗯……'
+  YUE: ''
+  @native/daily_town.gd:577: var h = S.P(0.6, 0.15); text(S, h[0] + S.fs * S.W * 0.2, h[1] - S.H * 0.08, "嗯……", S.H * 0.11, bump(t, 1.0, 1.3, 2.6) * k)
+#1019 ui.353830593d [] 
+  ZH: '嗯～'
+  YUE: ''
+  @native/daily_town.gd:653: headA = S.fs * (0.1 - up * 0.1) + chew * 0.04 + look * 0.18; tt = "嗯～" if t < 1.9 else "……"; ta = bump(t, 1.1, 1.3, 2.0) + bump(t, 2.0, 2.2, 2.7) * 0.8; clip = 
+#1020 ui.f54b659bf9 [] 
+  ZH: '喂？'
+  YUE: ''
+  @native/daily_town.gd:740: var sd = z0(J.gp(pr, "seed")); var q = jm(t * 0.5 + sd, 1); var lines = J.iter(J.gp(pr, "lines")) if J.t(J.gp(pr, "lines")) else ["喂？", "收到收到", "在路上了"]
+#1021 ui.f2854ec0e6 [] 
+  ZH: '收到收到'
+  YUE: ''
+  @native/daily_town.gd:740: var sd = z0(J.gp(pr, "seed")); var q = jm(t * 0.5 + sd, 1); var lines = J.iter(J.gp(pr, "lines")) if J.t(J.gp(pr, "lines")) else ["喂？", "收到收到", "在路上了"]
+#1022 ui.0de8686e80 [] 
+  ZH: '在路上了'
+  YUE: ''
+  @native/daily_town.gd:740: var sd = z0(J.gp(pr, "seed")); var q = jm(t * 0.5 + sd, 1); var lines = J.iter(J.gp(pr, "lines")) if J.t(J.gp(pr, "lines")) else ["喂？", "收到收到", "在路上了"]
+#1023 ui.ffb2a15a3c [] 
+  ZH: '不好意思'
+  YUE: ''
+  @native/daily_town.gd:759: var pr = a.o.get("prop"); var tt = J.str(J.gp(pr, "sorry")) if J.t(pr) and J.t(J.gp(pr, "sorry")) else "不好意思"
+#1024 ui.e214380fea [] 
+  ZH: '哦？'
+  YUE: ''
+  @native/daily_town.gd:769: var tp = S.P(0.5, 0); text(S, tp[0] + S.fs * S.W * 0.2, tp[1] - S.H * 0.08, "哦？", S.H * 0.13, inq * k)
+#1025 ui.9ebd9fa149 [] 
+  ZH: '陽間站崗中'
+  YUE: ''
+  @native/game.gd:1255: if ps == "street" or ps.begins_with("boss:"): return "陽間站崗中"
+#1026 ui.6e8f88342c [] 
+  ZH: '樓裡有鬼出更中'
+  YUE: ''
+  @native/game.gd:1256: if ps.begins_with("tower"): return "樓裡有鬼出更中"
+#1027 ui.2b4d88ab4c [] 
+  ZH: '出外工作中'
+  YUE: ''
+  @native/game.gd:1257: return "出外工作中"
+#1028 ui.71a36607f3 [] 
+  ZH: '好評 MAX'
+  YUE: ''
+  @native/game.gd:1284: p(_q("#exptxt"), "textContent", "好評 MAX" if J.num(S.lv) >= 20 else "好評 %s/%s" % [_c("fmt", [S.exp]), _c("fmt", [need])])
+#1029 ui.b203202455 [concat_fragment,placeholder] 
+  ZH: '好評 %s/%s'
+  YUE: ''
+  @native/game.gd:1284: p(_q("#exptxt"), "textContent", "好評 MAX" if J.num(S.lv) >= 20 else "好評 %s/%s" % [_c("fmt", [S.exp]), _c("fmt", [need])])
+#1030 ui.f1e4146158 [concat_fragment,placeholder] 
+  ZH: '<b>主線</b><span>%s</span><em>%s/%s</em>'
+  YUE: ''
+  @native/game.gd:1292: p(qb, "innerHTML", "<b>主線</b><span>%s</span><em>%s/%s</em>" % [J.str(J.gp(q, "text")), J.str(minf(a, b)), J.str(b)]); _cls(qb, "toggle", ["done", a >= b])
+#1031 ui.ea2a4b036f [concat_fragment,placeholder] 
+  ZH: '<b>主線</b><span>%s</span>'
+  YUE: ''
+  @native/game.gd:1293: else: p(qb, "innerHTML", "<b>主線</b><span>%s</span>" % ("第一季完。村子由你慢慢經營。" if J.t(S.get("ended")) else "—"))
+#1032 ui.448850b41d [concat_fragment,placeholder] 
+  ZH: '其他建築最高可升到 Lv %s'
+  YUE: ''
+  @native/game.gd:1327: "house": return L.call("其他建築最高可升到 Lv %s" % J.str(S.bld.house))
+#1033 ui.3f4bd968bc [concat_fragment,placeholder] 
+  ZH: '每崗產量 ×%s\u3000崗位 %s\u3000目前 槐木 +%s/分'
+  YUE: ''
+  @native/game.gd:1328: "wood": return L.call("每崗產量 ×%s　崗位 %s　目前 槐木 +%s/分" % [_tofix(J.mc(F, "mult", ["wood"])), J.str(J.mc(F, "slots", ["wood"])), _tofix(r.wood)])
+#1034 ui.6fe50940c7 [concat_fragment,placeholder] 
+  ZH: '每崗產量 ×%s\u3000崗位 %s\u3000目前 糯米 +%s/分'
+  YUE: ''
+  @native/game.gd:1329: "rice": return L.call("每崗產量 ×%s　崗位 %s　目前 糯米 +%s/分" % [_tofix(J.mc(F, "mult", ["rice"])), J.str(J.mc(F, "slots", ["rice"])), _tofix(r.rice)])
+#1035 ui.f63ef31ad4 [concat_fragment,placeholder] 
+  ZH: '崗位 %s\u3000目前 棺材板 +%s/分（耗槐木 %s/分）<br>藍箱可開出 棺材板 %s'
+  YUE: ''
+  @native/game.gd:1330: "plank": return L.call("崗位 %s　目前 棺材板 +%s/分（耗槐木 %s/分）<br>藍箱可開出 棺材板 %s" % [J.str(J.mc(F, "slots", ["plank"])), _tofix(r.planks), _tofix(r.woodUse), J.str(J.gp(J.m
+#1036 ui.ef5b63abb5 [concat_fragment,placeholder] 
+  ZH: '崗位 %s\u3000目前 普通包子 +%s/分（耗糯米 %s/分）<br>普通包子送去移動村「嘆氣蒸籠」先蒸得成壽包<br>綠箱可開出 壽包 %s'
+  YUE: ''
+  @native/game.gd:1331: "bun": return L.call("崗位 %s　目前 普通包子 +%s/分（耗糯米 %s/分）<br>普通包子送去移動村「嘆氣蒸籠」先蒸得成壽包<br>綠箱可開出 壽包 %s" % [J.str(J.mc(F, "slots", ["bun"])), _tofix(r.get("bao", 0.0)), _to
+#1037 ui.46c656fb33 [concat_fragment,placeholder] 
+  ZH: '雜鬼名額 %s\u3000遊魂自願當陰兵 +%s/分\u3000陰兵上限 %s'
+  YUE: ''
+  @native/game.gd:1333: "home": return L.call("雜鬼名額 %s　遊魂自願當陰兵 +%s/分　陰兵上限 %s" % [fm.call("rosterCap"), _tofix(r.troops), _c("fmt", [J.mc(F, "troopCap", [])])])
+#1038 ui.1221cdd80c [concat_fragment,placeholder] 
+  ZH: '練習速度 ×%s\u3000崗位 %s\u3000耗普通包子 %s/分<br>嚇功越高：回陽間招式更嚇人、更省陰氣；戰鬥嚇法更痛。'
+  YUE: ''
+  @native/game.gd:1336: var h = L.call("練習速度 ×%s　崗位 %s　耗普通包子 %s/分<br>嚇功越高：回陽間招式更嚇人、更省陰氣；戰鬥嚇法更痛。" % [_tofix(J.mc(F, "mult", ["camp"])), J.str(J.mc(F, "slots", ["camp"])), _tofix(r.bunUs
+#1039 ui.69ad4ba7c0 [concat_fragment,placeholder] 
+  ZH: '%s 嚇功 Lv%s%s'
+  YUE: ''
+  @native/game.gd:1341: parts.append("%s 嚇功 Lv%s%s" % [J.str(g.name), J.str(lv), ("（%s/%s）" % [J.str(floor(J.num(J.mc(RW, "drillXp", [g.k])))), J.str(nx)]) if J.t(nx) else "（滿）"])
+#1040 ui.4c7792afd9 [] 
+  ZH: '（滿）'
+  YUE: ''
+  @native/game.gd:1341: parts.append("%s 嚇功 Lv%s%s" % [J.str(g.name), J.str(lv), ("（%s/%s）" % [J.str(floor(J.num(J.mc(RW, "drillXp", [g.k])))), J.str(nx)]) if J.t(nx) else "（滿）"])
+#1041 ui.0597b63dcc [concat_fragment,placeholder] 
+  ZH: '等級 %s'
+  YUE: ''
+  @native/game.gd:1348: return "%s %s" % [J.str(_g("STAT_NAMES")[int(s)]), J.str(J.mc(F, "stat", [g, s]))] if s >= 0 else "等級 %s" % J.str(J.mc(F, "glv", [g]))
+#1042 ui.a4cd88b76e [] 
+  ZH: '<p class="desc">小提示：箱子不會過期。先把對應的建築升高，再開，收穫更多。</p>'
+  YUE: ''
+  @native/game.gd:1361: m(this_, "sheet", ["箱子", "<p class=\"desc\">小提示：箱子不會過期。先把對應的建築升高，再開，收穫更多。</p>", null])
+#1043 ui.04a4690f1c [] 
+  ZH: '<p class="desc">看過的劇情，可以在這裡重溫。</p>'
+  YUE: ''
+  @native/game.gd:1367: m(this_, "sheet", ["劇情", "<p class=\"desc\">看過的劇情，可以在這裡重溫。</p>", null])
+#1044 ui.2ebff84c1a [] 
+  ZH: '糯米 → 2 普通包子'
+  YUE: ''
+  @native/game.gd:1395: o["craft"] = {"src": _g("RES_NAMES")[src], "have": S.res[src], "can": floor(J.num(S.res[src]) / 4), "label": "槐木 → 2 棺材板" if sid == "plank" else "糯米 → 2 普通包子"}
+#1045 ui.c2c946382e [concat_fragment,placeholder] 
+  ZH: '%s 升到 Lv %s'
+  YUE: ''
+  @native/game.gd:1441: _snd("build"); S.bld[sid] = J.num(S.bld[sid]) + 1; _c("gainExp", [10 + 8 * J.num(S.bld[sid])]); _fx("banner", ["%s 升到 Lv %s" % [J.str(B.name), J.str(S.bld[sid])
+#1046 ui.b49ee04706 [concat_fragment,placeholder] 
+  ZH: '招來了 <b>%s</b>（%s）'
+  YUE: ''
+  @native/game.gd:1449: _snd("whoosh"); _c("pay", [J.mc(F, "recruitCost", [])]); var g = _c("recruitFodder", [false]); S.cnt["recruit"] = J.num(S.cnt.recruit) + 1; _fx("toast", ["招來了 <
+#1047 ui.03e374e611 [concat_fragment,placeholder] 
+  ZH: '鬼節宴請來了稀客 <b>%s</b>（紫）！好評 +150'
+  YUE: ''
+  @native/game.gd:1453: var g = _c("recruitFodder", [true]); _fx("toast", ["鬼節宴請來了稀客 <b>%s</b>（紫）！好評 +150" % J.str(g.name)])
+#1048 ui.6c180e9db8 [] 
+  ZH: '鬼節宴賓客滿座，可惜村裡住不下了。客人留下一個<b>紫箱</b>就走了。好評 +150'
+  YUE: ''
+  @native/game.gd:1455: S.chests["p"] = J.num(S.chests.p) + 1; _fx("toast", ["鬼節宴賓客滿座，可惜村裡住不下了。客人留下一個<b>紫箱</b>就走了。好評 +150"])
+#1049 ui.21e1fee0f6 [concat_fragment,placeholder] 
+  ZH: '性格：%s\u3000「%s」'
+  YUE: ''
+  @native/game.gd:1520: if J.t(ar): e.extra.append(["#7a4a9a", "性格：%s　「%s」" % [J.str(J.gp(ar, "label")), J.str(J.mc(CH, "sample", [g])) if J.t(J.gp(CH, "sample")) else ""]])
+#1050 ui.888b5ae805 [] 
+  ZH: '到冥街夜市觀看'
+  YUE: ''
+  @native/game.gd:1584: for b in J.iter(J.gp(SU, "list")): l2.append({"id": J.gp(b, "id"), "seen": J.t(J.gp(J.gp(s, "seen"), J.str(J.gp(b, "id")))), "who": J.gp(b, "who"), "title": _L(
+#1051 ui.b99388b823 [concat_fragment] 
+  ZH: '出沒：'
+  YUE: ''
+  @native/game.gd:1625: lst.append({"k": k, "own": own, "name": J.gp(d, "name"), "title": J.gp(d, "title"), "lore": J.gp(d, "lore"), "skill": ("【%s】%s" % [J.str(J.gp(SK[J.str(k)], "nam
+#1052 ui.be78033a50 [] 
+  ZH: '<br>（建好民宅，遊魂才會來）'
+  YUE: ''
+  @native/game.gd:1719: _fx("toast", [J.str(RES_HELP.get(ti)) + ("<br>（建好民宅，遊魂才會來）" if ti == "陰兵" and not J.t(_S().bld.get("home")) else "")]); return null)
+#1053 ui.d175f98b05 [concat_fragment,placeholder] 
+  ZH: '好評 +%s'
+  YUE: ''
+  @native/game.gd:231: if k == "exp": gain_exp(J.num(v)); parts.append("好評 +%s" % J.str(v))
+#1054 ui.1d2f3dd36c [concat_fragment,placeholder] 
+  ZH: '升級！Lv %s'
+  YUE: ''
+  @native/game.gd:247: _snd("levelUp"); _fx("banner", ["升級！Lv %s" % J.str(lv) + (("　解鎖【%s】" % J.str(u.name)) if J.t(u) else "")])
+#1055 ui.530ce01875 [concat_fragment,placeholder] 
+  ZH: '村長 %d 級開放'
+  YUE: ''
+  @native/game.gd:365: if J.t(b.get("unlockLv")) and J.num(S.lv) < J.num(b.unlockLv): return "村長 %d 級開放" % int(J.num(b.unlockLv))
+#1056 ui.14a4b5a06a [concat_fragment,placeholder] 
+  ZH: '通關 %s 開放'
+  YUE: ''
+  @native/game.gd:366: if J.t(b.get("unlockStage")) and not J.t(S.cleared.get(J.str(b.unlockStage))): return "通關 %s 開放" % J.str(b.unlockStage)
+#1057 ui.c90aa78255 [] 
+  ZH: '跟主線任務開放'
+  YUE: ''
+  @native/game.gd:367: if J.t(b.get("unlockQuest")) and not load("res://game/kpi/kpi_data.gd").wants_bld(J.str(id)): return "跟主線任務開放"
+#1058 ui.cbfd017c65 [concat_fragment,placeholder] 
+  ZH: '先起好%s'
+  YUE: ''
+  @native/game.gd:368: if J.t(b.get("unlockBld")) and not J.t(S.bld.get(J.str(b.unlockBld))): return "先起好%s" % J.str(_g("BUILDINGS")[J.str(b.unlockBld)].name)
+#1059 ui.2971f24e4c [concat_fragment,placeholder] 
+  ZH: '材料只夠做 %s 份'
+  YUE: ''
+  @native/game.gd:483: if can < nn: _float(H.x, J.num(H.y) - 60, "材料只夠做 %s 份" % J.str(can), "#ffb37a")
+#1060 ui.7e30322948 [concat_fragment,placeholder] 
+  ZH: '%s用完了，做好 %s 份'
+  YUE: ''
+  @native/game.gd:574: _float(H.x, J.num(H.y) - 60, ("%s用完了，做好 %s 份" % [J.str(RN[src]), J.str(a.done)]) if J.t(a.done) else "%s不夠（要 4）" % J.str(RN[src]), "#ff9a9a"); return
+#1061 ui.76bf92e075 [concat_fragment,placeholder] 
+  ZH: '%s +%s\u3000好評 +%s'
+  YUE: ''
+  @native/game.gd:589: _float(H.x, J.num(H.y) - 66, "%s +%s　好評 +%s" % [J.str(RN[out]), J.str(J.num(a.done) * 2), J.str(a.done)], "#a8ffcf")
+#1062 ui.dd349f19cb [] 
+  ZH: '系統太滿意了，掉落一個<b>綠箱</b>！'
+  YUE: ''
+  @native/game.gd:856: S.chests["g"] = J.num(S.chests.g) + 1; _fx("toast", ["系統太滿意了，掉落一個<b>綠箱</b>！"])
+#1063 ui.4ff13e95e0 [] 
+  ZH: '暗巷'
+  YUE: ''
+  @native/ghoststreet.gd:10: "alley": {"name": "暗巷", "x": 0.945, "sx": 0.93, "face": 1.0, "x0": 0.885, "x1": 1.0},
+#1064 ui.36a36d355b [] 
+  ZH: '回陽間夜班：開局陰氣 +25'
+  YUE: ''
+  @native/ghoststreet.gd:14: "phone": {"name": "紙紮手機", "price": 400.0, "eff": "回陽間夜班：開局陰氣 +25", "say": "最新款，五個鏡頭——全部拍不到你。訊號直通陽間，夜班開工前先充好陰氣。"},
+#1065 ui.a4a76da3df [] 
+  ZH: '最新款，五個鏡頭——全部拍不到你。訊號直通陽間，夜班開工前先充好陰氣。'
+  YUE: ''
+  @native/ghoststreet.gd:14: "phone": {"name": "紙紮手機", "price": 400.0, "eff": "回陽間夜班：開局陰氣 +25", "say": "最新款，五個鏡頭——全部拍不到你。訊號直通陽間，夜班開工前先充好陰氣。"},
+#1066 ui.0edf50a71d [] 
+  ZH: '村子裡走路速度 +15%'
+  YUE: ''
+  @native/ghoststreet.gd:15: "car": {"name": "紙紮跑車", "price": 600.0, "eff": "村子裡走路速度 +15%", "say": "油門是畫上去的，開不動。不過背著它跑步，不知道為什麼就是快了。"},
+#1067 ui.44921cae35 [] 
+  ZH: '油門是畫上去的，開不動。不過背著它跑步，不知道為什麼就是快了。'
+  YUE: ''
+  @native/ghoststreet.gd:15: "car": {"name": "紙紮跑車", "price": 600.0, "eff": "村子裡走路速度 +15%", "say": "油門是畫上去的，開不動。不過背著它跑步，不知道為什麼就是快了。"},
+#1068 ui.00a1b4347e [] 
+  ZH: '紙紮咖啡機'
+  YUE: ''
+  @native/ghoststreet.gd:16: "coffee": {"name": "紙紮咖啡機", "price": 700.0, "eff": "砍樹、割稻、做板、包包子快 10%", "say": "一杯下去，死人也能加班。副作用：凌晨三點會想回覆電郵。"},
+#1069 ui.ba70d84525 [] 
+  ZH: '砍樹、割稻、做板、包包子快 10%'
+  YUE: ''
+  @native/ghoststreet.gd:16: "coffee": {"name": "紙紮咖啡機", "price": 700.0, "eff": "砍樹、割稻、做板、包包子快 10%", "say": "一杯下去，死人也能加班。副作用：凌晨三點會想回覆電郵。"},
+#1070 ui.bc324f15b4 [] 
+  ZH: '一杯下去，死人也能加班。副作用：凌晨三點會想回覆電郵。'
+  YUE: ''
+  @native/ghoststreet.gd:16: "coffee": {"name": "紙紮咖啡機", "price": 700.0, "eff": "砍樹、割稻、做板、包包子快 10%", "say": "一杯下去，死人也能加班。副作用：凌晨三點會想回覆電郵。"},
+#1071 ui.6fd02649ba [] 
+  ZH: '紙紮按摩椅'
+  YUE: ''
+  @native/ghoststreet.gd:17: "chair": {"name": "紙紮按摩椅", "price": 900.0, "eff": "出征時我方血量 +5%", "say": "按完腰不痛了。雖然你本來就沒有腰，但是心理上舒服。"},
+#1072 ui.c7dd505030 [] 
+  ZH: '出征時我方血量 +5%'
+  YUE: ''
+  @native/ghoststreet.gd:17: "chair": {"name": "紙紮按摩椅", "price": 900.0, "eff": "出征時我方血量 +5%", "say": "按完腰不痛了。雖然你本來就沒有腰，但是心理上舒服。"},
+#1073 ui.fbbb985d26 [] 
+  ZH: '按完腰不痛了。雖然你本來就沒有腰，但是心理上舒服。'
+  YUE: ''
+  @native/ghoststreet.gd:17: "chair": {"name": "紙紮按摩椅", "price": 900.0, "eff": "出征時我方血量 +5%", "say": "按完腰不痛了。雖然你本來就沒有腰，但是心理上舒服。"},
+#1074 ui.49465b0c3e [concat_fragment,placeholder] 
+  ZH: '宵夜生效：<b>%s</b>（%s）'
+  YUE: ''
+  @native/ghoststreet.gd:194: if fxo != null: J.mc(fxo, "toast", ["宵夜生效：<b>%s</b>（%s）" % [GS_MEALS[m].name, GS_MEALS[m].eff.replace("下一場出征：", "")]])
+#1075 ui.424c11a2e4 [] 
+  ZH: '下一場出征：'
+  YUE: ''
+  @native/ghoststreet.gd:194: if fxo != null: J.mc(fxo, "toast", ["宵夜生效：<b>%s</b>（%s）" % [GS_MEALS[m].name, GS_MEALS[m].eff.replace("下一場出征：", "")]])
+#1076 ui.4e1ad1271c [] 
+  ZH: '二手孟婆湯（只喝了一半）'
+  YUE: ''
+  @native/ghoststreet.gd:20: {"id": "soup", "name": "二手孟婆湯（只喝了一半）", "col": 120.0, "desc": "前主人喝到一半想起前任，不喝了。保證只忘一半。"},
+#1077 ui.b22dbc7f99 [] 
+  ZH: '前主人喝到一半想起前任，不喝了。保證只忘一半。'
+  YUE: ''
+  @native/ghoststreet.gd:20: {"id": "soup", "name": "二手孟婆湯（只喝了一半）", "col": 120.0, "desc": "前主人喝到一半想起前任，不喝了。保證只忘一半。"},
+#1078 ui.8a56e8dc40 [] 
+  ZH: '只會播《夜上海》的留聲機'
+  YUE: ''
+  @native/ghoststreet.gd:21: {"id": "gramo", "name": "只會播《夜上海》的留聲機", "col": 200.0, "desc": "斷了一根弦，所以《夜上海》聽起來像《夜加班》。"},
+#1079 ui.03c00236a1 [] 
+  ZH: '斷了一根弦，所以《夜上海》聽起來像《夜加班》。'
+  YUE: ''
+  @native/ghoststreet.gd:21: {"id": "gramo", "name": "只會播《夜上海》的留聲機", "col": 200.0, "desc": "斷了一根弦，所以《夜上海》聽起來像《夜加班》。"},
+#1080 ui.e8f28879f3 [] 
+  ZH: '永遠慢五分鐘的掛鐘'
+  YUE: ''
+  @native/ghoststreet.gd:22: {"id": "clock", "name": "永遠慢五分鐘的掛鐘", "col": 90.0, "desc": "從舊公司牆上拆下來的。專門讓員工以為還沒到下班時間。"},
+#1081 ui.3cb06a115b [] 
+  ZH: '從舊公司牆上拆下來的。專門讓員工以為還沒到下班時間。'
+  YUE: ''
+  @native/ghoststreet.gd:22: {"id": "clock", "name": "永遠慢五分鐘的掛鐘", "col": 90.0, "desc": "從舊公司牆上拆下來的。專門讓員工以為還沒到下班時間。"},
+#1082 ui.3add88d35b [] 
+  ZH: '空鳥籠'
+  YUE: ''
+  @native/ghoststreet.gd:23: {"id": "cage", "name": "空鳥籠", "col": 70.0, "desc": "鳥已經投胎了，籠子還在等牠回來辦交接。"},
+#1083 ui.e9ac0f3ff3 [] 
+  ZH: '鳥已經投胎了，籠子還在等牠回來辦交接。'
+  YUE: ''
+  @native/ghoststreet.gd:23: {"id": "cage", "name": "空鳥籠", "col": 70.0, "desc": "鳥已經投胎了，籠子還在等牠回來辦交接。"},
+#1084 ui.e424754a07 [] 
+  ZH: '青花瓷花瓶'
+  YUE: ''
+  @native/ghoststreet.gd:24: {"id": "vase", "name": "青花瓷花瓶", "col": 160.0, "desc": "底部印著「陰間製造」。品質有保障，保到下輩子。"},
+#1085 ui.776f0880ea [] 
+  ZH: '底部印著「陰間製造」。品質有保障，保到下輩子。'
+  YUE: ''
+  @native/ghoststreet.gd:24: {"id": "vase", "name": "青花瓷花瓶", "col": 160.0, "desc": "底部印著「陰間製造」。品質有保障，保到下輩子。"},
+#1086 ui.b1417b6b53 [] 
+  ZH: '<div id="gs-top"><button class="btn sm" id="gs-back">回村</button><b>冥街夜市</b><span id="gs-coins"><svg><use href="#i-coins"/></svg><i></i></span></div>\n      <div id="gs-stage"><canvas id="gs-cvs"></canvas></div><div id="gs-panel"></div>'
+  YUE: ''
+  @native/ghoststreet.gd:241: J.sp(el, "innerHTML", "<div id=\"gs-top\"><button class=\"btn sm\" id=\"gs-back\">回村</button><b>冥街夜市</b><span id=\"gs-coins\"><svg><use href=\"#i-coins\"/></svg
+#1087 ui.8e954f1bb2 [] 
+  ZH: '打不開的寶箱'
+  YUE: ''
+  @native/ghoststreet.gd:25: {"id": "chest", "name": "打不開的寶箱", "col": 240.0, "desc": "鑰匙在陽間某個抽屜裡。搖起來有聲音，可能是金子，可能是遙控器電池。"},
+#1088 ui.3f7edf3d1b [] 
+  ZH: '鑰匙在陽間某個抽屜裡。搖起來有聲音，可能是金子，可能是遙控器電池。'
+  YUE: ''
+  @native/ghoststreet.gd:25: {"id": "chest", "name": "打不開的寶箱", "col": 240.0, "desc": "鑰匙在陽間某個抽屜裡。搖起來有聲音，可能是金子，可能是遙控器電池。"},
+#1089 ui.6801d644e4 [] 
+  ZH: '黃總親筆加薪承諾書'
+  YUE: ''
+  @native/ghoststreet.gd:26: {"id": "promise", "name": "黃總親筆加薪承諾書", "col": 60.0, "desc": "白紙黑字：「明年一定加。」日期是四十年前。"},
+#1090 ui.26ce50def4 [] 
+  ZH: '白紙黑字：「明年一定加。」日期是四十年前。'
+  YUE: ''
+  @native/ghoststreet.gd:26: {"id": "promise", "name": "黃總親筆加薪承諾書", "col": 60.0, "desc": "白紙黑字：「明年一定加。」日期是四十年前。"},
+#1091 ui.783bd175e0 [] 
+  ZH: '新來的？這裡是下班後的陰間，慢慢逛。'
+  YUE: ''
+  @native/ghoststreet.gd:261: J.F_setTimeout([func(_t = null, _a = null): say(Q.walkers[0], "新來的？這裡是下班後的陰間，慢慢逛。", 4), 700.0])
+#1092 ui.3a53bdd866 [] 
+  ZH: '會自己打卡的打卡機'
+  YUE: ''
+  @native/ghoststreet.gd:27: {"id": "punch", "name": "會自己打卡的打卡機", "col": 150.0, "desc": "半夜三點自己「咔嚓」一聲，嚇跑了三任保安。"},
+#1093 ui.851ac257d1 [] 
+  ZH: '半夜三點自己「咔嚓」一聲，嚇跑了三任保安。'
+  YUE: ''
+  @native/ghoststreet.gd:27: {"id": "punch", "name": "會自己打卡的打卡機", "col": 150.0, "desc": "半夜三點自己「咔嚓」一聲，嚇跑了三任保安。"},
+#1094 ui.1cbf4d0cab [] 
+  ZH: '過期三十年的麥芽沖劑'
+  YUE: ''
+  @native/ghoststreet.gd:28: {"id": "malt", "name": "過期三十年的麥芽沖劑", "col": 50.0, "desc": "結成一塊磚。敲下來可以當武器，也可以當早餐。"},
+#1095 ui.a12bef6b21 [] 
+  ZH: '結成一塊磚。敲下來可以當武器，也可以當早餐。'
+  YUE: ''
+  @native/ghoststreet.gd:28: {"id": "malt", "name": "過期三十年的麥芽沖劑", "col": 50.0, "desc": "結成一塊磚。敲下來可以當武器，也可以當早餐。"},
+#1096 ui.0a1badb12c [] 
+  ZH: '牛頭大哥的退休牛鈴'
+  YUE: ''
+  @native/ghoststreet.gd:29: {"id": "bell", "name": "牛頭大哥的退休牛鈴", "col": 110.0, "desc": "一搖，整條街的鬼都以為收工了。"},
+#1097 ui.fb06fe6d63 [] 
+  ZH: '一搖，整條街的鬼都以為收工了。'
+  YUE: ''
+  @native/ghoststreet.gd:29: {"id": "bell", "name": "牛頭大哥的退休牛鈴", "col": 110.0, "desc": "一搖，整條街的鬼都以為收工了。"},
+#1098 ui.8da09fe302 [] 
+  ZH: 'Pontianak 美甲店清倉假指甲'
+  YUE: ''
+  @native/ghoststreet.gd:30: {"id": "nails", "name": "Pontianak 美甲店清倉假指甲", "col": 80.0, "desc": "長度可以自己剪，顏色只有一種：血紅。"},
+#1099 ui.c8610d1273 [] 
+  ZH: '長度可以自己剪，顏色只有一種：血紅。'
+  YUE: ''
+  @native/ghoststreet.gd:30: {"id": "nails", "name": "Pontianak 美甲店清倉假指甲", "col": 80.0, "desc": "長度可以自己剪，顏色只有一種：血紅。"},

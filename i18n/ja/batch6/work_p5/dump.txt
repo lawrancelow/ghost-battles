@@ -1,0 +1,717 @@
+0	ui.a65ab6266f	native/rivals.gd:23		……滿意度這個指標，我決定不追了。
+1	ui.a0ed753d0b	native/rivals.gd:232	placeholder	這次 KPI：{m} 分鐘之內，你親手砍 {n} 棵槐樹。不准叫人幫，我要看到你斧頭裡的熱情。
+2	ui.b0b2faff06	native/rivals.gd:232		斧頭哪來的熱情？
+3	ui.5ac3077692	native/rivals.gd:232		所以才要你補回來。
+4	ui.b2902e8b56	native/rivals.gd:233	placeholder	{m} 分鐘之內，收割 {n} 次糯米。糯米是本季戰略物資：殭屍很怕，投資者很愛。
+5	ui.bcf720cc5a	native/rivals.gd:233		投資者是誰？
+6	ui.087e556025	native/rivals.gd:233		你不用知道。你只要知道，他們不開心。
+7	ui.0e822a0cc5	native/rivals.gd:234	placeholder	{m} 分鐘之內，你親手包 {n} 次壽包。
+8	ui.40460f18a8	native/rivals.gd:234		包子鋪有鬼在包啊。
+9	ui.88ef86be51	native/rivals.gd:234		他們包的是他們的 KPI。你包的，才是你的。
+10	ui.c4fa5cf7ba	native/rivals.gd:235	placeholder	{m} 分鐘之內，你親手做 {n} 次棺材板。
+11	ui.e7185e555c	native/rivals.gd:235		為什麼要我親手做？
+12	ui.ff87f064d9	native/rivals.gd:235		棺材是我們的核心產品。客戶一輩子只用一次，所以不准有第二次機會。
+13	ui.33953d1d99	native/rivals.gd:236	placeholder	我下次來的時候，倉庫裡要有 {n} 個壽包。少一個，我都會知道。
+14	ui.8461687ffd	native/rivals.gd:236		你怎麼會知道？
+15	ui.a76b684f74	native/rivals.gd:236		（拍一拍平板）它告訴我。
+16	ui.eb1ac3543e	native/rivals.gd:237		下次我來之前，你要打通一關新關卡。市場佔有率，是打回來的。
+17	ui.1acdbaf92f	native/rivals.gd:237		那是真的在打仗啊。
+18	ui.87a70d9cec	native/rivals.gd:237		所以才叫市場。
+19	ui.5a550dad91	native/rivals.gd:247	concat_fragment	阿福躲過了。
+20	ui.8d810256e4	native/rivals.gd:248,native/rivals.gd:420		「收到。」
+21	ui.039ce61ef3	native/rivals.gd:248		收到。
+22	ui.2582fd2f15	native/rivals.gd:248		好。我就喜歡你這種員工。
+23	ui.18ce51b944	native/rivals.gd:249		阿福一句「收到」，全村陪他加班。懲罰：全村工作速度 −15%（5 分鐘）。
+24	ui.72e1bccf13	native/rivals.gd:25		又是我。不用怕，怕也沒用，數字不會因為你怕就上升。
+25	ui.8502fbb828	native/rivals.gd:25		突擊巡查。我不預約，預約了你們就會準備，準備了數字就不真。
+26	ui.2d2f2f18c9	native/rivals.gd:25		我順路經過。通常我順路經過的地方，都會順手裁人。
+27	ui.befbd57d91	native/rivals.gd:25		我今天心情好，所以只查 KPI，不查你。
+28	ui.aebf825d01	native/rivals.gd:250,native/rivals.gd:256,native/rivals.gd:268		察 KPI
+29	ui.1bf25aa5b8	native/rivals.gd:250		龐總：要求
+30	ui.b62ec47ae8	native/rivals.gd:250	concat_fragment	龐總要求：
+31	ui.e9def60ca6	native/rivals.gd:256		龐總：突擊巡查
+32	ui.a6430c68d9	native/rivals.gd:256	concat_fragment,placeholder	KPI：%s 分鐘內%s %s%s。進度見左下角。
+33	ui.27d21bc30e	native/rivals.gd:26		（盯著平板很久）……達標。我不會稱讚你，稱讚了你下季就鬆懈。
+34	ui.9bafde00e6	native/rivals.gd:26		做到了。好，下季目標我加倍——這是對你的肯定。
+35	ui.a59f6a69a9	native/rivals.gd:26		合格。不要笑。你一笑，我就覺得目標定太低了。
+36	ui.5ca53f680c	native/rivals.gd:26		……過關。（小小聲）為什麼每個都過關？是不是我太善良了？
+37	ui.4b654b8613	native/rivals.gd:260		地府集團優化小組
+38	ui.adf98669ec	native/rivals.gd:260		龐總、白無常、黑無常、阿福…
+39	ui.161dcdec3b	native/rivals.gd:261		23:58|各位，由聽日起，每隻鬼每日要嚇夠三個人，計入 KPI
+40	ui.7799fbefd1	native/rivals.gd:261		23:58|收到！一見生財！
+41	ui.f163997cf2	native/rivals.gd:261		23:59|知道。
+42	ui.c31048260f	native/rivals.gd:262		00:01|還有，明天早上大家提早半小時出來
+43	ui.01db1a1be6	native/rivals.gd:262		00:02|龐總，我們是鬼，早上出不來啊
+44	ui.2784ecbec6	native/rivals.gd:262		00:02|不要給我藉口
+45	ui.b38a93aab4	native/rivals.gd:262		00:03|@阿福 你呢？
+46	ui.99f18f42af	native/rivals.gd:263		凌晨十二點零三分。龐總在等你回覆。
+47	ui.7c38fcc0e9	native/rivals.gd:264		回覆：「收到。」
+48	ui.a3a8ccd727	native/rivals.gd:264		手指比腦袋快，「收到」已經送出。
+49	ui.1f57bfb871	native/rivals.gd:264		龐總秒回：「好。順便把報告交上來。」
+50	ui.f29e4277f6	native/rivals.gd:264		懲罰：全村陪你熬夜，工作速度 −15%（4 分鐘）
+51	ui.6d6115653e	native/rivals.gd:265		已讀。不回。把手機放下。
+52	ui.b75939a013	native/rivals.gd:265		已讀，不回。
+53	ui.2d7bb5a217	native/rivals.gd:265		那是阿福做鬼以來，睡得最好的一個晚上。
+54	ui.80554c9bd8	native/rivals.gd:265	concat_fragment	睡飽了：
+55	ui.7fdf00b446	native/rivals.gd:268		阿福看著手機，手指在發抖。三年來，他每晚都是這樣，馬上回覆「收到」。
+56	ui.ff84234b73	native/rivals.gd:27		沒達標。你知不知道，你的效率輸給殭屍跳？它們膝蓋都不會彎的。
+57	ui.fb7ae9f59b	native/rivals.gd:27		差一點點。我們公司沒有「差一點點」這個欄位，只有「達標」跟「你」。
+58	ui.e464a206a6	native/rivals.gd:27		你生前過勞死，死了又不過勞。你自己想想，哪個比較丟臉。
+59	ui.ae4a3620fd	native/rivals.gd:27		沒用的員工我見多了。你是第一個，沒用得這麼有規律的。
+60	ui.253d59e06a	native/rivals.gd:277	placeholder	來收數。KPI：{w} {n}{u}。你做到 {v}{u}。
+61	ui.547f247946	native/rivals.gd:28		一隻矮矮胖胖、頭髮梳得發亮的鬼，拿著一部平板飄進村子。平板上，一條紅線一路向下。
+62	ui.4e10ada0e7	native/rivals.gd:28		阿福。我是地府集團營運總監，龐總。我不是針對你，我是針對你的數字。
+63	ui.02e2b35141	native/rivals.gd:281	concat_fragment	達標獎勵：
+64	ui.16039693ad	native/rivals.gd:286	concat_fragment	懲罰：冥幣 −
+65	ui.c45eb68127	native/rivals.gd:286		懲罰：冥幣——可惜你身上沒有冥幣。龐總在平板上記下：「此員工連罰都罰不下去。」
+66	ui.be077012c4	native/rivals.gd:288		懲罰：全村工作速度 −15%（5 分鐘）
+67	ui.15a27beded	native/rivals.gd:289		龐總：收數（達標）
+68	ui.c01b15bd7c	native/rivals.gd:289		龐總：收數（不達標）
+69	ui.f99227cbe9	native/rivals.gd:30		龐總又飄進村子。平板上那條紅線，比上次又跌深了一截。
+70	ui.d1ee5abd33	native/rivals.gd:30		阿福。上次巡陰定下的 KPI，我記著。今天我不是針對你，我是針對你的數字。
+71	ui.28db8fee6b	native/rivals.gd:311	placeholder	所以這份獎勵，我拿回我應得的那份：{a}。大家是隊友，不要算得那麼清楚啦。
+72	ui.7ba205a450	native/rivals.gd:314	concat_fragment,placeholder	派%s出示證據（智 %s，需 %s）
+73	ui.e5b2c7c1a3	native/rivals.gd:314	concat_fragment,placeholder	出示證據（%s智 %s，不足 %s）
+74	ui.71e4c5b57a	native/rivals.gd:314		出示證據（沒有幫手）
+75	ui.c2d3edbb32	native/rivals.gd:315	concat_fragment,placeholder	Bryan 想分走你的獎勵（%s）。
+76	ui.3347f39c34	native/rivals.gd:317	placeholder	（攤開一疊紙）記錄在這裡：{w}，從頭到尾都是少爺做的。那時候你在{a}。
+77	ui.0926a2a8fc	native/rivals.gd:317		重播都在這裡。你那一球，三次都出界。
+78	ui.b997f87efd	native/rivals.gd:32	placeholder	兄弟！剛才（{w}），還好有我幫你 cover 住。這一球，我進的。
+79	ui.443b3dd3bc	native/rivals.gd:320	concat_fragment	證據確鑿，一分也沒被拿走。另外獲得：
+80	ui.38b47751cc	native/rivals.gd:321		跟他爭（不給，但他會記仇）
+81	ui.79078a9627	native/rivals.gd:321		Bryan，那時候你在哪裡？
+82	ui.949c7800d7	native/rivals.gd:321		我……我在精神上支持你！
+83	ui.67ed9f8a40	native/rivals.gd:321		精神上支持，沒有獎金。
+84	ui.3e4d2c5aaa	native/rivals.gd:321		好，好。兄弟，你小心一點。
+85	ui.6bb4c3cdd4	native/rivals.gd:322	concat_fragment,placeholder	給他（%s；他會安靜一陣子）
+86	ui.d6185adb49	native/rivals.gd:322		拿去啦。
+87	ui.92466cb9c6	native/rivals.gd:322		爽快！我就說你是好隊友！下次我一定傳球給你。
+88	ui.a0c379a6fb	native/rivals.gd:322		他從來沒有傳過球給任何人。
+89	ui.68c13eb5b4	native/rivals.gd:326		Bryan：搶功勞
+90	ui.1045318a77	native/rivals.gd:33	placeholder	Bro～恭喜啦！不過剛才（{w}），其實是我助攻的。助攻也算分的嘛。
+91	ui.04366d1896	native/rivals.gd:334	concat_fragment,placeholder	Bryan 摟著%s的肩膀，壓低聲音說話。
+92	ui.67e517b4e0	native/rivals.gd:335		Bryan，你跟他說了什麼？
+93	ui.fb9558e9e1	native/rivals.gd:335		沒有啦，打打氣嘛。我們要有 team spirit。
+94	ui.9ca9d069a2	native/rivals.gd:338	concat_fragment,placeholder	%s聽信謠言，工作速度減半。怎麼處理？
+95	ui.2954a42846	native/rivals.gd:339	concat_fragment,placeholder	請全村吃宵夜澄清（壽包 %s）
+96	ui.2ee6e1cbc8	native/rivals.gd:339		今晚宵夜我請，順便講清楚：沒這回事。
+97	ui.24cb00e19e	native/rivals.gd:339		……少爺，我相信你。
+98	ui.ad3c849288	native/rivals.gd:339		（抱著球）宵夜有我的份嗎？
+99	ui.cdca7e07b3	native/rivals.gd:34	placeholder	哇，{w}！我們做得好棒！我已經跟上面報告了，先寫我的名字，比較方便嘛。
+100	ui.14fe08c9a1	native/rivals.gd:340		謠言澄清了。
+101	ui.28c540ad96	native/rivals.gd:341	concat_fragment,placeholder	請冼小姐發澄清通告（行政費：冥幣 %s）
+102	ui.8e8ef3eeac	native/rivals.gd:341		澄清通告，一式三份：正本貼公告欄，一份副本給當事人，一份給造謠者。
+103	ui.aa7fb8be4e	native/rivals.gd:341		為什麼有我的份？
+104	ui.0564683408	native/rivals.gd:341		因為通告上寫著你的名字呀，親愛的同事～
+105	ui.3a2893986f	native/rivals.gd:342		謠言澄清了。Bryan 收到人生第一封澄清通告。
+106	ui.0f87417cc2	native/rivals.gd:343		不理會（清者自清）
+107	ui.f3bf3f8e7b	native/rivals.gd:343		清者自清。
+108	ui.bb1b7c426d	native/rivals.gd:343	concat_fragment,placeholder	%s工作速度減半，持續 8 分鐘。
+109	ui.7ebd0971e3	native/rivals.gd:345		Bryan：搬弄是非
+110	ui.6ac082f76b	native/rivals.gd:35	placeholder	{w}？這個 play 是我在白板上畫的。你只是照著跑而已，兄弟。
+111	ui.76c58ff997	native/rivals.gd:353		兄弟，我們這樣吵下去也不是辦法。一對一，三球。你贏，我承認以前的功勞全是你的。
+112	ui.e6517336f4	native/rivals.gd:353		那我輸呢？
+113	ui.2033fab0f2	native/rivals.gd:353		你輸，以後你的功勞都是我的。
+114	ui.960f689508	native/rivals.gd:353		……跟現在有什麼分別？
+115	ui.2caf5e0161	native/rivals.gd:353		有。以後是正式的。
+116	ui.dbd47c5965	native/rivals.gd:353		我當見證人。Data 不會騙人。
+117	ui.1ac9cd3ce2	native/rivals.gd:361	concat_fragment,placeholder	比數：阿福 %d：%d Bryan
+118	ui.8b24fa1429	native/rivals.gd:37		在茶水間練三分球
+119	ui.22e2736bc3	native/rivals.gd:37		在廁所自拍
+120	ui.fcff29f94f	native/rivals.gd:37		跟冼小姐喝下午茶
+121	ui.caf6b2dc8b	native/rivals.gd:37		在天台跟龐總拍合照
+122	ui.72b72d5765	native/rivals.gd:370		（打開平板）順便說一下：我看過數據了。Bryan 這三年的 KPI，九成是別人做的。
+123	ui.db6e47dc6c	native/rivals.gd:370		龐總，那些是……助攻！
+124	ui.3a858c9087	native/rivals.gd:370		從今天起，你調去落魄村茶水間。職位：茶水間主任。KPI：泡茶。
+125	ui.6c1f908309	native/rivals.gd:370		……泡茶怎麼算 KPI？
+126	ui.d945b91181	native/rivals.gd:370		你泡的每一杯，都要寫上你自己的名字。
+127	ui.d14d256e38	native/rivals.gd:370	concat_fragment	Bryan 被揭穿。之前被他拿走的冥幣全數追回。獎勵：
+128	ui.417dee9aa6	native/rivals.gd:371		承讓承讓！兄弟，下次再來，我隨時奉陪。
+129	ui.6f63195a70	native/rivals.gd:371		（在平板上寫下）Bryan：勝。阿福：仍有改善空間。
+130	ui.caf1a29e21	native/rivals.gd:371		輸了沒有損失。過一陣子，Bryan 會再來挑戰。
+131	ui.825346b833	native/rivals.gd:38		……這個是假球！我要看重播！
+132	ui.393772b643	native/rivals.gd:385		Bryan：一對一，三球
+133	ui.37fdafbd8e	native/rivals.gd:39		好，好，這次算我失誤。
+134	ui.683777f344	native/rivals.gd:39		你們玩得這麼認真，一點 team spirit 都沒有。
+135	ui.18d76e4fb9	native/rivals.gd:39		我先去熱熱身，你們繼續。
+136	ui.d6f4640ae5	native/rivals.gd:392		恭喜你～集滿三封警告信，可以換一個大過！
+137	ui.77460ae79a	native/rivals.gd:392	concat_fragment,placeholder	記大過：冥幣 −%s。警告信歸零。
+138	ui.566cc04067	native/rivals.gd:393	concat_fragment,placeholder	警告信 +1（集滿三封記大過）。目前：%s 封。
+139	ui.f1ece6bd37	native/rivals.gd:40		一隻高高瘦瘦、留著銀灰色平頭的鬼，一邊拍著籃球一邊飄過來。
+140	ui.21bac46ead	native/rivals.gd:40		……Bryan？你怎麼會在這裡？
+141	ui.4643f07ceb	native/rivals.gd:401		冼小姐：病假單
+142	ui.d6d3cc534b	native/rivals.gd:401		親愛的同事～上個禮拜三你沒出席晨會。根據手冊第 214 條，缺席要補交病假單。
+143	ui.945b74b253	native/rivals.gd:401		死亡不是病，是一種長期狀態。長期狀態，要交長期病假單，一式三份。
+144	ui.9048448ffb	native/rivals.gd:402		冼小姐要你交病假單。
+145	ui.0d01fa7453	native/rivals.gd:402		「手冊第一條：員工須在世。我不在世，手冊不適用。」
+146	ui.73fe3acc6a	native/rivals.gd:402		（翻回第一頁）……第一條……
+147	ui.913ff91c1e	native/rivals.gd:402		這條是誰寫的？
+148	ui.d8541b1687	native/rivals.gd:402		（蓋印）批准。這次當我沒來過。
+149	ui.e5ba4e438e	native/rivals.gd:403		「好，我補交。」
+150	ui.60313ce825	native/rivals.gd:403		好乖～七個工作天內交齊，逾期當自動辭職。
+151	ui.1d7ba09a8e	native/rivals.gd:403		辭職可以去哪裡？
+152	ui.46e0da8285	native/rivals.gd:403		回陽間咯，親愛的同事～
+153	ui.16f8fe4793	native/rivals.gd:403		沒有醫生肯替鬼開病假單。
+154	ui.de01b8da1a	native/rivals.gd:404		冼小姐：打卡
+155	ui.f97ebdc7e4	native/rivals.gd:404		打卡系統顯示：你上班時間，GPS 在墳場。屬於擅離職守。
+156	ui.9e221164cf	native/rivals.gd:404		我住在墳場。
+157	ui.54aaa8ef2c	native/rivals.gd:405		冼小姐說你擅離職守。
+158	ui.5618366abd	native/rivals.gd:405		「我在家上班，就是 WFH。」
+159	ui.6d1f3ccbdf	native/rivals.gd:405		WFH 要事先申請。
+160	ui.5ec39584ff	native/rivals.gd:405		申請表在哪裡？
+161	ui.6e2df7e071	native/rivals.gd:405		在公司，要回公司拿。
+162	ui.866e7b88ff	native/rivals.gd:405		那我回公司拿表格的時候，是不是就不算擅離職守了？
+163	ui.fb66f09a52	native/rivals.gd:405		（想了很久，蓋印）……批准。你很煩。
+164	ui.f443cd6944	native/rivals.gd:406		「我馬上回去補打卡。」
+165	ui.4e50cdfd19	native/rivals.gd:406		打卡時間已過，現在打卡屬於遲到。
+166	ui.b366bbdd8f	native/rivals.gd:406		那遲到的定義是？
+167	ui.a95f487e6a	native/rivals.gd:406		你出現的時候。
+168	ui.7865963f3a	native/rivals.gd:407		冼小姐：強制 team-building
+169	ui.5a7094f37d	native/rivals.gd:407		強制性 team-building！今天的活動：信任背摔。一個人往後倒，其他人接住。
+170	ui.342d604f28	native/rivals.gd:407		我們是鬼，會穿過去的。
+171	ui.520e98b5db	native/rivals.gd:407		所以才要練習呀～
+172	ui.7668793f21	native/rivals.gd:408		怎麼應付這次 team-building？
+173	ui.711913157b	native/rivals.gd:408		「參加。」
+174	ui.134450722f	native/rivals.gd:408		十二隻鬼輪流往後倒，十二次都穿過地面掉了下去。
+175	ui.b0835ebd3d	native/rivals.gd:408		好！大家建立了「沒有人會接住你」的共識，非常真實。
+176	ui.52f2b0716a	native/rivals.gd:409		「我今天請病假。」
+177	ui.c27e5dba34	native/rivals.gd:409		病假單呢？
+178	ui.994dcae8e5	native/rivals.gd:41		兄弟！好久不見！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。
+179	ui.f6f8835625	native/rivals.gd:41		現在我在地府集團做業務拓展。我們又是同事了！
+180	ui.4aa41f5061	native/rivals.gd:410		「改成吃宵夜吧，增進感情。」
+181	ui.15d0889733	native/rivals.gd:410		好主意～預算你出。
+182	ui.64aa6ef6f6	native/rivals.gd:410		全村吃了一頓宵夜，大家都很開心，除了冼小姐的預算表。
+183	ui.939f3e75a4	native/rivals.gd:411		冼小姐：一式三份
+184	ui.7c74a6eb43	native/rivals.gd:411		冼小姐，我想申請一天假。
+185	ui.e5eda7c484	native/rivals.gd:411		當然可以～請填 A 表。A 表要附 B 表副本，B 表要先有 C 表批核，C 表要附 A 表正本。
+186	ui.f3d9a28446	native/rivals.gd:411		……那我從哪一張開始？
+187	ui.01c12a8c1a	native/rivals.gd:411		從你想清楚的那一刻開始。
+188	ui.03fea47929	native/rivals.gd:412		怎樣才拿得到這一天假？
+189	ui.9b4588362e	native/rivals.gd:412		「我填 D 表：申請豁免填表。」
+190	ui.31fb5da93e	native/rivals.gd:412		D 表？我們沒有 D 表。
+191	ui.c64f44b533	native/rivals.gd:412		沒有 D 表，就是沒有規定不准。
+192	ui.cffeba51f8	native/rivals.gd:412		（翻了很久手冊，蓋印）……批准。明年我會加 D 表。
+193	ui.cce07c5f06	native/rivals.gd:413		「我一張一張填。」
+194	ui.fb23eb155c	native/rivals.gd:413		阿福填了三天三夜，填到第三張才發現：需要第一張的正本，而正本附在第三張上。
+195	ui.c4d74f6d06	native/rivals.gd:413		表格有誤，駁回～
+196	ui.ff415550e4	native/rivals.gd:414		冼小姐：快樂指數
+197	ui.a6918f795c	native/rivals.gd:414		年度員工快樂指數問卷！一到十分，低於七分要強制參加快樂工作坊。
+198	ui.4c003ed185	native/rivals.gd:414		溫馨提醒：十分屬於異常。異常要寫報告，解釋為什麼這麼開心。
+199	ui.ce8ac8b505	native/rivals.gd:415		你填幾分？
+200	ui.0ab286a0dc	native/rivals.gd:415		七分
+201	ui.f9ebb5500f	native/rivals.gd:415		七分，標準。你是一位非常正常的員工。
+202	ui.430da7a49e	native/rivals.gd:415		正常員工明年沒有加薪，因為你已經夠快樂了～
+203	ui.2eb40cf5ee	native/rivals.gd:416		好～快樂工作坊逢星期六早上九點。
+204	ui.bf616b093c	native/rivals.gd:416		我們晚上才出得來。
+205	ui.67acbf7ede	native/rivals.gd:416		所以要早點出門呀～
+206	ui.9dcb6ec62c	native/rivals.gd:417		十分
+207	ui.3517d99add	native/rivals.gd:417		十分？很可疑。請寫一千字報告，解釋你為什麼這麼開心。
+208	ui.d726c6d771	native/rivals.gd:417		寫完我就不開心了。
+209	ui.de2513f214	native/rivals.gd:417		那就對了～
+210	ui.166a9b077f	native/rivals.gd:418		冼小姐：病假通告
+211	ui.8c384d1be8	native/rivals.gd:418		溫馨提醒～新通告：從今天起，請病假要提早三天通知。
+212	ui.79adcf3f91	native/rivals.gd:418		我上次請病假，你們還沒批，我就直接放了永久的那種。
+213	ui.61b6067ad3	native/rivals.gd:418		所以才要提早通知呀，親愛的同事～
+214	ui.7733882d5e	native/rivals.gd:418		另外，你三年前申請的年假，今天批了。請注意：休假期間，請保持電話暢通。
+215	ui.d8dab14a94	native/rivals.gd:419		冼小姐要大家遵守新通告。
+216	ui.04f42b2ce3	native/rivals.gd:419		「好。我禮拜五會生病，病因不明。」
+217	ui.11ada1a76b	native/rivals.gd:419		……（盯著文件夾很久）
+218	ui.4648d8d575	native/rivals.gd:419		這份通告，一個鐘頭後收回。
+219	ui.f54529177d	native/rivals.gd:42		（小小聲）他生前坐我隔壁。我做的 report，他 present。
+220	ui.4aed7ea189	native/rivals.gd:420		好乖～三天之後，記得準時生病。
+221	ui.26b83eb9f1	native/rivals.gd:420		三天後，阿福忘了病。
+222	ui.03dc6c5776	native/rivals.gd:421		冼小姐：廁所計時器
+223	ui.aa1b1f6b53	native/rivals.gd:421		新政策！村口茅廁裝了計時器，每次不准超過十五分鐘，超時自動 email 給龐總。
+224	ui.b17c9d06c5	native/rivals.gd:421		我生前加班到半夜，沒人幫我計時。上個廁所，倒有人計時。
+225	ui.36d48fed23	native/rivals.gd:421		所以說公司很關心你呀～
+226	ui.71e8feb5de	native/rivals.gd:422		冼小姐要你簽名確認新政策。
+227	ui.5b8c792945	native/rivals.gd:422		「你們規定不准超過十五分鐘，可是沒規定死在裡面要怎麼算。」
+228	ui.cf57c05c07	native/rivals.gd:422		（翻手冊）……死在裡面……
+229	ui.b8d7eb93cc	native/rivals.gd:422		手冊沒寫。（蓋印）這一條，明年再加。
+230	ui.4a826a3b56	native/rivals.gd:422		計時器暫停使用。門上貼著：「故障，請勿使用」。其實沒有故障，裡面有人。
+231	ui.33905e4dfd	native/rivals.gd:423		「好，我簽。」
+232	ui.67d96b9fd8	native/rivals.gd:423		計時器每十五分鐘響一次，全村的鬼在茅廁門口排起長龍。
+233	ui.b898960511	native/rivals.gd:424		冼小姐 × Bryan：舉報
+234	ui.09dea00416	native/rivals.gd:424		阿福，有同事舉報你上班時間玩手機，有照片為證。
+235	ui.b35e05482c	native/rivals.gd:424		我也不想的啊，兄弟。不過公司利益優先。
+236	ui.6c660b6709	native/rivals.gd:424		照片是誰拍的？
+237	ui.c42e92541d	native/rivals.gd:424		……一位熱心同事。
+238	ui.a0aedd324a	native/rivals.gd:425		冼小姐要發警告信給你。
+239	ui.b5cd353740	native/rivals.gd:425		「調 CCTV 來看看。」
+240	ui.feb226d3fb	native/rivals.gd:425		CCTV：Bryan 在辦公室運了一整天球，中途停下來拍了阿福一張照片，然後繼續運球。
+241	ui.795f4dab3d	native/rivals.gd:425		……Bryan，你上班時間打球。
+242	ui.0a297dce9c	native/rivals.gd:425		那個是 team-building 來的！
+243	ui.db060bb82f	native/rivals.gd:425		Team-building 要事先申請～（蓋印）警告信。
+244	ui.7c9f9faa73	native/rivals.gd:425		……兄弟，這球算你進。
+245	ui.bc01b55b3a	native/rivals.gd:426		「認了吧，算了。」
+246	ui.8acead46ae	native/rivals.gd:426		好隊友！我會記住你的犧牲。
+247	ui.dd898cb755	native/rivals.gd:426		他不會。
+248	ui.793085c9b4	native/rivals.gd:44		籃球拍地的聲音，從村口一路傳進來。
+249	ui.8c14b1b92a	native/rivals.gd:44		……又是你。
+250	ui.3e45e95a5e	native/rivals.gd:446	concat_fragment,placeholder	（壽包 %s）
+251	ui.68ea21816c	native/rivals.gd:45		兄弟！上次槐林邊一別，我天天都想著你——想著你的功勞。
+252	ui.3dcc04c7b7	native/rivals.gd:450	concat_fragment	出了一口氣：
+253	ui.79c80e84de	native/rivals.gd:453		懲罰：全村陪你處理文件，工作速度 −15%（4 分鐘）
+254	ui.d76dbd54e4	native/rivals.gd:46		（小聲）生前他坐我隔壁。我做的 report，他來 present。死了也沒變。
+255	ui.e395605c36	native/rivals.gd:48	placeholder	{n}，我不是想搬弄是非，不過阿福說你做事比殭屍跳還慢。我只是轉述，我很中立的。
+256	ui.bc97b20640	native/rivals.gd:49	placeholder	{n}，聽說下一季你的位子要被 AI 取代。不要說是我講的啊，我只是把球傳給你。
+257	ui.19534d11fa	native/rivals.gd:50	placeholder	{n}，你知不知道全村每個都加薪了？只有你沒有。我是替你抱不平而已。
+258	ui.1fcaf4ab26	native/rivals.gd:51	placeholder	{n}，阿福私底下說，你是全村最容易被取代的鬼。他原話是：「隨便找一隻都行。」
+259	ui.47988c54bc	native/rivals.gd:525	concat_fragment,placeholder	<b>龐總 KPI</b> %s %s/%s　⏱%d:%02d
+260	ui.ee8b9d9bad	native/rivals.gd:526	concat_fragment,placeholder	<b>謠言</b> %s工作速度減半　%s 分鐘
+261	ui.73ef112588	native/rivals.gd:527	concat_fragment,placeholder	<b>懲罰</b> 全村工作速度 −15%%　%s 分鐘
+262	ui.4cd062e1b1	native/rivals.gd:53		……少爺真的這樣說？
+263	ui.ccff6c3139	native/rivals.gd:53		（手上的東西全掉在地上）
+264	ui.b71f70e6f7	native/rivals.gd:53		我……我做了這麼久……
+265	ui.3a8e940056	native/rivals.gd:53		原來我在他心裡是這樣的……
+266	ui.1069a7422d	native/rivals.gd:537		龐總 KPI：時限內達標有獎勵，未達標有輕微懲罰。時限只計算你在村子裡遊玩的時間。<br>謠言：8 分鐘後自行消散。
+267	ui.c348686a5b	native/rivals.gd:55		這球我不用動，自然有人會傳給我。
+268	ui.8fd0eb2ad6	native/rivals.gd:55		第一球：Bryan 守在籃下一動不動。
+269	ui.04d337e0aa	native/rivals.gd:55		自己運球上籃，不傳球
+270	ui.ea0f6acdd8	native/rivals.gd:55		傳給隊友
+271	ui.30a08650e8	native/rivals.gd:55		阿福自己運球上籃。Bryan 在籃下等了整場，沒人傳球給他。
+272	ui.09c8fc7005	native/rivals.gd:55		球一傳出去，就被 Bryan 截走：「多謝助攻！」
+273	ui.c02ff0bb2f	native/rivals.gd:557		要先派一隻鬼到崗位工作，Bryan 才有造謠對象。
+274	ui.d3eba5aa19	native/rivals.gd:56		你碰我一下，我馬上找冼小姐。
+275	ui.c557640c5e	native/rivals.gd:56		第二球：Bryan 衝了過來。
+276	ui.48ac369ca7	native/rivals.gd:56		站定不動，等他自己衝過來
+277	ui.b015a48fd1	native/rivals.gd:56		貼身防守
+278	ui.547cd3a824	native/rivals.gd:56		Bryan 衝過來，發現沒人可撞，自己摔在地上。冼小姐舉起印章，無處可蓋。
+279	ui.0e460f0504	native/rivals.gd:56		阿福一貼身，Bryan 立刻倒地。冼小姐蓋印：「犯規～」
+280	ui.9b58276e03	native/rivals.gd:57		龐總在看，這球我一定要進。
+281	ui.a99c9d043e	native/rivals.gd:57		最後一球：Bryan 望著場邊的龐總起跳。
+282	ui.dd493238c4	native/rivals.gd:57		請龐總看看平板上的數據
+283	ui.e83dda3896	native/rivals.gd:57		跳起來封阻
+284	ui.e23c06deb7	native/rivals.gd:57		龐總一低頭看平板，就沒人看著 Bryan 了。他一慌，球連籃框都沒碰到。
+285	ui.804e331b14	native/rivals.gd:57		Bryan 比阿福高一個頭，假動作騙阿福起跳，再慢慢把球放進去。
+286	ui.25edc6e39e	native/rivals.gd:59		一隻梳著髮髻、戴著貓眼眼鏡的女鬼飄進村子，手拿文件夾，腰間掛著一個大紅印。她的笑容很標準，標準得像是印上去的。
+287	ui.afac717479	native/rivals.gd:59		親愛的同事～我是人力資源部的冼小姐。從今天起，落魄村納入集團員工手冊管理。
+288	ui.07e9bf2c43	native/rivals.gd:59		溫馨提醒：手冊有三千頁。沒看過，不是藉口哦。
+289	ui.fbd08a1f1e	native/rivals.gd:61		冼小姐又飄進村子，文件夾比上次厚了一倍。
+290	ui.99680cfd6f	native/rivals.gd:61		親愛的同事～上次你說不知道要交出差申請表。今天正式通知：落魄村從今天起，全面納入集團員工手冊管理。
+291	ui.5b76c5b0a7	native/rivals.gd:61		溫馨提示：手冊還是三千頁。上次沒看，這次也不是藉口。
+292	ui.f8cd23ae4c	native/rooms.gd:251		沙沙沙
+293	ui.f752038565	native/rooms.gd:258		呼……
+294	ui.b439786108	native/rooms.gd:258		……吸
+295	ui.80d11a19ef	native/rooms.gd:299		咕碌——
+296	ui.7c17c148bb	native/rooms.gd:307		哐啷！
+297	ui.a309c0ecdd	native/rooms.gd:394	concat_fragment,placeholder	<div id="sc-map">%s<i id="scm-view"></i><div id="scm-dots"></div></div><button id="sc-follow" class="" title="鏡頭跟隨點選的人（預設關閉：避免畫面自己捲走）">跟</button>
+298	ui.90329f42dd	native/rooms.gd:447		陳總房
+299	ui.8aef019188	native/rooms.gd:449		電梯大堂
+300	ui.663fd7b347	native/rooms.gd:450		工程師區
+301	ui.dc17b7c7f7	native/rooms.gd:452		洗手間
+302	ui.bc2b06c59d	native/rooms.gd:453		設計測試區
+303	ui.0c6a92edbc	native/rooms.gd:454		伺服器房
+304	ui.505ff80b17	native/rooms.gd:455		休息室
+305	ui.ae20786328	native/scare.gd:1000		沒人在 ×1.2
+306	ui.4e3782bce3	native/scare.gd:1006		你又在發什麼神經？
+307	ui.36c2040a93	native/scare.gd:1052		呢間房
+308	ui.3c11569a89	native/scare.gd:1088		<div class="sc-who"><small>點場景裡的人，或發光的東西。</small></div>
+309	ui.70fb31882b	native/scare.gd:1091	concat_fragment,placeholder	<div class="sc-who"><b>%s</b><small>%s</small>%s<button class="btn sm gold" id="sc-br" %s>背後呼氣</button></div><div class="sc-prof" style="font-size:13px;line-height:1.5;padding:4px 2px 2px;opacity:.95">%s</div>
+310	ui.703ff17b86	native/scare.gd:1093	concat_fragment,placeholder	<button class="btn sm" id="sc-peek">偷看手機</button><button class="btn sm gold" id="sc-wa" %s>傳訊息</button>
+311	ui.546f0c4c4f	native/scare.gd:1102		怕：<b>什麼都不怕</b>（做了三十年夜班）
+312	ui.090524f823	native/scare.gd:1111	concat_fragment,placeholder	怕：<b style="color:#ffb070">%s</b>　不怕：<b style="color:#9ab">%s</b>%s
+313	ui.231f9575d5	native/scare.gd:1120	concat_fragment,placeholder	<div class="sc-ph"><div class="sc-ph-h">%s 的手機<button id="sc-ph-x">✕</button></div><div class="sc-ph-b">%s</div><div class="sc-ph-f">偷看的時候，時間是停的。</div></div>
+314	ui.504b478e3e	native/scare.gd:1139	concat_fragment	驚嚇 
+315	ui.e283d567cf	native/scare.gd:1145	concat_fragment	冷卻 
+316	ui.d9ad5055c3	native/scare.gd:1145,native/sports.gd:80,native/sports.gd:81	concat_fragment	 秒
+317	ui.7727965e26	native/scare.gd:1491	concat_fragment	做法中 
+318	ui.5ef4e606b9	native/scare.gd:1491		・嚇到停住了
+319	ui.f18b047736	native/scare.gd:1491		・沒動靜變慢了
+320	ui.7c2338322e	native/scare.gd:1509	concat_fragment	穿崩度 
+321	ui.7adab176f8	native/scare.gd:1509		　道士到！
+322	ui.0aec3b7691	native/scare.gd:1509		　請了道士
+323	ui.2a1cf8a3a6	native/scare.gd:1509		　有人起疑
+324	ui.d3fbd32a72	native/scare.gd:1534	concat_fragment	沒人信×
+325	ui.0851681d68	native/scare.gd:1545		走
+326	ui.55edaa423a	native/scare.gd:1791		叮叮叮叮！
+327	ui.9a7e7e47c1	native/scare.gd:1806		噠
+328	ui.28751c00a2	native/scare.gd:1806		噠噠
+329	ui.f147839ea5	native/scare.gd:1806		噠噠噠
+330	ui.793b3b48af	native/scare.gd:1872	concat_fragment,placeholder	<p class="desc">%s。天亮前三分鐘。<br>先用小動靜讓人起疑，等他頭上冒「！」再出大招。</p>
+331	ui.f640192425	native/scare.gd:1873	concat_fragment,placeholder	<p class="desc">最高紀錄：%s　%s%s</p>
+332	ui.98bbf7078b	native/scare.gd:1878	concat_fragment,placeholder	<button class="sc-g %s" data-k="%s" %s><canvas data-por="%s"></canvas><b>%s</b><small>%s・%s・鬼力 %s</small></button>
+333	ui.1d95bbc59f	native/scare.gd:1880		<p class="desc">阿福一定去。另外最多帶兩隻。</p><button class="btn gold wide" id="sc-go">出發，回陽間</button>
+334	ui.26b880e083	native/scare.gd:1891		最多帶兩隻
+335	ui.a263219bf2	native/scare.gd:1897		回陽間・夜班
+336	ui.ff5034413f	native/scare.gd:1918	concat_fragment,placeholder	<div id="sc-top"><button class="btn sm ghost" id="sc-quit">收工</button><span id="sc-clock"></span><div id="sc-mana"><i></i><b>陰氣</b></div><span id="sc-kpi"></span></div>
+      <div id="sc-stage"><canvas id="sc-cvs"></canvas>%s</div>
+      <div id="sc-panel"><div id="sc-target"></div><div id="sc-dock"></div></div><div id="sc-phone"></div>
+337	ui.42c7753e24	native/scare.gd:2053		親，今晚的 KPI 沒達標哦～明晚加油！
+338	ui.558bd831ea	native/scare.gd:2053		親，一星好評！離退休還有九百九十九顆星～
+339	ui.918f43f6a2	native/scare.gd:2053		親，二星好評！黃總說你很有潛力（並沒有加薪）。
+340	ui.36df15fd90	native/scare.gd:2053		親，三星好評！全陰司本月最佳嚇人員工！
+341	ui.4db0fa23d5	native/scare.gd:2057	concat_fragment,placeholder	<li class="%s">陰德 %s%s　%s</li>
+342	ui.acbdf88df6	native/scare.gd:2058		<li>今晚沒有人因為你改變人生。</li>
+343	ui.6867cba456	native/scare.gd:2059		你今晚救了人。系統不會算這個，但是有人會記得。
+344	ui.4e60ae07e0	native/scare.gd:2059		嚇對人了。
+345	ui.0ea16ec82a	native/scare.gd:2059		有些人，其實不用嚇。
+346	ui.d2b13a0f7c	native/scare.gd:2061	concat_fragment,placeholder	<div class="sc-end"><h3>%s</h3>%s<div class="sc-stars">%s%s</div>
+      <p class="sc-big">驚嚇值 %s</p><p class="desc">【陰司 KPI 系統】%s</p><p class="desc">獎勵：%s</p>
+      %s<h4>陰德（系統沒有算這一欄）</h4><ul class="sc-karma">%s</ul><p class="desc">%s</p><button class="btn gold wide" id="sc-back">回村子</button></div>
+347	ui.dd360f0e61	native/scare.gd:2062		阿福被道士請走了
+348	ui.b2e50addf2	native/scare.gd:2062		提早收工
+349	ui.d8f89c53f7	native/scare.gd:2062		天亮了，收工
+350	ui.525669b695	native/scare.gd:2062		<p class="desc">作法完成，今晚 KPI 只算一半。下次低調點：別被人看到。</p>
+351	ui.fb0a951b59	native/scare.gd:286	concat_fragment	 被請去喝茶
+352	ui.c279d61d23	native/scare.gd:528		散會！聽朝九點前交。
+353	ui.4b31634ee5	native/scare.gd:622	concat_fragment	，進來我辦公室！
+354	ui.eee4356d4c	native/scare.gd:623		（看報告）站在那裡等我看完。
+355	ui.80cb14cc85	native/scare.gd:626		來了來了陳總～
+356	ui.097622cae2	native/scare.gd:626		陳總～找我嗎？
+357	ui.341adc1073	native/scare.gd:626		陳總，找我？
+358	ui.b389008d14	native/scare.gd:633	concat_fragment	，入會議室開會！
+359	ui.af152e3419	native/scare.gd:633	concat_fragment	，入會議室！
+360	ui.6800545b51	native/scare.gd:635		（指著白板）這一季的數字……
+361	ui.19d0ab74c8	native/scare.gd:639		又開會……
+362	ui.4c8e468cab	native/scare.gd:646		（醒了）什麼事？
+363	ui.58f8d1d8f0	native/scare.gd:657	concat_fragment	穿崩度 +
+364	ui.9c9cd5b673	native/scare.gd:661		這裡……是不是有東西？
+365	ui.d0ef0c47c9	native/scare.gd:663		我多巡幾圈看看。
+366	ui.176011ac0d	native/scare.gd:674		喂？林師傅？馬上上來二十三樓！
+367	ui.afe3a4a0d2	native/scare.gd:674		喂～林師傅嗎？二十三樓好像有東西……
+368	ui.9196c09d7c	native/scare.gd:675	concat_fragment	打電話請了道士！
+369	ui.3eaf3c9a49	native/scare.gd:684		哪裡有東西？讓我看看。
+370	ui.f040d636fc	native/scare.gd:691	concat_fragment	？帶路。
+371	ui.a3301c100e	native/scare.gd:696		（搖鈴）各位，借個位。
+372	ui.4aefe12064	native/scare.gd:703		（撿回鈴鐺）沒事，沒事……
+373	ui.dc508489ee	native/scare.gd:705		（鈴一搖）收工！
+374	ui.569c036601	native/scare.gd:706		阿福被請走了……
+375	ui.837725011e	native/scare.gd:710		沒東西嘛……今晚收你半價。
+376	ui.decbe20f17	native/scare.gd:711		道士放棄了
+377	ui.0fa9612ebd	native/scare.gd:761,native/scare.gd:783,native/scare.gd:798		陰氣不夠，等一下
+378	ui.eff0eaa358	native/scare.gd:765		呢度
+379	ui.09727306cb	native/scare.gd:765	concat_fragment	沒人
+380	ui.cc2b9e3188	native/scare.gd:775	concat_fragment	入面
+381	ui.267f387840	native/scare.gd:775	concat_fragment	一起經歷：沒人會說誰瘋了　之後單嚇 ×
+382	ui.021e23671d	native/scare.gd:781,native/scare.gd:820		先點一個人
+383	ui.f935534b42	native/scare.gd:782	concat_fragment	離
+384	ui.9346eca697	native/scare.gd:782	concat_fragment	太遠
+385	ui.97dffa870a	native/scare.gd:797,native/scare.gd:805,native/scare.gd:821	concat_fragment	不在
+386	ui.8958167bfc	native/scare.gd:847		全場都看見了：沒人會說他們瘋了
+387	ui.310108d2ad	native/scare.gd:858		習慣了，不怕
+388	ui.8f17c0e188	native/scare.gd:863		嚇保安阿伯：他倒了一杯茶給你。
+389	ui.97ca7aab80	native/scare.gd:867		好評 -15
+390	ui.ab841fde11	native/scare.gd:876	concat_fragment	？不怕！
+391	ui.053692174f	native/scare.gd:884	concat_fragment	發現：
+392	ui.a19d2e7b8e	native/scare.gd:915	concat_fragment	沒人相信他！+
+393	ui.82d7c10119	native/scare.gd:923		做法被打斷！
+394	ui.0200b294d5	native/scare.gd:930		（習慣了）
+395	ui.fae4380924	native/scare.gd:936		　穿崩！
+396	ui.240c84888d	native/scare.gd:936		　（全場都見到）
+397	ui.e09c436b73	native/scare.gd:936		　爆點！
+398	ui.ac3b838fdf	native/scare.gd:936		　還沒鋪墊
+399	ui.7e0994d3c9	native/scare.gd:936		　小動靜不夠，出大招！
+400	ui.57850bae59	native/scare.gd:936		　有點習慣了
+401	ui.b207f79108	native/scare.gd:936		　怕！
+402	ui.65ac8988e2	native/scare.gd:936		　不怕
+403	ui.6a7238e97f	native/scare.gd:936		　餘悸未消
+404	ui.389183e0e3	native/scare.gd:937	concat_fragment	恐懼 +
+405	ui.56e7f7ceed	native/scare.gd:937		沒反應
+406	ui.dfbf4dbe5a	native/scare.gd:938	concat_fragment	連擊 ×
+407	ui.75ef33fcf6	native/scare.gd:953		阿伯在旁邊壯膽
+408	ui.1728c367b4	native/scare.gd:966		嚇跑了！+120
+409	ui.6e9e44e971	native/scare.gd:970		哇啊啊啊——！
+410	ui.6aea78e421	native/scare.gd:985	concat_fragment	穿崩！
+411	ui.40e64e83c9	native/scare.gd:985	concat_fragment	望到 −
+412	ui.d2a8b6a598	native/scare_ops.gd:118	concat_fragment,placeholder	<div class="sc-ph-h">%s 的手機<button data-x>✕</button></div>
+      <div class="so-tabs">%s</div>
+      <div class="sc-ph-b">%s</div>
+      %s
+      <div class="sc-ph-f">%s<small>看手機時，時間是停的。</small></div>
+413	ui.cd71977dfe	native/scare_ops.gd:120	concat_fragment,placeholder	<div class="so-got">得到情報：%s</div>
+414	ui.01e3243ff7	native/scare_ops.gd:121		<button class="btn gold wide" data-send>傳訊息嚇他</button>
+415	ui.e38d654f1f	native/scare_ops.gd:133	concat_fragment,placeholder	需要情報：%s（先看他的手機）
+416	ui.daf366cb82	native/scare_ops.gd:134	concat_fragment,placeholder	冷卻 %s 秒
+417	ui.c1bd5002d9	native/scare_ops.gd:136	concat_fragment,placeholder	陰氣 %s%s
+418	ui.fcaeaf3693	native/scare_ops.gd:136	concat_fragment,placeholder	・算「%s」
+419	ui.10dc359645	native/scare_ops.gd:148	concat_fragment,placeholder	<div class="sc-ph-h">傳訊息給 %s<button data-x>✕</button></div><div class="sc-ph-b so-list"><p class="so-hint">選冒充誰、傳什麼。對準他怕的、用上情報，嚇得最狠；選錯了可能反效果。</p>%s</div><div class="sc-ph-f"><button class="btn sm" data-back>返回手機</button></div>
+420	ui.21cb3ca9da	native/scare_ops.gd:157	concat_fragment,placeholder	<div class="so-mon"><div class="so-mh">%s 的電腦<button data-x>✕</button></div><div class="so-scr"><b>%s</b>%s</div></div><div class="so-list">%s</div>
+421	ui.75b4a7e123	native/scare_ops.gd:163	concat_fragment,placeholder	<div class="so-mh">茶水間・%s<button data-x>✕</button></div><div class="so-list"><p class="so-hint">他在茶水間。選一樣他怕的。</p>%s</div>
+422	ui.b3e794c594	native/scare_ops.gd:196	concat_fragment	反效果：
+423	ui.7bd59e087f	native/scare_ops.gd:202		陰德 +1
+424	ui.052bca2f5d	native/scare_ops.gd:207		用上情報：正中要害
+425	ui.d62c30f6e2	native/scare_ops.gd:48		<button class="btn sm" data-op="phone">手機</button>
+426	ui.9a6684594a	native/scare_ops.gd:49		<button class="btn sm gold" data-op="pc">電腦</button>
+427	ui.1706819718	native/scare_ops.gd:50		<button class="btn sm gold" data-op="pantry">茶水間</button>
+428	ui.57cbf9db8c	native/scare_squad.gd:214		糟了……先撤！
+429	ui.c8a52bf0ed	native/scare_squad.gd:223		多謝晒你幫我鋪墊！
+430	ui.b05394dc28	native/scare_squad.gd:232		暖下身先。
+431	ui.6c20967f8a	native/scare_squad.gd:287		冰
+432	ui.9037809b43	native/scare_squad.gd:302		（沒有臉）
+433	ui.8f12a13913	native/scare_squad.gd:322		滴……滴……
+434	ui.effef09ced	native/scare_squad.gd:351		咔咔咔
+435	ui.b6e98eb8f0	native/scare_squad.gd:363		熱……
+436	ui.280c931b7c	native/scare_squad.gd:368		鈴鈴鈴
+437	ui.5885576008	native/scare_squad.gd:371		唧
+438	ui.e777cbd574	native/scare_squad.gd:405		一個 OT 員工
+439	ui.7474522c5b	native/scare_squad.gd:409		ApaKhabar・公司 OT 群
+440	ui.104b79aaed	native/scare_squad.gd:409	placeholder	{who}說在{room}看到東西，沒人相信他（笑）
+441	ui.6daffcdf6a	native/scare_squad.gd:409		三個人已讀
+442	ui.eec822cb71	native/scare_squad.gd:410		吹水台・靈異版
+443	ui.8fbb2db48c	native/scare_squad.gd:412	placeholder	【獨家】商廈二十三樓深夜怪事頻傳　員工：「{trick}，不是開玩笑」
+444	ui.a2130b209d	native/scare_squad.gd:413		旅行團排隊參觀「二十三樓」，陳總：「門票收一百蚊」
+445	ui.122263b235	native/scare_squad.gd:416	placeholder	穿崩 ×{n}
+446	ui.08c4a7c89b	native/scare_squad.gd:417		俾 KOL 拍到
+447	ui.3542a248a9	native/scare_squad.gd:417		Bryan 穿崩走佬
+448	ui.f21e793ab0	native/scare_squad.gd:449	concat_fragment,placeholder	<p class="desc">最高紀錄：%s　%s%s　｜　%s Lv%s「%s」</p>
+449	ui.bcbadd72e6	native/scare_squad.gd:457	concat_fragment,placeholder	<span><b>%s</b> 怕 %s</span>
+450	ui.dd54d2eb79	native/scare_squad.gd:471	concat_fragment,placeholder	<em>%d人怕</em>
+451	ui.5864e9f39d	native/scare_squad.gd:478	concat_fragment,placeholder	<p class="desc">%s %d/%s：%s</p>%s<button class="btn gold wide" id="sc-go">出發，回陽間</button>
+452	ui.a7bb866124	native/scare_squad.gd:87		老細房，噓……
+453	ui.98b5c92ed8	native/scare_squad.gd:88		大家記得 like 同 share！
+454	ui.1ef94cce22	native/scare_squad.gd:88		（對著手機）你們聽得到嗎？
+455	ui.7beb10926c	native/scare_squad.gd:91		（對著鏡頭）這些特效做得不錯嘛。
+456	ui.c10c1ca744	native/scare_squad.gd:91		應該是光線的問題。
+457	ui.ad9942bc70	native/scare_squad.gd:91		呢條片一定爆！
+458	ui.340ccaec1c	native/scare_squad.gd:91		等一下……你們看到了嗎？！
+459	ui.1e68a2693a	native/scare_squad.gd:91		（手機都跌埋）
+460	ui.9fed395df4	native/scare_squad.gd:91		直播完——！走——！
+461	ui.f59c4a01d0	native/scare_squad.gd:91		Kiki 一路尖叫一路直播衝入電梯，條片一晚三百萬 view。
+462	ui.753c8ab804	native/scare_squad.gd:92		今晚探二十三樓！留言話見到咩就講！
+463	ui.82455ae2b0	native/scare_squad.gd:92		觀眾
+464	ui.d4de98398b	native/scene.gd:101,native/standup.gd:250,core/art_impl.gd:230		出村
+465	ui.66233e6a4c	native/skits.gd:272,native/standup.gd:112,native/standup.gd:197	concat_fragment	棟篤笑・今晚開咪
+466	ui.73d3fe69a2	native/skits.gd:617	concat_fragment	陰間日常：<b>
+467	ui.364283045f	native/skits.gd:68		<canvas></canvas><div class="th-top"><span class="th-tag"></span><b class="th-title"></b><button class="th-skip">跳過 ▸▸</button></div>
+      <div class="th-cap"></div><div class="th-bub"><b class="th-nm"></b><span class="th-tx"></span></div><div class="th-choice"></div><div class="th-tap"></div>
+468	ui.8cb53f41f9	native/skits.gd:681	concat_fragment,placeholder	<h4 class="stand-h">陰間日常</h4><p class="desc">在村子裡玩，偶爾會上演一段。看過的可以在這裡重溫（%d/%d）。</p><div class="slist">%s</div>
+469	ui.0b91410d38	native/skits.gd:681		<p class="desc">還沒看過。在村子裡多玩一會兒。</p>
+470	ui.2832e74307	native/sports.gd:10		繃緊了！不要拉！
+471	ui.afca021911	native/sports.gd:117,native/sports.gd:117		體能
+472	ui.4778efa4f7	native/sports.gd:118	concat_fragment,placeholder	<div id="sp-top"><button class="btn sm ghost" id="sp-quit">收場</button><b>%s</b><span id="sp-hud"></span></div>
+      <canvas id="sp-cvs"></canvas><div id="sp-panel"><p id="sp-rule">%s%s%s</p><div id="sp-btns"></div></div>
+473	ui.cae959f29b	native/sports.gd:271		　<b>個人新紀錄！</b>
+474	ui.25bcddee1b	native/sports.gd:283	concat_fragment,placeholder	<p class="desc">%s 存在感 +12，全村 +3%s，%s</p>
+475	ui.765fcab4ea	native/sports.gd:283		，合約 KPI +2
+476	ui.298d14a610	native/sports.gd:284		<p class="desc">今日已經領過獎，這場算練習。</p>
+477	ui.73ce13a78c	native/sports.gd:286		贏了！
+478	ui.8d3acf1bb6	native/sports.gd:286		輸了
+479	ui.0194099638	native/sports.gd:286		犯規
+480	ui.54a762e68f	native/sports.gd:287	concat_fragment,placeholder	<p class="desc">Bryan 今日紀錄：%s%s</p>
+481	ui.e251857f64	native/sports.gd:290		贏了 Bryan！
+482	ui.41b83233a5	native/sports.gd:290		被轆轤首拉過去了
+483	ui.29e3df7e79	native/sports.gd:290		輸給 Bryan
+484	ui.d229896e4f	native/sports.gd:291	concat_fragment,placeholder	<div class="sp-end"><h3>%s</h3><p class="sp-big">%s</p>%s%s%s<div class="sp-endb"><button class="btn" id="sp-again">再來一次</button><button class="btn gold" id="sp-back">回運動會</button></div></div>
+485	ui.2424bdc9dd	native/sports.gd:312	concat_fragment,placeholder	節奏 %s%%
+486	ui.8449cf0cf4	native/sports.gd:313		跳
+487	ui.1cf89ee120	native/sports.gd:326		好節奏！
+488	ui.c5013b153b	native/sports.gd:326		還可以
+489	ui.812770a7a1	native/sports.gd:326		亂跳
+490	ui.ebafdb74ba	native/sports.gd:331,native/sports.gd:354		踩線犯規！
+491	ui.b8a488b69f	native/sports.gd:340		殭屍跳過頭了，腳尖踩到白線。裁判（一隻雜鬼）舉起紅旗。
+492	ui.362050ed9f	native/sports.gd:340		殭屍跳過了頭，腳尖踩到白線。裁判（一隻雜鬼）舉紅旗。
+493	ui.6f61c08403	native/sports.gd:341		落地姿勢：像根棍子一樣直直插進沙坑。裁判給了滿分。
+494	ui.1566556649	native/sports.gd:341		落地姿勢：直挺挺插進沙池。裁判給滿分。
+495	ui.71766fb85f	native/sports.gd:342		膝頭太直，起跳差少少。
+496	ui.8b48183d82	native/sports.gd:342		膝蓋太直，起跳時差一點點。
+497	ui.ee7f305751	native/sports.gd:366,native/sports.gd:572	concat_fragment	米
+498	ui.6a1993fa8a	native/sports.gd:381,native/sports.gd:381		起跳！
+499	ui.fa6b00b73c	native/sports.gd:389	concat_fragment,placeholder	剩 %s 秒
+500	ui.15266bcfd6	native/sports.gd:397		舌頭打滑！
+501	ui.31cad63f2a	native/sports.gd:399		拉！
+502	ui.6f306ca395	native/sports.gd:409,native/sports.gd:409		轆轤首的脖子被拉到打了個結。她說明年再來。
+503	ui.a3dfb5247c	native/sports.gd:410		舌頭被拉到對面去了，要走過去撿回來。
+504	ui.d93d3904bb	native/sports.gd:410		舌頭被拉到對面，要走過去撿回來。
+505	ui.36dd2111da	native/sports.gd:413,native/sports.gd:413		時間到，旗子在你這邊。險勝。
+506	ui.df296c3ff7	native/sports.gd:413,native/sports.gd:413		時間到，旗子在對面。差一點。
+507	ui.b0c722ed2f	native/sports.gd:433	concat_fragment,placeholder	%s 秒
+508	ui.fe3fd8562c	native/sports.gd:434		<p class="sp-tip">按住畫面開始，左右拖動保持平衡</p>
+509	ui.6e4bd57fc6	native/sports.gd:441		放手了！
+510	ui.68c99bcdb5	native/sports.gd:450,native/sports.gd:450		掉下來的時候，剛好壓住 Bryan 的紀錄牌。
+511	ui.e687faa163	native/sports.gd:450		落地。清潔阿姨：「又是你，天天都掉下來。」
+512	ui.2b0a3829e6	native/sports.gd:450		落地。清潔安娣：「又是你，每天都掉下來。」
+513	ui.091ff70746	native/sports.gd:460		風扇開了！
+514	ui.55cf41dc5d	native/sports.gd:460		安娣的掃把！
+515	ui.3bfcbe75bf	native/sports.gd:469		甩下來了！
+516	ui.e72e25bdec	native/sports.gd:480		按住畫面抓實天花板
+517	ui.b55c04e8da	native/sports.gd:489	concat_fragment,placeholder	Bryan：%s 秒
+518	ui.0668a863dc	native/sports.gd:494	concat_fragment,placeholder	%s／50 米　%s 秒
+519	ui.ce34f2ae88	native/sports.gd:495		左划
+520	ui.862705c84b	native/sports.gd:495		右划
+521	ui.f56048680a	native/sports.gd:509		同一邊！
+522	ui.047b2e5831	native/sports.gd:518		水灑了！
+523	ui.9c9dc62d93	native/sports.gd:522		游完，頭頂碟水仲有大半。河童協會頒發「穩陣獎」。
+524	ui.7cd62c5068	native/sports.gd:522		游完，頭頂碟水還有大半。河童協會頒發「穩健獎」。
+525	ui.7816203cb8	native/sports.gd:522		游完了，碟子裡的水只剩一半，頭有點暈。
+526	ui.253902cf5c	native/sports.gd:522		游完了，碟裡的水剩一半，頭有點暈。
+527	ui.36983d676c	native/sports.gd:522		碟子裡的水乾了，最後幾公尺是爬上岸的。
+528	ui.a6ef82dff3	native/sports.gd:522		碟水全乾了，最後幾米是爬上岸的。
+529	ui.f23d13b1a9	native/sports.gd:524		一分鐘都沒游完。救生員（一隻水鬼）把你撈上了岸。
+530	ui.490bf6b761	native/sports.gd:524		一分鐘都沒游完。救生員（一隻水鬼）把你撈上岸。
+531	ui.b1d923f5e7	native/sports.gd:554		頭頂碟水
+532	ui.9676930707	native/sports.gd:572		殭屍跳遠
+533	ui.1d048a07b1	native/sports.gd:573		膝蓋不能彎，只能一跳一跳助跑。著地那一下點「跳」，節奏越準越快；最後在白線前點「起跳」，越貼線越遠，踩線犯規。
+534	ui.47fc3206f7	native/sports.gd:574		阿福頂上：他膝蓋可以彎，所以要自己忍住。
+535	ui.5b7399302d	native/sports.gd:575		舌頭對脖子拔河
+536	ui.b9d4c67599	native/sports.gd:576		狂點「拉」把繩拉過來。繩子變紅就是繃緊了，這時候還拉，舌頭會打滑倒退。把旗拉到你這邊的線就贏。
+537	ui.e4e1063ece	native/sports.gd:577		吊死鬼不在，阿福用領帶頂上。
+538	ui.a6af434f97	native/sports.gd:578		天花板倒掛耐力賽
+539	ui.033dfe4a7d	native/sports.gd:579		按住畫面才抓得住天花板，放手就掉下來。左右拖動手指，把搖擺拉回中間；風扇和掃把會來搞你。
+540	ui.a05810c3bb	native/sports.gd:580		天花姐不在，阿福倒掛（領帶垂下來了）。
+541	ui.64b096429b	native/sports.gd:581		河童游泳
+542	ui.4fbcbcb06f	native/sports.gd:582		左右輪流划水向前游。划得太急、同一邊連划，頭頂碟裡的水會晃出去；水乾了河童就沒力。游完 50 米，越快越好。
+543	ui.8ce7624406	native/sports.gd:583		河童不在，阿福頂著一碟水游。
+544	ui.901f231166	native/sports.gd:588,native/sports.gd:588		Bryan：「我打籃球跳投出身，跳遠？小意思。」
+545	ui.3fda3eca3a	native/sports.gd:589,native/sports.gd:589		轆轤首：「我的脖子三米長，你有多長？」
+546	ui.e155e57854	native/sports.gd:590,native/sports.gd:590		Bryan：「倒掛？我在公司掛名都掛了三年。」
+547	ui.d10ca3b55c	native/sports.gd:591,native/sports.gd:591		Bryan：「我游泳不用碟子，因為我頭上沒東西。等等，不是這樣說……」
+548	ui.d51d9912d0	native/sports.gd:79,native/sports.gd:384	concat_fragment	 米
+549	ui.f2c64894c3	native/sports.gd:90		<p class="desc">陰間運動會：靠鬼自己的怪癖比賽。每項每日第一次贏過 Bryan 的紀錄，出賽的鬼存在感 +12、全村 +3、合約 KPI +2、冥幣 60。</p>
+550	ui.ab007471f5	native/sports.gd:94,native/sports.gd:565	concat_fragment,placeholder	對手：%s
+551	ui.3b5877d531	native/sports.gd:94,native/sports.gd:565	concat_fragment	Bryan 今日紀錄：
+552	ui.8d3ca1642a	native/sports.gd:95,native/sports.gd:566	concat_fragment	 勝
+553	ui.e85ea7305f	native/sports.gd:95		　<em>今日已贏</em>
+554	ui.55e44629e9	native/sports.gd:96	concat_fragment,placeholder	<div class="sp-ev %s"><canvas data-por="%s"></canvas><div><b>%s</b><small>出賽：%s%s　%s</small><small>%s</small></div><button class="btn sm %s" data-sp="%s">%s</button></div>
+555	ui.2d13fcb623	native/standup.gd:100		（只有他在笑）
+556	ui.cdc2819f37	native/standup.gd:112		棟篤笑
+557	ui.547f878200	native/standup.gd:121		笑到肚痛：村民工作速度 +10%（10 分鐘）
+558	ui.8a75cc1255	native/standup.gd:125	concat_fragment	棟篤笑：<b>
+559	ui.405e45d786	native/standup.gd:152	concat_fragment	改編自 
+560	ui.85ef151719	native/standup.gd:153		<em>新</em>
+561	ui.2fd296052c	native/standup.gd:154	concat_fragment	<div class="sp-h"><b>冥街夜市・棟篤笑</b><button class="btn sm" id="sp-x">離開</button></div>
+      <p class="sp-sub">夜市盡頭有個小舞台，村裡的鬼輪流上台。看完會「笑到肚痛」：村民工作速度 +10%，持續 10 分鐘。第一次看另有冥幣。
+562	ui.755976fbfb	native/standup.gd:154	concat_fragment,placeholder	<br>今晚有 <b>%d</b> 段還沒看。
+563	ui.c7a8da98d1	native/standup.gd:197	concat_fragment,placeholder	<small>（%d 段新節目）</small>
+564	ui.7dd3b53f42	native/standup.gd:222	concat_fragment	<h4 class="stand-h">冥街夜市・棟篤笑</h4><p class="desc">在冥街夜市看過的節目，可以在這裡重溫。</p><div class="slist">
+565	ui.27f27d1b10	native/standup.gd:234	concat_fragment	對白：
+566	ui.f6b112c973	native/standup.gd:234		中文（點擊切換為粵語）
+567	ui.457c82d48a	native/standup.gd:234		粵語（點擊切換為中文）
+568	ui.03f46f79d1	native/standup.gd:250	concat_fragment,placeholder	冥街夜市・棟篤笑：<b>%s《%s》</b>今晚登台。<br><small>%s → 冥街夜市 → 棟篤笑</small>
+569	ui.418dbbc445	native/standup.gd:86		好耶！再來一個！
+570	ui.8872875fcc	native/standup.gd:86		笑死我了！
+571	ui.32cfeb07da	native/standup.gd:95		啪啪啪啪
+572	ui.b759856deb	native/station.gd:10		殭屍
+573	ui.822d4379cb	native/station.gd:10		紙人
+574	ui.435d21bd64	native/station.gd:104		剛開始
+575	ui.ab9b3730ba	native/station.gd:105		佔領
+576	ui.00e94f47e2	native/station.gd:106		爭奪中
+577	ui.b01c518865	native/station.gd:107		失守
+578	ui.0b466aa5a2	native/station.gd:13		經典
+579	ui.0b362e22b5	native/station.gd:144	concat_fragment	偷了 
+580	ui.fb801e778f	native/station.gd:144,native/street.gd:3805,native/street.gd:3805	concat_fragment	 冥幣
+581	ui.b121e82d07	native/station.gd:157,native/station.gd:675		大招
+582	ui.a24817eda0	native/station.gd:221	concat_fragment	夜冷村派了
+583	ui.6fd9e7c394	native/station.gd:221	concat_fragment	到<b>
+584	ui.8a98cb90cc	native/station.gd:221		，正在騷擾我方的鬼
+585	ui.7e65841dcc	native/station.gd:229	concat_fragment	<b>Bryan 親自站崗</b>：
+586	ui.4bd5001253	native/station.gd:241		我方的鬼
+587	ui.5a842bf311	native/station.gd:241	concat_fragment	</b>在
+588	ui.db81ac091b	native/station.gd:241	concat_fragment	被
+589	ui.de45e342c5	native/station.gd:241	concat_fragment	趕走了，崗位被搶。
+590	ui.4bfb5b3711	native/station.gd:250	concat_fragment	</b> 地盤穩定了！見慣度封頂也頂得住，之後固定產出，離線照算。
+591	ui.d6c9a9da95	native/station.gd:253	concat_fragment	</b> 撐不住，不再穩定。
+592	ui.317062dcb5	native/station.gd:274	concat_fragment	</b> 在
+593	ui.c53507c5df	native/station.gd:274	concat_fragment	的怪談升級為「
+594	ui.4dd57c386e	native/station.gd:347		喘口氣……
+595	ui.0352c7ef86	native/station.gd:356		這張地圖沒有我方的鬼可以出手
+596	ui.b3ba7814f4	native/station.gd:365	concat_fragment	把
+597	ui.55ef756c93	native/station.gd:365	concat_fragment	從
+598	ui.d10cb8870c	native/station.gd:365,native/station.gd:561	concat_fragment	趕走了！
+599	ui.4f91f24cb4	native/station.gd:377		即將開放
+600	ui.4ac1701a17	native/station.gd:378		<em class="stn-stable">地盤穩定</em>
+601	ui.5d46a4d3e2	native/station.gd:380,native/station.gd:625	concat_fragment	穩定倒數 
+602	ui.3b057a264a	native/station.gd:380,native/station.gd:402,native/station.gd:625	concat_fragment	 小時
+603	ui.c488284f93	native/station.gd:380,native/station.gd:625	concat_fragment	嚇破膽要 ≥
+604	ui.b21142fc57	native/station.gd:380	concat_fragment	 才開始計穩定
+605	ui.51534b5ac6	native/station.gd:380,native/station.gd:625		見慣度到 10 才能穩定
+606	ui.8b56fe1383	native/station.gd:382	concat_fragment	"></i></div><small class="stn-sub">我方 
+607	ui.df24bf9a53	native/station.gd:382	concat_fragment	　夜冷村 
+608	ui.ba00abbc18	native/station.gd:382	concat_fragment	　沒嚇到 
+609	ui.f46f2dfba5	native/station.gd:382	concat_fragment	（最近 
+610	ui.2baabc6477	native/station.gd:382	concat_fragment	 個路人）</small>
+611	ui.6e555df735	native/station.gd:383	concat_fragment	<small class="stn-sub">見慣度 <b>
+612	ui.08a9052f9e	native/station.gd:388	concat_fragment	<small>適合：
+613	ui.0559cefb62	native/station.gd:392	concat_fragment	　氣勢 
+614	ui.23ba92129d	native/station.gd:393		<div class="stn-g empty">空崗</div>
+615	ui.b167eb5cd6	native/station.gd:394		騷擾中
+616	ui.5d5a21a96b	native/station.gd:394		佔了這個崗位
+617	ui.1c7b7dd549	native/station.gd:395		換鬼
+618	ui.7320b80adf	native/station.gd:395	concat_fragment	">撤回</button>
+619	ui.b70c6db41b	native/station.gd:395	concat_fragment	">出手驅趕</button>
+620	ui.5698f25101	native/station.gd:396	concat_fragment	">看實況</button></div></div>
+621	ui.f027f1250e	native/station.gd:402	concat_fragment	<div class="stn-report"><b>你不在的 
+622	ui.b1d94b8fbf	native/station.gd:402	concat_fragment	 分鐘
+623	ui.9dbf8d7a69	native/station.gd:402	concat_fragment	裡</b><p>經過 
+624	ui.c1fb419a9c	native/station.gd:402	concat_fragment	 個路人：我方嚇破膽 
+625	ui.40922acec6	native/station.gd:402	concat_fragment	 個，夜冷村搶走 
+626	ui.4e6458e506	native/station.gd:402	concat_fragment	 個。合約 KPI +
+627	ui.55491bf12c	native/station.gd:405	concat_fragment	<div class="stn-top"><p>派鬼到陽間各張地圖站崗，嚇路過的人。路人會越來越難嚇，但見慣度最高 10；在 10 也頂得住、而且連續 
+628	ui.f5ab111722	native/station.gd:405	concat_fragment	 小時嚇破膽 ≥
+629	ui.e5a3ab7033	native/station.gd:405	concat_fragment	，地盤就穩定。夜冷村的 Bryan 會來搶崗位、搶功、騷擾你的鬼。</p><small>站崗的鬼不能同時在村裡幹活。站崗累積的業績已換成合約 KPI <b>
+630	ui.fe70a0c22c	native/station.gd:405	concat_fragment	</b> 點。</small></div>
+631	ui.3a582a8d43	native/station.gd:409		<div class="stn-log"><b>最近發生</b>
+632	ui.50879e021d	native/station.gd:420	concat_fragment	<p class="desc">派一隻鬼到 <b>
+633	ui.91277283ea	native/station.gd:420	concat_fragment	</b>。這個崗位適合「
+634	ui.fceb36d438	native/station.gd:420	concat_fragment	」。路人：
+635	ui.7a44191ec1	native/station.gd:425	concat_fragment	</i><small>嚇法：
+636	ui.b15c5c567e	native/station.gd:425		　<em class="stn-fit">啱這個崗位</em>
+637	ui.e0e44c6c8f	native/station.gd:425	concat_fragment	　嚇功 Lv
+638	ui.ae92209699	native/station.gd:425	concat_fragment	　鬼力 
+639	ui.d8d5fea128	native/station.gd:425	concat_fragment	　威力 
+640	ui.5bb1e23fc5	native/station.gd:427		<p class="desc">沒有空閒的鬼。先把村裡幹活的鬼撤下來，或等被趕走的鬼休息好。</p>
+641	ui.6c6c3ef0f2	native/station.gd:428		<button class="btn" data-st-back="1">返回</button>
+642	ui.6d30fc53b7	native/station.gd:432		陽間地盤・站崗
+643	ui.5392a815fc	native/station.gd:466	concat_fragment	出手（
+644	ui.63eb5f8da0	native/station.gd:466	concat_fragment	，對方
+645	ui.6bf9d8eb45	native/station.gd:466		，趕走了！
+646	ui.dcdbf6e49e	native/station.gd:480	concat_fragment	<div class="sc-entry stn-entry"><div><b>陽間地盤・站崗</b><small>佔領 
+647	ui.0a3d312133	native/station.gd:480	concat_fragment	 張地圖
+648	ui.e98e84a5d8	native/station.gd:480		　<em class="stn-alert">⚑ 夜冷村在搶</em>
+649	ui.d057b22a96	native/station.gd:480	concat_fragment	　派鬼站崗嚇路人</small></div><button class="btn gold" id="stn-open">打開</button></div>
+650	ui.7944599b5e	native/station.gd:493	concat_fragment	<canvas id="stn-cv"></canvas><div class="stn-hud"><button class="btn sm" id="stn-x">返回</button><div class="stn-hh"><b>
+651	ui.178f6346f0	native/station.gd:493	concat_fragment	</b><span id="stn-info"></span></div></div><div class="stn-board" id="stn-board"></div><div class="stn-tip" id="stn-tip">點站崗的鬼放大招（下一個路人 ×2.5，冷卻 20 秒）。點夜冷村的鬼出手驅趕。左右拖動看整條路。</div>
+652	ui.a112c4b2ac	native/station.gd:54	concat_fragment	的怪談
+653	ui.491423b66e	native/station.gd:565	concat_fragment	冷卻中 
+654	ui.2d4622522c	native/station.gd:565		大招準備好！下一個路人 ×2.5
+655	ui.565e69a695	native/station.gd:57	concat_fragment	附近開始有人講起「
+656	ui.f730aa0439	native/station.gd:57		終於有人記得我了。
+657	ui.c22bc34650	native/station.gd:58	concat_fragment	怪談成形：
+658	ui.26596946b1	native/station.gd:603		夜冷村　
+659	ui.d947d31f8a	native/station.gd:604		・連嚇
+660	ui.75c6a1f35d	native/station.gd:604		　嚇破膽！
+661	ui.eaa27e2e5b	native/station.gd:622		　<em>地盤穩定</em>
+662	ui.d42587f343	native/station.gd:625		已穩定：固定產出，離線照算
+663	ui.5d2df9ee19	native/station.gd:625	concat_fragment	 才開始計穩定（現在 
+664	ui.51744d1f26	native/station.gd:626	concat_fragment	"></i></div><div class="stn-bl"><span class="me">我方 
+665	ui.c4e8e38815	native/station.gd:626	concat_fragment	</span><span class="en">夜冷村 
+666	ui.d274a49336	native/station.gd:626	concat_fragment	</span><span>最近 
+667	ui.9b3247b7e4	native/station.gd:626	concat_fragment	 人</span></div>
+668	ui.e482131367	native/station.gd:627	concat_fragment	<div class="stn-hab"><span>見慣度</span><div class="stn-hm"><i style="width:
+669	ui.b58de8092e	native/station.gd:681,native/station.gd:681	concat_fragment	夜冷村・
+670	ui.a8aef283a9	native/station.gd:695		被夜冷村嚇走
+671	ui.63a46f67db	native/station.gd:695		嚇破膽！
+672	ui.dbdf919a00	native/station.gd:695	concat_fragment	　怕
+673	ui.8d50d3f438	native/station.gd:695	concat_fragment	　要
+674	ui.702610db3e	native/station.gd:695	concat_fragment	連嚇
+675	ui.2286888443	native/station_foes.gd:10,native/station_foes.gd:10		茅山道士
+676	ui.b2530887fb	native/station_foes.gd:12		孽障，乖乖返去！
+677	ui.b1cde161b8	native/station_foes.gd:12		孽障，乖乖回去！
+678	ui.edc77580c5	native/station_foes.gd:12,native/station_foes.gd:12		這裡輪不到你放肆！
+679	ui.09de7ad9c3	native/station_foes.gd:12		貧道今晚當值，咪搞事。
+680	ui.893507cbc2	native/station_foes.gd:12		貧道今晚值班，別搗亂。
+681	ui.0acb27bea2	native/station_foes.gd:12,native/station_foes.gd:12		陰陽有別，退！
+682	ui.53d7532931	native/station_foes.gd:12,native/station_foes.gd:12		定！
+683	ui.a37fe53788	native/station_foes.gd:13		好重陰氣……撤符先！
+684	ui.8677bf7ecf	native/station_foes.gd:13		陰氣好重……先撤符！
+685	ui.83ed31860e	native/station_foes.gd:13,native/station_foes.gd:13		今晚算你們厲害。
+686	ui.2498a93392	native/station_foes.gd:14,native/station_foes.gd:14		嗯？有點門道。
+687	ui.ff9b21965b	native/station_foes.gd:14		穩住，別亂。
+688	ui.fe66e009df	native/station_foes.gd:14		穩住，不要亂。
+689	ui.6c83b7c160	native/station_foes.gd:14,native/station_foes.gd:14		小把戲。
+690	ui.be84a8c151	native/station_foes.gd:15,native/station_foes.gd:15		改天再來會你！
+691	ui.7329af7e37	native/station_foes.gd:15,native/station_foes.gd:15		道行不夠，收工！
+692	ui.a63eafcac5	native/station_foes.gd:156		同一招嚇不倒他，搭配其他類設備！
+693	ui.85567f7543	native/station_foes.gd:16,native/station_foes.gd:16		現代捉鬼師
+694	ui.ff7fbb156d	native/station_foes.gd:171		黃符撤走
+695	ui.b0a6594cb6	native/station_foes.gd:18		照住你，咪郁！
+696	ui.a5155656f0	native/station_foes.gd:18		照住你，別動！
+697	ui.94f27526b4	native/station_foes.gd:18		羅盤轉瘋了，就在這裡！
+698	ui.4a60ee1273	native/station_foes.gd:18		羅盤轉瘋了，就在這！
+699	ui.e56c462290	native/station_foes.gd:18		讀數爆錶！
+700	ui.b3476f9682	native/station_foes.gd:18		讀數爆表！
+701	ui.cf413b95c2	native/station_foes.gd:19,native/station_foes.gd:19		鹽米開路！
+702	ui.80ea48c0e4	native/station_foes.gd:19		先撒點鹽米，穩妥一點。
+703	ui.3267904677	native/station_foes.gd:19		先撒點鹽米，穩妥點。
+704	ui.d55c528f98	native/station_foes.gd:198		解封！
+705	ui.3d77637f64	native/station_foes.gd:20,native/station_foes.gd:20		數據有異動……

@@ -1,0 +1,8234 @@
+[
+ {
+  "key": "ui.9c810b3e81",
+  "zh": "・連不上更新伺服器（%s）",
+  "yue": "・連唔到更新伺服器（%s）",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "core/boot.gd:82",
+    "ctx": "\"offline\": t += \"・連唔到更新伺服器（%s）\" % _err"
+   }
+  ]
+ },
+ {
+  "key": "ui.5cfc8dc5c5",
+  "zh": "名字不能空白",
+  "yue": "名唔可以留空",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "core/db_impl.gd:114",
+    "ctx": "if t == \"\": return \"名唔可以留空\" if yue else \"名字不能留空\""
+   }
+  ]
+ },
+ {
+  "key": "ui.f62dcab033",
+  "zh": "「%s」是保留字，換個名字吧",
+  "yue": "「%s」係保留字，換個名啦",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "core/db_impl.gd:125",
+    "ctx": "if t.contains(w) and not (kind != \"name\" and w == \"我\"): return (\"「%s」係保留字，換個名啦\" if yue else \"「%s」是保留字，請換個名字\") % w"
+   }
+  ]
+ },
+ {
+  "key": "ui.078375370e",
+  "zh": "笑他長得醜",
+  "yue": "笑佢樣衰",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/counter.json:.sys.厲.why.face",
+    "ctx": "key=face"
+   },
+   {
+    "at": "game/rts/abil.gd:99",
+    "ctx": "\"厲\": {\"w\": [\"phone\", \"face\"], \"i\": [\"sound\"], \"why\": [\"公司走唔開嗰通電話\", \"笑佢樣衰\", \"尖叫是她們的專利\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.29e9380743",
+  "zh": "模仿他的死相",
+  "yue": "扮佢死相",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/counter.json:.sys.橫.why.face",
+    "ctx": "key=face"
+   },
+   {
+    "at": "game/rts/abil.gd:102",
+    "ctx": "\"橫\": {\"w\": [\"cold\", \"face\"], \"i\": [\"phone\"], \"why\": [\"停屍間雪櫃\", \"扮佢死相\", \"自己就是因為電話死\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.eb68f34797",
+  "zh": "完成！",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/outpost.json:.STRINGS.goal_done[1]",
+    "ctx": "key=goal_done"
+   },
+   {
+    "at": "game/build/bq_bar.gd:39",
+    "ctx": "var tx = _BQ().T(\"完成！\", \"完成！\") if b.is_empty() else (_BQ().T(\"仲要 %s\", \"還要 %s\") % _BQ()._secs(left)) + \"　%d%%\" % int(fr * 100)"
+   }
+  ]
+ },
+ {
+  "key": "ui.d13f219c2c",
+  "zh": "陳總～人家要放假啦～",
+  "yue": "陳總～人哋要放假啦～",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_ops.json:.OPS.mis.apps.msg[0].items[1][2]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "data/nat/scare_ops.json:.OPS.boss.apps.msg[1].items[1][2]",
+    "ctx": "key=items"
+   },
+   {
+    "at": "native/office.gd:134",
+    "ctx": "MIS_SAY = {\"selfie\": \"唔該你哋行開少少，阻住我影相。\", \"sigh\": \"陳總～人哋要放假啦～\", \"roll\": \"呢啲嘢搵阿Ken做啦。\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.a15dd439e9",
+  "zh": "今晚這層樓是我的！",
+  "yue": "今晚呢層樓係我嘅！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[100]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:170",
+    "ctx": "J.mc(Sc, \"float\", [0.5, 0.3, Lx(\"死對頭 Bryan 都嚟咗，佢要搶你嘅 KPI！\"), \"#c9a0ff\", 2.4]); bryan_say(Sc, \"今晚呢層樓係我嘅！\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.ce3dfd05f1",
+  "zh": "剛剛……那個穿球衣的是誰？！",
+  "yue": "頭先……個著波衫嘅係邊個？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[103][0]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:218",
+    "ctx": "J.mc(Sc, \"bubble\", [w, Lx(\"頭先……個著波衫嘅係邊個？！\"), 2.2])"
+   }
+  ]
+ },
+ {
+  "key": "ui.b93eb03afb",
+  "zh": "Bryan 搶走了你的爆點！",
+  "yue": "Bryan 搶咗你嘅爆點！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[104]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:223",
+    "ctx": "J.mc(Sc, \"float\", [J.gp(n, \"x\"), n_(J.gp(n, \"y\")) - 0.3, Lx(\"Bryan 搶咗你嘅爆點！\"), \"#ff8ad0\", 2.2]); bryan_say(Sc, \"多謝晒你幫我鋪墊！\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.d71158c6dc",
+  "zh": "{v} 千人看過",
+  "yue": "{v} 千人睇過",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[116]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:410",
+    "ctx": "[\"吹水台・靈異版\", \"【真人真事】我公司二十三樓半夜{trick}\", \"{v} 千人睇過\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.b27d4ac114",
+  "zh": "#二十三樓有鬼　{who}的反應笑死，但是……後面那個是什麼？",
+  "yue": "#二十三樓有鬼　{who}嘅反應笑死，但係……後面嗰個係咩？",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[118]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:411",
+    "ctx": "[\"Benang・熱門\", \"#二十三樓有鬼　{who}嘅反應笑死，但係……後面嗰個係咩？\", \"{v} 萬瀏覽\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.d2dd0e2edd",
+  "zh": "沒人信他 ×{n}",
+  "yue": "無人信佢 ×{n}",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[127]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:416",
+    "ctx": "var ex = [Lf(\"無人信佢 ×{n}\", {\"n\": N.nb}) if J.t(N.nb) else \"\", Lf(\"落單爆點 ×{n}\", {\"n\": N.alone}) if J.t(N.alone) else \"\", Lf(\"招式 {n} 種\", {\"n\": tsz}) if tsz else \"\","
+   }
+  ]
+ },
+ {
+  "key": "ui.c0abc07ff9",
+  "zh": "沒穿幫",
+  "yue": "冇穿崩",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[131]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:416",
+    "ctx": "var ex = [Lf(\"無人信佢 ×{n}\", {\"n\": N.nb}) if J.t(N.nb) else \"\", Lf(\"落單爆點 ×{n}\", {\"n\": N.alone}) if J.t(N.alone) else \"\", Lf(\"招式 {n} 種\", {\"n\": tsz}) if tsz else \"\","
+   }
+  ]
+ },
+ {
+  "key": "ui.a9217a2ca2",
+  "zh": "Bryan 搶了 {n} 次",
+  "yue": "Bryan 搶咗 {n} 次",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[134]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:417",
+    "ctx": "J.str(Lx(\"嚇到靈探 KOL\")) if J.t(N.inf) else \"\", J.str(Lx(\"俾 KOL 拍到\")) if J.t(N.filmed) else \"\", Lf(\"Bryan 搶咗 {n} 次\", {\"n\": N.stole}) if J.t(N.stole) else \"\", J.str"
+   }
+  ]
+ },
+ {
+  "key": "ui.e839b9c0ed",
+  "zh": "這裡是茶水間，聽說微波爐會自己叮……",
+  "yue": "呢度係茶水間，聽講微波爐會自己叮……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[78]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:87",
+    "ctx": "\"post\": [M.call(0.40), 0.88, \"film\"], \"work\": [7.0, 11.0], \"trips\": [[\"pantry\", 2.0, J.gp(SP, \"micro\"), [5.0, 8.0], \"呢度係茶水間，聽講微波爐會自己叮……\"], [\"meeting\", 2.0, J.gp"
+   }
+  ]
+ },
+ {
+  "key": "ui.d34cfa1a5c",
+  "zh": "會議室沒人，我們進去看看。",
+  "yue": "會議室冇人，我哋入去睇睇。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[79]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:87",
+    "ctx": "\"post\": [M.call(0.40), 0.88, \"film\"], \"work\": [7.0, 11.0], \"trips\": [[\"pantry\", 2.0, J.gp(SP, \"micro\"), [5.0, 8.0], \"呢度係茶水間，聽講微波爐會自己叮……\"], [\"meeting\", 2.0, J.gp"
+   }
+  ]
+ },
+ {
+  "key": "ui.f1e6ed2a7f",
+  "zh": "留言說看到東西？哪裡哪裡？",
+  "yue": "留言話見到嘢？邊度邊度？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[83]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:88",
+    "ctx": "\"lines\": {\"work\": [\"大家記得 like 同 share！\", \"（對住手機）你哋聽唔聽到？\", \"留言話見到嘢？邊度邊度？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.ab852932a1",
+  "zh": "有東西！真的有東西！",
+  "yue": "有嘢！真係有嘢！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[88]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:91",
+    "ctx": "\"say\": {\"immune\": \"（對住鏡頭）呢啲效果做得唔錯喎。\", \"rational\": [\"應該係光暗問題。\", \"呢條片一定爆！\"], \"prime\": [\"等陣……你哋見唔見到？！\"], \"hit\": [\"有嘢！真係有嘢！\", \"（手機都跌埋）\"], \"weak\": \"（直播畫面突然雪花）\", \"sho"
+   }
+  ]
+ },
+ {
+  "key": "ui.0c3fcc126d",
+  "zh": "搶先一步！Bryan 搶不到 +10",
+  "yue": "搶先一步！Bryan 冇得搶 +10",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[97]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:141",
+    "ctx": "J.mc(Sc, \"float\", [J.gp(n, \"x\"), n_(J.gp(n, \"y\")) - 0.3, Lx(\"搶先一步！Bryan 冇得搶 +10\"), \"#c9a0ff\", 1.6])"
+   }
+  ]
+ },
+ {
+  "key": "ui.9d32b82c3c",
+  "zh": "死對頭 Bryan 也來了，他要搶你的 KPI！",
+  "yue": "死對頭 Bryan 都嚟咗，佢要搶你嘅 KPI！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/scare_squad.json:.lang[99]",
+    "ctx": "key=lang"
+   },
+   {
+    "at": "native/scare_squad.gd:170",
+    "ctx": "J.mc(Sc, \"float\", [0.5, 0.3, Lx(\"死對頭 Bryan 都嚟咗，佢要搶你嘅 KPI！\"), \"#c9a0ff\", 2.4]); bryan_say(Sc, \"今晚呢層樓係我嘅！\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.1592cafee2",
+  "zh": "電風扇自己轉得這麼猛？！",
+  "yue": "風扇自己轉到咁大力？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/tower_data.json:.PROPLINE.fan[0]",
+    "ctx": "key=fan"
+   },
+   {
+    "at": "native/tower_unit.gd:24",
+    "ctx": "\"fan\": {\"v\": \"風扇狂轉\", \"f\": 18.0, \"loud\": 0.0, \"ln\": [\"把風扇自己轉到咁大力？！\", \"啲窗簾吹到飛晒起……\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.640e93e738",
+  "zh": "我的角色自己走開了？！",
+  "yue": "我隻角色自己行開咗？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/tower_data.json:.PROPLINE.pc[1]",
+    "ctx": "key=pc"
+   },
+   {
+    "at": "native/tower_unit.gd:23",
+    "ctx": "\"pc\": {\"v\": \"電腦彈鬼臉\", \"f\": 26.0, \"loud\": 1.0, \"ln\": [\"個 mon 彈咗張臉出嚟！\", \"我隻角色自己行開咗？！\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.de06d58184",
+  "zh": "什……什麼東西？！",
+  "yue": "乜……乜嘢嚟㗎？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/tower_data.json:.SPOOKL[1]",
+    "ctx": "key=SPOOKL"
+   },
+   {
+    "at": "native/tower.gd:1292",
+    "ctx": "if kind == \"guard\": spook(h, pick([\"嘩！有嘢喺我後面！\", \"乜……乜嘢嚟㗎？！\"])); g[\"energy\"] = minf(100.0, J.num(g.energy) + 15); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.61049575f3",
+  "zh": "哇！有東西在我後面！",
+  "yue": "嘩！有嘢喺我後面！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/tower_data.json:.SPOOKL[3]",
+    "ctx": "key=SPOOKL"
+   },
+   {
+    "at": "native/tower.gd:1292",
+    "ctx": "if kind == \"guard\": spook(h, pick([\"嘩！有嘢喺我後面！\", \"乜……乜嘢嚟㗎？！\"])); g[\"energy\"] = minf(100.0, J.num(g.energy) + 15); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.51b8b5cba4",
+  "zh": "跟著鈴聲走，不要亂跑",
+  "yue": "聽住鈴聲，唔好亂走",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "data/nat/tower_data.json:.TAOL[2]",
+    "ctx": "key=TAOL"
+   },
+   {
+    "at": "native/tower.gd:1101",
+    "ctx": "const TAOL := [\"鈴……鈴……各位街坊安心瞓\", \"天師巡樓，邪氣退散\", \"聽住鈴聲，唔好亂走\", \"鈴聲到處，夜路平安\"]"
+   }
+  ]
+ },
+ {
+  "key": "ui.23b712ded4",
+  "zh": "少爺，兵營蓋好了！陰兵都排好隊，等你訓話。",
+  "yue": "少爺，兵營搭好喇！啲陰兵排好晒隊，等你訓話。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/barracks/bk_data.gd:415",
+    "ctx": "[\"小紙\", \"少爺，兵營搭好喇！啲陰兵排好晒隊，等你訓話。\", \"少爺，兵營建好了！陰兵都排好隊，等你訓話。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.4712b91ad0",
+  "zh": "收到！（全營敬禮，掉了三頂頭盔）",
+  "yue": "收到！（全營敬禮，跌咗三個頭盔）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/barracks/bk_data.gd:418",
+    "ctx": "[\"陰兵\", \"收到！（全營敬禮，跌咗三個頭盔）\", \"收到！（全營敬禮，掉了三個頭盔）\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.c54d4e1239",
+  "zh": "建造中",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/build/bq.gd:134",
+    "ctx": "var tx = (\"[b]%s[/b]\" % T(\"建造中\", \"建造中\")) if bld else (\"[b]%s[/b]　Lv %d → Lv %d\" % [T(\"升級中\", \"升級中\"), b.to - 1, b.to])"
+   },
+   {
+    "at": "game/build/bq.gd:137",
+    "ctx": "var btn = UIKit.btn(T(\"建造中\", \"建造中\") if bld else T(\"升級中\", \"升級中\"), \"gold\"); btn.disabled = true; btn.name = \"BQBtn\""
+   },
+   {
+    "at": "game/build/bq.gd:166",
+    "ctx": "var lb = (T(\"建造中\", \"建造中\") if b.k == \"build\" else T(\"升級中\", \"升級中\")) + \" \" + _secs(float(b.left))"
+   }
+  ]
+ },
+ {
+  "key": "ui.a5adcce5ee",
+  "zh": "升級中",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/build/bq.gd:134",
+    "ctx": "var tx = (\"[b]%s[/b]\" % T(\"建造中\", \"建造中\")) if bld else (\"[b]%s[/b]　Lv %d → Lv %d\" % [T(\"升級中\", \"升級中\"), b.to - 1, b.to])"
+   },
+   {
+    "at": "game/build/bq.gd:137",
+    "ctx": "var btn = UIKit.btn(T(\"建造中\", \"建造中\") if bld else T(\"升級中\", \"升級中\"), \"gold\"); btn.disabled = true; btn.name = \"BQBtn\""
+   },
+   {
+    "at": "game/build/bq.gd:166",
+    "ctx": "var lb = (T(\"建造中\", \"建造中\") if b.k == \"build\" else T(\"升級中\", \"升級中\")) + \" \" + _secs(float(b.left))"
+   }
+  ]
+ },
+ {
+  "key": "ui.4e36053a0e",
+  "zh": "正在搭棚，點地圖上的棚架可以快一點",
+  "yue": "搭緊棚，撳地圖上個棚架可以快啲",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/build/bq.gd:135",
+    "ctx": "if b.get(\"rb\", false): tx += \"\\n[font_size=12]%s[/font_size]\" % T(\"搭緊棚，撳地圖上個棚架可以快啲\", \"正在搭棚，點地圖上的棚架可以快一點\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.ff4e36611a",
+  "zh": "%d分%02d秒",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/build/bq.gd:172",
+    "ctx": "if n >= 60: return T(\"%d分%02d秒\", \"%d分%02d秒\") % [n / 60, n % 60]"
+   }
+  ]
+ },
+ {
+  "key": "ui.0c138b5f48",
+  "zh": "%d秒",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/build/bq.gd:173",
+    "ctx": "return T(\"%d秒\", \"%d秒\") % n"
+   }
+  ]
+ },
+ {
+  "key": "ui.e595f036b3",
+  "zh": "還要 %s",
+  "yue": "仲要 %s",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/build/bq_bar.gd:39",
+    "ctx": "var tx = _BQ().T(\"完成！\", \"完成！\") if b.is_empty() else (_BQ().T(\"仲要 %s\", \"還要 %s\") % _BQ()._secs(left)) + \"　%d%%\" % int(fr * 100)"
+   }
+  ]
+ },
+ {
+  "key": "ui.a1dc304cbb",
+  "zh": "[b][color=#fff3c8]快不夠用：%s[/color][/b]　每分鐘 用 %s／產 %s，約 %s 後用完",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:157",
+    "ctx": "t += (\"\\n\" if t != \"\" else \"\") + \"[b][color=#fff3c8]快不夠用：%s[/color][/b]　每分鐘 用 %s／產 %s，約 %s 後用完\" % [nm(k), M.qty(snappedf(r[1], 0.1)), M.qty(snappedf(r[0], 0.1))"
+   }
+  ]
+ },
+ {
+  "key": "ui.9696d1e74f",
+  "zh": "\n→ 派更多鬼去生產它的地方，或先暫停用它的台。",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:158",
+    "ctx": "t += \"\\n→ 派更多鬼去生產它的地方，或先暫停用它的台。\""
+   }
+  ]
+ },
+ {
+  "key": "ui.2017e936cb",
+  "zh": "還有 %d 種材料未解鎖（解鎖對應建築／台後會出現）。",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:185",
+    "ctx": "if hid > 0: _body.add_child(_lbl(\"還有 %d 種材料未解鎖（解鎖對應建築／台後會出現）。\" % hid, 12, DIM))"
+   }
+  ]
+ },
+ {
+  "key": "ui.9a5ce34134",
+  "zh": "[center][color=%s]%s%s／分[/color][/center]",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:209",
+    "ctx": "else: T.r.text = \"[center][color=%s]%s%s／分[/color][/center]\" % [\"#2e7a3a\" if net >= 0 else \"#b0301f\", \"+\" if net >= 0 else \"−\", M.qty(snappedf(absf(net), 0.1))]"
+   }
+  ]
+ },
+ {
+  "key": "ui.f44b215ecc",
+  "zh": "賣材料給紙紮輝（全部資源）",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:21",
+    "ctx": "const EXTRA_SRC := {\"coins\": [\"化寶爐陽間包裹\", \"賣材料給紙紮輝（全部資源）\", \"過勞鬼市集賣貨\", \"打關卡\", \"開紫箱\"], \"troops\": [\"民宅（遊魂自願加入）\"], \"m_shoubao\": [\"嘆氣蒸籠\", \"綠箱\"]}"
+   }
+  ]
+ },
+ {
+  "key": "ui.f89fb088b4",
+  "zh": "每分鐘：[color=#2e7d3a]產 +%s[/color]　[color=#b0281c]用 %s[/color]　淨 %s%s",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:235",
+    "ctx": "var rt = \"每分鐘：[color=#2e7d3a]產 +%s[/color]　[color=#b0281c]用 %s[/color]　淨 %s%s\" % [M.qty(snappedf(r[0], 0.1)), (\"−\" + M.qty(snappedf(r[1], 0.1))) if r[1] >= 0.05"
+   }
+  ]
+ },
+ {
+  "key": "ui.21d3c1ae8b",
+  "zh": "\n[color=#b0281c][b]倉庫滿了：再做也不會增加，請升級倉庫或賣掉[/b][/color]",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:236",
+    "ctx": "if full: rt += \"\\n[color=#b0281c][b]倉庫滿了：再做也不會增加，請升級倉庫或賣掉[/b][/color]\""
+   }
+  ]
+ },
+ {
+  "key": "ui.c396e5f34d",
+  "zh": "[color=#6e5838]來自[/color] ",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:241",
+    "ctx": "if src.size(): ch += \"[color=#6e5838]來自[/color] \" + \"、\".join(src)"
+   }
+  ]
+ },
+ {
+  "key": "ui.055444eaba",
+  "zh": "[color=#6e5838]用途[/color] ",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:242",
+    "ctx": "if use.size(): ch += (\"　→　\" if ch != \"\" else \"\") + \"[color=#6e5838]用途[/color] \" + \"、\".join(use)"
+   }
+  ]
+ },
+ {
+  "key": "ui.9aaf623f53",
+  "zh": "%d 小時",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:260",
+    "ctx": "return \"%d 小時\" % int(round(sec / 3600.0))"
+   }
+  ]
+ },
+ {
+  "key": "ui.9026181a70",
+  "zh": "這麼破也拿來賣？算你一份一個冥幣，我就當做慈善。",
+  "yue": "咁殘都攞嚟賣？算你一個冥幣一份，我當做慈善。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:267",
+    "ctx": "[\"咁殘都攞嚟賣？算你一個冥幣一份，我當做慈善。\", \"這麼破也拿來賣？算你一個冥幣一份，我當做慈善。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.9fdc3cf390",
+  "zh": "小紙用得怎麼樣？當年我賣給你媽的可是限量版，不包退。",
+  "yue": "小紙用成點呀？當年我賣俾你阿媽係限量版嚟㗎，唔包退。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:268",
+    "ctx": "[\"小紙用成點呀？當年我賣俾你阿媽係限量版嚟㗎，唔包退。\", \"小紙用得怎樣？當年我賣給你媽的是限量版，不包退。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.d86ebcc064",
+  "zh": "別這樣看著我，我也是打工的——替自己打工。",
+  "yue": "唔好咁望住我，我都係打工——幫自己打工。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:272",
+    "ctx": "[\"唔好咁望住我，我都係打工——幫自己打工。\", \"別這樣看著我，我也是打工的——幫自己打工。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.b9827d0bc3",
+  "zh": "一級．村長親手採或派鬼採",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:40",
+    "ctx": "const SECS := [[\"原料\", \"一級．村長親手採或派鬼採\", 1], [\"加工料\", \"二級．工坊做\", 2], [\"成品\", \"三級以上．賣去市集／升級用\", 3], [\"貨幣．兵力\", \"\", 0]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.f42f63fcca",
+  "zh": "加工料",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:40",
+    "ctx": "const SECS := [[\"原料\", \"一級．村長親手採或派鬼採\", 1], [\"加工料\", \"二級．工坊做\", 2], [\"成品\", \"三級以上．賣去市集／升級用\", 3], [\"貨幣．兵力\", \"\", 0]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.75cb69954e",
+  "zh": "二級．工坊做",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:40",
+    "ctx": "const SECS := [[\"原料\", \"一級．村長親手採或派鬼採\", 1], [\"加工料\", \"二級．工坊做\", 2], [\"成品\", \"三級以上．賣去市集／升級用\", 3], [\"貨幣．兵力\", \"\", 0]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.5788b30f4a",
+  "zh": "成品",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:40",
+    "ctx": "const SECS := [[\"原料\", \"一級．村長親手採或派鬼採\", 1], [\"加工料\", \"二級．工坊做\", 2], [\"成品\", \"三級以上．賣去市集／升級用\", 3], [\"貨幣．兵力\", \"\", 0]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.13f472e1bc",
+  "zh": "三級以上．賣去市集／升級用",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:40",
+    "ctx": "const SECS := [[\"原料\", \"一級．村長親手採或派鬼採\", 1], [\"加工料\", \"二級．工坊做\", 2], [\"成品\", \"三級以上．賣去市集／升級用\", 3], [\"貨幣．兵力\", \"\", 0]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.1b2baa5f5d",
+  "zh": "貨幣．兵力",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:40",
+    "ctx": "const SECS := [[\"原料\", \"一級．村長親手採或派鬼採\", 1], [\"加工料\", \"二級．工坊做\", 2], [\"成品\", \"三級以上．賣去市集／升級用\", 3], [\"貨幣．兵力\", \"\", 0]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.5cd0f50fef",
+  "zh": "全部資源",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/econ/store_view.gd:62",
+    "ctx": "var tl = UIKit.label(\"全部資源\", 24, Color(\"#3a1d10\"), \"serif\", 900); tl.size_flags_horizontal = Control.SIZE_EXPAND_FILL; hb.add_child(tl)"
+   }
+  ]
+ },
+ {
+  "key": "ui.1c52e2e789",
+  "zh": "暗紫紅（不是血紅）",
+  "yue": "暗紫紅（唔係血紅）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/fxkit/vfx_cat.gd:18",
+    "ctx": "\"tongue\": {\"n\": \"長舌\", \"col\": \"暗紫紅（唔係血紅）\"}, \"chain\": {\"n\": \"鎖鏈\", \"col\": \"鐵灰＋紫黑煙\"}, \"shadow\": {\"n\": \"黑影\", \"col\": \"黑＋暗紫\"},"
+   }
+  ]
+ },
+ {
+  "key": "ui.514e796bfc",
+  "zh": "淡藍灰（純幾何圈，沒有符字）",
+  "yue": "淡藍灰（純幾何圈，冇符字）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/fxkit/vfx_cat.gd:20",
+    "ctx": "\"smoke\": {\"n\": \"隱身煙\", \"col\": \"黑紫煙\"}, \"circle\": {\"n\": \"召喚陣\", \"col\": \"淡藍灰（純幾何圈，冇符字）\"}, \"signal\": {\"n\": \"電話信號\", \"col\": \"青綠掃描線\"},"
+   }
+  ]
+ },
+ {
+  "key": "ui.a7cb9e377e",
+  "zh": "派駐到已通關地圖的分村，自動生產補給",
+  "yue": "派去已通關地圖嘅分村駐守，自動生產補給",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/garrison.gd:678",
+    "ctx": "PO[\"garrison\"] = {\"name\": \"分村駐守\", \"bld\": null, \"stat\": 2.0, \"desc\": \"派去已通關地圖嘅分村駐守，自動生產補給\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.1fad326147",
+  "zh": "借過借過，我只是來聞聞味道。",
+  "yue": "借借，我淨係嚟聞吓個味。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1062",
+    "ctx": "[\"借借，我淨係嚟聞吓個味。\", \"借過，我只是來聞聞味道。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.32a13d2d6e",
+  "zh": "你們幾點關門？我等你們關了再來。",
+  "yue": "你哋幾點收舖？我等你收咗先嚟。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1065",
+    "ctx": "[\"你哋幾點收舖？我等你收咗先嚟。\", \"你們幾點關門？我等你關了再來。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.dc2c42e050",
+  "zh": "我很瘦的，拿一點點沒人會發現。",
+  "yue": "我好瘦㗎，攞少少冇人發覺嘅。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1066",
+    "ctx": "[\"我好瘦㗎，攞少少冇人發覺嘅。\", \"我很瘦的，拿一點點沒人發現的。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.23f7781bbb",
+  "zh": "你看得到我嗎？……看得到就好。",
+  "yue": "你睇唔睇到我？……睇到就好。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1068",
+    "ctx": "[\"你睇唔睇到我？……睇到就好。\", \"你看得見我嗎？……看得見就好。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.d46a7b5236",
+  "zh": "哇！不好意思！我走錯路了！",
+  "yue": "嘩！唔好意思！我行錯路！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1078",
+    "ctx": "[\"嘩！唔好意思！我行錯路！\", \"哇！不好意思！我走錯路！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.a5ecfb7390",
+  "zh": "一個壽包，不要蔥，謝謝。",
+  "yue": "一個壽包，唔要葱，多謝。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1090",
+    "ctx": "[\"一個壽包，唔要葱，多謝。\", \"一個壽包，不要葱，謝謝。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.9fe3f13dca",
+  "zh": "睡兩個鐘頭，麻煩叫醒我……其實不叫也行。",
+  "yue": "瞓兩個鐘，唔該叫醒我……其實唔叫都得。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1096",
+    "ctx": "[\"瞓兩個鐘，唔該叫醒我……其實唔叫都得。\", \"睡兩個鐘，麻煩叫醒我……其實不叫也行。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.5e7a5066bc",
+  "zh": "走了三晚的路，終於可以躺一下。",
+  "yue": "行咗三晚路，終於有得躺。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1097",
+    "ctx": "[\"行咗三晚路，終於有得躺。\", \"走了三晚路，終於可以躺下。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.2e6d0d7253",
+  "zh": "……你請我吃？我沒錢喔。",
+  "yue": "……你請我食？我冇錢喎。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1100",
+    "ctx": "[[\"……你請我食？我冇錢喎。\", \"……你請我吃？我沒錢啊。\"], [\"唔使錢。寫低你個名就得。\", \"不用錢。寫下你的名字就行。\"], [\"我個名……我諗吓先。好耐冇人叫過。\", \"我的名字……我想一想。很久沒人叫過了。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.bb55a87473",
+  "zh": "不用錢。寫下你的名字就好。",
+  "yue": "唔使錢。寫低你個名就得。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1100",
+    "ctx": "[[\"……你請我食？我冇錢喎。\", \"……你請我吃？我沒錢啊。\"], [\"唔使錢。寫低你個名就得。\", \"不用錢。寫下你的名字就行。\"], [\"我個名……我諗吓先。好耐冇人叫過。\", \"我的名字……我想一想。很久沒人叫過了。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.fa6e46bf56",
+  "zh": "我的名字……讓我想想。很久沒人叫過了。",
+  "yue": "我個名……我諗吓先。好耐冇人叫過。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1100",
+    "ctx": "[[\"……你請我食？我冇錢喎。\", \"……你請我吃？我沒錢啊。\"], [\"唔使錢。寫低你個名就得。\", \"不用錢。寫下你的名字就行。\"], [\"我個名……我諗吓先。好耐冇人叫過。\", \"我的名字……我想一想。很久沒人叫過了。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.265ba39410",
+  "zh": "對，熱騰騰的，吃完幫忙收桌。",
+  "yue": "係，熱辣辣，食完幫手執枱。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1101",
+    "ctx": "[[\"呢個壽包……係俾我嘅？\", \"這個壽包……是給我的？\"], [\"係，熱辣辣，食完幫手執枱。\", \"是，熱騰騰，吃完幫忙收桌。\"], [\"早講嘛！執枱我最叻，生前做咗廿年。\", \"早說嘛！收桌我最拿手，生前做了二十年。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.f0259db551",
+  "zh": "上班……死了還要上班？……好吧，至少有得吃。",
+  "yue": "返工……死咗都要返工？……好，起碼有得食。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/garrison/gr_scene.gd:1102",
+    "ctx": "[[\"食咗你嘅嘢，我係咪要還？\", \"吃了你的東西，我是不是要還？\"], [\"還？留低返工就得。\", \"還？留下來上班就行。\"], [\"返工……死咗都要返工？……好，起碼有得食。\", \"上班……死了還要上班？……好吧，起碼有得吃。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.269641c553",
+  "zh": "跳過 ▶▶",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/join/join_view.gd:66",
+    "ctx": "skip = UIKit.btn(DB.L(\"跳過 ▶▶\"), \"\", true); skip.focus_mode = Control.FOCUS_NONE; skip.custom_minimum_size = Vector2(96, 40); skip.name = \"SkipBtn\""
+   }
+  ]
+ },
+ {
+  "key": "ui.3611789216",
+  "zh": "點一下：下一句",
+  "yue": "撳一下：下一句",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/join/join_view.gd:68",
+    "ctx": "hint = UIKit.label(DB.L(\"撳一下：下一句\"), 12, Color(1, 1, 1, 0.55), \"sans\", 400); hint.mouse_filter = Control.MOUSE_FILTER_IGNORE; add_child(hint)"
+   }
+  ]
+ },
+ {
+  "key": "ui.464c3c8fd0",
+  "zh": "存滿 50 份原料",
+  "yue": "存夠 50 份嘅原料",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/kpi/kpi_data.gd:185",
+    "ctx": "\"market\": {\"zone\": [\"全村\", \"全村\"], \"need\": [{\"k\": \"fn\", \"key\": \"self_sufficient\", \"n\": 3, \"l\": [\"存夠 50 份嘅原料\", \"存夠 50 份的原料\"]}]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.c0f610b545",
+  "zh": "你有沒有看到他？戴紅色頭盔那個。",
+  "yue": "你有冇見到佢？戴紅色頭盔嗰個。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:111",
+    "ctx": "[\"你有冇見到佢？戴紅色頭盔嗰個。\", \"你有沒有見到他？戴紅色頭盔那個。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.9ef025a718",
+  "zh": "頭盔濕透了，扣帶斷了。",
+  "yue": "頭盔濕晒，帶扣斷咗。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:114",
+    "ctx": "\"mem\": [[\"旁白\", [\"頭盔濕晒，帶扣斷咗。\", \"頭盔濕透，扣帶斷了。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.cf89426d80",
+  "zh": "他在對面大喊，叫我不要下樓梯。我聽不到……我以為他叫我下去。",
+  "yue": "佢喺對面大聲叫我唔好落樓梯。我聽唔到……我以為佢叫我落去。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:116",
+    "ctx": "[\"陳婆婆\", [\"佢喺對面大聲叫我唔好落樓梯。我聽唔到……我以為佢叫我落去。\", \"他在對面大喊叫我不要下樓梯。我聽不到……我以為他叫我下去。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7a96a684cf",
+  "zh": "他沒事。他在等你醒來。",
+  "yue": "佢冇事。佢等緊你醒。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:121",
+    "ctx": "[\"雜貨店伯\", [\"佢冇事。佢等緊你醒。\", \"他沒事。他在等你醒。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.1b65454a44",
+  "zh": "閘門要開！不開，整個村子都會淹！",
+  "yue": "閘門要開！唔開，成條村都浸！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:129",
+    "ctx": "\"loop\": [[\"閘門要開！唔開，成條村都浸！\", \"閘門要開！不開，整條村都會淹！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.e82c4087c4",
+  "zh": "鑰匙呢？我明明放在警衛亭的……",
+  "yue": "鎖匙呢？我放咗喺更亭㗎……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:130",
+    "ctx": "[\"鎖匙呢？我放咗喺更亭㗎……\", \"鑰匙呢？我放在更亭的……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.9582129ca4",
+  "zh": "保安伯的鑰匙在警衛亭。拿回來，再幫他轉開閘門。",
+  "yue": "保安伯嘅鎖匙喺更亭。攞返嚟，再幫佢轉開個閘。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:133",
+    "ctx": "\"hint\": [\"保安伯嘅鎖匙喺更亭。攞返嚟，再幫佢轉開個閘。\", \"保安伯的鑰匙在更亭。拿回來，再幫他轉開閘門。\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.33d6396c59",
+  "zh": "但是閘開了。村子……沒事吧？",
+  "yue": "但係閘開咗。條村……冇事嘛？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:138",
+    "ctx": "[\"保安伯\", [\"但係閘開咗。條村……冇事嘛？\", \"但是閘開了。整條村……沒事吧？\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.5b022befa3",
+  "zh": "老張，你又來晚了。",
+  "yue": "老張，你又嚟遲。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:140",
+    "ctx": "\"fin\": [[\"雜貨店伯\", [\"老張，你又嚟遲。\", \"老張，你又遲到了。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.bdeba9bf52",
+  "zh": "對，準時。三十年來就屬你最準時。",
+  "yue": "係，準時。三十年都係你最準時。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:142",
+    "ctx": "[\"雜貨店伯\", [\"係，準時。三十年都係你最準時。\", \"對，準時。三十年來就你最準時。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.65e09779c1",
+  "zh": "衣服還沒收，雨下這麼大……",
+  "yue": "啲衫未收呀，落咁大雨……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:150",
+    "ctx": "\"loop\": [[\"啲衫未收呀，落咁大雨……\", \"衣服還沒收，下這麼大的雨……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.bf6c03a082",
+  "zh": "最後一件是藍色的工作服，口袋裡還有一張摺好的班表。",
+  "yue": "最後一件係藍色嘅工作服，口袋仲有張摺好嘅更表。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:155",
+    "ctx": "\"mem\": [[\"旁白\", [\"最後一件係藍色嘅工作服，口袋仲有張摺好嘅更表。\", \"最後一件是藍色的工作服，口袋裡還有一張摺好的排班表。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.11092a5fa5",
+  "zh": "他上夜班。我想幫他把衣服收好，明天早上他就有得穿。",
+  "yue": "佢做夜更。我諗住幫佢收埋件衫，聽朝佢就有得著。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:156",
+    "ctx": "[\"洗衫嬸\", [\"佢做夜更。我諗住幫佢收埋件衫，聽朝佢就有得著。\", \"他上夜班。我想幫他收好這件衣服，明早他就有得穿。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.bd99b84e4f",
+  "zh": "老闆，我的帳還沒結。上個禮拜賒了兩包洗衣粉。",
+  "yue": "老闆，我條數仲未找。上個禮拜賒咗兩包洗衣粉。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:159",
+    "ctx": "\"fin\": [[\"洗衫嬸\", [\"老闆，我條數仲未找。上個禮拜賒咗兩包洗衣粉。\", \"老闆，我的帳還沒還。上個禮拜賒了兩包洗衣粉。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.dbe7fe1705",
+  "zh": "（雜貨店伯伯的賒帳簿上，洗衫嬸那一行，有人用另一支筆寫了：「已結清」。）",
+  "yue": "（雜貨店伯本賒數簿上，洗衫嬸嗰行，有人用另一隻筆寫咗：「已找」。）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:165",
+    "ctx": "\"gift_t\": [\"（雜貨店伯本賒數簿上，洗衫嬸嗰行，有人用另一隻筆寫咗：「已找」。）\", \"（雜貨店伯的賒帳簿上，洗衫嬸那一行，有人用另一支筆寫了：「已還」。）\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.2ba0d4f485",
+  "zh": "年輕人，今晚跟平常不一樣。",
+  "yue": "後生仔，今晚唔同平時。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:169",
+    "ctx": "const INTRO := [[\"雜貨店伯\", [\"後生仔，今晚唔同平時。\", \"年輕人，今晚和平時不一樣。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7d26005506",
+  "zh": "村子停在了那一晚。下著大雨，水一直漲。",
+  "yue": "條村停咗喺嗰一晚。落大雨，水一直漲。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:170",
+    "ctx": "[\"雜貨店伯\", [\"條村停咗喺嗰一晚。落大雨，水一直漲。\", \"村子停在了那一晚。下大雨，水一直漲。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7e85b88178",
+  "zh": "有些人還在外面，不知道自己出了事。他們一直重複那一晚在做的事。",
+  "yue": "有啲人仲喺出面，唔知自己出咗事。佢哋重複緊嗰晚做緊嘅嘢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:171",
+    "ctx": "[\"雜貨店伯\", [\"有啲人仲喺出面，唔知自己出咗事。佢哋重複緊嗰晚做緊嘅嘢。\", \"有些人還在外面，不知道自己出了事。他們在重複那晚正在做的事。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.dc4baaf745",
+  "zh": "不過村子裡不止他們三個。水閘為什麼那麼晚才開？",
+  "yue": "不過條村唔止佢哋三個。水閘點解遲咗先開？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:177",
+    "ctx": "[\"雜貨店伯\", [\"不過條村唔止佢哋三個。水閘點解遲咗先開？\", \"不過村子不止他們三個。水閘為什麼遲了才開？\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.a346697748",
+  "zh": "這筆帳，我晚點再跟你對。",
+  "yue": "條數，我遲啲先同你對。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_data.gd:178",
+    "ctx": "[\"雜貨店伯\", [\"條數，我遲啲先同你對。\", \"這筆帳，我遲些再跟你對。\"]]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.5ef346be0b",
+  "zh": "身上的東西還沒存，回到店裡才算數",
+  "yue": "身上嘅嘢未存，返鋪頭先算數",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_run.gd:1079",
+    "ctx": "c.draw_string(fnt, Vector2(12 * k, 92 * k), T([\"身上嘅嘢未存，返鋪頭先算數\", \"身上的東西未存，回店裡才算數\"]), HORIZONTAL_ALIGNMENT_LEFT, -1, int(11 * k), Color(\"#e8b04a\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.19c19e3a80",
+  "zh": "水退了一點。村子又停回了那一晚。",
+  "yue": "水退咗少少。條村又停返喺嗰一晚。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_run.gd:1233",
+    "ctx": "_lab(vb, T([\"水退咗少少。條村又停返喺嗰一晚。\", \"水退了一點。村子又停回那一晚。\"]), 15)"
+   }
+  ]
+ },
+ {
+  "key": "ui.6d5189bf56",
+  "zh": "沒有玻璃瓶。去箱子裡搜搜看。",
+  "yue": "冇玻璃樽。去搜吓啲箱。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_run.gd:279",
+    "ctx": "if not _take(\"bottle\", 1): _msg(T([\"冇玻璃樽。去搜吓啲箱。\", \"沒有玻璃瓶。去搜搜箱子。\"])); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.336a7a3db6",
+  "zh": "有東西抓住你的腳！點「衝」掙脫！",
+  "yue": "有嘢捉住你隻腳！撳「衝」掙脫！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_run.gd:314",
+    "ctx": "if grab and depth(A.x, A.y) > 0.3: A.grab = 1.3; _msg(T([\"有嘢捉住你隻腳！撳「衝」掙脫！\", \"有東西抓住你的腳！按「衝」掙脫！\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.992aab7307",
+  "zh": "陽氣散盡……帶著的東西全沒了。",
+  "yue": "陽氣散晒……帶住嘅嘢冇晒。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_run.gd:323",
+    "ctx": "_msg(T([\"陽氣散晒……帶住嘅嘢冇晒。\", \"陽氣散盡……身上的東西都沒了。\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.ba5ef49e34",
+  "zh": "手電筒一照，長手鬼鬆手了！",
+  "yue": "電筒照住，長手鬼鬆咗手！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_run.gd:522",
+    "ctx": "if f.grip > 1.6: _release(f, T([\"電筒照住，長手鬼鬆咗手！\", \"手電筒照著，長手鬼鬆了手！\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.2211127647",
+  "zh": "%s被長手鬼抓走了！快追！",
+  "yue": "%s俾長手鬼捉住咗！追佢！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/limbo/lb_run.gd:539",
+    "ctx": "_msg(T([\"%s俾長手鬼捉住咗！追佢！\" % s.d.name, \"%s被長手鬼抓住了！快追！\" % s.d.name]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.cee79d4257",
+  "zh": "附近有東西，回不了店裡！",
+  "yue": "附近有嘢，返唔到鋪頭！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/limbo/lb_run.gd:622",
+    "ctx": "if hold_k != \"home_x\": _msg(T([\"附近有嘢，返唔到鋪頭！\", \"附近有東西，回不了店！\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.d9efd40068",
+  "zh": "躲不開 %s",
+  "yue": "避唔開 %s",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/market/mk_ops_ui.gd:573",
+    "ctx": "for r in lay_bad: bad.append(\"避唔開 %s\" % str(r))"
+   }
+  ]
+ },
+ {
+  "key": "ui.3ebe4bfe44",
+  "zh": "曬了一百年衣服的竹竿，打鬼之前記得先收衣服。",
+  "yue": "曬咗一百年衫嘅竹，打鬼之前記得收衫。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/militia/ml_data.gd:43",
+    "ctx": "\"d\": [\"曬咗一百年衫嘅竹，打鬼之前記得收衫。\", \"曬了一百年衣服的竹竿，打鬼之前記得收衣服。\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.5a5844baf6",
+  "zh": "長官說是量身訂做，其實全是均碼。",
+  "yue": "長官話係量身訂造，其實全部均碼。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/militia/ml_data.gd:49",
+    "ctx": "\"d\": [\"長官話係量身訂造，其實全部均碼。\", \"長官說是量身訂做，其實全部均碼。\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.9e788796e8",
+  "zh": "前任討債人的遺物，敲一下，惡鬼就會自動還錢。",
+  "yue": "前任收數佬嘅遺物，敲一下惡鬼會自動還錢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/militia/ml_data.gd:53",
+    "ctx": "\"d\": [\"前任收數佬嘅遺物，敲一下惡鬼會自動還錢。\", \"前任討債人的遺物，敲一下惡鬼會自動還錢。\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.3826fc4253",
+  "zh": "陽間還順便燒了一件名鬼裝備下來：%s〔%s〕！",
+  "yue": "陽間仲燒埋一件名鬼裝備落嚟：%s〔%s〕！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:139",
+    "ctx": "if mn != null and mn.has_method(\"show_toast\"): mn.show_toast(T([\"陽間仲燒埋一件名鬼裝備落嚟：%s〔%s〕！\" % [EQd.name_of(eqid), EQd.grade_name(EQd.grade_of(eqid))], \"陽間還燒了一件名鬼裝備下"
+   }
+  ]
+ },
+ {
+  "key": "ui.1facfcf206",
+  "zh": "少爺，%s沒被你嚇跑。沒人害怕，就沒人燒東西。",
+  "yue": "少爺，%s冇俾你嚇走。冇人驚，就冇人燒嘢。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:157",
+    "ctx": "\"少爺，%s冇俾你嚇走。冇人驚，就冇人燒嘢。\" % npc_name(str(p.job.target)),"
+   }
+  ]
+ },
+ {
+  "key": "ui.c51e80db8e",
+  "zh": "（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的有東西……",
+  "yue": "（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:165",
+    "ctx": "\"ken\": [[\"\", [\"（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……\", \"（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的東西……\"]], [\"阿Ken 媽\", [\"仔，聽日去搵靚姨問米。順便睇吓佢想要乜。\", \"兒子，明天去找靚姨問米。順便看看他想要什麼。\"]]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.3e6b81a2cc",
+  "zh": "兒子，明天去找靚姨問米。順便問問他想要什麼。",
+  "yue": "仔，聽日去搵靚姨問米。順便睇吓佢想要乜。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:165",
+    "ctx": "\"ken\": [[\"\", [\"（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……\", \"（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的東西……\"]], [\"阿Ken 媽\", [\"仔，聽日去搵靚姨問米。順便睇吓佢想要乜。\", \"兒子，明天去找靚姨問米。順便看看他想要什麼。\"]]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.de309fd9fb",
+  "zh": "（開著全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……",
+  "yue": "（開晒全屋燈，敷住面膜發抖）我自拍嗰陣……後面多咗一塊面……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:166",
+    "ctx": "\"mis\": [[\"\", [\"（開晒全屋燈，敷住面膜發抖）我自拍嗰陣……後面多咗一塊面……\", \"（開了全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……\"]], [\"\", [\"陳總～我唔返工喇～除非你請師傅～\", \"陳總～我不上班了～除非你請師傅～\"]]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.23e2fef781",
+  "zh": "陳總～我不上班了啦～除非你請師傅來～",
+  "yue": "陳總～我唔返工喇～除非你請師傅～",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:166",
+    "ctx": "\"mis\": [[\"\", [\"（開晒全屋燈，敷住面膜發抖）我自拍嗰陣……後面多咗一塊面……\", \"（開了全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……\"]], [\"\", [\"陳總～我唔返工喇～除非你請師傅～\", \"陳總～我不上班了～除非你請師傅～\"]]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.e776a67806",
+  "zh": "（打給媽媽）媽，你認不認識會問米的？不是啦，不是迷信，是……是 hotfix。",
+  "yue": "（打俾阿媽）媽，你識唔識問米嘅？唔係，唔係迷信，係……係 hotfix。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:167",
+    "ctx": "\"it\": [[\"\", [\"（攬住手提電腦）唔係 bug……我 debug 咗三次……佢真係叫我個名……\", \"（抱著筆電）不是 bug……我 debug 了三次……它真的在叫我的名字……\"]], [\"\", [\"（打俾阿媽）媽，你識唔識問米嘅？唔係，唔係迷信，係……係 hotfix。\", \"（打給媽媽）媽，你認不認識問"
+   }
+  ]
+ },
+ {
+  "key": "ui.8bdaace8ce",
+  "zh": "祕書！馬上幫我約師傅！多少錢都行！……補充一句，多少錢都行，但要有收據。",
+  "yue": "秘書！即刻幫我約師傅！唔理幾錢！……講多句，唔理幾錢，但係要有收據。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:169",
+    "ctx": "\"boss\": [[\"\", [\"（攬住水晶球縮喺沙發）水晶球裂咗……影印機自己印咗我嘅虧損報表……\", \"（抱著水晶球縮在沙發上）水晶球裂了……影印機自己印出了我的虧損報表……\"]], [\"\", [\"秘書！即刻幫我約師傅！唔理幾錢！……講多句，唔理幾錢，但係要有收據。\", \"秘書！馬上幫我約師傅！不管多少錢！……再說一"
+   }
+  ]
+ },
+ {
+  "key": "ui.2f6d8aa4c1",
+  "zh": "（抓一把米撒在桌上）來了來了……他說他在下面開店，貨都舊了，沒有客人。",
+  "yue": "（抓一把米撒落枱）嚟喇嚟喇……佢話佢喺下面開舖，啲貨舊晒，冇客。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:198",
+    "ctx": "[\"靚姨\", [\"（抓一把米撒落枱）嚟喇嚟喇……佢話佢喺下面開舖，啲貨舊晒，冇客。\", \"（抓一把米撒在桌上）來了來了……他說他在下面開店，貨都舊了，沒客人。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.2503e9f4bb",
+  "zh": "%s？有！這季陰間最潮的。你是第三個來買的，每個都說是「下面叫我買的」。",
+  "yue": "%s？有！今季陰間最潮。你係第三個嚟買，個個都話係「下面叫我買」。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:205",
+    "ctx": "[\"紙紮舖老闆\", [\"%s？有！今季陰間最潮。你係第三個嚟買，個個都話係「下面叫我買」。\" % first[0], \"%s？有！這季陰間最潮。你是第三個來買的，個個都說是「下面叫我買」。\" % first[1]]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.8dafcd6246",
+  "zh": "今晚的燒貨人：%s。嚇跑他，他就會燒%s下來！",
+  "yue": "今晚燒貨人：%s。嚇走佢，佢就會燒%s落嚟！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/offer/offer_jobs.gd:90",
+    "ctx": "main.show_toast(T([\"今晚燒貨人：%s。嚇走佢，佢就會燒%s落嚟！\" % [npc_name(str(cur.target)), data().GOODS.get(str(cur.g[0]), {\"n\": [\"嘢\", \"東西\"]}).n[0]], \"今晚燒貨人：%s。嚇走他，他就會燒%s下來！\" % "
+   }
+  ]
+ },
+ {
+  "key": "ui.893f59f321",
+  "zh": "陽間人被嚇到燒下來的紙紮名牌，全在這裡。一上架就有女鬼搶，能換冥幣。想要新貨？回陽間接燒貨單。",
+  "yue": "陽間人嚇到燒落嚟嘅紙紮名牌，全部喺度。上架即刻有女鬼搶，賣得冥幣。想要新貨？返陽間做燒貨單。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_ui.gd:21",
+    "ctx": "var intro = UIKit.rich(L(\"陽間人嚇到燒落嚟嘅紙紮名牌，全部喺度。上架即刻有女鬼搶，賣得冥幣。想要新貨？返陽間做燒貨單。\"), 13, UIKit.INKTXT)"
+   }
+  ]
+ },
+ {
+  "key": "ui.1eb4c21241",
+  "zh": "貨倉還是空的。回陽間選一張燒貨單，嚇到他們燒東西下來吧。",
+  "yue": "貨倉仲係空嘅。返陽間揀一張燒貨單，嚇到佢燒嘢落嚟啦。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/offer/offer_ui.gd:49",
+    "ctx": "var e = UIKit.rich(L(\"貨倉仲係空嘅。返陽間揀一張燒貨單，嚇到佢燒嘢落嚟啦。\"), 13, UIKit.INKDIM); e.fit_content = true; b.add_child(e)"
+   }
+  ]
+ },
+ {
+  "key": "ui.1b45037bf0",
+  "zh": "（竹林深處，兩條好長好長嘅腳一閃而過）",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "yue_only"
+  ],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:26",
+    "ctx": "J.mc(fx, \"float\", [x, y - 120.0, DB.L(\"（竹林深處，兩條好長好長嘅腳一閃而過）\"), \"#8a96aa\"])"
+   }
+  ]
+ },
+ {
+  "key": "ui.d12acfa707",
+  "zh": "竹林深處：……aduh。",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:27",
+    "ctx": "J.mc(fx, \"float\", [x, y - 96.0, DB.L(\"竹林深處：……aduh。\"), \"#b8c4d8\"])"
+   }
+  ]
+ },
+ {
+  "key": "ui.c56662af8d",
+  "zh": "冇 Main",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "yue_only"
+  ],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:55",
+    "ctx": "if m == null: return \"冇 Main\""
+   }
+  ]
+ },
+ {
+  "key": "ui.bec815141b",
+  "zh": "標題",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:56",
+    "ctx": "if m.get(\"title_ov\") != null: return \"標題\""
+   }
+  ]
+ },
+ {
+  "key": "ui.547f894b0f",
+  "zh": "載入",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:57",
+    "ctx": "if m.get(\"loading\") != null: return \"載入\""
+   }
+  ]
+ },
+ {
+  "key": "ui.70a1195f49",
+  "zh": "片段",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:58",
+    "ctx": "if m.get_node_or_null(\"JoinClip\") != null: return \"片段\""
+   }
+  ]
+ },
+ {
+  "key": "ui.674fa6c2b2",
+  "zh": "冇 Story",
+  "yue": "",
+  "speaker": "",
+  "flags": [
+   "yue_only"
+  ],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:60",
+    "ctx": "if st == null: return \"冇 Story\""
+   }
+  ]
+ },
+ {
+  "key": "ui.a0c085e2a2",
+  "zh": "劇場",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:63",
+    "ctx": "if Th != null and J.t(J.gp(Th, \"on\")): return \"劇場\""
+   }
+  ]
+ },
+ {
+  "key": "ui.c7f2b1e003",
+  "zh": "間隔",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ghost_intro.gd:64",
+    "ctx": "return \"\" if _free() else \"間隔\""
+   }
+  ]
+ },
+ {
+  "key": "ui.505ef1d00c",
+  "zh": "親，看看那塊木牌——「棺材鋪，可重建」！有木頭就有板，有板就有房子。",
+  "yue": "親，睇吓嗰塊木牌——「棺材鋪，可重建」！有木就有板，有板就有屋。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:225",
+    "ctx": "[\"系統\", \"親，睇吓嗰塊木牌——「棺材鋪，可重建」！有木就有板，有板就有屋。\", \"親，看看那塊木牌——「棺材鋪，可重建」！有木就有板，有板就有房子。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.08a0efb2e1",
+  "zh": "我上輩子連一張摺疊椅都組不好。",
+  "yue": "我上世連張摺櫈都裝唔好。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:226",
+    "ctx": "[\"阿福\", \"我上世連張摺櫈都裝唔好。\", \"我上輩子連一張摺凳都組不好。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.315731867f",
+  "zh": "咦？這裡又有人開工？上一任村長可是做到魂飛魄散喔。",
+  "yue": "咦？呢度又有人開工？上一任村長做到散咗喎。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:229",
+    "ctx": "[\"遊魂\", \"咦？呢度又有人開工？上一任村長做到散咗喎。\", \"咦？這裡又有人開工？上一任村長做到散掉了喔。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.636fc61e1e",
+  "zh": "你派了個紙娃娃去包包子？她包得還挺漂亮的。",
+  "yue": "你派咗隻紙公仔去包包？佢包得幾靚喎。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:231",
+    "ctx": "[\"遊魂\", \"你派咗隻紙公仔去包包？佢包得幾靚喎。\", \"你派了個紙娃娃去包包子？她包得挺好看的。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.4ee2e8d53b",
+  "zh": "親，派了鬼的建築，你走開也照樣運作～下一步：升級伐木場，砍樹就不用你親自動手了！",
+  "yue": "親，派咗鬼嘅建築，你行開都照做～下一步：升級伐木場，斬樹唔使你親自落手！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:232",
+    "ctx": "[\"系統\", \"親，派咗鬼嘅建築，你行開都照做～下一步：升級伐木場，斬樹唔使你親自落手！\", \"親，派了鬼的建築，你走開也照樣做～下一步：升級伐木場，砍樹不用你親自動手！\"]]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.60482ddf63",
+  "zh": "包子鋪的煙飄出了村口。一群遊魂在門口排起了隊。",
+  "yue": "包子鋪嘅煙飄出村口。一班遊魂喺門口排起隊。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:234",
+    "ctx": "[\"旁白\", \"包子鋪嘅煙飄出村口。一班遊魂喺門口排起隊。\", \"包子鋪的煙飄出村口。一群遊魂在門口排起了隊。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.4185f1a088",
+  "zh": "出村口那個過勞鬼市集，嘆氣蒸籠能把普通包子蒸成壽包，他們最愛。",
+  "yue": "出村口嗰個過勞鬼市集，嘆氣蒸籠可以將普通包子蒸成壽包，佢哋最鍾意。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:237",
+    "ctx": "[\"小紙\", \"出村口嗰個過勞鬼市集，嘆氣蒸籠可以將普通包子蒸成壽包，佢哋最鍾意。\", \"出村口那個過勞鬼市集，嘆氣蒸籠可以把普通包子蒸成壽包，他們最喜歡。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.3fb2e8e1c8",
+  "zh": "親，有需求就有市場！客人頭上的泡泡就是他要的貨，櫃台有貨他就會拿，付了錢就有冥幣～",
+  "yue": "親，有需求就有市場！客人頭上個泡泡就係佢要嘅貨，櫃台有貨佢就會攞，俾錢就有冥幣～",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:238",
+    "ctx": "[\"系統\", \"親，有需求就有市場！客人頭上個泡泡就係佢要嘅貨，櫃台有貨佢就會攞，俾錢就有冥幣～\", \"親，有需求就有市場！客人頭上的泡泡就是他要的貨，櫃台有貨他就會拿，付錢就有冥幣～\"]]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.a31a6b23a6",
+  "zh": "偵測到外敵！保護資產就是保護 KPI！點它們，把它們打跑！",
+  "yue": "偵測到外敵！保護資產就係保護 KPI！撳佢哋，打走佢哋！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:243",
+    "ctx": "[\"系統\", \"偵測到外敵！保護資產就係保護 KPI！撳佢哋，打走佢哋！\", \"偵測到外敵！保護資產就是保護 KPI！點牠們，把牠們打走！\"]]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.ebc51d8e13",
+  "zh": "點伐木場 →「升級」\n派了鬼，你走開也照樣運作",
+  "yue": "撳伐木場 →「升級」\n派咗鬼，你行開都照做",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:292",
+    "ctx": "\"bLevel:wood\": [\"撳伐木場 →「升級」\\n派咗鬼，你行開都照做\", \"點伐木場 →「升級」\\n派了鬼，你走開也照做\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.5df621993f",
+  "zh": "點圍欄外的孤魂，把它們打跑",
+  "yue": "撳圍欄外嘅孤魂，打走佢哋",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:295",
+    "ctx": "\"guard\": [\"撳圍欄外嘅孤魂，打走佢哋\", \"點圍欄外的孤魂，把牠們打走\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.ac59bc2de6",
+  "zh": "遊魂吃飽了還會再來，記得櫃台要有貨",
+  "yue": "遊魂食飽會再嚟，記得櫃台要有貨",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:58",
+    "ctx": "\"note\": \"遊魂食飽會再嚟，記得櫃台要有貨\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.de7634e9ca",
+  "zh": "擊退第一次來搗亂的孤魂",
+  "yue": "擊退第一次嚟搗亂嘅孤魂",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:59",
+    "ctx": "\"guard:3\": return {\"t\": \"guard\", \"n\": float(GUARD_N), \"text\": \"擊退第一次嚟搗亂嘅孤魂\", \"go\": \"market\", \"r\": {\"exp\": 40.0, \"troops\": 30.0}, \"onStart\": [\"ob_guard\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.35620c3e5d",
+  "zh": "之後鬼會不定時來，派鬼守夜和陰兵會自動幫你守",
+  "yue": "之後鬼會不定時嚟，派鬼守夜同陰兵會自動幫你守",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:60",
+    "ctx": "\"note\": \"之後鬼會不定時嚟，派鬼守夜同陰兵會自動幫你守\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.58a3c631e6",
+  "zh": "；村門外的過勞鬼市集開張了",
+  "yue": "；出村門外嘅過勞鬼市集開咗",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/onboard/ob.gd:94",
+    "ctx": "n = n.replace(\"；出村門外的過勞鬼市集開放了\", \"\").replace(\"；出村門外嘅過勞鬼市集開咗\", \"\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.64caf31cce",
+  "zh": "點一樣東西，查看它的上下游",
+  "yue": "撳一樣睇佢上下游",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/chain_panel.gd:275",
+    "ctx": "var sub = _lbl(S(\"cp_sub\", \"撳一樣睇佢上下游\", \"點一樣看它的上下游\"), 14, DIMC, 700); sub.size_flags_vertical = Control.SIZE_SHRINK_CENTER"
+   }
+  ]
+ },
+ {
+  "key": "ui.df613313ee",
+  "zh": "移動村的台用低一級的材料做",
+  "yue": "移動村嘅台用低一級材料做",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/chain_panel.gd:325",
+    "ctx": "var cap = {1: S(\"cp_cap1\", \"全部靠後院嘅採集建築攞\", \"全部靠後院的採集建築取得\"), 2: S(\"cp_cap2\", \"後院加工建築用原料整\", \"後院加工建築用原料製作\")}.get(tier, S(\"cp_cap3\", \"移動村嘅台用低一級材料做\", \"移動村的台用低一級材料做\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.5294aa35bc",
+  "zh": "▼ 由什麼做成（往下追到原料）",
+  "yue": "▼ 由乜做成（追落去原料）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/chain_panel.gd:439",
+    "ctx": "var hd = _lbl(S(\"cp_down\", \"▼ 由乜做成（追落去原料）\", \"▼ 由什麼做成（追到原料）\"), 15, RED, 900); hd.name = \"HDown\"; v.add_child(hd)"
+   }
+  ]
+ },
+ {
+  "key": "ui.b48d55703f",
+  "zh": "▲ 能做成什麼（往上追到最高層）",
+  "yue": "▲ 做得成乜（追上去最高層）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/chain_panel.gd:444",
+    "ctx": "var hu = _lbl(S(\"cp_up\", \"▲ 做得成乜（追上去最高層）\", \"▲ 可以做成什麼（追到最高層）\"), 15, GREEN, 900); hu.name = \"HUp\"; v.add_child(hu)"
+   }
+  ]
+ },
+ {
+  "key": "ui.dd006f09e8",
+  "zh": "現在在「%s」開攤：生產台做貨、客人排隊買、賺冥幣、完成目標；打倒主線 Boss 就能拔營去下一張地圖。",
+  "yue": "而家喺「%s」開檔：生產台做貨、客人排隊買、賺冥幣、完成目標；打低主線 Boss 就可以拔營去下一張圖。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_bridge.gd:115",
+    "ctx": "[\"系統\", T(\"而家喺「%s」開檔：生產台做貨、客人排隊買、賺冥幣、完成目標；打低主線 Boss 就可以拔營去下一張圖。\" % nm, \"現在在「%s」開攤：生產台做貨、客人排隊買、賺冥幣、完成目標；打倒主線 Boss 就能拔營去下一張圖。\" % nm)],"
+   }
+  ]
+ },
+ {
+  "key": "ui.51022ed18d",
+  "zh": "你打通的地圖（%s）視為已拔營，留下的攤位已經變成分村。",
+  "yue": "你打通咗嘅地圖（%s）當已經拔營，留低嘅檔已經變咗分村。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_bridge.gd:118",
+    "ctx": "l.append([\"系統\", T(\"你打通咗嘅地圖（%s）當已經拔營，留低嘅檔已經變咗分村。\" % \"、\".join(moved), \"你打通了的地圖（%s）視為已拔營，留下的攤位已變成分村。\" % \"、\".join(moved))])"
+   }
+  ]
+ },
+ {
+  "key": "ui.3af71fb63e",
+  "zh": "試吃了：收全價",
+  "yue": "試食咗：收足價",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_cust.gd:247",
+    "ctx": "sim.ev.append({\"k\": \"p_float\", \"pos\": c.pos + Vector2(0, -100), \"txt\": P.S(\"taste_ok\", \"試食咗：收足價\", \"試吃了：收足價\"), \"col\": \"#ffd27a\"}); P.stat_add(sim, \"taste\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.700cda3563",
+  "zh": "沒貨，請試吃",
+  "yue": "冇貨請試食",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_cust.gd:248",
+    "ctx": "else: sim.ev.append({\"k\": \"p_float\", \"pos\": c.pos + Vector2(0, -100), \"txt\": P.S(\"taste_no\", \"冇貨請試食\", \"沒貨請試吃\"), \"col\": \"#ffb0a0\"})"
+   }
+  ]
+ },
+ {
+  "key": "ui.da5316429a",
+  "zh": "孤魂假扮客人，拿了 %s 件就跑！",
+  "yue": "孤魂扮客，拎咗 %s 件走！",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_cust.gd:299",
+    "ctx": "sc._float(e.pos, P.S(\"fake_steal\", \"孤魂扮客，拎咗 %s 件走！\", \"孤魂扮客，拿了 %s 件跑了！\") % MD.fmt(e.n), Color(\"#ffb0a0\"), 16, 1.8)"
+   }
+  ]
+ },
+ {
+  "key": "ui.8b58aa7219",
+  "zh": "撥了 %s 件到大單",
+  "yue": "撥咗 %s 件入大單",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_event.gd:356",
+    "ctx": "if moved > 0: sim.ev.append({\"k\": \"p_float\", \"pos\": sim.L.counter + Vector2(0, -120), \"txt\": P.S(\"given\", \"撥咗 %s 件入大單\", \"撥了 %s 件進大單\") % MD.fmt(moved), \"col\": \"#"
+   }
+  ]
+ },
+ {
+  "key": "ui.4e60f3d8da",
+  "zh": "大單逾期：%s 生氣了，影響力 −%d",
+  "yue": "大單過咗時：%s 嬲咗，影響力 −%d",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_event.gd:402",
+    "ctx": "sim.ev.append({\"k\": \"p_float\", \"pos\": sim.L.counter + Vector2(0, -150), \"txt\": MD.S(\"ord_fail\", \"大單過咗時：%s 嬲咗，影響力 −%d\", \"大單過時：%s 生氣了，影響力 −%d\") % [who_name(o), in"
+   }
+  ]
+ },
+ {
+  "key": "ui.58ea3ad6a7",
+  "zh": "跌倒了！",
+  "yue": "跌咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_motion.gd:721",
+    "ctx": "fx.append([\"txt\", \"跌咗！\" if q < 0.6 else \"執返執返…\", hp + Vector2(0, -16.0), _env(q, 0.05, 0.15, 1.1, 1.25), \"#ffd27a\"])"
+   }
+  ]
+ },
+ {
+  "key": "ui.d97d1eb67e",
+  "zh": "天亮了：夜潮過去了",
+  "yue": "天光喇：夜潮過咗",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_plus.gd:436",
+    "ctx": "\"p_day\": sc._float(sc.s2w(Vector2(195, sc.top_pad + 200)), S(\"day\", \"天光喇：夜潮過咗\", \"天亮了：夜潮過了\"), Color(\"#f3e6c8\"), 17, 1.8)"
+   }
+  ]
+ },
+ {
+  "key": "ui.3c8b83a51e",
+  "zh": "限時 %s（逾時影響力 −%d）",
+  "yue": "限時 %s（過咗影響力 −%d）",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_plus.gd:573",
+    "ctx": "rows.append([S(\"ord_left\", \"限時 %s（過咗影響力 −%d）\", \"限時 %s（過時影響力 −%d）\") % [sc._mmss(J.num(o.left)), int(EV.ORD_FAIL_INF)], \"#5e4a30\", 14])"
+   }
+  ]
+ },
+ {
+  "key": "ui.f7a01aa5b5",
+  "zh": "借了領班：製作 ×%.1f、自動收錢，還剩 %s",
+  "yue": "借咗領班：做貨 ×%.1f、自動收錢，仲有 %s",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_plus.gd:659",
+    "ctx": "sc.sheet_box.add_child(sc._wl(S(\"sh_help\", \"借咗領班：做貨 ×%.1f、自動收錢，仲有 %s\", \"借了領班：製作 ×%.1f、自動收錢，還有 %s\") % [HELP_MUL, sc._mmss(J.num(h.left))], 14, Color(\"#9c2219\")))"
+   }
+  ]
+ },
+ {
+  "key": "ui.7b7be94044",
+  "zh": "做好的貨全部入倉（倉庫滿了才擺櫃台）",
+  "yue": "做好嘅貨全部入倉（倉滿先擺櫃台）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene.gd:1994",
+    "ctx": "\"stock\": return MD.S(\"rtt_stock\", \"做好嘅貨全部入倉（倉滿先擺櫃台）\", \"做好的貨全部入倉（倉滿才擺櫃台）\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.0c5b7fdc92",
+  "zh": "上層用料優先：%s 正在用，庫存未滿 %s 就入倉，夠了才賣",
+  "yue": "上層要料優先：%s 用緊，庫存未夠 %s 就入倉，夠咗先賣",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene.gd:2000",
+    "ctx": "return MD.S(\"rtt_up\", \"上層要料優先：%s 用緊，庫存未夠 %s 就入倉，夠咗先賣\", \"上層要料優先：%s 在用，庫存未夠 %s 就入倉，夠了才賣\") % [\"、\".join(nm), M.qty(ceil(sim.buffer_of(mid, sid)))]"
+   }
+  ]
+ },
+ {
+  "key": "ui.2f14547903",
+  "zh": "沒有生產台用這樣貨：全部擺櫃台賣",
+  "yue": "冇台用呢樣貨：全部擺櫃台賣",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene.gd:2003",
+    "ctx": "return MD.S(\"rtt_sale\", \"冇台用呢樣貨：全部擺櫃台賣\", \"沒有台用這樣貨：全部擺櫃台賣\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.5599f3af54",
+  "zh": "沒有領班：沒有員工，要自己點生產台開工、收貨",
+  "yue": "冇領班：冇員工要自己撳台開工收貨",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene.gd:2035",
+    "ctx": "var ftx = MD.S(\"fore_off\", \"冇領班：冇員工要自己撳台開工收貨\", \"沒有領班：沒員工要自己點台開工收貨\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.741fb286db",
+  "zh": "\n目前沒有員工：領班一個人慢慢做；僱用員工可以幾個人一起做，產量多很多",
+  "yue": "\n而家冇員工：領班自己一個慢慢做；僱用員工可以幾個一齊做，產量多好多",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene.gd:2038",
+    "ctx": "if sim.nworkers(sid) == 0: ftx += MD.S(\"fore_solo\", \"\\n而家冇員工：領班自己一個慢慢做；僱用員工可以幾個一齊做，產量多好多\", \"\\n現在沒有員工：領班自己一個慢慢做；僱用員工可以幾個一起做，產量多很多\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.2c0c8b4db8",
+  "zh": "沒有鬼可以派。先去招魂台多招一些鬼。",
+  "yue": "冇鬼可以派。去招魂台招多啲鬼先。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene.gd:2115",
+    "ctx": "var le = _lbl(MD.S(\"no_ghost\", \"冇鬼可以派。去招魂台招多啲鬼先。\", \"沒有鬼可以派。先去招魂台多招些鬼。\"), 16, DIMC); le.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; le.custom_minimum_size = "
+   }
+  ]
+ },
+ {
+  "key": "ui.63cc4c1071",
+  "zh": "收益 ×2 已開啟！",
+  "yue": "收益 ×2 開咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene.gd:458",
+    "ctx": "_float(s2w(Vector2(195, top_pad + 150)), MD.S(\"inc_on\", \"收益 ×2 開咗！\", \"收益 ×2 開啟！\") if e.kind == \"inc\" else MD.S(\"spd_on\", \"加速 ×2 開咗！\", \"加速 ×2 開啟！\"), Color(\"#9fe3"
+   }
+  ]
+ },
+ {
+  "key": "ui.aaa9261b9e",
+  "zh": "加速 ×2 已開啟！",
+  "yue": "加速 ×2 開咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene.gd:458",
+    "ctx": "_float(s2w(Vector2(195, top_pad + 150)), MD.S(\"inc_on\", \"收益 ×2 開咗！\", \"收益 ×2 開啟！\") if e.kind == \"inc\" else MD.S(\"spd_on\", \"加速 ×2 開咗！\", \"加速 ×2 開啟！\"), Color(\"#9fe3"
+   }
+  ]
+ },
+ {
+  "key": "ui.2b6cb414b2",
+  "zh": "目標：開齊所有生產台 %d/%d　＋　打倒這張地圖的主線 Boss %s",
+  "yue": "目標：開齊所有生產台 %d/%d　＋　打低呢張圖嘅主線 Boss %s",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene_stub.gd:119",
+    "ctx": "box.add_child(_lbl(\"目標：開齊所有生產台 %d/%d　＋　打低呢張圖嘅主線 Boss %s\" % [g_ok, goals().size(), \"✓\" if B.cleared(c) else \"✗\"], 14, Color(\"#d8ccb8\")))"
+   }
+  ]
+ },
+ {
+  "key": "ui.2b33e639fd",
+  "zh": "沒有空閒的鬼可以派。",
+  "yue": "冇閒住嘅鬼可以派。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_scene_stub.gd:149",
+    "ctx": "J.mc(J.G.get(\"Fx\"), \"toast\", [\"冇閒住嘅鬼可以派。\"])"
+   }
+  ]
+ },
+ {
+  "key": "ui.625e913aa4",
+  "zh": "在出殯巡遊・過勞鬼市集做貨／守圍欄",
+  "yue": "喺出殯巡遊・過勞鬼市集做貨／守圍欄",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_sim.gd:135",
+    "ctx": "PO[\"mv\"] = {\"name\": \"移動村開工\", \"bld\": null, \"stat\": 0.0, \"desc\": \"喺出殯巡遊・過勞鬼市集做貨／守圍欄\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.8a7973dbef",
+  "zh": "這件很襯我，順便幫你看場子！",
+  "yue": "件嘢好襯我，順手幫你睇場！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_war.gd:178",
+    "ctx": "const L_JOIN := [[\"件嘢好襯我，順手幫你睇場！\", \"這件很襯我，順便幫你看場！\"], [\"買咗你啲嘢，你個檔我罩！\", \"買了你的東西，你的攤我罩！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.225f12721a",
+  "zh": "都已經死了，還怕什麼孤魂？",
+  "yue": "死都死咗，仲驚咩孤魂？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_war.gd:179",
+    "ctx": "[\"死都死咗，仲驚咩孤魂？\", \"都死了，還怕什麼孤魂？\"], [\"著新衫唔打餐交，嘥咗。\", \"穿了新衣不打一架，浪費。\"], [\"我去圍欄企吓，當行街。\", \"我去圍欄站站，當逛街。\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.88db940e4b",
+  "zh": "穿了新衣服不打一架，太浪費了。",
+  "yue": "著新衫唔打餐交，嘥咗。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_war.gd:179",
+    "ctx": "[\"死都死咗，仲驚咩孤魂？\", \"都死了，還怕什麼孤魂？\"], [\"著新衫唔打餐交，嘥咗。\", \"穿了新衣不打一架，浪費。\"], [\"我去圍欄企吓，當行街。\", \"我去圍欄站站，當逛街。\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.dddf169a3e",
+  "zh": "我先撤了，明天再來。",
+  "yue": "我散住先，聽日再嚟。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_war.gd:180",
+    "ctx": "const L_DIE := [[\"件衫爛晒……我返去補吓先。\", \"衣服爛了……我先回去補補。\"], [\"我散住先，聽日再嚟。\", \"我先散了，明天再來。\"], [\"紙紮嘢，唔經打㗎。\", \"紙紮的，不耐打的。\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.9f8299b5bc",
+  "zh": "紙紮的東西，不耐打的。",
+  "yue": "紙紮嘢，唔經打㗎。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_war.gd:180",
+    "ctx": "const L_DIE := [[\"件衫爛晒……我返去補吓先。\", \"衣服爛了……我先回去補補。\"], [\"我散住先，聽日再嚟。\", \"我先散了，明天再來。\"], [\"紙紮嘢，唔經打㗎。\", \"紙紮的，不耐打的。\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.f9b637e26c",
+  "zh": "沒人顧攤？謝啦！",
+  "yue": "冇人睇檔？多謝晒！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/mv_war.gd:181",
+    "ctx": "const L_STEAL := [[\"呢啲我拎住先！\", \"這些我先拿走！\"], [\"冇人睇檔？多謝晒！\", \"沒人看攤？謝啦！\"], [\"免費試食！\", \"免費試吃！\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.64bc541d7f",
+  "zh": "杯口（原圖杯口朝右 → 左右翻轉、轉 90°，杯柄在後）",
+  "yue": "杯口（原圖杯口向右 → 左右翻、轉 90°，柄喺後）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/outpost/work_anim.gd:137",
+    "ctx": "\"cup\": {\"key\": \"tool_cup\", \"grip\": [0.9017, 0.4985], \"tip\": [0.4061, 0.432], \"sz\": 0.9, \"edge\": [[0.125, 0.73], [0.21, 0.07], [-0.9911, -0.133], \"杯口（原圖杯口向右 → 左右"
+   }
+  ]
+ },
+ {
+  "key": "ui.e701e5dca6",
+  "zh": "%s看完合約，走了。（下次收編同類 +15%%）",
+  "yue": "%s睇完合約，走咗。（下次收同種 +15%%）",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/patrol/pt_run.gd:1160",
+    "ctx": "fx_text(v.x, v.y - 80, \"跑掉了！\", Color(\"#fca\"), true); msg(T(\"%s睇完合約，走咗。（下次收同種 +15%%）\" % v.name, \"%s看完合約，跑了。（下次收同種 +15%%）\" % v.name), 2.5)"
+   }
+  ]
+ },
+ {
+  "key": "ui.43e50456b9",
+  "zh": "挖到埋著的東西：%s +%d　冥幣 +%d%s",
+  "yue": "挖到埋咗嘅嘢：%s +%d　冥幣 +%d%s",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/patrol/pt_run.gd:1221",
+    "ctx": "msg(\"挖到埋咗嘅嘢：%s +%d　冥幣 +%d%s\" % [FAC[f].mat, n, coins, \"　<b>藍箱 ×1</b>\" if box else \"\"], 3)"
+   }
+  ]
+ },
+ {
+  "key": "ui.7b9cd4ea62",
+  "zh": "撤離點在出發點（%s，往%s）。走回去，或者搭地鐵／電話亭回去，才能收工。",
+  "yue": "撤離點喺出發點（%s，向%s）。行返去，或者搭地鐵／電話亭返去先收得工。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/patrol/pt_run.gd:1247",
+    "ctx": "msg(T(\"撤離點喺出發點（%s，向%s）。行返去，或者搭地鐵／電話亭返去先收得工。\" % [faci_label(start_f), dir], \"撤離點在出發點（%s，往%s）。走回去，或者搭地鐵／電話亭回去才能下班。\" % [faci_label(start_f), dir]), 3)"
+   }
+  ]
+ },
+ {
+  "key": "ui.37818c5695",
+  "zh": "%s輸了地盤，決定跟你回落魄村。",
+  "yue": "%s輸咗地頭，決定跟你返落魄村。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/patrol/pt_run.gd:446",
+    "ctx": "var sc = QX.recruit_scene(k, [[\"旁白\", [ \"%s輸咗地頭，決定跟你返落魄村。\" % G.name, \"%s輸了地頭，決定跟你回落魄村。\" % G.name]]])"
+   },
+   {
+    "at": "game/patrol/pt_run.gd:447",
+    "ctx": "if sc == null: sc = {\"style\": \"narr\", \"lines\": [[\"旁白\", \"%s：「%s」\" % [G.name, J.str(jc(\"L\", [G.get(\"say\", \"\")]))]], [\"旁白\", T(\"%s輸咗地頭，決定跟你返落魄村。\" % G.name, \"%s輸了地頭，"
+   }
+  ]
+ },
+ {
+  "key": "ui.7485e53c89",
+  "zh": "Bryan：「%s，來我這邊，我們沒有 KPI 的。」%s跟著 Bryan 走了。",
+  "yue": "Bryan：「%s，嚟我度，我哋冇 KPI 㗎。」%s跟咗 Bryan 走。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/patrol/pt_run.gd:771",
+    "ctx": "msg(T(\"Bryan：「%s，嚟我度，我哋冇 KPI 㗎。」%s跟咗 Bryan 走。\" % [u.name, u.name], \"Bryan：「%s，來我這邊，我們沒有 KPI 的。」%s跟 Bryan 走了。\" % [u.name, u.name]), 4)"
+   }
+  ]
+ },
+ {
+  "key": "ui.549e04eec9",
+  "zh": "<b>%s</b>是我們的地盤！",
+  "yue": "<b>%s</b>係我哋嘅地頭！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/patrol/pt_run.gd:803",
+    "ctx": "msg(T(\"<b>%s</b>係我哋嘅地頭！\" % N.TNAME[ci][tt], \"<b>%s</b>是我們的地頭！\" % N.TNAME[ci][tt]) + ((\"（大王：%s）\" % (GHOSTS[d.big].name if GHOSTS.has(d.big) else \"\")) if d != nul"
+   }
+  ]
+ },
+ {
+  "key": "ui.7214905559",
+  "zh": "年輕人，這麼晚還走來走去？進來坐坐，店照常開。",
+  "yue": "後生仔，咁夜仲行嚟行去？入嚟坐吓，鋪頭照開。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:100",
+    "ctx": "lines = [_ln(\"後生仔，咁夜仲行嚟行去？入嚟坐吓，鋪頭照開。\", \"年輕人，這麼晚還走來走去？進來坐一下，店照常開。\")]"
+   }
+  ]
+ },
+ {
+  "key": "ui.1b6b2859db",
+  "zh": "那些小鬼又來偷東西了，你先幫我把他們趕走。",
+  "yue": "啲細鬼又嚟偷嘢喇，你幫我趕走佢哋先。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:105",
+    "ctx": "lines = [_ln(\"啲細鬼又嚟偷嘢喇，你幫我趕走佢哋先。\", \"那些小鬼又來偷東西了，你先幫我趕走他們。\"),"
+   }
+  ]
+ },
+ {
+  "key": "ui.5fe08465c0",
+  "zh": "（支線「賒帳簿」：打跑甘榜的小鬼 %d/%d）",
+  "yue": "（支線「賒數簿」：打走甘榜嘅小鬼 %d/%d）",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:106",
+    "ctx": "[\"旁白\", [\"（支線「賒數簿」：打走甘榜嘅小鬼 %d/%d）\" % pr, \"（支線「賒帳簿」：打走村裡的小鬼 %d/%d）\" % pr]]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.d11e3a8978",
+  "zh": "地上那些小腳印，一路往高腳屋後面去了。那裡有個 Toyol 的窩。",
+  "yue": "地下啲細腳印，一路去咗高腳屋後面。嗰度有個 Toyol 竇。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:108",
+    "ctx": "lines = [_ln(\"地下啲細腳印，一路去咗高腳屋後面。嗰度有個 Toyol 竇。\", \"地上那些小腳印，一路往高腳屋後面去了。那裡有個 Toyol 窩。\"),"
+   }
+  ]
+ },
+ {
+  "key": "ui.ca83d012fa",
+  "zh": "今天已經賒過了，明天再來吧。",
+  "yue": "今日賒咗喇，聽日先再嚟。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:119",
+    "ctx": "lines.append(_ln(\"今日賒咗喇，聽日先再嚟。\", \"今天已經賒過了，明天再來。\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.bf43837a31",
+  "zh": "今天又來賒帳？記下來，記下來。",
+  "yue": "今日又嚟賒？寫低，寫低。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:80",
+    "ctx": "[\"今日又嚟賒？寫低，寫低。\", \"今天又來賒帳？寫下來，寫下來。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.50e0480149",
+  "zh": "這本簿子記著全村的名字，你的名字寫在最後面。",
+  "yue": "呢本簿有成條村嘅名，你個名寫喺最尾。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:81",
+    "ctx": "[\"呢本簿有成條村嘅名，你個名寫喺最尾。\", \"這本簿子有整個村子的名字，你的名字寫在最後。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.e2eae4f06d",
+  "zh": "那個小鬼現在每晚都坐在門口，抱著存錢筒不說話。我就隨他去。",
+  "yue": "個細鬼而家晚晚喺門口坐，攬住個錢罌唔出聲。我由得佢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:82",
+    "ctx": "[\"個細鬼而家晚晚喺門口坐，攬住個錢罌唔出聲。我由得佢。\", \"那個小鬼現在每晚在門口坐，抱著錢罐不出聲。我隨他。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.5a712ef762",
+  "zh": "你們做鬼也要上班？這麼辛苦，先喝瓶汽水吧。",
+  "yue": "你哋做鬼都要返工？咁辛苦，飲支汽水先。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:83",
+    "ctx": "[\"你哋做鬼都要返工？咁辛苦，飲支汽水先。\", \"你們做鬼也要上班？這麼辛苦，先喝瓶汽水。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.6074998635",
+  "zh": "包子還熱著，拿去給你的夥計吃。",
+  "yue": "包嘢仲熱，拎去俾你啲夥計食。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/patrol/pt_shop.gd:85",
+    "ctx": "[\"包嘢仲熱，拎去俾你啲夥計食。\", \"包子還熱，拿去給你的夥計吃。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.d94e2a46f5",
+  "zh": "不夠：%s",
+  "yue": "唔夠：%s",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/quest/qx_impl.gd:289",
+    "ctx": "for k in c: if J.num(res.get(k, 0)) < J.num(c[k]): G.toast.emit(\"唔夠：%s\" % k); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.df592ecbe3",
+  "zh": "少了一張的麻將",
+  "yue": "缺咗一隻嘅麻雀",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rebuild/rb.gd:275",
+    "ctx": "[\"mahjong\", \"缺咗一隻嘅麻雀\", \"缺了一張的麻將\", \"缺嗰隻係紅中。\", \"缺的那張是紅中。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.98138c3d5a",
+  "zh": "少的那張是紅中。",
+  "yue": "缺嗰隻係紅中。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rebuild/rb.gd:275",
+    "ctx": "[\"mahjong\", \"缺咗一隻嘅麻雀\", \"缺了一張的麻將\", \"缺嗰隻係紅中。\", \"缺的那張是紅中。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.e19cc31a8f",
+  "zh": "（佔位）落魄村……整個村子都是廢墟。",
+  "yue": "（佔位）落魄村……全村都係廢墟。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rebuild/rb.gd:706",
+    "ctx": "\"rb_op_arrive\": {\"style\": \"story\", \"bg\": \"village\", \"lines\": [[\"旁白\", \"（佔位）落魄村……全村都係廢墟。\", \"（佔位）落魄村……整條村都是廢墟。\"]]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.f4afeef1da",
+  "zh": "睡覺。還有，看出哪棵樹底下最不安全。",
+  "yue": "瞓覺。仲有，揀邊棵樹底下最唔安全。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rebuild/rb.gd:713",
+    "ctx": "[\"椰子砸死鬼\", \"瞓覺。仲有，揀邊棵樹底下最唔安全。\", \"睡覺。還有，分辨哪棵樹底下最不安全。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.700f957e68",
+  "zh": "近身攻擊它只有三成傷害",
+  "yue": "近身打佢只有三成傷害",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:25",
+    "ctx": "\"fly\": {\"n\": \"飛行\", \"ch\": \"飛\", \"c\": \"#5f7f96\", \"w\": [\"近身打佢只有三成傷害\", \"近身打它只有三成傷害\"], \"d\": [\"浮喺半空，要遠程或者腳軟拉佢落地\", \"浮在半空，要遠程或者腳軟拉它落地\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.1e98183934",
+  "zh": "浮在半空，要用遠程或腳軟把它拉下來",
+  "yue": "浮喺半空，要遠程或者腳軟拉佢落地",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:25",
+    "ctx": "\"fly\": {\"n\": \"飛行\", \"ch\": \"飛\", \"c\": \"#5f7f96\", \"w\": [\"近身打佢只有三成傷害\", \"近身打它只有三成傷害\"], \"d\": [\"浮喺半空，要遠程或者腳軟拉佢落地\", \"浮在半空，要遠程或者腳軟拉它落地\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.06e256fdd2",
+  "zh": "隱身時無法選為目標",
+  "yue": "隱咗身揀唔到做目標",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:26",
+    "ctx": "\"stealth\": {\"n\": \"隱身\", \"ch\": \"隱\", \"c\": \"#6c6680\", \"w\": [\"隱咗身揀唔到做目標\", \"隱身時選不到做目標\"], \"d\": [\"每 6 秒隱身 4 秒，要「照」現形\", \"每 6 秒隱身 4 秒，要「照」現形\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.ae9c10a9f5",
+  "zh": "要用「削」或凍類嚇法停止它回血",
+  "yue": "要「削」或者凍嚇法停佢回血",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:28",
+    "ctx": "\"regen\": {\"n\": \"再生\", \"ch\": \"生\", \"c\": \"#5a7a5a\", \"w\": [\"每秒回血，拖到時間到\", \"每秒回血，拖到時間到\"], \"d\": [\"要「削」或者凍嚇法停佢回血\", \"要「削」或者凍嚇法停它回血\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.7e83177fe8",
+  "zh": "越打嘍囉越多",
+  "yue": "越打越多嘍囉",
+  "speaker": "",
+  "flags": [
+   "yue_only"
+  ],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:30",
+    "ctx": "\"summon\": {\"n\": \"召喚\", \"ch\": \"召\", \"c\": \"#6e5a7a\", \"w\": [\"越打越多嘍囉\", \"越打越多嘍囉\"], \"d\": [\"要「刺」先斬召喚者，或者「削」佢嚇氣\", \"要「刺」先斬召喚者，或者「削」它嚇氣\"]},"
+   },
+   {
+    "at": "game/rts/ab_icon.gd:30",
+    "ctx": "\"summon\": {\"n\": \"召喚\", \"ch\": \"召\", \"c\": \"#6e5a7a\", \"w\": [\"越打越多嘍囉\", \"越打越多嘍囉\"], \"d\": [\"要「刺」先斬召喚者，或者「削」佢嚇氣\", \"要「刺」先斬召喚者，或者「削」它嚇氣\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.285adbc9d6",
+  "zh": "要用「刺」先斬召喚者，或用「削」削它嚇氣",
+  "yue": "要「刺」先斬召喚者，或者「削」佢嚇氣",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:30",
+    "ctx": "\"summon\": {\"n\": \"召喚\", \"ch\": \"召\", \"c\": \"#6e5a7a\", \"w\": [\"越打越多嘍囉\", \"越打越多嘍囉\"], \"d\": [\"要「刺」先斬召喚者，或者「削」佢嚇氣\", \"要「刺」先斬召喚者，或者「削」它嚇氣\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.d7d4a75113",
+  "zh": "近身攻擊它會反彈兩成傷害",
+  "yue": "近身打佢反彈兩成傷害",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:31",
+    "ctx": "\"thorns\": {\"n\": \"反傷\", \"ch\": \"反\", \"c\": \"#8a5a4a\", \"w\": [\"近身打佢反彈兩成傷害\", \"近身打它反彈兩成傷害\"], \"d\": [\"要「遠」唔反彈，或者「回」補返\", \"要「遠」不反彈，或者「回」補回\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.3e1b91af33",
+  "zh": "用「遠」不會被反彈，或用「回」補回來",
+  "yue": "要「遠」唔反彈，或者「回」補返",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:31",
+    "ctx": "\"thorns\": {\"n\": \"反傷\", \"ch\": \"反\", \"c\": \"#8a5a4a\", \"w\": [\"近身打佢反彈兩成傷害\", \"近身打它反彈兩成傷害\"], \"d\": [\"要「遠」唔反彈，或者「回」補返\", \"要「遠」不反彈，或者「回」補回\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.226e2f146f",
+  "zh": "身邊我方嚇氣累積慢一半，放不出技能",
+  "yue": "身邊我方嚇氣慢一半，放唔到技",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:32",
+    "ctx": "\"fear_aura\": {\"n\": \"嚇氣光環\", \"ch\": \"壓\", \"c\": \"#7a4a5e\", \"w\": [\"身邊我方嚇氣慢一半，放唔到技\", \"身邊我方嚇氣慢一半，放不出技能\"], \"d\": [\"要「定」免疫，鬼臉嚇法可以驅散\", \"要「定」免疫，鬼臉嚇法可以驅散\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.f8cf9bc52f",
+  "zh": "場上有「收」就不會再起身",
+  "yue": "場上有「收」就唔會再起",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:34",
+    "ctx": "\"revive\": {\"n\": \"屍變\", \"ch\": \"變\", \"c\": \"#56604a\", \"w\": [\"倒低四秒後半血再起\", \"倒下四秒後半血再起\"], \"d\": [\"場上有「收」就唔會再起\", \"場上有「收」就不會再起\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.4fe1a483de",
+  "zh": "要用「定」吸住它，或用「拉」截住",
+  "yue": "要「定」吸住佢，或者「拉」截停",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:35",
+    "ctx": "\"rush\": {\"n\": \"突襲\", \"ch\": \"襲\", \"c\": \"#8a4a3e\", \"w\": [\"繞過陰兵直衝後排\", \"繞過陰兵直衝後排\"], \"d\": [\"要「定」吸住佢，或者「拉」截停\", \"要「定」吸住它，或者「拉」截停\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.ccec327442",
+  "zh": "遠程：打得到飛行單位、不受反傷",
+  "yue": "遠程：打得中飛行、唔食反傷",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:38",
+    "ctx": "\"ranged\": {\"n\": \"遠\", \"ch\": \"遠\", \"c\": \"#4e6e86\", \"d\": [\"遠程：打得中飛行、唔食反傷\", \"遠程：打得中飛行、不受反傷\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.e9748a03b3",
+  "zh": "跌倒爬不起來",
+  "yue": "跌低企唔起",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:74",
+    "ctx": "\"st_down\": {\"n\": \"腳軟\", \"ch\": \"軟\", \"c\": \"#7a5a3a\", \"neg\": true, \"d\": [\"跌低企唔起\", \"跌倒站不起\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.5500651ea5",
+  "zh": "只能攻擊嘲諷它的那一隻",
+  "yue": "只可以打嘲諷佢嗰隻",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/ab_icon.gd:79",
+    "ctx": "\"st_taunted\": {\"n\": \"被嘲諷\", \"ch\": \"引\", \"c\": \"#7a5a2a\", \"neg\": true, \"d\": [\"只可以打嘲諷佢嗰隻\", \"只能攻擊嘲諷它的單位\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.b4fc6bea4e",
+  "zh": "公司走不開的那通電話",
+  "yue": "公司走唔開嗰通電話",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/abil.gd:99",
+    "ctx": "\"厲\": {\"w\": [\"phone\", \"face\"], \"i\": [\"sound\"], \"why\": [\"公司走唔開嗰通電話\", \"笑佢樣衰\", \"尖叫是她們的專利\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.b8664fe86d",
+  "zh": "開場隱身兩秒摸到後排，第一擊特別痛；專收殘血，攻擊血量低於三成的敵人多六成傷害；每擊倒一隻就再隱身、回能量。",
+  "yue": "開場隱身兩秒摸去後排，第一下特別痛；專收殘血，打低過三成血嘅敵人多六成傷害；每殺一隻再隱身、回能量。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/rts/roles.gd:24",
+    "ctx": "\"desc\": [\"開場隱身兩秒摸去後排，第一下特別痛；專收殘血，打低過三成血嘅敵人多六成傷害；每殺一隻再隱身、回能量。\", \"開場隱身兩秒摸到後排，第一擊特別痛；專收殘血，攻擊血量低於三成的敵人多六成傷害；每擊倒一個再隱身、回能量。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.419fc883e4",
+  "zh": "不怕：",
+  "yue": "唔怕：",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/scare/sc_run.gd:284",
+    "ctx": "for k in [\"怕：\", \"唔怕：\", \"（全場燈／冷氣都唔怕）\", \"乜都唔怕\", \"（做咗三十年夜班）\"]: s = s.replace(k, J.str(DB.L(k)))"
+   }
+  ]
+ },
+ {
+  "key": "ui.5b8529163e",
+  "zh": "（全場燈光／冷氣都不怕）",
+  "yue": "（全場燈／冷氣都唔怕）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/scare/sc_run.gd:284",
+    "ctx": "for k in [\"怕：\", \"唔怕：\", \"（全場燈／冷氣都唔怕）\", \"乜都唔怕\", \"（做咗三十年夜班）\"]: s = s.replace(k, J.str(DB.L(k)))"
+   },
+   {
+    "at": "native/scare.gd:1111",
+    "ctx": "return \"怕：<b style=\\\"color:#ffb070\\\">%s</b>　唔怕：<b style=\\\"color:#9ab\\\">%s</b>%s\" % [\"、\".join(w), ims if ims != \"\" else \"—\", \"（全場燈／冷氣都唔怕）\" if J.t(gp(_g(\"GROUP_IM"
+   }
+  ]
+ },
+ {
+  "key": "ui.29cfc12046",
+  "zh": "什麼都不怕",
+  "yue": "乜都唔怕",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/scare/sc_run.gd:284",
+    "ctx": "for k in [\"怕：\", \"唔怕：\", \"（全場燈／冷氣都唔怕）\", \"乜都唔怕\", \"（做咗三十年夜班）\"]: s = s.replace(k, J.str(DB.L(k)))"
+   }
+  ]
+ },
+ {
+  "key": "ui.7538f0e5f3",
+  "zh": "（做了三十年夜班）",
+  "yue": "（做咗三十年夜班）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/scare/sc_run.gd:284",
+    "ctx": "for k in [\"怕：\", \"唔怕：\", \"（全場燈／冷氣都唔怕）\", \"乜都唔怕\", \"（做咗三十年夜班）\"]: s = s.replace(k, J.str(DB.L(k)))"
+   }
+  ]
+ },
+ {
+  "key": "ui.dad08ff80a",
+  "zh": "沒人在看",
+  "yue": "冇人望緊",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/scare/sc_tag.gd:40",
+    "ctx": "var a = \"\" if nw < 0 else (\"%d人望緊\" % nw if nw else \"冇人望緊\")"
+   },
+   {
+    "at": "native/scare.gd:1534",
+    "ctx": "var a = \"\" if nw < 0 else ((\"%d人望緊\" % nw) if nw else \"冇人望緊\"); var bb = (\"冇人信×\" + S(minf(4.0, n_(gp(n, \"mocked\"))))) if n_(gp(n, \"mocked\")) > 0 else \"\""
+   }
+  ]
+ },
+ {
+  "key": "ui.719a00c1aa",
+  "zh": "沒人信×%d",
+  "yue": "冇人信×%d",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "game/scare/sc_tag.gd:41",
+    "ctx": "var b = (\"冇人信×%d\" % mini(4, int(mocked))) if mocked > 0 else \"\""
+   }
+  ]
+ },
+ {
+  "key": "ui.4e10862113",
+  "zh": "門開了！",
+  "yue": "門開咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/tower/tw_draw.gd:132",
+    "ctx": "if dop > 0: label(ci, \"門開咗！\", dx, uy - 68, 11, C(\"#9fd6bf\"), Color.BLACK, 0)"
+   }
+  ]
+ },
+ {
+  "key": "ui.fdade29cd4",
+  "zh": "誰在門口？",
+  "yue": "邊個喺門口？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/tower/tw_logic.gd:43",
+    "ctx": "J.cl(f.say, null, [r, J.cl(f.pick, null, [[\"出去倒杯水先\", \"邊個喺門口？\", \"開門透下氣\"]])])"
+   },
+   {
+    "at": "native/tower.gd:631",
+    "ctx": "if J.num(r.doorT) <= 0: r.unit[\"doorOpen\"] = 2.6; r[\"doorT\"] = 12 + rnd() * 8; say(r, pick([\"出去倒杯水先\", \"邊個喺門口？\", \"開門透下氣\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.fcf39ddbf6",
+  "zh": "又醒了……",
+  "yue": "又醒咗……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/tower/tw_logic.gd:61",
+    "ctx": "r[\"awake\"] = true; J.cl(f.say, null, [r, J.cl(f.pick, null, [[\"又醒咗……\", \"咩鐘數呀而家？\"]])])"
+   },
+   {
+    "at": "native/tower.gd:1808",
+    "ctx": "if want and not T(r.get(\"awake\")): r[\"awake\"] = true; say(r, pick([\"又醒咗……\", \"咩鐘數呀而家？\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.873c6bd7c7",
+  "zh": "門開了",
+  "yue": "門開咗",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/tower/tw_run.gd:330",
+    "ctx": "var stTxt = {\"idle\": \"停定\", \"closed\": \"停定\", \"move\": (\"▲ 上緊\" if J.num(u.dir) > 0 else \"▼ 落緊\"), \"opening\": \"開門中\", \"open\": \"門開咗\", \"closing\": \"閂門中\", \"stuckMove\": \"⚠ "
+   }
+  ]
+ },
+ {
+  "key": "ui.7688c04f43",
+  "zh": "⚠ 卡在兩層樓中間",
+  "yue": "⚠ 卡咗喺兩層中間",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/tower/tw_run.gd:330",
+    "ctx": "var stTxt = {\"idle\": \"停定\", \"closed\": \"停定\", \"move\": (\"▲ 上緊\" if J.num(u.dir) > 0 else \"▼ 落緊\"), \"opening\": \"開門中\", \"open\": \"門開咗\", \"closing\": \"閂門中\", \"stuckMove\": \"⚠ "
+   }
+  ]
+ },
+ {
+  "key": "ui.72abfc3789",
+  "zh": "（沒有人一起搭）",
+  "yue": "（冇人一齊搭）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/tower/tw_run.gd:333",
+    "ctx": "var st = J.str(u.msg) if J.str(u.msg) != \"\" else (\"%s 樓｜%s%s｜𨋢內 %d 人%s\" % [J.str(J.cl(L.lab, null, [float(f)])), stTxt, (\"｜去 \" + \"、\".join(dest)) if dest.size() "
+   }
+  ]
+ },
+ {
+  "key": "ui.96121df332",
+  "zh": "下班後的陰間夜市：吃宵夜、講價、燒紙紮、看棟篤笑。",
+  "yue": "收工後嘅陰間夜市：食宵夜、講價、燒紙紮、睇棟篤笑。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:21",
+    "ctx": "{\"id\": \"street\", \"n\": [\"冥街夜市\", \"冥街夜市\"], \"d\": [\"收工後嘅陰間夜市：食宵夜、講價、燒紙紮、睇棟篤笑。\", \"下班後的陰間夜市：吃宵夜、講價、燒紙紮、看脫口秀。\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.c9cc28de41",
+  "zh": "在陽間地盤派鬼站崗，嚇跑路過的人，賺穩定收入。",
+  "yue": "喺陽間地盤擺鬼站崗，嚇走路過嘅人，收穩定收入。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:25",
+    "ctx": "{\"id\": \"station\", \"n\": [\"陽間站崗\", \"陽間站崗\"], \"d\": [\"喺陽間地盤擺鬼站崗，嚇走路過嘅人，收穩定收入。\", \"在陽間地盤派鬼站崗，嚇走路過的人，收穩定收入。\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.7f54b6b9cc",
+  "zh": "回陽間辦事：選夜班，還是選一棟樓。",
+  "yue": "返上去陽間做嘢：揀返夜班，定係揀一棟樓。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:26",
+    "ctx": "{\"id\": \"back\", \"n\": [\"回陽間\", \"回陽間\"], \"d\": [\"返上去陽間做嘢：揀返夜班，定係揀一棟樓。\", \"回到陽間辦事：選上夜班，還是選一棟樓。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.1b1888be2f",
+  "zh": "選一棟樓，從一樓嚇到天台，天亮前回來。",
+  "yue": "揀一棟樓，由地下嚇到天台，天光前返嚟。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:28",
+    "ctx": "{\"id\": \"tower\", \"n\": [\"樓裡有鬼\", \"樓裡有鬼\"], \"d\": [\"揀一棟樓，由地下嚇到天台，天光前返嚟。\", \"選一棟樓，從地下嚇到天台，天亮前回來。\"]}]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.f496644cf8",
+  "zh": "發大水那晚被困住的村民，正等著你去救。",
+  "yue": "發大水嗰晚卡住咗嘅村民，等緊你去救。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:32",
+    "ctx": "{\"id\": \"yard\", \"n\": [\"陰陽交界\", \"陰陽交界\"], \"d\": [\"發大水嗰晚卡住咗嘅村民，等緊你去救。\", \"發大水那晚被困住的村民，等著你去救。\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.97029ee1ec",
+  "zh": "村邊的墳山。山後有兩條小路：一條通冥街夜市，一條下亂葬崗。",
+  "yue": "村邊嘅墳山。山後兩條小路：一條去冥街夜市，一條落亂葬崗。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:36",
+    "ctx": "\"hill\": [\"村邊嘅墳山。山後兩條小路：一條去冥街夜市，一條落亂葬崗。\", \"村邊的墳山。山後兩條小路：一條去冥街夜市，一條下亂葬崗。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.8fe20f035e",
+  "zh": "一半在陰間、一半在陽間的破塔樓。爬上去，就能回到陽間。",
+  "yue": "一半喺陰間、一半喺陽間嘅爛塔樓。爬上去，就返到陽間。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:37",
+    "ctx": "\"tower\": [\"一半喺陰間、一半喺陽間嘅爛塔樓。爬上去，就返到陽間。\", \"一半在陰間、一半在陽間的破塔樓。爬上去，就回到陽間。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.bf7b77e708",
+  "zh": "陰間速遞公司的私人傳送點。交一疊金銀紙當運費，就送你去巡陰或陰陽交界。",
+  "yue": "陰間速遞公司嘅私人傳送點。交一疊金銀紙做運費，就送你去巡陰或者陰陽交界。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:38",
+    "ctx": "\"zhiqian\": [\"陰間速遞公司嘅私人傳送點。交一疊金銀紙做運費，就送你去巡陰或者陰陽交界。\", \"陰間速遞公司的私人傳送點。交一疊金銀紙當運費，就送你去巡陰或者陰陽交界。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.813a38d926",
+  "zh": "少爺，這座塔下半截在陰間，上半截在陽間。爬到頂，就回到上面了。",
+  "yue": "少爺，呢座塔下半截喺陰間，上半截喺陽間。爬上頂，就返到上面。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:49",
+    "ctx": "[\"小紙\", \"少爺，呢座塔下半截喺陰間，上半截喺陽間。爬上頂，就返到上面。\", \"少爺，這座塔下半截在陰間，上半截在陽間。爬到頂，就回到上面。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.c0a600bd7f",
+  "zh": "它們出不了陣的。你別踩過那條紅線就好。",
+  "yue": "佢哋出唔到陣㗎。你唔好踩過條紅線就得。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:56",
+    "ctx": "[\"小紙\", \"佢哋出唔到陣㗎。你唔好踩過條紅線就得。\", \"它們出不了陣的。你別踩過紅線就行。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.6046bd70d6",
+  "zh": "親，運費一律不退。祝你巡得開心。",
+  "yue": "親，運費一律唔設退款。祝你巡得開心。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/landmark.gd:57",
+    "ctx": "[\"系統\", \"親，運費一律唔設退款。祝你巡得開心。\", \"親，運費一概不退。祝你巡得開心。\"]]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.bceb2c30dd",
+  "zh": "這樣就收工了？回去再練兩年吧。",
+  "yue": "就咁就收工？返去練多兩年先啦。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/zone_taunt.gd:17",
+    "ctx": "\"lose\": [[\"就咁就收工？返去練多兩年先啦。\", \"就這樣收工？回去多練兩年吧。\"], [\"你隊鬼，嚇唔到我隔籬隻狗。\", \"你這隊鬼，連我旁邊的狗都嚇不到。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.6730a73eff",
+  "zh": "你這隊鬼，連我旁邊那隻狗都嚇不到。",
+  "yue": "你隊鬼，嚇唔到我隔籬隻狗。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "game/zone/zone_taunt.gd:17",
+    "ctx": "\"lose\": [[\"就咁就收工？返去練多兩年先啦。\", \"就這樣收工？回去多練兩年吧。\"], [\"你隊鬼，嚇唔到我隔籬隻狗。\", \"你這隊鬼，連我旁邊的狗都嚇不到。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.9568620185",
+  "zh": "我正在跳過來",
+  "yue": "我跳緊過嚟",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/ghoststreet.gd:63",
+    "ctx": "const GS_PROPS := {\"youhun\": {\"kind\": \"lanternW\"}, \"egui\": {\"kind\": \"lanternR\"}, \"shuigui\": {\"kind\": \"bag\"}, \"zombie\": {\"kind\": \"phone\", \"lines\": [\"喂？喂？\", \"聽到嗎？"
+   }
+  ]
+ },
+ {
+  "key": "ui.bf2ee0142d",
+  "zh": "鬼力不夠（建議 %s）。回村幫鬼升級、去訓練班練嚇功，再來挑戰！",
+  "yue": "鬼力唔夠（建議 %s）。返村幫隻鬼升級、落訓練班練嚇功，再嚟過！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/gpower.gd:125",
+    "ctx": "if J.t(need): return T(\"鬼力唔夠（建議 %s）。返村幫隻鬼升級、落訓練班練嚇功，再嚟過！\" % _n(need), \"鬼力不足（建議 %s）。回村幫鬼升級、去訓練班練嚇功，再來一次！\" % _n(need))"
+   }
+  ]
+ },
+ {
+  "key": "ui.7ba8983183",
+  "zh": "少爺，村口雜貨店的伯伯找你。他說村裡有些人，卡在了那一晚。",
+  "yue": "少爺，村口雜貨店伯搵你。佢話條村有啲人，卡咗喺嗰一晚。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/guide.gd:76",
+    "ctx": "[\"小紙\", [\"少爺，村口雜貨店伯搵你。佢話條村有啲人，卡咗喺嗰一晚。\", \"少爺，村口雜貨店伯找你。他說村裡有些人，卡在了那一晚。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.16358f0fe4",
+  "zh": "%s吃飽之後說：「你這個人還挺好的。」他跟你回落魄村了。",
+  "yue": "%s食飽之後話：「你呢個人都幾好人。」佢跟你返落魄村。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/n30_data.gd:107",
+    "ctx": "\"a\": {\"label\": \"請佢食宵夜\", \"cost\": float(cost), \"out\": \"%s食飽之後話：「你呢個人都幾好人。」佢跟你返落魄村。\" % d.name, \"join\": k},"
+   }
+  ]
+ },
+ {
+  "key": "ui.cc7bb62478",
+  "zh": "%s看著你走遠。下次再來，說不定還會遇到他。",
+  "yue": "%s望住你行遠咗。下次再嚟，可能仲見到佢。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/n30_data.gd:108",
+    "ctx": "\"b\": {\"label\": \"點個頭就走\", \"out\": \"%s望住你行遠咗。下次再嚟，可能仲見到佢。\" % d.name, \"give\": {\"exp\": 15.0}}}"
+   }
+  ]
+ },
+ {
+  "key": "ui.7566357f5f",
+  "zh": "墳後面走出一隻%s：「%s」他說想跟你回村。",
+  "yue": "墳後面行出一隻%s：「%s」佢話想跟你返村。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/n30_data.gd:115",
+    "ctx": "return {\"k\": k, \"text\": \"墳後面行出一隻%s：「%s」佢話想跟你返村。\" % [GH(k).name, GH(k).say]}"
+   }
+  ]
+ },
+ {
+  "key": "ui.7e55ed07c9",
+  "zh": "<p class=\"desc\">新鬼圖鑑：已收服 %d/%d。未收服的會註明在哪裡出沒。</p>",
+  "yue": "<p class=\"desc\">新鬼圖鑑：已收服 %d/%d。未收服的會寫低喺邊度出沒。</p>",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/n30_data.gd:122",
+    "ctx": "var h = \"<p class=\\\"desc\\\">新鬼圖鑑：已收服 %d/%d。未收服的會寫低喺邊度出沒。</p>\" % [got, ks.size()]"
+   }
+  ]
+ },
+ {
+  "key": "ui.eb046e3e75",
+  "zh": "<div class=\"chap\"><div class=\"ch-h\">野鬼出沒・打贏就收服</div><p class=\"desc\">每隻野鬼第一次打贏，就會跟你回村。已收服的可以再戰，賺冥幣。日本妖怪在冥街夜市的暗巷出沒。</p>",
+  "yue": "<div class=\"chap\"><div class=\"ch-h\">野鬼出沒・打贏就收服</div><p class=\"desc\">每隻野鬼第一次打贏就會跟你返村。已收服的可以再戰，賺冥幣。日本妖怪喺冥街夜市暗巷出沒。</p>",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/n30_data.gd:56",
+    "ctx": "var h = \"<div class=\\\"chap\\\"><div class=\\\"ch-h\\\">野鬼出沒・打贏就收服</div><p class=\\\"desc\\\">每隻野鬼第一次打贏就會跟你返村。已收服的可以再戰，賺冥幣。日本妖怪喺冥街夜市暗巷出沒。</p>\""
+   }
+  ]
+ },
+ {
+  "key": "ui.de18847215",
+  "zh": "麻煩你們讓開一點，擋到我拍照了。",
+  "yue": "唔該你哋行開少少，阻住我影相。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/office.gd:134",
+    "ctx": "MIS_SAY = {\"selfie\": \"唔該你哋行開少少，阻住我影相。\", \"sigh\": \"陳總～人哋要放假啦～\", \"roll\": \"呢啲嘢搵阿Ken做啦。\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.f6b71dd9f0",
+  "zh": "這種事找阿Ken啦。",
+  "yue": "呢啲嘢搵阿Ken做啦。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/office.gd:134",
+    "ctx": "MIS_SAY = {\"selfie\": \"唔該你哋行開少少，阻住我影相。\", \"sigh\": \"陳總～人哋要放假啦～\", \"roll\": \"呢啲嘢搵阿Ken做啦。\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.1ed508a3e2",
+  "zh": "　黑色靈異脫口秀 KS08《不要抬頭》：他其實很懶，整天看地上；越多人看他，他就長得越高，「國家銀行每開一次會我就高一次，連續高了三十五年」，跟吉隆坡的房價一樣。",
+  "yue": "　黑色靈異脫口秀 KS08《不要抬頭》：佢其實好懶，成日望地下；越多人望佢就越高，「國家銀行每開一次會我就高一次，一連高咗三十五年」，同吉隆坡樓價一樣。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/patrol_ghosts.gd:4",
+    "ctx": "const H_SUFFIX := \"　黑色靈異脫口秀 KS08《不要抬頭》：佢其實好懶，成日望地下；越多人望佢就越高，「國家銀行每開一次會我就高一次，一連高咗三十五年」，同吉隆坡樓價一樣。\""
+   }
+  ]
+ },
+ {
+  "key": "ui.1d82944881",
+  "zh": "他其實很懶，整天看地上；越多人看他，他就長得越高，「國家銀行每開一次會我就高一次，連續高了三十五年」，跟吉隆坡的房價一樣。",
+  "yue": "佢其實好懶，成日望地下；越多人望佢就越高，「國家銀行每開一次會我就高一次，一連高咗三十五年」，同吉隆坡樓價一樣。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/patrol_ghosts.gd:5",
+    "ctx": "const H_YUE := \"佢其實好懶，成日望地下；越多人望佢就越高，「國家銀行每開一次會我就高一次，一連高咗三十五年」，同吉隆坡樓價一樣。\""
+   }
+  ]
+ },
+ {
+  "key": "ui.c30ba782a0",
+  "zh": "我是對著未來的編制講的。下一季這裡坐不坐得滿，就看你們的數字。",
+  "yue": "我係對住未來嘅編制講。下季呢度坐唔坐得滿，睇你啲數。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:10",
+    "ctx": "[\"龐總\", \"我係對住未來嘅編制講。下季呢度坐唔坐得滿，睇你啲數。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.2a6b9566cb",
+  "zh": "也就是去陽間嚇人。第一條：「陽間站崗」。",
+  "yue": "即係去陽間嚇人。第一條：「陽間站崗」。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:13",
+    "ctx": "[\"龐總\", \"即係去陽間嚇人。第一條：「陽間站崗」。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.fe6093fb12",
+  "zh": "陽間有幾個地盤，我已經 secure 好位置了。你派鬼過去站崗，有路人經過就嚇他。",
+  "yue": "陽間有幾個地盤，我已經 secure 咗位。你派鬼過去企位，路人行過就嚇佢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:14",
+    "ctx": "[\"龐總\", \"陽間有幾個地盤，我已經 secure 咗位。你派鬼過去企位，路人行過就嚇佢。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.55ba0e997e",
+  "zh": "站哪裡可以自己選嗎？",
+  "yue": "企邊度有冇得揀㗎？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:15",
+    "ctx": "[\"阿福\", \"企邊度有冇得揀㗎？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.d49e1adb61",
+  "zh": "看格子。什麼類型的格子，就放什麼鬼。放錯位置，叫做資源錯配。",
+  "yue": "睇格仔。咩類型嘅格，就擺咩鬼。擺錯位，叫做資源錯配。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:16",
+    "ctx": "[\"龐總\", \"睇格仔。咩類型嘅格，就擺咩鬼。擺錯位，叫做資源錯配。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.5c996c8c71",
+  "zh": "那我的小鬼，可不可以一隻放好幾次？",
+  "yue": "咁我啲小鬼，可唔可以一隻擺幾次？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:17",
+    "ctx": "[\"阿福\", \"咁我啲小鬼，可唔可以一隻擺幾次？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.a3e105c7ab",
+  "zh": "普通鬼多的是，重複放沒問題。有名有姓的那些就不一樣了，一張地圖最多三隻，還能和設備勵鬼加持——物以稀為貴。",
+  "yue": "普通鬼大把，重複擺冇問題。有名有姓嗰啲就唔同，一張地圖最多三隻，仲可以同設備勵鬼加持——物以罕為貴。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:18",
+    "ctx": "[\"龐總\", \"普通鬼大把，重複擺冇問題。有名有姓嗰啲就唔同，一張地圖最多三隻，仲可以同設備勵鬼加持——物以罕為貴。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.8ad0aed87b",
+  "zh": "意思是他們薪水比較高？",
+  "yue": "即係佢哋人工高啲？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:19",
+    "ctx": "[\"阿福\", \"即係佢哋人工高啲？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.77cd181cfa",
+  "zh": "意思是他們要求比較多。另外，鬼嚇人會累積能量，存滿就放大招，一嚇嚇一大群。這叫規模效應。",
+  "yue": "即係佢哋要求多啲。另外，鬼嚇人會儲能量，儲滿就放大招，一嚇嚇一堆。呢個叫規模效應。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:20",
+    "ctx": "[\"龐總\", \"即係佢哋要求多啲。另外，鬼嚇人會儲能量，儲滿就放大招，一嚇嚇一堆。呢個叫規模效應。\", \"ag:tap\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7e273d3016",
+  "zh": "嚇完一間房，就可以收工了吧？",
+  "yue": "嚇完一間房，咪收得工囉？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:21",
+    "ctx": "[\"阿福\", \"嚇完一間房，咪收得工囉？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.fa5e5b1b26",
+  "zh": "收工？嚇得夠多，地圖就會延伸，第二間、第三間房陸續開放。業務是要擴張的。",
+  "yue": "收工？嚇得夠多，地圖會延伸，第二間、第三間房陸續開放。業務係要擴張嘅。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:22",
+    "ctx": "[\"龐總\", \"收工？嚇得夠多，地圖會延伸，第二間、第三間房陸續開放。業務係要擴張嘅。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.23ca86451d",
+  "zh": "就是這張卡：陽間站崗。",
+  "yue": "就係呢張卡：陽間站崗。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:25",
+    "ctx": "const A_MAP := [[\"龐總\", \"就係呢張卡：陽間站崗。\"], [\"阿福\", \"個框閃到咁，想睇唔到都難。\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.ba434b73f9",
+  "zh": "框框閃成這樣，想看不到都難。",
+  "yue": "個框閃到咁，想睇唔到都難。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:25",
+    "ctx": "const A_MAP := [[\"龐總\", \"就係呢張卡：陽間站崗。\"], [\"阿福\", \"個框閃到咁，想睇唔到都難。\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.5844671bc3",
+  "zh": "第二條：「樓裡有鬼」。這是我們的 premium 產品線。",
+  "yue": "第二條：「樓裡有鬼」。呢條係我哋嘅 premium 產品線。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:27",
+    "ctx": "[\"龐總\", \"第二條：「樓裡有鬼」。呢條係我哋嘅 premium 產品線。\", \"ag:tap\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.689c530c02",
+  "zh": "又 premium？上次 premium 是加班沒有加班費。",
+  "yue": "又 premium？上次 premium 係加班冇補水。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:28",
+    "ctx": "[\"阿福\", \"又 premium？上次 premium 係加班冇補水。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.60d966dd61",
+  "zh": "由下而上，好像升職一樣嘛。",
+  "yue": "由下而上，好似升職咁喎。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:30",
+    "ctx": "[\"阿福\", \"由下而上，好似升職咁喎。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.6c3a0d7ac4",
+  "zh": "升職是由上而下指派的，不要亂比喻。重點：鬼要站定才能出手，移動中的鬼嚇不到人。",
+  "yue": "升職係由上而下指派嘅，唔好亂比喻。重點：鬼要企定先出得手，郁緊嘅鬼嚇唔到人。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:31",
+    "ctx": "[\"龐總\", \"升職係由上而下指派嘅，唔好亂比喻。重點：鬼要企定先出得手，郁緊嘅鬼嚇唔到人。\", \"ag:sigh\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.80986c3b0c",
+  "zh": "不能硬闖嗎？",
+  "yue": "唔可以硬闖？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:34",
+    "ctx": "[\"阿福\", \"唔可以硬闖？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7689194e3c",
+  "zh": "不能。門神是守護住戶的，神明要尊重。這是公司紅線，不是 KPI，沒得 negotiate。",
+  "yue": "唔可以。門神係守住戶嘅，神明要尊重。呢條係公司紅線，唔係 KPI，冇得 negotiate。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:35",
+    "ctx": "[\"龐總\", \"唔可以。門神係守住戶嘅，神明要尊重。呢條係公司紅線，唔係 KPI，冇得 negotiate。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.32c67fe655",
+  "zh": "難得你也有一樣東西是尊重的。",
+  "yue": "難得你都有一樣嘢係尊重嘅。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:36",
+    "ctx": "[\"阿福\", \"難得你都有一樣嘢係尊重嘅。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.0adef9514d",
+  "zh": "最後，上班時間是子時到寅時。天亮之前，一定要回到陰間。",
+  "yue": "最後，開工時間係子時到寅時。天光之前，一定要返到陰間。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:37",
+    "ctx": "[\"龐總\", \"最後，開工時間係子時到寅時。天光之前，一定要返到陰間。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.adad1ea1d2",
+  "zh": "遲了會怎樣？",
+  "yue": "遲咗會點？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:38",
+    "ctx": "[\"阿福\", \"遲咗會點？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.6961715104",
+  "zh": "遲了你就會變成晨運阿伯的話題。公司不會幫你報工傷。",
+  "yue": "遲咗你就變晨運阿伯嘅話題。公司唔會幫你報工傷。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:39",
+    "ctx": "[\"龐總\", \"遲咗你就變晨運阿伯嘅話題。公司唔會幫你報工傷。\", \"ag:yell\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.3be1ff90f2",
+  "zh": "這張就是樓裡有鬼。選一棟樓，從一樓往上嚇。",
+  "yue": "呢張就係樓裡有鬼。揀棟樓，由地下嚇上去。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:41",
+    "ctx": "const B_MAP := [[\"龐總\", \"呢張就係樓裡有鬼。揀棟樓，由地下嚇上去。\"], [\"阿福\", \"睇落層數唔少喎……\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.3eebd39b3c",
+  "zh": "看起來樓層不少啊……",
+  "yue": "睇落層數唔少喎……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:41",
+    "ctx": "const B_MAP := [[\"龐總\", \"呢張就係樓裡有鬼。揀棟樓，由地下嚇上去。\"], [\"阿福\", \"睇落層數唔少喎……\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.4042a4b20b",
+  "zh": "比上個月多。上個月是零，所以你做多少都算增長——這就是領導的藝術。",
+  "yue": "比上個月多。上個月係零，所以你做幾多都算增長——呢個就係領導藝術。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:45",
+    "ctx": "[\"龐總\", \"比上個月多。上個月係零，所以你做幾多都算增長——呢個就係領導藝術。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7a87acbea4",
+  "zh": "……你第一次說了一句對我有好處的話。",
+  "yue": "……你第一次講咗句對我有著數嘅嘢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:46",
+    "ctx": "[\"阿福\", \"……你第一次講咗句對我有著數嘅嘢。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.1a3e2cbe54",
+  "zh": "別誤會。下個月的 baseline，就是你這個月的數字。散會。",
+  "yue": "唔好誤會。下個月嘅 baseline，就係你今個月嘅數字。散會。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:47",
+    "ctx": "[\"龐總\", \"唔好誤會。下個月嘅 baseline，就係你今個月嘅數字。散會。\", \"ag:sigh\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.4311697d83",
+  "zh": "投影機關了。風扇還在響。",
+  "yue": "投影機熄咗。風扇聲仲響緊。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:48",
+    "ctx": "[\"旁白\", \"投影機熄咗。風扇聲仲響緊。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.ca23cdeeaa",
+  "zh": "站崗守則第一條：橙色格是路崗，放鬼拉腳、鬼打牆、卡到陰；紫色格貼牆，放驚嚇、氛圍、投擲。",
+  "yue": "站崗守則第一條：橙色格係路崗，放鬼拉腳、鬼打牆、卡到陰；紫色格貼牆，放驚嚇、氛圍、投擲。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:52",
+    "ctx": "\"站崗守則第一條：橙色格係路崗，放鬼拉腳、鬼打牆、卡到陰；紫色格貼牆，放驚嚇、氛圍、投擲。\","
+   }
+  ]
+ },
+ {
+  "key": "ui.ba17d72112",
+  "zh": "鬼打牆一圍上，路人就會在原地繞圈找不到路；他們合力衝破之後，要等它重新圍起來。",
+  "yue": "鬼打牆一圍，路人原地兜圈搵唔到路；佢哋合力衝破咗，要等佢重新圍返。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:53",
+    "ctx": "\"鬼打牆一圍，路人原地兜圈搵唔到路；佢哋合力衝破咗，要等佢重新圍返。\","
+   }
+  ]
+ },
+ {
+  "key": "ui.da9201b349",
+  "zh": "升級要冥幣，錢不夠按鈕會變灰。回靈速度越快，出手越頻繁。",
+  "yue": "升級要冥幣，唔夠錢個掣會灰咗。回靈速度愈快，出手愈密。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:54",
+    "ctx": "\"升級要冥幣，唔夠錢個掣會灰咗。回靈速度愈快，出手愈密。\","
+   }
+  ]
+ },
+ {
+  "key": "ui.fba33ec20d",
+  "zh": "紙箱、手推車會擋住視線；保安伯伯的手電筒會照停你的設備，小心他。",
+  "yue": "紙皮箱、手推車會擋住視線；保安阿伯嘅電筒會照停你啲設備，小心佢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:56",
+    "ctx": "\"紙皮箱、手推車會擋住視線；保安阿伯嘅電筒會照停你啲設備，小心佢。\","
+   }
+  ]
+ },
+ {
+  "key": "ui.af8fd2a331",
+  "zh": "從一樓開始，一層一層往上嚇，不要跳級。",
+  "yue": "由地下開始，一層一層向上嚇，唔好跳級。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:59",
+    "ctx": "\"由地下開始，一層一層向上嚇，唔好跳級。\","
+   }
+  ]
+ },
+ {
+  "key": "ui.2e2b8e2e52",
+  "zh": "鬼站定了才能出手，移動中的不算數。",
+  "yue": "鬼企定咗先出得手，郁緊嘅唔計數。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:60",
+    "ctx": "\"鬼企定咗先出得手，郁緊嘅唔計數。\","
+   }
+  ]
+ },
+ {
+  "key": "ui.23ef5f260e",
+  "zh": "看到門神和紅紙符就繞路——神明要尊重，不准亂來。",
+  "yue": "見到門神同紅紙符就繞路——神明要尊重，唔准亂嚟。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:61",
+    "ctx": "\"見到門神同紅紙符就繞路——神明要尊重，唔准亂嚟。\","
+   }
+  ]
+ },
+ {
+  "key": "ui.cb886d671d",
+  "zh": "陰間集團總部，三樓會議室。投影機風扇的聲音，比整個部門還大聲。",
+  "yue": "陰間集團總部，三樓會議室。投影機風扇嘅聲，大過成個部門。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:7",
+    "ctx": "[\"旁白\", \"陰間集團總部，三樓會議室。投影機風扇嘅聲，大過成個部門。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.0e4293ee33",
+  "zh": "各位，今天召開新政策發佈會。我只講一次，重複是浪費 resources。",
+  "yue": "各位，今日召開新政策發佈會。我只講一次，重複係浪費 resources。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/policy.gd:8",
+    "ctx": "[\"龐總\", \"各位，今日召開新政策發佈會。我只講一次，重複係浪費 resources。\", \"ag:tap\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.2898241173",
+  "zh": "<b>%s</b> 太久沒上場，去休養了（三圍略降）。帶他出去打，或者送壽包，他就會回來。",
+  "yue": "<b>%s</b> 太耐冇出場，去咗休養（三圍略降）。帶佢出去打、或者送壽包，就會返嚟。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/presence.gd:136",
+    "ctx": "_toast(\"<b>%s</b> 太耐冇出場，去咗休養（三圍略降）。帶佢出去打、或者送壽包，就會返嚟。\" % J.str(g.name) if not zh() else \"<b>%s</b> 太久沒出場，去休養了（三圍略降）。帶他出去打、或送壽包，就會回來。\" % J.str(g.name))"
+   }
+  ]
+ },
+ {
+  "key": "ui.a4fd143445",
+  "zh": "<b style=\"color:#8a6a2a\">休養中（帶他出去打／送壽包就會回來）</b>",
+  "yue": "<b style=\"color:#8a6a2a\">休養中（帶佢出去打／送壽包就返嚟）</b>",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/presence.gd:410",
+    "ctx": "if resting(g): return \"<b style=\\\"color:#8a6a2a\\\">休養中（帶佢出去打／送壽包就返嚟）</b>\" if not zh() else \"<b style=\\\"color:#8a6a2a\\\">休養中（帶他出去打／送壽包就回來）</b>\""
+   }
+  ]
+ },
+ {
+  "key": "ui.bc17d0c825",
+  "zh": "沒用",
+  "yue": "冇用",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:123",
+    "ctx": "elif w == \"龐總\" and _has_any(t, [\"未達標\", \"差少少\", \"失禮\", \"冇用\"]): a = \"ag:yell\""
+   }
+  ]
+ },
+ {
+  "key": "ui.fc5fe4ff00",
+  "zh": "不達標",
+  "yue": "唔達標",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:124",
+    "ctx": "elif w == \"龐總\" and _has_any(t, [\"唔達標\", \"罰\"]): a = \"ag:sigh\""
+   }
+  ]
+ },
+ {
+  "key": "ui.2dc5e43c76",
+  "zh": "別說是我說的",
+  "yue": "唔好話我講",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:125",
+    "ctx": "elif w == \"Bryan\" and _has_any(t, [\"轉述\", \"唔好話我講\", \"不值\", \"私底下\", \"細細聲\"]): a = \"ag:gossip\""
+   }
+  ]
+ },
+ {
+  "key": "ui.0ae94f4735",
+  "zh": "我投進的",
+  "yue": "我入嘅",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:127",
+    "ctx": "elif w == \"Bryan\" and _has_any(t, [\"承讓\", \"我入嘅\", \"三分\"]): a = \"ag:jumpshot\""
+   }
+  ]
+ },
+ {
+  "key": "ui.c31048260f",
+  "zh": "00:01|還有，明天早上大家提早半小時出來",
+  "yue": "00:01|仲有，聽朝大家提早半個鐘出嚟",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:262",
+    "ctx": "[\"龐總\", \"00:01|仲有，聽朝大家提早半個鐘出嚟\"], [\"白無常\", \"00:02|龐總，我哋係鬼，朝早出唔到嚟喎\"], [\"龐總\", \"00:02|唔好俾藉口我\"], [\"龐總\", \"00:03|@阿福 你呢？\"]]}"
+   }
+  ]
+ },
+ {
+  "key": "ui.01db1a1be6",
+  "zh": "00:02|龐總，我們是鬼，早上出不來啊",
+  "yue": "00:02|龐總，我哋係鬼，朝早出唔到嚟喎",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:262",
+    "ctx": "[\"龐總\", \"00:01|仲有，聽朝大家提早半個鐘出嚟\"], [\"白無常\", \"00:02|龐總，我哋係鬼，朝早出唔到嚟喎\"], [\"龐總\", \"00:02|唔好俾藉口我\"], [\"龐總\", \"00:03|@阿福 你呢？\"]]}"
+   }
+  ]
+ },
+ {
+  "key": "ui.2784ecbec6",
+  "zh": "00:02|不要給我藉口",
+  "yue": "00:02|唔好俾藉口我",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:262",
+    "ctx": "[\"龐總\", \"00:01|仲有，聽朝大家提早半個鐘出嚟\"], [\"白無常\", \"00:02|龐總，我哋係鬼，朝早出唔到嚟喎\"], [\"龐總\", \"00:02|唔好俾藉口我\"], [\"龐總\", \"00:03|@阿福 你呢？\"]]}"
+   }
+  ]
+ },
+ {
+  "key": "ui.c45eb68127",
+  "zh": "懲罰：冥幣——可惜你身上沒有冥幣。龐總在平板上記下：「此員工連罰都罰不下去。」",
+  "yue": "懲罰：冥幣——可惜你身上沒有冥幣。龐總在平板上記下：「此員工連罰都罰唔落。」",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:286",
+    "ctx": "lines.append([\"旁白\", (\"懲罰：冥幣 −\" + J.str(c)) if c else \"懲罰：冥幣——可惜你身上沒有冥幣。龐總在平板上記下：「此員工連罰都罰唔落。」\"])"
+   }
+  ]
+ },
+ {
+  "key": "ui.c01b15bd7c",
+  "zh": "龐總：收數（不達標）",
+  "yue": "龐總：收數（唔達標）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/rivals.gd:289",
+    "ctx": "play({\"tag\": \"察 KPI\", \"title\": \"龐總：收數（達標）\" if passed else \"龐總：收數（唔達標）\", \"bg\": \"village\", \"cast\": [[\"阿福\", \"afu\"], [\"龐總\", ART.boss]], \"lines\": lines}, func(_r): d"
+   }
+  ]
+ },
+ {
+  "key": "ui.a309c0ecdd",
+  "zh": "<div id=\"sc-map\">%s<i id=\"scm-view\"></i><div id=\"scm-dots\"></div></div><button id=\"sc-follow\" class=\"\" title=\"鏡頭跟隨點選的人（預設關閉：避免畫面自己捲走）\">跟</button>",
+  "yue": "<div id=\"sc-map\">%s<i id=\"scm-view\"></i><div id=\"scm-dots\"></div></div><button id=\"sc-follow\" class=\"\" title=\"鏡頭跟住點中嘅人（預設關：唔好自己捲走個畫面）\">跟</button>",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/rooms.gd:394",
+    "ctx": "return \"<div id=\\\"sc-map\\\">%s<i id=\\\"scm-view\\\"></i><div id=\\\"scm-dots\\\"></div></div><button id=\\\"sc-follow\\\" class=\\\"\\\" title=\\\"鏡頭跟住點中嘅人（預設關：唔好自己捲走個畫面）\\\">跟</bu"
+   }
+  ]
+ },
+ {
+  "key": "ui.ae20786328",
+  "zh": "沒人在 ×1.2",
+  "yue": "冇人喺度 ×1.2",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:1000",
+    "ctx": "if alone: flt(Sc, gp(n, \"x\"), n_(gp(n, \"y\")) - 0.27, \"冇人喺度 ×1.2\", \"#9fe0c0\", 1.4)"
+   }
+  ]
+ },
+ {
+  "key": "ui.4e3782bce3",
+  "zh": "你又在發什麼神經？",
+  "yue": "你又發乜神經？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:1006",
+    "ctx": "var L = gp(_g(\"MOCK_SAY\"), gp(D(m), \"k\")); bubble(Sc, m, pick(A_(L)) if J.t(L) else \"你又發乜神經？\", 2.4)"
+   }
+  ]
+ },
+ {
+  "key": "ui.546f0c4c4f",
+  "zh": "怕：<b>什麼都不怕</b>（做了三十年夜班）",
+  "yue": "怕：<b>乜都唔怕</b>（做咗三十年夜班）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:1102",
+    "ctx": "if J.t(gp(d, \"guard\")): return \"怕：<b>乜都唔怕</b>（做咗三十年夜班）\""
+   }
+  ]
+ },
+ {
+  "key": "ui.090524f823",
+  "zh": "怕：<b style=\"color:#ffb070\">%s</b>　不怕：<b style=\"color:#9ab\">%s</b>%s",
+  "yue": "怕：<b style=\"color:#ffb070\">%s</b>　唔怕：<b style=\"color:#9ab\">%s</b>%s",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/scare.gd:1111",
+    "ctx": "return \"怕：<b style=\\\"color:#ffb070\\\">%s</b>　唔怕：<b style=\\\"color:#9ab\\\">%s</b>%s\" % [\"、\".join(w), ims if ims != \"\" else \"—\", \"（全場燈／冷氣都唔怕）\" if J.t(gp(_g(\"GROUP_IM"
+   }
+  ]
+ },
+ {
+  "key": "ui.5ef4e606b9",
+  "zh": "・嚇到停住了",
+  "yue": "・嚇親停咗",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:1491",
+    "ctx": "ctx.fillText(\"做法中 \" + S(jround(pr * 100)) + \"%\" + (\"・嚇親停咗\" if n_(gp(n, \"fear\")) >= 50 else (\"・冇動靜慢咗\" if or_(gp(Sc, \"expo\"), 0.0) < 25 else \"\")), x, fy + 12); ct"
+   }
+  ]
+ },
+ {
+  "key": "ui.f18b047736",
+  "zh": "・沒動靜變慢了",
+  "yue": "・冇動靜慢咗",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:1491",
+    "ctx": "ctx.fillText(\"做法中 \" + S(jround(pr * 100)) + \"%\" + (\"・嚇親停咗\" if n_(gp(n, \"fear\")) >= 50 else (\"・冇動靜慢咗\" if or_(gp(Sc, \"expo\"), 0.0) < 25 else \"\")), x, fy + 12); ct"
+   }
+  ]
+ },
+ {
+  "key": "ui.0aec3b7691",
+  "zh": "　請了道士",
+  "yue": "　請咗道士",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:1509",
+    "ctx": "ctx.fillText(\"穿崩度 \" + S(jround(e)) + (\"　道士到！\" if J.t(gp(Sc, \"daoIn\")) else (\"　請咗道士\" if J.t(gp(Sc, \"daoCall\")) else (\"　有人起疑\" if J.t(gp(Sc, \"alert\")) else \"\"))), "
+   }
+  ]
+ },
+ {
+  "key": "ui.d3fbd32a72",
+  "zh": "沒人信×",
+  "yue": "冇人信×",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/scare.gd:1534",
+    "ctx": "var a = \"\" if nw < 0 else ((\"%d人望緊\" % nw) if nw else \"冇人望緊\"); var bb = (\"冇人信×\" + S(minf(4.0, n_(gp(n, \"mocked\"))))) if n_(gp(n, \"mocked\")) > 0 else \"\""
+   }
+  ]
+ },
+ {
+  "key": "ui.525669b695",
+  "zh": "<p class=\"desc\">作法完成，今晚 KPI 只算一半。下次低調點：別被人看到。</p>",
+  "yue": "<p class=\"desc\">做法完成，今晚 KPI 只計一半。下次低調啲：唔好俾人望到。</p>",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:2062",
+    "ctx": "\"阿福被道士請走了\" if exp_ else (\"提早收工\" if J.t(quit) else \"天亮了，收工\"), \"<p class=\\\"desc\\\">做法完成，今晚 KPI 只計一半。下次低調啲：唔好俾人望到。</p>\" if exp_ else \"\", \"★\".repeat(stars), \"☆\".repe"
+   }
+  ]
+ },
+ {
+  "key": "ui.4b31634ee5",
+  "zh": "，進來我辦公室！",
+  "yue": "，入嚟我房！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/scare.gd:622",
+    "ctx": "bubble(Sc, b, J.str(gp(D(c), \"name\")) + \"，入嚟我房！\", 2.6); J.sp(b, \"next\", null)"
+   }
+  ]
+ },
+ {
+  "key": "ui.eee4356d4c",
+  "zh": "（看報告）站在那裡等我看完。",
+  "yue": "（睇報告）企喺度等我睇完先。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:623",
+    "ctx": "J.sp(b, \"step\", {\"x\": po[0], \"y\": po[1], \"wait\": 24.0, \"act\": \"read\", \"arrived\": hyp(n_(gp(b, \"x\")) - n_(po[0]), n_(gp(b, \"y\")) - n_(po[1])) < 0.012, \"path\": nu"
+   }
+  ]
+ },
+ {
+  "key": "ui.80cb14cc85",
+  "zh": "來了來了陳總～",
+  "yue": "嚟緊喇陳總～",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:626",
+    "ctx": "J.sp(c, \"call\", {\"x\": bf[0], \"y\": bf[1], \"wait\": 14.0, \"act\": \"idle\", \"delay\": 1.2, \"go\": \"嚟緊喇陳總～\" if mis else \"……係。\", \"say\": \"陳總～搵我呀？\" if mis else \"陳總，搵我？\", \"b"
+   }
+  ]
+ },
+ {
+  "key": "ui.6800545b51",
+  "zh": "（指著白板）這一季的數字……",
+  "yue": "（指住白板）呢季嘅數……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:635",
+    "ctx": "J.sp(b, \"step\", {\"x\": bd[0], \"y\": bd[1], \"wait\": 22.0, \"act\": \"present\", \"arrived\": false, \"path\": null, \"pi\": 0.0, \"say\": \"（指住白板）呢季嘅數……\", \"called\": true, \"meet"
+   }
+  ]
+ },
+ {
+  "key": "ui.4c8e468cab",
+  "zh": "（醒了）什麼事？",
+  "yue": "（醒咗）咩事？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:646",
+    "ctx": "if J.str(gp(g, \"act\")) == \"doze\": bubble(Sc, g, \"（醒咗）咩事？\", 2.0)"
+   }
+  ]
+ },
+ {
+  "key": "ui.9c9cd5b673",
+  "zh": "這裡……是不是有東西？",
+  "yue": "呢度……係咪有嘢？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:661",
+    "ctx": "if live(x) and not J.t(gp(x, \"fleeing\")) and not J.t(gp(D(x), \"guard\")) and not J.t(gp(D(x), \"daoshi\")): bubble(Sc, x, \"呢度……係咪有嘢？\", 2.4); break"
+   }
+  ]
+ },
+ {
+  "key": "ui.d0ef0c47c9",
+  "zh": "我多巡幾圈看看。",
+  "yue": "我行多幾轉睇睇。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:663",
+    "ctx": "if J.t(gp(D(x), \"guard\")) and not J.t(gp(x, \"gone\")): bubble(Sc, x, \"我行多幾轉睇睇。\", 2.2); wake_guard(Sc, null); break"
+   }
+  ]
+ },
+ {
+  "key": "ui.176011ac0d",
+  "zh": "喂？林師傅？馬上上來二十三樓！",
+  "yue": "喂？林師傅？即刻上嚟二十三樓！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:674",
+    "ctx": "J.sp(Sc, \"daoCall\", gp(Sc, \"t\")); bubble(Sc, c, \"喂？林師傅？即刻上嚟二十三樓！\" if J.str(gp(D(c), \"k\")) == \"boss\" else \"喂～林師傅呀？二十三樓好似有嘢……\", 3.0)"
+   }
+  ]
+ },
+ {
+  "key": "ui.afe3a4a0d2",
+  "zh": "喂～林師傅嗎？二十三樓好像有東西……",
+  "yue": "喂～林師傅呀？二十三樓好似有嘢……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:674",
+    "ctx": "J.sp(Sc, \"daoCall\", gp(Sc, \"t\")); bubble(Sc, c, \"喂？林師傅？即刻上嚟二十三樓！\" if J.str(gp(D(c), \"k\")) == \"boss\" else \"喂～林師傅呀？二十三樓好似有嘢……\", 3.0)"
+   }
+  ]
+ },
+ {
+  "key": "ui.9196c09d7c",
+  "zh": "打電話請了道士！",
+  "yue": "打電話請咗道士！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/scare.gd:675",
+    "ctx": "if not hl(Sc): mc(Sc, \"float\", [0.5, 0.3, J.str(gp(D(c), \"name\")) + \"打電話請咗道士！\", \"#ffcf6a\", 2.6])"
+   }
+  ]
+ },
+ {
+  "key": "ui.3eaf3c9a49",
+  "zh": "哪裡有東西？讓我看看。",
+  "yue": "邊度有嘢？等我睇睇。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:684",
+    "ctx": "gp(Sc, \"npcs\").append(n); elevator(Sc); bubble(Sc, n, \"邊度有嘢？等我睇睇。\", 2.6)"
+   }
+  ]
+ },
+ {
+  "key": "ui.4aefe12064",
+  "zh": "（撿回鈴鐺）沒事，沒事……",
+  "yue": "（執返個鈴）冇嘢，冇嘢……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:703",
+    "ctx": "if n_(gp(n, \"lt\")) <= 0 and not J.t(gp(n, \"bub\")): J.sp(n, \"lt\", 6 + randf() * 4); bubble(Sc, n, \"（執返個鈴）冇嘢，冇嘢……\" if startled else pick(A_(gp(d, \"lines\"))), 2.4)"
+   }
+  ]
+ },
+ {
+  "key": "ui.837725011e",
+  "zh": "沒東西嘛……今晚收你半價。",
+  "yue": "冇嘢喎……今晚收你半價。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:710",
+    "ctx": "J.sp(n, \"ds\", \"out\"); bubble(Sc, n, \"冇嘢喎……今晚收你半價。\", 2.8)"
+   }
+  ]
+ },
+ {
+  "key": "ui.09727306cb",
+  "zh": "沒人",
+  "yue": "冇人",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/scare.gd:765",
+    "ctx": "if not anyone: toast(Sc, (J.str(gp(RR, \"name\")) if J.t(RR) else \"呢度\") + \"冇人\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.267f387840",
+  "zh": "一起經歷：沒人會說誰瘋了　之後單嚇 ×",
+  "yue": "一齊經歷：冇人會話邊個黐線　之後單嚇 ×",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/scare.gd:775",
+    "ctx": "flt(Sc, 0.5, 0.36, ((J.str(gp(RR, \"name\")) + \"入面\") if J.t(RR) else \"全場\") + \"一齊經歷：冇人會話邊個黐線　之後單嚇 ×\" + J.str(F(\"uneasyMul\")), \"#bcd4ff\", 2.2)"
+   }
+  ]
+ },
+ {
+  "key": "ui.8958167bfc",
+  "zh": "全場都看見了：沒人會說他們瘋了",
+  "yue": "全場都見到：冇人會話佢哋黐線",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:847",
+    "ctx": "if not hl(Sc): flt(Sc, 0.5, 0.33, \"全場都見到：冇人會話佢哋黐線\", \"#c9b8ff\", 2.2)"
+   }
+  ]
+ },
+ {
+  "key": "ui.310108d2ad",
+  "zh": "習慣了，不怕",
+  "yue": "慣咗，唔怕",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare.gd:858",
+    "ctx": "var t2 = gp(GI, type); bubble(Sc, n, t2 if J.t(t2) else gp(GI, \"light\"), 2.4); flt(Sc, gp(n, \"x\"), n_(gp(n, \"y\")) - 0.2, \"慣咗，唔怕\", \"#9ab\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.ab841fde11",
+  "zh": "？不怕！",
+  "yue": "？唔怕！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/scare.gd:876",
+    "ctx": "flt(Sc, gp(n, \"x\"), n_(gp(n, \"y\")) - 0.2, (J.str(fw) if J.t(fw) else ty) + \"？唔怕！\", \"#9ab\", 1.6)"
+   }
+  ]
+ },
+ {
+  "key": "ui.a19d2e7b8e",
+  "zh": "沒人相信他！+",
+  "yue": "無人信佢！+",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/scare.gd:915",
+    "ctx": "var b = F(\"noBelieve\") * mk; gain += b; flt(Sc, gp(n, \"x\"), n_(gp(n, \"y\")) - 0.34, \"無人信佢！+\" + J.str(b), \"#d08cff\", 2.0)"
+   }
+  ]
+ },
+ {
+  "key": "ui.57cbf9db8c",
+  "zh": "糟了……先撤！",
+  "yue": "衰咗……走先！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare_squad.gd:214",
+    "ctx": "bryan_say(Sc, \"衰咗……走先！\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.9037809b43",
+  "zh": "（沒有臉）",
+  "yue": "（冇面）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare_squad.gd:302",
+    "ctx": "if bl or ghost != \"n30_daji\": ctx.fillText(\"GAME OVER\" if ghost == \"n30_daji\" else (\"（冇面）\" if ghost == \"n30_nopperabo\" else \"+1\"), hx, by + hgt * 0.58)"
+   }
+  ]
+ },
+ {
+  "key": "ui.104b79aaed",
+  "zh": "{who}說在{room}看到東西，沒人相信他（笑）",
+  "yue": "{who}話喺{room}見到嘢，冇人信佢（笑）",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/scare_squad.gd:409",
+    "ctx": "[\"ApaKhabar・公司 OT 群\", \"{who}話喺{room}見到嘢，冇人信佢（笑）\", \"三個人已讀\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.8fbb2db48c",
+  "zh": "【獨家】商廈二十三樓深夜怪事頻傳　員工：「{trick}，不是開玩笑」",
+  "yue": "【獨家】商廈二十三樓夜半怪事頻生　員工：「{trick}，唔係講笑」",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "native/scare_squad.gd:412",
+    "ctx": "[\"晚間新聞\", \"【獨家】商廈二十三樓夜半怪事頻生　員工：「{trick}，唔係講笑」\", \"記者現場直擊\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.1ef94cce22",
+  "zh": "（對著手機）你們聽得到嗎？",
+  "yue": "（對住手機）你哋聽唔聽到？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare_squad.gd:88",
+    "ctx": "\"lines\": {\"work\": [\"大家記得 like 同 share！\", \"（對住手機）你哋聽唔聽到？\", \"留言話見到嘢？邊度邊度？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.7beb10926c",
+  "zh": "（對著鏡頭）這些特效做得不錯嘛。",
+  "yue": "（對住鏡頭）呢啲效果做得唔錯喎。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare_squad.gd:91",
+    "ctx": "\"say\": {\"immune\": \"（對住鏡頭）呢啲效果做得唔錯喎。\", \"rational\": [\"應該係光暗問題。\", \"呢條片一定爆！\"], \"prime\": [\"等陣……你哋見唔見到？！\"], \"hit\": [\"有嘢！真係有嘢！\", \"（手機都跌埋）\"], \"weak\": \"（直播畫面突然雪花）\", \"sho"
+   }
+  ]
+ },
+ {
+  "key": "ui.c10c1ca744",
+  "zh": "應該是光線的問題。",
+  "yue": "應該係光暗問題。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare_squad.gd:91",
+    "ctx": "\"say\": {\"immune\": \"（對住鏡頭）呢啲效果做得唔錯喎。\", \"rational\": [\"應該係光暗問題。\", \"呢條片一定爆！\"], \"prime\": [\"等陣……你哋見唔見到？！\"], \"hit\": [\"有嘢！真係有嘢！\", \"（手機都跌埋）\"], \"weak\": \"（直播畫面突然雪花）\", \"sho"
+   }
+  ]
+ },
+ {
+  "key": "ui.340ccaec1c",
+  "zh": "等一下……你們看到了嗎？！",
+  "yue": "等陣……你哋見唔見到？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/scare_squad.gd:91",
+    "ctx": "\"say\": {\"immune\": \"（對住鏡頭）呢啲效果做得唔錯喎。\", \"rational\": [\"應該係光暗問題。\", \"呢條片一定爆！\"], \"prime\": [\"等陣……你哋見唔見到？！\"], \"hit\": [\"有嘢！真係有嘢！\", \"（手機都跌埋）\"], \"weak\": \"（直播畫面突然雪花）\", \"sho"
+   }
+  ]
+ },
+ {
+  "key": "ui.b8a488b69f",
+  "zh": "殭屍跳過頭了，腳尖踩到白線。裁判（一隻雜鬼）舉起紅旗。",
+  "yue": "殭屍跳過咗龍，腳尖踩到白線。裁判（一隻雜鬼）舉紅旗。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/sports.gd:340",
+    "ctx": "if J.t(f.foul): line = D(\"殭屍跳過咗龍，腳尖踩到白線。裁判（一隻雜鬼）舉紅旗。\", \"殭屍跳過了頭，腳尖踩到白線。裁判（一隻雜鬼）舉紅旗。\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.6f61c08403",
+  "zh": "落地姿勢：像根棍子一樣直直插進沙坑。裁判給了滿分。",
+  "yue": "落地姿勢：成條棍咁插落沙池。裁判俾滿分。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/sports.gd:341",
+    "ctx": "elif J.num(f.dist) > target(\"jump\"): line = D(\"落地姿勢：成條棍咁插落沙池。裁判俾滿分。\", \"落地姿勢：直挺挺插進沙池。裁判給滿分。\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.a3dfb5247c",
+  "zh": "舌頭被拉到對面去了，要走過去撿回來。",
+  "yue": "條脷被拉咗過對面，要行過去執返。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/sports.gd:410",
+    "ctx": "elif J.num(G.p) <= -1: finish(0.0, D(\"條脷被拉咗過對面，要行過去執返。\", \"舌頭被拉到對面，要走過去撿回來。\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.e687faa163",
+  "zh": "落地。清潔阿姨：「又是你，天天都掉下來。」",
+  "yue": "落地。清潔安娣：「又係你，日日都跌落嚟。」",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/sports.gd:450",
+    "ctx": "finish(J.num(fixed(J.num(G.time), 1)), D(\"跌落嚟嗰陣，啱啱壓住 Bryan 塊紀錄牌。\", \"掉下來的時候，剛好壓住 Bryan 的紀錄牌。\") if J.num(G.time) > target(\"hang\") else D(\"落地。清潔安娣：「又係你，日日都跌落嚟。」\", "
+   }
+  ]
+ },
+ {
+  "key": "ui.7816203cb8",
+  "zh": "游完了，碟子裡的水只剩一半，頭有點暈。",
+  "yue": "游完，碟水剩返一半，個頭有啲暈。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/sports.gd:522",
+    "ctx": "finish(J.num(fixed(J.num(G.time), 1)), D(\"游完，頭頂碟水仲有大半。河童協會頒發「穩陣獎」。\", \"游完，頭頂碟水還有大半。河童協會頒發「穩健獎」。\") if w > 0.6 else (D(\"游完，碟水剩返一半，個頭有啲暈。\", \"游完了，碟裡的水剩一半，頭有點暈。\") if "
+   }
+  ]
+ },
+ {
+  "key": "ui.36983d676c",
+  "zh": "碟子裡的水乾了，最後幾公尺是爬上岸的。",
+  "yue": "碟水乾晒，最後幾米係爬上岸。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/sports.gd:522",
+    "ctx": "finish(J.num(fixed(J.num(G.time), 1)), D(\"游完，頭頂碟水仲有大半。河童協會頒發「穩陣獎」。\", \"游完，頭頂碟水還有大半。河童協會頒發「穩健獎」。\") if w > 0.6 else (D(\"游完，碟水剩返一半，個頭有啲暈。\", \"游完了，碟裡的水剩一半，頭有點暈。\") if "
+   }
+  ]
+ },
+ {
+  "key": "ui.f23d13b1a9",
+  "zh": "一分鐘都沒游完。救生員（一隻水鬼）把你撈上了岸。",
+  "yue": "一分鐘都未游完。救生員（一隻水鬼）將你撈咗上岸。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/sports.gd:524",
+    "ctx": "G[\"finished\"] = true; finish(null, D(\"一分鐘都未游完。救生員（一隻水鬼）將你撈咗上岸。\", \"一分鐘都沒游完。救生員（一隻水鬼）把你撈上岸。\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.ff9b21965b",
+  "zh": "穩住，別亂。",
+  "yue": "穩住，唔好亂。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/station_foes.gd:14",
+    "ctx": "\"re\":[[\"嗯？有啲門道。\",\"嗯？有點門道。\"],[\"穩住，唔好亂。\",\"穩住，不要亂。\"],[\"小把戲。\",\"小把戲。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.94f27526b4",
+  "zh": "羅盤轉瘋了，就在這裡！",
+  "yue": "羅盤轉到癲咗，就喺度！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/station_foes.gd:18",
+    "ctx": "\"beamL\":[[\"照住你，咪郁！\",\"照住你，別動！\"],[\"羅盤轉到癲咗，就喺度！\",\"羅盤轉瘋了，就在這！\"],[\"讀數爆錶！\",\"讀數爆表！\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.80ea48c0e4",
+  "zh": "先撒點鹽米，穩妥一點。",
+  "yue": "灑啲鹽米先，穩陣啲。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/station_foes.gd:19",
+    "ctx": "\"saltL\":[[\"鹽米開路！\",\"鹽米開路！\"],[\"灑啲鹽米先，穩陣啲。\",\"先撒點鹽米，穩妥點。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.9af0200ac0",
+  "zh": "沒事，算我的。",
+  "yue": "冇事，計我嘅。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/station_foes.gd:20",
+    "ctx": "\"re\":[[\"數據有異動……\",\"數據有異動……\"],[\"冇事，計我嘅。\",\"沒事，交給我。\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.cc258fbfb7",
+  "zh": "家人們，快進來看看！",
+  "yue": "家人們，入嚟睇吓！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/station_foes.gd:24",
+    "ctx": "\"talkL\":[[\"家人們，入嚟睇吓！\",\"家人們，進來看看！\"],[\"打賞夠一千我就行入去！\",\"打賞滿一千我就走進去！\"],[\"唔使驚，有我喺度！\",\"不用怕，有我在！\"],[\"燈開大啲，畀大家睇清楚！\",\"燈開大點，讓大家看清楚！\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.be1bd04ce5",
+  "zh": "燈開亮一點，讓大家看清楚！",
+  "yue": "燈開大啲，畀大家睇清楚！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/station_foes.gd:24",
+    "ctx": "\"talkL\":[[\"家人們，入嚟睇吓！\",\"家人們，進來看看！\"],[\"打賞夠一千我就行入去！\",\"打賞滿一千我就走進去！\"],[\"唔使驚，有我喺度！\",\"不用怕，有我在！\"],[\"燈開大啲，畀大家睇清楚！\",\"燈開大點，讓大家看清楚！\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.c8fd05a8e6",
+  "zh": "啊！你們看到了嗎？",
+  "yue": "啊！你哋見唔見到？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/station_foes.gd:25",
+    "ctx": "\"re\":[[\"啊！你哋見唔見到？\",\"啊！你們看到沒有？\"],[\"冇事冇事……\",\"沒事沒事……\"]],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7cf1c82780",
+  "zh": "來踢館了！再過一組就到，快把設備整理好！",
+  "yue": "嚟踩場！再過一組就到，快啲執好設備！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:1131",
+    "ctx": "_toast(T(\"⚠ 今晚有\" + nm + \"嚟踩場！再過一組就到，快啲執好設備！\", \"⚠ 今晚有\" + nm + \"來踩場！再過一組就到，快點佈置好設備！\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.3e8f0ec9b5",
+  "zh": "來踢館了！",
+  "yue": "嚟踩場！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:1132",
+    "ctx": "J.mc(Tf, \"sqBanner\", [T(\"今晚有\" + nm + \"嚟踩場！\", \"今晚有\" + nm + \"來踩場！\"), T(\"再過一組就到・佢哋難嚇又識避設備\", \"再過一組就到・他們難嚇又會避開設備\"), S0.tag])"
+   }
+  ]
+ },
+ {
+  "key": "ui.c2ae2a6b89",
+  "zh": "又走回這裡了？",
+  "yue": "又行返嚟呢度？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/street.gd:1480",
+    "ctx": "const PZ_SAY := [[\"又行返嚟呢度？\", \"又走回這裡？\"], [\"出口喺邊呀？\", \"出口在哪啊？\"], [\"明明行緊直路……\", \"明明走著直路……\"], [\"我哋係咪兜緊圈？\", \"我們是不是在繞圈？\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.797fadbe20",
+  "zh": "出口在哪裡啊？",
+  "yue": "出口喺邊呀？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/street.gd:1480",
+    "ctx": "const PZ_SAY := [[\"又行返嚟呢度？\", \"又走回這裡？\"], [\"出口喺邊呀？\", \"出口在哪啊？\"], [\"明明行緊直路……\", \"明明走著直路……\"], [\"我哋係咪兜緊圈？\", \"我們是不是在繞圈？\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.4172ebae0e",
+  "zh": "不要整我……",
+  "yue": "唔好搞我……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/street.gd:1549",
+    "ctx": "elif K == \"kneel\": tf_act(Tf, w, \"cower\", 1.6, null); w[\"say\"] = {\"s\": _pk([[\"唔好搞我……\", \"不要搞我……\"], [\"對唔住對唔住……\", \"對不起對不起……\"]]), \"t\": 1.4}"
+   }
+  ]
+ },
+ {
+  "key": "ui.d0d3af582a",
+  "zh": "誰在那裡？先照一下！",
+  "yue": "邊個喺度？照下先！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/street.gd:1672",
+    "ctx": "w[\"say\"] = {\"s\": _pk([[\"邊個喺度？照下先！\", \"誰在那？先照一下！\"], [\"出嚟！我見到你喇！\", \"出來！我看到你了！\"]]), \"t\": 1.4}"
+   }
+  ]
+ },
+ {
+  "key": "ui.bbc28d2000",
+  "zh": "驚嚇盒用掉了，",
+  "yue": "驚嚇盒用咗，",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:1989",
+    "ctx": "var m = ceilf((20 * 60000 - (now_ms() - J.num(J.gp(s, \"boxAt\")))) / 60000.0); _toast(T(\"驚嚇盒用咗，\" + J.str(m) + \" 分鐘後回復\", \"驚嚇盒已用，\" + J.str(m) + \" 分鐘後回復\")); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.4b17fb8709",
+  "zh": "%，掉到 50% 以下",
+  "yue": "%，跌咗落 50% 以下",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:2012",
+    "ctx": "var pc = J.str(J.round(J.num(oc) * 100)); J.mc(Tf, \"gpWarn\", [\"occ\", T(\"佔領度得 \" + pc + \"%，跌咗落 50% 以下\", \"佔領度只有 \" + pc + \"%，跌到 50% 以下\"), nw])"
+   }
+  ]
+ },
+ {
+  "key": "ui.a01ad8770d",
+  "zh": "家人們看，真的有東西啊！",
+  "yue": "家人們睇下，真係有嘢呀！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/street.gd:2417",
+    "ctx": "const SAY_CREW := [[\"邪魔外道，退散！\", \"邪魔外道，退散！\"], [\"邊個喺度搞鬼？\", \"誰在這裡搞鬼？\"], [\"家人們睇下，真係有嘢呀！\", \"家人們看，真的有東西！\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.6701c858a2",
+  "zh": "我以後不晚回家了！",
+  "yue": "我以後唔夜返喇！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/street.gd:2418",
+    "ctx": "const SAY_BIG := [[\"有鬼呀——！\", \"有鬼啊——！\"], [\"我唔玩喇！\", \"我不玩了！\"], [\"阿媽救命！\", \"媽媽救命！\"], [\"走呀走呀！\", \"快跑快跑！\"], [\"我以後唔夜返喇！\", \"我以後不晚歸了！\"]]"
+   }
+  ]
+ },
+ {
+  "key": "ui.ab27d567dc",
+  "zh": "冥幣不夠（還差 ",
+  "yue": "冥幣唔夠（仲差 ",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:3757",
+    "ctx": "var lack = J.str(cost - coins); upT = T(\"冥幣唔夠（仲差 \" + lack + \"）\", \"冥幣不足（還差 \" + lack + \"）\") if coins < cost else T(\"升級\", \"升級\") + \"　💴 \" + J.str(cost)"
+   }
+  ]
+ },
+ {
+  "key": "ui.4b1eb9f029",
+  "zh": " 不用加持",
+  "yue": " 唔使加持",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:3765",
+    "ctx": "var sn = J.str(stf.name); h += \"<button data-st=\\\"off\\\">\" + T(\"叫 \" + sn + \" 唔使加持\", \"讓 \" + sn + \" 停止加持\") + \"</button>\""
+   }
+  ]
+ },
+ {
+  "key": "ui.2cfd84efd1",
+  "zh": "拆掉了，退還冥幣 ",
+  "yue": "拆咗，退返冥幣 ",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:3780",
+    "ctx": "sd.posts[ii] = null; close.call(); save_(); var s2 = J.str(J.gp(p, \"spent\")); _toast(T(\"拆咗，退返冥幣 \" + s2, \"已拆除，退回冥幣 \" + s2)))"
+   }
+  ]
+ },
+ {
+  "key": "ui.64581b08df",
+  "zh": " 隻；一隻鬼同一時間只能待在一個地盤。",
+  "yue": " 隻；一隻鬼同一時間只可以喺一個地盤。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:3835",
+    "ctx": "var h = \"<div class=\\\"stp-card2\\\"><div class=\\\"stp-h\\\">\" + T(\"有名鬼（每隻獨一無二）\", \"有名鬼（每隻獨一無二）\") + \"<small>\" + (T(\"本圖已上場：\" + ons, \"本圖已上場：\" + ons) if on.size() else T("
+   }
+  ]
+ },
+ {
+  "key": "ui.bd4340c336",
+  "zh": "漏掉太多人，傳說冷掉了，難度降回 Lv",
+  "yue": "漏人太多，傳說冷咗，難度跌返 Lv",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/street.gd:725",
+    "ctx": "msg = T(\"漏人太多，傳說冷咗，難度跌返 Lv\" + lv, \"漏掉太多人，傳說冷了，難度降回 Lv\" + lv)"
+   }
+  ]
+ },
+ {
+  "key": "ui.f5e1f6bacc",
+  "zh": "讓它跑掉了……",
+  "yue": "走甩咗……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1022",
+    "ctx": "if J.num(h.lostT) > 8: h[\"state\"] = \"patrol\"; h[\"lostT\"] = 0.0; h[\"path\"] = null; h[\"say\"] = pick([\"走甩咗……\", \"跑得咁快？算數\", \"嗰樣嘢去咗邊？\"]); h[\"sayT\"] = 2.2"
+   }
+  ]
+ },
+ {
+  "key": "ui.4e6c21c442",
+  "zh": "跑這麼快？算了",
+  "yue": "跑得咁快？算數",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1022",
+    "ctx": "if J.num(h.lostT) > 8: h[\"state\"] = \"patrol\"; h[\"lostT\"] = 0.0; h[\"path\"] = null; h[\"say\"] = pick([\"走甩咗……\", \"跑得咁快？算數\", \"嗰樣嘢去咗邊？\"]); h[\"sayT\"] = 2.2"
+   }
+  ]
+ },
+ {
+  "key": "ui.942a4be5b6",
+  "zh": "那東西跑哪去了？",
+  "yue": "嗰樣嘢去咗邊？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1022",
+    "ctx": "if J.num(h.lostT) > 8: h[\"state\"] = \"patrol\"; h[\"lostT\"] = 0.0; h[\"path\"] = null; h[\"say\"] = pick([\"走甩咗……\", \"跑得咁快？算數\", \"嗰樣嘢去咗邊？\"]); h[\"sayT\"] = 2.2"
+   }
+  ]
+ },
+ {
+  "key": "ui.d8cc100698",
+  "zh": "指針在抖，附近有東西",
+  "yue": "針震緊，有嘢喺附近",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1024",
+    "ctx": "h[\"say\"] = line(\"guard\") if kind == \"guard\" else (pick([\"羅盤指住呢邊……\", \"針震緊，有嘢喺附近\"]) if kind == \"compass\" else pick([\"照妖鏡在此，莫要亂來\", \"鏡光到處，邪靈退後\"])); h[\"sayT\"] = 2.4;"
+   }
+  ]
+ },
+ {
+  "key": "ui.e002b4b2fa",
+  "zh": "被收服了，他身上 ",
+  "yue": "畀人收服咗，佢身上 ",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1081",
+    "ctx": "toast(J.str(g.d.name) + \"畀人收服咗，佢身上 \" + str(lost) + \" 件收穫冇埋。\" + (\"快啲切去其他鬼！\" if any else \"\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.18bc75c0d0",
+  "zh": " 件收穫全沒了。",
+  "yue": " 件收穫冇埋。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1081",
+    "ctx": "toast(J.str(g.d.name) + \"畀人收服咗，佢身上 \" + str(lost) + \" 件收穫冇埋。\" + (\"快啲切去其他鬼！\" if any else \"\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.e2bc1ef967",
+  "zh": "快切換到其他鬼！",
+  "yue": "快啲切去其他鬼！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1081",
+    "ctx": "toast(J.str(g.d.name) + \"畀人收服咗，佢身上 \" + str(lost) + \" 件收穫冇埋。\" + (\"快啲切去其他鬼！\" if any else \"\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.164d2dfb30",
+  "zh": "掉了收穫 -",
+  "yue": "跌咗收穫 -",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1098",
+    "ctx": "if l > 0: float_(J.num(g.x), J.num(g.y) - 95, \"跌咗收穫 -\" + str(l), \"#ff9a9a\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.16b8973d48",
+  "zh": "天師來了！",
+  "yue": "天師嚟咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1103",
+    "ctx": "G[\"tao\"] = {\"x\": x, \"f\": f, \"dir\": 1.0 if x < WW / 2 else -1.0, \"ringT\": 2.2, \"life\": 26.0, \"waves\": [], \"say\": pick(TAOL), \"sayT\": 2.6}; float_(x, fy(f) - 90, "
+   }
+  ]
+ },
+ {
+  "key": "ui.7d404024b7",
+  "zh": "被鈴聲逼退，暫時嚇不了人",
+  "yue": "鈴聲逼退，暫時嚇唔到人",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1126",
+    "ctx": "float_(J.num(g.x), J.num(g.y) - 90, \"鈴聲逼退，暫時嚇唔到人\", \"#ffe9a0\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.eb5d6d300a",
+  "zh": "動了，陰門開不了",
+  "yue": "郁咗，陰門開唔到",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1140",
+    "ctx": "if T(g.to) or J.num(g.still) < 0.1 or J.str(G.nodes[g.node].kind) != \"portal\": G[\"gateCharge\"] = 0.0; float_(J.num(g.x), J.num(g.y) - 80, \"郁咗，陰門開唔到\", \"#ffb0b0\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.0f8b87a0d1",
+  "zh": "陰門開了！站穩 30 秒——樓梯封住了，追兵會越來越快，最後 8 秒天師會在你兩邊出現。",
+  "yue": "陰門開咗！企穩 30 秒——樓梯封住，追兵會越嚟越快，最後 8 秒天師會喺你兩邊出現。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1145",
+    "ctx": "toast(\"陰門開咗！企穩 30 秒——樓梯封住，追兵會越嚟越快，最後 8 秒天師會喺你兩邊出現。\"); G[\"shake\"] = 0.5"
+   }
+  ]
+ },
+ {
+  "key": "ui.79e6ebbcb2",
+  "zh": "最後 8 秒！天師和道士從兩邊殺過來了，撐住！",
+  "yue": "最後 8 秒！天師同道士喺兩邊殺到，頂住！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1154",
+    "ctx": "var d = mkHuman(\"mirror\", \"f%d_l\" % int(J.num(Gt.f))); d[\"dir\"] = -1.0; G.guards.append(d); toast(\"最後 8 秒！天師同道士喺兩邊殺到，頂住！\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.9c115439fc",
+  "zh": "摔下來了，等一下才能嚇人",
+  "yue": "跌咗落嚟，等陣先嚇得",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1245",
+    "ctx": "if J.num(g.stun) > 0: float_(J.num(g.x), J.num(g.y) - 80, \"跌咗落嚟，等陣先嚇得\" if n0(g.get(\"dropT\")) > 0 else (\"數緊綠豆，數完先嚇得\" if n0(g.get(\"countT\")) > 0 else \"暈緊，等陣先嚇得\"),"
+   }
+  ]
+ },
+ {
+  "key": "ui.d1bfff63ec",
+  "zh": "鈴聲未散，暫時嚇不了人",
+  "yue": "鈴聲未散，暫時嚇唔到人",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1247",
+    "ctx": "if n0(g.get(\"sealT\")) > 0: float_(J.num(g.x), J.num(g.y) - 80, \"鈴聲未散，暫時嚇唔到人\", \"#ffe9a0\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.9edb44815d",
+  "zh": "被鏡子照住，嚇不出來",
+  "yue": "被鏡照住，嚇唔出",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1248",
+    "ctx": "if mirrorOn(g) != null: float_(J.num(g.x), J.num(g.y) - 80, \"被鏡照住，嚇唔出\", \"#ffe9a0\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.f333036f1e",
+  "zh": "嚇不到：進不了這一戶",
+  "yue": "嚇唔到：行唔到入呢戶",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1277",
+    "ctx": "float_(J.num(r.x), J.num(r.y) - 80, \"嚇唔到：行唔到入呢戶\", \"#ffb0b0\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.ffd65c8644",
+  "zh": "嚇不到——",
+  "yue": "嚇唔到——",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1278",
+    "ctx": "if blocked != null: float_(J.num(g.x), J.num(g.y) - 80, \"嚇唔到——\" + (J.str(BLOCKMSG[J.str(blocked.why)]) if BLOCKMSG.has(J.str(blocked.why)) else \"呢戶未入得\"), \"#ffb0"
+   }
+  ]
+ },
+ {
+  "key": "ui.6c672254ed",
+  "zh": "他出門了，不在家",
+  "yue": "佢出咗門，唔喺屋企",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1283",
+    "ctx": "float_(J.num(g.x), J.num(g.y) - 80, \"佢出咗門，唔喺屋企\" if out else (\"附近冇人：行近住戶（或者撳住戶）先嚇\" if some else \"呢層冇人喺屋企\"), \"#dddddd\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.f7ba48b799",
+  "zh": "附近沒人：靠近住戶（或點住戶）才能嚇",
+  "yue": "附近冇人：行近住戶（或者撳住戶）先嚇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1283",
+    "ctx": "float_(J.num(g.x), J.num(g.y) - 80, \"佢出咗門，唔喺屋企\" if out else (\"附近冇人：行近住戶（或者撳住戶）先嚇\" if some else \"呢層冇人喺屋企\"), \"#dddddd\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.a8a763b009",
+  "zh": "這層沒人在家",
+  "yue": "呢層冇人喺屋企",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1283",
+    "ctx": "float_(J.num(g.x), J.num(g.y) - 80, \"佢出咗門，唔喺屋企\" if out else (\"附近冇人：行近住戶（或者撳住戶）先嚇\" if some else \"呢層冇人喺屋企\"), \"#dddddd\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.52d15a16d4",
+  "zh": "正面對著鏡子，嚇不到！繞到背後",
+  "yue": "正面對住面鏡，嚇唔到！兜去背後",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1287",
+    "ctx": "if kind == \"mirror\" and signf(J.num(g.x) - J.num(h.x)) == J.num(h.dir): float_(J.num(h.x), J.num(h.y) - 90, \"正面對住面鏡，嚇唔到！兜去背後\", \"#ffe9a0\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.2f3d0857ca",
+  "zh": "選了「",
+  "yue": "揀咗「",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1366",
+    "ctx": "G[\"choice\"] = null; toast(\"揀咗「\" + J.str(c.t) + \"」：\" + J.str(c.d))"
+   }
+  ]
+ },
+ {
+  "key": "ui.1e35951f62",
+  "zh": "哪裡這麼吵？上去看看！",
+  "yue": "邊度咁嘈？上去睇睇！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1414",
+    "ctx": "if best != null: best[\"state\"] = \"chase\"; best[\"alertT\"] = 1.2; best[\"say\"] = \"邊度咁嘈？上去睇睇！\"; best[\"sayT\"] = 2.4"
+   }
+  ]
+ },
+ {
+  "key": "ui.9208a65291",
+  "zh": "我的錢呢？！",
+  "yue": "我啲錢呢？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1415",
+    "ctx": "if J.str(S.r.state) == \"home\": S.r[\"hunt\"] = 4.0; say(S.r, pick([\"我啲錢呢？！\", \"銀包去咗邊呀？！\", \"邊個翻亂晒啲嘢？\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.9fd4bc18ee",
+  "zh": "錢包跑哪去了？！",
+  "yue": "銀包去咗邊呀？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1415",
+    "ctx": "if J.str(S.r.state) == \"home\": S.r[\"hunt\"] = 4.0; say(S.r, pick([\"我啲錢呢？！\", \"銀包去咗邊呀？！\", \"邊個翻亂晒啲嘢？\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.35c7f44107",
+  "zh": "誰把東西翻得亂七八糟？",
+  "yue": "邊個翻亂晒啲嘢？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1415",
+    "ctx": "if J.str(S.r.state) == \"home\": S.r[\"hunt\"] = 4.0; say(S.r, pick([\"我啲錢呢？！\", \"銀包去咗邊呀？！\", \"邊個翻亂晒啲嘢？\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.48f2fef2e3",
+  "zh": "誰把飯弄得滿地都是……",
+  "yue": "邊個搞到成地都係飯……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1426",
+    "ctx": "Tt[\"used\"] = true; say(r, \"邊個搞到成地都係飯……\"); r[\"tidy\"] = 1.2"
+   }
+  ]
+ },
+ {
+  "key": "ui.c09c9aed35",
+  "zh": "滿地都是飯……咦？碗動了！",
+  "yue": "成地都係飯……咦？碗郁咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1434",
+    "ctx": "Tt[\"used\"] = true; h[\"wait\"] = 1.6; h[\"to\"] = null; h[\"say\"] = \"成地都係飯……咦？碗郁咗！\"; h[\"sayT\"] = 2.2; h[\"alertT\"] = 1.0; addFear(6, J.num(h.x), J.num(h.y) - 90); flo"
+   }
+  ]
+ },
+ {
+  "key": "ui.d917daa714",
+  "zh": "什麼東西纏住我的腳？！濕濕的！",
+  "yue": "咩嘢纏住我隻腳呀？！濕㗎！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1445",
+    "ctx": "vic[\"say\"] = \"咩嘢纏住我隻腳呀？！濕㗎！\"; vic[\"sayT\"] = 2.2; addFear(6, J.num(vic.x), J.num(vic.y) - 90); float_(J.num(vic.x), J.num(vic.y) - 112, \"濕髮纏腳！\", \"#9fe0ff\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.f77e4f91d9",
+  "zh": "電話打不通……",
+  "yue": "電話打唔通……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1483",
+    "ctx": "else: float_(J.num(r.x), J.num(r.y) - 100, \"電話打唔通……\", \"#e8d8b0\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.f054445dca",
+  "zh": "地上有綠豆！忍不住坐下來數……",
+  "yue": "地下有綠豆！忍唔住坐低數……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1509",
+    "ctx": "if T(un.get(\"beans\")) and not T(un.get(\"beansDone\")): un[\"beansDone\"] = true; g[\"countT\"] = 2.6; g[\"stun\"] = 2.6; g[\"cntN\"] = 0.0; g[\"taskP\"] = 0.0; g[\"sc\"] = n"
+   },
+   {
+    "at": "native/tower_unit.gd:236",
+    "ctx": "un[\"beansDone\"] = true; S[\"stun\"] = 2.6; wfl(J.num(S.gx), J.num(J.gp(lay, \"floor\")) - J.num(J.gp(lay, \"ph\")) - 30, \"地下有綠豆！忍唔住坐低數……\", \"#b8f0a0\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.0d61bcab63",
+  "zh": "搶到了！",
+  "yue": "搶咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1557",
+    "ctx": "if s > 0.3: txt(\"搶咗！\", sx, flo - 62, \"#ffd54a\", 13)"
+   }
+  ]
+ },
+ {
+  "key": "ui.7ef3abd562",
+  "zh": "，我們三隻加起來 ",
+  "yue": "，我哋三隻合共 ",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:177",
+    "ctx": "G[\"gpMsg\"] = \"今晚\" + J.str(LV.name) + \"第 \" + J.str(J.num(G.gpTier) + 1) + \" 級：建議鬼力 \" + J.str(G.gpNeed) + \"，我哋三隻合共 \" + J.str(G.gpTeam) + (\"——唔夠喎，小心啲！打唔過就返村升級。\" if"
+   }
+  ]
+ },
+ {
+  "key": "ui.5d94daec79",
+  "zh": "——不夠啊，小心點！打不過就回村升級。",
+  "yue": "——唔夠喎，小心啲！打唔過就返村升級。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:177",
+    "ctx": "G[\"gpMsg\"] = \"今晚\" + J.str(LV.name) + \"第 \" + J.str(J.num(G.gpTier) + 1) + \" 級：建議鬼力 \" + J.str(G.gpNeed) + \"，我哋三隻合共 \" + J.str(G.gpTeam) + (\"——唔夠喎，小心啲！打唔過就返村升級。\" if"
+   }
+  ]
+ },
+ {
+  "key": "ui.df06eafb25",
+  "zh": "隔壁在吵什麼吵成這樣？",
+  "yue": "隔籬做咩嗌成咁？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1844",
+    "ctx": "if rnd() < 0.5: say(r, pick([\"隔籬做咩嗌成咁？\", \"樓上咩聲呀？！\", \"咩事咩事？！\"]))"
+   }
+  ]
+ },
+ {
+  "key": "ui.ef8e104922",
+  "zh": "什麼聲音？過去看看",
+  "yue": "咩聲嚟㗎？過去睇睇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1861",
+    "ctx": "h[\"state\"] = \"inv\"; h[\"invNode\"] = nid; h[\"path\"] = p; h[\"to\"] = null; h[\"wait\"] = 0.0; h[\"alertT\"] = 0.8; h[\"say\"] = pick([\"咩聲嚟㗎？過去睇睇\", \"邊度傳嚟嘅？\", \"又係\" + J.str("
+   }
+  ]
+ },
+ {
+  "key": "ui.a52776ef21",
+  "zh": "從哪裡傳來的？",
+  "yue": "邊度傳嚟嘅？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1861",
+    "ctx": "h[\"state\"] = \"inv\"; h[\"invNode\"] = nid; h[\"path\"] = p; h[\"to\"] = null; h[\"wait\"] = 0.0; h[\"alertT\"] = 0.8; h[\"say\"] = pick([\"咩聲嚟㗎？過去睇睇\", \"邊度傳嚟嘅？\", \"又係\" + J.str("
+   }
+  ]
+ },
+ {
+  "key": "ui.b36fb7c5a6",
+  "zh": "又是",
+  "yue": "又係",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1861",
+    "ctx": "h[\"state\"] = \"inv\"; h[\"invNode\"] = nid; h[\"path\"] = p; h[\"to\"] = null; h[\"wait\"] = 0.0; h[\"alertT\"] = 0.8; h[\"say\"] = pick([\"咩聲嚟㗎？過去睇睇\", \"邊度傳嚟嘅？\", \"又係\" + J.str("
+   }
+  ]
+ },
+ {
+  "key": "ui.9d20f0894e",
+  "zh": "不幹了！交班！",
+  "yue": "唔做喇！交更！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1876",
+    "ctx": "h[\"state\"] = \"shift\"; h[\"say\"] = \"唔做喇！交更！\"; h[\"sayT\"] = 2.5; float_(J.num(h.x), J.num(h.y) - 130, \"保安頂唔順，落樓交更\", \"#9fd6bf\"); G.relief.append({\"t\": 26.0, \"zone\": "
+   }
+  ]
+ },
+ {
+  "key": "ui.e5c2a2acd7",
+  "zh": "保安撐不住，下樓交班",
+  "yue": "保安頂唔順，落樓交更",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1876",
+    "ctx": "h[\"state\"] = \"shift\"; h[\"say\"] = \"唔做喇！交更！\"; h[\"sayT\"] = 2.5; float_(J.num(h.x), J.num(h.y) - 130, \"保安頂唔順，落樓交更\", \"#9fd6bf\"); G.relief.append({\"t\": 26.0, \"zone\": "
+   }
+  ]
+ },
+ {
+  "key": "ui.8bfbd250d4",
+  "zh": "（祖先牌位：不要動）",
+  "yue": "（祖先牌位：唔好郁）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1901",
+    "ctx": "if J.str(p.k) == \"ancestor\": return {\"k\": \"respect\", \"t\": \"（祖先牌位：唔好郁）\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.b9733b3a1f",
+  "zh": "祖先牌位要尊重，我們不碰",
+  "yue": "祖先牌位要尊重，我哋唔郁",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1928",
+    "ctx": "if k == \"respect\": float_(J.num(g.x), J.num(g.y) - 90, \"祖先牌位要尊重，我哋唔郁\", \"#e8d8b0\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.f4a30f413a",
+  "zh": "怎麼會在桌上？太感謝了……",
+  "yue": "點解會喺張枱度嘅？多謝晒……",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1931",
+    "ctx": "if T(ow): say(ow, \"咦？我副\" + J.str(q.thing) + \"點解會喺張枱度嘅？多謝晒……\"); ow[\"fear\"] = 0.0"
+   }
+  ]
+ },
+ {
+  "key": "ui.82583c7aae",
+  "zh": "燈……燈怎麼閃成這樣？！",
+  "yue": "盞燈……盞燈做咩閃成咁？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1955",
+    "ctx": "if J.str(h.kind) == \"guard\" and J.num(G.nodes[h.node].f) == J.num(nn.f) and absf(J.num(h.x) - J.num(nn.x)) < 260 and J.str(h.state) != \"chase\": spook(h, \"盞燈……盞燈"
+   }
+  ]
+ },
+ {
+  "key": "ui.d1cedab18f",
+  "zh": "回村幫鬼升級再來挑戰！",
+  "yue": "返村幫隻鬼升級再嚟過！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:196",
+    "ctx": "if T(fx): J.mc(fx, \"toast\", [(\"\" if ok else \"返到村喇！\") + (J.str(J.mc(GP, \"hint\", [need])) if T(GP) else \"返村幫隻鬼升級再嚟過！\")])"
+   }
+  ]
+ },
+ {
+  "key": "ui.96df3a914c",
+  "zh": "電梯自己降到了",
+  "yue": "部𨋢自己落咗去",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1962",
+    "ctx": "G[\"liftFx\"] = {\"f\": tf, \"t\": 2.5}; float_(J.num(g.x), J.num(g.y) - 90, \"部𨋢自己落咗去\" + J.str(FLN[int(tf)]) + \"……\", \"#ffd54a\"); noise(ln, 3); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.2024090cdc",
+  "zh": "防煙門關上了！保安要繞路",
+  "yue": "防煙門閂咗！保安要兜路",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1970",
+    "ctx": "var fe = a.e; fe.fire[\"shut\"] = 14.0; fe.fire[\"cd\"] = 26.0; float_(J.num(g.x), J.num(g.y) - 90, \"防煙門閂咗！保安要兜路\", \"#9fd6bf\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.020b8a23da",
+  "zh": "有個討債人在拍門大吼，屋裡的人嚇得不敢出聲……把他嚇跑！",
+  "yue": "有個收數佬拍門大嗌，屋企人嚇到唔敢出聲……嚇走佢！",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:1983",
+    "ctx": "toast(J.str(FLN[int(J.num(q.unit.f))]) + \"有個收數佬拍門大嗌，屋企人嚇到唔敢出聲……嚇走佢！\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.2365e9920b",
+  "zh": "我知道你在裡面！",
+  "yue": "我知你喺入面！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1987",
+    "ctx": "h2[\"bangT\"] = 3.2; h2[\"say\"] = pick([\"開門呀！還錢呀！\", \"我知你喺入面！\", \"唔還錢就淋紅油！\"]); h2[\"sayT\"] = 2.4; G[\"shake\"] = maxf(n0(G.get(\"shake\")), 0.12)"
+   }
+  ]
+ },
+ {
+  "key": "ui.6fba4a2f7b",
+  "zh": "不還錢就潑紅油！",
+  "yue": "唔還錢就淋紅油！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1987",
+    "ctx": "h2[\"bangT\"] = 3.2; h2[\"say\"] = pick([\"開門呀！還錢呀！\", \"我知你喺入面！\", \"唔還錢就淋紅油！\"]); h2[\"sayT\"] = 2.4; G[\"shake\"] = maxf(n0(G.get(\"shake\")), 0.12)"
+   }
+  ]
+ },
+ {
+  "key": "ui.03f0f8b2e5",
+  "zh": "他……他走了？好像有人在幫我們……",
+  "yue": "佢……佢走咗？好似有人幫緊我哋……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1991",
+    "ctx": "for r in q.unit.rs.duplicate(): if J.str(r.state) == \"home\": r[\"fear\"] = 0.0; say(r, \"佢……佢走咗？好似有人幫緊我哋……\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.8a20a57f57",
+  "zh": "討債人嚇得滾下樓梯！他把錢包掉在門口了。",
+  "yue": "收數佬嚇到碌落樓梯！佢跌低咗個銀包喺門口。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:1992",
+    "ctx": "addFear(30, J.num(q.unit.x), J.num(q.unit.y) - 100); float_(J.num(q.unit.x), J.num(q.unit.y) - 130, \"支線完成：\" + J.str(q.t), \"#8affc8\"); giveStory(); toast(\"收數佬嚇到碌"
+   }
+  ]
+ },
+ {
+  "key": "ui.c0ef976e16",
+  "zh": " 層＋地下室＋天台）：放開手、站定了才能嚇人、搜東西。保安不是抓鬼師傅——附身電器、敲水管、叫電梯都能引開他們。點一下左上角的小地圖可以看整棟樓。",
+  "yue": " 層＋地庫＋天台）：鬆手企定先嚇得人、搜得嘢。保安唔係捉鬼師傅——附身電器、敲水管、叫𨋢可以引開佢哋。左上細地圖撳一下睇全棟。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:216",
+    "ctx": "toast(J.str(LV.name) + \"（\" + J.str(FL - 1) + \" 層＋地庫＋天台）：鬆手企定先嚇得人、搜得嘢。保安唔係捉鬼師傅——附身電器、敲水管、叫𨋢可以引開佢哋。左上細地圖撳一下睇全棟。\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.b5dd2fa7ad",
+  "zh": "（不夠）",
+  "yue": "（唔夠）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:2266",
+    "ctx": "crText(ctx, \"建議鬼力 \" + J.str(need) + (\"\" if ok else \"（唔夠）\"), cx, VH * 0.80 + 76, 13, \"#b2d394\" if ok else \"#ff6a5a\", \"center\", (VW - 56) / 2)"
+   }
+  ]
+ },
+ {
+  "key": "ui.a7e8e59688",
+  "zh": "你的鬼力 ",
+  "yue": "你嘅鬼力 ",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:2270",
+    "ctx": "ctx.textAlign = \"center\"; ctx.fillStyle = \"#d8f0b8\" if ok else \"#ff7a64\"; ctx.font = \"bold 16px \" + FONT; crFill(\"你嘅鬼力 \" + J.str(o.gpTeam) + \"／建議 \" + J.str(o.gp"
+   }
+  ]
+ },
+ {
+  "key": "ui.96f2bb3a2a",
+  "zh": "點住戶＝走過去嚇；站在電器、水管、電梯口、樓梯口會出現「互動」",
+  "yue": "撳住戶＝行過去嚇；企喺電器、水管、𨋢口、樓梯口出「互動」",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:2546",
+    "ctx": "elif not U: crText(ctx, \"撳住戶＝行過去嚇；企喺電器、水管、𨋢口、樓梯口出「互動」\", VW / 2, y0 + 120, 12, \"#9a8e92\", \"center\", VW - 20, false, \"normal\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.7c5fd6bcb6",
+  "zh": "拖動＝移動；放手站定才能嚇人、搜東西、附身、破鎮宅",
+  "yue": "拖動＝移動；鬆手企定先嚇人、搜嘢、附身、破鎮宅",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:2551",
+    "ctx": "crText(ctx, \"拖動＝移動；鬆手企定先嚇人、搜嘢、附身、破鎮宅\", VW / 2, VH - 12, 12, \"#9a8e92\", \"center\", VW - 16, false, \"normal\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.cad30e172e",
+  "zh": "怕意滿了！選一項強化",
+  "yue": "怕意滿咗！揀一樣強化",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:2567",
+    "ctx": "ctx.fillStyle = \"#fff\"; ctx.font = \"bold 19px \" + FONT; ctx.textAlign = \"center\"; crFill(\"怕意滿咗！揀一樣強化\", VW / 2, y + 36)"
+   }
+  ]
+ },
+ {
+  "key": "ui.31642842be",
+  "zh": "的故事（",
+  "yue": "嘅故事（",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:2573",
+    "ctx": "crFill(J.str(LV.name) + \"嘅故事（\" + J.str(G.story.size()) + \"/\" + J.str(STORY.size()) + \"）\", VW / 2, y + 34); ctx.textAlign = \"left\"; ctx.font = \"13px \" + FONT; va"
+   }
+  ]
+ },
+ {
+  "key": "ui.71523d779d",
+  "zh": "（之後才會出現）",
+  "yue": "（遲啲先出現）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:2581",
+    "ctx": "yy = wrapT((\"✓ \" if stt == 2 else \"・\") + J.str(q.t) + (\"（遲啲先出現）\" if J.str(q.id) == \"debt\" and stt == 0 else \"\"), 28, yy, VW - 56, 16) + 20"
+   }
+  ]
+ },
+ {
+  "key": "ui.0eead671ab",
+  "zh": "回到陰間的鬼：",
+  "yue": "返到陰間嘅鬼：",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:2588",
+    "ctx": "if why == \"gate\": msg = [\"返到陰間嘅鬼：\" + J.str(o.home) + \" 隻\", \"帶走全部收穫：\" + J.str(o.kept) + \" 件\", \"收服故事碎片：\" + J.str(o.story) + \"/\" + J.str(STORY.size()), \"今晚怕意總共：\" +"
+   }
+  ]
+ },
+ {
+  "key": "ui.49fd70ed36",
+  "zh": "故事碎片帶不走（",
+  "yue": "故事碎片冇得帶走（",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:2589",
+    "ctx": "elif why == \"doll\": msg = [\"用替身紙人遁走：\" + J.str(o.home) + \" 隻鬼\", \"帶走一半收穫：\" + J.str(o.kept) + \" 件（留低 \" + J.str(o.lost) + \" 件）\", \"故事碎片冇得帶走（\" + J.str(o.storyLost) + "
+   }
+  ]
+ },
+ {
+  "key": "ui.a7c1654727",
+  "zh": " 塊留在樓裡）",
+  "yue": " 塊留咗喺樓入面）",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:2589",
+    "ctx": "elif why == \"doll\": msg = [\"用替身紙人遁走：\" + J.str(o.home) + \" 隻鬼\", \"帶走一半收穫：\" + J.str(o.kept) + \" 件（留低 \" + J.str(o.lost) + \" 件）\", \"故事碎片冇得帶走（\" + J.str(o.storyLost) + "
+   }
+  ]
+ },
+ {
+  "key": "ui.3380c50944",
+  "zh": "收穫全沒了：",
+  "yue": "收穫全部冇晒：",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:2590",
+    "ctx": "else: msg = [\"三隻鬼全部畀人收服\", \"收穫全部冇晒：\" + J.str(o.lost) + \" 件\", \"今晚怕意總共：\" + J.str(o.fear), \"全樓警覺：\" + J.str(o.alert)]"
+   }
+  ]
+ },
+ {
+  "key": "ui.4b4ff2de3e",
+  "zh": "保安不是抓鬼師傅：附身電器、敲水管、叫電梯都能引開他。",
+  "yue": "保安唔係捉鬼師傅：附身電器、敲水管、叫𨋢引開佢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:2608",
+    "ctx": "var tl = [\"三隻鬼一齊出動：餓鬼搵宵夜、Toyol 偷錢、天花姐梳頭。\", \"成棟樓幾十戶人：打機、返夜更、打麻雀、網購……\", \"保安唔係捉鬼師傅：附身電器、敲水管、叫𨋢引開佢。\", \"有紅紙符、門神、拿督公、祖先牌位要尊重，繞路行。\", \"子時→丑時→寅時，天光前由地庫或天台陰門返陰間。\"]"
+   }
+  ]
+ },
+ {
+  "key": "ui.a3c4dac4a5",
+  "zh": "去不了",
+  "yue": "去唔到",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:2674",
+    "ctx": "else: float_(wx, wy, \"去唔到\", \"#ffb0b0\")"
+   },
+   {
+    "at": "native/tower_unit.gd:1080",
+    "ctx": "_flt(un.x, J.num(un.y) - 96, \"去唔到\", \"#ffb0b0\"); return true"
+   }
+  ]
+ },
+ {
+  "key": "ui.a36cb76709",
+  "zh": "去不了（要先開門／破鎮宅）",
+  "yue": "去唔到（要先開門／破鎮宅）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:2682",
+    "ctx": "else: float_(J.num(br.x), J.num(br.y) - 80, \"去唔到（要先開門／破鎮宅）\", \"#ffb0b0\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.0746bd6249",
+  "zh": "的",
+  "yue": "嘅",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:427",
+    "ctx": "G.quests.append({\"id\": \"lost\", \"t\": \"搵返\" + J.str(FLN[int(J.num(ow.f))]) + (\"伯伯\" if J.str(ow.hh) == \"elder\" else \"婆婆\") + \"嘅\" + thing, \"thing\": thing, \"owner\": ow"
+   }
+  ]
+ },
+ {
+  "key": "ui.a409293589",
+  "zh": "敲門的討債人",
+  "yue": "拍門嘅收數佬",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:430",
+    "ctx": "if dbt != null: G.quests.append({\"id\": \"debt\", \"t\": \"嚇走\" + J.str(FLN[int(J.num(dbt.f))]) + \"拍門嘅收數佬\", \"unit\": dbt, \"state\": 0.0, \"at\": 30 + rnd() * 25})"
+   }
+  ]
+ },
+ {
+  "key": "ui.1566a4a9da",
+  "zh": "散了",
+  "yue": "散咗",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:433",
+    "ctx": "if mj != null: G.quests.append({\"id\": \"mj\", \"t\": \"散咗\" + J.str(FLN[int(J.num(mj.f))]) + \"嘅麻雀局（四個都嚇走）\", \"unit\": mj, \"state\": 0.0})"
+   }
+  ]
+ },
+ {
+  "key": "ui.2223d0e77f",
+  "zh": "的麻將局（四個都嚇跑）",
+  "yue": "嘅麻雀局（四個都嚇走）",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:433",
+    "ctx": "if mj != null: G.quests.append({\"id\": \"mj\", \"t\": \"散咗\" + J.str(FLN[int(J.num(mj.f))]) + \"嘅麻雀局（四個都嚇走）\", \"unit\": mj, \"state\": 0.0})"
+   }
+  ]
+ },
+ {
+  "key": "ui.294a3b2058",
+  "zh": "村裡還沒有這隻鬼，只是見習水準。回村招募／升級才會變強！",
+  "yue": "村入面未有呢隻鬼，只係見習水平。返村招募／升級先會變強！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:48",
+    "ctx": "const GP_TRAINEE_MSG := \"村入面未有呢隻鬼，只係見習水平。返村招募／升級先會變強！\""
+   }
+  ]
+ },
+ {
+  "key": "ui.6a4e3b75df",
+  "zh": "黑屋有隻狗醒了！",
+  "yue": "黑屋有隻狗醒咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:542",
+    "ctx": "un[\"ambush\"] = null; var d = mkHuman(\"dog\", J.str(un.did), {\"state\": \"chase\"}); d[\"alertT\"] = 1.4; G.guards.append(d); G[\"shake\"] = 0.4; float_(J.num(n.x), J.nu"
+   }
+  ]
+ },
+ {
+  "key": "ui.2c80ccd069",
+  "zh": "天亮了！樓下開始有人起床，追兵越來越快，快走！",
+  "yue": "天光喇！樓下開始有人起身，追兵越嚟越快，快啲走！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:610",
+    "ctx": "if np != J.num(G.phase): G[\"phase\"] = np; toast(J.str(PH[int(np)]) + \"到喇——巡邏加派，越近天光人越精。\" if np < 3 else \"天光喇！樓下開始有人起身，追兵越嚟越快，快啲走！\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.b09c22f1d4",
+  "zh": "開燈了！被逼出去了",
+  "yue": "開咗燈！被逼返出去",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:701",
+    "ctx": "if T(un.lit): float_(J.num(g.x), J.num(g.y) - 70, \"開咗燈！被逼返出去\", \"#ffb0b0\"); g[\"node\"] = un.did; g[\"stun\"] = 0.6; loseLoot(g, 0.3)"
+   }
+  ]
+ },
+ {
+  "key": "ui.a195e9b663",
+  "zh": "收穫格滿了！",
+  "yue": "收穫格滿咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:710",
+    "ctx": "if not T(g.get(\"fullT\")) or J.num(g.fullT) <= 0: float_(J.num(g.x), J.num(g.y) - 80, \"收穫格滿咗！\", \"#ffb0b0\"); g[\"fullT\"] = 2.0"
+   },
+   {
+    "at": "native/tower_unit.gd:401",
+    "ctx": "if not J.t(S.flags.get(\"full\")): S.flags[\"full\"] = 1.0; wfl(J.num(S.gx), floor_ - ph - 20, \"收穫格滿咗！\", \"#e48a78\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.a6e0c907f1",
+  "zh": "鎮宅被破了！",
+  "yue": "鎮宅破咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:730",
+    "ctx": "if J.num(du.paid) >= J.num(du.cost): unlockUnit(du, \"鎮宅破咗！\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.7f66a1bb50",
+  "zh": "怕意不夠，去多嚇一些人",
+  "yue": "怕意唔夠，去嚇多啲人",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:731",
+    "ctx": "elif J.num(G.fear) <= 0 and (not T(g.get(\"blockT\")) or J.num(g.blockT) <= 0): float_(J.num(g.x), J.num(g.y) - 80, \"怕意唔夠，去嚇多啲人\", \"#ffd54a\"); g[\"blockT\"] = 6.0"
+   }
+  ]
+ },
+ {
+  "key": "ui.e5330777b2",
+  "zh": "開了門",
+  "yue": "開咗門",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:733",
+    "ctx": "G.keys[J.str(du.keyNeed)] = J.num(G.keys[J.str(du.keyNeed)]) - 1; unlockUnit(du, \"用\" + J.str(ITEM[J.str(du.keyNeed)].n) + \"開咗門\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.d922be77f0",
+  "zh": "替身紙人夠 6 個了！隨時可以按「替身遁走」，但故事碎片和部分收穫會留下。",
+  "yue": "替身紙人夠 6 個！隨時可以按「替身遁走」，但係故事碎片同部分收穫會留低。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:740",
+    "ctx": "if J.num(G.dolls) == 6: toast(\"替身紙人夠 6 個！隨時可以按「替身遁走」，但係故事碎片同部分收穫會留低。\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.71ba7cff94",
+  "zh": "的主人",
+  "yue": "嘅主人",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower.gd:746",
+    "ctx": "float_(J.num(g.x), J.num(g.y) - 90, \"搵到\" + (J.str(q.thing) if q != null else \"失物\") + \"！帶返去俾\" + (J.str(FLN[int(J.num(q.owner.f))]) if q != null else \"\") + \"嘅主人\","
+   }
+  ]
+ },
+ {
+  "key": "ui.9dd1b0fa8e",
+  "zh": "全樓警覺 3：管理處加派「羅盤保安」——每次只能嚇掉他一點膽，靠關門和繞路避開他。",
+  "yue": "全樓警覺 3：管理處加派「羅盤保安」——每次只嚇得走佢一點膽，靠閂門同繞路避開佢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:757",
+    "ctx": "if J.num(G.alertLv) == 1: G.guards.append(mkHuman(\"compass\", \"f%d_s\" % int(fr))); toast(\"全樓警覺 3：管理處加派「羅盤保安」——每次只嚇得走佢一點膽，靠閂門同繞路避開佢。\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.d43611fa71",
+  "zh": "全樓警覺 6：「鏡子道士」來了——不要正面對著他的鏡子，要繞到他背後才嚇得到。",
+  "yue": "全樓警覺 6：「鏡子道士」到——唔好正面對住佢面鏡，要兜去佢背後先嚇得到。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:758",
+    "ctx": "if J.num(G.alertLv) == 2: var m = mkHuman(\"mirror\", \"f%d_l\" % int(fr)); m[\"dir\"] = -1.0; G.guards.append(m); toast(\"全樓警覺 6：「鏡子道士」到——唔好正面對住佢面鏡，要兜去佢背後先嚇得到。\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.c99d487e82",
+  "zh": "全樓警覺 10：天師和「紙人替身陣」上樓了——三個道士只有一個是真身，試試嚇哪一個。",
+  "yue": "全樓警覺 10：天師同「紙人替身陣」上樓——三個道士得一個係真身，試下嚇邊個。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:765",
+    "ctx": "toast(\"全樓警覺 10：天師同「紙人替身陣」上樓——三個道士得一個係真身，試下嚇邊個。\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.9ed33d4aaa",
+  "zh": "什麼都沒有啊……",
+  "yue": "咩都冇喎……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:986",
+    "ctx": "h[\"state\"] = \"puzzle\"; h[\"puzzleT\"] = 3.5; h[\"say\"] = pick([\"咩都冇喎……\", \"係咪我聽錯？\", \"奇怪……啱啱明明有聲\"]); h[\"sayT\"] = 2.4; return"
+   }
+  ]
+ },
+ {
+  "key": "ui.d5fe652074",
+  "zh": "是不是我聽錯了？",
+  "yue": "係咪我聽錯？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower.gd:986",
+    "ctx": "h[\"state\"] = \"puzzle\"; h[\"puzzleT\"] = 3.5; h[\"say\"] = pick([\"咩都冇喎……\", \"係咪我聽錯？\", \"奇怪……啱啱明明有聲\"]); h[\"sayT\"] = 2.4; return"
+   },
+   {
+    "at": "native/tower_unit.gd:35",
+    "ctx": "\"look\": [\"冇嘢喎……\", \"係咪我聽錯？\", \"奇怪……明明有聲\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.3ce878a05a",
+  "zh": "電梯鏡子裡多了一個人影",
+  "yue": "𨋢鏡多咗個人影",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:16",
+    "ctx": "\"mirror\": {\"n\": \"鏡中影\", \"cd\": 16.0, \"f\": 38.0, \"d\": \"𨋢鏡多咗個人影\"},"
+   }
+  ]
+ },
+ {
+  "key": "ui.4ecc654693",
+  "zh": "超重警報響了，但裡面只有他一個",
+  "yue": "超重警報響，但得佢一個",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:17",
+    "ctx": "\"over\": {\"n\": \"超重\", \"cd\": 20.0, \"f\": 26.0, \"d\": \"超重警報響，但得佢一個\"},"
+   }
+  ]
+ },
+ {
+  "key": "ui.96d93d3818",
+  "zh": "停在兩層樓中間，門開了一半只看到牆",
+  "yue": "停喺兩層中間，門開一半見到牆",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:18",
+    "ctx": "\"stuck\": {\"n\": \"卡𨋢\", \"cd\": 26.0, \"f\": 45.0, \"d\": \"停喺兩層中間，門開一半見到牆\"},"
+   }
+  ]
+ },
+ {
+  "key": "ui.a0520e2119",
+  "zh": " 樓電梯門自己開了）",
+  "yue": " 樓𨋢門自己開咗）",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:188",
+    "ctx": "fl(c.cx, y - 90, \"叮——（\" + lab(f) + \" 樓𨋢門自己開咗）\", \"#ffd54a\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.867705bcfe",
+  "zh": "開門嚇在門口等電梯的人",
+  "yue": "開門嚇喺門口等𨋢嘅人",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:19",
+    "ctx": "\"door\": {\"n\": \"嚇門口\", \"cd\": 10.0, \"f\": 40.0, \"d\": \"開門嚇喺門口等𨋢嘅人\"},"
+   }
+  ]
+ },
+ {
+  "key": "ui.d73ad96472",
+  "zh": "樓，謝謝",
+  "yue": "樓，唔該",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:206",
+    "ctx": "sayR(w, line(\"board\") if rnd() < 0.5 else lab(w.dest) + \"樓，唔該\"); S[\"hold\"] = maxf(J.num(S.hold), 1.2)"
+   }
+  ]
+ },
+ {
+  "key": "ui.02f2c0f8c0",
+  "zh": "保安去了機房（離開巡邏 22 秒）",
+  "yue": "保安去咗機房（離開巡邏 22 秒）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:213",
+    "ctx": "S.mroom.append({\"h\": h, \"t\": 22.0}); fl(c.cx, y - 110, \"保安去咗機房（離開巡邏 22 秒）\", \"#9fd6bf\"); log_(\"mroom\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.691e194cb7",
+  "zh": "電梯又停在頂樓了……",
+  "yue": "部𨋢又停咗喺頂樓……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:23",
+    "ctx": "\"wait\": [\"部𨋢又停咗喺頂樓……\", \"撳咗好耐都未嚟\", \"快啲啦，好肚餓\", \"呢部𨋢慢到死\", \"等𨋢等到頸都長\", \"係咪又有人㩒住度門？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.68422c8918",
+  "zh": "按了很久都還沒來",
+  "yue": "撳咗好耐都未嚟",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:23",
+    "ctx": "\"wait\": [\"部𨋢又停咗喺頂樓……\", \"撳咗好耐都未嚟\", \"快啲啦，好肚餓\", \"呢部𨋢慢到死\", \"等𨋢等到頸都長\", \"係咪又有人㩒住度門？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.5e967193ad",
+  "zh": "快一點啦，好餓",
+  "yue": "快啲啦，好肚餓",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:23",
+    "ctx": "\"wait\": [\"部𨋢又停咗喺頂樓……\", \"撳咗好耐都未嚟\", \"快啲啦，好肚餓\", \"呢部𨋢慢到死\", \"等𨋢等到頸都長\", \"係咪又有人㩒住度門？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.52f5f0efde",
+  "zh": "是不是又有人按住門了？",
+  "yue": "係咪又有人㩒住度門？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:23",
+    "ctx": "\"wait\": [\"部𨋢又停咗喺頂樓……\", \"撳咗好耐都未嚟\", \"快啲啦，好肚餓\", \"呢部𨋢慢到死\", \"等𨋢等到頸都長\", \"係咪又有人㩒住度門？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.add387c488",
+  "zh": "麻煩等一下！",
+  "yue": "唔該等等！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:24",
+    "ctx": "\"board\": [\"唔該等等！\", \"唔該借借\", \"唔該撳埋我嗰層\", \"入面仲有位嘛？\", \"唔該，等埋我\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7994139b62",
+  "zh": "不好意思借過",
+  "yue": "唔該借借",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:24",
+    "ctx": "\"board\": [\"唔該等等！\", \"唔該借借\", \"唔該撳埋我嗰層\", \"入面仲有位嘛？\", \"唔該，等埋我\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.0d8067a0e7",
+  "zh": "麻煩幫我按一下樓層",
+  "yue": "唔該撳埋我嗰層",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:24",
+    "ctx": "\"board\": [\"唔該等等！\", \"唔該借借\", \"唔該撳埋我嗰層\", \"入面仲有位嘛？\", \"唔該，等埋我\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.e8d29b318a",
+  "zh": "麻煩，等等我",
+  "yue": "唔該，等埋我",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:24",
+    "ctx": "\"board\": [\"唔該等等！\", \"唔該借借\", \"唔該撳埋我嗰層\", \"入面仲有位嘛？\", \"唔該，等埋我\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.b16f76258c",
+  "zh": "滿了？等下一班吧",
+  "yue": "滿咗？等下一轉啦",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:25",
+    "ctx": "\"full\": [\"滿咗？等下一轉啦\", \"咁多人，我等陣先\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.69c68f89f7",
+  "zh": "這麼多人，我等一下再搭",
+  "yue": "咁多人，我等陣先",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:25",
+    "ctx": "\"full\": [\"滿咗？等下一轉啦\", \"咁多人，我等陣先\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.84933eaf74",
+  "zh": "回家邊吃邊追劇",
+  "yue": "返屋企食住睇劇先",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:27",
+    "ctx": "\"back\": [\"買到宵夜喇，返上去食\", \"好彩仲有得買\", \"返屋企食住睇劇先\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.86c4799608",
+  "zh": "不等了",
+  "yue": "唔等喇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:278",
+    "ctx": "S[\"gCall\"] = null; S[\"gWait\"] = null; fl(J.gp(g, \"x\"), J.num(J.gp(g, \"y\")) - 80, \"唔等喇\", \"#ffd54a\"); return false"
+   }
+  ]
+ },
+ {
+  "key": "ui.31b6d341bd",
+  "zh": "按了電梯，等電梯中……",
+  "yue": "撳咗𨋢掣，等緊𨋢……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:280",
+    "ctx": "S[\"gCall\"] = f; S[\"gWait\"] = J.gp(g, \"i\"); fl(J.gp(g, \"x\"), J.num(J.gp(g, \"y\")) - 80, \"撳咗𨋢掣，等緊𨋢……\", \"#ffd54a\"); return \"called\""
+   }
+  ]
+ },
+ {
+  "key": "ui.6d3103f487",
+  "zh": "進了電梯：選樓層、按開關門。有人一起搭的時候，上方會出現「電梯內嚇人」。",
+  "yue": "入咗𨋢：揀樓層、撳開關門。有人一齊搭嘅時候，上面會出「𨋢內嚇人」。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:287",
+    "ctx": "if J.t(ts): J.cl(ts, null, [\"入咗𨋢：揀樓層、撳開關門。有人一齊搭嘅時候，上面會出「𨋢內嚇人」。\"])"
+   }
+  ]
+ },
+ {
+  "key": "ui.77d8e96741",
+  "zh": "誰在這裡喘氣……？",
+  "yue": "邊個喺度唞氣……？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:29",
+    "ctx": "\"dark\": [\"嘩！做咩黑晒呀？！\", \"邊個喺度唞氣……？\", \"唔好玩啦，開返盞燈啦！\", \"我好似聽到有人喺我耳邊抖氣……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.de9a026c65",
+  "zh": "別鬧了，快把燈打開啦！",
+  "yue": "唔好玩啦，開返盞燈啦！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:29",
+    "ctx": "\"dark\": [\"嘩！做咩黑晒呀？！\", \"邊個喺度唞氣……？\", \"唔好玩啦，開返盞燈啦！\", \"我好似聽到有人喺我耳邊抖氣……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.cd145e0791",
+  "zh": "我好像聽到有人在我耳邊喘氣……",
+  "yue": "我好似聽到有人喺我耳邊抖氣……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:29",
+    "ctx": "\"dark\": [\"嘩！做咩黑晒呀？！\", \"邊個喺度唞氣……？\", \"唔好玩啦，開返盞燈啦！\", \"我好似聽到有人喺我耳邊抖氣……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.59144a8b62",
+  "zh": "門還沒開，出不去",
+  "yue": "門未開，出唔到",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:292",
+    "ctx": "if not (J.str(S.st) == \"open\" and J.num(S.door) > 0.8 and atFloor()): flash(\"門未開，出唔到\"); return false"
+   }
+  ]
+ },
+ {
+  "key": "ui.dead01560b",
+  "zh": "誰把按鈕全按了？！",
+  "yue": "邊個撳晒啲掣呀？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:30",
+    "ctx": "\"btns\": [\"邊個撳晒啲掣呀？！\", \"我冇撳過㗎……\", \"層層停，停到幾時呀？\", \"啲掣自己亮㗎？！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.93ebfad735",
+  "zh": "我沒有按啊……",
+  "yue": "我冇撳過㗎……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:30",
+    "ctx": "\"btns\": [\"邊個撳晒啲掣呀？！\", \"我冇撳過㗎……\", \"層層停，停到幾時呀？\", \"啲掣自己亮㗎？！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.ea963a28ef",
+  "zh": "按鈕自己亮了？！",
+  "yue": "啲掣自己亮㗎？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:30",
+    "ctx": "\"btns\": [\"邊個撳晒啲掣呀？！\", \"我冇撳過㗎……\", \"層層停，停到幾時呀？\", \"啲掣自己亮㗎？！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.e10a9fdf13",
+  "zh": "卡住了，按鈕沒反應",
+  "yue": "卡住咗，掣冇反應",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:303",
+    "ctx": "if J.str(S.st) == \"stuck\" or J.str(S.st) == \"stuckMove\": flash(\"卡住咗，掣冇反應\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.df26d2ff07",
+  "zh": "鏡子……我後面多了一個人……",
+  "yue": "面鏡……我後面多咗個人……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:31",
+    "ctx": "\"mirror\": [\"面鏡……我後面多咗個人……\", \"頭先係咪有人企喺我後面？\", \"我唔敢再望面鏡喇\", \"鏡入面嗰個唔係我……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.119f83563c",
+  "zh": "剛剛是不是有人站在我後面？",
+  "yue": "頭先係咪有人企喺我後面？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:31",
+    "ctx": "\"mirror\": [\"面鏡……我後面多咗個人……\", \"頭先係咪有人企喺我後面？\", \"我唔敢再望面鏡喇\", \"鏡入面嗰個唔係我……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.501e46d66c",
+  "zh": "我不敢再看鏡子了",
+  "yue": "我唔敢再望面鏡喇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:31",
+    "ctx": "\"mirror\": [\"面鏡……我後面多咗個人……\", \"頭先係咪有人企喺我後面？\", \"我唔敢再望面鏡喇\", \"鏡入面嗰個唔係我……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.e1ff114779",
+  "zh": "鏡子裡那個不是我……",
+  "yue": "鏡入面嗰個唔係我……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:31",
+    "ctx": "\"mirror\": [\"面鏡……我後面多咗個人……\", \"頭先係咪有人企喺我後面？\", \"我唔敢再望面鏡喇\", \"鏡入面嗰個唔係我……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.87edf79542",
+  "zh": "運行中，開不了門",
+  "yue": "行緊，開唔到門",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:311",
+    "ctx": "if st == \"move\" or st == \"stuckMove\" or st == \"stuck\": flash(\"行緊，開唔到門\" if st == \"move\" else \"卡住咗，門開唔到\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.88620825b9",
+  "zh": "卡住了，門開不了",
+  "yue": "卡住咗，門開唔到",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:311",
+    "ctx": "if st == \"move\" or st == \"stuckMove\" or st == \"stuck\": flash(\"行緊，開唔到門\" if st == \"move\" else \"卡住咗，門開唔到\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.266ec333a1",
+  "zh": "超重！門關不上",
+  "yue": "超重！門閂唔到",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:317",
+    "ctx": "if J.num(S.fx.over) > 0: flash(\"超重！門閂唔到\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.8a280880d9",
+  "zh": "超重？只有我一個人耶！",
+  "yue": "超重？得我一個人咋喎！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:32",
+    "ctx": "\"over\": [\"超重？得我一個人咋喎！\", \"響乜嘢呀，我好重咩……\", \"咪嚇我啦，入面冇其他人㗎\", \"超重……咁即係仲有邊個喺度？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.b5fca08fa1",
+  "zh": "響什麼響，我有那麼重嗎……",
+  "yue": "響乜嘢呀，我好重咩……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:32",
+    "ctx": "\"over\": [\"超重？得我一個人咋喎！\", \"響乜嘢呀，我好重咩……\", \"咪嚇我啦，入面冇其他人㗎\", \"超重……咁即係仲有邊個喺度？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.f47857d3e3",
+  "zh": "別嚇我啦，裡面沒有別人啊",
+  "yue": "咪嚇我啦，入面冇其他人㗎",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:32",
+    "ctx": "\"over\": [\"超重？得我一個人咋喎！\", \"響乜嘢呀，我好重咩……\", \"咪嚇我啦，入面冇其他人㗎\", \"超重……咁即係仲有邊個喺度？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.50d99898cf",
+  "zh": "超重……那就是說還有誰在這裡？",
+  "yue": "超重……咁即係仲有邊個喺度？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:32",
+    "ctx": "\"over\": [\"超重？得我一個人咋喎！\", \"響乜嘢呀，我好重咩……\", \"咪嚇我啦，入面冇其他人㗎\", \"超重……咁即係仲有邊個喺度？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.8a212979c5",
+  "zh": "卡住了？！開門啊！",
+  "yue": "卡住咗？！開門呀！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:33",
+    "ctx": "\"stuck\": [\"卡住咗？！開門呀！\", \"得半度門，出面係牆呀！\", \"救命呀，有冇人聽到呀？\", \"唔好喺度停呀，求下你郁啦\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.361806bc20",
+  "zh": "門只開一半，外面是牆啊！",
+  "yue": "得半度門，出面係牆呀！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:33",
+    "ctx": "\"stuck\": [\"卡住咗？！開門呀！\", \"得半度門，出面係牆呀！\", \"救命呀，有冇人聽到呀？\", \"唔好喺度停呀，求下你郁啦\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.54a5435ad9",
+  "zh": "救命啊，有沒有人聽到？",
+  "yue": "救命呀，有冇人聽到呀？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:33",
+    "ctx": "\"stuck\": [\"卡住咗？！開門呀！\", \"得半度門，出面係牆呀！\", \"救命呀，有冇人聽到呀？\", \"唔好喺度停呀，求下你郁啦\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.2d9132cb2c",
+  "zh": "不要停在這裡啊，求求你動一動",
+  "yue": "唔好喺度停呀，求下你郁啦",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:33",
+    "ctx": "\"stuck\": [\"卡住咗？！開門呀！\", \"得半度門，出面係牆呀！\", \"救命呀，有冇人聽到呀？\", \"唔好喺度停呀，求下你郁啦\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.64625733da",
+  "zh": "電梯裡沒人",
+  "yue": "𨋢入面冇人",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:339",
+    "ctx": "elif J.str(ok) == \"empty\": flash(\"𨋢入面冇人\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.b26c564fb5",
+  "zh": "不搭了不搭了！",
+  "yue": "唔搭喇唔搭喇！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:34",
+    "ctx": "\"bolt\": [\"我行樓梯好過！\", \"唔搭喇唔搭喇！\", \"走呀——！\", \"俾我出去！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.b8b8a79420",
+  "zh": "門口沒人等電梯",
+  "yue": "門口冇人等𨋢",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:340",
+    "ctx": "elif J.str(ok) == \"nolanding\": flash(\"門口冇人等𨋢\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.80fd58091e",
+  "zh": "我不動……我什麼都沒看到……",
+  "yue": "我唔郁……我乜都冇見到……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:35",
+    "ctx": "\"cower\": [\"我唔郁……我乜都冇見到……\", \"快啲到啦，快啲到啦……\", \"唔關我事，唔好搵我……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.15aa42232f",
+  "zh": "快點到啦，快點到啦……",
+  "yue": "快啲到啦，快啲到啦……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:35",
+    "ctx": "\"cower\": [\"我唔郁……我乜都冇見到……\", \"快啲到啦，快啲到啦……\", \"唔關我事，唔好搵我……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.831e264b60",
+  "zh": "不關我的事，不要找我……",
+  "yue": "唔關我事，唔好搵我……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:35",
+    "ctx": "\"cower\": [\"我唔郁……我乜都冇見到……\", \"快啲到啦，快啲到啦……\", \"唔關我事，唔好搵我……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.9999e7947e",
+  "zh": "哇！電梯裡黑漆漆的沒有人……",
+  "yue": "嘩！部𨋢入面黑麻麻冇人㗎……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:36",
+    "ctx": "\"land\": [\"嘩！部𨋢入面黑麻麻冇人㗎……\", \"做咩自己開門嘅？！\", \"入面……入面有嘢呀！\", \"我唔搭喇，行樓梯！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.449a5a3240",
+  "zh": "怎麼自己開門了？！",
+  "yue": "做咩自己開門嘅？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:36",
+    "ctx": "\"land\": [\"嘩！部𨋢入面黑麻麻冇人㗎……\", \"做咩自己開門嘅？！\", \"入面……入面有嘢呀！\", \"我唔搭喇，行樓梯！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.cac5ce23f7",
+  "zh": "裡面……裡面有東西啊！",
+  "yue": "入面……入面有嘢呀！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:36",
+    "ctx": "\"land\": [\"嘩！部𨋢入面黑麻麻冇人㗎……\", \"做咩自己開門嘅？！\", \"入面……入面有嘢呀！\", \"我唔搭喇，行樓梯！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.5d1ac571ed",
+  "zh": "我不搭了，走樓梯！",
+  "yue": "我唔搭喇，行樓梯！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:36",
+    "ctx": "\"land\": [\"嘩！部𨋢入面黑麻麻冇人㗎……\", \"做咩自己開門嘅？！\", \"入面……入面有嘢呀！\", \"我唔搭喇，行樓梯！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.a27dcfc3eb",
+  "zh": "管理處，管理處，電梯有點怪，我下去機房看看。",
+  "yue": "管理處，管理處，部𨋢有啲古怪，我落機房睇睇。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:37",
+    "ctx": "\"gReport\": [\"管理處，管理處，部𨋢有啲古怪，我落機房睇睇。\", \"Over，𨋢又壞，我去機房check吓。\", \"對講機：𨋢有問題，我而家去機房。\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.694d50331d",
+  "zh": "沒人啊……奇怪",
+  "yue": "冇人㗎喎……奇怪",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:38",
+    "ctx": "\"gLand\": [\"咦？部𨋢自己開門？\", \"冇人㗎喎……奇怪\", \"邊個喺度玩部𨋢？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.fd3a1e23d1",
+  "zh": "誰在這裡玩電梯？",
+  "yue": "邊個喺度玩部𨋢？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:38",
+    "ctx": "\"gLand\": [\"咦？部𨋢自己開門？\", \"冇人㗎喎……奇怪\", \"邊個喺度玩部𨋢？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.16ced70d9c",
+  "zh": "機房檢查好了，沒問題啊……奇怪。",
+  "yue": "機房搞掂，冇事喎……奇怪。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:39",
+    "ctx": "\"gBack\": [\"機房搞掂，冇事喎……奇怪。\", \"電掣冇跳過，鬼知咩事。\", \"檢查完，部𨋢冇壞……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.cd2185c131",
+  "zh": "電閘沒跳過，鬼才知道怎麼回事。",
+  "yue": "電掣冇跳過，鬼知咩事。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:39",
+    "ctx": "\"gBack\": [\"機房搞掂，冇事喎……奇怪。\", \"電掣冇跳過，鬼知咩事。\", \"檢查完，部𨋢冇壞……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.6916fb98d7",
+  "zh": "檢查完了，電梯沒壞……",
+  "yue": "檢查完，部𨋢冇壞……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:39",
+    "ctx": "\"gBack\": [\"機房搞掂，冇事喎……奇怪。\", \"電掣冇跳過，鬼知咩事。\", \"檢查完，部𨋢冇壞……\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.2acec4d983",
+  "zh": "搭電梯上去巡巡看",
+  "yue": "搭𨋢巡上去睇睇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_lift.gd:40",
+    "ctx": "\"gRide\": [\"搭𨋢巡上去睇睇\", \"行樓梯行到腳軟，搭𨋢啦\", \"上去巡下先\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.eac89c43f8",
+  "zh": "歸還了失物，他們好像沒那麼害怕了",
+  "yue": "交還咗失物，佢哋好似冇咁驚喇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:1002",
+    "ctx": "if J.str(C.k) == \"deliver\": _fn(\"actPress\", []); msg(\"交還咗失物，佢哋好似冇咁驚喇\", \"#b2d394\"); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.e8025ac3bf",
+  "zh": "（神明鎮宅：要尊重，不進入）",
+  "yue": "（神明鎮宅：要尊重，唔入）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:1087",
+    "ctx": "if J.str(un.get(\"ot\")) == \"deity\": return {\"k\": \"unitRespect\", \"t\": \"（神明鎮宅：要尊重，唔入）\"}"
+   }
+  ]
+ },
+ {
+  "key": "ui.9166fd6e87",
+  "zh": "他們開著全部的燈守著",
+  "yue": "佢哋開晒燈守住",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:1092",
+    "ctx": "return {\"k\": \"unitBan\", \"t\": \"（\" + (\"佢哋開晒燈守住\" if J.str(ok) == \"ban\" else \"陰氣未回\") + \"：\" + J.str(ceil(J.num(un.iu.ban) if J.str(ok) == \"ban\" else J.num(un.iu.cd))"
+   }
+  ]
+ },
+ {
+  "key": "ui.f1c2b5ebfe",
+  "zh": "跳電了？黑漆漆的……",
+  "yue": "跳掣？黑麻麻咁……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:17",
+    "ctx": "\"lamp\": {\"v\": \"閃燈熄燈\", \"f\": 14.0, \"loud\": 0.0, \"ln\": [\"盞燈做咩閃吓閃吓……\", \"跳掣？黑麻麻咁……\", \"又停電？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.011a2ea4f9",
+  "zh": "這裡有神明鎮宅，要尊重，我們不進去",
+  "yue": "呢度有神明鎮宅，要尊重，我哋唔入",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:173",
+    "ctx": "if w == \"deity\": t = \"呢度有神明鎮宅，要尊重，我哋唔入\""
+   }
+  ]
+ },
+ {
+  "key": "ui.2b222d86ca",
+  "zh": "這戶剛把你趕出來，他們把燈全開了，",
+  "yue": "呢戶啱啱被趕出嚟，佢哋開晒燈，",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:174",
+    "ctx": "elif w == \"ban\": t = \"呢戶啱啱被趕出嚟，佢哋開晒燈，\" + J.str(ceil(J.num(I.ban))) + \" 秒後先好再入\""
+   }
+  ]
+ },
+ {
+  "key": "ui.5aa97b9bd8",
+  "zh": "我沒有按遙控器啊！",
+  "yue": "我冇撳過遙控㗎！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:18",
+    "ctx": "\"tv\": {\"v\": \"電視雪花\", \"f\": 24.0, \"loud\": 1.0, \"ln\": [\"部電視自己轉台？！\", \"雪花入面……好似有個人影\", \"我冇撳過遙控㗎！\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.6924a9310b",
+  "zh": "誰開了水龍頭？",
+  "yue": "邊個開咗水喉？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:19",
+    "ctx": "\"tap\": {\"v\": \"水喉自己開\", \"f\": 20.0, \"loud\": 1.0, \"ln\": [\"邊個開咗水喉？\", \"水喉自己嘩啦嘩啦咁流……\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.07d4d1dc5e",
+  "zh": "水龍頭自己嘩啦嘩啦地流……",
+  "yue": "水喉自己嘩啦嘩啦咁流……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:19",
+    "ctx": "\"tap\": {\"v\": \"水喉自己開\", \"f\": 20.0, \"loud\": 1.0, \"ln\": [\"邊個開咗水喉？\", \"水喉自己嘩啦嘩啦咁流……\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.3faeeaa29c",
+  "zh": "冰箱門自己彈開了！",
+  "yue": "雪櫃門自己彈開咗！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:20",
+    "ctx": "\"fridge\": {\"v\": \"雪櫃門自己開\", \"f\": 20.0, \"loud\": 0.0, \"ln\": [\"雪櫃門自己彈開咗！\", \"點解成間屋咁凍……\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.3bc0d55a00",
+  "zh": "怎麼整間屋子這麼冷……",
+  "yue": "點解成間屋咁凍……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:20",
+    "ctx": "\"fridge\": {\"v\": \"雪櫃門自己開\", \"f\": 20.0, \"loud\": 0.0, \"ln\": [\"雪櫃門自己彈開咗！\", \"點解成間屋咁凍……\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.0ef3971cb9",
+  "zh": "裡面是不是有人躲著？",
+  "yue": "入面係咪有人匿埋？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:21",
+    "ctx": "\"wardrobe\": {\"v\": \"衣櫃門自己開\", \"f\": 24.0, \"loud\": 1.0, \"ln\": [\"衣櫃門……自己慢慢打開……\", \"入面係咪有人匿埋？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.b3c36e512c",
+  "zh": "剛剛鏡子裡那個不是我……",
+  "yue": "頭先鏡入面嗰個唔係我……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:22",
+    "ctx": "\"mirror\": {\"v\": \"鏡入面多個影\", \"f\": 28.0, \"loud\": 0.0, \"ln\": [\"面鏡……我後面有人？\", \"頭先鏡入面嗰個唔係我……\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.be6bc2649a",
+  "zh": "讓全屋的人都跑光（嚇到他們逃出屋外）",
+  "yue": "令全屋人走晒（嚇到佢哋奔出屋）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:220",
+    "ctx": "elif tk == \"allout\": T[\"t\"] = \"令全屋人走晒（嚇到佢哋奔出屋）\""
+   }
+  ]
+ },
+ {
+  "key": "ui.c595244a1e",
+  "zh": "趁住客在洗澡，在",
+  "yue": "趁住客沖緊涼，喺",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:221",
+    "ctx": "elif tk == \"room\": T[\"t\"] = (\"趁住客沖緊涼，喺\" + J.str(J.gp(rooms[3], \"n\")) + \"嚇親佢\") if J.str(T.room) == \"bath\" else \"趁住客煮緊嘢食，喺廚房嚇親佢\""
+   }
+  ]
+ },
+ {
+  "key": "ui.accea20463",
+  "zh": "嚇他一跳",
+  "yue": "嚇親佢",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:221",
+    "ctx": "elif tk == \"room\": T[\"t\"] = (\"趁住客沖緊涼，喺\" + J.str(J.gp(rooms[3], \"n\")) + \"嚇親佢\") if J.str(T.room) == \"bath\" else \"趁住客煮緊嘢食，喺廚房嚇親佢\""
+   }
+  ]
+ },
+ {
+  "key": "ui.4b0aad424a",
+  "zh": "趁住客在煮東西，在廚房嚇他一跳",
+  "yue": "趁住客煮緊嘢食，喺廚房嚇親佢",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:221",
+    "ctx": "elif tk == \"room\": T[\"t\"] = (\"趁住客沖緊涼，喺\" + J.str(J.gp(rooms[3], \"n\")) + \"嚇親佢\") if J.str(T.room) == \"bath\" else \"趁住客煮緊嘢食，喺廚房嚇親佢\""
+   }
+  ]
+ },
+ {
+  "key": "ui.dfdf0f6094",
+  "zh": "趁住客在看電視，對電視動手腳",
+  "yue": "趁住客睇緊電視，搞部電視",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:222",
+    "ctx": "else: T[\"t\"] = \"趁住客睇緊電視，搞部電視\" if J.str(T.get(\"spot\")) == \"tv\" else (\"趁住客打緊機，搞部電腦\" if J.str(T.get(\"spot\")) == \"pc\" else \"趁住客聽緊收音機，搞部收音機\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.959ce25585",
+  "zh": "螢幕跳出一張臉！",
+  "yue": "個 mon 彈咗張臉出嚟！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:23",
+    "ctx": "\"pc\": {\"v\": \"電腦彈鬼臉\", \"f\": 26.0, \"loud\": 1.0, \"ln\": [\"個 mon 彈咗張臉出嚟！\", \"我隻角色自己行開咗？！\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.09fd56cfe1",
+  "zh": "進入了",
+  "yue": "入咗",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:234",
+    "ctx": "msg(\"入咗\" + J.str(J.gp(_a(\"FLN\"), un.f)) + (J.str(J.gp(hh, \"n\")) if J.t(hh) else \"住戶\") + \"：熄咗燈嘅房先好郁手；撳作怪點、撳住客嚇人。屋內任務：\" + J.str(T.t), \"#efdcb4\"); S[\"msgT\"] = 5.5"
+   }
+  ]
+ },
+ {
+  "key": "ui.d9e7451ca2",
+  "zh": "：關了燈的房間才好下手；點作怪點、點住客嚇人。屋內任務：",
+  "yue": "：熄咗燈嘅房先好郁手；撳作怪點、撳住客嚇人。屋內任務：",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:234",
+    "ctx": "msg(\"入咗\" + J.str(J.gp(_a(\"FLN\"), un.f)) + (J.str(J.gp(hh, \"n\")) if J.t(hh) else \"住戶\") + \"：熄咗燈嘅房先好郁手；撳作怪點、撳住客嚇人。屋內任務：\" + J.str(T.t), \"#efdcb4\"); S[\"msgT\"] = 5.5"
+   }
+  ]
+ },
+ {
+  "key": "ui.d6f5171ffa",
+  "zh": "窗簾全被吹得飛起來……",
+  "yue": "啲窗簾吹到飛晒起……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:24",
+    "ctx": "\"fan\": {\"v\": \"風扇狂轉\", \"f\": 18.0, \"loud\": 0.0, \"ln\": [\"把風扇自己轉到咁大力？！\", \"啲窗簾吹到飛晒起……\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.8f5f60d89b",
+  "zh": "蓮蓬頭自己開了……",
+  "yue": "花灑自己開咗……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:25",
+    "ctx": "\"shower\": {\"v\": \"花灑自己開\", \"f\": 22.0, \"loud\": 1.0, \"ln\": [\"花灑自己開咗……\", \"冇人喺度，點解有水聲？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.229451aab4",
+  "zh": "沒人在，怎麼會有水聲？",
+  "yue": "冇人喺度，點解有水聲？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:25",
+    "ctx": "\"shower\": {\"v\": \"花灑自己開\", \"f\": 22.0, \"loud\": 1.0, \"ln\": [\"花灑自己開咗……\", \"冇人喺度，點解有水聲？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.50aeaaac15",
+  "zh": "收音機自己在播粵曲……",
+  "yue": "收音機自己播粵曲……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:26",
+    "ctx": "\"radio\": {\"v\": \"收音機自己播\", \"f\": 20.0, \"loud\": 1.0, \"ln\": [\"收音機自己播粵曲……\", \"邊個開咗收音機？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.f36d39ce3b",
+  "zh": " 秒內進不了這一戶",
+  "yue": " 秒內呢戶入唔到",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:277",
+    "ctx": "var t = (\"被趕出屋！\" + J.str(BAN) + \" 秒內呢戶入唔到\") if w == \"kick\" else (\"陰氣唔夠，返出走廊透下\" if w == \"time\" else \"出咗屋\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.5c05d0b0c2",
+  "zh": "陰氣不夠，回走廊透透氣",
+  "yue": "陰氣唔夠，返出走廊透下",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:277",
+    "ctx": "var t = (\"被趕出屋！\" + J.str(BAN) + \" 秒內呢戶入唔到\") if w == \"kick\" else (\"陰氣唔夠，返出走廊透下\" if w == \"time\" else \"出咗屋\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.d1504fdbb2",
+  "zh": "出了屋子",
+  "yue": "出咗屋",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:277",
+    "ctx": "var t = (\"被趕出屋！\" + J.str(BAN) + \" 秒內呢戶入唔到\") if w == \"kick\" else (\"陰氣唔夠，返出走廊透下\" if w == \"time\" else \"出咗屋\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.37e63cdd56",
+  "zh": "沒有風啊，蚊帳怎麼會動？",
+  "yue": "冇風㗎喎，點解蚊帳會郁？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:28",
+    "ctx": "\"net\": {\"v\": \"蚊帳自己郁\", \"f\": 22.0, \"loud\": 0.0, \"ln\": [\"蚊帳自己郁緊……\", \"冇風㗎喎，點解蚊帳會郁？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.d073a053a6",
+  "zh": "那一戶開了全部的燈大喊，鬼被趕回走廊——全樓警覺 +1，保安聽到聲音過來查看。",
+  "yue": "嗰戶開晒燈大嗌，鬼被趕返出走廊——全樓警覺 +1，保安聽到聲過嚟睇。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:281",
+    "ctx": "_fn(\"toast\", [J.str(J.gp(_a(\"FLN\"), un.f)) + \"嗰戶開晒燈大嗌，鬼被趕返出走廊——全樓警覺 +1，保安聽到聲過嚟睇。\"])"
+   }
+  ]
+ },
+ {
+  "key": "ui.d3cbbf0d38",
+  "zh": "水缸咕嚕咕嚕地冒泡……",
+  "yue": "水缸咕嚕咕嚕咁冒泡……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:29",
+    "ctx": "\"jar\": {\"v\": \"水缸冒泡\", \"f\": 20.0, \"loud\": 0.0, \"ln\": [\"水缸咕嚕咕嚕咁冒泡……\", \"水缸入面……有嘢？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.b1c569feb5",
+  "zh": "水缸裡……有東西？",
+  "yue": "水缸入面……有嘢？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:29",
+    "ctx": "\"jar\": {\"v\": \"水缸冒泡\", \"f\": 20.0, \"loud\": 0.0, \"ln\": [\"水缸咕嚕咕嚕咁冒泡……\", \"水缸入面……有嘢？\"]},"
+   }
+  ]
+ },
+ {
+  "key": "ui.aca78b0d8f",
+  "zh": "那裡……有東西！",
+  "yue": "嗰度……有嘢！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:32",
+    "ctx": "\"see\": [\"嗰度……有嘢！\", \"頭先係咪有個影？\", \"邊個喺度？！\", \"我見到喇！唔好走！\", \"你……你係邊個？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.7c8753101b",
+  "zh": "剛剛是不是有個影子？",
+  "yue": "頭先係咪有個影？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:32",
+    "ctx": "\"see\": [\"嗰度……有嘢！\", \"頭先係咪有個影？\", \"邊個喺度？！\", \"我見到喇！唔好走！\", \"你……你係邊個？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.007367bab9",
+  "zh": "誰在那裡？！",
+  "yue": "邊個喺度？！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:32",
+    "ctx": "\"see\": [\"嗰度……有嘢！\", \"頭先係咪有個影？\", \"邊個喺度？！\", \"我見到喇！唔好走！\", \"你……你係邊個？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.48cbe1d420",
+  "zh": "我看到了！別跑！",
+  "yue": "我見到喇！唔好走！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:32",
+    "ctx": "\"see\": [\"嗰度……有嘢！\", \"頭先係咪有個影？\", \"邊個喺度？！\", \"我見到喇！唔好走！\", \"你……你係邊個？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.4da8752f40",
+  "zh": "你……你是誰？",
+  "yue": "你……你係邊個？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:32",
+    "ctx": "\"see\": [\"嗰度……有嘢！\", \"頭先係咪有個影？\", \"邊個喺度？！\", \"我見到喇！唔好走！\", \"你……你係邊個？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.283f799ad0",
+  "zh": "這麼黑，先開個燈",
+  "yue": "咁黑，開咗盞燈先",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:33",
+    "ctx": "\"lightOn\": [\"開燈先……\", \"咁黑，開咗盞燈先\", \"點解會跳掣嘅？開返先\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.40fca9c361",
+  "zh": "怎麼會跳電？先把電閘推回去",
+  "yue": "點解會跳掣嘅？開返先",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:33",
+    "ctx": "\"lightOn\": [\"開燈先……\", \"咁黑，開咗盞燈先\", \"點解會跳掣嘅？開返先\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.cf1833c1c6",
+  "zh": "什麼聲音？去看看",
+  "yue": "咩聲嚟㗎？去睇睇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:34",
+    "ctx": "\"go\": [\"咩聲嚟㗎？去睇睇\", \"我過去睇下……\", \"邊度傳嚟嘅聲？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.0f4c1d9a22",
+  "zh": "我過去看一下……",
+  "yue": "我過去睇下……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:34",
+    "ctx": "\"go\": [\"咩聲嚟㗎？去睇睇\", \"我過去睇下……\", \"邊度傳嚟嘅聲？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.8671b634e1",
+  "zh": "聲音從哪裡傳來的？",
+  "yue": "邊度傳嚟嘅聲？",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:34",
+    "ctx": "\"go\": [\"咩聲嚟㗎？去睇睇\", \"我過去睇下……\", \"邊度傳嚟嘅聲？\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.cc5183f4a9",
+  "zh": "天亮了！住客陸續起床，把燈全打開了——快點做完離開屋子！",
+  "yue": "天光喇！住客陸續起身，開晒燈——快啲做完出屋！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:347",
+    "ctx": "S.flags[\"dawn\"] = 1.0; msg(\"天光喇！住客陸續起身，開晒燈——快啲做完出屋！\", \"#e48a78\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.80cd9ddcd9",
+  "zh": "沒東西啊……",
+  "yue": "冇嘢喎……",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:35",
+    "ctx": "\"look\": [\"冇嘢喎……\", \"係咪我聽錯？\", \"奇怪……明明有聲\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.a2b9581c3d",
+  "zh": "醒醒啊！家裡有東西！",
+  "yue": "醒醒呀！屋企有嘢呀！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:36",
+    "ctx": "\"wake\": [\"醒醒呀！屋企有嘢呀！\", \"起身呀，有怪聲呀！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.85e51eff62",
+  "zh": "喂？管理處嗎？我家有怪事，快點上來！",
+  "yue": "喂？管理處呀？我屋企有古怪，快啲上嚟！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:37",
+    "ctx": "\"phone\": [\"喂？管理處呀？我屋企有古怪，快啲上嚟！\", \"喂？保安呀？我哋呢層有嘢呀！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.6e5061d8f9",
+  "zh": "喂？保安嗎？我們這層有東西啊！",
+  "yue": "喂？保安呀？我哋呢層有嘢呀！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:37",
+    "ctx": "\"phone\": [\"喂？管理處呀？我屋企有古怪，快啲上嚟！\", \"喂？保安呀？我哋呢層有嘢呀！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.8c8d0a3bdd",
+  "zh": "把燈全打開！全部打開！",
+  "yue": "開晒啲燈！開晒佢！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:38",
+    "ctx": "\"lights\": [\"開晒啲燈！開晒佢！\", \"全部燈開晒，睇佢仲點匿！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.a75d234d2e",
+  "zh": "燈全開了，看它還能躲哪裡！",
+  "yue": "全部燈開晒，睇佢仲點匿！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:38",
+    "ctx": "\"lights\": [\"開晒啲燈！開晒佢！\", \"全部燈開晒，睇佢仲點匿！\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.74fc8b1564",
+  "zh": "出去！不要再來了！",
+  "yue": "出去呀！唔好再嚟！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:39",
+    "ctx": "\"kick\": [\"出去呀！唔好再嚟！\", \"開晒燈大嗌：「唔該你出去！」\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.026b7529ae",
+  "zh": "開了全部的燈大喊：「請你出去！」",
+  "yue": "開晒燈大嗌：「唔該你出去！」",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:39",
+    "ctx": "\"kick\": [\"出去呀！唔好再嚟！\", \"開晒燈大嗌：「唔該你出去！」\"],"
+   }
+  ]
+ },
+ {
+  "key": "ui.628deca346",
+  "zh": "逃出屋外了！",
+  "yue": "奔咗出屋！",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:433",
+    "ctx": "if rst == \"flee\" or rst == \"gone\": var I = iu(un); I[\"fled\"] = J.num(I.fled) + 1; wfl(door + 60, floor_ - ph - 40, \"奔咗出屋！\", \"#b2d394\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.0bc185b2b2",
+  "zh": "坐在桌前",
+  "yue": "坐喺枱前",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:46",
+    "ctx": "const ACTN := {\"pc\": \"打機\", \"desk\": \"坐喺枱前\", \"sofa\": \"坐梳化\", \"tv\": \"睇電視\", \"radio\": \"聽收音機\", \"table\": \"打麻雀\", \"cook\": \"煮嘢食\", \"sink\": \"洗碗\", \"fridge\": \"搵嘢食\", \"shower\": "
+   }
+  ]
+ },
+ {
+  "key": "ui.59fc463699",
+  "zh": "看電視",
+  "yue": "睇電視",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:46",
+    "ctx": "const ACTN := {\"pc\": \"打機\", \"desk\": \"坐喺枱前\", \"sofa\": \"坐梳化\", \"tv\": \"睇電視\", \"radio\": \"聽收音機\", \"table\": \"打麻雀\", \"cook\": \"煮嘢食\", \"sink\": \"洗碗\", \"fridge\": \"搵嘢食\", \"shower\": "
+   }
+  ]
+ },
+ {
+  "key": "ui.7f980b4af4",
+  "zh": "煮東西吃",
+  "yue": "煮嘢食",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:46",
+    "ctx": "const ACTN := {\"pc\": \"打機\", \"desk\": \"坐喺枱前\", \"sofa\": \"坐梳化\", \"tv\": \"睇電視\", \"radio\": \"聽收音機\", \"table\": \"打麻雀\", \"cook\": \"煮嘢食\", \"sink\": \"洗碗\", \"fridge\": \"搵嘢食\", \"shower\": "
+   }
+  ]
+ },
+ {
+  "key": "ui.4d28f90eaf",
+  "zh": "找東西吃",
+  "yue": "搵嘢食",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:46",
+    "ctx": "const ACTN := {\"pc\": \"打機\", \"desk\": \"坐喺枱前\", \"sofa\": \"坐梳化\", \"tv\": \"睇電視\", \"radio\": \"聽收音機\", \"table\": \"打麻雀\", \"cook\": \"煮嘢食\", \"sink\": \"洗碗\", \"fridge\": \"搵嘢食\", \"shower\": "
+   }
+  ]
+ },
+ {
+  "key": "ui.3b1517f2ac",
+  "zh": "！被看到了",
+  "yue": "！被睇到",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:510",
+    "ctx": "a[\"saw\"] = true; sayR(r, line(\"see\")); wfl(J.num(a.x), J.num(J.gp(lay, \"floor\")) - J.num(J.gp(lay, \"ph\")) * 1.15, \"！被睇到\", \"#e48a78\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.41612f0611",
+  "zh": "住客打電話給管理處！全樓警覺 +1，保安會去門口查看",
+  "yue": "住客打電話去管理處！全樓警覺 +1，保安會去門口睇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:535",
+    "ctx": "I[\"phoned\"] = true; sayR(aw[0].r, line(\"phone\")); J.sp(g0, \"alert\", J.num(J.gp(g0, \"alert\")) + 1); _fn(\"checkAlert\", []); _fn(\"noise\", [S.un.did, 2.0]); msg(\"住客"
+   }
+  ]
+ },
+ {
+  "key": "ui.de217ef694",
+  "zh": "他們開了全屋的燈！走到哪裡都會現形",
+  "yue": "佢哋開晒全屋燈！行邊度都會現形",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:539",
+    "ctx": "msg(\"佢哋開晒全屋燈！行邊度都會現形\", \"#e48a78\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.8c005d54ab",
+  "zh": "屋裡沒人了",
+  "yue": "屋入面冇人喇",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:635",
+    "ctx": "wfl(J.num(S.gx), fy0, \"屋入面冇人喇\", \"#ddd2bd\"); return false"
+   }
+  ]
+ },
+ {
+  "key": "ui.566a54be9d",
+  "zh": "現形！燈亮了",
+  "yue": "現形！燈著咗",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:810",
+    "ctx": "elif lit and J.num(S.invT) <= 0: txt(\"現形！燈著咗\", q.x, q.y + 16, 12, \"#e48a78\")"
+   }
+  ]
+ },
+ {
+  "key": "ui.3704c152bb",
+  "zh": "拖動＝移動；點作怪點／住客＝飄過去做；站在✦上才能搜東西",
+  "yue": "拖動＝移動；撳作怪點／住客＝飄過去做；企定喺✦先搜得嘢",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/tower_unit.gd:913",
+    "ctx": "txt(\"拖動＝移動；撳作怪點／住客＝飄過去做；企定喺✦先搜得嘢\", W / 2, H - 14, 12, \"#9a8e92\", \"center\", W - 16)"
+   }
+  ]
+ },
+ {
+  "key": "ui.5933b3560c",
+  "zh": "帶著部門巡陰間：遊魂可以送去投胎，也可以遞合約收編。主線關卡的主管和總監都在這裡。",
+  "yue": "帶住部門巡陰間：遊魂可以送去投胎，亦可以遞合約收編。主線關卡嘅主管同總監都喺度。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/world.gd:78",
+    "ctx": "\"DESC\": {\"battle\": \"帶住部門巡陰間：遊魂可以送去投胎，亦可以遞合約收編。主線關卡嘅主管同總監都喺度。\", \"yard\": \"條村停咗喺發大水嗰晚。救返卡住嘅人，唔好俾佢哋俾拖走。\", \"street\": \"收工後嘅陰間夜市，食嘢、行街、見老友。\", \"station\": \"喺陽間地盤擺鬼站崗，嚇走路"
+   }
+  ]
+ },
+ {
+  "key": "ui.cc00b5fcb6",
+  "zh": "村子停在了發大水那一晚。救回被困住的人，別讓他們被拖走。",
+  "yue": "條村停咗喺發大水嗰晚。救返卡住嘅人，唔好俾佢哋俾拖走。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/world.gd:78",
+    "ctx": "\"DESC\": {\"battle\": \"帶住部門巡陰間：遊魂可以送去投胎，亦可以遞合約收編。主線關卡嘅主管同總監都喺度。\", \"yard\": \"條村停咗喺發大水嗰晚。救返卡住嘅人，唔好俾佢哋俾拖走。\", \"street\": \"收工後嘅陰間夜市，食嘢、行街、見老友。\", \"station\": \"喺陽間地盤擺鬼站崗，嚇走路"
+   }
+  ]
+ },
+ {
+  "key": "ui.4cf02279e0",
+  "zh": "下班後的陰間夜市，吃東西、逛街、見老朋友。",
+  "yue": "收工後嘅陰間夜市，食嘢、行街、見老友。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/world.gd:78",
+    "ctx": "\"DESC\": {\"battle\": \"帶住部門巡陰間：遊魂可以送去投胎，亦可以遞合約收編。主線關卡嘅主管同總監都喺度。\", \"yard\": \"條村停咗喺發大水嗰晚。救返卡住嘅人，唔好俾佢哋俾拖走。\", \"street\": \"收工後嘅陰間夜市，食嘢、行街、見老友。\", \"station\": \"喺陽間地盤擺鬼站崗，嚇走路"
+   }
+  ]
+ },
+ {
+  "key": "ui.983623436f",
+  "zh": "在陽間地盤派鬼站崗，嚇跑路過的人。",
+  "yue": "喺陽間地盤擺鬼站崗，嚇走路過嘅人。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "native/world.gd:78",
+    "ctx": "\"DESC\": {\"battle\": \"帶住部門巡陰間：遊魂可以送去投胎，亦可以遞合約收編。主線關卡嘅主管同總監都喺度。\", \"yard\": \"條村停咗喺發大水嗰晚。救返卡住嘅人，唔好俾佢哋俾拖走。\", \"street\": \"收工後嘅陰間夜市，食嘢、行街、見老友。\", \"station\": \"喺陽間地盤擺鬼站崗，嚇走路"
+   }
+  ]
+ },
+ {
+  "key": "ui.3aa99d9155",
+  "zh": "每隻野鬼第一次打贏，就會跟你回村。已收服的可以再戰，賺冥幣。日本妖怪在冥街夜市的暗巷出沒。",
+  "yue": "每隻野鬼第一次打贏就會跟你返村。已收服的可以再戰，賺冥幣。日本妖怪喺冥街夜市暗巷出沒。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/battle_select/bt_select.gd:133",
+    "ctx": "b.add_child(_rich(L(\"每隻野鬼第一次打贏就會跟你返村。已收服的可以再戰，賺冥幣。日本妖怪喺冥街夜市暗巷出沒。\")))"
+   }
+  ]
+ },
+ {
+  "key": "ui.c41ce4286b",
+  "zh": "上次開機在「%s」出了問題，現在使用安全畫面模式（角色沒有骨架動畫）。可以在設定裡切換。",
+  "yue": "上次開機喺「%s」出事，而家用緊安全畫面模式（角色冇骨架動畫）。可以喺設定入面切換。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "ui/main.gd:164",
+    "ctx": "show_toast(\"上次開機喺「%s」出事，而家用緊安全畫面模式（角色冇骨架動畫）。可以喺設定入面切換。\" % G.last_crash)"
+   }
+  ]
+ },
+ {
+  "key": "ui.33f446bc42",
+  "zh": "開機有 %d 步出錯（%s），可以到設定「錯誤記錄」查看詳情，截圖給開發者。",
+  "yue": "開機有 %d 步出錯（%s），可以喺設定「錯誤記錄」睇詳情，截圖俾開發者。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "ui/main.gd:168",
+    "ctx": "show_toast(\"開機有 %d 步出錯（%s），可以喺設定「錯誤記錄」睇詳情，截圖俾開發者。\" % [boot_fail.size(), \", \".join(boot_fail)])"
+   }
+  ]
+ },
+ {
+  "key": "ui.3278b54311",
+  "zh": "（沒有舊記錄）",
+  "yue": "（冇舊記錄）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/main.gd:266",
+    "ctx": "if d == null: return \"（冇舊記錄）\""
+   },
+   {
+    "at": "ui/main.gd:268",
+    "ctx": "if fs.is_empty(): return \"（冇舊記錄）\""
+   }
+  ]
+ },
+ {
+  "key": "ui.4c8aef495d",
+  "zh": "（讀不到舊記錄）",
+  "yue": "（讀唔到舊記錄）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/main.gd:271",
+    "ctx": "if f == null: return \"（讀唔到舊記錄）\""
+   }
+  ]
+ },
+ {
+  "key": "ui.a6995b4617",
+  "zh": "上次開遊戲在「%s」這一步閃退／卡住。%s\n請截圖這一頁給開發者，然後選擇開啟方式：",
+  "yue": "上次開遊戲喺「%s」呢一步閃退／卡住。%s\n請截圖呢版俾開發者，然後揀點開：",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "ui/main.gd:281",
+    "ctx": "var h = Label.new(); h.text = \"上次開遊戲喺「%s」呢一步閃退／卡住。%s\\n請截圖呢版俾開發者，然後揀點開：\" % [prev, \"\\n（已自動轉用安全畫面模式）\" if G.safe_gfx else \"\"]"
+   }
+  ]
+ },
+ {
+  "key": "ui.2b3918f6a2",
+  "zh": "用安全畫面模式開啟（角色沒有骨架動畫）",
+  "yue": "用安全畫面模式開（角色冇骨架動畫）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/main.gd:287",
+    "ctx": "var b3 = Button.new(); b3.text = \"用安全畫面模式開（角色冇骨架動畫）\"; b3.custom_minimum_size = Vector2(0, 44); vb.add_child(b3)"
+   }
+  ]
+ },
+ {
+  "key": "ui.c5f83b91c4",
+  "zh": "暫時用新存檔試開（舊存檔會保留，不會刪除）",
+  "yue": "暫時用新存檔試開（舊存檔會保留，唔會刪）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/main.gd:289",
+    "ctx": "var b2 = Button.new(); b2.text = \"暫時用新存檔試開（舊存檔會保留，唔會刪）\"; b2.custom_minimum_size = Vector2(0, 44); vb.add_child(b2)"
+   }
+  ]
+ },
+ {
+  "key": "ui.979c8e2743",
+  "zh": "（沒有記錄檔）",
+  "yue": "（冇記錄檔）",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/main.gd:318",
+    "ctx": "if f == null: return \"（冇記錄檔）\""
+   }
+  ]
+ },
+ {
+  "key": "ui.859d2790b0",
+  "zh": "開機卡住了，請截圖給開發者：\n",
+  "yue": "開機卡住咗，請截圖俾開發者：\n",
+  "speaker": "",
+  "flags": [
+   "concat_fragment"
+  ],
+  "refs": [
+   {
+    "at": "ui/main.gd:340",
+    "ctx": "_boot_diag = Label.new(); _boot_diag.text = \"開機卡住咗，請截圖俾開發者：\\n\" + log_tail(30)"
+   }
+  ]
+ },
+ {
+  "key": "ui.f516dd5662",
+  "zh": "原本村子裡的建築已經搬進大地圖下方的「營地」（紙紮大屋後面，拔營時一起抬走），在大地圖上直接點就能用；這裡是清單捷徑。它們的等級會跟著移動村進度自動提升（只升不降），也可以照舊用棺材板和冥幣升級。",
+  "yue": "原本條村嘅建築已經搬咗入大地圖底嘅「營地」（紙紮大屋後面，拔營一齊抬走），喺大地圖直接撳就用得；呢度係清單捷徑。佢哋嘅等級會跟住移動村進度自動升（只升唔跌），亦可以照舊用棺材板同冥幣升。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/main.gd:883",
+    "ctx": "_p(\"原本條村嘅建築已經搬咗入大地圖底嘅「營地」（紙紮大屋後面，拔營一齊抬走），喺大地圖直接撳就用得；呢度係清單捷徑。佢哋嘅等級會跟住移動村進度自動升（只升唔跌），亦可以照舊用棺材板同冥幣升。\" if DB.lang == \"yue\" else \"原本村子的建築已經搬進大地圖底部的「營地」（紙紮大屋後面，拔營一起搬走"
+   }
+  ]
+ },
+ {
+  "key": "ui.81dee23bea",
+  "zh": "已切回舊村子畫面。在「劇情」頁可以切回移動村。",
+  "yue": "已轉返舊村子畫面。喺「劇情」頁可以轉返移動村。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/main.gd:892",
+    "ctx": "sw.pressed.connect(func(): close_sheet(); set_mv(false); show_toast(\"已轉返舊村子畫面。喺「劇情」頁可以轉返移動村。\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.582afeb0e0",
+  "zh": "新鬼圖鑑：已收服 %d/%d。未收服的會註明在哪裡出沒。",
+  "yue": "新鬼圖鑑：已收服 %d/%d。未收服的會寫低喺邊度出沒。",
+  "speaker": "",
+  "flags": [
+   "concat_fragment",
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "ui/menus/menus.gd:392",
+    "ctx": "_p(\"新鬼圖鑑：已收服 %d/%d。未收服的會寫低喺邊度出沒。\" % [int(J.num(d.got)), int(J.num(d.total))], 14)"
+   }
+  ]
+ },
+ {
+  "key": "ui.b74a3d975f",
+  "zh": "投胎辦事處：在職員工不可投胎，請先辭職。",
+  "yue": "投胎辦事處：在職員工唔可以投胎，請先辭職。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/nv_village.gd:767",
+    "ctx": "var lines = [[\"投胎辦事處：今日輪候人數「好多」。請先拎籌。\", \"投胎辦事處：今日輪候人數「很多」。請先取號。\"], [\"投胎辦事處：第二志願「做貓」已經額滿。\", \"投胎辦事處：第二志願「做貓」已經額滿。\"], [\"投胎辦事處：在職員工唔可以投胎，請先辭職。\", \"投胎辦事處：在職員工不能投胎，請先辭"
+   }
+  ]
+ },
+ {
+  "key": "ui.1701c28d01",
+  "zh": "嚇跑燒貨人才算數；分數越高，他燒下來的越多。",
+  "yue": "嚇走燒貨人先算數；分數越高，佢燒落嚟越多。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/scare_select/sc_select.gd:174",
+    "ctx": "var t = _rich(\"[b]%s[/b]\\n[font_size=11]%s[/font_size]\" % [L(\"今晚揀邊張燒貨單\"), L(\"嚇走燒貨人先算數；分數越高，佢燒落嚟越多。\")], 14, UIKit.INKTXT)"
+   }
+  ]
+ },
+ {
+  "key": "ui.44f677adbb",
+  "zh": "照常嚇人存分數，沒有人燒東西。",
+  "yue": "照舊嚇人儲分，冇人燒嘢。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/scare_select/sc_select.gd:187",
+    "ctx": "var r0 = _rich(\"[b]%s[/b]%s\\n[font_size=11]%s[/font_size]\" % [L(\"自由夜班\"), \"　✓\" if on else \"\", L(\"照舊嚇人儲分，冇人燒嘢。\")], 13, UIKit.INKTXT)"
+   }
+  ]
+ },
+ {
+  "key": "ui.3b2763a259",
+  "zh": "選今晚帶哪幾隻鬼：招式剛好是對方怕的東西，才嚇得到人。阿福一定要去，另外最多帶{n}隻。",
+  "yue": "揀今晚帶邊幾隻鬼：招式啱佢哋怕嘅嘢，先嚇得到人。阿福一定去，另外最多帶{n}隻。",
+  "speaker": "",
+  "flags": [
+   "placeholder"
+  ],
+  "refs": [
+   {
+    "at": "ui/scare_select/sc_select.gd:58",
+    "ctx": "b.add_child(_rich(\"%s。%s\" % [L(site.name), Lf(\"揀今晚帶邊幾隻鬼：招式啱佢哋怕嘅嘢，先嚇得到人。阿福一定去，另外最多帶{n}隻。\", {\"n\": _cn(_max())})], 13, UIKit.INKTXT))"
+   },
+   {
+    "at": "native/scare_squad.gd:448",
+    "ctx": "var h = \"<p class=\\\"desc\\\">%s。%s</p>\" % [J.str(J.gp(site, \"name\")), Lf(\"揀今晚帶邊幾隻鬼：招式啱佢哋怕嘅嘢，先嚇得到人。阿福一定去，另外最多帶{n}隻。\", {\"n\": CN[int(max_sq())]})]"
+   }
+  ]
+ },
+ {
+  "key": "ui.c3f2240a76",
+  "zh": "部分曲目由 MiniMax-Music3 生成",
+  "yue": "",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/settings/settings_panel.gd:302",
+    "ctx": "_row(\"音樂\", _val(\"部分曲目由 MiniMax-Music3 生成\"))"
+   }
+  ]
+ },
+ {
+  "key": "ui.aa04a6a896",
+  "zh": "沒有未讀訊息",
+  "yue": "冇未讀訊息",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/whatsapp.gd:387",
+    "ctx": "var e = lab(\"冇未讀訊息\" if chip_on == 1 else \"冇群組\", 14, SUB); e.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; e.custom_minimum_size.y = 80; e.vertical_alignme"
+   }
+  ]
+ },
+ {
+  "key": "ui.2d6fa46a78",
+  "zh": "沒有群組",
+  "yue": "冇群組",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/whatsapp.gd:387",
+    "ctx": "var e = lab(\"冇未讀訊息\" if chip_on == 1 else \"冇群組\", 14, SUB); e.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; e.custom_minimum_size.y = 80; e.vertical_alignme"
+   }
+  ]
+ },
+ {
+  "key": "ui.99412dc6e5",
+  "zh": "訊息已採用陰陽兩界加密。活人無法讀取，集團主席也不行。",
+  "yue": "訊息已陰陽兩界加密。活人無法讀取，集團主席都唔得。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/whatsapp.gd:717",
+    "ctx": "var ltx = lab(\"🔒 \" + (\"訊息和通話皆已端對端加密。對話以外的人（包括 ApaKhabar）都無法讀取或收聽。\" if _pre() else (\"訊息已陰陽兩界加密。活人無法讀取，集團主席都唔得。\" if DB.lang == \"yue\" else \"訊息已陰陽兩界加密。活人無法讀取，集團主席也不"
+   }
+  ]
+ },
+ {
+  "key": "ui.b31667a7eb",
+  "zh": "這裡還被濃霧封住。總部說之後會開發，敬請期待。",
+  "yue": "呢度仲俾濃霧封住。總部話遲啲會開發，敬請期待。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/world_map/wm_run.gd:216",
+    "ctx": "_info_title(L(\"保留地\"), \"\"); _info_p(L(\"呢度仲俾濃霧封住。總部話遲啲會開發，敬請期待。\")); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.0b16d0b617",
+  "zh": "這塊地還被濃霧封住，晚點再來",
+  "yue": "呢塊地仲俾濃霧封住，遲啲再嚟",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/world_map/wm_run.gd:230",
+    "ctx": "if e.get(\"res\"): _toast(L(\"呢塊地仲俾濃霧封住，遲啲再嚟\")); return"
+   }
+  ]
+ },
+ {
+  "key": "ui.da4897a50e",
+  "zh": "點地圖上的木牌，選今晚要去哪裡。",
+  "yue": "撳地圖上嘅木牌，揀今晚去邊度。",
+  "speaker": "",
+  "flags": [],
+  "refs": [
+   {
+    "at": "ui/world_map/wm_run.gd:242",
+    "ctx": "var l = UIKit.label(L(\"撳地圖上嘅木牌，揀今晚去邊度。\"), 15, Color(\"#a8957f\")); l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; l.size_flags_vertical = Control.SIZE_EXPA"
+   }
+  ]
+ }
+]

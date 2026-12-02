@@ -1,0 +1,400 @@
+#500 ui.09744c790d [] 
+  ZH: '系'
+  YUE: ''
+  @game/soul/soul_codex.gd:113: body.add_child(_rich(L("系", "系"), 16, DIM))
+#501 ui.a1a2f40c78 [] 
+  ZH: '顯示 %d 格\u3000按格子看詳情'
+  YUE: '顯示 %d 格\u3000撳格仔睇詳情'
+  @game/soul/soul_codex.gd:121: body.add_child(_rich(L("顯示 %d 格　撳格仔睇詳情", "顯示 %d 格　按格子看詳情") % lst.size(), 15, DIM))
+#502 ui.3cf77f2973 [] 
+  ZH: '這個篩選沒有鬼。'
+  YUE: '呢個篩選冇鬼。'
+  @game/soul/soul_codex.gd:136: if lst.is_empty(): body.add_child(_rich(L("呢個篩選冇鬼。", "這個篩選沒有鬼。"), 17, DIM))
+#503 ui.f31921c839 [] 
+  ZH: '主角 Lv%d'
+  YUE: ''
+  @game/soul/soul_codex.gd:225: "own": line = (SOUL.L("主角 Lv%d", "主角 Lv%d") % lv) if k == "afu" else ("Lv%d　%s" % [lv, SOUL.rank_name(rk)])
+#504 ui.dc548223f0 [] 
+  ZH: '已遇見'
+  YUE: ''
+  @game/soul/soul_codex.gd:227: "seen": line = SOUL.L("已遇見", "已遇見")
+#505 ui.37b929a784 [] 
+  ZH: '第%d章'
+  YUE: ''
+  @game/soul/soul_codex.gd:228: "unseen": line = SOUL.L("第%d章", "第%d章") % maxi(1, int(S2.entry(k).get("ch", 1)))
+#506 ui.4b36384d20 [] 
+  ZH: '← 返回圖鑑'
+  YUE: ''
+  @game/soul/soul_codex.gd:286: var bk = _btn(L("← 返回圖鑑", "← 返回圖鑑"), "", true, func(): view = "grid"; render(), 17, 44); bk.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+#507 ui.ea0d8f587d [] 
+  ZH: '%s系'
+  YUE: ''
+  @game/soul/soul_codex.gd:311: vb.add_child(_rich("[color=#%s][b]%s[/b][/color]%s　%s" % [UP.tag_col(k).darkened(0.15).to_html(false), UP.tag_name(k) if pin != "主" else L("主角", "主角"), ("　[colo
+#508 ui.4f5951b397 [concat_fragment,placeholder] 
+  ZH: '[color=%s][b]【%s】%s%s[/b][/color]\u3000[color=%s][b]%s[/b][/color]\u3000%s系'
+  YUE: ''
+  @game/soul/soul_codex.gd:315: vb.add_child(_rich("[color=%s][b]【%s】%s%s[/b][/color]　[color=%s][b]%s[/b][/color]　%s系" % [str(ci.col), str(ci.zh), RO.T(ci.full), ("・" + sb0) if sb0 != "" else 
+#509 ui.ebd28bd536 [] 
+  ZH: '\u3000另有【毒】：每打三下令敵人中毒。'
+  YUE: ''
+  @game/soul/soul_codex.gd:316: vb.add_child(_rich(RO.T(ci.desc) + ((RO.T(["　另有【毒】：每打三下令敵人中毒。", "　另有【毒】：每打三下讓敵人中毒。"])) if RO.has_poison(k) else ""), 14))
+#510 ui.dc543895d8 [] 
+  ZH: '\u3000另有【毒】：每打三下讓敵人中毒。'
+  YUE: ''
+  @game/soul/soul_codex.gd:316: vb.add_child(_rich(RO.T(ci.desc) + ((RO.T(["　另有【毒】：每打三下令敵人中毒。", "　另有【毒】：每打三下讓敵人中毒。"])) if RO.has_poison(k) else ""), 14))
+#511 ui.73a124f8db [] 
+  ZH: '地區：%s'
+  YUE: ''
+  @game/soul/soul_codex.gd:318: if reg != "": vb.add_child(_rich(L("地區：%s", "地區：%s") % reg, 16, DIM))
+#512 ui.9324530a57 [] 
+  ZH: '傳聞'
+  YUE: ''
+  @game/soul/soul_codex.gd:326: _h(body, L("傳聞", "傳聞"))
+#513 ui.5a3ccf149b [] 
+  ZH: '出沒地點'
+  YUE: ''
+  @game/soul/soul_codex.gd:328: _h(body, L("出沒地點", "出沒地點"))
+#514 ui.e7945fe400 [] 
+  ZH: '打贏他就知道他是誰。'
+  YUE: '打贏佢就知道佢係邊個。'
+  @game/soul/soul_codex.gd:330: body.add_child(_rich(L("打贏佢就知道佢係邊個。", "打贏他就知道他是誰。"), 16, DIM))
+#515 ui.eb9d53ce7f [] 
+  ZH: '能力'
+  YUE: ''
+  @game/soul/soul_codex.gd:334: _h(body, L("能力", "能力"))
+#516 ui.d8d7abba34 [] 
+  ZH: '技能七層'
+  YUE: ''
+  @game/soul/soul_codex.gd:344: _h(body, L("技能七層", "技能七層"))
+#517 ui.f395cd2814 [] 
+  ZH: '標籤'
+  YUE: ''
+  @game/soul/soul_codex.gd:350: _h(body, L("標籤", "標籤"))
+#518 ui.ffbeae5ca6 [] 
+  ZH: '做敵人時的機制：%s'
+  YUE: '做敵人時嘅機制：%s'
+  @game/soul/soul_codex.gd:359: if mech is Array and mech.size(): body.add_child(_rich(L("做敵人時嘅機制：%s", "做敵人時的機制：%s") % "、".join(mech), 15, DIM))
+#519 ui.964f83d51f [] 
+  ZH: '%s系：怕%s；不怕%s'
+  YUE: '%s系：怕%s；唔怕%s'
+  @game/soul/soul_codex.gd:365: body.add_child(_rich(L("%s系：怕%s；唔怕%s", "%s系：怕%s；不怕%s") % [sysn, "、".join(fear), str(SC.get(str(sd.imm), sd.imm))], 15, DIM))
+#520 ui.7747ae9b54 [] 
+  ZH: '出處'
+  YUE: ''
+  @game/soul/soul_codex.gd:367: _h(body, L("出處", "出處"))
+#521 ui.dc262331c5 [] 
+  ZH: '落魄村原創。'
+  YUE: ''
+  @game/soul/soul_codex.gd:370: body.add_child(_rich(str(DB.N(lore)) if lore != "" else L("落魄村原創。", "落魄村原創。"), 17))
+#522 ui.8a19003cca [] 
+  ZH: '台詞'
+  YUE: ''
+  @game/soul/soul_codex.gd:376: _h(body, L("台詞", "台詞"))
+#523 ui.2da9c55e2e [] 
+  ZH: '魂魄'
+  YUE: ''
+  @game/soul/soul_codex.gd:380: _h(body, L("魂魄", "魂魄"))
+#524 ui.7e972fb540 [] 
+  ZH: '升職魂魄 %d/%d（下一級：%s）'
+  YUE: ''
+  @game/soul/soul_codex.gd:383: if r2 < SOUL.RANK_MAX: body.add_child(_rich(L("升職魂魄 %d/%d（下一級：%s）", "升職魂魄 %d/%d（下一級：%s）") % [SOUL.souls(k), SOUL.rank_cost(k, r2 + 1), SOUL.rank_name(r2 + 1)], 
+#525 ui.2e6c84744d [] 
+  ZH: '已經是合夥人：魂魄自動化成散魂'
+  YUE: '已經係合夥人：魂魄自動化成散魂'
+  @game/soul/soul_codex.gd:384: else: body.add_child(_rich(L("已經係合夥人：魂魄自動化成散魂", "已經是合夥人：魂魄自動化成散魂"), 17))
+#526 ui.8a5157ab68 [] 
+  ZH: '劇情鬼：跟主線加入；魂魄留著升職（%d）'
+  YUE: '劇情鬼：跟主線加入；魂魄留嚟升職（%d）'
+  @game/soul/soul_codex.gd:385: elif SOUL.story(k) and not J.t(SOUL.st().got.get(k)): body.add_child(_rich(L("劇情鬼：跟主線加入；魂魄留嚟升職（%d）", "劇情鬼：跟主線加入；魂魄留著升職（%d）") % SOUL.souls(k), 17))
+#527 ui.7a4c312833 [] 
+  ZH: '招降魂魄 %d/%d'
+  YUE: ''
+  @game/soul/soul_codex.gd:386: else: body.add_child(_rich(L("招降魂魄 %d/%d", "招降魂魄 %d/%d") % [SOUL.souls(k), SOUL.need_of(k)], 17))
+#528 ui.0bfbd80831 [] 
+  ZH: '魂魄來源'
+  YUE: ''
+  @game/soul/soul_codex.gd:387: _h(body, L("魂魄來源", "魂魄來源"))
+#529 ui.6b2920df50 [] 
+  ZH: '名鬼圖鑑 %d/%d'
+  YUE: ''
+  @game/soul/soul_codex.gd:39: var a = _btn(L("名鬼圖鑑 %d/%d", "名鬼圖鑑 %d/%d") % [S2.got_n(), S2.total()] + ("・領獎" if _ms_can() > 0 else ""), "gold", true, func(): open(), 17, 46)
+#530 ui.481c9e2b0d [] 
+  ZH: '・領獎'
+  YUE: ''
+  @game/soul/soul_codex.gd:39: var a = _btn(L("名鬼圖鑑 %d/%d", "名鬼圖鑑 %d/%d") % [S2.got_n(), S2.total()] + ("・領獎" if _ms_can() > 0 else ""), "gold", true, func(): open(), 17, 46)
+#531 ui.429fed3de6 [] 
+  ZH: '去出擊'
+  YUE: ''
+  @game/soul/soul_codex.gd:395: var b = _btn(L("去出擊", "去出擊"), "gold", true, func(): SUI.go_camp(e), 17, 46); b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; bb.add_child(b)
+#532 ui.c7466854be [] 
+  ZH: '去祭壇'
+  YUE: ''
+  @game/soul/soul_codex.gd:400: var b2 = _btn(L("去祭壇", "去祭壇"), "", true, func():
+#533 ui.bc907abec1 [] 
+  ZH: '返回圖鑑'
+  YUE: ''
+  @game/soul/soul_codex.gd:405: var bk = _btn(L("返回圖鑑", "返回圖鑑"), "", true, func(): view = "grid"; render(), 17, 44)
+#534 ui.cb1664320c [] 
+  ZH: '已招降'
+  YUE: ''
+  @game/soul/soul_codex.gd:413: "own": return L("已招降", "已招降") if k != "afu" else L("主角", "主角")
+#535 ui.bf79ba3131 [] 
+  ZH: '有魂魄 %d/%d，未招降'
+  YUE: ''
+  @game/soul/soul_codex.gd:414: "prog": return L("有魂魄 %d/%d，未招降", "有魂魄 %d/%d，未招降") % [SOUL.souls(k), SOUL.need_of(k)]
+#536 ui.539b604e49 [] 
+  ZH: '已遇見，還沒有魂魄'
+  YUE: '已遇見，未有魂魄'
+  @game/soul/soul_codex.gd:415: "seen": return L("已遇見，未有魂魄", "已遇見，還沒有魂魄")
+#537 ui.f46a680168 [] 
+  ZH: '未遇見'
+  YUE: ''
+  @game/soul/soul_codex.gd:416: return L("未遇見", "未遇見")
+#538 ui.c1d7ddfd30 [] 
+  ZH: '王座重遊'
+  YUE: ''
+  @game/soul/soul_codex.gd:42: var b = _btn(L("王座重遊", "王座重遊") + ("・%d" % nk if nk > 0 else ""), "", true, func(): open_throne(), 17, 46)
+#539 ui.e9c126a5d7 [] 
+  ZH: '有人說在野外見過他'
+  YUE: '有人話喺野外見過佢'
+  @game/soul/soul_codex.gd:421: if s == "": s = L("有人話喺野外見過佢", "有人說在野外見過他")
+#540 ui.f0304918c4 [] 
+  ZH: '第%d章・%s Lv.%d（%s）'
+  YUE: ''
+  @game/soul/soul_codex.gd:432: o.append(L("第%d章・%s Lv.%d（%s）", "第%d章・%s Lv.%d（%s）") % [int(e.c) + 1, ZDm.T(SOm.RING_NAME[SOUL.ri(e.ring)]), int(e.lv), L("主魂", "主魂") if x.pri else L("副魂", "副魂"
+#541 ui.1f3c432d86 [] 
+  ZH: '主魂'
+  YUE: ''
+  @game/soul/soul_codex.gd:432: o.append(L("第%d章・%s Lv.%d（%s）", "第%d章・%s Lv.%d（%s）") % [int(e.c) + 1, ZDm.T(SOm.RING_NAME[SOUL.ri(e.ring)]), int(e.lv), L("主魂", "主魂") if x.pri else L("副魂", "副魂"
+#542 ui.3143646ae6 [] 
+  ZH: '副魂'
+  YUE: ''
+  @game/soul/soul_codex.gd:432: o.append(L("第%d章・%s Lv.%d（%s）", "第%d章・%s Lv.%d（%s）") % [int(e.c) + 1, ZDm.T(SOm.RING_NAME[SOUL.ri(e.ring)]), int(e.lv), L("主魂", "主魂") if x.pri else L("副魂", "副魂"
+#543 ui.69e40afe29 [] 
+  ZH: '王座重遊（主線 %s）每日 +%d'
+  YUE: ''
+  @game/soul/soul_codex.gd:437: if not kd.is_empty(): o.append(L("王座重遊（主線 %s）每日 +%d", "王座重遊（主線 %s）每日 +%d") % [str(kd.sid), S2.THRONE_SOULS])
+#544 ui.922252857d [] 
+  ZH: '劇情：跟主線加入'
+  YUE: ''
+  @game/soul/soul_codex.gd:440: if SOUL.story(k): return L("劇情：跟主線加入", "劇情：跟主線加入")
+#545 ui.bc693630bc [] 
+  ZH: '第%d章（據點未開放）'
+  YUE: ''
+  @game/soul/soul_codex.gd:441: return L("第%d章（據點未開放）", "第%d章（據點未開放）") % maxi(1, ch)
+#546 ui.baad57f0fe [] 
+  ZH: '打敗過的劇情王，每天可以回王座再挑戰一次：難度是當時王戰 ×1.1，打贏掉該王魂魄 +%d（留著升職）。每天 05:00 重置。'
+  YUE: '打低過嘅劇情王，每日可以返去王座再挑戰一次：難度係當日王戰 ×1.1，打贏掉該王魂魄 +%d（留嚟升職）。每日 05:00 重置。'
+  @game/soul/soul_codex.gd:491: body.add_child(_rich(L("打低過嘅劇情王，每日可以返去王座再挑戰一次：難度係當日王戰 ×1.1，打贏掉該王魂魄 +%d（留嚟升職）。每日 05:00 重置。", "打敗過的劇情王，每天可以回王座再挑戰一次：難度是當時王戰 ×1.1，打贏掉該王魂魄 +%d（留著升職）。每天 05:00 重置。") 
+#547 ui.7561164143 [] 
+  ZH: '主線 %s'
+  YUE: ''
+  @game/soul/soul_codex.gd:504: vb.add_child(_rich("[b]%s[/b]　[font_size=15][color=#6e5838]%s[/color][/font_size]" % [str(kd.name), L("主線 %s", "主線 %s") % str(kd.sid)], 19))
+#548 ui.f4eab04b9a [] 
+  ZH: '魂魄：%s\u3000每次 +%d'
+  YUE: ''
+  @game/soul/soul_codex.gd:507: vb.add_child(_rich(L("魂魄：%s　每次 +%d", "魂魄：%s　每次 +%d") % ["、".join(soul_t), S2.THRONE_SOULS], 16))
+#549 ui.577950240d [] 
+  ZH: '難度：原王戰 ×%.1f（敵人血、攻 ×%.2f）'
+  YUE: ''
+  @game/soul/soul_codex.gd:508: vb.add_child(_rich(L("難度：原王戰 ×%.1f（敵人血、攻 ×%.2f）", "難度：原王戰 ×%.1f（敵人血、攻 ×%.2f）") % [S2.THRONE_MUL, S2.throne_mul(kd)], 15, DIM))
+#550 ui.753056a85b [] 
+  ZH: '挑戰'
+  YUE: ''
+  @game/soul/soul_codex.gd:512: var b = _btn(L("挑戰", "挑戰") if c.ok else (L("今日已挑戰", "今日已挑戰") if c.why == "done" else L("挑戰", "挑戰")), "gold", c.ok, func():
+#551 ui.8a2a576905 [] 
+  ZH: '今日已挑戰'
+  YUE: ''
+  @game/soul/soul_codex.gd:512: var b = _btn(L("挑戰", "挑戰") if c.ok else (L("今日已挑戰", "今日已挑戰") if c.why == "done" else L("挑戰", "挑戰")), "gold", c.ok, func():
+#552 ui.41f50c7301 [] 
+  ZH: '還沒有劇情王。'
+  YUE: '未有劇情王。'
+  @game/soul/soul_codex.gd:521: if not any: body.add_child(_rich(L("未有劇情王。", "還沒有劇情王。"), 17, DIM))
+#553 ui.c9eba0e974 [] 
+  ZH: '小紙、孟婆、天花姐沒有王戰：他們的魂魄靠野外據點副魂。'
+  YUE: '小紙、孟婆、天花姐冇王戰：佢哋嘅魂魄靠野外據點副魂。'
+  @game/soul/soul_codex.gd:522: body.add_child(_rich(L("小紙、孟婆、天花姐冇王戰：佢哋嘅魂魄靠野外據點副魂。", "小紙、孟婆、天花姐沒有王戰：他們的魂魄靠野外據點副魂。"), 15, DIM))
+#554 ui.598b537c01 [] 
+  ZH: '名鬼圖鑑'
+  YUE: ''
+  @game/soul/soul_codex.gd:56: Menus._begin(L("名鬼圖鑑", "名鬼圖鑑"), "soul_codex", func(): pass)
+#555 ui.25bd734b47 [] 
+  ZH: '已招降 [b]%d[/b]/%d\u3000每 10 隻一個獎'
+  YUE: ''
+  @game/soul/soul_codex.gd:87: body.add_child(_rich(L("已招降 [b]%d[/b]/%d　每 10 隻一個獎", "已招降 [b]%d[/b]/%d　每 10 隻一個獎") % [n, S2.total()], 18))
+#556 ui.b97d79915f [] 
+  ZH: '完成獎：已領 %d/%d'
+  YUE: ''
+  @game/soul/soul_codex.gd:92: var t = L("完成獎：已領 %d/%d", "完成獎：已領 %d/%d") % [gotn, ml.size()]
+#557 ui.a926a597c4 [] 
+  ZH: '\u3000下一個 %d 隻（差 %d）'
+  YUE: ''
+  @game/soul/soul_codex.gd:93: if nx.size(): t += L("　下一個 %d 隻（差 %d）", "　下一個 %d 隻（差 %d）") % [int(nx[0].m), int(nx[0].m) - n]
+#558 ui.c85be0879e [] 
+  ZH: '領「年度員工大合照」（%d 隻）：散魂 +%d、紫箱'
+  YUE: ''
+  @game/soul/soul_codex.gd:98: var b = _btn(L("領「年度員工大合照」（%d 隻）：散魂 +%d、紫箱", "領「年度員工大合照」（%d 隻）：散魂 +%d、紫箱") % [mm, S2.MS_SAN], "gold", true, func():
+#559 ui.64bef9bd16 [] 
+  ZH: '今日怨氣：滿（還有 %d 次全數）'
+  YUE: '今日怨氣：滿（仲有 %d 次全數）'
+  @game/soul/soul_data.gd:158: if n < 2: return L("今日怨氣：滿（仲有 %d 次全數）", "今日怨氣：滿（還有 %d 次全數）") % (2 - n)
+#560 ui.dced5844ce [] 
+  ZH: '今日怨氣：半（魂魄 ×½，換個據點吧）'
+  YUE: '今日怨氣：半（魂魄 ×½，換個據點啦）'
+  @game/soul/soul_data.gd:159: if n == 2: return L("今日怨氣：半（魂魄 ×½，換個據點啦）", "今日怨氣：半（魂魄 ×½，換個據點吧）")
+#561 ui.09c13692c4 [] 
+  ZH: '今日怨氣：散（魂魄 ×¼，明天 05:00 回復）'
+  YUE: '今日怨氣：散（魂魄 ×¼，聽日 05:00 回復）'
+  @game/soul/soul_data.gd:160: return L("今日怨氣：散（魂魄 ×¼，聽日 05:00 回復）", "今日怨氣：散（魂魄 ×¼，明天 05:00 回復）")
+#562 ui.0595a12058 [] 
+  ZH: '試用'
+  YUE: ''
+  @game/soul/soul_data.gd:22: const RANK_NAME := [["試用", "試用"], ["正式", "正式"], ["主任", "主任"], ["經理", "經理"], ["總監", "總監"], ["合夥人", "合夥人"]]
+#563 ui.5647c2e047 [] 
+  ZH: '正式'
+  YUE: ''
+  @game/soul/soul_data.gd:22: const RANK_NAME := [["試用", "試用"], ["正式", "正式"], ["主任", "主任"], ["經理", "經理"], ["總監", "總監"], ["合夥人", "合夥人"]]
+#564 ui.4876fe13c5 [] 
+  ZH: '主任'
+  YUE: ''
+  @game/soul/soul_data.gd:22: const RANK_NAME := [["試用", "試用"], ["正式", "正式"], ["主任", "主任"], ["經理", "經理"], ["總監", "總監"], ["合夥人", "合夥人"]]
+#565 ui.714e295bd1 [] 
+  ZH: '合夥人'
+  YUE: ''
+  @game/soul/soul_data.gd:22: const RANK_NAME := [["試用", "試用"], ["正式", "正式"], ["主任", "主任"], ["經理", "經理"], ["總監", "總監"], ["合夥人", "合夥人"]]
+#566 ui.f5aa2af56e [] 
+  ZH: '%s +%d（→散魂 %d）'
+  YUE: ''
+  @game/soul/soul_data.gd:304: if int(g.to_san) > 0: return L("%s +%d（→散魂 %d）", "%s +%d（→散魂 %d）") % [gname(k), int(g.n), int(g.to_san)] + tag
+#567 ui.77a9ac4f8f [] 
+  ZH: '（首殺必掉）'
+  YUE: ''
+  @game/soul/soul_data.gd:334: if ms.first: parts.append(_gain_txt(gg) + L("（首殺必掉）", "（首殺必掉）"))
+#568 ui.f922311ef2 [] 
+  ZH: '名鬼請假中，這場沒有主魂'
+  YUE: '名鬼請假緊，今場冇主魂'
+  @game/soul/soul_data.gd:337: if was_away and k != "" and not PO.is_post(e): parts.append(L("名鬼請假緊，今場冇主魂", "名鬼請假中，這場沒有主魂")); out["away"] = true
+#569 ui.65d128f31d [] 
+  ZH: '（副）'
+  YUE: ''
+  @game/soul/soul_data.gd:373: parts.append(_gain_txt(g2, L("（副）", "（副）")))
+#570 ui.9b706c1c54 [] 
+  ZH: '散魂 +%d'
+  YUE: ''
+  @game/soul/soul_data.gd:378: parts.append(L("散魂 +%d", "散魂 +%d") % sn)
+#571 ui.07d1fa4436 [] 
+  ZH: '（打得好 +%d）'
+  YUE: ''
+  @game/soul/soul_data.gd:383: if good and k != "" and guard_live(e) and (not v2 or (out.has("tier") and not J.t(out.get("first_kill")))): line += L("（打得好 +%d）", "（打得好 +%d）") % GOOD_BONUS
+#572 ui.098dee2ca7 [] 
+  ZH: '（怨氣已散 ×%s）'
+  YUE: ''
+  @game/soul/soul_data.gd:384: if mul < 0.99: line += L("（怨氣已散 ×%s）", "（怨氣已散 ×%s）") % ("½" if mul >= 0.5 else "¼")
+#573 ui.cd44c16821 [] 
+  ZH: '%s魂魄夠了！回祭壇招降'
+  YUE: '%s魂魄夠喇！返祭壇招降'
+  @game/soul/soul_data.gd:387: for kk in out.ready: line += "　" + L("%s魂魄夠喇！返祭壇招降", "%s魂魄夠了！回祭壇招降") % gname(kk)
+#574 ui.87b78d8ad7 [] 
+  ZH: '散魂 +%d（首次通關）'
+  YUE: ''
+  @game/soul/soul_data.gd:439: return L("散魂 +%d（首次通關）", "散魂 +%d（首次通關）") % STAGE_SAN
+#575 ui.d60693e281 [] 
+  ZH: '壽包就好，最重要是心意。'
+  YUE: '壽包就得，最緊要係心意。'
+  @game/soul/soul_data.gd:457: return ["buns", L("壽包就得，最緊要係心意。", "壽包就好，最重要是心意。")]
+#576 ui.d7d91138d1 [] 
+  ZH: '%s品・職級：%s'
+  YUE: ''
+  @game/soul/soul_data.gd:588: var t = L("%s品・職級：%s", "%s品・職級：%s") % [pin(k), rank_name(r)]
+#577 ui.b6babb159a [] 
+  ZH: '\u3000升職魂魄 %d/%d'
+  YUE: ''
+  @game/soul/soul_data.gd:589: if r < RANK_MAX: t += L("　升職魂魄 %d/%d", "　升職魂魄 %d/%d") % [souls(k), rank_cost(k, r + 1)]
+#578 ui.9665b16ea4 [] 
+  ZH: '%d 隻老員工按年資升職'
+  YUE: ''
+  @game/soul/soul_data.gd:621: if nrk > 0: lines.append(L("%d 隻老員工按年資升職", "%d 隻老員工按年資升職") % nrk)
+#579 ui.7c6e347133 [] 
+  ZH: '補發魂魄 %d 隻'
+  YUE: ''
+  @game/soul/soul_data.gd:646: if nsh > 0: lines.append(L("補發魂魄 %d 隻", "補發魂魄 %d 隻") % nsh)
+#580 ui.4eaf5f1e2a [] 
+  ZH: '散魂 %d'
+  YUE: ''
+  @game/soul/soul_data.gd:662: lines.append(L("散魂 %d", "散魂 %d") % (STAGE_SAN * nst))
+#581 ui.102ed05007 [] 
+  ZH: '%s的黃紙還在祭壇：可以重新招魂'
+  YUE: '%s嘅黃紙仲喺祭壇：可以重新招魂'
+  @game/soul/soul_data.gd:677: lines.append(L("%s嘅黃紙仲喺祭壇：可以重新招魂", "%s的黃紙還在祭壇：可以重新招魂") % gname(k))
+#582 ui.e9bdfbb964 [] 
+  ZH: '【祭壇開張】'
+  YUE: ''
+  @game/soul/soul_data.gd:681: if lines.size() > 0: pending_toast = L("【祭壇開張】", "【祭壇開張】") + "；".join(lines)
+#583 ui.7209b8718e [] 
+  ZH: '祭壇（招魂台）'
+  YUE: ''
+  @game/soul/soul_data.gd:689: b.altar["name"] = L("祭壇（招魂台）", "祭壇（招魂台）")
+#584 ui.8eeb383ba0 [] 
+  ZH: '收集魂魄招降名鬼、替他們升職；也可以花冥幣與壽包招雜鬼。'
+  YUE: '收集魂魄招降名鬼、幫佢哋升職；仲可以花冥幣同壽包招雜鬼。'
+  @game/soul/soul_data.gd:690: b.altar["desc"] = L("收集魂魄招降名鬼、幫佢哋升職；仲可以花冥幣同壽包招雜鬼。", "收集魂魄招降名鬼、替他們升職；也可以花冥幣與壽包招雜鬼。")
+#585 ui.abbbbeda9d [] 
+  ZH: '【%s】再交給你 %d 隻魂魄（%d/%d）'
+  YUE: '【%s】再交多 %d 隻魂魄畀你（%d/%d）'
+  @game/soul/soul_data.gd:709: _toast(L("【%s】再交多 %d 隻魂魄畀你（%d/%d）", "【%s】再交給你 %d 隻魂魄（%d/%d）") % [gname(k), DIRECT_OWNED, souls(k), need_of(k)])
+#586 ui.3c3e6cd8fe [] 
+  ZH: '【%s】把 %d 隻魂魄交給了你：去祭壇簽入職合約，他就正式加入落魄村！'
+  YUE: '【%s】將 %d 隻魂魄交咗畀你：去祭壇簽入職合約，佢就正式加入落魄村！'
+  @game/soul/soul_data.gd:714: _toast(L("【%s】將 %d 隻魂魄交咗畀你：去祭壇簽入職合約，佢就正式加入落魄村！", "【%s】把 %d 隻魂魄交給了你：去祭壇簽入職合約，他就正式加入落魄村！") % [gname(k), maxi(1, n)])
+#587 ui.6ac02348c9 [] 
+  ZH: '%s魂魄 +%d'
+  YUE: ''
+  @game/soul/soul_fx.gd:129: fx.items.append({"n": int(it.n), "sec": J.t(it.get("sec")), "txt": L("%s魂魄 +%d", "%s魂魄 +%d") % [nm, int(it.n)] + (L("（副）", "（副）") if J.t(it.get("sec")) else "")
+#588 ui.f8e1b1ed87 [] 
+  ZH: '三圍 %d/%d/%d → %d/%d/%d（+%d%%）'
+  YUE: ''
+  @game/soul/soul_fx.gd:233: sh.lines = [L("三圍 %d/%d/%d → %d/%d/%d（+%d%%）", "三圍 %d/%d/%d → %d/%d/%d（+%d%%）") % [a0[0], a0[1], a0[2], a1[0], a1[1], a1[2], int(round(SOUL.STAT_PCT[sh.pin] * 1
+#589 ui.962dcb74fd [] 
+  ZH: '等級上限 %d → %d'
+  YUE: ''
+  @game/soul/soul_fx.gd:236: sh.lines.append(L("等級上限 %d → %d", "等級上限 %d → %d") % [cap - SOUL.CAP_PER_RANK, cap])
+#590 ui.33652909c3 [] 
+  ZH: '開專長 1（被動能力）'
+  YUE: ''
+  @game/soul/soul_fx.gd:237: if sh.r == 2: sh.lines.append(L("開專長 1（被動能力）", "開專長 1（被動能力）"))
+#591 ui.9fbab549e6 [] 
+  ZH: '開專長 2（被動能力）'
+  YUE: ''
+  @game/soul/soul_fx.gd:238: if sh.r == 4: sh.lines.append(L("開專長 2（被動能力）", "開專長 2（被動能力）"))
+#592 ui.067aa4c5b2 [] 
+  ZH: '金框名牌；之後的魂魄自動化成散魂'
+  YUE: '金框名牌；之後嘅魂魄自動化散魂'
+  @game/soul/soul_fx.gd:239: if sh.r == 5: sh.lines.append(L("金框名牌；之後嘅魂魄自動化散魂", "金框名牌；之後的魂魄自動化成散魂"))
+#593 ui.e5a854ac59 [] 
+  ZH: '升職信'
+  YUE: ''
+  @game/soul/soul_fx.gd:350: var head = F.L("升職信", "升職信") if promote else F.L("入職通知書", "入職通知書")
+#594 ui.2a3415f063 [] 
+  ZH: '入職通知書'
+  YUE: ''
+  @game/soul/soul_fx.gd:350: var head = F.L("升職信", "升職信") if promote else F.L("入職通知書", "入職通知書")
+#595 ui.6048e0626c [] 
+  ZH: '由【%s】'
+  YUE: ''
+  @game/soul/soul_fx.gd:362: F.text_l(self, F.L("由【%s】", "由【%s】") % SOUL.rank_name(maxi(0, r - 1)), tx, y, 18, Color(F.INK, 0.75 * al), "sans", tw); y += 28
+#596 ui.d9a23bebb1 [] 
+  ZH: '升為【%s】'
+  YUE: ''
+  @game/soul/soul_fx.gd:363: F.text_l(self, F.L("升為【%s】", "升為【%s】") % SOUL.rank_name(r), tx, y, 22, Color(F.CINNABAR, al), "sans", tw); y += 34
+#597 ui.f57f6c79f9 [] 
+  ZH: '職位：試用'
+  YUE: ''
+  @game/soul/soul_fx.gd:371: F.text_l(self, F.L("職位：試用", "職位：試用"), tx, y, 20, Color(F.CINNABAR, al), "sans", tw); y += 30
+#598 ui.7ecca8cf5f [] 
+  ZH: '即日起生效'
+  YUE: ''
+  @game/soul/soul_fx.gd:372: F.text_l(self, F.L("即日起生效", "即日起生效"), tx, y, 17, Color(F.INK, 0.75 * al), "sans", tw)
+#599 ui.c32e2dd1fc [] 
+  ZH: '「做得不錯，繼續努力。」'
+  YUE: '「做得幾好，繼續努力。」'
+  @game/soul/soul_fx.gd:378: F.text_l(self, F.L("「做得幾好，繼續努力。」", "「做得不錯，繼續努力。」"), cr.position.x + 26, by, 19, Color(F.CINNABAR, al), "serif", cr.size.x - 52); by += 26

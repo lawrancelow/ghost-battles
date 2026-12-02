@@ -1,0 +1,114 @@
+| 3 | native/ghoststreet.gd:643 | <div class="gs-offer"><button class="btn sm" id="g | <div class="gs-offer"><button class="btn sm" id="gs-m">−5</b |
+| 4 | native/ghoststreet.gd:644 | <div class="gs-hag"><b class="gs-iname">%s</b><sma | <div class="gs-hag"><b class="gs-iname">%s</b><small>%s</sma |
+| 10 | native/ghoststreet.gd:676 | （收藏家用 %s 收走了，你%s了 %s） | (수집가가 %s에 사 갔다. %s %s) |
+| 13 | native/ghoststreet.gd:678 | %s%s 冥幣 | %s%s 저승돈 |
+| 20 | native/ghoststreet.gd:690 | ……三次都談不攏，這件我收起來了！ | ……세 번이나 안 맞네. 이건 도로 넣는다! |
+| 24 | native/ghoststreet.gd:705 | <p class="gs-line"><b>白無常</b>一見生財！小道消息：「%s」</p>⏎   | <p class="gs-line"><b>백무상</b>‘보면 돈 들어온다’! 귀띔: “%s”</p>⏎      |
+| 28 | native/ghoststreet.gd:724 | 買入 %s 股 | %s주 매수 |
+| 32 | native/ghoststreet.gd:730 | 賣出 +%s | 매도 +%s |
+| 42 | native/ghoststreet.gd:775 | 吃 %s | 먹기 %s |
+| 43 | native/ghoststreet.gd:776 | <p class="gs-line"><b>餓鬼王</b>%s</p>⏎      %s⏎      | <p class="gs-line"><b>아귀왕</b>%s</p>⏎      %s⏎      <div clas |
+| 46 | native/ghoststreet.gd:776 | <p class="gs-note">肚子裡：<b>%s</b>（下一場出征生效，再點會換掉）</p | <p class="gs-note">배 속: <b>%s</b>(다음 출전에 적용, 다시 시키면 교체)</p> |
+| 53 | native/ghoststreet.gd:791 | <p class="gs-line">%s</p><p class="gs-note">%s</p> | <p class="gs-line">%s</p><p class="gs-note">%s</p><p class=" |
+| 54 | native/ghoststreet.gd:791 | 結果： | 결과:  |
+| 58 | native/ghoststreet.gd:806 | （%s 冥幣） |  (저승돈 %s) |
+| 62 | native/ghoststreet.gd:820 | 冥幣 −%s | 저승돈 −%s |
+| 63 | native/ghoststreet.gd:823 | %s加入 | %s 합류 |
+| 93 | native/gpower.gd:125 | 鬼力不夠（建議 %s）。回村幫鬼升級、去訓練班練嚇功，再來挑戰！ | 귀력 부족(권장 %s). 마을로 돌아가 귀신을 레벨업하고, 겁주기 학원에서 실력을 키운 뒤 다시 도전하세요! |
+| 94 | native/gpower.gd:125 | 鬼力不足（建議 %s）。回村幫鬼升級、去訓練班練嚇功，再來一次！ | 귀력 부족(권장 %s). 마을로 돌아가 귀신을 레벨업하고, 겁주기 학원에서 실력을 키운 뒤 다시 해 보세요! |
+| 246 | native/graveyard.gd:426 | <div id="gy-top"><button class="btn sm ghost" id=" | <div id="gy-top"><button class="btn sm ghost" id="gy-quit">퇴 |
+| 251 | native/graveyard.gd:453 | 今晚 %d 個魂%s。 | 오늘 밤 영혼은 %d명%s. |
+| 252 | native/graveyard.gd:453 | ，%d 座墳（有一座不是他們的） | , 무덤은 %d기(하나는 이들 무덤이 아님) |
+| 271 | native/graveyard.gd:599 | 還是不對……只有 %d 個擺對了。天快亮了。 | 또 틀렸다…… 맞게 놓은 건 %d명뿐. 곧 날이 밝는다. |
+| 274 | native/graveyard.gd:602 | 他們不肯躺下。只有 %d 個擺對了。 | 영혼들이 눕지 않는다. 맞게 놓은 건 %d명뿐. |
+| 275 | native/graveyard.gd:602 | 只有 %d 個擺對了（不告訴你是哪幾個）。還有一次機會。 | 맞게 놓은 건 %d명뿐이에요(누군지는 안 알려 줘요). 기회는 한 번 더. |
+| 283 | native/graveyard.gd:637 | %s（%s）回頭看了一眼：「村子裡……還缺人嗎？」 | %s(%s), 뒤를 돌아본다. “마을에…… 아직 사람 필요해요?” |
+| 284 | native/graveyard.gd:639 | %s（%s）本來想留下，可是村裡已經有遊魂了。他把身上的冥幣都留給你。 | %s(%s), 남고 싶었지만 마을엔 이미 떠돌이 넋이 있다. 대신 가진 저승돈을 전부 두고 갔다. |
+| 287 | native/graveyard.gd:648 | %s%s那座%s | %s%s 무덤%s |
+| 298 | native/graveyard.gd:654 | <div class="gy-card"><h3>%s</h3><p class="desc">%s | <div class="gy-card"><h3>%s</h3><p class="desc">%s</p><ul cl |
+| 302 | native/graveyard.gd:671 | 機會 %s%s | 기회 %s%s |
+| 305 | native/graveyard.gd:693 | <b style="color:%s">%s</b> 站在這座墳前。 | <b style="color:%s">%s</b> 영혼이 이 무덤 앞에 서 있어요. |
+| 306 | native/graveyard.gd:694 | <div class="gy-grave"><div class="gy-gh"><b>%s</b> | <div class="gy-grave"><div class="gy-gh"><b>%s</b><span>%s</ |
+| 311 | native/graveyard.gd:868 | 祭品・ | 제물・ |
+| 320 | native/n30_data.gd:106 | 巷口有一隻%s（%s）盯住你：「%s」 | 골목 어귀에서 노려보는 귀신 하나. %s(%s): “%s” |
+| 322 | native/n30_data.gd:107 | %s吃飽之後說：「你這個人還挺好的。」他跟你回落魄村了。 | 배불리 먹은 %s, 한마디 한다. “너 꽤 괜찮은 녀석이네.” 그러고는 쫄딱마을로 따라왔다. |
+| 324 | native/n30_data.gd:108 | %s看著你走遠。下次再來，說不定還會遇到他。 | %s, 멀어져 가는 이쪽을 바라본다. 다음에 또 오면 다시 만날지도 모른다. |
+| 325 | native/n30_data.gd:115 | 墳後面走出一隻%s：「%s」他說想跟你回村。 | 무덤 뒤에서 걸어 나온 %s: “%s” 마을로 따라가고 싶단다. |
+| 326 | native/n30_data.gd:122 | <p class="desc">新鬼圖鑑：已收服 %d/%d。未收服的會註明在哪裡出沒。</p> | <p class="desc">새 귀신 도감: 영입 %d/%d. 아직 영입 못 한 귀신은 출몰 장소가 적혀 있 |
+| 328 | native/n30_data.gd:28 | 打完  | 클리어  |
+| 332 | native/n30_data.gd:30 | 後） |  후) |
+| 335 | native/n30_data.gd:65 | 　另有 %d 隻未出沒 | 　미출몰 %d마리 더 |
+| 336 | native/n30_data.gd:68 | <div class="stg boss"><span class="sn">%s</span><s | <div class="stg boss"><span class="sn">%s</span><span class= |
+| 338 | native/n30_data.gd:89 | %s：%s出沒！ | %s: %s 출몰! |
+| 339 | native/n30_data.gd:95 | %s決定跟你返落魄村。 | %s, 쫄딱마을로 따라가기로 했다. |
+| 378 | native/patrol.gd:199 | <span><b>壽包</b>  | <span><b>복숭아찐빵</b>  |
+| 381 | native/patrol.gd:206 | <p class="desc">組員 <b> | <p class="desc">팀원 <b> |
+| 382 | native/patrol.gd:206 | </b>／編制  | </b>／정원  |
+| 383 | native/patrol.gd:206 | （民宅越高級編制越多）　陰兵  | (민가 등급이 높을수록 정원 증가)　저승군  |
+| 384 | native/patrol.gd:206 |  隊（每 25 個一隊，最多 4 隊）</p> | 개 분대(25명당 1개 분대, 최대 4개)</p> |
+| 386 | native/patrol.gd:210 |  隻派了工，留在村裡做事。 |  마리는 일을 배정받아 마을에 남아 있어요. |
+| 387 | native/patrol.gd:210 |  隻過勞請病假（在村裡休息會慢慢恢復）。 |  마리는 과로로 병가 중(마을에서 쉬면 서서히 회복). |
+| 388 | native/patrol.gd:210 |  隻被 Bryan 挖角</b>：在巡邏中打贏 Bryan 部門就能搶回來。 |  마리는 브라이언에게 스카우트당함</b>: 순찰에서 브라이언 부서를 이기면 되찾을 수 있어요. |
+| 389 | native/patrol.gd:222 | 地頭  | 거점  |
+| 390 | native/patrol.gd:222 | /9　地標  | /9　랜드마크  |
+| 391 | native/patrol.gd:222 | 　主線  | 　메인  |
+| 392 | native/patrol.gd:222 | 　需村長 Lv | 　필요: 이장 Lv |
+| 394 | native/patrol.gd:225 | 站 |  초소 |
+| 396 | native/patrol.gd:229 | > 自動送去投胎（不用逐隻選；遞合約要手動）</label> | > 자동으로 환생 보내기(하나씩 고를 필요 없음; 계약서 내밀기는 수동)</label> |
+| 401 | native/patrol.gd:318 | 第 | 제 |
+| 402 | native/patrol.gd:318 | 區 | 구역 |
+| 408 | native/patrol.gd:522 | 攻擊 + | 공격력 + |
+| 409 | native/patrol.gd:523 | 血 + | 체력 + |
+| 410 | native/patrol.gd:523 | 組員血 + | 팀원 체력 + |
+| 411 | native/patrol.gd:524 | 組員攻擊 + | 팀원 공격력 + |
+| 412 | native/patrol.gd:524 | %・自己攻擊 + | %・본인 공격력 + |
+| 414 | native/patrol.gd:549 | <span><b>棺材板</b>  | <span><b>관 판자</b>  |
+| 415 | native/patrol.gd:549 | </span><span><b>冥幣</b>  | </span><span><b>저승돈</b>  |
+| 416 | native/patrol.gd:555 | <div class="ch-h">我的 | <div class="ch-h">내  |
+| 417 | native/patrol.gd:558 | "><option value="">— 不戴 —</option> | "><option value="">— 착용 안 함 —</option> |
+| 418 | native/patrol.gd:560 | >升級<small> | >강화<small> |
+| 422 | native/patrol.gd:568 | >打造<small> | >제작<small> |
+| 425 | native/patrol.gd:580 | 打造了 <b> | 제작 완료: <b> |
+| 426 | native/patrol.gd:587 |  升到 Lv |  강화 완료: Lv |
+| 444 | native/phone.gd:130 | <div class="wa">%s⏎      <div class="wa-top"><b>Ap | <div class="wa">%s⏎      <div class="wa-top"><b>ApaKhabar</b |
+| 552 | native/policy.gd:125 | <i class="pol-ring" style="left:%spx;top:%spx;widt | <i class="pol-ring" style="left:%spx;top:%spx;width:%spx;hei |
+| 562 | native/policy.gd:182 | <b>龐總（%d/%d）</b><span></span><small>撳一下%s ▸</small | <b>방 회장(%d/%d)</b><span></span><small>눌러서 %s ▸</small> |
+| 605 | native/presence.gd:136 | <b>%s</b> 太久沒上場，去休養了（三圍略降）。帶他出去打，或者送壽包，他就會回來。 | <b>%s</b>, 너무 오래 출전하지 않아 휴양을 떠났어요(능력치 소폭 하락). 데리고 나가 싸우거나 복숭 |
+| 606 | native/presence.gd:136 | <b>%s</b> 太久沒出場，去休養了（三圍略降）。帶他出去打、或送壽包，就會回來。 | <b>%s</b>, 너무 오래 출전하지 않아 휴양을 떠났어요(능력치 소폭 하락). 데리고 나가 싸우거나, 복 |
+| 607 | native/presence.gd:142 | <b>%s</b> 存在感只剩 %s：魂飛魄散倒數 %s 日 | <b>%s</b> 존재감 %s 남음: 넋 소멸까지 %s일 |
+| 608 | native/presence.gd:207 | 回陽間收工：全村存在感 +%s%s%s | 이승 나들이 종료: 마을 전체 존재감 +%s%s%s |
+| 609 | native/presence.gd:207 | ，出動的鬼再 +%s | , 출동한 귀신 추가 +%s |
+| 610 | native/presence.gd:207 | ；合約 KPI +%s | ; 계약 KPI +%s |
+| 614 | native/presence.gd:296 | 試用期合約：<b>%s 日</b>內 KPI %s。右下角可以查看合約。 | 수습 계약: <b>%s일</b> 안에 KPI %s. 오른쪽 아래에서 계약을 확인할 수 있어요. |
+| 617 | native/presence.gd:302 | 升職：%s | 승진: %s |
+| 619 | native/presence.gd:309 | 升職：<b>%s</b>　解鎖：%s | 승진: <b>%s</b>　해금: %s |
+| 624 | native/presence.gd:333 | %s・魂飛魄散 | %s・넋 소멸 |
+| 626 | native/presence.gd:335 | %s・失憶回歸 | %s・기억을 잃고 귀환 |
+| 627 | native/presence.gd:353 | <b>%s</b> 魂飛魄散了。可以在招魂台重新招魂（會失憶）。 | <b>%s</b>, 넋이 산산이 흩어졌어요. 초혼대에서 다시 불러올 수 있어요(기억을 잃어요). |
+| 632 | native/presence.gd:411 | <b style="color:#c0392b">魂飛魄散倒數 %s 日</b> | <b style="color:#c0392b">넋 소멸까지 %s일</b> |
+| 635 | native/presence.gd:433 | 存在感 %s%s%s | 존재감 %s%s%s |
+| 637 | native/presence.gd:443 | <div class="row"><span>%s　Lv%s</span><button class | <div class="row"><span>%s　Lv%s</span><button class="btn sm g |
+| 639 | native/presence.gd:461 | <p class="desc">職級：<b>%s</b>%s</p> | <p class="desc">직급: <b>%s</b>%s</p> |
+| 640 | native/presence.gd:464 | <p class="desc">KPI %s／%s<span style="display:bloc | <p class="desc">KPI %s／%s<span style="display:block;height:1 |
+| 641 | native/presence.gd:465 | <p class="desc" style="color:#c0392b"><b>淡化危機</b>： | <p class="desc" style="color:#c0392b"><b>희미해짐 위기</b>: %s일 안에 |
+| 642 | native/presence.gd:467 | 下一級：<b>%s</b>　解鎖：%s | 다음 직급: <b>%s</b>　해금: %s |
+| 644 | native/presence.gd:469 | <h4 class="stand-h">村裡的存在感</h4><p class="desc">鬼要有 | <h4 class="stand-h">마을의 존재감</h4><p class="desc">귀신은 누군가 기억해  |
+| 645 | native/presence.gd:471 | <p class="desc">新功能保護期：還有 %s 日不會流失。</p> | <p class="desc">신규 기능 보호 기간: 앞으로 %s일 동안 감소하지 않아요.</p> |
+| 646 | native/presence.gd:472 | <p class="desc">上供品：用 %s 個壽包替一隻鬼上供，存在感 +%s（每隻鬼每日一次 | <p class="desc">공양: 복숭아찐빵 %s개로 귀신 1마리에게 공양하면 존재감 +%s(귀신마다 하루 |
+| 647 | native/presence.gd:497 | 替 <b>%s</b> 上供：存在感 +%s | <b>%s</b>에게 공양: 존재감 +%s |
+| 648 | native/presence.gd:517 | <b>淡化危機</b>　剩 %s 日 | <b>희미해짐 위기</b>　%s일 남음 |
+| 649 | native/presence.gd:518 | <b>%s</b>　KPI %s/%s　剩 %s 日%s | <b>%s</b>　KPI %s/%s　%s일 남음%s |
+| 650 | native/presence.gd:518 | <br>⚠ %d 隻鬼存在感不足 | <br>⚠ 존재감 부족 귀신 %d마리 |
+| 656 | native/rework.gd:163 | 地盤收租：%d 個地盤%s，全村存在感 +%d | 구역 임대료: 구역 %d곳%s, 마을 전체 존재감 +%d |
+| 657 | native/rework.gd:163 | ，合約 KPI +%s | , 계약 KPI +%s |
+| 658 | native/rework.gd:176 | <b>%s</b> 被%s搶走了！到「地盤」奪回。 | <b>%s</b>, %s에게 빼앗겼어요! ‘구역’에서 탈환하세요. |
+| 660 | native/rework.gd:182 | <em class="rw-lost">被%s搶走</em> | <em class="rw-lost">%s에게 빼앗김</em> |
+| 662 | native/rework.gd:187 | <div class="rw-turf"><b>陽間地盤 %d</b><small>每日收租：合約  | <div class="rw-turf"><b>이승 구역 %d</b><small>매일 임대료: 계약 KPI +% |
+| 664 | native/rework.gd:192 | <p class="rw-raid">⚑ <b>%s</b>（%s）被%s搶走：<br><i>%s< | <p class="rw-raid">⚑ <b>%s</b>(%s), %s에게 빼앗김:<br><i>%s</i></ |
+| 666 | native/rework.gd:206 | 奪回地盤：<b>%s</b>%s，出陣的鬼存在感 +6 | 구역 탈환: <b>%s</b>%s, 출전 귀신 존재감 +6 |
+| 667 | native/rework.gd:206 | 　合約 KPI +%d | 　계약 KPI +%d |
+| 669 | native/rework.gd:216 | <div class="rw-kit"><p class="desc"><b>帶上村裡的產出</b> | <div class="rw-kit"><p class="desc"><b>마을 생산품 챙기기</b>(출발 시 차 |
+| 675 | native/rework.gd:276 | 奪回地盤　 | 구역 탈환　 |
+| 678 | native/rework.gd:303 | 帶上： | 챙겨 감:  |
+| 688 | native/rework.gd:86 | 怕%s　不怕%s | 약함: %s　안 통함: %s |
+| 689 | native/rework.gd:97 | 嚇法：%s　嚇功 Lv%d | 겁주는 법: %s　겁주기 실력 Lv%d |

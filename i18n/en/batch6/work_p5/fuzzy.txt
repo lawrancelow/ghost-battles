@@ -1,0 +1,102 @@
+#23 0.97 阿福一句「收到」，全村陪他加班。懲罰：全村工作速度 −15%（5 分鐘）。
+    ~ 阿福一句「收到」，全村陪她加班。懲罰：全村工作速度 −15%（5 分鐘）。
+    => One "Copy that" from Ah Fook, and the whole village works overtime with her. Penalty: village-wide work speed -15% (5 minutes).
+#37 0.67 地府集團優化小組
+    ~ 地府集團
+    => Underworld Group
+#50 0.61 懲罰：全村陪你熬夜，工作速度 −15%（4 分鐘）
+    ~ 阿福一句「收到」，全村陪她加班。懲罰：全村工作速度 −15%（5 分鐘）。
+    => One "Copy that" from Ah Fook, and the whole village works overtime with her. Penalty: village-wide work speed -15% (5 minutes).
+#55 0.78 阿福看著手機，手指在發抖。三年來，他每晚都是這樣，馬上回覆「收到」。
+    ~ 阿福看著手機，手指在發抖。整個學期，她每晚都是這樣，一看到群組訊息就馬上回覆「收到」。
+    => Ah Fook stares at her phone, fingers trembling. All semester, every night, the same thing: the moment a group message came in, she'd reply "Copy that."
+#66 0.70 懲罰：全村工作速度 −15%（5 分鐘）
+    ~ 阿福一句「收到」，全村陪她加班。懲罰：全村工作速度 −15%（5 分鐘）。
+    => One "Copy that" from Ah Fook, and the whole village works overtime with her. Penalty: village-wide work speed -15% (5 minutes).
+#89 0.67 Bryan：搶功勞
+    ~ Bryan：照打！
+    => Bryan: Game On!
+#109 0.63 Bryan：搬弄是非
+    ~ Bryan：照打！
+    => Bryan: Game On!
+#114 0.71 ……跟現在有什麼分別？
+    ~ 有什麼分別？
+    => What's the difference?
+#140 0.64 ……Bryan？你怎麼會在這裡？
+    ~ ……親，你怎麼會來這裡？
+    => ...Dear, what are you doing here?
+#168 0.82 冼小姐：強制 team-building
+    ~ 冼小姐：請兩位一起做 team-building
+    => Ms. Sinn: Team-building for you two
+#172 0.62 怎麼應付這次 team-building？
+    ~ 冼小姐：請兩位一起做 team-building
+    => Ms. Sinn: Team-building for you two
+#178 0.86 兄弟！好久不見！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。
+    ~ 兄弟！我叫 Bryan！上個月公司籃球賽，我灌了個 slam dunk，太興奮，就下來了。
+    => Bro! Name's Bryan! Company basketball game last month, I threw down a slam dunk, got too excited, and ended up down here.
+#179 0.88 現在我在地府集團做業務拓展。我們又是同事了！
+    ~ 現在我在地府集團做業務拓展。從今天起，我們是同事了！
+    => Now I do business development at Underworld Group. As of today, we're colleagues!
+#183 0.62 冼小姐：一式三份
+    ~ 一式三份。
+    => In triplicate.
+#241 0.62 ……Bryan，你上班時間打球。
+    ~ ……Bryan 的。
+    => ...Bryan's.
+#242 0.62 那個是 team-building 來的！
+    ~ 冼小姐：請兩位一起做 team-building
+    => Ms. Sinn: Team-building for you two
+#364 0.64 這裡……是不是有東西？
+    ~ 剛剛是不是有東西碰我？
+    => Did something just touch me?
+#429 0.94 多謝晒你幫我鋪墊！
+    ~ 多謝你幫我鋪墊！
+    => Thanks for the setup!
+#439 0.81 ApaKhabar・公司 OT 群
+    ~ ApaKhabar・公司加班群
+    => ApaKhabar · Office OT Group
+#440 0.98 {who}說在{room}看到東西，沒人相信他（笑）
+    ~ {who}說在{room}看到東西，沒人信他（笑）
+    => {who} says they saw something in {room}. Nobody believes them (lol)
+#443 0.94 【獨家】商廈二十三樓深夜怪事頻傳　員工：「{trick}，不是開玩笑」
+    ~ 【獨家】商廈二十三樓夜半怪事頻生　員工：「{trick}，不是開玩笑」
+    => 【EXCLUSIVE】 Strange happenings at midnight on 23rd floor of office tower. Staff: "{trick}, I'm not joking"
+#444 0.96 旅行團排隊參觀「二十三樓」，陳總：「門票收一百蚊」
+    ~ 旅行團排隊參觀「二十三樓」，陳總：「門票收一百塊」
+    => Tour groups line up to visit "the 23rd floor." Boss Chan: "Tickets are a hundred bucks"
+#446 0.88 俾 KOL 拍到
+    ~ 被 KOL 拍到
+    => Caught on camera by an influencer
+#447 0.80 Bryan 穿崩走佬
+    ~ Bryan 穿幫溜走
+    => Bryan busted, bailed
+#454 0.96 （對著手機）你們聽得到嗎？
+    ~ （對著手機）你們聽到嗎？
+    => (To the phone) Can you guys hear that?
+#455 0.90 （對著鏡頭）這些特效做得不錯嘛。
+    ~ （對著鏡頭）這效果做得不錯嘛。
+    => (To the camera) These effects are pretty good, huh.
+#456 0.94 應該是光線的問題。
+    ~ 應該是光線問題。
+    => Must be the lighting.
+#457 0.86 呢條片一定爆！
+    ~ 這條片一定爆！
+    => This video's gonna blow up!
+#458 0.88 等一下……你們看到了嗎？！
+    ~ 等等……你們看到了嗎？！
+    => Wait... did you guys see that?!
+#461 0.81 Kiki 一路尖叫一路直播衝入電梯，條片一晚三百萬 view。
+    ~ Kiki 一路尖叫一路直播衝進電梯，影片一晚三百萬觀看。
+    => Kiki screams all the way into the lift, still livestreaming. Three million views overnight.
+#462 0.67 今晚探二十三樓！留言話見到咩就講！
+    ~ 今晚探二十三樓！看到什麼就留言！
+    => Exploring the 23rd floor tonight! Comment if you see anything!
+#481 0.67 贏了 Bryan！
+    ~ Bryan：照打！
+    => Bryan: Game On!
+#483 0.63 輸給 Bryan
+    ~ 叫 Bryan 當評審
+    => Make Bryan the Judge
+#517 0.63 Bryan：%s 秒
+    ~ Bryan：照打！
+    => Bryan: Game On!

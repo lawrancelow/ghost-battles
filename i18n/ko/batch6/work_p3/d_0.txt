@@ -1,0 +1,400 @@
+#0 ui.25e0a56206 [] 
+  ZH: '全村點燈！落魄村活過來了！'
+  YUE: '全村點燈！落魄村活返嚟喇！'
+  @game/rebuild/rb.gd:415: _snd("gong"); _note("banner", T("全村點燈！落魄村活返嚟喇！", "全村點燈！落魄村活過來了！"))
+#1 ui.65664af54c [] 
+  ZH: '%s 重新開張！'
+  YUE: '%s 重開！'
+  @game/rebuild/rb.gd:423: _note("banner", T("%s 重開！", "%s 重新開張！") % bname(b))
+#2 ui.7b053db809 [] 
+  ZH: '荒村重建第一步完成！'
+  YUE: ''
+  @game/rebuild/rb.gd:428: if b in ORDER and _next_b() == "": r["done"] = true; _note("banner", T("荒村重建第一步完成！", "荒村重建第一步完成！"))
+#3 ui.1edf63956a [] 
+  ZH: '清理%s周圍：點發光的雜物堆'
+  YUE: '清理%s周圍：撳發光嘅雜物堆'
+  @game/rebuild/rb.gd:439: return {"t": "rb_clear", "b": b, "n": float(n), "rb": true, "go": b, "text": T("清理%s周圍：撳發光嘅雜物堆", "清理%s周圍：點發光的雜物堆") % bname(b), "r": {"exp": 8.0}}
+#4 ui.6147c45ceb [] 
+  ZH: '修復%s（點廢墟）'
+  YUE: '修復%s（撳廢墟）'
+  @game/rebuild/rb.gd:440: return {"t": "rb_fix", "b": b, "n": 1.0, "rb": true, "go": b, "text": T("修復%s（撳廢墟）", "修復%s（點廢墟）") % bname(b), "r": {"exp": 15.0}}
+#5 ui.9f029d007a [] 
+  ZH: '不需材料'
+  YUE: '唔使材料'
+  @game/rebuild/rb.gd:493: if c.is_empty(): return T("唔使材料", "不需材料")
+#6 ui.d9271473af [] 
+  ZH: '點金框裡發光的雜物堆，每堆點 3 下\n已清 %d／%d 堆，清完就能修復%s'
+  YUE: '撳金框入面發光嘅雜物堆，每堆撳 3 下\n已清 %d／%d 堆，清晒就修得%s'
+  @game/rebuild/rb.gd:503: return T("撳金框入面發光嘅雜物堆，每堆撳 3 下\n已清 %d／%d 堆，清晒就修得%s", "點金框裡發光的雜物堆，每堆點 3 下\n已清 %d／%d 堆，清完就能修復%s") % [n - left_of(b), n, bname(b)]
+#7 ui.ec1926c4f5 [] 
+  ZH: '正在搭棚修%s：點棚架加快\n還要 %d 秒'
+  YUE: '搭緊棚修%s：撳棚架快啲\n仲有 %d 秒'
+  @game/rebuild/rb.gd:505: if fixing(b): return T("搭緊棚修%s：撳棚架快啲\n仲有 %d 秒", "正在搭棚修%s：點棚架加快\n還要 %d 秒") % [bname(b), ceili(fix_left(b))]
+#8 ui.cd57c21cbc [] 
+  ZH: '先去砍槐樹（金框那棵）'
+  YUE: '先去斬槐樹（金框嗰棵）'
+  @game/rebuild/rb.gd:509: var where = T("先去斬槐樹（金框嗰棵）", "先去砍槐樹（金框那棵）") if kd == "tree" else (T("撳金框嗰堆雜物搵返", "點金框那堆雜物來湊") if kd == "pile" else T("繼續清雜物、做貨搵返", "繼續清雜物、做貨來湊"))
+#9 ui.b643af53fe [] 
+  ZH: '點金框那堆雜物來湊'
+  YUE: '撳金框嗰堆雜物搵返'
+  @game/rebuild/rb.gd:509: var where = T("先去斬槐樹（金框嗰棵）", "先去砍槐樹（金框那棵）") if kd == "tree" else (T("撳金框嗰堆雜物搵返", "點金框那堆雜物來湊") if kd == "pile" else T("繼續清雜物、做貨搵返", "繼續清雜物、做貨來湊"))
+#10 ui.5fdbe380d1 [] 
+  ZH: '繼續清雜物、做貨來湊'
+  YUE: '繼續清雜物、做貨搵返'
+  @game/rebuild/rb.gd:509: var where = T("先去斬槐樹（金框嗰棵）", "先去砍槐樹（金框那棵）") if kd == "tree" else (T("撳金框嗰堆雜物搵返", "點金框那堆雜物來湊") if kd == "pile" else T("繼續清雜物、做貨搵返", "繼續清雜物、做貨來湊"))
+#11 ui.50651cfea1 [] 
+  ZH: '修%s需要%s %d（現有 %d）\n%s'
+  YUE: '修%s要%s %d（而家 %d）\n%s'
+  @game/rebuild/rb.gd:510: return T("修%s要%s %d（而家 %d）\n%s", "修%s需要%s %d（現有 %d）\n%s") % [bname(b), _res_name(str(l.k)), int(l.need), int(l.have), where]
+#12 ui.41af98a3d0 [] 
+  ZH: '點金框裡的%s廢墟，開始修復\n需要：%s'
+  YUE: '撳金框入面嘅%s廢墟，開始修復\n要：%s'
+  @game/rebuild/rb.gd:511: return T("撳金框入面嘅%s廢墟，開始修復\n要：%s", "點金框裡的%s廢墟，開始修復\n需要：%s") % [bname(b), _cost_txt(b)]
+#13 ui.7f71a646d7 [] 
+  ZH: '正在搭棚蓋%s：點棚架加快\n還要 %d 秒'
+  YUE: '搭緊棚起%s：撳棚架快啲\n仲有 %d 秒'
+  @game/rebuild/rb.gd:514: if fixing(lb): return T("搭緊棚起%s：撳棚架快啲\n仲有 %d 秒", "正在搭棚蓋%s：點棚架加快\n還要 %d 秒") % [bname(lb), ceili(fix_left(lb))]
+#14 ui.ddfdf9b8ff [] 
+  ZH: '先清%s周圍發光的雜物堆（每堆 3 下）\n已清 %d／%d 堆'
+  YUE: '先清%s周圍發光嘅雜物堆（每堆 3 下）\n已清 %d／%d 堆'
+  @game/rebuild/rb.gd:517: return T("先清%s周圍發光嘅雜物堆（每堆 3 下）\n已清 %d／%d 堆", "先清%s周圍發光的雜物堆（每堆 3 下）\n已清 %d／%d 堆") % [bname(lb), n2 - left_of(lb), n2]
+#15 ui.c2dc4c76a2 [concat_fragment,placeholder] 
+  ZH: '任務完成：%s<br><b>%s</b>'
+  YUE: ''
+  @game/rebuild/rb.gd:532: J.mc(J.G.get("Fx"), "toast", [T("任務完成：%s<br><b>%s</b>", "任務完成：%s<br><b>%s</b>") % [str(q.text), txt]])
+#16 ui.3b809aec93 [] 
+  ZH: '移動速度提升；可以修復嚇人訓練班'
+  YUE: '行得快啲；嚇人訓練班嘅廢墟修得喇'
+  @game/rebuild/rb.gd:540: return {"name": u.get("name", ""), "desc": T("行得快啲；嚇人訓練班嘅廢墟修得喇", "移動速度提升；可以修復嚇人訓練班"), "lines": [
+#17 ui.3167f2a008 [] 
+  ZH: '【練壞跑步機】：飄移速度提升！嚇人訓練班的廢墟也能修了——清掉周圍的雜物就能動工～'
+  YUE: '【練壞跑步機】：飄移速度提升！嚇人訓練班嗰堆廢墟都修得喇——清走周圍雜物就開得工～'
+  @game/rebuild/rb.gd:541: ["系統", T("【練壞跑步機】：飄移速度提升！嚇人訓練班嗰堆廢墟都修得喇——清走周圍雜物就開得工～", "【練壞跑步機】：飄移速度提升！嚇人訓練班的廢墟也能修了——清掉周圍的雜物就能動工～")],
+#18 ui.d4976c9383 [] 
+  ZH: '陽間包裹裡的冥幣，隨村長等級多一點'
+  YUE: '陽間包裹入面嘅冥幣，跟村長等級多少少'
+  @game/rebuild/rb.gd:544: return {"name": u.get("name", ""), "desc": T("陽間包裹入面嘅冥幣，跟村長等級多少少", "陽間包裹裡的冥幣，隨村長等級多一點"), "lines": [
+#19 ui.150abd6181 [] 
+  ZH: '【一指點金】：化寶爐親早就修好了～這次的升級獎勵是……陽間包裹裡的冥幣，跟著村長等級加一點點！'
+  YUE: '【一指點金】：化寶爐親早就修好咗喇～今次嘅升級獎勵係……陽間包裹入面嘅冥幣，跟村長等級加多少少！'
+  @game/rebuild/rb.gd:545: ["系統", T("【一指點金】：化寶爐親早就修好咗喇～今次嘅升級獎勵係……陽間包裹入面嘅冥幣，跟村長等級加多少少！", "【一指點金】：化寶爐親早就修好了～這次的升級獎勵是……陽間包裹裡的冥幣，跟著村長等級加一點點！")],
+#20 ui.de7380ce66 [] 
+  ZH: '就是加薪兩塊錢。'
+  YUE: '即係人工加咗兩蚊。'
+  @game/rebuild/rb.gd:546: ["阿福", T("即係人工加咗兩蚊。", "就是加薪兩塊錢。")],
+#21 ui.1edcdc9798 [] 
+  ZH: '是「優化薪酬結構」哦親～'
+  YUE: '係「調整薪酬結構」呀親～'
+  @game/rebuild/rb.gd:547: ["系統", T("係「調整薪酬結構」呀親～", "是「優化薪酬結構」哦親～")]]}
+#22 ui.3fdcced428 [] 
+  ZH: '（佔位）到了，老闆在裡面等你。'
+  YUE: '（佔位）到喇，老細喺入面等緊你。'
+  @game/rebuild/rb.gd:703: "rb_op_hall": {"style": "story", "bg": "hq", "lines": [["白無常", "（佔位）到喇，老細喺入面等緊你。", "（佔位）到了，老闆在裡面等你。"]]},
+#23 ui.2e07fcb47a [] 
+  ZH: '（佔位）先把這碗湯喝了，乖。'
+  YUE: '（佔位）飲咗碗湯先，乖。'
+  @game/rebuild/rb.gd:704: "rb_op_soup": {"style": "story", "bg": "road", "lines": [["孟婆", "（佔位）飲咗碗湯先，乖。", "（佔位）先把這碗湯喝了，乖。"]]},
+#24 ui.2f96f98afb [] 
+  ZH: '地府老闆'
+  YUE: ''
+  @game/rebuild/rb.gd:705: "rb_op_exile": {"style": "story", "bg": "hq", "lines": [["地府老闆", "（佔位）你咁鍾意揀飲揀食，就去落魄村做村長！", "（佔位）你這麼挑嘴，就去落魄村當村長！"]]},
+#25 ui.0f82a3a663 [] 
+  ZH: '（佔位）你這麼挑嘴，就去落魄村當村長！'
+  YUE: '（佔位）你咁鍾意揀飲揀食，就去落魄村做村長！'
+  @game/rebuild/rb.gd:705: "rb_op_exile": {"style": "story", "bg": "hq", "lines": [["地府老闆", "（佔位）你咁鍾意揀飲揀食，就去落魄村做村長！", "（佔位）你這麼挑嘴，就去落魄村當村長！"]]},
+#26 ui.e19cc31a8f [] 
+  ZH: '（佔位）落魄村……整個村子都是廢墟。'
+  YUE: '（佔位）落魄村……全村都係廢墟。'
+  @game/rebuild/rb.gd:706: "rb_op_arrive": {"style": "story", "bg": "village", "lines": [["旁白", "（佔位）落魄村……全村都係廢墟。", "（佔位）落魄村……整條村都是廢墟。"]]},
+#27 ui.45ec4ab686 [] 
+  ZH: '（佔位）落魄村……整條村都是廢墟。'
+  YUE: ''
+  @game/rebuild/rb.gd:706: "rb_op_arrive": {"style": "story", "bg": "village", "lines": [["旁白", "（佔位）落魄村……全村都係廢墟。", "（佔位）落魄村……整條村都是廢墟。"]]},
+#28 ui.7fd43e5ac5 [] 
+  ZH: '瓦礫底下傳來一陣鼾聲。'
+  YUE: '瓦礫下面傳嚟一陣鼻鼾聲。'
+  @game/rebuild/rb.gd:708: ["旁白", "瓦礫下面傳嚟一陣鼻鼾聲。", "瓦礫底下傳來一陣鼾聲。"],
+#29 ui.4c85681223 [] 
+  ZH: '……別吵，讓我再睡五分鐘。'
+  YUE: '……唔好嘈，俾我瞓多五分鐘。'
+  @game/rebuild/rb.gd:709: ["椰子砸死鬼", "……唔好嘈，俾我瞓多五分鐘。", "……別吵，讓我再睡五分鐘。"],
+#30 ui.8c3f20c9af [] 
+  ZH: '你在這裡睡了多久？'
+  YUE: '你喺度瞓咗幾耐？'
+  @game/rebuild/rb.gd:710: ["阿福", "你喺度瞓咗幾耐？", "你在這裡睡了多久？"],
+#31 ui.6ac0d30acc [] 
+  ZH: '從那顆椰子掉下來的時候開始。'
+  YUE: '由個椰子跌落嚟嗰陣開始。'
+  @game/rebuild/rb.gd:711: ["椰子砸死鬼", "由個椰子跌落嚟嗰陣開始。", "從那顆椰子掉下來的時候開始。"],
+#32 ui.83ff203a4d [] 
+  ZH: '村子要重建，你會做什麼？'
+  YUE: '村子要重建，你識做啲咩？'
+  @game/rebuild/rb.gd:712: ["阿福", "村子要重建，你識做啲咩？", "村子要重建，你會做什麼？"],
+#33 ui.f4afeef1da [] 
+  ZH: '睡覺。還有，看出哪棵樹底下最不安全。'
+  YUE: '瞓覺。仲有，揀邊棵樹底下最唔安全。'
+  @game/rebuild/rb.gd:713: ["椰子砸死鬼", "瞓覺。仲有，揀邊棵樹底下最唔安全。", "睡覺。還有，分辨哪棵樹底下最不安全。"],
+#34 ui.926dfccd33 [] 
+  ZH: '睡覺。還有，分辨哪棵樹底下最不安全。'
+  YUE: ''
+  @game/rebuild/rb.gd:713: ["椰子砸死鬼", "瞓覺。仲有，揀邊棵樹底下最唔安全。", "睡覺。還有，分辨哪棵樹底下最不安全。"],
+#35 ui.24dd7c4e45 [] 
+  ZH: '椰子砸死鬼伸了個懶腰，決定留下來幫忙。'
+  YUE: '椰子砸死鬼伸咗個懶腰，決定留低幫手。'
+  @game/rebuild/rb.gd:714: ["旁白", "椰子砸死鬼伸咗個懶腰，決定留低幫手。", "椰子砸死鬼伸了個懶腰，決定留下來幫忙。"]]},
+#36 ui.fee4a248c1 [] 
+  ZH: '陣容%d（空）'
+  YUE: ''
+  @game/rts/ab_card.gd:184: if not (pr is Dictionary): return L("陣容%d（空）", "陣容%d（空）") % (i + 1)
+#37 ui.b97b26fe0b [] 
+  ZH: '陣容%d・%d 隻'
+  YUE: ''
+  @game/rts/ab_card.gd:187: return L("陣容%d・%d 隻", "陣容%d・%d 隻") % [i + 1, c]
+#38 ui.563cd5b9fa [] 
+  ZH: '陣容預設'
+  YUE: ''
+  @game/rts/ab_card.gd:190: hb.add_child(_lab(L("陣容預設", "陣容預設"), 14, P.hd, false))
+#39 ui.7410ea4507 [] 
+  ZH: '一鍵上陣'
+  YUE: ''
+  @game/rts/ab_card.gd:194: b.tooltip_text = L("一鍵上陣", "一鍵上陣")
+#40 ui.11f1ad2c76 [] 
+  ZH: '存'
+  YUE: ''
+  @game/rts/ab_card.gd:198: var sb = UIKit.btn(L("存", "存"), "", true); sb.focus_mode = Control.FOCUS_NONE; sb.add_theme_font_size_override("font_size", 14)
+#41 ui.f3c609477d [] 
+  ZH: '偵察'
+  YUE: ''
+  @game/rts/ab_card.gd:252: hf.add_child(_lab(L("偵察", "偵察"), 18, P.hd, false))
+#42 ui.d9c32a4c3d [] 
+  ZH: '未知'
+  YUE: ''
+  @game/rts/ab_card.gd:260: hf.add_child(_pill("%s ×%d" % [str(DB.L(s)) if s != "?" else L("未知", "未知"), cnt[s]], Color(SYS.get(s, "#6a6060"))))
+#43 ui.af620971a1 [] 
+  ZH: '職業'
+  YUE: ''
+  @game/rts/ab_card.gd:266: hf2.add_child(_lab(L("職業", "職業"), 16, P.hd, false))
+#44 ui.360371dce0 [] 
+  ZH: '它們怕：%s'
+  YUE: '佢哋怕：%s'
+  @game/rts/ab_card.gd:277: box.add_child(_lab(L("佢哋怕：%s", "它們怕：%s") % "、".join(wn), 16, P.tx))
+#45 ui.e699865d79 [] 
+  ZH: '敵人沒有特別本事：正常打就行'
+  YUE: '敵人冇特別本事：正常打就得'
+  @game/rts/ab_card.gd:293: box.add_child(_lab(L("敵人冇特別本事：正常打就得", "敵人沒有特別本事：正常打就行"), 16, P.dim))
+#46 ui.50d10b9774 [] 
+  ZH: '（點圖示看說明）'
+  YUE: '（撳圖示睇說明）'
+  @game/rts/ab_card.gd:315: box.add_child(_lab(L("（撳圖示睇說明）", "（點圖示看說明）"), 14, P.dim))
+#47 ui.43c5aedd4b [] 
+  ZH: '・軍師'
+  YUE: ''
+  @game/rts/ab_card.gd:330: for w in who: nm.append("%s（%s%s）" % [str(DB.L(J.str(w.g.name))), AI.name_of(w.t), L("・軍師", "・軍師") if J.t(w.get("adv")) else ""])
+#48 ui.339da8242d [] 
+  ZH: '缺'
+  YUE: '冇'
+  @game/rts/ab_card.gd:336: box.add_child(_lab("✘ %s：%s%s → %s" % [AI.name_of(m), L("冇", "缺"), "／".join(cn), L(ws2[0], ws2[1])], 16, P.bad))
+#49 ui.a2bdbff3a0 [] 
+  ZH: '應對度 %s（%d/%d）'
+  YUE: ''
+  @game/rts/ab_card.gd:340: box.add_child(_lab(L("應對度 %s（%d/%d）", "應對度 %s（%d/%d）") % [dots, nok, ms.size()], 16, P.ok if nok == ms.size() else P.tx))
+#50 ui.e54bbdc846 [] 
+  ZH: '推薦：'
+  YUE: ''
+  @game/rts/ab_card.gd:345: var rl = _lab(L("推薦：", "推薦："), 16, P.hd, false); rl.size_flags_horizontal = Control.SIZE_EXPAND_FILL; rh.add_child(rl)
+#51 ui.03c7c782e7 [] 
+  ZH: '\u3000%s，換上會調回來'
+  YUE: '\u3000%s，換上會調返嚟'
+  @game/rts/ab_card.gd:360: if r.busy: t += L("　%s，換上會調返嚟", "　%s，換上會調回來") % BK.job_label(r.g)
+#52 ui.f07235f8a2 [] 
+  ZH: '換上'
+  YUE: ''
+  @game/rts/ab_card.gd:362: var b = _small_btn(L("換上", "換上"), dark); b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+#53 ui.8fdb87131d [] 
+  ZH: '沒有應對也打得贏，只是辛苦點、慢一點'
+  YUE: '冇應對都打得贏，只係辛苦啲、慢啲'
+  @game/rts/ab_card.gd:370: box.add_child(_lab(L("冇應對都打得贏，只係辛苦啲、慢啲", "沒有應對也打得贏，只是辛苦點、慢一點"), 14, P.dim))
+#54 ui.0d16f4be19 [] 
+  ZH: '站位：前排 3 格先挨打（放坦）、後排 3 格較安全（放攻／輔／醫）；同時最多出陣 %d 隻（現在 %d）'
+  YUE: '站位：前排 3 格先捱打（放坦）、後排 3 格較安全（放攻／輔／醫）；同時最多出陣 %d 隻（而家 %d）'
+  @game/rts/ab_card.gd:421: wrap.add_child(_lab(L("站位：前排 3 格先捱打（放坦）、後排 3 格較安全（放攻／輔／醫）；同時最多出陣 %d 隻（而家 %d）", "站位：前排 3 格先挨打（放坦）、後排 3 格較安全（放攻／輔／醫）；同時最多出陣 %d 隻（現在 %d）") % [BK.TEAM_CAP, BK.team_
+#55 ui.4da5d7ddb3 [] 
+  ZH: '隊伍組成：'
+  YUE: ''
+  @game/rts/ab_card.gd:422: wrap.add_child(_lab(L("隊伍組成：", "隊伍組成：") + RO.team_mix(S.team) + "　" + L("羈絆：", "羈絆：") + RO.bond_text(S.team), 13, P.hd))
+#56 ui.d1e49c5086 [] 
+  ZH: '羈絆：'
+  YUE: ''
+  @game/rts/ab_card.gd:422: wrap.add_child(_lab(L("隊伍組成：", "隊伍組成：") + RO.team_mix(S.team) + "　" + L("羈絆：", "羈絆：") + RO.bond_text(S.team), 13, P.hd))
+#57 ui.19d48f4cf1 [] 
+  ZH: '前\n排'
+  YUE: ''
+  @game/rts/ab_card.gd:426: tr.add_child(rl.call(L("前\n排", "前\n排")))
+#58 ui.691bd4c369 [] 
+  ZH: '後\n排'
+  YUE: ''
+  @game/rts/ab_card.gd:429: tr.add_child(rl.call(L("後\n排", "後\n排")))
+#59 ui.3a86b92afb [] 
+  ZH: '選%s第 %d 格的名鬼（已在隊裡的會互換位置）'
+  YUE: '揀%s第 %d 格嘅名鬼（已喺隊入面嘅會互換位置）'
+  @game/rts/ab_card.gd:441: vb.add_child(_lab(L("揀%s第 %d 格嘅名鬼（已喺隊入面嘅會互換位置）", "選%s第 %d 格的名鬼（已在隊裡的會互換位置）") % [L("前排", "前排") if slot < BK.FRONT_N else L("後排", "後排"), (slot % BK.FRONT_N) + 1],
+#60 ui.af291fe843 [] 
+  ZH: '前排'
+  YUE: ''
+  @game/rts/ab_card.gd:441: vb.add_child(_lab(L("揀%s第 %d 格嘅名鬼（已喺隊入面嘅會互換位置）", "選%s第 %d 格的名鬼（已在隊裡的會互換位置）") % [L("前排", "前排") if slot < BK.FRONT_N else L("後排", "後排"), (slot % BK.FRONT_N) + 1],
+#61 ui.39fbc4dd01 [] 
+  ZH: '後排'
+  YUE: ''
+  @game/rts/ab_card.gd:441: vb.add_child(_lab(L("揀%s第 %d 格嘅名鬼（已喺隊入面嘅會互換位置）", "選%s第 %d 格的名鬼（已在隊裡的會互換位置）") % [L("前排", "前排") if slot < BK.FRONT_N else L("後排", "後排"), (slot % BK.FRONT_N) + 1],
+#62 ui.1d34524c28 [] 
+  ZH: '框色＝品：灰凡魂、藍靈鬼、紫煞鬼、金鬼王（鬼王＝王牌，一隊最多 %d 隻）'
+  YUE: ''
+  @game/rts/ab_card.gd:448: vb.add_child(_lab(L("框色＝品：灰凡魂、藍靈鬼、紫煞鬼、金鬼王（鬼王＝王牌，一隊最多 %d 隻）", "框色＝品：灰凡魂、藍靈鬼、紫煞鬼、金鬼王（鬼王＝王牌，一隊最多 %d 隻）") % RO.ace_max(), 13, P.dim))
+#63 ui.223cfdb7a0 [] 
+  ZH: '已出陣 %d 隻（上限）：選已在隊裡的名鬼＝移位；選其他名鬼要先在別格「留空」。'
+  YUE: '已經出陣 %d 隻（上限）：揀已喺隊嘅名鬼＝移位；揀其他名鬼要先喺別格「留空」。'
+  @game/rts/ab_card.gd:451: vb.add_child(_lab(L("已經出陣 %d 隻（上限）：揀已喺隊嘅名鬼＝移位；揀其他名鬼要先喺別格「留空」。", "已出陣 %d 隻（上限）：選已在隊裡的名鬼＝移位；選其他名鬼要先在別格「留空」。") % BK.TEAM_CAP, 13, P.bad))
+#64 ui.29d1a3d753 [] 
+  ZH: '留空'
+  YUE: ''
+  @game/rts/ab_card.gd:465: var nl = _lab(str(DB.L(J.str(g.name))) if g != null else L("留空", "留空"), 14, P.tx, false); nl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; nl.clip_text = 
+#65 ui.aab1cc6a4a [] 
+  ZH: '王牌已滿'
+  YUE: ''
+  @game/rts/ab_card.gd:478: if aceb: var al = _lab(L("王牌已滿", "王牌已滿"), 13, P.bad, false); al.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; v.add_child(al)
+#66 ui.80ba3c786a [] 
+  ZH: '沒有其他名鬼'
+  YUE: '冇其他名鬼'
+  @game/rts/ab_card.gd:489: if list.is_empty(): vb.add_child(_lab(L("冇其他名鬼", "沒有其他名鬼"), 14, P.dim))
+#67 ui.10523d5540 [] 
+  ZH: '＋軍師'
+  YUE: ''
+  @game/rts/ab_card.gd:540: var nm = str(DB.L(J.str(g.name))) if g != null else (L("＋軍師", "＋軍師") if adv else L("＋出陣", "＋出陣"))
+#68 ui.a1adef8505 [] 
+  ZH: '＋出陣'
+  YUE: ''
+  @game/rts/ab_card.gd:540: var nm = str(DB.L(J.str(g.name))) if g != null else (L("＋軍師", "＋軍師") if adv else L("＋出陣", "＋出陣"))
+#69 ui.4eeda0735f [] 
+  ZH: '（無標籤）'
+  YUE: '（冇標籤）'
+  @game/rts/ab_card.gd:551: if show.is_empty(): var nl2 = _lab(L("（冇標籤）", "（無標籤）"), 13, P.dim, false); th.add_child(nl2)
+#70 ui.06387fe363 [] 
+  ZH: '選軍師（不上場，全隊攻擊加成看「智」；還會帶一個全隊標籤）'
+  YUE: '揀軍師（唔上場，全隊攻擊加成睇「智」；仲會帶一個全隊標籤）'
+  @game/rts/ab_card.gd:568: vb.add_child(_lab(L("揀軍師（唔上場，全隊攻擊加成睇「智」；仲會帶一個全隊標籤）", "選軍師（不上場，全隊攻擊加成看「智」；還會帶一個全隊標籤）"), 15, P.tx))
+#71 ui.2ebd8f88df [] 
+  ZH: '不要軍師'
+  YUE: '唔要軍師'
+  @game/rts/ab_card.gd:584: var nl = _lab(str(DB.L(J.str(g.name))) if g != null else L("唔要軍師", "不要軍師"), 14, P.tx, false); nl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; nl.clip_tex
+#72 ui.28b58d2d56 [] 
+  ZH: '智 %d'
+  YUE: ''
+  @game/rts/ab_card.gd:588: var sl = _lab(L("智 %d", "智 %d") % zi + ("・" + AI.name_of(at) if at != "" else ""), 13, P.dim, false); sl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; v.a
+#73 ui.3f997be504 [] 
+  ZH: '沒有空閒的名鬼'
+  YUE: '冇閒住嘅名鬼'
+  @game/rts/ab_card.gd:597: if list.is_empty(): vb.add_child(_lab(L("冇閒住嘅名鬼", "沒有空閒的名鬼"), 14, P.dim))
+#74 ui.c85ef192d1 [] 
+  ZH: '現形！'
+  YUE: ''
+  @game/rts/ab_hud.gd:183: "reveal": ["現形！", "現形！", "#ffe680"], "shell_break": ["殼破！", "殼破！", "#ffd27a"], "break": ["殼破！", "殼破！", "#ffd27a"],
+#75 ui.a9916f7f55 [] 
+  ZH: '殼破！'
+  YUE: ''
+  @game/rts/ab_hud.gd:183: "reveal": ["現形！", "現形！", "#ffe680"], "shell_break": ["殼破！", "殼破！", "#ffd27a"], "break": ["殼破！", "殼破！", "#ffd27a"],
+#76 ui.4c60836ac1 [] 
+  ZH: '屍變！'
+  YUE: ''
+  @game/rts/ab_hud.gd:184: "revive": ["屍變！", "屍變！", "#b8e08a"], "seal": ["收！", "收！", "#a8d8ff"], "banish": ["收！", "收！", "#a8d8ff"],
+#77 ui.2c80f5e015 [] 
+  ZH: '收！'
+  YUE: ''
+  @game/rts/ab_hud.gd:184: "revive": ["屍變！", "屍變！", "#b8e08a"], "seal": ["收！", "收！", "#a8d8ff"], "banish": ["收！", "收！", "#a8d8ff"],
+#78 ui.a3091be95c [] 
+  ZH: '打斷！'
+  YUE: ''
+  @game/rts/ab_hud.gd:185: "shield": ["護盾", "護盾", "#9ad0ff"], "dispel": ["驅散", "驅散", "#e0c0ff"], "interrupt": ["打斷！", "打斷！", "#ffb070"],
+#79 ui.f62d0091cd [] 
+  ZH: '回血'
+  YUE: ''
+  @game/rts/ab_hud.gd:187: "regen": ["回血", "回血", "#8affb0"], "regen_stop": ["停回血", "停回血", "#9ad0ff"], "ground": ["擊落！", "擊落！", "#ffd27a"],
+#80 ui.0a25135684 [] 
+  ZH: '擊落！'
+  YUE: ''
+  @game/rts/ab_hud.gd:187: "regen": ["回血", "回血", "#8affb0"], "regen_stop": ["停回血", "停回血", "#9ad0ff"], "ground": ["擊落！", "擊落！", "#ffd27a"],
+#81 ui.79027b18c8 [] 
+  ZH: '免疫'
+  YUE: ''
+  @game/rts/ab_hud.gd:188: "immune": ["免疫", "免疫", "#c0c0c0"], "taunt": ["嘲諷", "嘲諷", "#ffb070"], "execute": ["斬殺！", "斬殺！", "#ff6a5a"],
+#82 ui.ebd7093151 [] 
+  ZH: '嘲諷'
+  YUE: ''
+  @game/rts/ab_hud.gd:188: "immune": ["免疫", "免疫", "#c0c0c0"], "taunt": ["嘲諷", "嘲諷", "#ffb070"], "execute": ["斬殺！", "斬殺！", "#ff6a5a"],
+#83 ui.31ba78aad8 [] 
+  ZH: '斬殺！'
+  YUE: ''
+  @game/rts/ab_hud.gd:188: "immune": ["免疫", "免疫", "#c0c0c0"], "taunt": ["嘲諷", "嘲諷", "#ffb070"], "execute": ["斬殺！", "斬殺！", "#ff6a5a"],
+#84 ui.851ddede3a [] 
+  ZH: '破分身'
+  YUE: ''
+  @game/rts/ab_hud.gd:189: "clone": ["分身", "分身", "#c8d0e0"], "clone_pop": ["破分身", "破分身", "#ffe680"], "confuse": ["迷魂", "迷魂", "#c0a8ff"],
+#85 ui.34dbaf34d6 [dict_key] 
+  ZH: '定神'
+  YUE: ''
+  @game/rts/ab_hud.gd:190: "steady": ["定神", "定神", "#c8d8ff"], "fear_aura": ["嚇氣受壓", "嚇氣受壓", "#e0a0c0"], "rush": ["突襲！", "突襲！", "#ff8a6a"],
+#86 ui.b203915f9a [] 
+  ZH: '嚇氣受壓'
+  YUE: ''
+  @game/rts/ab_hud.gd:190: "steady": ["定神", "定神", "#c8d8ff"], "fear_aura": ["嚇氣受壓", "嚇氣受壓", "#e0a0c0"], "rush": ["突襲！", "突襲！", "#ff8a6a"],
+#87 ui.7c8d9c0c3c [] 
+  ZH: '突襲！'
+  YUE: ''
+  @game/rts/ab_hud.gd:190: "steady": ["定神", "定神", "#c8d8ff"], "fear_aura": ["嚇氣受壓", "嚇氣受壓", "#e0a0c0"], "rush": ["突襲！", "突襲！", "#ff8a6a"],
+#88 ui.da172f0bc3 [dict_key] 
+  ZH: '隱身'
+  YUE: ''
+  @game/rts/ab_hud.gd:192: "stealth": ["隱身", "隱身", "#b8b0d0"], "fly": ["飛起", "飛起", "#a8d0f0"],
+#89 ui.a0eab1d9bf [] 
+  ZH: '飛起'
+  YUE: ''
+  @game/rts/ab_hud.gd:192: "stealth": ["隱身", "隱身", "#b8b0d0"], "fly": ["飛起", "飛起", "#a8d0f0"],
+#90 ui.9f307fe887 [] 
+  ZH: '定身'
+  YUE: ''
+  @game/rts/ab_hud.gd:194: "stun": ["定身", "定身", "#ffd27a"], "slow": ["減速", "減速", "#9ad0ff"], "mark": ["易傷", "易傷", "#ff9a7a"],
+#91 ui.0edcff954a [] 
+  ZH: '減速'
+  YUE: ''
+  @game/rts/ab_hud.gd:194: "stun": ["定身", "定身", "#ffd27a"], "slow": ["減速", "減速", "#9ad0ff"], "mark": ["易傷", "易傷", "#ff9a7a"],
+#92 ui.626f30229d [] 
+  ZH: '易傷'
+  YUE: ''
+  @game/rts/ab_hud.gd:194: "stun": ["定身", "定身", "#ffd27a"], "slow": ["減速", "減速", "#9ad0ff"], "mark": ["易傷", "易傷", "#ff9a7a"],
+#93 ui.9238e30135 [] 
+  ZH: '破甲'
+  YUE: ''
+  @game/rts/ab_hud.gd:195: "armor_break": ["破甲", "破甲", "#ffb070"], "wound": ["重創", "重創", "#ff8aa0"], "flee": ["驚走", "驚走", "#d8e08a"],
+#94 ui.d7277bf47e [] 
+  ZH: '重創'
+  YUE: ''
+  @game/rts/ab_hud.gd:195: "armor_break": ["破甲", "破甲", "#ffb070"], "wound": ["重創", "重創", "#ff8aa0"], "flee": ["驚走", "驚走", "#d8e08a"],
+#95 ui.04ebf544db [] 
+  ZH: '驚走'
+  YUE: ''
+  @game/rts/ab_hud.gd:195: "armor_break": ["破甲", "破甲", "#ffb070"], "wound": ["重創", "重創", "#ff8aa0"], "flee": ["驚走", "驚走", "#d8e08a"],
+#96 ui.ac7dbf8088 [dict_key] 
+  ZH: '返生'
+  YUE: ''
+  @game/rts/ab_hud.gd:196: "hot": ["回血", "回血", "#8affb0"], "revive_set": ["返生", "返生", "#d8f0a0"], "guard": ["護衛", "護衛", "#9ad0ff"],
+#97 ui.2ce253ae54 [] 
+  ZH: '護衛'
+  YUE: ''
+  @game/rts/ab_hud.gd:196: "hot": ["回血", "回血", "#8affb0"], "revive_set": ["返生", "返生", "#d8f0a0"], "guard": ["護衛", "護衛", "#9ad0ff"],
+#98 ui.aa6aad37cf [] 
+  ZH: '鎖嚇氣'
+  YUE: ''
+  @game/rts/ab_hud.gd:197: "sap_lock": ["鎖嚇氣", "鎖嚇氣", "#9ab0ff"], "dot_burn": ["燒傷", "燒傷", "#ffa060"], "dot_poison": ["中毒", "中毒", "#a0e080"],
+#99 ui.f5ed23b207 [] 
+  ZH: '燒傷'
+  YUE: ''
+  @game/rts/ab_hud.gd:197: "sap_lock": ["鎖嚇氣", "鎖嚇氣", "#9ab0ff"], "dot_burn": ["燒傷", "燒傷", "#ffa060"], "dot_poison": ["中毒", "中毒", "#a0e080"],

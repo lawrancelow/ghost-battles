@@ -1,0 +1,400 @@
+#700 ui.37e6a1f019 [] 
+  ZH: '冥君'
+  YUE: ''
+  @game/soul/soul_up.gd:11: const PJ := [["凡魂", "凡魂"], ["靈鬼", "靈鬼"], ["煞鬼", "煞鬼"], ["鬼王", "鬼王"], ["冥君", "冥君"], ["幽皇", "幽皇"]]
+#701 ui.e552f2f5f9 [] 
+  ZH: '幽皇'
+  YUE: ''
+  @game/soul/soul_up.gd:11: const PJ := [["凡魂", "凡魂"], ["靈鬼", "靈鬼"], ["煞鬼", "煞鬼"], ["鬼王", "鬼王"], ["冥君", "冥君"], ["幽皇", "幽皇"]]
+#702 ui.b984f7119e [] 
+  ZH: '下品'
+  YUE: ''
+  @game/soul/soul_up.gd:13: const SUB := [["下品", "下品"], ["中品", "中品"], ["上品", "上品"]]
+#703 ui.fd10e746aa [] 
+  ZH: '中品'
+  YUE: ''
+  @game/soul/soul_up.gd:13: const SUB := [["下品", "下品"], ["中品", "中品"], ["上品", "上品"]]
+#704 ui.692b5e03a4 [] 
+  ZH: '上品'
+  YUE: ''
+  @game/soul/soul_up.gd:13: const SUB := [["下品", "下品"], ["中品", "中品"], ["上品", "上品"]]
+#705 ui.c752ff738f [] 
+  ZH: '冥火 ×%d'
+  YUE: ''
+  @game/soul/soul_up.gd:175: o["mh"] = J.num(o.mh) + nm; out.append(L("冥火 ×%d", "冥火 ×%d") % nm)
+#706 ui.feaa48b6ea [] 
+  ZH: '★%s系精魄 ×1（極稀有）'
+  YUE: '★%s系精魄 ×1（極罕有）'
+  @game/soul/soul_up.gd:179: out.append(L("★%s系精魄 ×1（極罕有）", "★%s系精魄 ×1（極稀有）") % sy)
+#707 ui.f389408830 [] 
+  ZH: '冥火 ×1'
+  YUE: ''
+  @game/soul/soul_up.gd:185: return L("冥火 ×1", "冥火 ×1")
+#708 ui.fd70442393 [] 
+  ZH: '本鬼魂魄不夠（%d/%d）'
+  YUE: '本鬼魂魄唔夠（%d/%d）'
+  @game/soul/soul_up.gd:189: "souls": return L("本鬼魂魄唔夠（%d/%d）", "本鬼魂魄不夠（%d/%d）") % [SOUL.souls(k), int(c.get("own", 0))]
+#709 ui.b2baf9d0b0 [] 
+  ZH: '同系（%s）魂魄不夠（%d/%d）'
+  YUE: '同系（%s）魂魄唔夠（%d/%d）'
+  @game/soul/soul_up.gd:190: "sys": return L("同系（%s）魂魄唔夠（%d/%d）", "同系（%s）魂魄不夠（%d/%d）") % [sys_of(k), same_sys_souls(k), int(c.get("sys", 0))]
+#710 ui.aed4113ba3 [] 
+  ZH: '散魂不夠'
+  YUE: '散魂唔夠'
+  @game/soul/soul_up.gd:191: "san": return L("散魂唔夠", "散魂不夠")
+#711 ui.262ff60848 [] 
+  ZH: '%s系精魄不夠（%d/%d）'
+  YUE: '%s系精魄唔夠（%d/%d）'
+  @game/soul/soul_up.gd:192: "jp": return L("%s系精魄唔夠（%d/%d）", "%s系精魄不夠（%d/%d）") % [sys_of(k), jp(sys_of(k)), int(c.get("jp", 0))]
+#712 ui.8eba24008c [] 
+  ZH: '未開放（日後改版）'
+  YUE: ''
+  @game/soul/soul_up.gd:195: "locked": return L("未開放（日後改版）", "未開放（日後改版）")
+#713 ui.8a81aa0c09 [] 
+  ZH: '已到頂'
+  YUE: ''
+  @game/soul/soul_up.gd:196: "max": return L("已到頂", "已到頂")
+#714 ui.14751d8d84 [] 
+  ZH: '要先升到合夥人'
+  YUE: ''
+  @game/soul/soul_up.gd:197: "rank": return L("要先升到合夥人", "要先升到合夥人")
+#715 ui.e1224eab78 [] 
+  ZH: '%s最多 %d 星，要先融合升品'
+  YUE: ''
+  @game/soul/soul_up.gd:198: "cap": return L("%s最多 %d 星，要先融合升品", "%s最多 %d 星，要先融合升品") % [pin_name(k), star_cap(k)]
+#716 ui.0d5cb0a6b4 [] 
+  ZH: '冥火不夠（%d/%d）'
+  YUE: '冥火唔夠（%d/%d）'
+  @game/soul/soul_up.gd:199: "mh": return L("冥火唔夠（%d/%d）", "冥火不夠（%d/%d）") % [mh(), int(c.get("mh", 0))]
+#717 ui.d67f71bf6a [] 
+  ZH: '（每品分下、中、上三品；未開放的等日後改版）'
+  YUE: '（每品分下、中、上三品；未開放嘅等日後改版）'
+  @game/soul/soul_up_ui.gd:24: body.add_child(UI._rich(t + "　[font_size=13][color=#6e5838]" + L("（每品分下、中、上三品；未開放嘅等日後改版）", "（每品分下、中、上三品；未開放的等日後改版）") + "[/color][/font_size]", 16))
+#718 ui.53e6dc679e [] 
+  ZH: '融合：用本鬼魂魄＋同系其他鬼的魂魄＋散魂，升一階（下品→中品→上品→下一品）。每升一階三圍 +3%、品越高星級上限越高。煞鬼起需要「精魄」：只有打特定的王才有極低機會掉落。'
+  YUE: '融合：用本鬼魂魄＋同系其他鬼嘅魂魄＋散魂，升一階（下品→中品→上品→下一品）。每升一階三圍 +3%、品越高星級上限越高。煞鬼起要「精魄」：只有打特定嘅王先有極低機會掉。'
+  @game/soul/soul_up_ui.gd:28: body.add_child(UI._rich(L("融合：用本鬼魂魄＋同系其他鬼嘅魂魄＋散魂，升一階（下品→中品→上品→下一品）。每升一階三圍 +3%、品越高星級上限越高。煞鬼起要「精魄」：只有打特定嘅王先有極低機會掉。", "融合：用本鬼魂魄＋同系其他鬼的魂魄＋散魂，升一階（下品→中品→上品→下一品）。每升一階三圍
+#719 ui.dd31b46003 [] 
+  ZH: '精魄：'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:32: body.add_child(UI._rich(L("精魄：", "精魄：") + ("、".join(jps) if jps.size() else L("未有", "還沒有")) + "　" + L("冥火：%d", "冥火：%d") % UP.mh(), 15, UI.INK))
+#720 ui.f82e6fbce4 [] 
+  ZH: '還沒有'
+  YUE: '未有'
+  @game/soul/soul_up_ui.gd:32: body.add_child(UI._rich(L("精魄：", "精魄：") + ("、".join(jps) if jps.size() else L("未有", "還沒有")) + "　" + L("冥火：%d", "冥火：%d") % UP.mh(), 15, UI.INK))
+#721 ui.f97a221d63 [] 
+  ZH: '冥火：%d'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:32: body.add_child(UI._rich(L("精魄：", "精魄：") + ("、".join(jps) if jps.size() else L("未有", "還沒有")) + "　" + L("冥火：%d", "冥火：%d") % UP.mh(), 15, UI.INK))
+#722 ui.4c63f1ef0d [concat_fragment,placeholder] 
+  ZH: '[b]%s[/b]\u3000[color=#%s][b]%s[/b][/color]\u3000%s系'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:45: vb.add_child(UI._rich("[b]%s[/b]　[color=#%s][b]%s[/b][/color]　%s系" % [SOUL.gname(k), UP.pj_col(k).to_html(false), UP.pj_name(k), UP.sys_of(k)], 16))
+#723 ui.0a0d4c2249 [] 
+  ZH: '下一階【%s】：本鬼魂魄 %d/%d\u3000同系魂魄 %d/%d\u3000散魂 %d\u3000冥幣 %d'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:48: vb.add_child(UI._rich(L("下一階【%s】：本鬼魂魄 %d/%d　同系魂魄 %d/%d　散魂 %d　冥幣 %d", "下一階【%s】：本鬼魂魄 %d/%d　同系魂魄 %d/%d　散魂 %d　冥幣 %d") % [UP.pj_name_i(int(c.to)), SOUL.souls(k), int
+#724 ui.ea88e16ebf [] 
+  ZH: '\u3000%s系精魄 %d/%d'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:49: + ((L("　%s系精魄 %d/%d", "　%s系精魄 %d/%d") % [UP.sys_of(k), UP.jp(UP.sys_of(k)), int(c.jp)]) if int(c.jp) > 0 else ""), 14, UI.INK))
+#725 ui.e41f4bc630 [] 
+  ZH: '融合成%s'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:56: load("res://ui/juice.gd").power_show(k, SOUL.gname(k), pw0, load("res://ui/juice.gd").pow_of_k(k), true, L("融合成%s", "融合成%s") % UP.pj_name(k))
+#726 ui.5443e7104a [] 
+  ZH: '【%s】融合成%s！'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:60: if m != null and m.has_method("show_banner"): m.show_banner(L("【%s】融合成%s！", "【%s】融合成%s！") % [SOUL.gname(k), UP.pj_name(k)])
+#727 ui.6dbd63736e [] 
+  ZH: '突破：升到合夥人之後，用本鬼魂魄＋冥火突破星級（★1–★5）。每星三圍 +6%；★1 主技升級、★2 副技升級、★3 換進階立繪、★4 副技再升、★5 主技再升。星級上限：凡魂 1、靈鬼 3、煞鬼 4、鬼王 5。冥火：打野外王、魔王、第 4 圈據點掉落。'
+  YUE: '突破：升到合夥人之後，用本鬼魂魄＋冥火突破星級（★1–★5）。每星三圍 +6%；★1 主技升級、★2 副技升級、★3 換進階立繪、★4 副技再升、★5 主技再升。星級上限：凡魂 1、靈鬼 3、煞鬼 4、鬼王 5。冥火：打野外王、魔王、第 4 圈據點掉。'
+  @game/soul/soul_up_ui.gd:64: body.add_child(UI._rich(L("突破：升到合夥人之後，用本鬼魂魄＋冥火突破星級（★1–★5）。每星三圍 +6%；★1 主技升級、★2 副技升級、★3 換進階立繪、★4 副技再升、★5 主技再升。星級上限：凡魂 1、靈鬼 3、煞鬼 4、鬼王 5。冥火：打野外王、魔王、第 4 圈據點掉。", "突破：
+#728 ui.d1383082b7 [] 
+  ZH: '下一星 ★%d：本鬼魂魄 %d/%d\u3000冥火 %d/%d\u3000冥幣 %d'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:82: vb.add_child(UI._rich(L("下一星 ★%d：本鬼魂魄 %d/%d　冥火 %d/%d　冥幣 %d", "下一星 ★%d：本鬼魂魄 %d/%d　冥火 %d/%d　冥幣 %d") % [int(c.to), SOUL.souls(k), int(c.own), UP.mh(), int(c.mh), i
+#729 ui.58d9476e70 [] 
+  ZH: '突破！'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:89: load("res://ui/juice.gd").power_show(k, SOUL.gname(k), pw0, load("res://ui/juice.gd").pow_of_k(k), true, "★%d %s" % [UP.star(k), L("突破！", "突破！")])
+#730 ui.c68eb3a0cd [] 
+  ZH: '【%s】突破到 ★%d！'
+  YUE: ''
+  @game/soul/soul_up_ui.gd:93: if m != null and m.has_method("show_banner"): m.show_banner(L("【%s】突破到 ★%d！", "【%s】突破到 ★%d！") % [SOUL.gname(k), UP.star(k)])
+#731 ui.4ded8d6f41 [] 
+  ZH: '舊公司 二十三樓'
+  YUE: ''
+  @game/station/_t.gd:76: J.mc(tf, "sqPost", [sq, true, false, shot, "舊公司 二十三樓"])
+#732 ui.463f0ca248 [] 
+  ZH: '測試鬼'
+  YUE: ''
+  @game/station/_t.gd:96: tf["ult"] = {"t": 0.0, "i": -1, "pos": [0.5, 0.5], "k": k, "name": "紙人大軍", "gname": "測試鬼", "pw": 1, "pm": 1, "done": true, "fx": [], "dur": 3.0}
+#733 ui.fa5f241081 [] 
+  ZH: '2格・'
+  YUE: ''
+  @game/station/st_draw.gd:118: var lb = (T("2格・", "2格・") if n(s.get("s", 0)) == 2 else "") + T("建造", "建造")
+#734 ui.a6a267afb4 [] 
+  ZH: '埋伏'
+  YUE: ''
+  @game/station/st_draw.gd:126: txt(c, T("埋伏", "埋伏"), x0 + 2 * U, y0 + 10 * U, "bold %spx sans-serif" % (9 * U), Color("#ffb060"), Color.BLACK, 3, "left")
+#735 ui.569b4a706a [] 
+  ZH: '招魂中…'
+  YUE: ''
+  @game/station/st_draw.gd:137: txt(c, T("招魂中…", "招魂中…"), x0, y0 - 18 * U, "bold %spx sans-serif" % (10 * U), Color.WHITE, null, 3, "left")
+#736 ui.2b57d7409b [concat_fragment,placeholder] 
+  ZH: '重置 %d秒'
+  YUE: ''
+  @game/station/st_draw.gd:142: var tx2 = T("重置 %d秒" % ceili(solved), "重置 %d秒" % ceili(solved)) if solved > 0 else "%d/%d" % [maxi(0, roundi(n(p.ph))), roundi(mx)]
+#737 ui.01fdf1d708 [] 
+  ZH: '視線被擋'
+  YUE: ''
+  @game/station/st_draw.gd:160: txt(c, T("視線被擋", "視線被擋"), x0 + cw / 2, y0 + ch * 0.35 + 10.5 * U, "bold %spx sans-serif" % (9.5 * U), Color("#ffb0a0"))
+#738 ui.518ab3e334 [] 
+  ZH: '被照住'
+  YUE: ''
+  @game/station/st_draw.gd:163: txt(c, T("被照住", "被照住"), x0 + cw / 2, y0 + ch * 0.6, "bold %spx sans-serif" % (9.5 * U), Color("#fff3b0"))
+#739 ui.1bf2fc7da3 [] 
+  ZH: '叮鈴！'
+  YUE: ''
+  @game/station/st_draw.gd:390: c.fillStyle = Color("#ffd45a"); c.font = "bold %spx sans-serif" % (12 * U); c.fillText("叮鈴！", x + 18 * U, y - hh * 1.05)
+#740 ui.0e42e21639 [] 
+  ZH: '嘻——嘻——'
+  YUE: ''
+  @game/station/st_draw.gd:514: var LINE = {"pontianak": "嘻——嘻——", "eguiking": "開飯喇！", "toyol": "嘻嘻，錢錢～", "tianhua": "……", "laojiang": "嗚——", "xiaozhi": "沙沙沙…"}.get(gk, "")
+#741 ui.dbd77b71c9 [] 
+  ZH: '開飯喇！'
+  YUE: ''
+  @game/station/st_draw.gd:514: var LINE = {"pontianak": "嘻——嘻——", "eguiking": "開飯喇！", "toyol": "嘻嘻，錢錢～", "tianhua": "……", "laojiang": "嗚——", "xiaozhi": "沙沙沙…"}.get(gk, "")
+#742 ui.2a8f253472 [] 
+  ZH: '嘻嘻，錢錢～'
+  YUE: ''
+  @game/station/st_draw.gd:514: var LINE = {"pontianak": "嘻——嘻——", "eguiking": "開飯喇！", "toyol": "嘻嘻，錢錢～", "tianhua": "……", "laojiang": "嗚——", "xiaozhi": "沙沙沙…"}.get(gk, "")
+#743 ui.0a7b4f7fa7 [] 
+  ZH: '嗚——'
+  YUE: ''
+  @game/station/st_draw.gd:514: var LINE = {"pontianak": "嘻——嘻——", "eguiking": "開飯喇！", "toyol": "嘻嘻，錢錢～", "tianhua": "……", "laojiang": "嗚——", "xiaozhi": "沙沙沙…"}.get(gk, "")
+#744 ui.d632402606 [] 
+  ZH: '沙沙沙…'
+  YUE: ''
+  @game/station/st_draw.gd:514: var LINE = {"pontianak": "嘻——嘻——", "eguiking": "開飯喇！", "toyol": "嘻嘻，錢錢～", "tianhua": "……", "laojiang": "嗚——", "xiaozhi": "沙沙沙…"}.get(gk, "")
+#745 ui.9db509bbba [] 
+  ZH: '射程'
+  YUE: ''
+  @game/station/st_draw.gd:85: txt(c, T("射程", "射程"), x, y + ra / 1.5 - 4 * U, "bold %spx sans-serif" % (10 * U), "rgb(%s)" % cl)
+#746 ui.b188de6b22 [concat_fragment,placeholder] 
+  ZH: '嚇人力 %d/100（撳路人）'
+  YUE: ''
+  @game/station/st_hud.gd:113: text(c, T("嚇人力 %d/100（撳路人）" % int(e), "嚇人力 %d/100（點路人）" % int(e)), x, y - 4 * U, 10.5 * U, Color("#eadbbf"), "left", 3.5, 700)
+#747 ui.cd6a9a571c [concat_fragment,placeholder] 
+  ZH: '嚇人力 %d/100（點路人）'
+  YUE: ''
+  @game/station/st_hud.gd:113: text(c, T("嚇人力 %d/100（撳路人）" % int(e), "嚇人力 %d/100（點路人）" % int(e)), x, y - 4 * U, 10.5 * U, Color("#eadbbf"), "left", 3.5, 700)
+#748 ui.bb6f2ccb40 [] 
+  ZH: '移位：點另一個同類同大小的格（互換）'
+  YUE: '移位：撳另一個同類同大小嘅格（互換）'
+  @game/station/st_hud.gd:126: text(c, T("移位：撳另一個同類同大小嘅格（互換）", "移位：點另一個同類同大小的格（互換）"), bx, J.num(sc.y) + 40 * U, 13 * U, Color("#ffe9a0"), "center", 3)
+#749 ui.9c46a398fc [concat_fragment] 
+  ZH: '・大招'
+  YUE: ''
+  @game/station/st_hud.gd:230: var sub = J.str(U.get("gname", "")) + "・大招"
+#750 ui.6992cc7a68 [concat_fragment,placeholder] 
+  ZH: '生人將至・%d秒後入場'
+  YUE: ''
+  @game/station/st_hud.gd:93: var s = T("生人將至・%d秒後入場" % ceili(J.num(q.t)), "生人將至・%d秒後入場" % ceili(J.num(q.t))) if ready else T("生人將至 %d/%d" % [int(J.num(q.made)), n], "生人將至 %d/%d" % [int(J.nu
+#751 ui.6ba1476cb7 [concat_fragment,placeholder] 
+  ZH: '生人將至 %d/%d'
+  YUE: ''
+  @game/station/st_hud.gd:93: var s = T("生人將至・%d秒後入場" % ceili(J.num(q.t)), "生人將至・%d秒後入場" % ceili(J.num(q.t))) if ready else T("生人將至 %d/%d" % [int(J.num(q.made)), n], "生人將至 %d/%d" % [int(J.nu
+#752 ui.9e095e8c43 [concat_fragment] 
+  ZH: '嚇走'
+  YUE: ''
+  @game/station/st_street.gd:106: var sub = ("Lv%d・%s%d" % [lv, T("嚇走", "嚇走"), sc] + ("・[color=#ff6b5a][b]%s%d[/b][/color]" % [T("Bryan 佔", "Bryan 佔"), lost] if lost else "")) if held or sc else
+#753 ui.5ecc23474e [] 
+  ZH: 'Bryan 佔'
+  YUE: ''
+  @game/station/st_street.gd:106: var sub = ("Lv%d・%s%d" % [lv, T("嚇走", "嚇走"), sc] + ("・[color=#ff6b5a][b]%s%d[/b][/color]" % [T("Bryan 佔", "Bryan 佔"), lost] if lost else "")) if held or sc else
+#754 ui.151ca892c3 [] 
+  ZH: '還沒有鬼站崗'
+  YUE: '未有鬼站崗'
+  @game/station/st_street.gd:106: var sub = ("Lv%d・%s%d" % [lv, T("嚇走", "嚇走"), sc] + ("・[color=#ff6b5a][b]%s%d[/b][/color]" % [T("Bryan 佔", "Bryan 佔"), lost] if lost else "")) if held or sc else
+#755 ui.5036590023 [] 
+  ZH: '敬請期待'
+  YUE: ''
+  @game/station/st_street.gd:115: var b = _plate("[center][b][font_size=15]%s[/font_size][/b]\n[font_size=11][color=#7f968d]%s[/color][/font_size][/center]" % [T("保留地", "保留地"), T("敬請期待", "敬請期待")
+#756 ui.88a7015267 [] 
+  ZH: '這塊地還沒開發，晚點再來'
+  YUE: '呢塊地仲未開發，遲啲再嚟'
+  @game/station/st_street.gd:116: J.mc(js("Fx"), "toast", [T("呢塊地仲未開發，遲啲再嚟", "這塊地還沒開發，晚點再來")]))
+#757 ui.c8a445748d [] 
+  ZH: '點地盤進去派鬼站崗。嚇得越多，傳說越響，路人就越難嚇；撐得住就是穩定收入。'
+  YUE: '撳地盤入去派鬼站崗。嚇得愈多，傳說愈響，路人就愈難嚇；頂得住就係穩定收入。'
+  @game/station/st_street.gd:121: var tip = UIKit.label(T("撳地盤入去派鬼站崗。嚇得愈多，傳說愈響，路人就愈難嚇；頂得住就係穩定收入。", "點地盤進去派鬼站崗。嚇得越多，傳說越響，路人就越難嚇；撐得住就是穩定收入。"), 13, Color(0.85, 0.83, 0.78, 0.85))
+#758 ui.e3e4ad0693 [] 
+  ZH: '回陰間'
+  YUE: '返陰間'
+  @game/station/st_street.gd:71: var back = _btn("◀ " + T("返陰間", "回陰間"), Color("#6e1414"), Color("#2a0b0b"), Color("#f1e6d6"))
+#759 ui.a8e72c4e32 [] 
+  ZH: '陽間街・站崗'
+  YUE: ''
+  @game/station/st_street.gd:78: var ttl = UIKit.label(T("陽間街・站崗", "陽間街・站崗"), 19, Color("#e6dfd2"), "serif", 900); ttl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+#760 ui.20d8cad9c4 [] 
+  ZH: '村莊發展收入'
+  YUE: ''
+  @game/station/st_street.gd:81: var inc = Label.new(); inc.text = "%s +%d/%s" % [T("村莊發展收入", "村莊發展收入"), int(J.num(J.cl(N.devTotalRate, null, []))), T("分", "分")]
+#761 ui.3c411e7460 [] 
+  ZH: '你最強三隻鬼平均'
+  YUE: ''
+  @game/station/st_street.gd:90: gp.text = "[center]%s [bgcolor=#2f6b45][color=#e8ffe8][b] %s %d [/b][/color][/bgcolor]　[font_size=11][color=#b9a9a0]%s[/color][/font_size][/center]" % [T("你最強三隻
+#762 ui.d03a3524ed [] 
+  ZH: '紅字＝鬼力不足，先回村升級'
+  YUE: '紅字＝鬼力未夠，返村升級先'
+  @game/station/st_street.gd:90: gp.text = "[center]%s [bgcolor=#2f6b45][color=#e8ffe8][b] %s %d [/b][/color][/bgcolor]　[font_size=11][color=#b9a9a0]%s[/color][/font_size][/center]" % [T("你最強三隻
+#763 ui.76b16bdb6c [] 
+  ZH: '回街上'
+  YUE: '返街'
+  @game/station/st_turf.gd:124: var back = _mk_btn("◀ " + T("返街", "回街上"), Color("#6e1414"), Color("#2a0b0b"), Color("#f1e6d6"), 14)
+#764 ui.df7f43c601 [] 
+  ZH: '進入'
+  YUE: ''
+  @game/station/st_turf.gd:149: var e2 = UIKit.label(T("進入", "進入"), 14, Color("#ffe9b0"), "sans", 900); e2.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; ev.add_child(e2)
+#765 ui.02916b3c2f [] 
+  ZH: '回村升級'
+  YUE: '返村升級'
+  @game/station/st_turf.gd:166: note_back = _mk_btn(T("返村升級", "回村升級"), Color("#6e1414"), Color("#2a0b0b"), Color("#f1e6d6"), 13, 10); note_back.visible = false; nv.add_child(note_back)
+#766 ui.0c4f8e295d [] 
+  ZH: '【罷工】%s：今晚不幹了，除非有包子！'
+  YUE: '【罷工】%s：今晚唔做喇，除非有包子！'
+  @game/tavern/tavern.gd:229: if r.strike.size(): _toast(T("【罷工】%s：今晚唔做喇，除非有包子！", "【罷工】%s：今晚不幹了，除非有包子！") % "、".join(r.strike))
+#767 ui.47650e1ec5 [] 
+  ZH: '%s 肚子餓，產量減半——普通包子不夠當宵夜'
+  YUE: '%s 肚餓，產量減半——普通包子唔夠夜宵'
+  @game/tavern/tavern.gd:230: elif r.hungry.size(): _toast(T("%s 肚餓，產量減半——普通包子唔夠夜宵", "%s 肚子餓，產量減半——普通包子不夠當宵夜") % "、".join(r.hungry))
+#768 ui.aeda85a7ce [] 
+  ZH: '[b]陰間酒館（未開門）[/b]\u3000三更嬸：「水電帳還沒清，錢不漏總管還沒簽字，我開不了門。」\n通過錢不漏的 KPI 考核之後，酒館就開門招鬼。'
+  YUE: '[b]陰間酒館（未開門）[/b]\u3000三更嬸：「水電賬未清，錢不漏總管未簽字，我唔開得檔。」\n通過錢不漏嘅 KPI 考核之後，酒館就開門招鬼。'
+  @game/tavern/tavern_ui.gd:27: body.add_child(_rich(T("[b]陰間酒館（未開門）[/b]　三更嬸：「水電賬未清，錢不漏總管未簽字，我唔開得檔。」\n通過錢不漏嘅 KPI 考核之後，酒館就開門招鬼。", "[b]陰間酒館（未開門）[/b]　三更嬸：「水電帳還沒清，錢不漏總管還沒簽字，我開不了門。」\n通過錢不漏的 KPI 考核之
+#769 ui.5ebeefb460 [] 
+  ZH: '[b]陰間酒館[/b]\u3000三更嬸：「請他們喝一杯，談得攏就跟你走。」'
+  YUE: '[b]陰間酒館[/b]\u3000三更嬸：「請佢哋飲杯，傾得掂就跟你走。」'
+  @game/tavern/tavern_ui.gd:31: body.add_child(_rich(T("[b]陰間酒館[/b]　三更嬸：「請佢哋飲杯，傾得掂就跟你走。」", "[b]陰間酒館[/b]　三更嬸：「請他們喝一杯，談得攏就跟你走。」"), 16, Color("#7a2416")))
+#770 ui.5e83155924 [] 
+  ZH: '約 %d 分鐘後換一批客'
+  YUE: ''
+  @game/tavern/tavern_ui.gd:35: var tl = _rich(T("約 %d 分鐘後換一批客", "約 %d 分鐘後換一批客") % maxi(1, int(ceil(left / 60.0))), 13, UIKit.INKDIM); tl.size_flags_horizontal = Control.SIZE_EXPAND_FILL; top.
+#771 ui.8ba230c239 [] 
+  ZH: '再請一輪（冥幣 %d）'
+  YUE: '請多輪（冥幣 %d）'
+  @game/tavern/tavern_ui.gd:36: top.add_child(_btn(T("請多輪（冥幣 %d）", "再請一輪（冥幣 %d）") % int(mc), "", J.num(s.res.get("coins", 0)) >= mc, func():
+#772 ui.fce7e021fc [] 
+  ZH: '[b]宵夜[/b]\u3000開工的酒館鬼 %d 隻，每更吃普通包子 %d 個（每小時約 %d 個）\u3000存貨 %d'
+  YUE: '[b]夜宵[/b]\u3000開工嘅酒館鬼 %d 隻，每更食普通包子 %d 個（每小時約 %d 個）\u3000存貨 %d'
+  @game/tavern/tavern_ui.gd:52: var tx = T("[b]夜宵[/b]　開工嘅酒館鬼 %d 隻，每更食普通包子 %d 個（每小時約 %d 個）　存貨 %d", "[b]宵夜[/b]　開工的酒館鬼 %d 隻，每更吃普通包子 %d 個（每小時約 %d 個）　存貨 %d") % [eat.size(), int(TV.meal_cost()), int
+#773 ui.ce5885abec [] 
+  ZH: '罷工：'
+  YUE: ''
+  @game/tavern/tavern_ui.gd:53: if strike.size(): tx += "\n[color=#c2362b]" + T("罷工：", "罷工：") + "、".join(strike) + "[/color]"
+#774 ui.8d89cb52a9 [] 
+  ZH: '肚子餓（產量減半）：'
+  YUE: '肚餓（產量減半）：'
+  @game/tavern/tavern_ui.gd:54: if hungry.size(): tx += "\n[color=#b5651d]" + T("肚餓（產量減半）：", "肚子餓（產量減半）：") + "、".join(hungry) + "[/color]"
+#775 ui.3dca546a1c [] 
+  ZH: '全部吃飽，安心開工。'
+  YUE: '全部食飽，安心開工。'
+  @game/tavern/tavern_ui.gd:55: if strike.is_empty() and hungry.is_empty() and eat.size(): tx += "\n[color=#4a6a3a]" + T("全部食飽，安心開工。", "全部吃飽，安心開工。") + "[/color]"
+#776 ui.ad6a716132 [] 
+  ZH: '餵飽 %d 隻%s'
+  YUE: ''
+  @game/tavern/tavern_ui.gd:61: _toast(T("餵飽 %d 隻%s", "餵飽 %d 隻%s") % [int(r.fed), (T("，仲有 %d 隻冇得食（去包子鋪做普通包子）", "，還有 %d 隻沒得吃（去包子鋪做普通包子）") % int(r.left)) if r.left > 0 else ""])
+#777 ui.41f087a342 [] 
+  ZH: '，還有 %d 隻沒得吃（去包子鋪做普通包子）'
+  YUE: '，仲有 %d 隻冇得食（去包子鋪做普通包子）'
+  @game/tavern/tavern_ui.gd:61: _toast(T("餵飽 %d 隻%s", "餵飽 %d 隻%s") % [int(r.fed), (T("，仲有 %d 隻冇得食（去包子鋪做普通包子）", "，還有 %d 隻沒得吃（去包子鋪做普通包子）") % int(r.left)) if r.left > 0 else ""])
+#778 ui.c801dda09f [concat_fragment,placeholder] 
+  ZH: '[b]%s[/b]\u3000[color=#%s]%s[/color]%s\n[font_size=12]力 %d\u3000智 %d\u3000武 %d[/font_size]\n[font_size=12][color=#6e5838]「%s」[/color][/font_size]'
+  YUE: ''
+  @game/tavern/tavern_ui.gd:73: var info = "[b]%s[/b]　[color=#%s]%s[/color]%s\n[font_size=12]力 %d　智 %d　武 %d[/font_size]\n[font_size=12][color=#6e5838]「%s」[/color][/font_size]" % [
+#779 ui.d41ed114a3 [] 
+  ZH: '已簽約'
+  YUE: ''
+  @game/tavern/tavern_ui.gd:79: hb.add_child(_rich(T("已簽約", "已簽約"), 13, UIKit.INKDIM))
+#780 ui.3deb8ca6e8 [] 
+  ZH: '名額滿（升級民宅）'
+  YUE: '名額滿（升民宅）'
+  @game/tavern/tavern_ui.gd:84: "cap": why = T("名額滿（升民宅）", "名額滿（升級民宅）")
+#781 ui.8fcfe2e1d4 [] 
+  ZH: '差冥幣 %d'
+  YUE: ''
+  @game/tavern/tavern_ui.gd:85: "coins": why = T("差冥幣 %d", "差冥幣 %d") % int(J.num(ck.need) - J.num(ck.have))
+#782 ui.e47ef5dc14 [] 
+  ZH: '請喝一杯\u3000冥幣 %d'
+  YUE: '請飲杯\u3000冥幣 %d'
+  @game/tavern/tavern_ui.gd:87: vb.add_child(_btn(T("請飲杯　冥幣 %d", "請喝一杯　冥幣 %d") % int(TV.cost_of(g)), "gold", bool(ck.ok), func():
+#783 ui.35e6854c00 [concat_fragment] 
+  ZH: '阿'
+  YUE: ''
+  @game/tavern/tv_gen.gd:39: if x < 0.25: return "阿" + str(_pick(r, N.one))
+#784 ui.b4a4f7d1bb [concat_fragment,placeholder] 
+  ZH: '破鎮宅 %s/%s'
+  YUE: ''
+  @game/tower/tw_draw.gd:124: var tx = ("破鎮宅 %s/%s" % [J.str(u.paid), J.str(u.cost)]) if otn == 2 else ("要鎖匙" if otn == 11 else "隔籬未亂")
+#785 ui.f095382758 [] 
+  ZH: '要鎖匙'
+  YUE: ''
+  @game/tower/tw_draw.gd:124: var tx = ("破鎮宅 %s/%s" % [J.str(u.paid), J.str(u.cost)]) if otn == 2 else ("要鎖匙" if otn == 11 else "隔籬未亂")
+#786 ui.72059887aa [] 
+  ZH: '隔籬未亂'
+  YUE: ''
+  @game/tower/tw_draw.gd:124: var tx = ("破鎮宅 %s/%s" % [J.str(u.paid), J.str(u.cost)]) if otn == 2 else ("要鎖匙" if otn == 11 else "隔籬未亂")
+#787 ui.4e10862113 [] 
+  ZH: '門開了！'
+  YUE: '門開咗！'
+  @game/tower/tw_draw.gd:132: if dop > 0: label(ci, "門開咗！", dx, uy - 68, 11, C("#9fd6bf"), Color.BLACK, 0)
+#788 ui.329593cc94 [] 
+  ZH: '叮噹'
+  YUE: ''
+  @game/tower/tw_draw.gd:210: var wd = F.get_string_size("叮噹", HORIZONTAL_ALIGNMENT_LEFT, -1, 11).x
+#789 ui.ce69ce2e83 [] 
+  ZH: '梳頭'
+  YUE: ''
+  @game/tower/tw_draw.gd:69: label(ci, {"food": "宵夜", "money": "銀包", "comb": "梳頭"}.get(tk, ""), ux, uy - 44, 11, col)
+#790 ui.3268611779 [] 
+  ZH: '✦已收集'
+  YUE: ''
+  @game/tower/tw_draw.gd:71: var tt = "✦已收集" if story.has(un.si) else "✦故事"
+#791 ui.8dbffc3c11 [] 
+  ZH: '✦故事'
+  YUE: ''
+  @game/tower/tw_draw.gd:71: var tt = "✦已收集" if story.has(un.si) else "✦故事"
+#792 ui.9e655073fe [] 
+  ZH: '出去倒杯水先'
+  YUE: ''
+  @game/tower/tw_logic.gd:43: J.cl(f.say, null, [r, J.cl(f.pick, null, [["出去倒杯水先", "邊個喺門口？", "開門透下氣"]])])
+#793 ui.fdade29cd4 [] 
+  ZH: '誰在門口？'
+  YUE: '邊個喺門口？'
+  @game/tower/tw_logic.gd:43: J.cl(f.say, null, [r, J.cl(f.pick, null, [["出去倒杯水先", "邊個喺門口？", "開門透下氣"]])])
+#794 ui.4d3550dc50 [] 
+  ZH: '開門透下氣'
+  YUE: ''
+  @game/tower/tw_logic.gd:43: J.cl(f.say, null, [r, J.cl(f.pick, null, [["出去倒杯水先", "邊個喺門口？", "開門透下氣"]])])
+#795 ui.fcf39ddbf6 [] 
+  ZH: '又醒了……'
+  YUE: '又醒咗……'
+  @game/tower/tw_logic.gd:61: r["awake"] = true; J.cl(f.say, null, [r, J.cl(f.pick, null, [["又醒咗……", "咩鐘數呀而家？"]])])
+#796 ui.0b5a578d9d [] 
+  ZH: '咩鐘數呀而家？'
+  YUE: ''
+  @game/tower/tw_logic.gd:61: r["awake"] = true; J.cl(f.say, null, [r, J.cl(f.pick, null, [["又醒咗……", "咩鐘數呀而家？"]])])
+#797 ui.881d450452 [] 
+  ZH: '返工喇，出門口先'
+  YUE: ''
+  @game/tower/tw_logic.gd:70: J.cl(f.say, null, [r, "返工喇，出門口先" if J.str(r.hh) == "nurse" else "去晨運先"]); un["doorOpen"] = 4.0; r["vx"] = -70.0
+#798 ui.948dd918b9 [] 
+  ZH: '去晨運先'
+  YUE: ''
+  @game/tower/tw_logic.gd:70: J.cl(f.say, null, [r, "返工喇，出門口先" if J.str(r.hh) == "nurse" else "去晨運先"]); un["doorOpen"] = 4.0; r["vx"] = -70.0
+#799 ui.762122419d [] 
+  ZH: '收工返屋企喇……'
+  YUE: ''
+  @game/tower/tw_logic.gd:74: J.cl(f.say, null, [r, "收工返屋企喇……"])

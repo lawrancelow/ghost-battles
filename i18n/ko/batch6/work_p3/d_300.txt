@@ -1,0 +1,400 @@
+#300 ui.4c608f3779 [] 
+  ZH: '近身肉搏，攻守兼備。每打三下讓目標易傷；血量降到一半就發狂：攻擊 +30%、回復一成血。'
+  YUE: ''
+  @game/rts/roles.gd:18: "desc": ["近身肉搏，又打得又捱得。每打三下令目標易傷；血跌到一半就發狂：攻擊 +30%、回一成血。", "近身肉搏，攻守兼備。每打三下讓目標易傷；血量降到一半就發狂：攻擊 +30%、回復一成血。"],
+#301 ui.3b0ab1fba4 [] 
+  ZH: '刺客'
+  YUE: ''
+  @game/rts/roles.gd:23: "刺": {"id": "ass", "zh": "刺", "name": ["刺", "刺"], "full": ["刺客", "刺客"], "col": "#8a4ac8", "hp": 0.85, "atk": 1.3,
+#302 ui.b8664fe86d [] 
+  ZH: '開場隱身兩秒摸到後排，第一擊特別痛；專收殘血，攻擊血量低於三成的敵人多六成傷害；每擊倒一隻就再隱身、回能量。'
+  YUE: '開場隱身兩秒摸去後排，第一下特別痛；專收殘血，打低過三成血嘅敵人多六成傷害；每殺一隻再隱身、回能量。'
+  @game/rts/roles.gd:24: "desc": ["開場隱身兩秒摸去後排，第一下特別痛；專收殘血，打低過三成血嘅敵人多六成傷害；每殺一隻再隱身、回能量。", "開場隱身兩秒摸到後排，第一擊特別痛；專收殘血，攻擊血量低於三成的敵人多六成傷害；每擊倒一個再隱身、回能量。"],
+#303 ui.1ae90d9eb3 [] 
+  ZH: '開場隱身兩秒摸到後排，第一擊特別痛；專收殘血，攻擊血量低於三成的敵人多六成傷害；每擊倒一個再隱身、回能量。'
+  YUE: ''
+  @game/rts/roles.gd:24: "desc": ["開場隱身兩秒摸去後排，第一下特別痛；專收殘血，打低過三成血嘅敵人多六成傷害；每殺一隻再隱身、回能量。", "開場隱身兩秒摸到後排，第一擊特別痛；專收殘血，攻擊血量低於三成的敵人多六成傷害；每擊倒一個再隱身、回能量。"],
+#304 ui.36bfc20baf [] 
+  ZH: '射手'
+  YUE: ''
+  @game/rts/roles.gd:29: "射": {"id": "rng", "zh": "射", "name": ["射", "射"], "full": ["射手", "射手"], "col": "#c8463a", "hp": 0.9, "atk": 1.22,
+#305 ui.c08e9fb134 [] 
+  ZH: '企後排遠距離點殺。每打四下替目標加易傷標記；每殺一隻即刻回大招能量。'
+  YUE: ''
+  @game/rts/roles.gd:30: "desc": ["企後排遠距離點殺。每打四下替目標加易傷標記；每殺一隻即刻回大招能量。", "站後排遠距離點殺。每打四下替目標加上易傷標記；每擊倒一個敵人立即回復大招能量。"],
+#306 ui.0145c4f5ee [] 
+  ZH: '站後排遠距離點殺。每打四下替目標加上易傷標記；每擊倒一個敵人立即回復大招能量。'
+  YUE: ''
+  @game/rts/roles.gd:30: "desc": ["企後排遠距離點殺。每打四下替目標加易傷標記；每殺一隻即刻回大招能量。", "站後排遠距離點殺。每打四下替目標加上易傷標記；每擊倒一個敵人立即回復大招能量。"],
+#307 ui.a999f0367f [] 
+  ZH: '法師'
+  YUE: ''
+  @game/rts/roles.gd:34: "法": {"id": "mag", "zh": "法", "name": ["法", "法"], "full": ["法師", "法師"], "col": "#2a9aa8", "hp": 0.85, "atk": 1.15,
+#308 ui.c196792c19 [] 
+  ZH: '遠程打一大片。開場多三成能量，大招快人一步；每 9 秒向敵人最密嗰度轟一下。'
+  YUE: ''
+  @game/rts/roles.gd:35: "desc": ["遠程打一大片。開場多三成能量，大招快人一步；每 9 秒向敵人最密嗰度轟一下。", "遠程打一大片。開場多三成能量，大招快人一步；每 9 秒向敵人最密集的地方轟一下。"],
+#309 ui.7adf17a980 [] 
+  ZH: '遠程打一大片。開場多三成能量，大招快人一步；每 9 秒向敵人最密集的地方轟一下。'
+  YUE: ''
+  @game/rts/roles.gd:35: "desc": ["遠程打一大片。開場多三成能量，大招快人一步；每 9 秒向敵人最密嗰度轟一下。", "遠程打一大片。開場多三成能量，大招快人一步；每 9 秒向敵人最密集的地方轟一下。"],
+#310 ui.f7783f0642 [] 
+  ZH: '輔助'
+  YUE: ''
+  @game/rts/roles.gd:40: "輔": {"id": "sup", "zh": "輔", "name": ["輔", "輔"], "full": ["輔助", "輔助"], "col": "#b48a2a", "hp": 1.05, "atk": 0.85,
+#311 ui.f81c5548b3 [] 
+  ZH: '幫隊友加攻、清負面狀態，或者專門控住敵人，令成隊打得更快。'
+  YUE: ''
+  @game/rts/roles.gd:41: "desc": ["幫隊友加攻、清負面狀態，或者專門控住敵人，令成隊打得更快。", "替隊友加攻擊、清除負面狀態，或專門控制敵人，讓整隊打得更快。"],
+#312 ui.8f7f0bd219 [] 
+  ZH: '替隊友加攻擊、清除負面狀態，或專門控制敵人，讓整隊打得更快。'
+  YUE: ''
+  @game/rts/roles.gd:41: "desc": ["幫隊友加攻、清負面狀態，或者專門控住敵人，令成隊打得更快。", "替隊友加攻擊、清除負面狀態，或專門控制敵人，讓整隊打得更快。"],
+#313 ui.b46695c691 [] 
+  ZH: '專門回血：不時醫返血最少嗰隻，再俾全隊慢慢回血。'
+  YUE: ''
+  @game/rts/roles.gd:47: "desc": ["專門回血：不時醫返血最少嗰隻，再俾全隊慢慢回血。", "專門回血：不時治療血最少的隊友，再讓全隊持續回血。"],
+#314 ui.74518343f1 [] 
+  ZH: '專門回血：不時治療血最少的隊友，再讓全隊持續回血。'
+  YUE: ''
+  @game/rts/roles.gd:47: "desc": ["專門回血：不時醫返血最少嗰隻，再俾全隊慢慢回血。", "專門回血：不時治療血最少的隊友，再讓全隊持續回血。"],
+#315 ui.e3cecf3d76 [] 
+  ZH: '擋打護隊'
+  YUE: ''
+  @game/rts/roles.gd:58: const SHORT := {"坦": ["擋打護隊", "擋打護隊"], "戰": ["近身肉搏", "近身肉搏"], "刺": ["切後排收殘血", "切後排收殘血"], "射": ["遠程點殺", "遠程點殺"],
+#316 ui.1ce46ffd12 [] 
+  ZH: '近身肉搏'
+  YUE: ''
+  @game/rts/roles.gd:58: const SHORT := {"坦": ["擋打護隊", "擋打護隊"], "戰": ["近身肉搏", "近身肉搏"], "刺": ["切後排收殘血", "切後排收殘血"], "射": ["遠程點殺", "遠程點殺"],
+#317 ui.e0c6e40b64 [] 
+  ZH: '切後排收殘血'
+  YUE: ''
+  @game/rts/roles.gd:58: const SHORT := {"坦": ["擋打護隊", "擋打護隊"], "戰": ["近身肉搏", "近身肉搏"], "刺": ["切後排收殘血", "切後排收殘血"], "射": ["遠程點殺", "遠程點殺"],
+#318 ui.44876b367b [] 
+  ZH: '遠程點殺'
+  YUE: ''
+  @game/rts/roles.gd:58: const SHORT := {"坦": ["擋打護隊", "擋打護隊"], "戰": ["近身肉搏", "近身肉搏"], "刺": ["切後排收殘血", "切後排收殘血"], "射": ["遠程點殺", "遠程點殺"],
+#319 ui.0a6e78dd4f [] 
+  ZH: '遠程打一片'
+  YUE: ''
+  @game/rts/roles.gd:59: "法": ["遠程打一片", "遠程打一片"], "輔": ["加持／控場", "加持／控場"], "醫": ["回血復活", "回血復活"]}
+#320 ui.7f6c53842a [] 
+  ZH: '加持／控場'
+  YUE: ''
+  @game/rts/roles.gd:59: "法": ["遠程打一片", "遠程打一片"], "輔": ["加持／控場", "加持／控場"], "醫": ["回血復活", "回血復活"]}
+#321 ui.aa9b55204c [] 
+  ZH: '回血復活'
+  YUE: ''
+  @game/rts/roles.gd:59: "法": ["遠程打一片", "遠程打一片"], "輔": ["加持／控場", "加持／控場"], "醫": ["回血復活", "回血復活"]}
+#322 ui.7ed9efbb27 [] 
+  ZH: '迎擊惡鬼'
+  YUE: ''
+  @game/rts/rts.gd:129: elif k == "raid": pend.name = L("迎擊惡鬼", "迎擊惡鬼")
+#323 ui.b040eca8ac [] 
+  ZH: '現在正在打另一場，等它打完再說'
+  YUE: '而家打緊另一場，等佢打完先'
+  @game/rts/rts.gd:143: if B is Dictionary and J.t(B.get("active")): return L("而家打緊另一場，等佢打完先", "現在正在打另一場，等它打完再說")
+#324 ui.a0aa7de3e3 [] 
+  ZH: '同時最多出擊 %d 場'
+  YUE: ''
+  @game/rts/rts.gd:144: if ops.size() >= MAX_OPS: return L("同時最多出擊 %d 場", "同時最多出擊 %d 場") % MAX_OPS
+#325 ui.d163cdcb80 [] 
+  ZH: '名鬼已經帶隊在外面，等他們回來再說'
+  YUE: '名鬼已經帶緊隊喺外面，等佢哋返嚟先'
+  @game/rts/rts.gd:145: if _hero_ops() >= 1: return L("名鬼已經帶緊隊喺外面，等佢哋返嚟先", "名鬼已經帶隊在外面，等他們回來再說")
+#326 ui.92ae283504 [] 
+  ZH: '出擊：%s'
+  YUE: ''
+  @game/rts/rts.gd:157: m.open_sheet(L("出擊：%s", "出擊：%s") % str(pend.name), func(): pass)
+#327 ui.ba79b27c35 [] 
+  ZH: '名鬼帶隊'
+  YUE: ''
+  @game/rts/rts.gd:167: body.add_child(UIKit.rich("[b]%s[/b]　%s" % [L("名鬼帶隊", "名鬼帶隊"), "、".join(hn) if hn.size() else L("（冇）", "（無）")], 17, UIKit.INKTXT))
+#328 ui.d850d82aba [] 
+  ZH: '（無）'
+  YUE: '（冇）'
+  @game/rts/rts.gd:167: body.add_child(UIKit.rich("[b]%s[/b]　%s" % [L("名鬼帶隊", "名鬼帶隊"), "、".join(hn) if hn.size() else L("（冇）", "（無）")], 17, UIKit.INKTXT))
+#329 ui.32ea93cf55 [] 
+  ZH: '陰兵'
+  YUE: ''
+  @game/rts/rts.gd:180: row.call(L("陰兵", "陰兵"), "ny", max_yin(), L("隊", "隊"))
+#330 ui.6f895c8755 [] 
+  ZH: '隊'
+  YUE: ''
+  @game/rts/rts.gd:180: row.call(L("陰兵", "陰兵"), "ny", max_yin(), L("隊", "隊"))
+#331 ui.8665cf210e [] 
+  ZH: '遊魂兵'
+  YUE: ''
+  @game/rts/rts.gd:181: if max_ml() > 0 and pend.kind != "raid": row.call(L("遊魂兵", "遊魂兵"), "nm", max_ml(), L("隊", "隊"))
+#332 ui.107bef1f95 [] 
+  ZH: '每隊 25 個。留下的隊伍守村／待命。同時最多出擊 2 場，名鬼帶隊的一次一場。'
+  YUE: '每隊 25 個。留低嘅隊伍守村／待命。同時最多出擊 2 場，名鬼帶隊嘅一次一場。'
+  @game/rts/rts.gd:182: body.add_child(UIKit.rich("[color=#6e5838]%s[/color]" % L("每隊 25 個。留低嘅隊伍守村／待命。同時最多出擊 2 場，名鬼帶隊嘅一次一場。", "每隊 25 個。留下的隊伍守村／待命。同時最多出擊 2 場，名鬼帶隊的一次一場。"), 15, UIKit.INK
+#333 ui.18f99d147d [] 
+  ZH: '無法出擊'
+  YUE: '出擊唔到'
+  @game/rts/rts.gd:192: if r != "ok": _cancel(p); toast(busy_reason() if r == "busy" else L("出擊唔到", "無法出擊")))
+#334 ui.ca3895afb2 [] 
+  ZH: '%s 出擊：%s照常開工（交代好了）'
+  YUE: '%s 出擊：%s照開工（交低咗手尾）'
+  @game/rts/rts.gd:253: if b.size() > 2 and b[2]: toast(L("%s 出擊：%s照開工（交低咗手尾）", "%s 出擊：%s照常開工（交代好了）") % [str(DB.L(str(b[0]))), str(b[1])])
+#335 ui.74828ad193 [] 
+  ZH: '%s 暫時離開%s去出擊'
+  YUE: ''
+  @game/rts/rts.gd:254: else: toast(L("%s 暫時離開%s去出擊", "%s 暫時離開%s去出擊") % [str(DB.L(str(b[0]))), str(b[1])])
+#336 ui.bb674acaaf [] 
+  ZH: '攻佔：%s'
+  YUE: ''
+  @game/rts/rts.gd:334: var op = _solo("capauto", L("攻佔：%s", "攻佔：%s") % ZD.T(z.get("n", ["", ""])), us, g.path, g.at, func(win):
+#337 ui.726ade358e [] 
+  ZH: '%s 攻佔了！'
+  YUE: '%s 攻佔咗！'
+  @game/rts/rts.gd:338: if m != null and m.has_method("show_banner"): m.show_banner(ZD.L("%s 攻佔咗！", "%s 攻佔了！") % ZD.T(z.n))
+#338 ui.b8fee25deb [] 
+  ZH: '攻佔成功'
+  YUE: ''
+  @game/rts/rts.gd:339: return {"head": L("攻佔成功", "攻佔成功") if win else L("撤退", "撤退"), "reward": "", "lost": []})
+#339 ui.ea57571dfa [] 
+  ZH: '撤退'
+  YUE: ''
+  @game/rts/rts.gd:339: return {"head": L("攻佔成功", "攻佔成功") if win else L("撤退", "撤退"), "reward": "", "lost": []})
+#340 ui.410b841301 [] 
+  ZH: '擊退惡鬼'
+  YUE: ''
+  @game/rts/rts.gd:356: _solo("raidauto", L("迎擊惡鬼", "迎擊惡鬼"), us, g.path, g.at, func(_win): return {"head": L("擊退惡鬼", "擊退惡鬼"), "reward": "", "lost": []}, fr)
+#341 ui.ab3656a956 [] 
+  ZH: '提示'
+  YUE: ''
+  @game/rts/rts.gd:580: elif o.reward == "" and not tx.begins_with("提示"): o.reward = tx
+#342 ui.4520e70fa5 [concat_fragment,placeholder] 
+  ZH: '%d 連殺！'
+  YUE: ''
+  @game/rts/rts_fx.gd:338: op.text(op.center() + Vector2(0, -112), "%d 連殺！" % n, "#ffcf4a" if n < 8 else "#ff6a3a", 1.0, mini(30, 16 + n))
+#343 ui.94b58c8cd0 [] 
+  ZH: '擊破！'
+  YUE: ''
+  @game/rts/rts_fx.gd:343: op.text(op.center() + Vector2(0, -140), "擊破！", "#ff5a3a", 1.4, 30)
+#344 ui.0593c10334 [internal_cmp] 
+  ZH: '打卡'
+  YUE: ''
+  @game/rts/rts_sim.gd:466: u["stamp"] = true; events.append(["stamp", u, "打卡"])
+#345 ui.0c13cfdc33 [] 
+  ZH: '早退'
+  YUE: ''
+  @game/rts/rts_sim.gd:804: u["stamp"] = true; events.append(["stamp", u, "收工" if result != null and J.t(result.get("win")) else "早退"])
+#346 ui.18359ca2dd [] 
+  ZH: '叫回'
+  YUE: ''
+  @game/rts/rts_view.gd:102: chip_recall = _btn(L("叫回", "叫回"), Color("#7a2418"), Color("#e09a6a")); hb.add_child(chip_recall)
+#347 ui.4de79ffcc9 [] 
+  ZH: '\u3000剩 %.1f 秒'
+  YUE: ''
+  @game/rts/rts_view.gd:160: var lt = "" if J.num(e.left) < 0 else L("　剩 %.1f 秒", "　剩 %.1f 秒") % J.num(e.left)
+#348 ui.58e4611f7e [] 
+  ZH: '護盾 %d'
+  YUE: ''
+  @game/rts/rts_view.gd:166: if s0.shield > 0.5: o.push_front([L("護盾 %d", "護盾 %d") % int(s0.shield), Color("#9ad0ff")])
+#349 ui.f596c5401e [] 
+  ZH: '沒有任何狀態'
+  YUE: '冇任何狀態'
+  @game/rts/rts_view.gd:168: if o.is_empty(): o.append([L("冇任何狀態", "沒有任何狀態"), Color("#d8d0c0")])
+#350 ui.6cc326b98f [] 
+  ZH: '\u3000身上狀態（點其他地方收起）'
+  YUE: '\u3000身上狀態（撳其他地方收起）'
+  @game/rts/rts_view.gd:183: n.draw_string(f, r.position + Vector2(12, 26), nm + L("　身上狀態（撳其他地方收起）", "　身上狀態（點其他地方收起）"), HORIZONTAL_ALIGNMENT_LEFT, W - 20, 16, Color("#ffe8b0"))
+#351 ui.1b00308d58 [] 
+  ZH: '呵～'
+  YUE: ''
+  @game/rts/rts_view.gd:307: else: stamps.append({"p": (u.p as Vector2) + Vector2(12, -66), "text": L("呵～", "呵～"), "t": 0.0, "life": 1.6, "kind": "yawn"})
+#352 ui.aad05f219d [] 
+  ZH: '主線 %s\u3000%s'
+  YUE: ''
+  @game/rts/rts_view.gd:533: _str(n, f, L("主線 %s　%s", "主線 %s　%s") % [str(tg.sid), str(DB.L(str(tg.get("name", ""))))], 0, 0, 16, Color("#ffb0a0"))
+#353 ui.db6e5f1043 [] 
+  ZH: '點我迎戰'
+  YUE: '撳我迎戰'
+  @game/rts/rts_view.gd:536: var s = L("撳我迎戰", "點我迎戰"); var w = f.get_string_size(s, HORIZONTAL_ALIGNMENT_LEFT, -1, 16).x
+#354 ui.310ecfe988 [] 
+  ZH: '輸出'
+  YUE: ''
+  @game/rts/rts_view.gd:686: var hd = [L("名鬼", "名鬼"), L("輸出", "輸出"), L("承傷", "承傷"), L("治療", "治療")]
+#355 ui.a00cc85d07 [] 
+  ZH: '承傷'
+  YUE: ''
+  @game/rts/rts_view.gd:686: var hd = [L("名鬼", "名鬼"), L("輸出", "輸出"), L("承傷", "承傷"), L("治療", "治療")]
+#356 ui.79b477db65 [] 
+  ZH: '行軍'
+  YUE: ''
+  @game/rts/rts_view.gd:778: "march": s = L("行軍", "行軍")
+#357 ui.97c228daea [] 
+  ZH: '交戰'
+  YUE: ''
+  @game/rts/rts_view.gd:779: "fight": s = L("交戰", "交戰")
+#358 ui.6d7568bcaa [] 
+  ZH: '結算'
+  YUE: ''
+  @game/rts/rts_view.gd:780: "end": s = L("結算", "結算")
+#359 ui.1934843e98 [] 
+  ZH: '凱旋'
+  YUE: ''
+  @game/rts/rts_view.gd:783: s = L("凱旋", "凱旋") if r != null and J.t(r.get("win")) else L("撤退", "撤退")
+#360 ui.89804f5a62 [] 
+  ZH: '王戰'
+  YUE: ''
+  @game/rts/rts_view.gd:784: var nm = {"stage": op.sid, "boss": L("王戰", "王戰"), "cap": L("親征", "親征"), "capauto": L("攻佔", "攻佔"), "raid": L("迎擊", "迎擊"), "raidauto": L("守村", "守村")}.get(op.kind,
+#361 ui.4ea5f98b94 [] 
+  ZH: '親征'
+  YUE: ''
+  @game/rts/rts_view.gd:784: var nm = {"stage": op.sid, "boss": L("王戰", "王戰"), "cap": L("親征", "親征"), "capauto": L("攻佔", "攻佔"), "raid": L("迎擊", "迎擊"), "raidauto": L("守村", "守村")}.get(op.kind,
+#362 ui.28f9d7f59d [] 
+  ZH: '攻佔'
+  YUE: ''
+  @game/rts/rts_view.gd:784: var nm = {"stage": op.sid, "boss": L("王戰", "王戰"), "cap": L("親征", "親征"), "capauto": L("攻佔", "攻佔"), "raid": L("迎擊", "迎擊"), "raidauto": L("守村", "守村")}.get(op.kind,
+#363 ui.ed040f3b78 [] 
+  ZH: '迎擊'
+  YUE: ''
+  @game/rts/rts_view.gd:784: var nm = {"stage": op.sid, "boss": L("王戰", "王戰"), "cap": L("親征", "親征"), "capauto": L("攻佔", "攻佔"), "raid": L("迎擊", "迎擊"), "raidauto": L("守村", "守村")}.get(op.kind,
+#364 ui.f9f28fd7ab [] 
+  ZH: '守村'
+  YUE: ''
+  @game/rts/rts_view.gd:784: var nm = {"stage": op.sid, "boss": L("王戰", "王戰"), "cap": L("親征", "親征"), "capauto": L("攻佔", "攻佔"), "raid": L("迎擊", "迎擊"), "raidauto": L("守村", "守村")}.get(op.kind,
+#365 ui.42dc6ef93c [] 
+  ZH: '自動放技能'
+  YUE: ''
+  @game/rts/rts_view.gd:827: RTS.toast(RTS.L("%s：%s", "%s：%s") % [nm, RTS.L("自動放技能", "自動放技能") if on else RTS.L("手動（撳先放）", "手動（點擊才放）")])
+#366 ui.cce74c8374 [] 
+  ZH: '手動（點擊才放）'
+  YUE: '手動（撳先放）'
+  @game/rts/rts_view.gd:827: RTS.toast(RTS.L("%s：%s", "%s：%s") % [nm, RTS.L("自動放技能", "自動放技能") if on else RTS.L("手動（撳先放）", "手動（點擊才放）")])
+#367 ui.6967b59e3d [] 
+  ZH: '放'
+  YUE: ''
+  @game/rts/rts_view.gd:852: var w = f.get_string_size("放", HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
+#368 ui.c8c0555ddc [] 
+  ZH: '自'
+  YUE: ''
+  @game/rts/rts_view.gd:861: var bt = "自" if au else "手"; var bw = f.get_string_size(bt, HORIZONTAL_ALIGNMENT_LEFT, -1, 13).x
+#369 ui.c08a56997a [] 
+  ZH: '手'
+  YUE: ''
+  @game/rts/rts_view.gd:861: var bt = "自" if au else "手"; var bw = f.get_string_size(bt, HORIZONTAL_ALIGNMENT_LEFT, -1, 13).x
+#370 ui.9a06880846 [] 
+  ZH: '自動'
+  YUE: ''
+  @game/rts/rts_view.gd:93: chip_auto = _btn(L("自動", "自動"), Color("#3a2c26"), Color("#6a5040")); ui.add_child(chip_auto)
+#371 ui.c5202e336b [] 
+  ZH: '%s 打完仗，回去%s復工'
+  YUE: '%s 打完仗，返去%s復工'
+  @game/rts/sortie_post.gd:128: if ok: back.append(T("%s 打完仗，返去%s復工", "%s 打完仗，回去%s復工") % [str(DB.L(J.str(g.name))), where(g)])
+#372 ui.8eb8938088 [] 
+  ZH: '%s 打完仗回來，原本的崗位沒位置，暫時閒著'
+  YUE: '%s 打完仗返嚟，原本嘅崗位冇位，暫時閒著'
+  @game/rts/sortie_post.gd:129: else: back.append(T("%s 打完仗返嚟，原本嘅崗位冇位，暫時閒著", "%s 打完仗回來，原本的崗位沒位置，暫時閒著") % str(DB.L(J.str(g.name))))
+#373 ui.658f1a722c [] 
+  ZH: '過勞鬼市集'
+  YUE: ''
+  @game/rts/sortie_post.gd:48: if sl.is_empty(): return T("過勞鬼市集", "過勞鬼市集")
+#374 ui.ae72a4dab0 [] 
+  ZH: '守夜'
+  YUE: ''
+  @game/rts/sortie_post.gd:51: if l == "guard": return T("守夜", "守夜")
+#375 ui.83a315258d [] 
+  ZH: '%s領班'
+  YUE: ''
+  @game/rts/sortie_post.gd:52: if l.begins_with("fore:"): return T("%s領班", "%s領班") % MD.T(MD.st_def(l.substr(5)).get("n"))
+#376 ui.ae8c1c8c9c [] 
+  ZH: '%s員工'
+  YUE: ''
+  @game/rts/sortie_post.gd:53: return T("%s員工", "%s員工") % MD.T(MD.st_def(l).get("n"))
+#377 ui.d5e760ee32 [] 
+  ZH: '%s 正在%s做工：出擊期間照常開工（不停產），打完繼續做。'
+  YUE: '%s 正在%s做工：出擊期間照開工（唔停產），打完繼續做。'
+  @game/rts/sortie_post.gd:69: if KEEP.has(J.str(g.post)): o.append(T("%s 正在%s做工：出擊期間照開工（唔停產），打完繼續做。", "%s 正在%s做工：出擊期間照常開工（不停產），打完繼續做。") % [str(DB.L(J.str(g.name))), where(g)]); continue
+#378 ui.e9cd190ac0 [] 
+  ZH: '%s 正在%s做工：出擊期間這個崗位會暫時空出，打完自動回去復工。'
+  YUE: '%s 正在%s做工：出擊期間呢個崗位會暫時空出，打完自動返去復工。'
+  @game/rts/sortie_post.gd:70: o.append(T("%s 正在%s做工：出擊期間呢個崗位會暫時空出，打完自動返去復工。", "%s 正在%s做工：出擊期間這個崗位會暫時空出，打完自動回去復工。") % [str(DB.L(J.str(g.name))), where(g)])
+#379 ui.862b22d7fa [] 
+  ZH: '哈～'
+  YUE: ''
+  @game/scare/sc_daily.gd:279: text(S, f.x - S.fs * S.H * 0.32, f.y - S.H * 0.25 - hk * S.H * 0.04, "哈～", S.H * 0.11, hk, -0.1)
+#380 ui.2a3a68ba26 [] 
+  ZH: '嘖'
+  YUE: ''
+  @game/scare/sc_daily.gd:364: var m := S.P(0.5, 0.0); text(S, m.x - S.fs * S.W * 0.42, m.y + S.H * 0.04, "嘖", S.H * 0.11, bump(t, 1.4, 1.6, 2.3) * k)
+#381 ui.f60f9f1cfd [] 
+  ZH: '喂？！'
+  YUE: ''
+  @game/scare/sc_daily.gd:368: const CALL_WORDS := ["喂？！", "我不管！", "明天交！"]
+#382 ui.7a419d1a88 [] 
+  ZH: '我不管！'
+  YUE: ''
+  @game/scare/sc_daily.gd:368: const CALL_WORDS := ["喂？！", "我不管！", "明天交！"]
+#383 ui.3bc1d7d9fe [] 
+  ZH: '明天交！'
+  YUE: ''
+  @game/scare/sc_daily.gd:368: const CALL_WORDS := ["喂？！", "我不管！", "明天交！"]
+#384 ui.de9ef96ca7 [] 
+  ZH: '嘖嘖……'
+  YUE: ''
+  @game/scare/sc_daily.gd:616: text(S, h.x - S.fs * S.W * 0.42, h.y - S.H * 0.05, "哼！" if t < 1.1 else "嘖嘖……", S.H * 0.1, (bump(t, 0.15, 0.3, 1.0) + bump(t, 1.1, 1.3, 2.2)) * k)
+#385 ui.f07ec05ba8 [] 
+  ZH: '接待處'
+  YUE: ''
+  @game/scare/sc_fast.gd:149: ctx.fillStyle = Color("#2a1a10"); ctx.font = "900 %dpx \"PingFang TC\",\"Noto Sans TC\",sans-serif" % int(round(bh * 0.7)); ctx.textAlign = "center"; ctx.textBa
+#386 ui.237cbf5d8b [] 
+  ZH: '吱——'
+  YUE: ''
+  @game/scare/sc_fast.gd:156: ctx.save(); ctx.globalAlpha *= minf(1, a); ctx.font = "900 %dpx sans-serif" % int(round(u * 0.1)); ctx.textAlign = "center"; ctx.lineWidth = 3; ctx.strokeStyle 
+#387 ui.eb6aaba1a1 [concat_fragment] 
+  ZH: '秒'
+  YUE: ''
+  @game/scare/sc_fast.gd:82: var cdl = (str(ceili(J.num(pcd[k]))) + "秒") if grp and J.num(pcd.get(k, 0)) > 0 else J.str(p.cost)
+#388 ui.fe9eae2bc6 [] 
+  ZH: '（全場）'
+  YUE: ''
+  @game/scare/sc_fast.gd:83: var lab = J.str(p.name) + ("（全場）" if grp else "") + "・" + cdl
+#389 ui.0cc0ab92b0 [] 
+  ZH: '哼'
+  YUE: ''
+  @game/scare/sc_mis.gd:123: text(ctx, -fx * H * 0.3, -H * 1.02, "哼", H * 0.11, bump(at, 0.2, 0.4, 1.4))
+#390 ui.8328da5fff [] 
+  ZH: '哎呀——！'
+  YUE: ''
+  @game/scare/sc_npc.gd:221: var txt = J.str(DB.L("哎呀——！" if J.str(n.d.k) == "auntie" else "啊——！"))
+#391 ui.7255d87a54 [] 
+  ZH: '喀'
+  YUE: ''
+  @game/scare/sc_office.gd:348: if mode == "sit" and act == "neck" and f < 25: text(ctx, x - u * 0.7, y - u * 0.8, "喀", u * 0.11, bump(a, 1.2, 1.35, 1.7))
+#392 ui.5c59acbba9 [] 
+  ZH: '得到情報：'
+  YUE: ''
+  @game/scare/sc_ops.gd:103: vb.add_child(_txt("[color=#ffd84a]%s%s[/color]" % [L("得到情報："), "、".join(gs)], 13))
+#393 ui.6f95ab9e2b [] 
+  ZH: '傳訊息嚇他'
+  YUE: ''
+  @game/scare/sc_ops.gd:106: var s = UIKit.btn(L("傳訊息嚇他"), "gold"); s.pressed.connect(func(): J.cl(ops().compose, null, [Sc, n])); vb.add_child(s)
+#394 ui.588339aa86 [] 
+  ZH: '看手機時，時間是停的。'
+  YUE: ''
+  @game/scare/sc_ops.gd:107: vb.add_child(_txt("[center][font_size=11]%s[/font_size][/center]" % L("看手機時，時間是停的。"), 11, Color(0.8, 0.75, 0.9, 0.6)))
+#395 ui.a819a0cfbd [] 
+  ZH: '需要情報：'
+  YUE: ''
+  @game/scare/sc_ops.gd:113: if locked: sub = L("需要情報：") + L(ops().INTEL_NAME.get(J.str(o.need), o.need)) + L("（先看他的手機）")
+#396 ui.fe1c745eef [] 
+  ZH: '（先看他的手機）'
+  YUE: ''
+  @game/scare/sc_ops.gd:113: if locked: sub = L("需要情報：") + L(ops().INTEL_NAME.get(J.str(o.need), o.need)) + L("（先看他的手機）")
+#397 ui.b53eb294c3 [] 
+  ZH: '冷卻'
+  YUE: ''
+  @game/scare/sc_ops.gd:114: elif cd > 0: sub = L("冷卻") + " %d " % ceili(cd) + L("秒")
+#398 ui.e6ab21892e [] 
+  ZH: '算「'
+  YUE: ''
+  @game/scare/sc_ops.gd:117: if not (J.t(o.get("trap")) or J.t(o.get("warm"))): sub += "・" + L("算「") + L(js("FEAR_WORD").get(J.str(o.type))) + "」"
+#399 ui.c9a76c26c8 [] 
+  ZH: '傳訊息給'
+  YUE: ''
+  @game/scare/sc_ops.gd:139: _head(vb, L("傳訊息給") + " " + L(n.d.name), Sc)

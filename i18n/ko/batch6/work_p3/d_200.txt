@@ -1,0 +1,400 @@
+#200 ui.9396d13aae [] 
+  ZH: '吸引敵人打自己'
+  YUE: ''
+  @game/rts/ab_icon.gd:65: "st_taunt": {"n": "嘲諷中", "ch": "嘲", "c": "#8a6a3a", "d": ["吸引敵人打自己", "吸引敵人攻擊自己"]},
+#201 ui.d3f218c29a [] 
+  ZH: '吸引敵人攻擊自己'
+  YUE: ''
+  @game/rts/ab_icon.gd:65: "st_taunt": {"n": "嘲諷中", "ch": "嘲", "c": "#8a6a3a", "d": ["吸引敵人打自己", "吸引敵人攻擊自己"]},
+#202 ui.dcbae471b6 [] 
+  ZH: '減攻'
+  YUE: ''
+  @game/rts/ab_icon.gd:66: "st_atkd": {"n": "減攻", "ch": "弱", "c": "#5a3a4a", "neg": true, "d": ["攻擊下降", "攻擊下降"]},
+#203 ui.d47963399c [] 
+  ZH: '弱'
+  YUE: ''
+  @game/rts/ab_icon.gd:66: "st_atkd": {"n": "減攻", "ch": "弱", "c": "#5a3a4a", "neg": true, "d": ["攻擊下降", "攻擊下降"]},
+#204 ui.1ed1114244 [] 
+  ZH: '攻擊下降'
+  YUE: ''
+  @game/rts/ab_icon.gd:66: "st_atkd": {"n": "減攻", "ch": "弱", "c": "#5a3a4a", "neg": true, "d": ["攻擊下降", "攻擊下降"]},
+#205 ui.9aadfb4500 [] 
+  ZH: '慢'
+  YUE: ''
+  @game/rts/ab_icon.gd:67: "st_slow": {"n": "減速", "ch": "慢", "c": "#3a5a7a", "neg": true, "d": ["移動變慢", "移動變慢"]},
+#206 ui.2b7d50ec35 [] 
+  ZH: '移動變慢'
+  YUE: ''
+  @game/rts/ab_icon.gd:67: "st_slow": {"n": "減速", "ch": "慢", "c": "#3a5a7a", "neg": true, "d": ["移動變慢", "移動變慢"]},
+#207 ui.cadff56212 [] 
+  ZH: '遲鈍'
+  YUE: ''
+  @game/rts/ab_icon.gd:68: "st_aslow": {"n": "遲鈍", "ch": "鈍", "c": "#4a4a6a", "neg": true, "d": ["攻速下降", "攻速下降"]},
+#208 ui.aad4b856b4 [] 
+  ZH: '鈍'
+  YUE: ''
+  @game/rts/ab_icon.gd:68: "st_aslow": {"n": "遲鈍", "ch": "鈍", "c": "#4a4a6a", "neg": true, "d": ["攻速下降", "攻速下降"]},
+#209 ui.6ece247499 [] 
+  ZH: '攻速下降'
+  YUE: ''
+  @game/rts/ab_icon.gd:68: "st_aslow": {"n": "遲鈍", "ch": "鈍", "c": "#4a4a6a", "neg": true, "d": ["攻速下降", "攻速下降"]},
+#210 ui.facd480016 [] 
+  ZH: '傷'
+  YUE: ''
+  @game/rts/ab_icon.gd:69: "st_mark": {"n": "易傷", "ch": "傷", "c": "#8a3a3a", "neg": true, "d": ["受到傷害增加", "受到傷害增加"]},
+#211 ui.d25b779687 [] 
+  ZH: '受到傷害增加'
+  YUE: ''
+  @game/rts/ab_icon.gd:69: "st_mark": {"n": "易傷", "ch": "傷", "c": "#8a3a3a", "neg": true, "d": ["受到傷害增加", "受到傷害增加"]},
+#212 ui.deb5f0b1a8 [] 
+  ZH: '防護被破'
+  YUE: ''
+  @game/rts/ab_icon.gd:70: "st_abreak": {"n": "破甲", "ch": "破", "c": "#7a4a2a", "neg": true, "d": ["防護被破", "防護被破"]},
+#213 ui.6403cba982 [] 
+  ZH: '創'
+  YUE: ''
+  @game/rts/ab_icon.gd:71: "st_wound": {"n": "重創", "ch": "創", "c": "#6a2a3a", "neg": true, "d": ["治療效果下降", "治療效果下降"]},
+#214 ui.a562a26f99 [] 
+  ZH: '治療效果下降'
+  YUE: ''
+  @game/rts/ab_icon.gd:71: "st_wound": {"n": "重創", "ch": "創", "c": "#6a2a3a", "neg": true, "d": ["治療效果下降", "治療效果下降"]},
+#215 ui.4bcc52c184 [] 
+  ZH: '封'
+  YUE: ''
+  @game/rts/ab_icon.gd:72: "st_silence": {"n": "封口", "ch": "封", "c": "#5a4a8a", "neg": true, "d": ["放唔到技能、副技", "放不出技能、副技"]},
+#216 ui.ccf172082c [] 
+  ZH: '放不出技能、副技'
+  YUE: '放唔到技能、副技'
+  @game/rts/ab_icon.gd:72: "st_silence": {"n": "封口", "ch": "封", "c": "#5a4a8a", "neg": true, "d": ["放唔到技能、副技", "放不出技能、副技"]},
+#217 ui.8b8ea71703 [] 
+  ZH: '僵'
+  YUE: ''
+  @game/rts/ab_icon.gd:73: "st_stun": {"n": "定身", "ch": "僵", "c": "#6a5a2a", "neg": true, "d": ["郁唔到", "動不了"]},
+#218 ui.4c07cdf722 [] 
+  ZH: '動不了'
+  YUE: '郁唔到'
+  @game/rts/ab_icon.gd:73: "st_stun": {"n": "定身", "ch": "僵", "c": "#6a5a2a", "neg": true, "d": ["郁唔到", "動不了"]},
+#219 ui.45b012687a [] 
+  ZH: '腳軟'
+  YUE: ''
+  @game/rts/ab_icon.gd:74: "st_down": {"n": "腳軟", "ch": "軟", "c": "#7a5a3a", "neg": true, "d": ["跌低企唔起", "跌倒站不起"]},
+#220 ui.d75fc3fd65 [] 
+  ZH: '軟'
+  YUE: ''
+  @game/rts/ab_icon.gd:74: "st_down": {"n": "腳軟", "ch": "軟", "c": "#7a5a3a", "neg": true, "d": ["跌低企唔起", "跌倒站不起"]},
+#221 ui.e9748a03b3 [] 
+  ZH: '跌倒爬不起來'
+  YUE: '跌低企唔起'
+  @game/rts/ab_icon.gd:74: "st_down": {"n": "腳軟", "ch": "軟", "c": "#7a5a3a", "neg": true, "d": ["跌低企唔起", "跌倒站不起"]},
+#222 ui.d9dcbba316 [] 
+  ZH: '跌倒站不起'
+  YUE: ''
+  @game/rts/ab_icon.gd:74: "st_down": {"n": "腳軟", "ch": "軟", "c": "#7a5a3a", "neg": true, "d": ["跌低企唔起", "跌倒站不起"]},
+#223 ui.1e33eeae27 [] 
+  ZH: '嚇彈起'
+  YUE: ''
+  @game/rts/ab_icon.gd:75: "st_air": {"n": "嚇彈起", "ch": "起", "c": "#4a7a8a", "neg": true, "d": ["嚇到彈起半空", "嚇到彈到半空"]},
+#224 ui.29195326fd [] 
+  ZH: '起'
+  YUE: ''
+  @game/rts/ab_icon.gd:75: "st_air": {"n": "嚇彈起", "ch": "起", "c": "#4a7a8a", "neg": true, "d": ["嚇到彈起半空", "嚇到彈到半空"]},
+#225 ui.e537cdc96d [] 
+  ZH: '嚇到彈起半空'
+  YUE: ''
+  @game/rts/ab_icon.gd:75: "st_air": {"n": "嚇彈起", "ch": "起", "c": "#4a7a8a", "neg": true, "d": ["嚇到彈起半空", "嚇到彈到半空"]},
+#226 ui.d5bec75c6b [] 
+  ZH: '嚇到彈到半空'
+  YUE: ''
+  @game/rts/ab_icon.gd:75: "st_air": {"n": "嚇彈起", "ch": "起", "c": "#4a7a8a", "neg": true, "d": ["嚇到彈起半空", "嚇到彈到半空"]},
+#227 ui.d1f5d5fc33 [] 
+  ZH: '逃'
+  YUE: ''
+  @game/rts/ab_icon.gd:76: "st_flee": {"n": "驚走", "ch": "逃", "c": "#5a6a3a", "neg": true, "d": ["嚇到逃走", "嚇到逃跑"]},
+#228 ui.2e51e0425b [] 
+  ZH: '嚇到逃走'
+  YUE: ''
+  @game/rts/ab_icon.gd:76: "st_flee": {"n": "驚走", "ch": "逃", "c": "#5a6a3a", "neg": true, "d": ["嚇到逃走", "嚇到逃跑"]},
+#229 ui.d4d5875f3b [] 
+  ZH: '嚇到逃跑'
+  YUE: ''
+  @game/rts/ab_icon.gd:76: "st_flee": {"n": "驚走", "ch": "逃", "c": "#5a6a3a", "neg": true, "d": ["嚇到逃走", "嚇到逃跑"]},
+#230 ui.7a846438a0 [] 
+  ZH: '亂行亂撞'
+  YUE: ''
+  @game/rts/ab_icon.gd:77: "st_confuse": {"n": "迷魂", "ch": "迷", "c": "#5e5a82", "neg": true, "d": ["亂行亂撞", "亂走亂撞"]},
+#231 ui.6327e29a7f [] 
+  ZH: '亂走亂撞'
+  YUE: ''
+  @game/rts/ab_icon.gd:77: "st_confuse": {"n": "迷魂", "ch": "迷", "c": "#5e5a82", "neg": true, "d": ["亂行亂撞", "亂走亂撞"]},
+#232 ui.2c7613a605 [] 
+  ZH: '迷惑'
+  YUE: ''
+  @game/rts/ab_icon.gd:78: "st_charm": {"n": "迷惑", "ch": "惑", "c": "#8a4a6a", "neg": true, "d": ["轉頭打自己友", "轉頭攻擊自己人"]},
+#233 ui.35a8ed0212 [] 
+  ZH: '惑'
+  YUE: ''
+  @game/rts/ab_icon.gd:78: "st_charm": {"n": "迷惑", "ch": "惑", "c": "#8a4a6a", "neg": true, "d": ["轉頭打自己友", "轉頭攻擊自己人"]},
+#234 ui.372477cd9a [] 
+  ZH: '轉頭打自己友'
+  YUE: ''
+  @game/rts/ab_icon.gd:78: "st_charm": {"n": "迷惑", "ch": "惑", "c": "#8a4a6a", "neg": true, "d": ["轉頭打自己友", "轉頭攻擊自己人"]},
+#235 ui.d785086028 [] 
+  ZH: '轉頭攻擊自己人'
+  YUE: ''
+  @game/rts/ab_icon.gd:78: "st_charm": {"n": "迷惑", "ch": "惑", "c": "#8a4a6a", "neg": true, "d": ["轉頭打自己友", "轉頭攻擊自己人"]},
+#236 ui.fb2d8decb3 [] 
+  ZH: '被嘲諷'
+  YUE: ''
+  @game/rts/ab_icon.gd:79: "st_taunted": {"n": "被嘲諷", "ch": "引", "c": "#7a5a2a", "neg": true, "d": ["只可以打嘲諷佢嗰隻", "只能攻擊嘲諷它的單位"]},
+#237 ui.7a8a08a878 [] 
+  ZH: '引'
+  YUE: ''
+  @game/rts/ab_icon.gd:79: "st_taunted": {"n": "被嘲諷", "ch": "引", "c": "#7a5a2a", "neg": true, "d": ["只可以打嘲諷佢嗰隻", "只能攻擊嘲諷它的單位"]},
+#238 ui.5500651ea5 [] 
+  ZH: '只能攻擊嘲諷它的那一隻'
+  YUE: '只可以打嘲諷佢嗰隻'
+  @game/rts/ab_icon.gd:79: "st_taunted": {"n": "被嘲諷", "ch": "引", "c": "#7a5a2a", "neg": true, "d": ["只可以打嘲諷佢嗰隻", "只能攻擊嘲諷它的單位"]},
+#239 ui.ac191ae100 [] 
+  ZH: '只能攻擊嘲諷它的單位'
+  YUE: ''
+  @game/rts/ab_icon.gd:79: "st_taunted": {"n": "被嘲諷", "ch": "引", "c": "#7a5a2a", "neg": true, "d": ["只可以打嘲諷佢嗰隻", "只能攻擊嘲諷它的單位"]},
+#240 ui.607610d4bb [] 
+  ZH: '燒'
+  YUE: ''
+  @game/rts/ab_icon.gd:80: "st_burn": {"n": "燒傷", "ch": "燒", "c": "#9a4a2a", "neg": true, "d": ["持續受傷（可疊 3 層）", "持續受傷（可疊 3 層）"]},
+#241 ui.81941ad183 [] 
+  ZH: '持續受傷（可疊 3 層）'
+  YUE: ''
+  @game/rts/ab_icon.gd:80: "st_burn": {"n": "燒傷", "ch": "燒", "c": "#9a4a2a", "neg": true, "d": ["持續受傷（可疊 3 層）", "持續受傷（可疊 3 層）"]},
+#242 ui.21e65d7012 [] 
+  ZH: '抓'
+  YUE: ''
+  @game/rts/ab_icon.gd:82: "st_claw": {"n": "抓傷", "ch": "抓", "c": "#7a3a2a", "neg": true, "d": ["持續受傷（可疊 3 層）", "持續受傷（可疊 3 層）"]},
+#243 ui.3fb8a88146 [] 
+  ZH: '陰'
+  YUE: ''
+  @game/rts/ab_icon.gd:83: "st_curse": {"n": "陰氣", "ch": "陰", "c": "#4a3a5a", "neg": true, "d": ["持續受傷（可疊 3 層）", "持續受傷（可疊 3 層）"]},
+#244 ui.2aa3e2d169 [] 
+  ZH: '鎖'
+  YUE: ''
+  @game/rts/ab_icon.gd:84: "st_saplock": {"n": "鎖嚇氣", "ch": "鎖", "c": "#3a4a6a", "neg": true, "d": ["唔會儲能量", "不會累積能量"]},
+#245 ui.afd34b50e5 [] 
+  ZH: '不會累積能量'
+  YUE: '唔會儲能量'
+  @game/rts/ab_icon.gd:84: "st_saplock": {"n": "鎖嚇氣", "ch": "鎖", "c": "#3a4a6a", "neg": true, "d": ["唔會儲能量", "不會累積能量"]},
+#246 ui.0787924b78 [] 
+  ZH: '公文投訴信'
+  YUE: ''
+  @game/rts/abil.gd:101: "官": {"w": ["paper", "phone"], "i": ["light"], "why": ["公文投訴信", "上頭 call", "24 小時開燈返工"]},
+#247 ui.2505b4a4bb [] 
+  ZH: '自己就是因為電話死'
+  YUE: ''
+  @game/rts/abil.gd:102: "橫": {"w": ["cold", "face"], "i": ["phone"], "why": ["停屍間雪櫃", "扮佢死相", "自己就是因為電話死"]},
+#248 ui.b4845eafe8 [yue_only] 
+  ZH: '嘍囉'
+  YUE: ''
+  @game/rts/abil.gd:1243: var c2 = {"side": sd, "k": k, "name": J.str(fx.get("name", "嘍囉")), "hp": _nn(u, "maxhp") * _v(fx, "hp_pct", 0.25, star), "atk": _nn(u, "atk") * _v(fx, "atk_pct"
+#249 ui.e5d6d1a110 [] 
+  ZH: '閃'
+  YUE: ''
+  @game/rts/abil.gd:1359: if v.get("p") is Vector2: sim.text(sim.head(v) + Vector2(0, -14), "閃", "#e5e7eb", 0.6)
+#250 ui.6fa8d03860 [concat_fragment,internal_cmp] 
+  ZH: '不怕'
+  YUE: ''
+  @game/rts/abil.gd:1379: if f.i.has(tp): mod *= 0.6; tag = "不怕" + wd; tcol = "#9aa"
+#251 ui.67ddb86862 [concat_fragment,placeholder] 
+  ZH: '%s＋%s・連嚇'
+  YUE: ''
+  @game/rts/abil.gd:1382: if marked and v.fearT.t != tp: mod *= 1.8; chain = true; tag = "%s＋%s・連嚇" % [word(v.fearT.t), wd]; tcol = "#ffd84a"
+#252 ui.ecb1fbaeb6 [concat_fragment,placeholder] 
+  ZH: '怕%s・失神'
+  YUE: ''
+  @game/rts/abil.gd:1383: else: tag = "怕%s・失神" % wd
+#253 ui.805989133e [] 
+  ZH: '追嚇'
+  YUE: ''
+  @game/rts/abil.gd:1385: elif marked and v.fearT.t != tp: mod *= 1.3; tag = "追嚇"; tcol = "#ffe8a0"
+#254 ui.1d6531636f [] 
+  ZH: '暴擊'
+  YUE: ''
+  @game/rts/abil.gd:1480: if crit: sim.text(hp_ + Vector2(0, -34), "暴擊", "#ff7a3a", 0.9, 17); sim.set_meta("crits", int(sim.get_meta("crits", 0)) + 1)
+#255 ui.d3a65f11a7 [] 
+  ZH: '連嚇！'
+  YUE: ''
+  @game/rts/abil.gd:1482: if chain: sim.text(sim.center() + Vector2(0, -90), "連嚇！", "#ffd84a", 1.2, 20)
+#256 ui.364ce3ea8f [] 
+  ZH: '光環散'
+  YUE: ''
+  @game/rts/abil.gd:1495: if tp == "face" and has_mech(v, "嚇氣光環") and J.num(va.get("aura_off", 0)) <= sim.t: va["aura_off"] = sim.t + mp("嚇氣光環", "dispel_s", 5.0); sim.text(hp_ + Vector2(
+#257 ui.aa585f2487 [] 
+  ZH: '屍變…'
+  YUE: ''
+  @game/rts/abil.gd:1565: sim.text(sim.head(v) + Vector2(0, -24), "屍變…", "#fca5a5", 1.1); ev(sim, "undead_wait", src, v)
+#258 ui.e539623a92 [concat_fragment] 
+  ZH: '碎'
+  YUE: ''
+  @game/rts/abil.gd:1570: var m = {"side": sd, "k": J.str(v.get("k")), "name": J.str(v.get("name")) + "碎", "hp": _nn(v, "maxhp") * mp("散骨", "hp", 0.25), "atk": _nn(v, "atk") * mp("散骨", "
+#259 ui.c3163e23ed [] 
+  ZH: '返生！'
+  YUE: ''
+  @game/rts/abil.gd:1762: sim.text(sim.head(u) + Vector2(0, -24), "屍變！" if p.kind == "undead" else "返生！", "#fca5a5", 1.2, 18)
+#260 ui.19b29c87bb [] 
+  ZH: '召喚！'
+  YUE: ''
+  @game/rts/abil.gd:1879: sim.text(sim.head(u) + Vector2(0, -34), "召喚！", "#ff99aa", 1.0, 17)
+#261 ui.5cb3fd456b [] 
+  ZH: '傷害'
+  YUE: ''
+  @game/rts/abil.gd:447: const PN := {"dmg": "傷害", "dot": "持續傷害", "execute": "斬殺", "chain": "彈射", "splash": "濺射", "mark": "易傷", "pierce": "穿殼", "down": "腳軟", "air": "嚇彈起", "push": "嚇退",
+#262 ui.a058f33014 [] 
+  ZH: '持續傷害'
+  YUE: ''
+  @game/rts/abil.gd:447: const PN := {"dmg": "傷害", "dot": "持續傷害", "execute": "斬殺", "chain": "彈射", "splash": "濺射", "mark": "易傷", "pierce": "穿殼", "down": "腳軟", "air": "嚇彈起", "push": "嚇退",
+#263 ui.01a99ba452 [] 
+  ZH: '濺射'
+  YUE: ''
+  @game/rts/abil.gd:447: const PN := {"dmg": "傷害", "dot": "持續傷害", "execute": "斬殺", "chain": "彈射", "splash": "濺射", "mark": "易傷", "pierce": "穿殼", "down": "腳軟", "air": "嚇彈起", "push": "嚇退",
+#264 ui.139529d500 [] 
+  ZH: '穿殼'
+  YUE: ''
+  @game/rts/abil.gd:447: const PN := {"dmg": "傷害", "dot": "持續傷害", "execute": "斬殺", "chain": "彈射", "splash": "濺射", "mark": "易傷", "pierce": "穿殼", "down": "腳軟", "air": "嚇彈起", "push": "嚇退",
+#265 ui.4f2ccb9df9 [] 
+  ZH: '嚇退'
+  YUE: ''
+  @game/rts/abil.gd:447: const PN := {"dmg": "傷害", "dot": "持續傷害", "execute": "斬殺", "chain": "彈射", "splash": "濺射", "mark": "易傷", "pierce": "穿殼", "down": "腳軟", "air": "嚇彈起", "push": "嚇退",
+#266 ui.25002539cc [] 
+  ZH: '扯近'
+  YUE: ''
+  @game/rts/abil.gd:447: const PN := {"dmg": "傷害", "dot": "持續傷害", "execute": "斬殺", "chain": "彈射", "splash": "濺射", "mark": "易傷", "pierce": "穿殼", "down": "腳軟", "air": "嚇彈起", "push": "嚇退",
+#267 ui.7e4d1199b4 [] 
+  ZH: '吸血'
+  YUE: ''
+  @game/rts/abil.gd:448: "stun": "定身", "silence": "封口", "interrupt": "打斷", "slow": "減速", "flee": "驚走", "taunt": "嘲諷", "heal": "治療", "hot": "持續回血", "shield": "護盾", "drain": "吸血", "guard"
+#268 ui.75b2b4705c [] 
+  ZH: '強化'
+  YUE: ''
+  @game/rts/abil.gd:449: "immune": "免疫", "cleanse": "淨化", "revive": "返生", "buff": "強化", "energy": "回嚇氣", "anti_air": "對空", "reveal": "照妖", "armor_break": "破甲", "shield_break": "破盾", "di
+#269 ui.28b385a519 [] 
+  ZH: '回嚇氣'
+  YUE: ''
+  @game/rts/abil.gd:449: "immune": "免疫", "cleanse": "淨化", "revive": "返生", "buff": "強化", "energy": "回嚇氣", "anti_air": "對空", "reveal": "照妖", "armor_break": "破甲", "shield_break": "破盾", "di
+#270 ui.0cf8e68574 [] 
+  ZH: '對空'
+  YUE: ''
+  @game/rts/abil.gd:449: "immune": "免疫", "cleanse": "淨化", "revive": "返生", "buff": "強化", "energy": "回嚇氣", "anti_air": "對空", "reveal": "照妖", "armor_break": "破甲", "shield_break": "破盾", "di
+#271 ui.975e9406c5 [] 
+  ZH: '破盾'
+  YUE: ''
+  @game/rts/abil.gd:449: "immune": "免疫", "cleanse": "淨化", "revive": "返生", "buff": "強化", "energy": "回嚇氣", "anti_air": "對空", "reveal": "照妖", "armor_break": "破甲", "shield_break": "破盾", "di
+#272 ui.779f02dc54 [] 
+  ZH: '抽嚇氣'
+  YUE: ''
+  @game/rts/abil.gd:450: "banish": "收魂", "sap": "抽嚇氣", "wound": "重創", "dash": "突進", "stealth": "隱身", "summon": "召喚", "coin": "偷冥幣", "zone": "地面陷阱"}
+#273 ui.437d9cf8d0 [] 
+  ZH: '突進'
+  YUE: ''
+  @game/rts/abil.gd:450: "banish": "收魂", "sap": "抽嚇氣", "wound": "重創", "dash": "突進", "stealth": "隱身", "summon": "召喚", "coin": "偷冥幣", "zone": "地面陷阱"}
+#274 ui.e567f3a60e [] 
+  ZH: '偷冥幣'
+  YUE: ''
+  @game/rts/abil.gd:450: "banish": "收魂", "sap": "抽嚇氣", "wound": "重創", "dash": "突進", "stealth": "隱身", "summon": "召喚", "coin": "偷冥幣", "zone": "地面陷阱"}
+#275 ui.ad9faa92e3 [] 
+  ZH: '地面陷阱'
+  YUE: ''
+  @game/rts/abil.gd:450: "banish": "收魂", "sap": "抽嚇氣", "wound": "重創", "dash": "突進", "stealth": "隱身", "summon": "召喚", "coin": "偷冥幣", "zone": "地面陷阱"}
+#276 ui.dc8c4ad535 [concat_fragment,placeholder] 
+  ZH: '傷害 ×%s'
+  YUE: ''
+  @game/rts/abil.gd:460: if p == "dmg": s = "傷害 ×%s" % str(snappedf(_v(fx, "mult", 1.0, 0), 0.01)) + ("（%d 段）" % int(J.num(fx.hits)) if J.num(fx.get("hits")) > 1 else "")
+#277 ui.8f321cff49 [concat_fragment,placeholder] 
+  ZH: '（%d 段）'
+  YUE: ''
+  @game/rts/abil.gd:460: if p == "dmg": s = "傷害 ×%s" % str(snappedf(_v(fx, "mult", 1.0, 0), 0.01)) + ("（%d 段）" % int(J.num(fx.hits)) if J.num(fx.get("hits")) > 1 else "")
+#278 ui.9394726fee [concat_fragment] 
+  ZH: '範圍 '
+  YUE: ''
+  @game/rts/abil.gd:463: parts.append("%s：%s%s" % [J.str(act.get("name")), "範圍 " if sh != "single" else "", "、".join(fs)])
+#279 ui.78014e7be7 [concat_fragment] 
+  ZH: '應對：'
+  YUE: ''
+  @game/rts/abil.gd:465: if tg2.size(): parts.append("應對：" + "".join(tg2))
+#280 ui.6467e088fb [concat_fragment] 
+  ZH: '機制：'
+  YUE: ''
+  @game/rts/abil.gd:467: if ms.size(): parts.append("機制：" + "、".join(ms))
+#281 ui.6080149ad1 [concat_fragment,placeholder] 
+  ZH: '嚇法：%s（%s系）'
+  YUE: ''
+  @game/rts/abil.gd:469: if sc.size(): parts.append("嚇法：%s（%s系）" % [word(sc[0]), sys_of(ks)])
+#282 ui.7de2d4ff52 [] 
+  ZH: '生人氣'
+  YUE: ''
+  @game/rts/abil.gd:95: "屍": {"w": ["breath", "sound"], "i": ["cold"], "why": ["生人氣", "雞啼", "屍體本來就凍"]},
+#283 ui.9d143785c4 [] 
+  ZH: '雞啼'
+  YUE: ''
+  @game/rts/abil.gd:95: "屍": {"w": ["breath", "sound"], "i": ["cold"], "why": ["生人氣", "雞啼", "屍體本來就凍"]},
+#284 ui.cca5164e14 [] 
+  ZH: '以為聻來了'
+  YUE: ''
+  @game/rts/abil.gd:96: "魂": {"w": ["light", "shadow"], "i": ["breath"], "why": ["遊魂怕光", "以為聻來了", "飄慣了"]},
+#285 ui.9db2fe8a4c [] 
+  ZH: '飄慣了'
+  YUE: ''
+  @game/rts/abil.gd:96: "魂": {"w": ["light", "shadow"], "i": ["breath"], "why": ["遊魂怕光", "以為聻來了", "飄慣了"]},
+#286 ui.b5107d2da2 [] 
+  ZH: '怕火'
+  YUE: ''
+  @game/rts/abil.gd:97: "紙紮": {"w": ["light", "breath"], "i": ["paper"], "why": ["怕火", "紙輕一吹就飛", "自己就是紙"]},
+#287 ui.3e7e4cb055 [] 
+  ZH: '紙輕一吹就飛'
+  YUE: ''
+  @game/rts/abil.gd:97: "紙紮": {"w": ["light", "breath"], "i": ["paper"], "why": ["怕火", "紙輕一吹就飛", "自己就是紙"]},
+#288 ui.3d9bb1ee0e [] 
+  ZH: '爆竹'
+  YUE: ''
+  @game/rts/abil.gd:98: "妖": {"w": ["sound", "cold"], "i": ["shadow"], "why": ["爆竹", "一凍就要冬眠", "山林夜色是主場"]},
+#289 ui.8c7493ba95 [] 
+  ZH: '一凍就要冬眠'
+  YUE: ''
+  @game/rts/abil.gd:98: "妖": {"w": ["sound", "cold"], "i": ["shadow"], "why": ["爆竹", "一凍就要冬眠", "山林夜色是主場"]},
+#290 ui.b4fc6bea4e [] 
+  ZH: '公司走不開的那通電話'
+  YUE: '公司走唔開嗰通電話'
+  @game/rts/abil.gd:99: "厲": {"w": ["phone", "face"], "i": ["sound"], "why": ["公司走唔開嗰通電話", "笑佢樣衰", "尖叫是她們的專利"]},
+#291 ui.565a95958d [] 
+  ZH: '坦克'
+  YUE: ''
+  @game/rts/roles.gd:11: "坦": {"id": "tank", "zh": "坦", "name": ["坦", "坦"], "full": ["坦克", "坦克"], "col": "#4a78c8", "hp": 1.55, "atk": 0.72,
+#292 ui.f8f748d581 [] 
+  ZH: '皮粗肉厚，企前排擋打。開場嘲諷身邊敵人，受傷少兩成，間中自己上護盾。'
+  YUE: ''
+  @game/rts/roles.gd:12: "desc": ["皮粗肉厚，企前排擋打。開場嘲諷身邊敵人，受傷少兩成，間中自己上護盾。", "皮粗肉厚，站前排擋傷害。開場嘲諷身邊敵人，受到傷害減兩成，不時替自己加護盾。"],
+#293 ui.593d4aebc7 [] 
+  ZH: '皮粗肉厚，站前排擋傷害。開場嘲諷身邊敵人，受到傷害減兩成，不時替自己加護盾。'
+  YUE: ''
+  @game/rts/roles.gd:12: "desc": ["皮粗肉厚，企前排擋打。開場嘲諷身邊敵人，受傷少兩成，間中自己上護盾。", "皮粗肉厚，站前排擋傷害。開場嘲諷身邊敵人，受到傷害減兩成，不時替自己加護盾。"],
+#294 ui.993611b5bc [] 
+  ZH: '同系 3 隻起有羈絆（加攻、減傷）'
+  YUE: ''
+  @game/rts/roles.gd:151: if bd.is_empty(): return T(["同系 3 隻起有羈絆（加攻、減傷）", "同系 3 隻起有羈絆（加攻擊、減傷害）"])
+#295 ui.8731dafc5f [] 
+  ZH: '同系 3 隻起有羈絆（加攻擊、減傷害）'
+  YUE: ''
+  @game/rts/roles.gd:151: if bd.is_empty(): return T(["同系 3 隻起有羈絆（加攻、減傷）", "同系 3 隻起有羈絆（加攻擊、減傷害）"])
+#296 ui.43cf6e4250 [concat_fragment,placeholder] 
+  ZH: '%s系 ×%d：攻 +%d%%、受傷 −%d%%'
+  YUE: ''
+  @game/rts/roles.gd:153: var t = "%s系 ×%d：攻 +%d%%、受傷 −%d%%" % [bd.sys, bd.n, roundi(J.num(b.get("atk", 0)) * 100), roundi(-J.num(b.get("taken", 0)) * 100)]
+#297 ui.bc3c8e5fe3 [placeholder] 
+  ZH: '、開場能量 +%d'
+  YUE: ''
+  @game/rts/roles.gd:154: if J.num(b.get("energy", 0)) > 0: t += T(["、開場能量 +%d", "、開場能量 +%d"]) % int(J.num(b.energy))
+#298 ui.cdfc3b6805 [] 
+  ZH: '戰士'
+  YUE: ''
+  @game/rts/roles.gd:17: "戰": {"id": "war", "zh": "戰", "name": ["戰", "戰"], "full": ["戰士", "戰士"], "col": "#d27a2a", "hp": 1.2, "atk": 1.05,
+#299 ui.1e6135bf95 [] 
+  ZH: '近身肉搏，又打得又捱得。每打三下令目標易傷；血跌到一半就發狂：攻擊 +30%、回一成血。'
+  YUE: ''
+  @game/rts/roles.gd:18: "desc": ["近身肉搏，又打得又捱得。每打三下令目標易傷；血跌到一半就發狂：攻擊 +30%、回一成血。", "近身肉搏，攻守兼備。每打三下讓目標易傷；血量降到一半就發狂：攻擊 +30%、回復一成血。"],

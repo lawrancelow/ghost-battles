@@ -1,0 +1,364 @@
+#1100 ui.3210a57341 [] 
+  ZH: '紙紮大哥大'
+  YUE: ''
+  @native/ghoststreet.gd:31: {"id": "bigbro", "name": "紙紮大哥大", "col": 130.0, "desc": "上世紀燒下來的，訊號只有一格，但是永遠打得通老闆。"},
+#1101 ui.cc9e73f067 [] 
+  ZH: '上世紀燒下來的，訊號只有一格，但是永遠打得通老闆。'
+  YUE: ''
+  @native/ghoststreet.gd:31: {"id": "bigbro", "name": "紙紮大哥大", "col": 130.0, "desc": "上世紀燒下來的，訊號只有一格，但是永遠打得通老闆。"},
+#1102 ui.3c7893f0e3 [] 
+  ZH: '翻臉'
+  YUE: ''
+  @native/ghoststreet.gd:34: {"max": 0.6, "mood": "翻臉", "col": "#e2483a", "lv": 0.0, "pose": "strike", "lines": ["你當我這裡是陽間的二手群組？出這種價！", "這個價，連一炷香都買不到！再這樣我叫牛頭來收你！", "侮辱我？我做這行三百年，沒見過這麼厚的臉皮！"]
+#1103 ui.d30eb81614 [] 
+  ZH: '你當我這裡是陽間的二手群組？出這種價！'
+  YUE: ''
+  @native/ghoststreet.gd:34: {"max": 0.6, "mood": "翻臉", "col": "#e2483a", "lv": 0.0, "pose": "strike", "lines": ["你當我這裡是陽間的二手群組？出這種價！", "這個價，連一炷香都買不到！再這樣我叫牛頭來收你！", "侮辱我？我做這行三百年，沒見過這麼厚的臉皮！"]
+#1104 ui.39445f07c2 [] 
+  ZH: '這個價，連一炷香都買不到！再這樣我叫牛頭來收你！'
+  YUE: ''
+  @native/ghoststreet.gd:34: {"max": 0.6, "mood": "翻臉", "col": "#e2483a", "lv": 0.0, "pose": "strike", "lines": ["你當我這裡是陽間的二手群組？出這種價！", "這個價，連一炷香都買不到！再這樣我叫牛頭來收你！", "侮辱我？我做這行三百年，沒見過這麼厚的臉皮！"]
+#1105 ui.d647c9be7a [] 
+  ZH: '侮辱我？我做這行三百年，沒見過這麼厚的臉皮！'
+  YUE: ''
+  @native/ghoststreet.gd:34: {"max": 0.6, "mood": "翻臉", "col": "#e2483a", "lv": 0.0, "pose": "strike", "lines": ["你當我這裡是陽間的二手群組？出這種價！", "這個價，連一炷香都買不到！再這樣我叫牛頭來收你！", "侮辱我？我做這行三百年，沒見過這麼厚的臉皮！"]
+#1106 ui.b9d7c3c779 [] 
+  ZH: '很臭'
+  YUE: ''
+  @native/ghoststreet.gd:35: {"max": 0.8, "mood": "很臭", "col": "#d07a3a", "lv": 1.0, "pose": "idle", "lines": ["哼，差得遠。我進貨都不止這個價。", "你在跟我講價，還是在講笑話？", "加！多加一點！我也要交租的好嗎！"]},
+#1107 ui.95fb220bd9 [] 
+  ZH: '哼，差得遠。我進貨都不止這個價。'
+  YUE: ''
+  @native/ghoststreet.gd:35: {"max": 0.8, "mood": "很臭", "col": "#d07a3a", "lv": 1.0, "pose": "idle", "lines": ["哼，差得遠。我進貨都不止這個價。", "你在跟我講價，還是在講笑話？", "加！多加一點！我也要交租的好嗎！"]},
+#1108 ui.5b2fb30ead [] 
+  ZH: '你在跟我講價，還是在講笑話？'
+  YUE: ''
+  @native/ghoststreet.gd:35: {"max": 0.8, "mood": "很臭", "col": "#d07a3a", "lv": 1.0, "pose": "idle", "lines": ["哼，差得遠。我進貨都不止這個價。", "你在跟我講價，還是在講笑話？", "加！多加一點！我也要交租的好嗎！"]},
+#1109 ui.8745ed1c21 [] 
+  ZH: '加！多加一點！我也要交租的好嗎！'
+  YUE: ''
+  @native/ghoststreet.gd:35: {"max": 0.8, "mood": "很臭", "col": "#d07a3a", "lv": 1.0, "pose": "idle", "lines": ["哼，差得遠。我進貨都不止這個價。", "你在跟我講價，還是在講笑話？", "加！多加一點！我也要交租的好嗎！"]},
+#1110 ui.055cddfe37 [] 
+  ZH: '猶豫'
+  YUE: ''
+  @native/ghoststreet.gd:36: {"max": 0.93, "mood": "猶豫", "col": "#d8b84a", "lv": 2.0, "pose": "windup", "lines": ["嗯……開始像話了。再加一點。", "看你黑眼圈這麼重，再加一點我就考慮。", "這個價嘛……我老婆知道會罵我的。再一點。"]},
+#1111 ui.87108f9216 [] 
+  ZH: '嗯……開始像話了。再加一點。'
+  YUE: ''
+  @native/ghoststreet.gd:36: {"max": 0.93, "mood": "猶豫", "col": "#d8b84a", "lv": 2.0, "pose": "windup", "lines": ["嗯……開始像話了。再加一點。", "看你黑眼圈這麼重，再加一點我就考慮。", "這個價嘛……我老婆知道會罵我的。再一點。"]},
+#1112 ui.d6cd7f7ebd [] 
+  ZH: '看你黑眼圈這麼重，再加一點我就考慮。'
+  YUE: ''
+  @native/ghoststreet.gd:36: {"max": 0.93, "mood": "猶豫", "col": "#d8b84a", "lv": 2.0, "pose": "windup", "lines": ["嗯……開始像話了。再加一點。", "看你黑眼圈這麼重，再加一點我就考慮。", "這個價嘛……我老婆知道會罵我的。再一點。"]},
+#1113 ui.f7166ef31b [] 
+  ZH: '這個價嘛……我老婆知道會罵我的。再一點。'
+  YUE: ''
+  @native/ghoststreet.gd:36: {"max": 0.93, "mood": "猶豫", "col": "#d8b84a", "lv": 2.0, "pose": "windup", "lines": ["嗯……開始像話了。再加一點。", "看你黑眼圈這麼重，再加一點我就考慮。", "這個價嘛……我老婆知道會罵我的。再一點。"]},
+#1114 ui.4b06900c6e [] 
+  ZH: '肉痛'
+  YUE: ''
+  @native/ghoststreet.gd:37: {"max": 1.0, "mood": "肉痛", "col": "#9ad05a", "lv": 3.0, "pose": "hurt", "lines": ["哎喲，肉痛……就差一口氣了！", "再加一點點，就當交個朋友。", "我的手在發抖了……再一點點就好！"]},
+#1115 ui.cff9461983 [] 
+  ZH: '哎喲，肉痛……就差一口氣了！'
+  YUE: ''
+  @native/ghoststreet.gd:37: {"max": 1.0, "mood": "肉痛", "col": "#9ad05a", "lv": 3.0, "pose": "hurt", "lines": ["哎喲，肉痛……就差一口氣了！", "再加一點點，就當交個朋友。", "我的手在發抖了……再一點點就好！"]},
+#1116 ui.ac9b84e77f [] 
+  ZH: '再加一點點，就當交個朋友。'
+  YUE: ''
+  @native/ghoststreet.gd:37: {"max": 1.0, "mood": "肉痛", "col": "#9ad05a", "lv": 3.0, "pose": "hurt", "lines": ["哎喲，肉痛……就差一口氣了！", "再加一點點，就當交個朋友。", "我的手在發抖了……再一點點就好！"]},
+#1117 ui.4db3e53e45 [] 
+  ZH: '我的手在發抖了……再一點點就好！'
+  YUE: ''
+  @native/ghoststreet.gd:37: {"max": 1.0, "mood": "肉痛", "col": "#9ad05a", "lv": 3.0, "pose": "hurt", "lines": ["哎喲，肉痛……就差一口氣了！", "再加一點點，就當交個朋友。", "我的手在發抖了……再一點點就好！"]},
+#1118 ui.70e4d0aeea [] 
+  ZH: '……成交。你這隻鬼精，下次別來了。'
+  YUE: ''
+  @native/ghoststreet.gd:39: const GS_DEAL_TIGHT := ["……成交。你這隻鬼精，下次別來了。", "好啦好啦，算我今晚倒楣。拿去！", "你這種客人，我做三百年只見過兩個。成交。"]
+#1119 ui.683d4a92d8 [] 
+  ZH: '好啦好啦，算我今晚倒楣。拿去！'
+  YUE: ''
+  @native/ghoststreet.gd:39: const GS_DEAL_TIGHT := ["……成交。你這隻鬼精，下次別來了。", "好啦好啦，算我今晚倒楣。拿去！", "你這種客人，我做三百年只見過兩個。成交。"]
+#1120 ui.f6dbfc2071 [] 
+  ZH: '你這種客人，我做三百年只見過兩個。成交。'
+  YUE: ''
+  @native/ghoststreet.gd:39: const GS_DEAL_TIGHT := ["……成交。你這隻鬼精，下次別來了。", "好啦好啦，算我今晚倒楣。拿去！", "你這種客人，我做三百年只見過兩個。成交。"]
+#1121 ui.04cfc6723f [] 
+  ZH: '成交！！（小鬼笑到假牙都掉了出來）'
+  YUE: ''
+  @native/ghoststreet.gd:40: const GS_DEAL_FAT := ["成交！！（小鬼笑到假牙都掉了出來）", "爽快！你是我今晚最喜歡的客人！", "成交成交！慢走，下次再來啊～（他在偷笑）"]
+#1122 ui.e5726dab19 [] 
+  ZH: '爽快！你是我今晚最喜歡的客人！'
+  YUE: ''
+  @native/ghoststreet.gd:40: const GS_DEAL_FAT := ["成交！！（小鬼笑到假牙都掉了出來）", "爽快！你是我今晚最喜歡的客人！", "成交成交！慢走，下次再來啊～（他在偷笑）"]
+#1123 ui.5afa20af15 [] 
+  ZH: '成交成交！慢走，下次再來啊～（他在偷笑）'
+  YUE: ''
+  @native/ghoststreet.gd:40: const GS_DEAL_FAT := ["成交！！（小鬼笑到假牙都掉了出來）", "爽快！你是我今晚最喜歡的客人！", "成交成交！慢走，下次再來啊～（他在偷笑）"]
+#1124 ui.841eda8e0a [] 
+  ZH: '加班麻辣燙'
+  YUE: ''
+  @native/ghoststreet.gd:42: "mala": {"name": "加班麻辣燙", "price": 30.0, "eff": "下一場出征：攻擊 +15%", "say": "辣到你忘記自己已經死了。湯底熬了九百年，比你的工齡還長。"},
+#1125 ui.8c6abb9ae5 [] 
+  ZH: '下一場出征：攻擊 +15%'
+  YUE: ''
+  @native/ghoststreet.gd:42: "mala": {"name": "加班麻辣燙", "price": 30.0, "eff": "下一場出征：攻擊 +15%", "say": "辣到你忘記自己已經死了。湯底熬了九百年，比你的工齡還長。"},
+#1126 ui.1538622caf [] 
+  ZH: '辣到你忘記自己已經死了。湯底熬了九百年，比你的工齡還長。'
+  YUE: ''
+  @native/ghoststreet.gd:42: "mala": {"name": "加班麻辣燙", "price": 30.0, "eff": "下一場出征：攻擊 +15%", "say": "辣到你忘記自己已經死了。湯底熬了九百年，比你的工齡還長。"},
+#1127 ui.9b7aa037a5 [] 
+  ZH: '通宵肉骨茶'
+  YUE: ''
+  @native/ghoststreet.gd:43: "bkt": {"name": "通宵肉骨茶", "price": 30.0, "eff": "下一場出征：血量 +15%", "say": "藥材是陽間孝子燒下來的，喝完可以再撐一個通宵。"},
+#1128 ui.030ed9f663 [] 
+  ZH: '下一場出征：血量 +15%'
+  YUE: ''
+  @native/ghoststreet.gd:43: "bkt": {"name": "通宵肉骨茶", "price": 30.0, "eff": "下一場出征：血量 +15%", "say": "藥材是陽間孝子燒下來的，喝完可以再撐一個通宵。"},
+#1129 ui.254b5d0491 [] 
+  ZH: '藥材是陽間孝子燒下來的，喝完可以再撐一個通宵。'
+  YUE: ''
+  @native/ghoststreet.gd:43: "bkt": {"name": "通宵肉骨茶", "price": 30.0, "eff": "下一場出征：血量 +15%", "say": "藥材是陽間孝子燒下來的，喝完可以再撐一個通宵。"},
+#1130 ui.6b382dbf3d [] 
+  ZH: '忘憂拉茶（少甜）'
+  YUE: ''
+  @native/ghoststreet.gd:44: "teh": {"name": "忘憂拉茶（少甜）", "price": 30.0, "eff": "下一場出征：嚇氣開局 +40", "say": "孟婆監製。拉得越高，忘得越多——先忘記老闆的電話號碼。"},
+#1131 ui.940da74280 [] 
+  ZH: '下一場出征：嚇氣開局 +40'
+  YUE: ''
+  @native/ghoststreet.gd:44: "teh": {"name": "忘憂拉茶（少甜）", "price": 30.0, "eff": "下一場出征：嚇氣開局 +40", "say": "孟婆監製。拉得越高，忘得越多——先忘記老闆的電話號碼。"},
+#1132 ui.f021ecb175 [] 
+  ZH: '孟婆監製。拉得越高，忘得越多——先忘記老闆的電話號碼。'
+  YUE: ''
+  @native/ghoststreet.gd:44: "teh": {"name": "忘憂拉茶（少甜）", "price": 30.0, "eff": "下一場出征：嚇氣開局 +40", "say": "孟婆監製。拉得越高，忘得越多——先忘記老闆的電話號碼。"},
+#1133 ui.bdb6d3213a [] 
+  ZH: '地府科技宣布：「來世訂閱制」下個月上線，首月免費。'
+  YUE: ''
+  @native/ghoststreet.gd:46: const GS_NEWS_UP := ["地府科技宣布：「來世訂閱制」下個月上線，首月免費。", "董事會採購地府科技全套考勤系統，打卡從此不用手。", "地府科技新品「免排隊投胎」預購爆滿，伺服器排隊九百年。", "牛頭馬面代言地府科技，粉絲排隊排了三條街。", "地府科技財報：陽間清明節燒來的訂單創新高。"]
+#1134 ui.278dc31307 [] 
+  ZH: '董事會採購地府科技全套考勤系統，打卡從此不用手。'
+  YUE: ''
+  @native/ghoststreet.gd:46: const GS_NEWS_UP := ["地府科技宣布：「來世訂閱制」下個月上線，首月免費。", "董事會採購地府科技全套考勤系統，打卡從此不用手。", "地府科技新品「免排隊投胎」預購爆滿，伺服器排隊九百年。", "牛頭馬面代言地府科技，粉絲排隊排了三條街。", "地府科技財報：陽間清明節燒來的訂單創新高。"]
+#1135 ui.d2ee341ade [] 
+  ZH: '地府科技新品「免排隊投胎」預購爆滿，伺服器排隊九百年。'
+  YUE: ''
+  @native/ghoststreet.gd:46: const GS_NEWS_UP := ["地府科技宣布：「來世訂閱制」下個月上線，首月免費。", "董事會採購地府科技全套考勤系統，打卡從此不用手。", "地府科技新品「免排隊投胎」預購爆滿，伺服器排隊九百年。", "牛頭馬面代言地府科技，粉絲排隊排了三條街。", "地府科技財報：陽間清明節燒來的訂單創新高。"]
+#1136 ui.33d893fa2a [] 
+  ZH: '牛頭馬面代言地府科技，粉絲排隊排了三條街。'
+  YUE: ''
+  @native/ghoststreet.gd:46: const GS_NEWS_UP := ["地府科技宣布：「來世訂閱制」下個月上線，首月免費。", "董事會採購地府科技全套考勤系統，打卡從此不用手。", "地府科技新品「免排隊投胎」預購爆滿，伺服器排隊九百年。", "牛頭馬面代言地府科技，粉絲排隊排了三條街。", "地府科技財報：陽間清明節燒來的訂單創新高。"]
+#1137 ui.befb060a31 [] 
+  ZH: '地府科技財報：陽間清明節燒來的訂單創新高。'
+  YUE: ''
+  @native/ghoststreet.gd:46: const GS_NEWS_UP := ["地府科技宣布：「來世訂閱制」下個月上線，首月免費。", "董事會採購地府科技全套考勤系統，打卡從此不用手。", "地府科技新品「免排隊投胎」預購爆滿，伺服器排隊九百年。", "牛頭馬面代言地府科技，粉絲排隊排了三條街。", "地府科技財報：陽間清明節燒來的訂單創新高。"]
+#1138 ui.8e54e3ccd8 [] 
+  ZH: '地府科技 CEO 被拍到回陽間兼職送外賣。'
+  YUE: ''
+  @native/ghoststreet.gd:47: const GS_NEWS_DN := ["地府科技 CEO 被拍到回陽間兼職送外賣。", "地府科技伺服器當機，全陰間打不了卡，老闆們很不爽。", "地府科技被揭發用紙紮人當員工，紙紮人工會要求加薪。", "地府科技財報：盈利是燒來的，燒完就沒了。", "用戶投訴：用了地府科技的投胎 App，投胎後才發現是試用版。"
+#1139 ui.9cbfbbc819 [] 
+  ZH: '地府科技伺服器當機，全陰間打不了卡，老闆們很不爽。'
+  YUE: ''
+  @native/ghoststreet.gd:47: const GS_NEWS_DN := ["地府科技 CEO 被拍到回陽間兼職送外賣。", "地府科技伺服器當機，全陰間打不了卡，老闆們很不爽。", "地府科技被揭發用紙紮人當員工，紙紮人工會要求加薪。", "地府科技財報：盈利是燒來的，燒完就沒了。", "用戶投訴：用了地府科技的投胎 App，投胎後才發現是試用版。"
+#1140 ui.d6e9442297 [] 
+  ZH: '地府科技被揭發用紙紮人當員工，紙紮人工會要求加薪。'
+  YUE: ''
+  @native/ghoststreet.gd:47: const GS_NEWS_DN := ["地府科技 CEO 被拍到回陽間兼職送外賣。", "地府科技伺服器當機，全陰間打不了卡，老闆們很不爽。", "地府科技被揭發用紙紮人當員工，紙紮人工會要求加薪。", "地府科技財報：盈利是燒來的，燒完就沒了。", "用戶投訴：用了地府科技的投胎 App，投胎後才發現是試用版。"
+#1141 ui.e9dc80b9a2 [] 
+  ZH: '地府科技財報：盈利是燒來的，燒完就沒了。'
+  YUE: ''
+  @native/ghoststreet.gd:47: const GS_NEWS_DN := ["地府科技 CEO 被拍到回陽間兼職送外賣。", "地府科技伺服器當機，全陰間打不了卡，老闆們很不爽。", "地府科技被揭發用紙紮人當員工，紙紮人工會要求加薪。", "地府科技財報：盈利是燒來的，燒完就沒了。", "用戶投訴：用了地府科技的投胎 App，投胎後才發現是試用版。"
+#1142 ui.211fb911eb [] 
+  ZH: '用戶投訴：用了地府科技的投胎 App，投胎後才發現是試用版。'
+  YUE: ''
+  @native/ghoststreet.gd:47: const GS_NEWS_DN := ["地府科技 CEO 被拍到回陽間兼職送外賣。", "地府科技伺服器當機，全陰間打不了卡，老闆們很不爽。", "地府科技被揭發用紙紮人當員工，紙紮人工會要求加薪。", "地府科技財報：盈利是燒來的，燒完就沒了。", "用戶投訴：用了地府科技的投胎 App，投胎後才發現是試用版。"
+#1143 ui.9c21f16a94 [] 
+  ZH: '冥幣又通脹了，一碗粥要三億。'
+  YUE: ''
+  @native/ghoststreet.gd:51: "冥幣又通脹了，一碗粥要三億。", "我死了還在等那份 KPI 審批。", "房東說棺材位下個月起加租兩成。",
+#1144 ui.18568ae085 [] 
+  ZH: '我死了還在等那份 KPI 審批。'
+  YUE: ''
+  @native/ghoststreet.gd:51: "冥幣又通脹了，一碗粥要三億。", "我死了還在等那份 KPI 審批。", "房東說棺材位下個月起加租兩成。",
+#1145 ui.b77b372455 [] 
+  ZH: '房東說棺材位下個月起加租兩成。'
+  YUE: ''
+  @native/ghoststreet.gd:51: "冥幣又通脹了，一碗粥要三億。", "我死了還在等那份 KPI 審批。", "房東說棺材位下個月起加租兩成。",
+#1146 ui.c6e889b0b0 [] 
+  ZH: '投胎排隊要等九百年，先打份工吧。'
+  YUE: ''
+  @native/ghoststreet.gd:52: "投胎排隊要等九百年，先打份工吧。", "老闆說加班費可以用功德抵。", "我生前過勞死，死後被派去整理過勞死的檔案。",
+#1147 ui.b9d6ad1b33 [] 
+  ZH: '老闆說加班費可以用功德抵。'
+  YUE: ''
+  @native/ghoststreet.gd:52: "投胎排隊要等九百年，先打份工吧。", "老闆說加班費可以用功德抵。", "我生前過勞死，死後被派去整理過勞死的檔案。",
+#1148 ui.5656d497ad [] 
+  ZH: '我生前過勞死，死後被派去整理過勞死的檔案。'
+  YUE: ''
+  @native/ghoststreet.gd:52: "投胎排隊要等九百年，先打份工吧。", "老闆說加班費可以用功德抵。", "我生前過勞死，死後被派去整理過勞死的檔案。",
+#1149 ui.731d8f970d [] 
+  ZH: '燒來的跑車被開罰單了——沒有紙紮車牌。'
+  YUE: ''
+  @native/ghoststreet.gd:53: "燒來的跑車被開罰單了——沒有紙紮車牌。", "年終獎金？上次發的是一張紙紮的「謝謝你」。", "女兒燒了一部手機給我，忘記燒充電器。",
+#1150 ui.4c464080f9 [] 
+  ZH: '年終獎金？上次發的是一張紙紮的「謝謝你」。'
+  YUE: ''
+  @native/ghoststreet.gd:53: "燒來的跑車被開罰單了——沒有紙紮車牌。", "年終獎金？上次發的是一張紙紮的「謝謝你」。", "女兒燒了一部手機給我，忘記燒充電器。",
+#1151 ui.7ee417093c [] 
+  ZH: '女兒燒了一部手機給我，忘記燒充電器。'
+  YUE: ''
+  @native/ghoststreet.gd:53: "燒來的跑車被開罰單了——沒有紙紮車牌。", "年終獎金？上次發的是一張紙紮的「謝謝你」。", "女兒燒了一部手機給我，忘記燒充電器。",
+#1152 ui.5aac3311a2 [] 
+  ZH: '孟婆湯漲價了，現在忘一個前任要加錢。'
+  YUE: ''
+  @native/ghoststreet.gd:54: "孟婆湯漲價了，現在忘一個前任要加錢。", "開會開到雞叫，會議記錄：下次再議。", "我當了三百年實習生，還沒轉正。",
+#1153 ui.d8c50c4657 [] 
+  ZH: '開會開到雞叫，會議記錄：下次再議。'
+  YUE: ''
+  @native/ghoststreet.gd:54: "孟婆湯漲價了，現在忘一個前任要加錢。", "開會開到雞叫，會議記錄：下次再議。", "我當了三百年實習生，還沒轉正。",
+#1154 ui.c1e59a16ea [] 
+  ZH: '我當了三百年實習生，還沒轉正。'
+  YUE: ''
+  @native/ghoststreet.gd:54: "孟婆湯漲價了，現在忘一個前任要加錢。", "開會開到雞叫，會議記錄：下次再議。", "我當了三百年實習生，還沒轉正。",
+#1155 ui.91e32bf8ab [] 
+  ZH: '點地面走路，按住拖著，阿福會跟著走。點攤位直接光顧。'
+  YUE: ''
+  @native/ghoststreet.gd:542: h = "<p class=\"gs-hint\">%s</p>\n        <div class=\"gs-chips\">%s</div>\n        %s" % ["點地面走路，按住拖著，阿福會跟著走。點攤位直接光顧。" if first else "想去哪一攤？", chips, ("<p clas
+#1156 ui.97fb6b38a7 [] 
+  ZH: '想去哪一攤？'
+  YUE: ''
+  @native/ghoststreet.gd:542: h = "<p class=\"gs-hint\">%s</p>\n        <div class=\"gs-chips\">%s</div>\n        %s" % ["點地面走路，按住拖著，阿福會跟著走。點攤位直接光顧。" if first else "想去哪一攤？", chips, ("<p clas
+#1157 ui.4620e7f076 [concat_fragment,placeholder] 
+  ZH: '<p class="gs-note">肚子裡：%s（下一場出征生效）</p>'
+  YUE: ''
+  @native/ghoststreet.gd:542: h = "<p class=\"gs-hint\">%s</p>\n        <div class=\"gs-chips\">%s</div>\n        %s" % ["點地面走路，按住拖著，阿福會跟著走。點攤位直接光顧。" if first else "想去哪一攤？", chips, ("<p clas
+#1158 ui.7bb2452984 [concat_fragment,placeholder] 
+  ZH: '<div class="gs-ph"><b>%s</b><button class="gs-x" id="gs-x" aria-label="離開">離開</button></div><div class="gs-body">%s</div>'
+  YUE: ''
+  @native/ghoststreet.gd:544: h = "<div class=\"gs-ph\"><b>%s</b><button class=\"gs-x\" id=\"gs-x\" aria-label=\"離開\">離開</button></div><div class=\"gs-body\">%s</div>" % [GS_STALLS[J.str(v.k
+#1159 ui.53892ef1ca [] 
+  ZH: '老闆說我們是一家人——所以不用發薪水。'
+  YUE: ''
+  @native/ghoststreet.gd:55: "老闆說我們是一家人——所以不用發薪水。", "冥股又跌了，我的退休金只夠買一根香。", "陽間有四天工作週，我們連週末都沒有，只有週七。",
+#1160 ui.95145a22c5 [] 
+  ZH: '冥股又跌了，我的退休金只夠買一根香。'
+  YUE: ''
+  @native/ghoststreet.gd:55: "老闆說我們是一家人——所以不用發薪水。", "冥股又跌了，我的退休金只夠買一根香。", "陽間有四天工作週，我們連週末都沒有，只有週七。",
+#1161 ui.1c45970e3f [] 
+  ZH: '陽間有四天工作週，我們連週末都沒有，只有週七。'
+  YUE: ''
+  @native/ghoststreet.gd:55: "老闆說我們是一家人——所以不用發薪水。", "冥股又跌了，我的退休金只夠買一根香。", "陽間有四天工作週，我們連週末都沒有，只有週七。",
+#1162 ui.4654f3f469 [] 
+  ZH: '我兼職送宵夜，評分四點九，扣分是因為我太冷。'
+  YUE: ''
+  @native/ghoststreet.gd:56: "我兼職送宵夜，評分四點九，扣分是因為我太冷。", "打卡機壞了，全部當曠工——死了還要被扣錢。", "我陽間的同事，還在用我的帳號登入系統。",
+#1163 ui.ddd82bbab5 [] 
+  ZH: '打卡機壞了，全部當曠工——死了還要被扣錢。'
+  YUE: ''
+  @native/ghoststreet.gd:56: "我兼職送宵夜，評分四點九，扣分是因為我太冷。", "打卡機壞了，全部當曠工——死了還要被扣錢。", "我陽間的同事，還在用我的帳號登入系統。",
+#1164 ui.0f9f988ae4 [] 
+  ZH: '我陽間的同事，還在用我的帳號登入系統。'
+  YUE: ''
+  @native/ghoststreet.gd:56: "我兼職送宵夜，評分四點九，扣分是因為我太冷。", "打卡機壞了，全部當曠工——死了還要被扣錢。", "我陽間的同事，還在用我的帳號登入系統。",
+#1165 ui.1ccea27390 [] 
+  ZH: '黃總說今年不加薪，每人送一張勵志海報。'
+  YUE: ''
+  @native/ghoststreet.gd:57: "黃總說今年不加薪，每人送一張勵志海報。", "冥幣面額太大，找零要推一輛手推車。", "七月出差回陽間，酒店全滿，只好睡停車場。",
+#1166 ui.cd4b47d649 [] 
+  ZH: '冥幣面額太大，找零要推一輛手推車。'
+  YUE: ''
+  @native/ghoststreet.gd:57: "黃總說今年不加薪，每人送一張勵志海報。", "冥幣面額太大，找零要推一輛手推車。", "七月出差回陽間，酒店全滿，只好睡停車場。",
+#1167 ui.6edc5b04cc [] 
+  ZH: '七月出差回陽間，酒店全滿，只好睡停車場。'
+  YUE: ''
+  @native/ghoststreet.gd:57: "黃總說今年不加薪，每人送一張勵志海報。", "冥幣面額太大，找零要推一輛手推車。", "七月出差回陽間，酒店全滿，只好睡停車場。",
+#1168 ui.3a24144b36 [] 
+  ZH: '我的 MC 被退回：「你已經死了，不算生病。」'
+  YUE: ''
+  @native/ghoststreet.gd:58: "我的 MC 被退回：「你已經死了，不算生病。」", "下班了還在群組回「收到」，這是職業病，也是死因。", "隔壁的榴槤是陽間空運的，貴到我的心又死了一次。",
+#1169 ui.59dc7b1d05 [] 
+  ZH: '下班了還在群組回「收到」，這是職業病，也是死因。'
+  YUE: ''
+  @native/ghoststreet.gd:58: "我的 MC 被退回：「你已經死了，不算生病。」", "下班了還在群組回「收到」，這是職業病，也是死因。", "隔壁的榴槤是陽間空運的，貴到我的心又死了一次。",
+#1170 ui.094822d745 [] 
+  ZH: '隔壁的榴槤是陽間空運的，貴到我的心又死了一次。'
+  YUE: ''
+  @native/ghoststreet.gd:58: "我的 MC 被退回：「你已經死了，不算生病。」", "下班了還在群組回「收到」，這是職業病，也是死因。", "隔壁的榴槤是陽間空運的，貴到我的心又死了一次。",
+#1171 ui.b386f83c4f [] 
+  ZH: '投訴信寄去董事會，自動回覆：「請排隊三百年。」'
+  YUE: ''
+  @native/ghoststreet.gd:59: "投訴信寄去董事會，自動回覆：「請排隊三百年。」", "這條街的租金，貴到連鬼都住不起。", "聽說今年的 OT 費用「心意」計算。",
+#1172 ui.ebd934d6e8 [] 
+  ZH: '這條街的租金，貴到連鬼都住不起。'
+  YUE: ''
+  @native/ghoststreet.gd:59: "投訴信寄去董事會，自動回覆：「請排隊三百年。」", "這條街的租金，貴到連鬼都住不起。", "聽說今年的 OT 費用「心意」計算。",
+#1173 ui.6fb1d05b8b [] 
+  ZH: '聽說今年的 OT 費用「心意」計算。'
+  YUE: ''
+  @native/ghoststreet.gd:59: "投訴信寄去董事會，自動回覆：「請排隊三百年。」", "這條街的租金，貴到連鬼都住不起。", "聽說今年的 OT 費用「心意」計算。",
+#1174 ui.f2cf5ef51d [] 
+  ZH: '已燒'
+  YUE: ''
+  @native/ghoststreet.gd:590: li += "<div class=\"gs-card %s\"><div class=\"gs-ci\"><b>%s</b><small class=\"gs-eff\">%s</small><small>%s</small></div>\n        <button class=\"btn %s sm gs-b
+#1175 ui.c1326e00a5 [concat_fragment,placeholder] 
+  ZH: '燒 %s'
+  YUE: ''
+  @native/ghoststreet.gd:590: li += "<div class=\"gs-card %s\"><div class=\"gs-ci\"><b>%s</b><small class=\"gs-eff\">%s</small><small>%s</small></div>\n        <button class=\"btn %s sm gs-b
+#1176 ui.d34a721fac [concat_fragment,placeholder] 
+  ZH: '<p class="gs-line"><b>小紙</b>燒了就是你的，永久有效。不退貨，因為已經燒了。</p><div class="gs-list">%s</div>'
+  YUE: ''
+  @native/ghoststreet.gd:591: return "<p class=\"gs-line\"><b>小紙</b>燒了就是你的，永久有效。不退貨，因為已經燒了。</p><div class=\"gs-list\">%s</div>" % li
+#1177 ui.0d178a142f [] 
+  ZH: '紙紮鋪'
+  YUE: ''
+  @native/ghoststreet.gd:6: "paper": {"name": "紙紮鋪", "x": 0.13, "sx": 0.15, "face": 1.0, "x0": 0.015, "x1": 0.255, "keeper": "xiaozhi", "kx": 0.232, "ky": 0.745},
+#1178 ui.6c1c888893 [] 
+  ZH: '我死後終於有時間睡覺，結果被排了夜班。'
+  YUE: ''
+  @native/ghoststreet.gd:60: "我死後終於有時間睡覺，結果被排了夜班。", "Mamak 檔的師傅說，拉茶要拉到陽間那麼長才夠味。",
+#1179 ui.3bb51fcde6 [] 
+  ZH: 'Mamak 檔的師傅說，拉茶要拉到陽間那麼長才夠味。'
+  YUE: ''
+  @native/ghoststreet.gd:60: "我死後終於有時間睡覺，結果被排了夜班。", "Mamak 檔的師傅說，拉茶要拉到陽間那麼長才夠味。",
+#1180 ui.70c4aa89e9 [concat_fragment] 
+  ZH: '燒好了！'
+  YUE: ''
+  @native/ghoststreet.gd:600: burn(GS_STALLS.paper.x); say(Q.keepers.paper, "燒好了！" + e.eff + "。", 3); keeper_pose("paper", "cast", 1.2)
+#1181 ui.631ae44f93 [concat_fragment,placeholder] 
+  ZH: '%s  到手'
+  YUE: ''
+  @native/ghoststreet.gd:601: float_(J.num(Q.afu.x), J.num(Q.afu.y) - 0.16, "%s  到手" % e.name, "#ffe08a"); render_panel())
+#1182 ui.e2f5c37389 [] 
+  ZH: '<p class="gs-line bad"><b>小鬼</b>還敢回來？今晚不做你生意！明天請早。</p><p class="gs-note">你今晚侮辱了小鬼三次，被轟了出去。明天再來。</p>'
+  YUE: ''
+  @native/ghoststreet.gd:627: if J.t(h.get("out")): return "<p class=\"gs-line bad\"><b>小鬼</b>還敢回來？今晚不做你生意！明天請早。</p><p class=\"gs-note\">你今晚侮辱了小鬼三次，被轟了出去。明天再來。</p>"
+#1183 ui.c885948d26 [] 
+  ZH: '喂？喂？'
+  YUE: ''
+  @native/ghoststreet.gd:63: const GS_PROPS := {"youhun": {"kind": "lanternW"}, "egui": {"kind": "lanternR"}, "shuigui": {"kind": "bag"}, "zombie": {"kind": "phone", "lines": ["喂？喂？", "聽到嗎？
+#1184 ui.59e36c9ac9 [] 
+  ZH: '聽到嗎？'
+  YUE: ''
+  @native/ghoststreet.gd:63: const GS_PROPS := {"youhun": {"kind": "lanternW"}, "egui": {"kind": "lanternR"}, "shuigui": {"kind": "bag"}, "zombie": {"kind": "phone", "lines": ["喂？喂？", "聽到嗎？
+#1185 ui.9568620185 [] 
+  ZH: '我正在跳過來'
+  YUE: '我跳緊過嚟'
+  @native/ghoststreet.gd:63: const GS_PROPS := {"youhun": {"kind": "lanternW"}, "egui": {"kind": "lanternR"}, "shuigui": {"kind": "bag"}, "zombie": {"kind": "phone", "lines": ["喂？喂？", "聽到嗎？
+#1186 ui.7ca3a95d3c [concat_fragment,placeholder] 
+  ZH: '<button class="gs-card gs-item %s" data-id="%s" %s><div class="gs-ci"><b>%s</b><small>%s</small><small class="gs-eff">標價 %s\u3000收藏家收購 %s</small></div><em>%s</em></button>'
+  YUE: ''
+  @native/ghoststreet.gd:632: li += "<button class=\"gs-card gs-item %s\" data-id=\"%s\" %s><div class=\"gs-ci\"><b>%s</b><small>%s</small><small class=\"gs-eff\">標價 %s　收藏家收購 %s</small></div
+#1187 ui.49b27df504 [] 
+  ZH: '已買'
+  YUE: ''
+  @native/ghoststreet.gd:632: li += "<button class=\"gs-card gs-item %s\" data-id=\"%s\" %s><div class=\"gs-ci\"><b>%s</b><small>%s</small><small class=\"gs-eff\">標價 %s　收藏家收購 %s</small></div
+#1188 ui.3829231703 [] 
+  ZH: '收起來了'
+  YUE: ''
+  @native/ghoststreet.gd:632: li += "<button class=\"gs-card gs-item %s\" data-id=\"%s\" %s><div class=\"gs-ci\"><b>%s</b><small>%s</small><small class=\"gs-eff\">標價 %s　收藏家收購 %s</small></div
+#1189 ui.bb202246a2 [concat_fragment,placeholder] 
+  ZH: '<p class="gs-line"><b>小鬼</b>%s</p>\n        <p class="gs-note">收藏家會照「收購價」收走你買到的東西。買得越便宜，賺得越多。小鬼心裡有底價，看他臉色推算。每件最多出價三次；侮辱他三次會被轟走。</p>\n        <div class="gs-list">%s</div>\n        <p class="gs-note">侮辱 %s/3</p>'
+  YUE: ''
+  @native/ghoststreet.gd:633: return "<p class=\"gs-line\"><b>小鬼</b>%s</p>\n        <p class=\"gs-note\">收藏家會照「收購價」收走你買到的東西。買得越便宜，賺得越多。小鬼心裡有底價，看他臉色推算。每件最多出價三次；侮辱他三次會被轟走。</p>\n        <div cl
+#1190 ui.772f074b37 [] 
+  ZH: '看中哪件就出價。開太低，我會翻臉。'
+  YUE: ''
+  @native/ghoststreet.gd:633: return "<p class=\"gs-line\"><b>小鬼</b>%s</p>\n        <p class=\"gs-note\">收藏家會照「收購價」收走你買到的東西。買得越便宜，賺得越多。小鬼心裡有底價，看他臉色推算。每件最多出價三次；侮辱他三次會被轟走。</p>\n        <div cl

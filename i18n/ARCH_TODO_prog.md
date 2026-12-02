@@ -16,3 +16,4 @@
 - 酒館隨機名碎片（林、明）拼接要加空格（英文）；{少爺} 英文換 Young Master／Miss；交接便條疊圖字英文較長要睇位。
 - 美術：Kapre 造型而家係煙斗，中文已改雪茄（老闆定案），造型要唔要改屬美術組，記低。
 - 第五批：codex LIST[].reg（韓他泰馬歐日意）係 REG 查表鍵，extract 補 dict_key；樓層名（BLD.levels 港式 vs LEVELS.fln）各語言要按位置生成；yinbing look／gear_slot、zones look.name 係美術規格，確認唔顯示就唔抽；STRINGS.level「級」英日要放數字前（Lv N）；收益×2 掣截頭兩字問題；表姐女主版物品（螢光筆）缺 key；「好」「關」一 key 多用要拆。
+- 第六批介面（各語言 batch6/notes_p*.md「建議改整句模板」「交程序組」節有齊 .gd 行號）：先格式化後查表（gy_panel、mv_bridge、offer_jobs、pt_run、lb_run、mk_fun_ui）；冇包 L()/T()（pt_hud、pt_run、qx_impl、tower*.gd、native/*.gd、mv_scene_stub）；中文字串 replace／begins_with／contains（ob.gd:94/269、mv_bridge.gd:216、main.gd:808、ghoststreet.gd:194、rts.gd:580、graveyard.gd:777、rivals.gd:122-127、story_vox.gd:27）；共用 key 要拆（第、分/快/慢/盾/手/攻、好、關、三分、趕走了！、冥幣、告急、怕/閒著/等級/陰間日常 internal 又顯示）；「、」「，」join/split 按語言；寫死全形括號；女主「少爺」分支（offer_jobs、ml_data）；萬單位；樓層生成；亂葬崗同音姓（英 Wong×2、韓 양×2）；zone_data.gd:259「分區」存檔鍵唔可以翻譯；出擊·／王座· 係 id。

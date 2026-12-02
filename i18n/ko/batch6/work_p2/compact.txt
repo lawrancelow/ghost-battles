@@ -1,0 +1,1240 @@
+0	[]換貨中 %d 秒	@market/mk_ops_ui.gd:287 +0	if sw > 0.0: items.append([99991.0, func(): _tag(sc, ctx, sp + Vector2(0, -36), L("換貨中 %d 秒", "換貨中 %d 秒") % int(ceil(sw)), "rgba(110,84,40,.96)")])
+1	[]吵架停工 %d 秒|yue:嗌交停工 %d 秒	@market/mk_ops_ui.gd:290 +0	items.append([99991.0, func(): _tag(sc, ctx, sp + Vector2(0, -36), L("嗌交停工 %d 秒", "吵架停工 %d 秒") % int(ceil(bl)), "rgba(150,36,30,.95)")])
+2	[]嗶——！	@market/mk_ops_ui.gd:295 +0	sc._txt(ctx, L("嗶——！", "嗶——！"), p.x, p.y - 78.0 - 3.0 * sin(float(sc.t) * 14.0), 15, Color("#fff3a0"), "center", 900, 4)
+3	[]氣|yue:嬲	@market/mk_ops_ui.gd:320 +0	sc._txt(ctx, L("嬲", "氣"), q.x, q.y, 16, Color("#ff9a8a"), "center", 900, 4)
+4	[]主角出手！名聲 +2	@market/mk_ops_ui.gd:354 +0	_tag(sc, ctx, p + Vector2(0, -104 + rise), (L("主角出手！名聲 +2", "主角出手！名聲 +2") if str(f.by) == "tap" else L("捉到！名聲 +1", "抓到！名聲 +1")), "rgba(46,120,60,.97)", Color("#
+5	[]抓到！名聲 +1|yue:捉到！名聲 +1	@market/mk_ops_ui.gd:354 +0	_tag(sc, ctx, p + Vector2(0, -104 + rise), (L("主角出手！名聲 +2", "主角出手！名聲 +2") if str(f.by) == "tap" else L("捉到！名聲 +1", "抓到！名聲 +1")), "rgba(46,120,60,.97)", Color("#
+6	[]被他溜了！換下一隻追|yue:畀佢走甩！換下一隻追	@market/mk_ops_ui.gd:357 +0	if int(e.id) == int(f.id): _tag(sc, ctx, _clamp(sc, ev_pos(sc, e)) + Vector2(0, -132 + rise), L("畀佢走甩！換下一隻追", "被他溜了！換下一隻追"), "rgba(150,120,30,.97)", Color("#fff
+7	[]虛驚一場（這段時間損失已到上限）|yue:虛驚一場（今個鐘損失到頂）	@market/mk_ops_ui.gd:362 +0	var tx = L("虛驚一場（今個鐘損失到頂）", "虛驚一場（這段時間損失已到上限）")
+8	[]沒人管：被偷走 %s|yue:冇人理：畀人偷走 %s	@market/mk_ops_ui.gd:365 +0	"steal_cash": tx = L("冇人理：畀人偷走 %s", "沒人管：被偷走 %s") % MD.fmt(float(f.loss))
+9	[]沒人管：少了 %d 件貨|yue:冇人理：唔見咗 %d 件貨	@market/mk_ops_ui.gd:366 +0	"steal_goods": tx = L("冇人理：唔見咗 %d 件貨", "沒人管：少了 %d 件貨") % int(J.num((f.info as Dictionary).get("n", 0)))
+10	[]沒人管：氣走 %d 位客人|yue:冇人理：嬲走 %d 位客	@market/mk_ops_ui.gd:367 +0	"cut_queue": tx = L("冇人理：嬲走 %d 位客", "沒人管：氣走 %d 位客人") % int(J.num((f.info as Dictionary).get("n", 0)))
+11	[]沒人管：兩攤停工 15 秒|yue:冇人理：兩檔停工 15 秒	@market/mk_ops_ui.gd:368 +0	"brawl": tx = L("冇人理：兩檔停工 15 秒", "沒人管：兩攤停工 15 秒")
+12	[]硬撐中|yue:死頂緊	@market/mk_ops_ui.gd:407 +0	var cap = [L("", ""), L("死頂緊", "硬撐中"), L("就嚟唔得", "快不行了"), L("趴低咗！餵個包", "趴下了！餵個包子"), L("食飽返生！", "吃飽復活！")][stg]
+13	[]快不行了|yue:就嚟唔得	@market/mk_ops_ui.gd:407 +0	var cap = [L("", ""), L("死頂緊", "硬撐中"), L("就嚟唔得", "快不行了"), L("趴低咗！餵個包", "趴下了！餵個包子"), L("食飽返生！", "吃飽復活！")][stg]
+14	[]趴下了！餵個包子|yue:趴低咗！餵個包	@market/mk_ops_ui.gd:407 +0	var cap = [L("", ""), L("死頂緊", "硬撐中"), L("就嚟唔得", "快不行了"), L("趴低咗！餵個包", "趴下了！餵個包子"), L("食飽返生！", "吃飽復活！")][stg]
+15	[]吃飽復活！|yue:食飽返生！	@market/mk_ops_ui.gd:407 +0	var cap = [L("", ""), L("死頂緊", "硬撐中"), L("就嚟唔得", "快不行了"), L("趴低咗！餵個包", "趴下了！餵個包子"), L("食飽返生！", "吃飽復活！")][stg]
+16	[]店員|yue:夥計	@market/mk_ops_ui.gd:413 +0	if tx != "": sc._bubble(Vector2(x + w / 2.0, y - 8.0), tx, L("夥計", "店員"), 3.2)
+17	[]巡邏隊	@market/mk_ops_ui.gd:442 +0	h.add_child(sc._lbl("%s・%s" % [MK.name(street), (L("櫃檯", "櫃檯") if kind == "ctr" else L("巡邏隊", "巡邏隊"))], 22, sc.INK, "serif", 900))
+18	[]櫃檯員幫你收錢。沒人收：店員每 20 秒要停手去收一次，收銀箱的錢還容易被偷。|yue:櫃檯員幫你收錢。冇人收：夥計每 20 秒要停手去收一次，收銀箱啲錢仲容易畀人偷。	@market/mk_ops_ui.gd:451 +0	if kind == "ctr": box.add_child(_wl(sc, L("櫃檯員幫你收錢。冇人收：夥計每 20 秒要停手去收一次，收銀箱啲錢仲容易畀人偷。", "櫃檯員幫你收錢。沒人收：店員每 20 秒要停手去收一次，收銀箱的錢還容易被偷。"), 15, sc.DIMC))
+19	[]巡邏鬼會去追小偷、插隊和吵架的鬼。派越多抓得越穩，但不會百分百。|yue:巡邏鬼會去追小偷、打尖同嗌交嘅鬼。派越多捉得越穩，但唔會百分百。	@market/mk_ops_ui.gd:452 +0	else: box.add_child(_wl(sc, L("巡邏鬼會去追小偷、打尖同嗌交嘅鬼。派越多捉得越穩，但唔會百分百。", "巡邏鬼會去追小偷、插隊和吵架的鬼。派越多抓得越穩，但不會百分百。"), 15, sc.DIMC))
+20	[]現在 %d 隻：大約抓到 %d%%，每 10 分鐘損失約 %s|yue:而家 %d 隻：大約捉到 %d%%，每 10 分鐘蝕約 %s	@market/mk_ops_ui.gd:471 +0	cv.add_child(_wl2(sc, L("而家 %d 隻：大約捉到 %d%%，每 10 分鐘蝕約 %s", "現在 %d 隻：大約抓到 %d%%，每 10 分鐘損失約 %s") % [n, int(round(MKO.handle_rate(n) * 100.0)), MD.fmt(l0)], 15, sc.I
+21	[]多派 1 隻：抓到 %d%%，每 10 分鐘多救回 +%s|yue:派多 1 隻：捉到 %d%%，每 10 分鐘救返 +%s	@market/mk_ops_ui.gd:472 +0	if n < mx: cv.add_child(_wl2(sc, L("派多 1 隻：捉到 %d%%，每 10 分鐘救返 +%s", "多派 1 隻：抓到 %d%%，每 10 分鐘多救回 +%s") % [int(round(MKO.handle_rate(n + 1) * 100.0)), MD.fmt(gain)]
+22	[]已經滿編。還有漏網的，要你親自點。|yue:已經滿編。仲有漏網嘅，要你自己撳。	@market/mk_ops_ui.gd:473 +0	else: cv.add_child(_wl2(sc, L("已經滿編。仲有漏網嘅，要你自己撳。", "已經滿編。還有漏網的，要你親自點。"), 15, sc.DIMC))
+23	[]現在 0 隻：店員去收錢，全街每 20 秒停 3 秒|yue:而家 0 隻：夥計去收錢，全街每 20 秒停 3 秒	@market/mk_ops_ui.gd:478 +0	cv.add_child(_wl2(sc, L("而家 0 隻：夥計去收錢，全街每 20 秒停 3 秒", "現在 0 隻：店員去收錢，全街每 20 秒停 3 秒"), 15, sc.INK))
+24	[]派 1 隻：自動入帳不用停，每 10 分鐘多賺約 +%s|yue:派 1 隻：自動入帳唔使停，每 10 分鐘多賺約 +%s	@market/mk_ops_ui.gd:479 +0	cv.add_child(_wl2(sc, L("派 1 隻：自動入帳唔使停，每 10 分鐘多賺約 +%s", "派 1 隻：自動入帳不用停，每 10 分鐘多賺約 +%s") % MD.fmt(gain), 15, sc.GREEN, 900))
+25	[]現在 %d 隻：每 %d 秒自動入帳一次|yue:而家 %d 隻：每 %d 秒自動入帳一次	@market/mk_ops_ui.gd:481 +0	cv.add_child(_wl2(sc, L("而家 %d 隻：每 %d 秒自動入帳一次", "現在 %d 隻：每 %d 秒自動入帳一次") % [n, int(round(MKO.cf("counter", "staff_s", 6.0) / n))], 15, sc.INK))
+26	[]多派 1 隻：收得更快，收銀箱的錢更難被偷|yue:派多 1 隻：收得更快，收銀箱啲錢更難畀人偷	@market/mk_ops_ui.gd:482 +0	if n < mx: cv.add_child(_wl2(sc, L("派多 1 隻：收得更快，收銀箱啲錢更難畀人偷", "多派 1 隻：收得更快，收銀箱的錢更難被偷"), 15, sc.GREEN, 900))
+27	[]已經滿編。	@market/mk_ops_ui.gd:483 +0	else: cv.add_child(_wl2(sc, L("已經滿編。", "已經滿編。"), 15, sc.DIMC))
+28	[]村子少了：%s（%s）|yue:村子少咗：%s（%s）	@market/mk_ops_ui.gd:486 +0	var ct = L("村子少咗：%s（%s）", "村子少了：%s（%s）") % [str(J.gp(cand, "name")), str(gv.txt)]
+29	[]，每 10 分鐘 −%s	@market/mk_ops_ui.gd:487 +0	if cost > 0.0: ct += L("，每 10 分鐘 −%s", "，每 10 分鐘 −%s") % MD.fmt(cost)
+30	[]划算：救回的比村子少的多|yue:抵：救返嘅多過村子少咗嘅	@market/mk_ops_ui.gd:491 +0	cv.add_child(_wl2(sc, (L("抵：救返嘅多過村子少咗嘅", "划算：救回的比村子少的多") if good else L("唔抵：呢條街未夠旺，遲啲先派", "不划算：這條街還不夠旺，晚點再派")), 16, sc.GREEN if good else sc.RED, 900))
+31	[]不划算：這條街還不夠旺，晚點再派|yue:唔抵：呢條街未夠旺，遲啲先派	@market/mk_ops_ui.gd:491 +0	cv.add_child(_wl2(sc, (L("抵：救返嘅多過村子少咗嘅", "划算：救回的比村子少的多") if good else L("唔抵：呢條街未夠旺，遲啲先派", "不划算：這條街還不夠旺，晚點再派")), 16, sc.GREEN if good else sc.RED, 900))
+32	[]已經滿編	@market/mk_ops_ui.gd:494 +0	if n >= mx: ab = _btn(L("已經滿編", "已經滿編"), ""); ab.disabled = true
+33	[]村裡沒有鬼可以調|yue:村入面冇鬼可以調	@market/mk_ops_ui.gd:495 +0	elif cand == null: ab = _btn(L("村入面冇鬼可以調", "村裡沒有鬼可以調"), ""); ab.disabled = true
+34	[]從村子調 %s 過來|yue:由村子調 %s 過嚟	@market/mk_ops_ui.gd:497 +0	ab = _btn(L("由村子調 %s 過嚟", "從村子調 %s 過來") % str(J.gp(cand, "name")), "gold", 56.0)
+35	[]貨架　主：%s	@market/mk_ops_ui.gd:517 +0	var t = L("貨架　主：%s", "貨架　主：%s") % _good_n(g1)
+36	[]　副：Lv%d 解鎖|yue:　副：Lv%d 開	@market/mk_ops_ui.gd:518 +0	if not MKO.sub_open(sid): t += L("　副：Lv%d 開", "　副：Lv%d 解鎖") % int(MKO.cf("goods2", "lv", 25.0))
+37	[]　副：%s	@market/mk_ops_ui.gd:519 +0	else: t += L("　副：%s", "　副：%s") % (_good_n(g2) if g2 != "" else L("未揀", "未選"))
+38	[]未選|yue:未揀	@market/mk_ops_ui.gd:519 +0	else: t += L("　副：%s", "　副：%s") % (_good_n(g2) if g2 != "" else L("未揀", "未選"))
+39	[]調整貨架	@market/mk_ops_ui.gd:521 +0	var b = UIKit.btn(L("調整貨架", "調整貨架"), "", true); b.custom_minimum_size = Vector2(104, 40); b.focus_mode = Control.FOCUS_NONE
+40	[]主貨：%s	@market/mk_ops_ui.gd:536 +0	var main_l = sc._lbl(L("主貨：%s", "主貨：%s") % _good_n(g1), 17, sc.INK, "sans", 900); main_l.clip_text = true; main_l.custom_minimum_size = Vector2(340, 0); v.add_c
+41	[]副貨：%s	@market/mk_ops_ui.gd:538 +0	var sub_t = (L("副貨：%s", "副貨：%s") % _good_n(g2)) if g2 != "" else L("副貨：未揀（下面揀一樣）", "副貨：還沒選（在下面選一樣）")
+42	[]副貨：還沒選（在下面選一樣）|yue:副貨：未揀（下面揀一樣）	@market/mk_ops_ui.gd:538 +0	var sub_t = (L("副貨：%s", "副貨：%s") % _good_n(g2)) if g2 != "" else L("副貨：未揀（下面揀一樣）", "副貨：還沒選（在下面選一樣）")
+43	[]（換貨中 %d 秒）	@market/mk_ops_ui.gd:539 +0	if sw > 0.0: sub_t += L("（換貨中 %d 秒）", "（換貨中 %d 秒）") % int(ceil(sw))
+44	[]櫃檯 %d/%d	@market/mk_ops_ui.gd:54 +0	_pill(sc, ctx, "mko:ctr", 6, y + 4, 104, BAR_H - 8, L("櫃檯 %d/%d", "櫃檯 %d/%d") % [cn, MKO.cap("ctr")], "rgba(243,214,138,.96)" if cn > 0 else "rgba(96,70,46,.96)
+45	[]同一個攤可以賣兩樣貨，店員共用。換貨免費，換完停 10 秒。|yue:同一個檔可以賣兩樣貨，夥計共用。換貨免費，換完停 10 秒。	@market/mk_ops_ui.gd:541 +0	v.add_child(_wl(sc, L("同一個檔可以賣兩樣貨，夥計共用。換貨免費，換完停 10 秒。", "同一個攤可以賣兩樣貨，店員共用。換貨免費，換完停 10 秒。"), 14, sc.DIMC))
+46	[]巡邏 %d/%d	@market/mk_ops_ui.gd:55 +0	_pill(sc, ctx, "mko:pat", 116, y + 4, 104, BAR_H - 8, L("巡邏 %d/%d", "巡邏 %d/%d") % [pn, MKO.cap("pat")], "rgba(243,214,138,.96)" if pn > 0 else "rgba(96,70,46,.9
+47	[]不賣副貨|yue:唔賣副貨	@market/mk_ops_ui.gd:551 +0	var nb = _btn(L("唔賣副貨", "不賣副貨"), "ghost", 46.0); nb.custom_minimum_size = Vector2(168, 46)
+48	[]產能分配|yue:做貨分配	@market/mk_ops_ui.gd:554 +0	v.add_child(sc._lbl(L("做貨分配", "產能分配"), 15, sc.DIMC, "sans", 900))
+49	[]主貨多	@market/mk_ops_ui.gd:557 +0	for pr in [[0.3, L("主貨多", "主貨多")], [0.5, L("各一半", "各一半")], [0.7, L("副貨多", "副貨多")]]:
+50	[]各一半	@market/mk_ops_ui.gd:557 +0	for pr in [[0.3, L("主貨多", "主貨多")], [0.5, L("各一半", "各一半")], [0.7, L("副貨多", "副貨多")]]:
+51	[]副貨多	@market/mk_ops_ui.gd:557 +0	for pr in [[0.3, L("主貨多", "主貨多")], [0.5, L("各一半", "各一半")], [0.7, L("副貨多", "副貨多")]]:
+52	[]智能補貨：開（哪格缺貨先做哪格）|yue:智能補貨：開（邊格缺貨先做邊格）	@market/mk_ops_ui.gd:563 +0	var sb2 = _btn((L("智能補貨：開（邊格缺貨先做邊格）", "智能補貨：開（哪格缺貨先做哪格）") if sm else L("智能補貨：關（照上面分配）", "智能補貨：關（照上面分配）")), "" if sm else "ghost", 46.0); sb2.add_theme_font_size
+53	[]智能補貨：關（照上面分配）	@market/mk_ops_ui.gd:563 +0	var sb2 = _btn((L("智能補貨：開（邊格缺貨先做邊格）", "智能補貨：開（哪格缺貨先做哪格）") if sm else L("智能補貨：關（照上面分配）", "智能補貨：關（照上面分配）")), "" if sm else "ghost", 46.0); sb2.add_theme_font_size
+54	[concat_fragment,placeholder]躲不開 %s|yue:避唔開 %s	@market/mk_ops_ui.gd:573 +0	for r in lay_bad: bad.append("避唔開 %s" % str(r))
+55	[concat_fragment,placeholder]牌貼住／重疊 %s %s	@market/mk_ops_ui.gd:579 +0	if a.grow(GAP - 1.0).intersects(b): bad.append("牌貼住／重疊 %s %s" % [str(a), str(b)])
+56	[concat_fragment,placeholder]牌出格 %s	@market/mk_ops_ui.gd:581 +0	if sa.position.x < 2.0 or sa.end.x > float(sc.FW) - 2.0: bad.append("牌出格 %s" % str(sa))
+57	[concat_fragment,placeholder]對白框疊牌 %s %s	@market/mk_ops_ui.gd:582 +0	for d in sc._drects: if a.intersects(d): bad.append("對白框疊牌 %s %s" % [str(a), str(d)])
+58	[concat_fragment,placeholder]要貨泡貼住／疊牌 %s %s	@market/mk_ops_ui.gd:583 +0	for d in sc._wrects: if a.grow(GAP - 1.0).intersects(d): bad.append("要貨泡貼住／疊牌 %s %s" % [str(a), str(d)])
+59	[concat_fragment,placeholder]牌疊加班牌 %s %s	@market/mk_ops_ui.gd:586 +0	for g in fu.grp: if a.intersects(g): bad.append("牌疊加班牌 %s %s" % [str(a), str(g)])
+60	[concat_fragment,placeholder]牌疊台名牌 %s %s	@market/mk_ops_ui.gd:588 +0	for g in sc.mk_plw: if a.intersects(g): bad.append("牌疊台名牌 %s %s" % [str(a), str(g)])
+61	[]收銀箱 %s・收	@market/mk_ops_ui.gd:59 +0	_pill(sc, ctx, "mko:till", 226, y + 4, W - 232.0, BAR_H - 8, L("收銀箱 %s・收", "收銀箱 %s・收") % MD.fmt(tl), "rgba(%d,96,30,.97)" % int(130 + 50 * pulse), Color("#fff3c
+62	[concat_fragment,placeholder]牌疊做／收圓掣 %s %s	@market/mk_ops_ui.gd:590 +0	for g in sc.mk_rings(): if a.intersects(g): bad.append("牌疊做／收圓掣 %s %s" % [str(a), str(g)])
+63	[]收銀箱 已入帳	@market/mk_ops_ui.gd:61 +0	_pill(sc, ctx, "", 226, y + 4, W - 232.0, BAR_H - 8, L("收銀箱 已入帳", "收銀箱 已入帳"), "rgba(64,48,34,.92)", Color("#b8ac9c"), 14)
+64	[]巡邏鬼在追|yue:巡邏追緊	@market/mk_ops_ui.gd:84 +0	var bt = L("巡邏追緊", "巡邏鬼在追") if chase else (L("我嚟 %d", "我來 %d") % int(ceil(left)))
+65	[]我來 %d|yue:我嚟 %d	@market/mk_ops_ui.gd:84 +0	var bt = L("巡邏追緊", "巡邏鬼在追") if chase else (L("我嚟 %d", "我來 %d") % int(ceil(left)))
+66	[]另有 %d 件	@market/mk_ops_ui.gd:87 +0	if evs.size() > 1: sc._txt(ctx, L("另有 %d 件", "另有 %d 件") % (evs.size() - 1), W - 60, cy + ch - 10, 13, Color("#ffe0b0"), "center", 900, 0)
+67	[placeholder]回陽間要市集名聲達到「%s」（地府官員批文）	@market/mk_renown.gd:79 +0	return ("回陽間要市集名聲達到「%s」（地府官員批文）" if DB.lang != "yue" else "回陽間要市集名聲去到「%s」（地府官員批文）") % level_name(lv)
+68	[placeholder]回陽間要市集名聲去到「%s」（地府官員批文）	@market/mk_renown.gd:79 +0	return ("回陽間要市集名聲達到「%s」（地府官員批文）" if DB.lang != "yue" else "回陽間要市集名聲去到「%s」（地府官員批文）") % level_name(lv)
+69	[concat_fragment,placeholder]%s 字太細 %d	@market/mk_ui.gd:15 +0	if int(d.fs) < 13: bad.append("%s 字太細 %d" % [d.id, int(d.fs)])
+70	[concat_fragment,placeholder]%s 字出格	@market/mk_ui.gd:16 +0	if tx.position.x < c.position.x + 2.0 or tx.end.x > c.end.x - 2.0: bad.append("%s 字出格" % d.id)
+71	[concat_fragment,placeholder]%s 鎖同字疊／出格	@market/mk_ui.gd:17 +0	if lk.size.x > 0.0 and (lk.position.x < c.position.x + 2.0 or lk.end.x + 2.0 > tx.position.x): bad.append("%s 鎖同字疊／出格" % d.id)
+72	[concat_fragment,placeholder]%s 格出界	@market/mk_ui.gd:18 +0	if c.position.x < 22.0 or c.end.x > float(sc.FW) - 22.0: bad.append("%s 格出界" % d.id)
+73	[concat_fragment,placeholder]%s 格重疊	@market/mk_ui.gd:19 +0	if i > 0 and c.position.x < (lay[i - 1].cell as Rect2).end.x: bad.append("%s 格重疊" % d.id)
+74	[concat_fragment]　未開放	@market/mk_ui.gd:87 +0	sc._txt(ctx, MK.name(cur) + "　未開放", sc.FW / 2.0, ly + 20, 17, Color("#f3d68a"), "center", 900, 0, "serif")
+75	[placeholder]撳呢度：%s 考核中	@market/mk_ui.gd:90 +0	if gid != "" and MK.KG().on() and MK.KG().active(gid): kt = ("撳呢度：%s 考核中" if MK.yue() else "點這裡：%s 考核中") % str(MK.KG().gate(gid).get("boss_n", ""))
+76	[placeholder]點這裡：%s 考核中	@market/mk_ui.gd:90 +0	if gid != "" and MK.KG().on() and MK.KG().active(gid): kt = ("撳呢度：%s 考核中" if MK.yue() else "點這裡：%s 考核中") % str(MK.KG().gate(gid).get("boss_n", ""))
+77	[]本章呢條街未有貨	@market/mk_ui.gd:96 +0	sc._txt(ctx, "本章呢條街未有貨" if MK.yue() else "本章這條街還沒有貨", sc.FW / 2.0, ly2 + 21, 13, Color("#f5e8cc"), "center", 700, 0)
+78	[]本章這條街還沒有貨	@market/mk_ui.gd:96 +0	sc._txt(ctx, "本章呢條街未有貨" if MK.yue() else "本章這條街還沒有貨", sc.FW / 2.0, ly2 + 21, 13, Color("#f5e8cc"), "center", 700, 0)
+79	[]兵器・	@militia/ml_data.gd:101 +0	static func plate_name() -> String: return L("兵器・", "兵器・") + tier_name(tier_now())
+80	[]遊魂兵 +%d・%s	@militia/ml_data.gd:299 +0	sim.ev.append({"k": "ml_join", "pos": c.pos + Vector2(0, -70), "t": t, "line": L("遊魂兵 +%d・%s", "遊魂兵 +%d・%s") % [got, tier_name(t)]})
+81	[yue_only]惡鬼嘍囉	@militia/ml_data.gd:411 +0	B.units.append({"side": 1.0, "k": fk, "name": "惡鬼嘍囉", "minion": true, "foe_ml": true, "hp": hp2, "maxhp": hp2, "atk": (9 + 2.2 * L0) * kk * float(TUNE.foe_atk_k
+82	[]遊魂兵戰死 %d	@militia/ml_data.gd:429 +0	return L("遊魂兵戰死 %d", "遊魂兵戰死 %d") % dead
+83	[]曬了一百年衣服的竹竿，打鬼之前記得先收衣服。|yue:曬咗一百年衫嘅竹，打鬼之前記得收衫。	@militia/ml_data.gd:43 +0	"d": ["曬咗一百年衫嘅竹，打鬼之前記得收衫。", "曬了一百年衣服的竹竿，打鬼之前記得收衣服。"]},
+84	[]惡鬼收了我三百年保護費，今天我買件傢伙，自己保護自己！|yue:惡鬼收咗我三百年保護費，今日我買件嘢，自己保護自己！	@militia/ml_data.gd:437 +1	["遊魂", "惡鬼收咗我三百年保護費，今日我買件嘢，自己保護自己！", "惡鬼收了我三百年保護費，今天我買件傢伙，自己保護自己！"],
+85	[]少爺，他說買完不走，要跟我們出去打惡鬼。|yue:少爺，佢話買完唔走，要跟我哋出去打惡鬼。	@militia/ml_data.gd:438 +1	["小紙", "少爺，佢話買完唔走，要跟我哋出去打惡鬼。", "少爺，他說買完不走，要跟我們出去打惡鬼。"],
+86	[]不用訓練？|yue:唔使訓練？	@militia/ml_data.gd:439 +1	["阿福", "唔使訓練？", "不用訓練？"],
+87	[]不用！死了這麼久，挨打我最有經驗。|yue:唔使！死咗咁耐，捱打我最有經驗。	@militia/ml_data.gd:440 +1	["遊魂", "唔使！死咗咁耐，捱打我最有經驗。", "不用！死了這麼久，挨打我最有經驗。"]]
+88	[]竹篾織骨、草繩紮邊；擋得住一次，第二次靠信念。	@militia/ml_data.gd:47 +0	"d": ["竹篾織骨、草繩紮邊；擋得住一次，第二次靠信念。", "竹篾編骨、草繩紮邊；擋得住一次，第二次靠信念。"]},
+89	[]竹篾編骨、草繩紮邊；擋得住一次，第二次靠信念。	@militia/ml_data.gd:47 +0	"d": ["竹篾織骨、草繩紮邊；擋得住一次，第二次靠信念。", "竹篾編骨、草繩紮邊；擋得住一次，第二次靠信念。"]},
+90	[]長官說是量身訂做，其實全是均碼。|yue:長官話係量身訂造，其實全部均碼。	@militia/ml_data.gd:49 +0	"d": ["長官話係量身訂造，其實全部均碼。", "長官說是量身訂做，其實全部均碼。"]},
+91	[]退役鐵鑊頭盔	@militia/ml_data.gd:50 +0	{"n": ["退役鐵鑊頭盔", "退役鐵鍋頭盔"], "pw": 0.65, "rec": {"m_plank": 2, "m_rope": 1},
+92	[]大排檔炒了三十年的鍋，戴上去還有鍋氣。|yue:大排檔炒咗三十年嘅鑊，戴落去仲有鑊氣。	@militia/ml_data.gd:51 +1	"d": ["大排檔炒咗三十年嘅鑊，戴落去仲有鑊氣。", "大排檔炒了三十年的鍋，戴上去還有鍋氣。"]},
+93	[]前任討債人的遺物，敲一下，惡鬼就會自動還錢。|yue:前任收數佬嘅遺物，敲一下惡鬼會自動還錢。	@militia/ml_data.gd:53 +0	"d": ["前任收數佬嘅遺物，敲一下惡鬼會自動還錢。", "前任討債人的遺物，敲一下惡鬼會自動還錢。"]},
+94	[]（還沒有：等遊魂來買兵器）|yue:（未有：等遊魂嚟買兵器）	@militia/ml_ui.gd:23 +0	return "、".join(a) if a.size() else L("（未有：等遊魂嚟買兵器）", "（還沒有：等遊魂來買兵器）")
+95	[]出擊兵力 %d ＝ 陰兵 %d ＋ 遊魂兵 %d	@militia/ml_ui.gd:25 +0	return L("出擊兵力 %d ＝ 陰兵 %d ＋ 遊魂兵 %d", "出擊兵力 %d ＝ 陰兵 %d ＋ 遊魂兵 %d") % [ML.army_pow(), ML.troop_pow(), ML.power()]
+96	[]本期兵器：%s（每個遊魂兵戰力 %.2f）|yue:今期兵器：%s（每個遊魂兵戰力 %.2f）	@militia/ml_ui.gd:35 +0	lb.call(L("今期兵器：%s（每個遊魂兵戰力 %.2f）", "本期兵器：%s（每個遊魂兵戰力 %.2f）") % [ML.tier_name(t), ML.pw(t)], 15, Color("#3a4a1a"), 900)
+97	[]下一級（Lv%d）：%s　用料 %s	@militia/ml_ui.gd:40 +0	lb.call(L("下一級（Lv%d）：%s　用料 %s", "下一級（Lv%d）：%s　用料 %s") % [at, ML.tier_name(t + 1), ML.recipe_txt(t + 1)], 13, Color("#5a5040"))
+98	[]遊魂兵 %d／%d：%s	@militia/ml_ui.gd:41 +0	lb.call(L("遊魂兵 %d／%d：%s", "遊魂兵 %d／%d：%s") % [ML.total(), ML.cap(), roster_txt()], 14, Color("#2a3a10"), 900)
+99	[]買了兵器的遊魂不用訓練就加入；只出去打主線、野外王、攻佔，不守村。|yue:買咗兵器嘅遊魂唔使訓練就加入；只出去打主線、野外王、攻佔，唔守村。	@militia/ml_ui.gd:42 +0	lb.call(L("買咗兵器嘅遊魂唔使訓練就加入；只出去打主線、野外王、攻佔，唔守村。", "買了兵器的遊魂不用訓練就加入；只出去打主線、野外王、攻佔，不守村。"), 12, Color("#6a6050"))
+100	[]遊魂兵（民兵：只對外，不守村）|yue:遊魂兵（民兵：只對外，唔守村）	@militia/ml_ui.gd:51 +0	R.call("[b]%s[/b]" % L("遊魂兵（民兵：只對外，唔守村）", "遊魂兵（民兵：只對外，不守村）"), 15)
+101	[]遊魂兵 [b]%d[/b]／%d　出擊兵力 [b][color=#9c2219]%d[/color][/b]	@militia/ml_ui.gd:52 +0	R.call(L("遊魂兵 [b]%d[/b]／%d　出擊兵力 [b][color=#9c2219]%d[/color][/b]", "遊魂兵 [b]%d[/b]／%d　出擊兵力 [b][color=#9c2219]%d[/color][/b]") % [ML.total(), ML.cap(), ML.power()
+102	[]來源：過勞鬼市集「紙紮兵器攤」賣兵器；兵器攤升級（★）就賣更好的兵器。陰兵＝正規軍（少、耐打、守村）；遊魂兵＝民兵（多、免費、脆）。|yue:來源：過勞鬼市集「紙紮兵器檔」賣兵器；兵器檔升級（★）就賣更好嘅兵器。陰兵＝正規軍（少、耐打、守村）；遊魂兵＝民兵（多、免費、脆）。	@militia/ml_ui.gd:55 +0	R.call("[font_size=12]%s[/font_size]" % L("來源：過勞鬼市集「紙紮兵器檔」賣兵器；兵器檔升級（★）就賣更好嘅兵器。陰兵＝正規軍（少、耐打、守村）；遊魂兵＝民兵（多、免費、脆）。", "來源：過勞鬼市集「紙紮兵器攤」賣兵器；兵器攤升級（★）就賣更好的兵器。陰兵＝正規軍（少、耐打、
+103	[]（陰兵 %d ＋ 遊魂兵 %d；遊魂兵只出去打，不守村）|yue:（陰兵 %d ＋ 遊魂兵 %d；遊魂兵只出去打，唔守村）	@militia/ml_ui.gd:59 +0	return L("（陰兵 %d ＋ 遊魂兵 %d；遊魂兵只出去打，唔守村）", "（陰兵 %d ＋ 遊魂兵 %d；遊魂兵只出去打，不守村）") % [ML.troop_pow(), ML.power()]
+104	[]派陰兵攻佔（折損 %d 陰兵）	@militia/ml_ui.gd:62 +0	if lm <= 0: return ZD.L("派陰兵攻佔（折損 %d 陰兵）", "派陰兵攻佔（折損 %d 陰兵）") % ZD.loss(zid)
+105	[]派兵攻佔（折損 陰兵 %d、遊魂兵 %d）	@militia/ml_ui.gd:63 +0	return L("派兵攻佔（折損 陰兵 %d、遊魂兵 %d）", "派兵攻佔（折損 陰兵 %d、遊魂兵 %d）") % [ZD.loss(zid), lm]
+106	[]陰兵 %d 隊＋遊魂兵 %d 隊（%d）	@militia/ml_ui.gd:81 +0	var s = L("陰兵 %d 隊＋遊魂兵 %d 隊（%d）", "陰兵 %d 隊＋遊魂兵 %d 隊（%d）") % [ny, nm, my]
+107	[yue_only] 對 嘍囉 %d 隊（%d）	@militia/ml_ui.gd:82 +0	if foe > 0: s += L(" 對 嘍囉 %d 隊（%d）", " 對 嘍囉 %d 隊（%d）") % [nf, foe]
+108	[]冥街夜市	@minis/gs_panel.gd:74 +2	var t = UIKit.label(L("冥街夜市"), 20, Color("#f3d68a"), "serif", 900); t.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+109	[]獎勵：	@minis/gy_end.gd:51 +0	var rw = UIKit.rich("[center]%s%s[/center]" % [L("獎勵："), JSBridge.html2bb(J.str(DB.L(J.str(info.get("got", "")))))], 14, UIKit.INKDIM)
+110	[]回村子|yue:返村	@minis/gy_end.gd:54 +2	var b1 = UIKit.btn(L("回村子")); var b2 = UIKit.btn(L("下一夜"), "gold")
+111	[]下一夜	@minis/gy_end.gd:54 +0	var b1 = UIKit.btn(L("回村子")); var b2 = UIKit.btn(L("下一夜"), "gold")
+112	[]全部退回	@minis/gy_panel.gd:101 +0	breset = UIKit.btn(L("全部退回")); bgo = UIKit.btn("", "gold")
+113	[concat_fragment,placeholder]亂葬崗・第 %d 夜	@minis/gy_panel.gd:191 +0	title.text = L("亂葬崗・第 %d 夜" % _night())
+114	[]機會 	@minis/gy_panel.gd:193 +0	tries.text = L("機會 ") + "●".repeat(maxi(0, 2 - tn)) + "○".repeat(mini(2, tn))
+115	[]送他們安息	@minis/gy_panel.gd:198 +1	bgo.text = L("送他們安息") if unplaced == 0 else L("送他們安息（差 %d）" % unplaced)
+116	[concat_fragment,placeholder]送他們安息（差 %d）	@minis/gy_panel.gd:198 +1	bgo.text = L("送他們安息") if unplaced == 0 else L("送他們安息（差 %d）" % unplaced)
+117	[]還沒安置	@minis/gy_panel.gd:228 +1	var sm_t = L("還沒安置")
+118	[concat_fragment]家墳前	@minis/gy_panel.gd:231 +1	sm_t = J.str(g.get("name")).substr(0, 1) + L("家墳前")
+119	[]生前	@minis/gy_panel.gd:263 +0	for row in [["生前", g.get("job")], ["碑文", g.get("ep")], ["祭品", g.get("off")]]:
+120	[]碑文	@minis/gy_panel.gd:263 +1	for row in [["生前", g.get("job")], ["碑文", g.get("ep")], ["祭品", g.get("off")]]:
+121	[]祭品	@minis/gy_panel.gd:263 +0	for row in [["生前", g.get("job")], ["碑文", g.get("ep")], ["祭品", g.get("off")]]:
+122	[]站在這座墳前。	@minis/gy_panel.gd:269 +0	if who != null: note = "[b][color=%s]%s[/color][/b] %s" % [J.str(who.get("col")), J.str(who.get("tag")), L("站在這座墳前。")]
+123	[]先點一個魂，再點這座墳，就能把他送過來。	@minis/gy_panel.gd:270 +1	elif sel == null: note = L("先點一個魂，再點這座墳，就能把他送過來。")
+124	[]選好了：點一座墳，把他送過去	@minis/gy_panel.gd:281 +1	var st = UIKit.label(L("選好了：點一座墳，把他送過去") if is_sel else L("他記得的事"), 13, Color(ink, 0.7)); st.vertical_alignment = VERTICAL_ALIGNMENT_CENTER; hb.add_child(st)
+125	[]他記得的事	@minis/gy_panel.gd:281 +1	var st = UIKit.label(L("選好了：點一座墳，把他送過去") if is_sel else L("他記得的事"), 13, Color(ink, 0.7)); st.vertical_alignment = VERTICAL_ALIGNMENT_CENTER; hb.add_child(st)
+126	[]確定收工？	@minis/gy_panel.gd:306 +2	_quit_t = 3.0; bquit.text = L("確定收工？"); Snd.play("click"); return
+127	[]規矩	@minis/gy_panel.gd:72 +0	brule = UIKit.btn(L("規矩"), "", true); hb.add_child(brule)
+128	[]收場	@minis/sp_panel.gd:39 +0	var bq = UIKit.btn(L("收場"), "ghost", true); bq.focus_mode = Control.FOCUS_NONE; hb.add_child(bq)
+129	[concat_fragment,placeholder]散魂 +%d（打低魔王 %s）	@newghost/ng_boss.gd:88 +0	return "散魂 +%d（打低魔王 %s）" % [n, str(b.get("name", bm))] + ("、" + dk if dk != "" else "") + ("、" + sd if sd != "" else "")
+130	[concat_fragment,placeholder]陽間還順便燒了一件名鬼裝備下來：%s〔%s〕！|yue:陽間仲燒埋一件名鬼裝備落嚟：%s〔%s〕！	@offer/offer_jobs.gd:139 +0	if mn != null and mn.has_method("show_toast"): mn.show_toast(T(["陽間仲燒埋一件名鬼裝備落嚟：%s〔%s〕！" % [EQd.name_of(eqid), EQd.grade_name(EQd.grade_of(eqid))], "陽間還燒了一件名鬼裝備下
+131	[concat_fragment,placeholder]陽間還燒了一件名鬼裝備下來：%s〔%s〕！	@offer/offer_jobs.gd:139 +0	if mn != null and mn.has_method("show_toast"): mn.show_toast(T(["陽間仲燒埋一件名鬼裝備落嚟：%s〔%s〕！" % [EQd.name_of(eqid), EQd.grade_name(EQd.grade_of(eqid))], "陽間還燒了一件名鬼裝備下
+132	[concat_fragment,placeholder]少爺，%s沒被你嚇跑。沒人害怕，就沒人燒東西。|yue:少爺，%s冇俾你嚇走。冇人驚，就冇人燒嘢。	@offer/offer_jobs.gd:157 +0	"少爺，%s冇俾你嚇走。冇人驚，就冇人燒嘢。" % npc_name(str(p.job.target)),
+133	[concat_fragment,placeholder]少爺，%s沒被你嚇走。沒人害怕，就沒人燒東西。	@offer/offer_jobs.gd:158 +0	"少爺，%s沒被你嚇走。沒人害怕，就沒人燒東西。" % npc_name(str(p.job.target))]]]})
+134	[dict_key]靚姨	@offer/offer_jobs.gd:163 +2	const SPK := {"靚姨": "npc_mimpo", "林師傅": "npc_daoshi", "阿Ken": "npc_ken", "美美": "npc_mis", "小晴": "npc_it", "清潔安娣": "npc_auntie", "陳總": "npc_boss"}
+135	[dict_key]林師傅	@offer/offer_jobs.gd:163 +2	const SPK := {"靚姨": "npc_mimpo", "林師傅": "npc_daoshi", "阿Ken": "npc_ken", "美美": "npc_mis", "小晴": "npc_it", "清潔安娣": "npc_auntie", "陳總": "npc_boss"}
+136	[]（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的有東西……|yue:（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……	@offer/offer_jobs.gd:165 +0	"ken": [["", ["（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……", "（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的東西……"]], ["阿Ken 媽", ["仔，聽日去搵靚姨問米。順便睇吓佢想要乜。", "兒子，明天去找靚姨問米。順便看看他想要什麼。"]]],
+137	[]（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的東西……	@offer/offer_jobs.gd:165 +0	"ken": [["", ["（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……", "（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的東西……"]], ["阿Ken 媽", ["仔，聽日去搵靚姨問米。順便睇吓佢想要乜。", "兒子，明天去找靚姨問米。順便看看他想要什麼。"]]],
+138	[]阿Ken 媽	@offer/offer_jobs.gd:165 +0	"ken": [["", ["（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……", "（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的東西……"]], ["阿Ken 媽", ["仔，聽日去搵靚姨問米。順便睇吓佢想要乜。", "兒子，明天去找靚姨問米。順便看看他想要什麼。"]]],
+139	[]兒子，明天去找靚姨問米。順便問問他想要什麼。|yue:仔，聽日去搵靚姨問米。順便睇吓佢想要乜。	@offer/offer_jobs.gd:165 +0	"ken": [["", ["（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……", "（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的東西……"]], ["阿Ken 媽", ["仔，聽日去搵靚姨問米。順便睇吓佢想要乜。", "兒子，明天去找靚姨問米。順便看看他想要什麼。"]]],
+140	[]兒子，明天去找靚姨問米。順便看看他想要什麼。	@offer/offer_jobs.gd:165 +0	"ken": [["", ["（縮喺被竇入面打電話）媽……我公司有嘢……唔係老闆，係真嘢……", "（縮在被窩裡打電話）媽……我公司有東西……不是老闆，是真的東西……"]], ["阿Ken 媽", ["仔，聽日去搵靚姨問米。順便睇吓佢想要乜。", "兒子，明天去找靚姨問米。順便看看他想要什麼。"]]],
+141	[]（開著全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……|yue:（開晒全屋燈，敷住面膜發抖）我自拍嗰陣……後面多咗一塊面……	@offer/offer_jobs.gd:166 +0	"mis": [["", ["（開晒全屋燈，敷住面膜發抖）我自拍嗰陣……後面多咗一塊面……", "（開了全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……"]], ["", ["陳總～我唔返工喇～除非你請師傅～", "陳總～我不上班了～除非你請師傅～"]]],
+142	[]（開了全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……	@offer/offer_jobs.gd:166 +0	"mis": [["", ["（開晒全屋燈，敷住面膜發抖）我自拍嗰陣……後面多咗一塊面……", "（開了全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……"]], ["", ["陳總～我唔返工喇～除非你請師傅～", "陳總～我不上班了～除非你請師傅～"]]],
+143	[]陳總～我不上班了啦～除非你請師傅來～|yue:陳總～我唔返工喇～除非你請師傅～	@offer/offer_jobs.gd:166 +0	"mis": [["", ["（開晒全屋燈，敷住面膜發抖）我自拍嗰陣……後面多咗一塊面……", "（開了全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……"]], ["", ["陳總～我唔返工喇～除非你請師傅～", "陳總～我不上班了～除非你請師傅～"]]],
+144	[]陳總～我不上班了～除非你請師傅～	@offer/offer_jobs.gd:166 +0	"mis": [["", ["（開晒全屋燈，敷住面膜發抖）我自拍嗰陣……後面多咗一塊面……", "（開了全屋的燈，敷著面膜發抖）我自拍的時候……後面多了一張臉……"]], ["", ["陳總～我唔返工喇～除非你請師傅～", "陳總～我不上班了～除非你請師傅～"]]],
+145	[]（抱著筆電）不是 bug……我 debug 了三次……它真的在叫我的名字……|yue:（攬住手提電腦）唔係 bug……我 debug 咗三次……佢真係叫我個名……	@offer/offer_jobs.gd:167 +1	"it": [["", ["（攬住手提電腦）唔係 bug……我 debug 咗三次……佢真係叫我個名……", "（抱著筆電）不是 bug……我 debug 了三次……它真的在叫我的名字……"]], ["", ["（打俾阿媽）媽，你識唔識問米嘅？唔係，唔係迷信，係……係 hotfix。", "（打給媽媽）媽，你認不認識問
+146	[]（打給媽媽）媽，你認不認識會問米的？不是啦，不是迷信，是……是 hotfix。|yue:（打俾阿媽）媽，你識唔識問米嘅？唔係，唔係迷信，係……係 hotfix。	@offer/offer_jobs.gd:167 +0	"it": [["", ["（攬住手提電腦）唔係 bug……我 debug 咗三次……佢真係叫我個名……", "（抱著筆電）不是 bug……我 debug 了三次……它真的在叫我的名字……"]], ["", ["（打俾阿媽）媽，你識唔識問米嘅？唔係，唔係迷信，係……係 hotfix。", "（打給媽媽）媽，你認不認識問
+147	[]（打給媽媽）媽，你認不認識問米的？不是，不是迷信，是……是 hotfix。	@offer/offer_jobs.gd:167 +0	"it": [["", ["（攬住手提電腦）唔係 bug……我 debug 咗三次……佢真係叫我個名……", "（抱著筆電）不是 bug……我 debug 了三次……它真的在叫我的名字……"]], ["", ["（打俾阿媽）媽，你識唔識問米嘅？唔係，唔係迷信，係……係 hotfix。", "（打給媽媽）媽，你認不認識問
+148	[]（握緊拖把坐在床邊）三十年都沒怕過……天花板上有腳印……|yue:（揸實地拖坐喺床邊）三十年都冇怕過……天花板有腳印……	@offer/offer_jobs.gd:168 +1	"auntie": [["", ["（揸實地拖坐喺床邊）三十年都冇怕過……天花板有腳印……", "（握緊拖把坐在床邊）三十年都沒怕過……天花板上有腳印……"]], ["", ["（打俾個仔）阿仔，聽日陪媽去搵靚姨。媽唔係驚，媽係……想問吓。", "（打給兒子）兒子，明天陪媽去找靚姨。媽不是怕，媽是……想問一下。"]]]
+149	[]（打給兒子）兒子，明天陪媽去找靚姨。媽不是怕，媽是……想問一下。|yue:（打俾個仔）阿仔，聽日陪媽去搵靚姨。媽唔係驚，媽係……想問吓。	@offer/offer_jobs.gd:168 +1	"auntie": [["", ["（揸實地拖坐喺床邊）三十年都冇怕過……天花板有腳印……", "（握緊拖把坐在床邊）三十年都沒怕過……天花板上有腳印……"]], ["", ["（打俾個仔）阿仔，聽日陪媽去搵靚姨。媽唔係驚，媽係……想問吓。", "（打給兒子）兒子，明天陪媽去找靚姨。媽不是怕，媽是……想問一下。"]]]
+150	[]（抱著水晶球縮在沙發上）水晶球裂了……影印機自己印出了我的虧損報表……|yue:（攬住水晶球縮喺沙發）水晶球裂咗……影印機自己印咗我嘅虧損報表……	@offer/offer_jobs.gd:169 +1	"boss": [["", ["（攬住水晶球縮喺沙發）水晶球裂咗……影印機自己印咗我嘅虧損報表……", "（抱著水晶球縮在沙發上）水晶球裂了……影印機自己印出了我的虧損報表……"]], ["", ["秘書！即刻幫我約師傅！唔理幾錢！……講多句，唔理幾錢，但係要有收據。", "秘書！馬上幫我約師傅！不管多少錢！……再說一
+151	[]祕書！馬上幫我約師傅！多少錢都行！……補充一句，多少錢都行，但要有收據。|yue:秘書！即刻幫我約師傅！唔理幾錢！……講多句，唔理幾錢，但係要有收據。	@offer/offer_jobs.gd:169 +0	"boss": [["", ["（攬住水晶球縮喺沙發）水晶球裂咗……影印機自己印咗我嘅虧損報表……", "（抱著水晶球縮在沙發上）水晶球裂了……影印機自己印出了我的虧損報表……"]], ["", ["秘書！即刻幫我約師傅！唔理幾錢！……講多句，唔理幾錢，但係要有收據。", "秘書！馬上幫我約師傅！不管多少錢！……再說一
+152	[]秘書！馬上幫我約師傅！不管多少錢！……再說一句，不管多少錢，但要有收據。	@offer/offer_jobs.gd:169 +0	"boss": [["", ["（攬住水晶球縮喺沙發）水晶球裂咗……影印機自己印咗我嘅虧損報表……", "（抱著水晶球縮在沙發上）水晶球裂了……影印機自己印出了我的虧損報表……"]], ["", ["秘書！即刻幫我約師傅！唔理幾錢！……講多句，唔理幾錢，但係要有收據。", "秘書！馬上幫我約師傅！不管多少錢！……再說一
+153	[concat_fragment,placeholder]凌晨三點。%s回到家，全屋的燈都不敢關。|yue:凌晨三點。%s返到屋企，全屋燈都唔敢熄。	@offer/offer_jobs.gd:186 +1	out.append({"style": "talk", "bg": "office", "title": T(j.name), "lines": [["旁白", ["凌晨三點。%s返到屋企，全屋燈都唔敢熄。" % nm, "凌晨三點。%s回到家，全屋的燈都不敢關。" % nm]]] + bl,
+154	[]（搖一搖銅鈴，看著羅盤）嗯……這位朋友不是想害人。他想要東西。|yue:（搖一搖個銅鈴，望住個羅盤）嗯……呢位朋友唔係想害人。佢想要嘢。	@offer/offer_jobs.gd:191 +1	["林師傅", ["（搖一搖個銅鈴，望住個羅盤）嗯……呢位朋友唔係想害人。佢想要嘢。", "（搖一搖銅鈴，看著羅盤）嗯……這位朋友不是想害人。他想要東西。"]],
+155	[]要什麼？要多少？我燒！我馬上燒！|yue:要乜？要幾多？我燒！我即刻燒！	@offer/offer_jobs.gd:192 +1	[nm, ["要乜？要幾多？我燒！我即刻燒！", "要什麼？要多少？我燒！我馬上燒！"]],
+156	[concat_fragment,placeholder]（在師傅耳邊吹一口冷氣）%s。要正貨。|yue:（喺師傅耳邊吹一口凍氣）%s。要正貨。	@offer/offer_jobs.gd:193 +1	["阿福", ["（喺師傅耳邊吹一口凍氣）%s。要正貨。" % first[0], "（在師傅耳邊吹一口冷氣）%s。要正貨。" % first[1]]],
+157	[concat_fragment,placeholder]……他說要%s。正貨。還有，車馬費另計。|yue:……佢話要%s。正貨。仲有，車馬費另計。	@offer/offer_jobs.gd:194 +1	["林師傅", ["……佢話要%s。正貨。仲有，車馬費另計。" % first[0], "……他說要%s。正貨。還有，車馬費另計。" % first[1]]]],
+158	[]（抓一把米撒在桌上）來了來了……他說他在下面開店，貨都舊了，沒有客人。|yue:（抓一把米撒落枱）嚟喇嚟喇……佢話佢喺下面開舖，啲貨舊晒，冇客。	@offer/offer_jobs.gd:198 +0	["靚姨", ["（抓一把米撒落枱）嚟喇嚟喇……佢話佢喺下面開舖，啲貨舊晒，冇客。", "（抓一把米撒在桌上）來了來了……他說他在下面開店，貨都舊了，沒客人。"]],
+159	[]（抓一把米撒在桌上）來了來了……他說他在下面開店，貨都舊了，沒客人。	@offer/offer_jobs.gd:198 +0	["靚姨", ["（抓一把米撒落枱）嚟喇嚟喇……佢話佢喺下面開舖，啲貨舊晒，冇客。", "（抓一把米撒在桌上）來了來了……他說他在下面開店，貨都舊了，沒客人。"]],
+160	[]那……他想要什麼？|yue:咁……佢想要乜？	@offer/offer_jobs.gd:199 +1	[nm, ["咁……佢想要乜？", "那……他想要什麼？"]],
+161	[concat_fragment,placeholder]%s！最新款！	@offer/offer_jobs.gd:200 +1	["阿福", ["%s！最新款！" % first[0], "%s！最新款！" % first[1]]],
+162	[concat_fragment,placeholder]他說要……%s？……我老人家不懂，你自己去紙紮店問。問米費三百，不收卡。|yue:佢話要……%s？……我老人家唔識，你自己去紙紮舖問。問米費三百，唔收卡。	@offer/offer_jobs.gd:201 +1	["靚姨", ["佢話要……%s？……我老人家唔識，你自己去紙紮舖問。問米費三百，唔收卡。" % first[0], "他說要……%s？……我老人家不懂，你自己去紙紮店問。問米費三百，不收卡。" % first[1]]]],
+163	[]紙紮舖老闆	@offer/offer_jobs.gd:205 +0	["紙紮舖老闆", ["%s？有！今季陰間最潮。你係第三個嚟買，個個都話係「下面叫我買」。" % first[0], "%s？有！這季陰間最潮。你是第三個來買的，個個都說是「下面叫我買」。" % first[1]]],
+164	[concat_fragment,placeholder]%s？有！這季陰間最潮的。你是第三個來買的，每個都說是「下面叫我買的」。|yue:%s？有！今季陰間最潮。你係第三個嚟買，個個都話係「下面叫我買」。	@offer/offer_jobs.gd:205 +0	["紙紮舖老闆", ["%s？有！今季陰間最潮。你係第三個嚟買，個個都話係「下面叫我買」。" % first[0], "%s？有！這季陰間最潮。你是第三個來買的，個個都說是「下面叫我買」。" % first[1]]],
+165	[concat_fragment,placeholder]%s？有！這季陰間最潮。你是第三個來買的，個個都說是「下面叫我買」。	@offer/offer_jobs.gd:205 +0	["紙紮舖老闆", ["%s？有！今季陰間最潮。你係第三個嚟買，個個都話係「下面叫我買」。" % first[0], "%s？有！這季陰間最潮。你是第三個來買的，個個都說是「下面叫我買」。" % first[1]]],
+166	[]全部包起來。快一點。|yue:全部包起。快啲。	@offer/offer_jobs.gd:206 +1	[nm, ["全部包起。快啲。", "全部包起來。快一點。"]]],
+167	[]（一邊燒一邊拜託）燒給你了……是正貨……求求你不要再來了……|yue:（一路燒一路拜託）燒俾你喇……正貨嚟㗎……求下你唔好再嚟喇……	@offer/offer_jobs.gd:211 +1	[nm, ["（一路燒一路拜託）燒俾你喇……正貨嚟㗎……求下你唔好再嚟喇……", "（一邊燒一邊拜託）燒給你了……是正貨……求求你不要再來了……"]],
+168	[]火光入面，一陣青煙飄落陰間。	@offer/offer_jobs.gd:212 +0	["旁白", ["火光入面，一陣青煙飄落陰間。", "火光裡，一陣青煙飄向陰間。"]],
+169	[]火光裡，一陣青煙飄向陰間。	@offer/offer_jobs.gd:212 +0	["旁白", ["火光入面，一陣青煙飄落陰間。", "火光裡，一陣青煙飄向陰間。"]],
+170	[concat_fragment,placeholder]少爺！收到喇！%s！我即刻擺上冥牌坊！	@offer/offer_jobs.gd:213 +0	["小紙", ["少爺！收到喇！%s！我即刻擺上冥牌坊！" % "、".join(names_y), "少爺！收到了！%s！我馬上擺上冥牌坊！" % "、".join(names_z)]]],
+171	[concat_fragment,placeholder]少爺！收到了！%s！我馬上擺上冥牌坊！	@offer/offer_jobs.gd:213 +0	["小紙", ["少爺！收到喇！%s！我即刻擺上冥牌坊！" % "、".join(names_y), "少爺！收到了！%s！我馬上擺上冥牌坊！" % "、".join(names_z)]]],
+172	[concat_fragment,placeholder]今晚的燒貨人：%s。嚇跑他，他就會燒%s下來！|yue:今晚燒貨人：%s。嚇走佢，佢就會燒%s落嚟！	@offer/offer_jobs.gd:90 +0	main.show_toast(T(["今晚燒貨人：%s。嚇走佢，佢就會燒%s落嚟！" % [npc_name(str(cur.target)), data().GOODS.get(str(cur.g[0]), {"n": ["嘢", "東西"]}).n[0]], "今晚燒貨人：%s。嚇走他，他就會燒%s下來！" %
+173	[]東西|yue:嘢	@offer/offer_jobs.gd:90 +2	main.show_toast(T(["今晚燒貨人：%s。嚇走佢，佢就會燒%s落嚟！" % [npc_name(str(cur.target)), data().GOODS.get(str(cur.g[0]), {"n": ["嘢", "東西"]}).n[0]], "今晚燒貨人：%s。嚇走他，他就會燒%s下來！" %
+174	[concat_fragment,placeholder]今晚燒貨人：%s。嚇走他，他就會燒%s下來！	@offer/offer_jobs.gd:90 +0	main.show_toast(T(["今晚燒貨人：%s。嚇走佢，佢就會燒%s落嚟！" % [npc_name(str(cur.target)), data().GOODS.get(str(cur.g[0]), {"n": ["嘢", "東西"]}).n[0]], "今晚燒貨人：%s。嚇走他，他就會燒%s下來！" %
+175	[]冥牌坊・貨倉	@offer/offer_ui.gd:11 +0	m.open_sheet(L("冥牌坊・貨倉"), func(): pass)
+176	[]陽間人被嚇到燒下來的紙紮名牌，全在這裡。一上架就有女鬼搶，能換冥幣。想要新貨？回陽間接燒貨單。|yue:陽間人嚇到燒落嚟嘅紙紮名牌，全部喺度。上架即刻有女鬼搶，賣得冥幣。想要新貨？返陽間做燒貨單。	@offer/offer_ui.gd:21 +0	var intro = UIKit.rich(L("陽間人嚇到燒落嚟嘅紙紮名牌，全部喺度。上架即刻有女鬼搶，賣得冥幣。想要新貨？返陽間做燒貨單。"), 13, UIKit.INKTXT)
+177	[]每件	@offer/offer_ui.gd:35 +0	O.T(gd.n), n, O.T(gd.say), L("每件"), O.price(g), L("冥幣"), L("已賣"), sold], 13, UIKit.INKTXT)
+178	[]已賣	@offer/offer_ui.gd:35 +0	O.T(gd.n), n, O.T(gd.say), L("每件"), O.price(g), L("冥幣"), L("已賣"), sold], 13, UIKit.INKTXT)
+179	[]賣一件	@offer/offer_ui.gd:40 +0	var bt = UIKit.btn((L("賣一件") if q == 1 else L("全部上架")), "gold" if q > 1 else "", true)
+180	[]全部上架	@offer/offer_ui.gd:40 +0	var bt = UIKit.btn((L("賣一件") if q == 1 else L("全部上架")), "gold" if q > 1 else "", true)
+181	[]女鬼搶購！	@offer/offer_ui.gd:44 +0	if c > 0: Snd.play("coin"); m.show_toast(L("女鬼搶購！") + " +%d %s" % [c, L("冥幣")])
+182	[]貨倉還是空的。回陽間選一張燒貨單，嚇到他們燒東西下來吧。|yue:貨倉仲係空嘅。返陽間揀一張燒貨單，嚇到佢燒嘢落嚟啦。	@offer/offer_ui.gd:49 +0	var e = UIKit.rich(L("貨倉仲係空嘅。返陽間揀一張燒貨單，嚇到佢燒嘢落嚟啦。"), 13, UIKit.INKDIM); e.fit_content = true; b.add_child(e)
+183	[yue_only]（竹林深處，兩條好長好長嘅腳一閃而過）	@onboard/ghost_intro.gd:26 +0	J.mc(fx, "float", [x, y - 120.0, DB.L("（竹林深處，兩條好長好長嘅腳一閃而過）"), "#8a96aa"])
+184	[]竹林深處：……aduh。	@onboard/ghost_intro.gd:27 +0	J.mc(fx, "float", [x, y - 96.0, DB.L("竹林深處：……aduh。"), "#b8c4d8"])
+185	[yue_only]冇 Main	@onboard/ghost_intro.gd:55 +0	if m == null: return "冇 Main"
+186	[]標題	@onboard/ghost_intro.gd:56 +0	if m.get("title_ov") != null: return "標題"
+187	[]載入	@onboard/ghost_intro.gd:57 +0	if m.get("loading") != null: return "載入"
+188	[]片段	@onboard/ghost_intro.gd:58 +0	if m.get_node_or_null("JoinClip") != null: return "片段"
+189	[yue_only]冇 Story	@onboard/ghost_intro.gd:60 +0	if st == null: return "冇 Story"
+190	[]劇場	@onboard/ghost_intro.gd:63 +0	if Th != null and J.t(J.gp(Th, "on")): return "劇場"
+191	[]間隔	@onboard/ghost_intro.gd:64 +0	return "" if _free() else "間隔"
+192	[]雜鬼名額已滿：升級民宅增加名額|yue:雜鬼名額滿咗：升級民宅加名額	@onboard/need.gd:125 +0	if fc >= J.num(J.mc(F, "rosterCap", [])): return T("雜鬼名額滿咗：升級民宅加名額", "雜鬼名額已滿：升級民宅增加名額")
+193	[]已達上限：先升級鬼宅|yue:等級到頂：先升級鬼宅	@onboard/need.gd:136 +0	if lv >= J.num(J.mc(F, "bldMax", [id])): return T("等級到頂：先升級鬼宅", "已達上限：先升級鬼宅")
+194	[]去%s派鬼做	@onboard/need.gd:153 +0	if mid != "" and str(mk.get("k", "")) != "st": h = T("去%s派鬼做", "去%s派鬼做") % str(CB.bname(mid)); break
+195	[]（缺%s %d%s）	@onboard/need.gd:170 +0	return T("（缺%s %d%s）", "（缺%s %d%s）") % [rname(str(nl.k)), sh, ("→" + where) if where != "" else ""]
+196	[]砍槐樹|yue:斬槐樹	@onboard/need.gd:41 +0	return T("斬槐樹", "砍槐樹") if k == "wood" else T("割糯米", "收割糯米")
+197	[]收割糯米|yue:割糯米	@onboard/need.gd:41 +0	return T("斬槐樹", "砍槐樹") if k == "wood" else T("割糯米", "收割糯米")
+198	[]先建棺材鋪（用槐木做板）|yue:先起棺材鋪（槐木做板）	@onboard/need.gd:61 +0	if _bld_lv("plank") <= 0: return T("先起棺材鋪（槐木做板）", "先建棺材鋪（用槐木做板）")
+199	[]棺材鋪沒人做工：派鬼去做，或親手做 4 槐木→2 板|yue:棺材鋪冇人做工：派鬼去做，或親手做 4 槐木→2 板	@onboard/need.gd:62 +0	if _workers("plank") == 0: return T("棺材鋪冇人做工：派鬼去做，或親手做 4 槐木→2 板", "棺材鋪沒人做工：派鬼去做，或親手做 4 槐木→2 板")
+200	[]棺材鋪正在做，可以升級棺材鋪或多派鬼|yue:棺材鋪做緊，可以升級棺材鋪或者多派鬼	@onboard/need.gd:63 +0	return T("棺材鋪做緊，可以升級棺材鋪或者多派鬼", "棺材鋪正在做，可以升級棺材鋪或多派鬼")
+201	[]先建包子鋪（用糯米包包子）|yue:先起包子鋪（糯米包包子）	@onboard/need.gd:65 +0	if _bld_lv("bun") <= 0: return T("先起包子鋪（糯米包包子）", "先建包子鋪（用糯米包包子）")
+202	[]包子鋪沒人做工：派鬼去做，或親手包 4 糯米→2 包|yue:包子鋪冇人做工：派鬼去做，或親手包 4 糯米→2 包	@onboard/need.gd:66 +0	if _workers("bun") == 0: return T("包子鋪冇人做工：派鬼去做，或親手包 4 糯米→2 包", "包子鋪沒人做工：派鬼去做，或親手包 4 糯米→2 包")
+203	[]包子鋪正在做，可以升級包子鋪或多派鬼|yue:包子鋪做緊，可以升級包子鋪或者多派鬼	@onboard/need.gd:67 +0	return T("包子鋪做緊，可以升級包子鋪或者多派鬼", "包子鋪正在做，可以升級包子鋪或多派鬼")
+204	[]去砍樹，或派鬼去伐木場|yue:去砍樹，或者派鬼去伐木場	@onboard/need.gd:68 +0	"wood": return T("去砍樹，或者派鬼去伐木場", "去砍樹，或派鬼去伐木場")
+205	[]去割稻，或派鬼去糯米田|yue:去割稻，或者派鬼去糯米田	@onboard/need.gd:69 +0	"rice": return T("去割稻，或者派鬼去糯米田", "去割稻，或派鬼去糯米田")
+206	[]過勞鬼市集賣貨，或化寶爐收陽間包裹|yue:過勞鬼市集賣貨，或者化寶爐收陽間包裹	@onboard/need.gd:71 +0	if _mv_open(): return T("過勞鬼市集賣貨，或者化寶爐收陽間包裹", "過勞鬼市集賣貨，或化寶爐收陽間包裹")
+207	[]化寶爐收陽間包裹	@onboard/need.gd:72 +0	if not load("res://game/onboard/prestall_story.gd").hui_met(): return T("化寶爐收陽間包裹", "化寶爐收陽間包裹")
+208	[]化寶爐收陽間包裹，或點頂欄「全部資源」把材料賣給紙紮輝|yue:化寶爐收陽間包裹，或者撳頂欄「全部資源」賣材料畀紙紮輝	@onboard/need.gd:73 +0	return T("化寶爐收陽間包裹，或者撳頂欄「全部資源」賣材料畀紙紮輝", "化寶爐收陽間包裹，或點頂欄「全部資源」把材料賣給紙紮輝")
+209	[]過勞鬼市集嘆氣蒸籠出壽包	@onboard/need.gd:74 +0	"buns": return T("過勞鬼市集嘆氣蒸籠出壽包", "過勞鬼市集嘆氣蒸籠出壽包")
+210	[]民宅越大，遊魂越多自願當陰兵|yue:民宅住多啲遊魂，會自願當陰兵	@onboard/need.gd:75 +0	"troops": return T("民宅住多啲遊魂，會自願當陰兵", "民宅越大，遊魂越多自願當陰兵")
+211	[]還差 	@onboard/need.gd:85 +1	return T("還差 ", "還差 ") + "，".join(parts)
+212	[]重建包子鋪、小紙到了之後開放|yue:重建包子鋪、小紙到咗之後開放	@onboard/ob.gd:155 +0	if t == "roster" and st < 3: return T("重建包子鋪、小紙到咗之後開放", "重建包子鋪、小紙到了之後開放")
+213	[]村子派工上手之後開放	@onboard/ob.gd:156 +0	if t == "chest" and st < 4: return T("村子派工上手之後開放", "村子派工上手之後開放")
+214	[]過勞鬼市集開張、守過第一夜之後開放	@onboard/ob.gd:157 +0	if t == "battle" and st < 7: return T("過勞鬼市集開張、守過第一夜之後開放", "過勞鬼市集開張、守過第一夜之後開放")
+215	[]就是這裡。落魄村，從今晚起歸你管。|yue:就係呢度。落魄村，由今晚起歸你管。	@onboard/ob.gd:218 +1	["黑無常", "就係呢度。落魄村，由今晚起歸你管。", "就是這裡。落魄村，從今晚起歸你管。"],
+216	[]村長的位子沒人坐，你來坐。沒有薪水的。|yue:村長個位冇人坐，你坐。冇人工嘅。	@onboard/ob.gd:219 +1	["白無常", "村長個位冇人坐，你坐。冇人工嘅。", "村長的位子沒人坐，你來坐。沒有薪水的。"],
+217	[]……成條村，得一片槐樹林同兩塊荒田？	@onboard/ob.gd:220 +0	["阿福", "……成條村，得一片槐樹林同兩塊荒田？", "……整條村，只有一片槐樹林和兩塊荒田？"],
+218	[]……整條村，只有一片槐樹林和兩塊荒田？	@onboard/ob.gd:220 +0	["阿福", "……成條村，得一片槐樹林同兩塊荒田？", "……整條村，只有一片槐樹林和兩塊荒田？"],
+219	[]仲有你。	@onboard/ob.gd:221 +0	["黑無常", "仲有你。", "還有你。"],
+220	[]還有你。	@onboard/ob.gd:221 +0	["黑無常", "仲有你。", "還有你。"],
+221	[]黑白無常一轉身，就消失在霧裡。|yue:黑白無常一轉身，就消失喺霧入面。	@onboard/ob.gd:222 +1	["旁白", "黑白無常一轉身，就消失喺霧入面。", "黑白無常一轉身，就消失在霧裡。"],
+222	[]親，新官上任，先看看家當～砍三棵槐樹熱熱身吧！|yue:親，新官上任，先睇吓家當～斬三棵槐樹熱吓身啦！	@onboard/ob.gd:223 +1	["系統", "親，新官上任，先睇吓家當～斬三棵槐樹熱吓身啦！", "親，新官上任，先看看家當～砍三棵槐樹熱熱身吧！"]]},
+223	[]親，看看那塊木牌——「棺材鋪，可重建」！有木頭就有板，有板就有房子。|yue:親，睇吓嗰塊木牌——「棺材鋪，可重建」！有木就有板，有板就有屋。	@onboard/ob.gd:225 +0	["系統", "親，睇吓嗰塊木牌——「棺材鋪，可重建」！有木就有板，有板就有屋。", "親，看看那塊木牌——「棺材鋪，可重建」！有木就有板，有板就有房子。"],
+224	[]親，看看那塊木牌——「棺材鋪，可重建」！有木就有板，有板就有房子。	@onboard/ob.gd:225 +0	["系統", "親，睇吓嗰塊木牌——「棺材鋪，可重建」！有木就有板，有板就有屋。", "親，看看那塊木牌——「棺材鋪，可重建」！有木就有板，有板就有房子。"],
+225	[]我上輩子連一張摺疊椅都組不好。|yue:我上世連張摺櫈都裝唔好。	@onboard/ob.gd:226 +0	["阿福", "我上世連張摺櫈都裝唔好。", "我上輩子連一張摺凳都組不好。"],
+226	[]我上輩子連一張摺凳都組不好。	@onboard/ob.gd:226 +0	["阿福", "我上世連張摺櫈都裝唔好。", "我上輩子連一張摺凳都組不好。"],
+227	[]沒關係，死了之後手穩多了～做好的板會自動入倉，頂欄看得到。|yue:唔緊要，死咗之後隻手穩好多～做好嘅板會自動入倉，頂欄睇得到。	@onboard/ob.gd:227 +1	["系統", "唔緊要，死咗之後隻手穩好多～做好嘅板會自動入倉，頂欄睇得到。", "沒關係，死了之後手穩多了～做好的板會自動入倉，頂欄看得到。"]]},
+228	[]咦？這裡又有人開工？上一任村長可是做到魂飛魄散喔。|yue:咦？呢度又有人開工？上一任村長做到散咗喎。	@onboard/ob.gd:229 +0	["遊魂", "咦？呢度又有人開工？上一任村長做到散咗喎。", "咦？這裡又有人開工？上一任村長做到散掉了喔。"],
+229	[]咦？這裡又有人開工？上一任村長做到散掉了喔。	@onboard/ob.gd:229 +0	["遊魂", "咦？呢度又有人開工？上一任村長做到散咗喎。", "咦？這裡又有人開工？上一任村長做到散掉了喔。"],
+230	[]那我盡量不要散。|yue:咁我盡量唔好散。	@onboard/ob.gd:230 +1	["阿福", "咁我盡量唔好散。", "那我盡量不要散。"],
+231	[]你派了個紙娃娃去包包子？她包得還挺漂亮的。|yue:你派咗隻紙公仔去包包？佢包得幾靚喎。	@onboard/ob.gd:231 +0	["遊魂", "你派咗隻紙公仔去包包？佢包得幾靚喎。", "你派了個紙娃娃去包包子？她包得挺好看的。"],
+232	[]你派了個紙娃娃去包包子？她包得挺好看的。	@onboard/ob.gd:231 +0	["遊魂", "你派咗隻紙公仔去包包？佢包得幾靚喎。", "你派了個紙娃娃去包包子？她包得挺好看的。"],
+233	[]親，派了鬼的建築，你走開也照樣運作～下一步：升級伐木場，砍樹就不用你親自動手了！|yue:親，派咗鬼嘅建築，你行開都照做～下一步：升級伐木場，斬樹唔使你親自落手！	@onboard/ob.gd:232 +0	["系統", "親，派咗鬼嘅建築，你行開都照做～下一步：升級伐木場，斬樹唔使你親自落手！", "親，派了鬼的建築，你走開也照樣做～下一步：升級伐木場，砍樹不用你親自動手！"]]},
+234	[]親，派了鬼的建築，你走開也照樣做～下一步：升級伐木場，砍樹不用你親自動手！	@onboard/ob.gd:232 +0	["系統", "親，派咗鬼嘅建築，你行開都照做～下一步：升級伐木場，斬樹唔使你親自落手！", "親，派了鬼的建築，你走開也照樣做～下一步：升級伐木場，砍樹不用你親自動手！"]]},
+235	[]村口有鬼排隊	@onboard/ob.gd:233 +0	"ob_market": {"style": "talk", "bg": "village", "title": "村口有鬼排隊", "lines": [
+236	[]包子鋪的煙飄出了村口。一群遊魂在門口排起了隊。|yue:包子鋪嘅煙飄出村口。一班遊魂喺門口排起隊。	@onboard/ob.gd:234 +0	["旁白", "包子鋪嘅煙飄出村口。一班遊魂喺門口排起隊。", "包子鋪的煙飄出村口。一群遊魂在門口排起了隊。"],
+237	[]包子鋪的煙飄出村口。一群遊魂在門口排起了隊。	@onboard/ob.gd:234 +0	["旁白", "包子鋪嘅煙飄出村口。一班遊魂喺門口排起隊。", "包子鋪的煙飄出村口。一群遊魂在門口排起了隊。"],
+238	[]聽說你們有包子吃？我們很久沒吃過熱的東西了。|yue:聽講你哋有包食？我哋好耐冇食過熱嘢喇。	@onboard/ob.gd:235 +1	["遊魂", "聽講你哋有包食？我哋好耐冇食過熱嘢喇。", "聽說你們有包子吃？我們很久沒吃過熱的東西了。"],
+239	[]……我死了還要做生意？|yue:……我死咗都要做生意？	@onboard/ob.gd:236 +1	["阿福", "……我死咗都要做生意？", "……我死了還要做生意？"],
+240	[]出村口那個過勞鬼市集，嘆氣蒸籠能把普通包子蒸成壽包，他們最愛。|yue:出村口嗰個過勞鬼市集，嘆氣蒸籠可以將普通包子蒸成壽包，佢哋最鍾意。	@onboard/ob.gd:237 +0	["小紙", "出村口嗰個過勞鬼市集，嘆氣蒸籠可以將普通包子蒸成壽包，佢哋最鍾意。", "出村口那個過勞鬼市集，嘆氣蒸籠可以把普通包子蒸成壽包，他們最喜歡。"],
+241	[]出村口那個過勞鬼市集，嘆氣蒸籠可以把普通包子蒸成壽包，他們最喜歡。	@onboard/ob.gd:237 +0	["小紙", "出村口嗰個過勞鬼市集，嘆氣蒸籠可以將普通包子蒸成壽包，佢哋最鍾意。", "出村口那個過勞鬼市集，嘆氣蒸籠可以把普通包子蒸成壽包，他們最喜歡。"],
+242	[]親，有需求就有市場！客人頭上的泡泡就是他要的貨，櫃台有貨他就會拿，付了錢就有冥幣～|yue:親，有需求就有市場！客人頭上個泡泡就係佢要嘅貨，櫃台有貨佢就會攞，俾錢就有冥幣～	@onboard/ob.gd:238 +0	["系統", "親，有需求就有市場！客人頭上個泡泡就係佢要嘅貨，櫃台有貨佢就會攞，俾錢就有冥幣～", "親，有需求就有市場！客人頭上的泡泡就是他要的貨，櫃台有貨他就會拿，付錢就有冥幣～"]]},
+243	[]親，有需求就有市場！客人頭上的泡泡就是他要的貨，櫃台有貨他就會拿，付錢就有冥幣～	@onboard/ob.gd:238 +0	["系統", "親，有需求就有市場！客人頭上個泡泡就係佢要嘅貨，櫃台有貨佢就會攞，俾錢就有冥幣～", "親，有需求就有市場！客人頭上的泡泡就是他要的貨，櫃台有貨他就會拿，付錢就有冥幣～"]]},
+244	[]第一夜	@onboard/ob.gd:239 +1	"ob_guard": {"style": "talk", "bg": "village", "title": "第一夜", "lines": [
+245	[]過勞鬼市集收檔前，圍欄外面有三隻瘦孤魂聞到包子香，搖住欄杆。	@onboard/ob.gd:240 +0	["旁白", "過勞鬼市集收檔前，圍欄外面有三隻瘦孤魂聞到包子香，搖住欄杆。", "過勞鬼市集收攤前，圍欄外面有三隻瘦孤魂聞到包子香，搖著欄杆。"],
+246	[]過勞鬼市集收攤前，圍欄外面有三隻瘦孤魂聞到包子香，搖著欄杆。	@onboard/ob.gd:240 +0	["旁白", "過勞鬼市集收檔前，圍欄外面有三隻瘦孤魂聞到包子香，搖住欄杆。", "過勞鬼市集收攤前，圍欄外面有三隻瘦孤魂聞到包子香，搖著欄杆。"],
+247	[]他們……好像很餓。|yue:佢哋……好似好肚餓。	@onboard/ob.gd:241 +1	["小紙", "佢哋……好似好肚餓。", "他們……好像很餓。"],
+248	[]肚餓就排隊買嘛，搖欄杆做咩？	@onboard/ob.gd:242 +0	["阿福", "肚餓就排隊買嘛，搖欄杆做咩？", "餓了就排隊買嘛，搖欄杆幹嘛？"],
+249	[]餓了就排隊買嘛，搖欄杆幹嘛？	@onboard/ob.gd:242 +0	["阿福", "肚餓就排隊買嘛，搖欄杆做咩？", "餓了就排隊買嘛，搖欄杆幹嘛？"],
+250	[]偵測到外敵！保護資產就是保護 KPI！點它們，把它們打跑！|yue:偵測到外敵！保護資產就係保護 KPI！撳佢哋，打走佢哋！	@onboard/ob.gd:243 +0	["系統", "偵測到外敵！保護資產就係保護 KPI！撳佢哋，打走佢哋！", "偵測到外敵！保護資產就是保護 KPI！點牠們，把牠們打走！"]]},
+251	[]偵測到外敵！保護資產就是保護 KPI！點牠們，把牠們打走！	@onboard/ob.gd:243 +0	["系統", "偵測到外敵！保護資產就係保護 KPI！撳佢哋，打走佢哋！", "偵測到外敵！保護資產就是保護 KPI！點牠們，把牠們打走！"]]},
+252	[]第一夜・接手落魄村	@onboard/ob.gd:272 +0	SO.insert(at, ["第一夜・接手落魄村", ["ob_arrive", "ob_coffin", "ob_village", "ob_market", "ob_guard"]])
+253	[]撳槐樹，斬 3 棵	@onboard/ob.gd:285 +0	"chop": ["撳槐樹，斬 3 棵", "點槐樹，砍 3 棵"],
+254	[]點槐樹，砍 3 棵	@onboard/ob.gd:285 +0	"chop": ["撳槐樹，斬 3 棵", "點槐樹，砍 3 棵"],
+255	[]撳糯米田，割 3 次	@onboard/ob.gd:286 +0	"rice": ["撳糯米田，割 3 次", "點糯米田，收割 3 次"],
+256	[]點糯米田，收割 3 次	@onboard/ob.gd:286 +0	"rice": ["撳糯米田，割 3 次", "點糯米田，收割 3 次"],
+257	[]撳「棺材鋪」木牌，重建	@onboard/ob.gd:287 +0	"build:plank": ["撳「棺材鋪」木牌，重建", "點「棺材鋪」木牌，重建"],
+258	[]點「棺材鋪」木牌，重建	@onboard/ob.gd:287 +0	"build:plank": ["撳「棺材鋪」木牌，重建", "點「棺材鋪」木牌，重建"],
+259	[]撳棺材鋪 →「親手做」
+4 槐木做 2 塊棺材板	@onboard/ob.gd:288 +0	"craftPlank": ["撳棺材鋪 →「親手做」\n4 槐木做 2 塊棺材板", "點棺材鋪 →「親手做」\n4 槐木做 2 塊棺材板"],
+260	[]點棺材鋪 →「親手做」
+4 槐木做 2 塊棺材板	@onboard/ob.gd:288 +0	"craftPlank": ["撳棺材鋪 →「親手做」\n4 槐木做 2 塊棺材板", "點棺材鋪 →「親手做」\n4 槐木做 2 塊棺材板"],
+261	[]撳「包子鋪」木牌，重建	@onboard/ob.gd:289 +0	"build:bun": ["撳「包子鋪」木牌，重建", "點「包子鋪」木牌，重建"],
+262	[]點「包子鋪」木牌，重建	@onboard/ob.gd:289 +0	"build:bun": ["撳「包子鋪」木牌，重建", "點「包子鋪」木牌，重建"],
+263	[]撳包子鋪 →「親手做」
+4 糯米包 2 個普通包子	@onboard/ob.gd:290 +0	"craftBun": ["撳包子鋪 →「親手做」\n4 糯米包 2 個普通包子", "點包子鋪 →「親手做」\n4 糯米包 2 個普通包子"],
+264	[]點包子鋪 →「親手做」
+4 糯米包 2 個普通包子	@onboard/ob.gd:290 +0	"craftBun": ["撳包子鋪 →「親手做」\n4 糯米包 2 個普通包子", "點包子鋪 →「親手做」\n4 糯米包 2 個普通包子"],
+265	[]撳包子鋪 →「派人」→ 揀小紙
+員工親手做；領班只幫手開工	@onboard/ob.gd:291 +0	"assign": ["撳包子鋪 →「派人」→ 揀小紙\n員工親手做；領班只幫手開工", "點包子鋪 →「派人」→ 選小紙\n員工親手做；領班只幫忙開工"],
+266	[]點包子鋪 →「派人」→ 選小紙
+員工親手做；領班只幫忙開工	@onboard/ob.gd:291 +0	"assign": ["撳包子鋪 →「派人」→ 揀小紙\n員工親手做；領班只幫手開工", "點包子鋪 →「派人」→ 選小紙\n員工親手做；領班只幫忙開工"],
+267	[]點伐木場 →「升級」
+派了鬼，你走開也照樣運作|yue:撳伐木場 →「升級」
+派咗鬼，你行開都照做	@onboard/ob.gd:292 +0	"bLevel:wood": ["撳伐木場 →「升級」\n派咗鬼，你行開都照做", "點伐木場 →「升級」\n派了鬼，你走開也照做"],
+268	[]點伐木場 →「升級」
+派了鬼，你走開也照做	@onboard/ob.gd:292 +0	"bLevel:wood": ["撳伐木場 →「升級」\n派咗鬼，你行開都照做", "點伐木場 →「升級」\n派了鬼，你走開也照做"],
+269	[]繼續斬樹、割稻、做貨
+好評滿就升級	@onboard/ob.gd:293 +0	"level": ["繼續斬樹、割稻、做貨\n好評滿就升級", "繼續砍樹、割稻、做貨\n好評滿就升級"],
+270	[]繼續砍樹、割稻、做貨
+好評滿就升級	@onboard/ob.gd:293 +0	"level": ["繼續斬樹、割稻、做貨\n好評滿就升級", "繼續砍樹、割稻、做貨\n好評滿就升級"],
+271	[]點嘆氣蒸籠蒸壽包
+客人頭上泡泡＝要的貨|yue:撳嘆氣蒸籠蒸壽包
+客人頭上泡泡＝要嘅貨	@onboard/ob.gd:294 +1	"sell": ["撳嘆氣蒸籠蒸壽包\n客人頭上泡泡＝要嘅貨", "點嘆氣蒸籠蒸壽包\n客人頭上泡泡＝要的貨"],
+272	[]點圍欄外的孤魂，把它們打跑|yue:撳圍欄外嘅孤魂，打走佢哋	@onboard/ob.gd:295 +0	"guard": ["撳圍欄外嘅孤魂，打走佢哋", "點圍欄外的孤魂，把牠們打走"],
+273	[]點圍欄外的孤魂，把牠們打走	@onboard/ob.gd:295 +0	"guard": ["撳圍欄外嘅孤魂，打走佢哋", "點圍欄外的孤魂，把牠們打走"],
+274	[]撳「出擊」，出村迎戰 1-1	@onboard/ob.gd:296 +0	"stage:1-1": ["撳「出擊」，出村迎戰 1-1", "點「出擊」，出村迎戰 1-1"],
+275	[]點「出擊」，出村迎戰 1-1	@onboard/ob.gd:296 +0	"stage:1-1": ["撳「出擊」，出村迎戰 1-1", "點「出擊」，出村迎戰 1-1"],
+276	[]還差%s %d
+先去金框的%s取得|yue:仲差%s %d
+先去金框嘅%s攞	@onboard/ob.gd:316 +0	return T("仲差%s %d\n先去金框嘅%s攞", "還差%s %d\n先去金框的%s取得") % [ND.rname(str(nl.k)), sh, where]
+277	[]過勞鬼市集賣出 10 件貨、賺 25 冥幣	@onboard/ob.gd:57 +0	"sell:10": return {"t": "sell", "n": 10.0, "text": "過勞鬼市集賣出 10 件貨、賺 25 冥幣", "go": "market", "r": {"exp": 40.0, "coins": 60.0}, "onStart": ["ob_market"],
+278	[]遊魂吃飽了還會再來，記得櫃台要有貨|yue:遊魂食飽會再嚟，記得櫃台要有貨	@onboard/ob.gd:58 +0	"note": "遊魂食飽會再嚟，記得櫃台要有貨"}
+279	[]擊退第一次來搗亂的孤魂|yue:擊退第一次嚟搗亂嘅孤魂	@onboard/ob.gd:59 +0	"guard:3": return {"t": "guard", "n": float(GUARD_N), "text": "擊退第一次嚟搗亂嘅孤魂", "go": "market", "r": {"exp": 40.0, "troops": 30.0}, "onStart": ["ob_guard"],
+280	[]之後鬼會不定時來，派鬼守夜和陰兵會自動幫你守|yue:之後鬼會不定時嚟，派鬼守夜同陰兵會自動幫你守	@onboard/ob.gd:60 +0	"note": "之後鬼會不定時嚟，派鬼守夜同陰兵會自動幫你守"}
+281	[]在包子鋪親手包 3 次普通包子	@onboard/ob.gd:79 +0	by["craftBun:3"]["text"] = "在包子鋪親手包 3 次普通包子"
+282	[]村裡的遊魂自願當陰兵（陰兵 +60）；出村門外的過勞鬼市集開放了	@onboard/ob.gd:83 +0	by["level:3"]["note"] = "村裡的遊魂自願當陰兵（陰兵 +60）；出村門外的過勞鬼市集開放了"
+283	[]；出村門外的過勞鬼市集開放了	@onboard/ob.gd:94 +0	n = n.replace("；出村門外的過勞鬼市集開放了", "").replace("；出村門外嘅過勞鬼市集開咗", "")
+284	[]；村門外的過勞鬼市集開張了|yue:；出村門外嘅過勞鬼市集開咗	@onboard/ob.gd:94 +0	n = n.replace("；出村門外的過勞鬼市集開放了", "").replace("；出村門外嘅過勞鬼市集開咗", "")
+285	[]挑戰：%s	@outpost/act_targets.gd:126 +0	out.append({"id": "king:" + str(b.id), "kind": "king", "name": L("挑戰：%s", "挑戰：%s") % ZD.T(b.get("n", ["", ""])), "pos": at,
+286	[]迎戰：%s	@outpost/act_targets.gd:86 +0	return [{"id": "stage:" + sid, "kind": "stage", "name": L("迎戰：%s", "迎戰：%s") % str(tg.get("name", sid)), "pos": at,
+287	[]產出：[b]%s[/b]（一級原料）	@outpost/chain_bld.gd:216 +0	if kind(bid) == "gather": return L("產出：[b]%s[/b]（一級原料）", "產出：[b]%s[/b]（一級原料）") % M.name(main_out(bid))
+288	[]用料：%s　→　產出：[b]%s[/b]|yue:用料：%s　→　出貨：[b]%s[/b]	@outpost/chain_bld.gd:217 +0	return L("用料：%s　→　出貨：[b]%s[/b]", "用料：%s　→　產出：[b]%s[/b]") % [_list(ins(bid)), _list(outs(bid))]
+289	[]每分鐘：沒有鬼開工（可親手做，或派鬼自動做）|yue:每分鐘：冇鬼開工（親手做或者派鬼自動做）	@outpost/chain_bld.gd:232 +0	if parts.is_empty(): o.append((L("每分鐘：冇鬼開工（親手做或者派鬼自動做）", "每分鐘：沒有鬼開工（可親手做，或派鬼自動做）")) if can_hand(bid) else L("每分鐘：冇鬼開工（派鬼先有產出）", "每分鐘：沒有鬼開工（派鬼才有產出）"))
+290	[]每分鐘：沒有鬼開工（派鬼才有產出）|yue:每分鐘：冇鬼開工（派鬼先有產出）	@outpost/chain_bld.gd:232 +0	if parts.is_empty(): o.append((L("每分鐘：冇鬼開工（親手做或者派鬼自動做）", "每分鐘：沒有鬼開工（可親手做，或派鬼自動做）")) if can_hand(bid) else L("每分鐘：冇鬼開工（派鬼先有產出）", "每分鐘：沒有鬼開工（派鬼才有產出）"))
+291	[]每分鐘：%s	@outpost/chain_bld.gd:233 +0	else: o.append(L("每分鐘：%s", "每分鐘：%s") % "　".join(parts) + (L("（食 %s）", "（消耗 %s）") % "　".join(uses) if uses.size() else ""))
+292	[]（消耗 %s）|yue:（食 %s）	@outpost/chain_bld.gd:233 +0	else: o.append(L("每分鐘：%s", "每分鐘：%s") % "　".join(parts) + (L("（食 %s）", "（消耗 %s）") % "　".join(uses) if uses.size() else ""))
+293	[]缺料！等待：%s|yue:斷料！等緊：%s	@outpost/chain_bld.gd:238 +0	o.append("[color=#c2362b]" + L("斷料！等緊：%s", "缺料！等待：%s") % "、".join(nm) + "[/color]")
+294	[]庫存：%s %s　每崗產量 ×%.1f　崗位 %d|yue:存貨：%s %s　每崗產量 ×%.1f　崗位 %d	@outpost/chain_bld.gd:240 +0	o.append(L("存貨：%s %s　每崗產量 ×%.1f　崗位 %d", "庫存：%s %s　每崗產量 ×%.1f　崗位 %d") % [M.name(mo), _q(floor(M.amt(mo))), mult(bid), slots(bid)])
+295	[]可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼的產能看牠的「%s」（30 點 = 1 份）|yue:可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）	@outpost/chain_bld.gd:241 +0	if can_hand(bid): o.append(L("可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "可以親手做（下面「親手做」）；派鬼＝自動做，每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [["力", "智", "武"][CE.stat_i(
+296	[]必須派鬼才有產出；每隻鬼的產能看牠的「%s」（30 點 = 1 份）|yue:一定要派鬼先有產出；每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）	@outpost/chain_bld.gd:242 +0	else: o.append(L("一定要派鬼先有產出；每隻鬼嘅產能睇佢嘅「%s」（30 點 = 1 份）", "必須派鬼才有產出；每隻鬼的產能看牠的「%s」（30 點 = 1 份）") % [["力", "智", "武"][CE.stat_i(bid)]])
+297	[]村子抵達 %s（第 %d 張地圖）才能建造|yue:村子去到 %s（第 %d 張圖）先起得	@outpost/chain_bld.gd:247 +0	elif not unlocked(bid): o.append("[color=#c2362b]" + L("村子去到 %s（第 %d 張圖）先起得", "村子抵達 %s（第 %d 張地圖）才能建造") % [map_name(u), u + 1] + "[/color]")
+298	[]「開墾」之後才能派鬼自動採，等級越高崗位越多。|yue:「開墾」之後先派得鬼自動採，等級越高崗位越多。	@outpost/chain_bld.gd:248 +0	elif CF.is_field(bid): o.append(L("「開墾」之後先派得鬼自動採，等級越高崗位越多。", "「開墾」之後才能派鬼自動採，等級越高崗位越多。"))
+299	[]建好後派鬼來做，等級越高崗位越多。|yue:起好之後派鬼嚟做，等級越高崗位越多。	@outpost/chain_bld.gd:249 +0	else: o.append(L("起好之後派鬼嚟做，等級越高崗位越多。", "建好後派鬼來做，等級越高崗位越多。"))
+300	[]點地上的資源點就能親手%s（每次 +%d，採完 %d 秒再生）|yue:撳地上嘅資源點就可以親手%s（每次 +%d，採完 %d 秒再生）	@outpost/chain_bld.gd:251 +0	o.insert(1, L("撳地上嘅資源點就可以親手%s（每次 +%d，採完 %d 秒再生）", "點地上的資源點就能親手%s（每次 +%d，採完 %d 秒再生）") % [T(CF.cfg(bid).verb), CF.yield_n(bid), int(CF.REGROW)])
+301	[]用途：%s	@outpost/chain_bld.gd:253 +0	if users != "": o.append(L("用途：%s", "用途：%s") % users)
+302	[]要先攻佔「%s」	@outpost/chain_bld.gd:260 +0	if not ZD.owned(zid): return L("要先攻佔「%s」", "要先攻佔「%s」") % ZD.T(ZD.zone(zid).n)
+303	[]要「%s」升到 Lv%d 才能建（只能建在這區）|yue:要「%s」升到 Lv%d 先起得（只可以起喺呢區）	@outpost/chain_bld.gd:262 +0	if not rq[0]: return L("要「%s」升到 Lv%d 先起得（只可以起喺呢區）", "要「%s」升到 Lv%d 才能建（只能建在這區）") % [bname(rq[1]), rq[2]]
+304	[]移動村 %d 個台	@outpost/chain_bld.gd:274 +0	if n > 0: o.append(L("移動村 %d 個台", "移動村 %d 個台") % n)
+305	[]產出：%s（一級原料）%s每崗產量 ×%.1f　崗位 %d　目前 %s +%.1f/分	@outpost/chain_bld.gd:289 +1	"wood": return L("產出：%s（一級原料）%s每崗產量 ×%.1f　崗位 %d　目前 %s +%.1f/分", "產出：%s（一級原料）%s每崗產量 ×%.1f　崗位 %d　目前 %s +%.1f/分") % [mw, nl, mu, sl, mw, J.num(r.get("wood"))]
+306	[]用料：%s ×2 → %s ×1%s崗位 %d　目前 %s +%.1f/分（耗 %s %.1f/分）%s藍箱可開出 %s %d|yue:用料：%s ×2 → %s ×1%s崗位 %d　目前 %s +%.1f/分（食 %s %.1f/分）%s藍箱可開出 %s %d	@outpost/chain_bld.gd:293 +0	return L("用料：%s ×2 → %s ×1%s崗位 %d　目前 %s +%.1f/分（食 %s %.1f/分）%s藍箱可開出 %s %d", "用料：%s ×2 → %s ×1%s崗位 %d　目前 %s +%.1f/分（耗 %s %.1f/分）%s藍箱可開出 %s %d") % [mw, mp, nl, sl
+307	[]用料：%s ×1 → %s ×2%s崗位 %d　目前 %s +%.1f/分（耗 %s %.1f/分）%s%s 送去移動村「嘆氣蒸籠」才蒸成%s|yue:用料：%s ×1 → %s ×2%s崗位 %d　目前 %s +%.1f/分（食 %s %.1f/分）%s%s 送去移動村「嘆氣蒸籠」先蒸成%s	@outpost/chain_bld.gd:298 +0	return L("用料：%s ×1 → %s ×2%s崗位 %d　目前 %s +%.1f/分（食 %s %.1f/分）%s%s 送去移動村「嘆氣蒸籠」先蒸成%s", "用料：%s ×1 → %s ×2%s崗位 %d　目前 %s +%.1f/分（耗 %s %.1f/分）%s%s 送去移動村「嘆氣蒸籠」才蒸成%s") %
+308	[]開墾	@outpost/chain_bld.gd:310 +0	if CF.is_field(bid): o["buildLbl"] = L("開墾", "開墾")
+309	[]看鬼怪等級	@outpost/chain_bld.gd:320 +0	o["posts"] = [{"post": bid, "name": bname(bid), "desc": L("看鬼怪等級", "看鬼怪等級"), "lock": false, "slots": sl}]
+310	[]%s 開墾好了！可以派鬼|yue:%s 開墾好咗！可以派鬼	@outpost/chain_bld.gd:329 +1	else: Snd.play("build"); _fx("banner", [(L("%s 開墾好咗！可以派鬼", "%s 開墾好了！可以派鬼") if CF.is_field(bid) else L("%s 起好咗！", "%s 建好了！")) % bname(bid)])
+311	[]做不了|yue:做唔到	@outpost/chain_bld.gd:348 +0	else: _why(str(hand_info(bid).lack) if str(hand_info(bid).lack) != "" else L("做唔到", "做不了"))
+312	[]每份：%s → %s	@outpost/chain_bld.gd:366 +0	return {"recipe": L("每份：%s → %s", "每份：%s → %s") % [_list(ins(bid)), _list(outs(bid))], "can": hand_n(bid),
+313	[]缺料：%s（先去採集／製作）|yue:缺料：%s（先去採／做）	@outpost/chain_bld.gd:367 +0	"lack": (L("缺料：%s（先去採／做）", "缺料：%s（先去採集／製作）") % "、".join(lack)) if lack.size() else ""}
+314	[]做%s（看等級）	@outpost/chain_bld.gd:397 +0	if not PO.has(b): PO[b] = {"name": bname(b), "bld": b, "stat": -1.0, "desc": L("做%s（看等級）", "做%s（看等級）") % M.name(main_out(b))}
+315	[]去營地看看（大地圖底部）|yue:去營地睇吓（大地圖底）	@outpost/chain_bld.gd:565 +0	var go = UIKit.btn(L("去營地睇吓（大地圖底）", "去營地看看（大地圖底部）") if J.t(S().get("mv_on")) else L("入後院睇吓（拓展建築）", "進後院看看（拓展建築）"), "gold"); go.add_theme_font_size_override("fon
+316	[]進後院看看（拓展建築）|yue:入後院睇吓（拓展建築）	@outpost/chain_bld.gd:565 +0	var go = UIKit.btn(L("去營地睇吓（大地圖底）", "去營地看看（大地圖底部）") if J.t(S().get("mv_on")) else L("入後院睇吓（拓展建築）", "進後院看看（拓展建築）"), "gold"); go.add_theme_font_size_override("fon
+317	[]後院拓展建築（一級原料／二級半成品）	@outpost/chain_bld.gd:568 +0	body.add_child(UIKit.rich("[b]%s[/b]" % L("後院拓展建築（一級原料／二級半成品）", "後院拓展建築（一級原料／二級半成品）"), 15, UIKit.INKTXT, "serif"))
+318	[]可建造|yue:可以起	@outpost/chain_bld.gd:572 +0	elif unlocked(b): st = L("可以起", "可建造")
+319	[]第 %d 張地圖解鎖|yue:第 %d 張圖解鎖	@outpost/chain_bld.gd:573 +0	else: st = L("第 %d 張圖解鎖", "第 %d 張地圖解鎖") % (need_ci(b) + 1)
+320	[placeholder]產出：%s	@outpost/chain_eco.gd:44 +1	if d.get("kind") == "gather": return T(["產出：%s", "產出：%s"]) % M.name(str(d.get("out", "")))
+321	[placeholder]產出%s（看等級）	@outpost/chain_eco.gd:52 +1	if d.get("kind") == "gather": return T(["產出%s（看等級）", "產出%s（看等級）"]) % M.name(str(d.get("out", "")))
+322	[]（看等級）	@outpost/chain_eco.gd:53 +1	return recipe_txt(bid) + T(["（看等級）", "（看等級）"])
+323	[]村子抵達第 %d 張地圖才能採|yue:村子去到第 %d 張圖先採得	@outpost/chain_field.gd:250 +0	_float(x, y - 30, L("村子去到第 %d 張圖先採得", "村子抵達第 %d 張地圖才能採") % (CE.need_ci(bid) + 1), "#ccc"); return
+324	[]%s 還沒長回來…|yue:%s 仲未長返…	@outpost/chain_field.gd:252 +0	_float(x, y - 30, L("%s 仲未長返…", "%s 還沒長回來…") % M.name(out_mid(bid)), "#ccc"); return
+325	[]吊水	@outpost/chain_field.gd:28 +1	"b_well": {"art": "rn_well", "w": 58.0, "n": 3, "act": "knead", "plant": false, "fx": "dust", "verb": ["吊水", "吊水"]},
+326	[]斬竹	@outpost/chain_field.gd:29 +0	"b_bamboo": {"art": "rn_bamboo", "w": 58.0, "n": 4, "act": "chop", "plant": true, "fx": "wood", "verb": ["斬竹", "砍竹"]},
+327	[]砍竹	@outpost/chain_field.gd:29 +0	"b_bamboo": {"art": "rn_bamboo", "w": 58.0, "n": 4, "act": "chop", "plant": true, "fx": "wood", "verb": ["斬竹", "砍竹"]},
+328	[]%s +%d　好評 +1	@outpost/chain_field.gd:298 +0	if got >= 0.5: _float(float(nd.x), float(nd.y) - 70.0, L("%s +%d　好評 +1", "%s +%d　好評 +1") % [M.name(mid), int(round(got))], "#a8ffcf")
+329	[]%s 倉庫滿了|yue:%s 倉滿咗	@outpost/chain_field.gd:299 +0	else: _float(float(nd.x), float(nd.y) - 70.0, L("%s 倉滿咗", "%s 倉庫滿了") % M.name(mid), "#ffb37a")
+330	[]打椰	@outpost/chain_field.gd:30 +0	"b_coco": {"art": "rn_coco", "w": 66.0, "n": 4, "act": "chop", "plant": true, "fx": "wood", "verb": ["打椰", "打椰子"]},
+331	[]打椰子	@outpost/chain_field.gd:30 +0	"b_coco": {"art": "rn_coco", "w": 66.0, "n": 4, "act": "chop", "plant": true, "fx": "wood", "verb": ["打椰", "打椰子"]},
+332	[]割膠	@outpost/chain_field.gd:31 +1	"b_latex": {"art": "rn_latex", "w": 62.0, "n": 4, "act": "chop", "plant": true, "fx": "dough", "verb": ["割膠", "割膠"]},
+333	[]採茶	@outpost/chain_field.gd:32 +1	"b_tea": {"art": "rn_tea", "w": 54.0, "n": 5, "act": "reap", "plant": true, "fx": "rice", "verb": ["採茶", "採茶"]},
+334	[]紮禾稈	@outpost/chain_field.gd:33 +0	"b_straw": {"art": "rn_straw", "w": 54.0, "n": 4, "act": "reap", "plant": true, "fx": "rice", "verb": ["紮禾稈", "紮稻草"]},
+335	[]紮稻草	@outpost/chain_field.gd:33 +0	"b_straw": {"art": "rn_straw", "w": 54.0, "n": 4, "act": "reap", "plant": true, "fx": "rice", "verb": ["紮禾稈", "紮稻草"]},
+336	[]剪蕉葉	@outpost/chain_field.gd:34 +1	"b_banana": {"art": "rn_banana", "w": 62.0, "n": 4, "act": "chop", "plant": true, "fx": "wood", "verb": ["剪蕉葉", "剪蕉葉"]},
+337	[]起罾	@outpost/chain_field.gd:35 +0	"b_fish": {"art": "rn_fish", "w": 70.0, "n": 3, "act": "reap", "plant": false, "fx": "dust", "verb": ["起罾", "起網"]},
+338	[]起網	@outpost/chain_field.gd:35 +0	"b_fish": {"art": "rn_fish", "w": 70.0, "n": 3, "act": "reap", "plant": false, "fx": "dust", "verb": ["起罾", "起網"]},
+339	[]執報紙	@outpost/chain_field.gd:36 +0	"b_newspaper": {"art": "rn_newspaper", "w": 48.0, "n": 5, "act": "knead", "plant": false, "fx": "dust", "verb": ["執報紙", "撿報紙"]},
+340	[]撿報紙	@outpost/chain_field.gd:36 +0	"b_newspaper": {"art": "rn_newspaper", "w": 48.0, "n": 5, "act": "knead", "plant": false, "fx": "dust", "verb": ["執報紙", "撿報紙"]},
+341	[]舀碳粉	@outpost/chain_field.gd:37 +1	"b_toner": {"art": "rn_toner", "w": 50.0, "n": 4, "act": "knead", "plant": false, "fx": "dust", "verb": ["舀碳粉", "舀碳粉"]},
+342	[]採	@outpost/chain_field.gd:39 +1	const DEF_NODE := {"proc": "pile", "w": 36.0, "n": 4, "act": "knead", "plant": false, "fx": "dust", "verb": ["採", "採"]}
+343	[]沒有鬼開工|yue:冇鬼開工	@outpost/chain_field.gd:485 +0	if nw <= 0: _t(ctx, L("冇鬼開工", "沒有鬼開工"), x, y - 12, "#ff9a7a")
+344	[]未開墾	@outpost/chain_field.gd:486 +0	elif un: _t(ctx, L("未開墾", "未開墾"), x, y - 12, "#ff9a7a")
+345	[placeholder]去到第 %d 張圖先解鎖	@outpost/chain_panel.gd:127 +0	if nm == "": return S("cp_lk_map0", "去到第 %d 張圖先解鎖", "到第 %d 張地圖才解鎖") % (ci + 1)
+346	[placeholder]到第 %d 張地圖才解鎖	@outpost/chain_panel.gd:127 +0	if nm == "": return S("cp_lk_map0", "去到第 %d 張圖先解鎖", "到第 %d 張地圖才解鎖") % (ci + 1)
+347	[placeholder]去到第 %d 張圖「%s」先解鎖	@outpost/chain_panel.gd:128 +0	return S("cp_lk_map", "去到第 %d 張圖「%s」先解鎖", "到第 %d 張地圖「%s」才解鎖") % [ci + 1, nm]
+348	[placeholder]到第 %d 張地圖「%s」才解鎖	@outpost/chain_panel.gd:128 +0	return S("cp_lk_map", "去到第 %d 張圖「%s」先解鎖", "到第 %d 張地圖「%s」才解鎖") % [ci + 1, nm]
+349	[]呢個台未有	@outpost/chain_panel.gd:133 +0	if mc < 0: return {"ok": false, "why": S("cp_lk_none", "呢個台未有", "這個台還沒有")}
+350	[]這個台還沒有	@outpost/chain_panel.gd:133 +0	if mc < 0: return {"ok": false, "why": S("cp_lk_none", "呢個台未有", "這個台還沒有")}
+351	[placeholder]移動村「%s」未開	@outpost/chain_panel.gd:140 +0	return {"ok": false, "why": S("cp_lk_st", "移動村「%s」未開", "移動村「%s」還沒開") % mk_name(mk)}
+352	[placeholder]移動村「%s」還沒開	@outpost/chain_panel.gd:140 +0	return {"ok": false, "why": S("cp_lk_st", "移動村「%s」未開", "移動村「%s」還沒開") % mk_name(mk)}
+353	[placeholder]後院未起「%s」	@outpost/chain_panel.gd:142 +0	if bld_lv(str(mk.id)) <= 0.0: return {"ok": false, "why": S("cp_lk_bld", "後院未起「%s」", "後院還沒建「%s」") % mk_name(mk)}
+354	[placeholder]後院還沒建「%s」	@outpost/chain_panel.gd:142 +0	if bld_lv(str(mk.id)) <= 0.0: return {"ok": false, "why": S("cp_lk_bld", "後院未起「%s」", "後院還沒建「%s」") % mk_name(mk)}
+355	[]暫時沒地方做|yue:暫時冇地方做	@outpost/chain_panel.gd:146 +1	if ms.is_empty(): return {"ok": false, "why": S("cp_lk_nomk", "暫時冇地方做", "暫時沒地方做")}
+356	[]生產鏈	@outpost/chain_panel.gd:225 +2	draw_string(f, Vector2(0, size.y / 2.0 + 6.0), S("cp_btn", "生產鏈", "生產鏈"), HORIZONTAL_ALIGNMENT_CENTER, size.x, 17, Color("#fff3e0"))
+357	[]原料	@outpost/chain_panel.gd:26 +2	const TIER_N := {1: ["原料", "原料"], 2: ["半成品", "半成品"], 3: ["三級貨", "三級貨"], 4: ["四級貨", "四級貨"], 5: ["頂級貨", "頂級貨"]}
+358	[]半成品	@outpost/chain_panel.gd:26 +1	const TIER_N := {1: ["原料", "原料"], 2: ["半成品", "半成品"], 3: ["三級貨", "三級貨"], 4: ["四級貨", "四級貨"], 5: ["頂級貨", "頂級貨"]}
+359	[]頂級貨	@outpost/chain_panel.gd:26 +1	const TIER_N := {1: ["原料", "原料"], 2: ["半成品", "半成品"], 3: ["三級貨", "三級貨"], 4: ["四級貨", "四級貨"], 5: ["頂級貨", "頂級貨"]}
+360	[]身	@outpost/chain_panel.gd:27 +0	const SLOT_N := {"body": ["身", "身體"], "legs": ["腳", "腿腳"], "head": ["頭", "頭部"], "hand": ["手", "手持"], "shield": ["盾", "盾牌"]}
+361	[]腳	@outpost/chain_panel.gd:27 +0	const SLOT_N := {"body": ["身", "身體"], "legs": ["腳", "腿腳"], "head": ["頭", "頭部"], "hand": ["手", "手持"], "shield": ["盾", "盾牌"]}
+362	[]頭	@outpost/chain_panel.gd:27 +0	const SLOT_N := {"body": ["身", "身體"], "legs": ["腳", "腿腳"], "head": ["頭", "頭部"], "hand": ["手", "手持"], "shield": ["盾", "盾牌"]}
+363	[]點一樣東西，查看它的上下游|yue:撳一樣睇佢上下游	@outpost/chain_panel.gd:275 +0	var sub = _lbl(S("cp_sub", "撳一樣睇佢上下游", "點一樣看它的上下游"), 14, DIMC, 700); sub.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+364	[]點一樣看它的上下游	@outpost/chain_panel.gd:275 +0	var sub = _lbl(S("cp_sub", "撳一樣睇佢上下游", "點一樣看它的上下游"), 14, DIMC, 700); sub.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+365	[]新！	@outpost/chain_panel.gd:289 +2	var nb = _lbl(S("cp_new", "新！", "新！"), 14, Color("#fff6e0"), 900)
+366	[]全部靠後院的採集建築取得|yue:全部靠後院嘅採集建築攞	@outpost/chain_panel.gd:325 +1	var cap = {1: S("cp_cap1", "全部靠後院嘅採集建築攞", "全部靠後院的採集建築取得"), 2: S("cp_cap2", "後院加工建築用原料整", "後院加工建築用原料製作")}.get(tier, S("cp_cap3", "移動村嘅台用低一級材料做", "移動村的台用低一級材料做"))
+367	[]後院加工建築用原料整	@outpost/chain_panel.gd:325 +0	var cap = {1: S("cp_cap1", "全部靠後院嘅採集建築攞", "全部靠後院的採集建築取得"), 2: S("cp_cap2", "後院加工建築用原料整", "後院加工建築用原料製作")}.get(tier, S("cp_cap3", "移動村嘅台用低一級材料做", "移動村的台用低一級材料做"))
+368	[]後院加工建築用原料製作	@outpost/chain_panel.gd:325 +0	var cap = {1: S("cp_cap1", "全部靠後院嘅採集建築攞", "全部靠後院的採集建築取得"), 2: S("cp_cap2", "後院加工建築用原料整", "後院加工建築用原料製作")}.get(tier, S("cp_cap3", "移動村嘅台用低一級材料做", "移動村的台用低一級材料做"))
+369	[]移動村的台用低一級的材料做|yue:移動村嘅台用低一級材料做	@outpost/chain_panel.gd:325 +0	var cap = {1: S("cp_cap1", "全部靠後院嘅採集建築攞", "全部靠後院的採集建築取得"), 2: S("cp_cap2", "後院加工建築用原料整", "後院加工建築用原料製作")}.get(tier, S("cp_cap3", "移動村嘅台用低一級材料做", "移動村的台用低一級材料做"))
+370	[]移動村的台用低一級材料做	@outpost/chain_panel.gd:325 +0	var cap = {1: S("cp_cap1", "全部靠後院嘅採集建築攞", "全部靠後院的採集建築取得"), 2: S("cp_cap2", "後院加工建築用原料整", "後院加工建築用原料製作")}.get(tier, S("cp_cap3", "移動村嘅台用低一級材料做", "移動村的台用低一級材料做"))
+371	[placeholder]｜共 %d 種，已開 %d 種|yue:｜共 %d 樣，開咗 %d 樣	@outpost/chain_panel.gd:328 +1	cap_lbl.text = S("tier%d" % tier, T(TIER_N[tier]), T(TIER_N[tier])) + "｜" + cap + S("cp_cap_n", "｜共 %d 樣，開咗 %d 樣", "｜共 %d 種，已開 %d 種") % [ids.size(), nu]
+372	[]呢層暫時未有材料。	@outpost/chain_panel.gd:330 +0	list.add_child(_wl(S("cp_empty", "呢層暫時未有材料。", "這層暫時沒有材料。") if not M.D().MATS.is_empty() else S("cp_nodata", "生產鏈資料未有（data/nat/chain.json）。", "生產鏈資料還沒有（data/nat/
+373	[]這層暫時沒有材料。	@outpost/chain_panel.gd:330 +0	list.add_child(_wl(S("cp_empty", "呢層暫時未有材料。", "這層暫時沒有材料。") if not M.D().MATS.is_empty() else S("cp_nodata", "生產鏈資料未有（data/nat/chain.json）。", "生產鏈資料還沒有（data/nat/
+374	[]生產鏈資料未有（data/nat/chain.json）。	@outpost/chain_panel.gd:330 +0	list.add_child(_wl(S("cp_empty", "呢層暫時未有材料。", "這層暫時沒有材料。") if not M.D().MATS.is_empty() else S("cp_nodata", "生產鏈資料未有（data/nat/chain.json）。", "生產鏈資料還沒有（data/nat/
+375	[]生產鏈資料還沒有（data/nat/chain.json）。	@outpost/chain_panel.gd:330 +0	list.add_child(_wl(S("cp_empty", "呢層暫時未有材料。", "這層暫時沒有材料。") if not M.D().MATS.is_empty() else S("cp_nodata", "生產鏈資料未有（data/nat/chain.json）。", "生產鏈資料還沒有（data/nat/
+376	[]（後院）	@outpost/chain_panel.gd:367 +1	"gather", "shop": suf = S("cp_w_back", "（後院）", "（後院）")
+377	[concat_fragment,placeholder]第 %d 張圖	@outpost/chain_panel.gd:371 +2	suf = S("cp_w_map", "第 %d 張圖", "第 %d 張地圖") % (st_ci(str(mk.id)) + 1)
+378	[]・已拔營	@outpost/chain_panel.gd:372 +1	if mk_state(mk).get("past", false): suf += S("cp_w_past", "・已拔營", "・已拔營")
+379	[placeholder]庫存 %s　｜　每件 %s 冥幣	@outpost/chain_panel.gd:402 +1	var info = _lbl(S("cp_amt", "庫存 %s　｜　每件 %s 冥幣", "庫存 %s　｜　每件 %s 冥幣") % [qty(M.amt(mid)), qty(M.price(mid))], 14, DIMC, 700)
+380	[placeholder]未解鎖：%s	@outpost/chain_panel.gd:407 +1	v.add_child(_wl(S("cp_locked", "未解鎖：%s", "未解鎖：%s") % st.why, 14, LOCKC, 900))
+381	[placeholder]邊度做：%s	@outpost/chain_panel.gd:408 +0	v.add_child(_wl(S("cp_where", "邊度做：%s", "在哪做：%s") % _where(mid), 14, INK if ok else DIMC))
+382	[placeholder]在哪做：%s	@outpost/chain_panel.gd:408 +0	v.add_child(_wl(S("cp_where", "邊度做：%s", "在哪做：%s") % _where(mid), 14, INK if ok else DIMC))
+383	[]用什麼做：原料，靠採集|yue:用乜做：原料，靠採集	@outpost/chain_panel.gd:415 +1	v.add_child(_wl(S("cp_raw", "用乜做：原料，靠採集", "用什麼做：原料，靠採集"), 14, DIMC))
+384	[]用什麼做：|yue:用乜做：	@outpost/chain_panel.gd:418 +1	fl.add_child(_lbl(S("cp_need", "用乜做：", "用什麼做："), 14, DIMC, 700))
+385	[placeholder]用來做：%s|yue:用嚟做：%s	@outpost/chain_panel.gd:424 +1	v.add_child(_wl(S("cp_uses", "用嚟做：%s", "用來做：%s") % "、".join(un) if un.size() else S("cp_uses0", "用嚟做：冇上層要佢，直接賣俾鬼", "用來做：沒有上層需要，直接賣給鬼"), 14, INK if ok else DIMC)
+386	[]用來做：沒有上層需要，直接賣給鬼|yue:用嚟做：冇上層要佢，直接賣俾鬼	@outpost/chain_panel.gd:424 +1	v.add_child(_wl(S("cp_uses", "用嚟做：%s", "用來做：%s") % "、".join(un) if un.size() else S("cp_uses0", "用嚟做：冇上層要佢，直接賣俾鬼", "用來做：沒有上層需要，直接賣給鬼"), 14, INK if ok else DIMC)
+387	[placeholder]裝備：攻 +%s　防 +%s　血 +%s	@outpost/chain_panel.gd:427 +1	v.add_child(_wl(S("cp_gear", "裝備：攻 +%s　防 +%s　血 +%s", "裝備：攻 +%s　防 +%s　血 +%s") % [qty(J.num(gd.get("atk", 0))), qty(J.num(gd.get("def", 0))), qty(J.num(gd.get("hp
+388	[placeholder]戰鬥道具：%s	@outpost/chain_panel.gd:429 +1	v.add_child(_wl(S("cp_item", "戰鬥道具：%s", "戰鬥道具：%s") % T(M.D().BATTLE_ITEMS[mid].get("desc", "")), 14, Color("#5e3a90"), 900))
+389	[]▼ 由什麼做成（往下追到原料）|yue:▼ 由乜做成（追落去原料）	@outpost/chain_panel.gd:439 +0	var hd = _lbl(S("cp_down", "▼ 由乜做成（追落去原料）", "▼ 由什麼做成（追到原料）"), 15, RED, 900); hd.name = "HDown"; v.add_child(hd)
+390	[]▼ 由什麼做成（追到原料）	@outpost/chain_panel.gd:439 +0	var hd = _lbl(S("cp_down", "▼ 由乜做成（追落去原料）", "▼ 由什麼做成（追到原料）"), 15, RED, 900); hd.name = "HDown"; v.add_child(hd)
+391	[]它本身就是原料|yue:佢自己就係原料	@outpost/chain_panel.gd:443 +1	if v.get_child_count() == before: v.add_child(_wl(S("cp_down0", "佢自己就係原料", "它本身就是原料"), 14, DIMC))
+392	[]▲ 能做成什麼（往上追到最高層）|yue:▲ 做得成乜（追上去最高層）	@outpost/chain_panel.gd:444 +0	var hu = _lbl(S("cp_up", "▲ 做得成乜（追上去最高層）", "▲ 可以做成什麼（追到最高層）"), 15, GREEN, 900); hu.name = "HUp"; v.add_child(hu)
+393	[]▲ 可以做成什麼（追到最高層）	@outpost/chain_panel.gd:444 +0	var hu = _lbl(S("cp_up", "▲ 做得成乜（追上去最高層）", "▲ 可以做成什麼（追到最高層）"), 15, GREEN, 900); hu.name = "HUp"; v.add_child(hu)
+394	[]已經是最高層，直接賣給鬼|yue:已經係最高層，直接賣俾鬼	@outpost/chain_panel.gd:447 +1	if v.get_child_count() == before: v.add_child(_wl(S("cp_up0", "已經係最高層，直接賣俾鬼", "已經是最高層，直接賣給鬼"), 14, DIMC))
+395	[]（未解鎖）	@outpost/chain_panel.gd:458 +1	var el = _lbl(extra + ("" if ok else S("cp_n_lock", "（未解鎖）", "（未解鎖）")), 14, DIMC if ok else LOCKC, 700)
+396	[placeholder]　採集：%s	@outpost/chain_panel.gd:475 +1	if makers(ms2).size() and mk_in(makers(ms2)[0]).is_empty() and makers(ms2)[0].k == "gather": extra = S("cp_n_gather", "　採集：%s", "　採集：%s") % mk_name(makers(ms2)[
+397	[placeholder]　%s（用 %s 件）	@outpost/chain_panel.gd:499 +1	_node(v, m, depth, M.name(m), S("cp_n_use", "　%s（用 %s 件）", "　%s（用 %s 件）") % [mk_name(u), qty(need)])
+398	[]勝算高	@outpost/ctl_ui.gd:102 +0	if my >= safe: return [lab % [my, safe], L("勝算高", "勝算高"), C_OK]
+399	[]可能會輸	@outpost/ctl_ui.gd:103 +0	if r >= 1.0: return [lab % [my, safe], L("可能會輸", "可能會輸"), C_MID]
+400	[]有點險|yue:有啲險	@outpost/ctl_ui.gd:104 +0	if r >= 0.8: return [lab % [my, safe], L("有啲險", "有點險"), C_MID]
+401	[]很危險|yue:好危險	@outpost/ctl_ui.gd:105 +0	return [lab % [my, safe], L("好危險", "很危險"), C_BAD]
+402	[]約 %d 步	@outpost/ctl_ui.gd:151 +0	static func dist_txt(d: float) -> String: return L("約 %d 步", "約 %d 步") % maxi(1, int(round(d / 24.0)))
+403	[]選一個目標：鏡頭帶你過去，阿福自己走過去，到了按底部的大按鈕就開打。|yue:揀一個目標：鏡頭帶你過去，阿福自己行埋去，到咗撳底部個大掣就開打。	@outpost/ctl_ui.gd:161 +0	var hint = UIKit.rich(DB.N(L("揀一個目標：鏡頭帶你過去，阿福自己行埋去，到咗撳底部個大掣就開打。", "選一個目標：鏡頭帶你過去，阿福自己走過去，到了按底部的大按鈕就開打。")), 16, UIKit.INKTXT)
+404	[]現在沒有可以打的目標。完成主線任務會開放更多地方。|yue:而家冇可以打嘅目標。完成主線任務會開放更多地方。	@outpost/ctl_ui.gd:164 +0	body.add_child(UIKit.rich("[color=#6e5838]%s[/color]" % L("而家冇可以打嘅目標。完成主線任務會開放更多地方。", "現在沒有可以打的目標。完成主線任務會開放更多地方。"), 16, UIKit.INKTXT))
+405	[]距離 %s	@outpost/ctl_ui.gd:189 +0	var dl = UIKit.label(L("距離 %s", "距離 %s") % dist_txt(d), 16, UIKit.INKDIM, "sans", 700); dl.mouse_filter = Control.MOUSE_FILTER_IGNORE
+406	[]「地盤」之後開放	@outpost/ctl_ui.gd:366 +0	if m != null and m.has_method("show_toast"): m.show_toast(L("「地盤」之後開放", "「地盤」之後開放"))
+407	[]點一下進入|yue:撳一下入去	@outpost/ctl_ui.gd:95 +0	if foe <= 0: return ["", L("撳一下入去", "點一下進入"), C_OK]
+408	[]陰兵 %d／建議 %d	@outpost/ctl_ui.gd:96 +0	var lab = L("陰兵 %d／建議 %d", "陰兵 %d／建議 %d") if str(t.get("kind")) == "res" else L("鬼力 %d／穩贏 %d", "鬼力 %d／穩贏 %d")
+409	[]鬼力 %d／穩贏 %d	@outpost/ctl_ui.gd:96 +0	var lab = L("陰兵 %d／建議 %d", "陰兵 %d／建議 %d") if str(t.get("kind")) == "res" else L("鬼力 %d／穩贏 %d", "鬼力 %d／穩贏 %d")
+410	[]兵力 %d／建議 %d	@outpost/ctl_ui.gd:97 +0	if str(t.get("kind")) == "res" and load("res://game/militia/ml_data.gd").power() > 0: lab = L("兵力 %d／建議 %d", "兵力 %d／建議 %d")
+411	[]通知：落魄村升級成「出殯巡遊・過勞鬼市集」！紙紮大屋由抬棺鬼抬著，一張地圖接一張地圖地擺攤。|yue:通知：落魄村升級做「出殯巡遊・過勞鬼市集」！間紙紮大屋由抬棺鬼抬住，一張地圖接一張地圖咁擺檔。	@outpost/mv_bridge.gd:114 +0	["系統", T("通知：落魄村升級做「出殯巡遊・過勞鬼市集」！間紙紮大屋由抬棺鬼抬住，一張地圖接一張地圖咁擺檔。", "通知：落魄村升級成「出殯巡遊・過勞鬼市集」！紙紮大屋由抬棺鬼抬著，一張地圖接一張地圖地擺攤。")],
+412	[concat_fragment,placeholder]現在在「%s」開攤：生產台做貨、客人排隊買、賺冥幣、完成目標；打倒主線 Boss 就能拔營去下一張地圖。|yue:而家喺「%s」開檔：生產台做貨、客人排隊買、賺冥幣、完成目標；打低主線 Boss 就可以拔營去下一張圖。	@outpost/mv_bridge.gd:115 +0	["系統", T("而家喺「%s」開檔：生產台做貨、客人排隊買、賺冥幣、完成目標；打低主線 Boss 就可以拔營去下一張圖。" % nm, "現在在「%s」開攤：生產台做貨、客人排隊買、賺冥幣、完成目標；打倒主線 Boss 就能拔營去下一張圖。" % nm)],
+413	[concat_fragment,placeholder]現在在「%s」開攤：生產台做貨、客人排隊買、賺冥幣、完成目標；打倒主線 Boss 就能拔營去下一張圖。	@outpost/mv_bridge.gd:115 +0	["系統", T("而家喺「%s」開檔：生產台做貨、客人排隊買、賺冥幣、完成目標；打低主線 Boss 就可以拔營去下一張圖。" % nm, "現在在「%s」開攤：生產台做貨、客人排隊買、賺冥幣、完成目標；打倒主線 Boss 就能拔營去下一張圖。" % nm)],
+414	[concat_fragment,placeholder]你打通的地圖（%s）視為已拔營，留下的攤位已經變成分村。|yue:你打通咗嘅地圖（%s）當已經拔營，留低嘅檔已經變咗分村。	@outpost/mv_bridge.gd:118 +0	l.append(["系統", T("你打通咗嘅地圖（%s）當已經拔營，留低嘅檔已經變咗分村。" % "、".join(moved), "你打通了的地圖（%s）視為已拔營，留下的攤位已變成分村。" % "、".join(moved))])
+415	[concat_fragment,placeholder]你打通了的地圖（%s）視為已拔營，留下的攤位已變成分村。	@outpost/mv_bridge.gd:118 +0	l.append(["系統", T("你打通咗嘅地圖（%s）當已經拔營，留低嘅檔已經變咗分村。" % "、".join(moved), "你打通了的地圖（%s）視為已拔營，留下的攤位已變成分村。" % "、".join(moved))])
+416	[]槐木、糯米由營地採集；棺材鋪出棺材板、包子鋪出普通包子；普通包子送去大屋隨身的「嘆氣蒸籠」才蒸得成壽包。原本村子的建築全部在大地圖底部的「營地」（往下拉就看到），跟大屋一起搬。|yue:槐木、糯米由營地採集；棺材鋪出棺材板、包子鋪出普通包子；普通包子送去大屋隨身嘅「嘆氣蒸籠」先蒸得成壽包。原本條村嘅建築全部喺大地圖底嘅「營地」（向下拉就見），跟大屋一齊搬。	@outpost/mv_bridge.gd:119 +0	l.append(["旁白", T("槐木、糯米由營地採集；棺材鋪出棺材板、包子鋪出普通包子；普通包子送去大屋隨身嘅「嘆氣蒸籠」先蒸得成壽包。原本條村嘅建築全部喺大地圖底嘅「營地」（向下拉就見），跟大屋一齊搬。", "槐木、糯米由營地採集；棺材鋪出棺材板、包子鋪出普通包子；普通包子送去大屋隨身的「嘆氣蒸籠」才蒸得成壽包
+417	[placeholder]在包子鋪親手包 %d 次普通包子|yue:喺包子鋪親手包 %d 次普通包子	@outpost/mv_bridge.gd:204 +1	"craftBun": ["喺包子鋪親手包 %d 次普通包子", "在包子鋪親手包 %d 次普通包子"],
+418	[]營地起包子鋪（出普通包子）	@outpost/mv_bridge.gd:207 +0	"bun": ["營地起包子鋪（出普通包子）", "營地建造包子鋪（出普通包子）"],
+419	[]營地建造包子鋪（出普通包子）	@outpost/mv_bridge.gd:207 +0	"bun": ["營地起包子鋪（出普通包子）", "營地建造包子鋪（出普通包子）"],
+420	[]起倉庫（或者拔營一次／過勞鬼市集各台合共 20 級）	@outpost/mv_bridge.gd:208 +0	"store": ["起倉庫（或者拔營一次／過勞鬼市集各台合共 20 級）", "建造倉庫（或拔營一次／過勞鬼市集各台合計 20 級）"],
+421	[]建造倉庫（或拔營一次／過勞鬼市集各台合計 20 級）	@outpost/mv_bridge.gd:208 +0	"store": ["起倉庫（或者拔營一次／過勞鬼市集各台合共 20 級）", "建造倉庫（或拔營一次／過勞鬼市集各台合計 20 級）"],
+422	[]打低餓鬼王，開招魂台	@outpost/mv_bridge.gd:209 +0	"altar": ["打低餓鬼王，開招魂台", "打倒餓鬼王，開放招魂台"], "furnace": ["升到 6 級（營地化寶爐）", "升到 6 級（營地化寶爐）"],
+423	[]打倒餓鬼王，開放招魂台	@outpost/mv_bridge.gd:209 +0	"altar": ["打低餓鬼王，開招魂台", "打倒餓鬼王，開放招魂台"], "furnace": ["升到 6 級（營地化寶爐）", "升到 6 級（營地化寶爐）"],
+424	[]升到 6 級（營地化寶爐）	@outpost/mv_bridge.gd:209 +1	"altar": ["打低餓鬼王，開招魂台", "打倒餓鬼王，開放招魂台"], "furnace": ["升到 6 級（營地化寶爐）", "升到 6 級（營地化寶爐）"],
+425	[]營地建造	@outpost/mv_bridge.gd:216 +0	s = s.trim_prefix("營地：").replace("營地或者生產台", "村子或者過勞鬼市集").replace("營地建造", "建造").replace("（營地招魂台）", "（招魂台）").replace("（營地化寶爐）", "（化寶爐）")
+426	[]（營地招魂台）	@outpost/mv_bridge.gd:216 +0	s = s.trim_prefix("營地：").replace("營地或者生產台", "村子或者過勞鬼市集").replace("營地建造", "建造").replace("（營地招魂台）", "（招魂台）").replace("（營地化寶爐）", "（化寶爐）")
+427	[]（招魂台）	@outpost/mv_bridge.gd:216 +0	s = s.trim_prefix("營地：").replace("營地或者生產台", "村子或者過勞鬼市集").replace("營地建造", "建造").replace("（營地招魂台）", "（招魂台）").replace("（營地化寶爐）", "（化寶爐）")
+428	[]（營地化寶爐）	@outpost/mv_bridge.gd:216 +0	s = s.trim_prefix("營地：").replace("營地或者生產台", "村子或者過勞鬼市集").replace("營地建造", "建造").replace("（營地招魂台）", "（招魂台）").replace("（營地化寶爐）", "（化寶爐）")
+429	[]（化寶爐）	@outpost/mv_bridge.gd:216 +0	s = s.trim_prefix("營地：").replace("營地或者生產台", "村子或者過勞鬼市集").replace("營地建造", "建造").replace("（營地招魂台）", "（招魂台）").replace("（營地化寶爐）", "（化寶爐）")
+430	[]（先打倒%s）|yue:（先打低%s）	@outpost/mv_bridge.gd:223 +0	s += T("（先打低%s）", "（先打倒%s）") % ZDq.T(ZDq.bosses(str(tg.zid))[bn].get("n", ["", ""]))
+431	[concat_fragment,placeholder]紙紮大屋擴建到 %d 級（升級鬼宅／拔營／升台）	@outpost/mv_bridge.gd:234 +1	if b == "house": return T("紙紮大屋擴建到 %d 級（升級鬼宅／拔營／升台）" % int(J.num(q.get("n", 1))), "紙紮大屋擴建到 %d 級（升級鬼宅／拔營／升台）" % int(J.num(q.get("n", 1))))
+432	[concat_fragment,placeholder]大屋倉庫擴到 %d 級（升級倉庫／拔營／升台）	@outpost/mv_bridge.gd:235 +1	if b == "store": return T("大屋倉庫擴到 %d 級（升級倉庫／拔營／升台）" % int(J.num(q.get("n", 1))), "大屋倉庫擴到 %d 級（升級倉庫／拔營／升台）" % int(J.num(q.get("n", 1))))
+433	[concat_fragment,placeholder]出村迎戰：%s（%s）	@outpost/mv_bridge.gd:242 +1	return T("出村迎戰：%s（%s）" % [nm, sid], "出村迎戰：%s（%s）" % [nm, sid])
+434	[]派小紙去包子鋪打工|yue:派小紙去包子鋪開工	@outpost/mv_bridge.gd:243 +1	if t == "assign" and str(q.get("go", "")) == "bun": return T("派小紙去包子鋪開工", "派小紙去包子鋪打工")
+435	[concat_fragment,placeholder]派 %d 隻鬼去打工（營地或者生產台）	@outpost/mv_bridge.gd:244 +1	if t == "assign": return T("派 %d 隻鬼去打工（營地或者生產台）" % int(J.num(q.get("n", 1))), "派 %d 隻鬼去打工（營地或者生產台）" % int(J.num(q.get("n", 1))))
+436	[]親，你離開了 %d 小時 %d 分鐘。後院和過勞鬼市集都沒有偷懶（最多計 8 小時，上層貨要有下層料才做得）|yue:親，你離開咗 %d 小時 %d 分鐘。後院同過勞鬼市集都冇偷懶（最多計 8 小時，上層貨要有下層料先做得）	@outpost/mv_bridge.gd:338 +0	J.mc(st, "queue", [{"style": "sys", "lines": [["系統", T("親，你離開咗 %d 小時 %d 分鐘。後院同過勞鬼市集都冇偷懶（最多計 8 小時，上層貨要有下層料先做得）", "親，你離開了 %d 小時 %d 分鐘。後院和過勞鬼市集都沒有偷懶（最多計 8 小時，上層貨要有
+437	[]營地	@outpost/mv_camp.gd:239 +0	var tt = L("營地", "營地")
+438	[]原本的村子|yue:原本條村	@outpost/mv_camp.gd:243 +0	sc._txt(ctx, L("原本條村", "原本的村子"), x, y - 19, 14, Color("#2b1d12"), "center", 900, 0)
+439	[]缺料：%s|yue:斷料：缺%s	@outpost/mv_camp.gd:294 +0	var st = L("斷料：缺%s", "缺料：%s") % "、".join(nms)
+440	[]砍	@outpost/mv_camp.gd:318 +0	var tx = {"wood": L("砍", "砍"), "rice": L("割", "割")}.get(id, L("做", "做"))
+441	[]割	@outpost/mv_camp.gd:318 +0	var tx = {"wood": L("砍", "砍"), "rice": L("割", "割")}.get(id, L("做", "做"))
+442	[]做	@outpost/mv_camp.gd:318 +2	var tx = {"wood": L("砍", "砍"), "rice": L("割", "割")}.get(id, L("做", "做"))
+443	[]未建|yue:未起	@outpost/mv_camp.gd:385 +0	var tag = L("未起", "未建")
+444	[]點擊建造|yue:撳嚟起	@outpost/mv_camp.gd:390 +0	if can: sub = L("撳嚟起", "點擊建造")
+445	[]材料不足|yue:料未夠	@outpost/mv_camp.gd:391 +0	elif un: sub = L("料未夠", "材料不足")
+446	[]阿福正在忙，等一下|yue:阿福做緊嘢，等陣	@outpost/mv_camp.gd:427 +0	if hero_busy(): _say(id, L("阿福做緊嘢，等陣", "阿福正在忙，等一下")); return "busy"
+447	[]樹還沒長回來（%d 秒）|yue:啲樹仲未生返（%d 秒）	@outpost/mv_camp.gd:437 +0	_say(id, L("啲樹仲未生返（%d 秒）", "樹還沒長回來（%d 秒）") % int(ceil(maxf(1.0, w)))); return "none"
+448	[]稻子還沒熟（%d 秒）|yue:啲禾仲未熟（%d 秒）	@outpost/mv_camp.gd:446 +0	_say(id, L("啲禾仲未熟（%d 秒）", "稻子還沒熟（%d 秒）") % int(ceil(maxf(1.0, w2)))); return "none"
+449	[]成為熟客！|yue:變咗熟客！	@outpost/mv_cust.gd:164 +1	if not was and is_reg(P, sim, cid): sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -96), "txt": P.S("new_reg", "變咗熟客！", "成為熟客！"), "col": "#ff9ac0", "s
+450	[]走數鬼	@outpost/mv_cust.gd:177 +1	sim.ev.append({"k": "p_line", "pos": c.pos, "line": _caught_line(P), "who": P.S("dasher", "走數鬼", "賴帳鬼")})
+451	[]賴帳鬼	@outpost/mv_cust.gd:177 +1	sim.ev.append({"k": "p_line", "pos": c.pos, "line": _caught_line(P), "who": P.S("dasher", "走數鬼", "賴帳鬼")})
+452	[]義勇軍捉住走數鬼！	@outpost/mv_cust.gd:178 +0	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("caught_vol", "義勇軍捉住走數鬼！", "義勇軍抓住賴帳鬼！") if by == "vol" else P.S("caught", "捉住！罰兩倍", "
+453	[]義勇軍抓住賴帳鬼！	@outpost/mv_cust.gd:178 +0	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("caught_vol", "義勇軍捉住走數鬼！", "義勇軍抓住賴帳鬼！") if by == "vol" else P.S("caught", "捉住！罰兩倍", "
+454	[]捉住！罰兩倍	@outpost/mv_cust.gd:178 +0	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("caught_vol", "義勇軍捉住走數鬼！", "義勇軍抓住賴帳鬼！") if by == "vol" else P.S("caught", "捉住！罰兩倍", "
+455	[]抓住！罰兩倍	@outpost/mv_cust.gd:178 +0	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("caught_vol", "義勇軍捉住走數鬼！", "義勇軍抓住賴帳鬼！") if by == "vol" else P.S("caught", "捉住！罰兩倍", "
+456	[]賴帳跑了！|yue:走咗數！	@outpost/mv_cust.gd:201 +1	c["lost"] = true; sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -80), "txt": P.S("dash_lost", "走咗數！", "賴帳跑了！"), "col": "#ffb0a0"}); P.stat_add(sim, "
+457	[]先收錢！跑不掉|yue:先收錢！走唔甩	@outpost/mv_cust.gd:214 +1	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -96), "txt": P.S("prepaid", "先收錢！走唔甩", "先收錢！跑不掉"), "col": "#9fe39a"}); P.stat_add(sim, "prepaid")
+458	[]排返去尾！	@outpost/mv_cust.gd:223 +0	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -96), "txt": P.S("sent_back", "排返去尾！", "排回隊尾！"), "col": "#9fe39a"}); P.stat_add(sim, "sent_back")
+459	[]排回隊尾！	@outpost/mv_cust.gd:223 +0	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -96), "txt": P.S("sent_back", "排返去尾！", "排回隊尾！"), "col": "#9fe39a"}); P.stat_add(sim, "sent_back")
+460	[]現形！影響力 +1	@outpost/mv_cust.gd:232 +1	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("unmask", "現形！影響力 +1", "現形！影響力 +1"), "col": "#9fe39a", "sz": 17})
+461	[]減兩成，熟客度 +2	@outpost/mv_cust.gd:241 +1	"c_hy": c["dec"] = "cut"; c["prompt"] = false; sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("hag_y", "減兩成，熟客度 +2", "減兩成，熟客度 +2"),
+462	[]試吃了：收全價|yue:試食咗：收足價	@outpost/mv_cust.gd:247 +0	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("taste_ok", "試食咗：收足價", "試吃了：收足價"), "col": "#ffd27a"}); P.stat_add(sim, "taste")
+463	[]試吃了：收足價	@outpost/mv_cust.gd:247 +0	sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("taste_ok", "試食咗：收足價", "試吃了：收足價"), "col": "#ffd27a"}); P.stat_add(sim, "taste")
+464	[]沒貨，請試吃|yue:冇貨請試食	@outpost/mv_cust.gd:248 +0	else: sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("taste_no", "冇貨請試食", "沒貨請試吃"), "col": "#ffb0a0"})
+465	[]沒貨請試吃	@outpost/mv_cust.gd:248 +0	else: sim.ev.append({"k": "p_float", "pos": c.pos + Vector2(0, -100), "txt": P.S("taste_no", "冇貨請試食", "沒貨請試吃"), "col": "#ffb0a0"})
+466	[]減兩成	@outpost/mv_cust.gd:259 +1	var opts = [["c_hy", P.S("b_hy", "減兩成", "減兩成"), "#3d7a3a"], ["c_hn", P.S("b_hn", "唔減", "不減"), "#7a3a2a"]] if str(c.tp) == "haggle" else [["c_pt", P.S("b_pt", "請
+467	[]不減|yue:唔減	@outpost/mv_cust.gd:259 +1	var opts = [["c_hy", P.S("b_hy", "減兩成", "減兩成"), "#3d7a3a"], ["c_hn", P.S("b_hn", "唔減", "不減"), "#7a3a2a"]] if str(c.tp) == "haggle" else [["c_pt", P.S("b_pt", "請
+468	[]請試食	@outpost/mv_cust.gd:259 +0	var opts = [["c_hy", P.S("b_hy", "減兩成", "減兩成"), "#3d7a3a"], ["c_hn", P.S("b_hn", "唔減", "不減"), "#7a3a2a"]] if str(c.tp) == "haggle" else [["c_pt", P.S("b_pt", "請
+469	[]請試吃	@outpost/mv_cust.gd:259 +0	var opts = [["c_hy", P.S("b_hy", "減兩成", "減兩成"), "#3d7a3a"], ["c_hn", P.S("b_hn", "唔減", "不減"), "#7a3a2a"]] if str(c.tp) == "haggle" else [["c_pt", P.S("b_pt", "請
+470	[]賴帳！點他|yue:走數！撳佢	@outpost/mv_cust.gd:268 +1	sc._txt(ctx, P.S("dash_tag", "走數！撳佢", "賴帳！點他"), c.pos.x, c.pos.y - 92.0, int(16 * pul), Color("#ff8a7a"), "center", 900, 4)
+471	[]朋友	@outpost/mv_cust.gd:284 +2	if J.t(c.get("friend")) and tp != "reg": tx = P.S("friend", "朋友", "朋友") + "・" + tx
+472	[placeholder]孤魂假扮客人，拿了 %s 件就跑！|yue:孤魂扮客，拎咗 %s 件走！	@outpost/mv_cust.gd:299 +0	sc._float(e.pos, P.S("fake_steal", "孤魂扮客，拎咗 %s 件走！", "孤魂扮客，拿了 %s 件跑了！") % MD.fmt(e.n), Color("#ffb0a0"), 16, 1.8)
+473	[placeholder]孤魂扮客，拿了 %s 件跑了！	@outpost/mv_cust.gd:299 +0	sc._float(e.pos, P.S("fake_steal", "孤魂扮客，拎咗 %s 件走！", "孤魂扮客，拿了 %s 件跑了！") % MD.fmt(e.n), Color("#ffb0a0"), 16, 1.8)
+474	[]待開檔	@outpost/mv_embed.gd:284 +0	sc._txt(ctx, MD.S("spare", "待開檔", "待開攤"), x, y - 29, 14, Color("#f0e2c8"), "center", 900, 0)
+475	[]待開攤	@outpost/mv_embed.gd:284 +0	sc._txt(ctx, MD.S("spare", "待開檔", "待開攤"), x, y - 29, 14, Color("#f0e2c8"), "center", 900, 0)
+476	[]冥鏹貶值：收錢 ×%.2f	@outpost/mv_event.gd:167 +0	sim.ev.append({"k": "p_float", "pos": sim.L.counter + Vector2(0, -150), "txt": P.S("rate_dn", "冥鏹貶值：收錢 ×%.2f" , "冥鏹貶值：收入 ×%.2f") % RATE_DOWN, "col": "#ff8a7a",
+477	[]冥鏹貶值：收入 ×%.2f	@outpost/mv_event.gd:167 +0	sim.ev.append({"k": "p_float", "pos": sim.L.counter + Vector2(0, -150), "txt": P.S("rate_dn", "冥鏹貶值：收錢 ×%.2f" , "冥鏹貶值：收入 ×%.2f") % RATE_DOWN, "col": "#ff8a7a",
+478	[]包裹被野鬼撿走了|yue:包裹畀野鬼執咗	@outpost/mv_event.gd:172 +1	"parcel": sim.ev.append({"k": "p_float", "pos": e.pos + Vector2(0, -40), "txt": P.S("parcel_lost", "包裹畀野鬼執咗", "包裹被野鬼撿走了"), "col": "#ffb0a0"})
+479	[placeholder]自己做了 %d 輪！|yue:自己做咗 %d 轉！	@outpost/mv_event.gd:195 +1	sim.ev.append({"k": "p_float", "pos": e.pos + Vector2(0, -130), "txt": P.S("self_ok", "自己做咗 %d 轉！" , "自己做了 %d 輪！") % SELF_TAP, "col": "#9fe39a", "sz": 17})
+480	[placeholder]加價！匯率延長 %d 秒	@outpost/mv_event.gd:198 +1	sim.ev.append({"k": "p_float", "pos": sim.L.counter + Vector2(0, -150), "txt": P.S("rate_ext", "加價！匯率延長 %d 秒", "加價！匯率延長 %d 秒") % int(RATE_EXT), "col": "#9fe39a"
+481	[placeholder]囤貨：%d 秒不賣|yue:囤貨：%d 秒唔賣	@outpost/mv_event.gd:201 +1	sim.ev.append({"k": "p_float", "pos": sim.L.counter + Vector2(0, -150), "txt": P.S("hold_on", "囤貨：%d 秒唔賣", "囤貨：%d 秒不賣") % int(HOLD_S), "col": "#9fd8ff", "sz": 1
+482	[]醒晒！	@outpost/mv_event.gd:207 +0	sim.ev.append({"k": "p_float", "pos": w.pos + Vector2(0, -90), "txt": P.S("woke", "醒晒！", "醒了！"), "col": "#9fe39a"})
+483	[]醒了！	@outpost/mv_event.gd:207 +0	sim.ev.append({"k": "p_float", "pos": w.pos + Vector2(0, -90), "txt": P.S("woke", "醒晒！", "醒了！"), "col": "#9fe39a"})
+484	[]陽間包裹	@outpost/mv_event.gd:212 +1	sim.ev.append({"k": "p_banner", "a": P.S("parcel_a", "陽間包裹", "陽間包裹"), "b": P.S("parcel_b", "放咗入化寶爐", "放進了化寶爐")})
+485	[]放進了化寶爐|yue:放咗入化寶爐	@outpost/mv_event.gd:212 +1	sim.ev.append({"k": "p_banner", "a": P.S("parcel_a", "陽間包裹", "陽間包裹"), "b": P.S("parcel_b", "放咗入化寶爐", "放進了化寶爐")})
+486	[placeholder]包裹入面有材料：%s	@outpost/mv_event.gd:215 +0	sim.ev.append({"k": "p_float", "pos": e.pos + Vector2(0, -60), "txt": P.S("parcel_mat", "包裹入面有材料：%s", "包裹裡有材料：%s") % got, "col": "#9fe39a"})
+487	[placeholder]包裹裡有材料：%s	@outpost/mv_event.gd:215 +0	sim.ev.append({"k": "p_float", "pos": e.pos + Vector2(0, -60), "txt": P.S("parcel_mat", "包裹入面有材料：%s", "包裹裡有材料：%s") % got, "col": "#9fe39a"})
+488	[]有大單！	@outpost/mv_event.gd:297 +1	sim.ev.append({"k": "p_banner", "a": P.S("ord_new_a", "有大單！", "有大單！"), "b": who_name(o), "snd": "click"})
+489	[]鬼客	@outpost/mv_event.gd:318 +1	if nm == "": nm = MD.S("guest", "鬼客", "鬼客")
+490	[]稀有材料	@outpost/mv_event.gd:322 +1	"mat": return MD.S("rw_mat", "稀有材料", "稀有材料")
+491	[]紙紮裝備（直接招一個義勇軍）	@outpost/mv_event.gd:323 +1	"gear": return MD.S("rw_gear", "紙紮裝備（直接招一個義勇軍）", "紙紮裝備（直接招一個義勇軍）")
+492	[]借領班鬼 8 分鐘	@outpost/mv_event.gd:324 +1	"fore": return MD.S("rw_fore", "借領班鬼 8 分鐘", "借領班鬼 8 分鐘")
+493	[]陽間包裹券	@outpost/mv_event.gd:325 +1	"tix": return MD.S("rw_tix", "陽間包裹券", "陽間包裹券")
+494	[placeholder]影響力 +%d	@outpost/mv_event.gd:326 +1	"inf": return MD.S("rw_inf", "影響力 +%d", "影響力 +%d") % int(ORD_INF)
+495	[placeholder]撥了 %s 件到大單|yue:撥咗 %s 件入大單	@outpost/mv_event.gd:356 +0	if moved > 0: sim.ev.append({"k": "p_float", "pos": sim.L.counter + Vector2(0, -120), "txt": P.S("given", "撥咗 %s 件入大單", "撥了 %s 件進大單") % MD.fmt(moved), "col": "#
+496	[placeholder]撥了 %s 件進大單	@outpost/mv_event.gd:356 +0	if moved > 0: sim.ev.append({"k": "p_float", "pos": sim.L.counter + Vector2(0, -120), "txt": P.S("given", "撥咗 %s 件入大單", "撥了 %s 件進大單") % MD.fmt(moved), "col": "#
+497	[placeholder]%s 穿著 %s 當了義勇軍|yue:%s 著住 %s 做咗義勇軍	@outpost/mv_event.gd:373 +1	extra = MD.S("rw_gear_ok", "%s 著住 %s 做咗義勇軍", "%s 穿著 %s 當了義勇軍") % [who_name(o), M.name(g)]
+498	[placeholder]%s 借了領班鬼|yue:%s 借咗領班鬼	@outpost/mv_event.gd:383 +1	extra = MD.S("rw_fore_ok", "%s 借咗領班鬼", "%s 借了領班鬼") % MD.T(MD.st_def(best).get("n"))
+499	[placeholder]大單完成 +%s	@outpost/mv_event.gd:389 +1	sim.ev.append({"k": "p_banner", "a": MD.S("ord_done", "大單完成 +%s", "大單完成 +%s") % MD.fmt(v), "b": extra if extra != "" else who_name(o)})
+500	[placeholder]大單逾期：%s 生氣了，影響力 −%d|yue:大單過咗時：%s 嬲咗，影響力 −%d	@outpost/mv_event.gd:402 +0	sim.ev.append({"k": "p_float", "pos": sim.L.counter + Vector2(0, -150), "txt": MD.S("ord_fail", "大單過咗時：%s 嬲咗，影響力 −%d", "大單過時：%s 生氣了，影響力 −%d") % [who_name(o), in
+501	[placeholder]大單過時：%s 生氣了，影響力 −%d	@outpost/mv_event.gd:402 +0	sim.ev.append({"k": "p_float", "pos": sim.L.counter + Vector2(0, -150), "txt": MD.S("ord_fail", "大單過咗時：%s 嬲咗，影響力 −%d", "大單過時：%s 生氣了，影響力 −%d") % [who_name(o), in
+502	[]生產速度 ×2	@outpost/mv_idle.gd:65 +1	return MD.S("mk_spd", "生產速度 ×2", "生產速度 ×2") if MD.mile_kind(sid, i) == "spd" else MD.S("mk_val", "售價 ×2", "售價 ×2")
+503	[]售價 ×2	@outpost/mv_idle.gd:65 +1	return MD.S("mk_spd", "生產速度 ×2", "生產速度 ×2") if MD.mile_kind(sid, i) == "spd" else MD.S("mk_val", "售價 ×2", "售價 ×2")
+504	[]呵～換更	@outpost/mv_motion.gd:1014 +0	fx.append(["txt", "呵～換更", head_of(k, g.pos.x, g.pos.y, s, fwd) + Vector2(0, -12.0), e, "#e8dcc4"])
+505	[]噓…	@outpost/mv_motion.gd:290 +0	fx.append(["txt", "噓…", hp + Vector2(side * 16.0, -6.0), e, "#d8d0f0"])
+506	[]舉手！	@outpost/mv_motion.gd:301 +0	fx.append(["txt", "舉手！", hp + Vector2(0, -14.0), e, "#f3d68a"])
+507	[]乖～	@outpost/mv_motion.gd:313 +0	fx.append(["txt", "乖～", hp + Vector2(fwd * 14.0, -8.0), caught, "#c8f5b8"])
+508	[]嘻嘻	@outpost/mv_motion.gd:319 +2	fx.append(["txt", "嘻嘻", hp + Vector2(-fwd * 14.0, -6.0 - at * 4.0), e, "#c8f5b8"])
+509	[]唉……	@outpost/mv_motion.gd:325 +2	fx.append(["txt", "唉……", hp + Vector2(fwd * 14.0, -6.0 + at * 3.0), e, "#b8c0d0"])
+510	[]叭叭？	@outpost/mv_motion.gd:495 +0	if fmod(w, 3.8) > 1.5 and fmod(w, 3.8) < 1.55: fx.append(["say", "叭叭？"])
+511	[]遲到了！|yue:遲到喇！	@outpost/mv_motion.gd:519 +1	if k == "n30_nopperabo" and fmod(w, 5.0) < 0.04: fx.append(["say", "遲到喇！"])
+512	[]嗝	@outpost/mv_motion.gd:562 +0	"hic": ftxt(e.pos.x + 12.0, e.pos.y - 70.0, "嗝", "#ffb0a0", 0.9)
+513	[]咔嚓	@outpost/mv_motion.gd:570 +2	ftxt(e.pos.x + 18.0, e.pos.y - 80.0, "咔嚓", "#ffffff", 0.7)
+514	[]哎呀	@outpost/mv_motion.gd:591 +0	if q > 0.3 and q < 0.75: fx.append(["txt", "哎呀", hp + Vector2(fwd * 22.0, 30.0), _env(q, 0.3, 0.35, 0.68, 0.75), "#ffd27a"])
+515	[]啊嗚	@outpost/mv_motion.gd:643 +0	fx.append(["txt", "啊嗚", hp + Vector2(fwd * 18.0, -4.0), _env(q, 0.0, 0.1, 0.7, 0.95), "#ffe9a8"])
+516	[]哼！	@outpost/mv_motion.gd:651 +2	fx.append(["txt", "哼！", hp + Vector2(-fwd * 16.0, -10.0), _env(q, 0.0, 0.1, 1.1, 1.5), "#ff9a7a"])
+517	[]跌倒了！|yue:跌咗！	@outpost/mv_motion.gd:721 +0	fx.append(["txt", "跌咗！" if q < 0.6 else "執返執返…", hp + Vector2(0, -16.0), _env(q, 0.05, 0.15, 1.1, 1.25), "#ffd27a"])
+518	[]執返執返…	@outpost/mv_motion.gd:721 +0	fx.append(["txt", "跌咗！" if q < 0.6 else "執返執返…", hp + Vector2(0, -16.0), _env(q, 0.05, 0.15, 1.1, 1.25), "#ffd27a"])
+519	[]櫃台滿	@outpost/mv_motion.gd:788 +2	if w.get("wait", false): sc._txt(ctx, MD.S("full", "櫃台滿", "櫃台滿"), x, by - 34, 14, Color("#ffb0a0"), "center", 900, 4)
+520	[]嚇醒！	@outpost/mv_motion.gd:854 +0	sc._txt(ctx, "嚇醒！", hp.x, hp.y - 14.0 - j * 8.0, 15, Color("#ffd27a"), "center", 900, 3)
+521	[]領班	@outpost/mv_motion.gd:863 +2	sc._txt(ctx, MD.S("fore_t", "領班", "領班"), p.x, p.y + 12.0, 14, Color("#f3d68a"), "center", 900, 4)
+522	[]嚼嚼	@outpost/mv_plus.gd:422 +2	if k == "munch": sc._txt(ctx, S("munch", "嚼嚼", "嚼嚼"), p.x + 22.0, p.y - 58.0, 14, Color("#ffd27a"), "center", 900, 3)
+523	[]陰潮入夜	@outpost/mv_plus.gd:435 +1	sc._banner_set(S("night_a", "陰潮入夜", "陰潮入夜"), S("night_b", "客多、孤魂都多", "客多、孤魂也多"), 2.4); sc._snd("whoosh")
+524	[]客多、孤魂都多	@outpost/mv_plus.gd:435 +0	sc._banner_set(S("night_a", "陰潮入夜", "陰潮入夜"), S("night_b", "客多、孤魂都多", "客多、孤魂也多"), 2.4); sc._snd("whoosh")
+525	[]客多、孤魂也多	@outpost/mv_plus.gd:435 +0	sc._banner_set(S("night_a", "陰潮入夜", "陰潮入夜"), S("night_b", "客多、孤魂都多", "客多、孤魂也多"), 2.4); sc._snd("whoosh")
+526	[]天亮了：夜潮過去了|yue:天光喇：夜潮過咗	@outpost/mv_plus.gd:436 +0	"p_day": sc._float(sc.s2w(Vector2(195, sc.top_pad + 200)), S("day", "天光喇：夜潮過咗", "天亮了：夜潮過了"), Color("#f3e6c8"), 17, 1.8)
+527	[]天亮了：夜潮過了	@outpost/mv_plus.gd:436 +0	"p_day": sc._float(sc.s2w(Vector2(195, sc.top_pad + 200)), S("day", "天光喇：夜潮過咗", "天亮了：夜潮過了"), Color("#f3e6c8"), 17, 1.8)
+528	[]陰風起……就入夜	@outpost/mv_plus.gd:437 +0	"p_night_warn": sc._float(sc.s2w(Vector2(195, sc.top_pad + 200)), S("night_warn", "陰風起……就入夜", "陰風起……快入夜了"), Color("#d8b0ff"), 17, 2.2)
+529	[]陰風起……快入夜了	@outpost/mv_plus.gd:437 +0	"p_night_warn": sc._float(sc.s2w(Vector2(195, sc.top_pad + 200)), S("night_warn", "陰風起……就入夜", "陰風起……快入夜了"), Color("#d8b0ff"), 17, 2.2)
+530	[]嗌交	@outpost/mv_plus.gd:442 +1	if str(e.line) != "": sc._bubble(e.pos + Vector2(-60, -100), str(e.line), S("quarrel", "嗌交", "吵架"), 2.2)
+531	[]吵架	@outpost/mv_plus.gd:442 +1	if str(e.line) != "": sc._bubble(e.pos + Vector2(-60, -100), str(e.line), S("quarrel", "嗌交", "吵架"), 2.2)
+532	[]偷食！	@outpost/mv_plus.gd:444 +0	"p_munch": sc._float(e.pos + Vector2(0, -90), S("munch_f", "偷食！", "偷吃！"), Color("#ffd27a"), 14, 1.0)
+533	[]偷吃！	@outpost/mv_plus.gd:444 +0	"p_munch": sc._float(e.pos + Vector2(0, -90), S("munch_f", "偷食！", "偷吃！"), Color("#ffd27a"), 14, 1.0)
+534	[]銅牌	@outpost/mv_plus.gd:458 +2	var nm = [S("t1", "銅牌", "銅牌"), S("t2", "銀牌", "銀牌"), S("t3", "金牌", "金牌")][clampi(int(e.tier) - 1, 0, 2)]
+535	[]銀牌	@outpost/mv_plus.gd:458 +2	var nm = [S("t1", "銅牌", "銅牌"), S("t2", "銀牌", "銀牌"), S("t3", "金牌", "金牌")][clampi(int(e.tier) - 1, 0, 2)]
+536	[]金牌	@outpost/mv_plus.gd:458 +2	var nm = [S("t1", "銅牌", "銅牌"), S("t2", "銀牌", "銀牌"), S("t3", "金牌", "金牌")][clampi(int(e.tier) - 1, 0, 2)]
+537	[]解鎖 Boss 弱點	@outpost/mv_plus.gd:459 +1	var fx = [S("t1b", "解鎖 Boss 弱點", "解鎖 Boss 弱點"), S("t2b", "招牌用料賣多一成", "招牌用料售價 +10%"), S("t3b", "大單兩張、獎勵 ×1.5", "大單兩張、獎勵 ×1.5")][clampi(int(e.tier) - 1, 0, 2)]
+538	[]招牌用料賣多一成	@outpost/mv_plus.gd:459 +0	var fx = [S("t1b", "解鎖 Boss 弱點", "解鎖 Boss 弱點"), S("t2b", "招牌用料賣多一成", "招牌用料售價 +10%"), S("t3b", "大單兩張、獎勵 ×1.5", "大單兩張、獎勵 ×1.5")][clampi(int(e.tier) - 1, 0, 2)]
+539	[]招牌用料售價 +10%	@outpost/mv_plus.gd:459 +0	var fx = [S("t1b", "解鎖 Boss 弱點", "解鎖 Boss 弱點"), S("t2b", "招牌用料賣多一成", "招牌用料售價 +10%"), S("t3b", "大單兩張、獎勵 ×1.5", "大單兩張、獎勵 ×1.5")][clampi(int(e.tier) - 1, 0, 2)]
+540	[]大單兩張、獎勵 ×1.5	@outpost/mv_plus.gd:459 +1	var fx = [S("t1b", "解鎖 Boss 弱點", "解鎖 Boss 弱點"), S("t2b", "招牌用料賣多一成", "招牌用料售價 +10%"), S("t3b", "大單兩張、獎勵 ×1.5", "大單兩張、獎勵 ×1.5")][clampi(int(e.tier) - 1, 0, 2)]
+541	[placeholder]招牌菜%s	@outpost/mv_plus.gd:460 +1	sc._banner_set(S("sign_t", "招牌菜%s", "招牌菜%s") % nm, fx, 3.0); sc._snd("levelUp")
+542	[]借來的領班回去了|yue:借嚟嘅領班返咗去	@outpost/mv_plus.gd:461 +1	"p_help_end": sc._float(sim.st_pos(str(e.sid)) + Vector2(0, -110), S("help_end", "借嚟嘅領班返咗去", "借來的領班回去了"), Color("#e8dcc4"), 15, 1.6)
+543	[]匯率返正常	@outpost/mv_plus.gd:462 +0	"p_rate_end": sc._float(sc.s2w(Vector2(195, sc.top_pad + 200)), S("rate_end", "匯率返正常", "匯率回復正常"), Color("#f3e6c8"), 16, 1.6)
+544	[]匯率回復正常	@outpost/mv_plus.gd:462 +0	"p_rate_end": sc._float(sc.s2w(Vector2(195, sc.top_pad + 200)), S("rate_end", "匯率返正常", "匯率回復正常"), Color("#f3e6c8"), 16, 1.6)
+545	[]囤得啱！	@outpost/mv_plus.gd:463 +0	"p_rate_after": sc._banner_set(S("rate_after_a", "囤得啱！", "囤得對！"), S("rate_after_b", "匯率反彈 ×%.1f" , "匯率反彈 ×%.1f") % EV.RATE_AFTER, 2.2)
+546	[]囤得對！	@outpost/mv_plus.gd:463 +0	"p_rate_after": sc._banner_set(S("rate_after_a", "囤得啱！", "囤得對！"), S("rate_after_b", "匯率反彈 ×%.1f" , "匯率反彈 ×%.1f") % EV.RATE_AFTER, 2.2)
+547	[]匯率反彈 ×%.1f	@outpost/mv_plus.gd:463 +1	"p_rate_after": sc._banner_set(S("rate_after_a", "囤得啱！", "囤得對！"), S("rate_after_b", "匯率反彈 ×%.1f" , "匯率反彈 ×%.1f") % EV.RATE_AFTER, 2.2)
+548	[]嘈	@outpost/mv_plus.gd:482 +0	if "clash" in b.tags: tg = S("tag_clash", "嘈", "吵"); col = Color("#ff8a7a")
+549	[]吵	@outpost/mv_plus.gd:482 +0	if "clash" in b.tags: tg = S("tag_clash", "嘈", "吵"); col = Color("#ff8a7a")
+550	[]攰	@outpost/mv_plus.gd:483 +0	elif "bad" in b.tags or "night" in b.tags: tg = S("tag_bad", "攰", "累"); col = Color("#ffb0a0")
+551	[]合	@outpost/mv_plus.gd:485 +1	elif "fit" in b.tags: tg = S("tag_fit", "合", "合"); col = Color("#ffd27a")
+552	[placeholder]夜潮 %s	@outpost/mv_plus.gd:532 +2	y = _chip(sc, ctx, y, (S("chip_night", "夜潮 %s", "夜潮 %s") if tn[0] else S("chip_day", "白晝 %s 後入夜", "白晝 %s 後入夜")) % sc._mmss(float(tn[1])), "#d8b0ff" if tn[0] els
+553	[placeholder]白晝 %s 後入夜	@outpost/mv_plus.gd:532 +1	y = _chip(sc, ctx, y, (S("chip_night", "夜潮 %s", "夜潮 %s") if tn[0] else S("chip_day", "白晝 %s 後入夜", "白晝 %s 後入夜")) % sc._mmss(float(tn[1])), "#d8b0ff" if tn[0] els
+554	[placeholder]大單 %s %s	@outpost/mv_plus.gd:536 +2	y = _chip(sc, ctx, y, S("chip_ord", "大單 %s %s", "大單 %s %s") % [EV.prog_txt(self, sim, o), sc._mmss(J.num(o.left))], "#ffd27a" if EV.can_finish(self, sim, o) els
+555	[placeholder]招牌 %s%s份	@outpost/mv_plus.gd:540 +1	y = _chip(sc, ctx, y, S("chip_sign", "招牌 %s%s份", "招牌 %s%s份") % ["★".repeat(tier), MD.fmt(sign_n(sim, sim.ci()))], "#9fe39a" if sign_ok(sim) else "#c8b898", "sig
+556	[placeholder]匯率 ×%.2f %s	@outpost/mv_plus.gd:543 +2	y = _chip(sc, ctx, y, S("chip_rate", "匯率 ×%.2f %s", "匯率 ×%.2f %s") % [r, sc._mmss(float(live.rate.left))], "#9fe39a" if r >= 1.0 else "#ff8a7a", "")
+557	[placeholder]囤貨中 %s	@outpost/mv_plus.gd:545 +1	y = _chip(sc, ctx, y, S("chip_hold", "囤貨中 %s", "囤貨中 %s") % sc._mmss(float(live.hold)), "#9fd8ff", "")
+558	[placeholder]%s 落大單	@outpost/mv_plus.gd:563 +0	title = S("ord_t", "%s 落大單", "%s 下大單") % EV.who_name(o)
+559	[placeholder]%s 下大單	@outpost/mv_plus.gd:563 +0	title = S("ord_t", "%s 落大單", "%s 下大單") % EV.who_name(o)
+560	[]有	@outpost/mv_plus.gd:570 +2	rows.append(["%s%s　%s／%s　（%s %s）" % [nm, stx, MD.fmt(J.num(o.got.get(g))), MD.fmt(J.num(o.need[g])), S("have", "有", "有"), MD.fmt(have(sim, str(g)))], "#3d7a3a"
+561	[placeholder]要先升到 ★%d 先交得	@outpost/mv_plus.gd:571 +0	if not ok_st: rows.append([S("ord_star", "要先升到 ★%d 先交得", "要先升到 ★%d 才能交") % st, "#9c2219", 14])
+562	[placeholder]要先升到 ★%d 才能交	@outpost/mv_plus.gd:571 +0	if not ok_st: rows.append([S("ord_star", "要先升到 ★%d 先交得", "要先升到 ★%d 才能交") % st, "#9c2219", 14])
+563	[placeholder]獎勵：%s 冥幣＋%s	@outpost/mv_plus.gd:572 +1	rows.append([S("ord_rw", "獎勵：%s 冥幣＋%s", "獎勵：%s 冥幣＋%s") % [MD.fmt(EV.order_coins(self, sim, o)), EV.rw_name(str(o.rw))], "#9c2219", 15])
+564	[placeholder]限時 %s（逾時影響力 −%d）|yue:限時 %s（過咗影響力 −%d）	@outpost/mv_plus.gd:573 +0	rows.append([S("ord_left", "限時 %s（過咗影響力 −%d）", "限時 %s（過時影響力 −%d）") % [sc._mmss(J.num(o.left)), int(EV.ORD_FAIL_INF)], "#5e4a30", 14])
+565	[placeholder]限時 %s（過時影響力 −%d）	@outpost/mv_plus.gd:573 +0	rows.append([S("ord_left", "限時 %s（過咗影響力 −%d）", "限時 %s（過時影響力 −%d）") % [sc._mmss(J.num(o.left)), int(EV.ORD_FAIL_INF)], "#5e4a30", 14])
+566	[]撥貨	@outpost/mv_plus.gd:574 +1	btns = [["give", S("give", "撥貨", "撥貨"), "#3d7a3a"], ["drop", S("drop", "推咗佢", "推掉"), "#7a5a3a"], ["close", S("close", "關", "關"), "#5e4a30"]]
+567	[]推掉|yue:推咗佢	@outpost/mv_plus.gd:574 +1	btns = [["give", S("give", "撥貨", "撥貨"), "#3d7a3a"], ["drop", S("drop", "推咗佢", "推掉"), "#7a5a3a"], ["close", S("close", "關", "關"), "#5e4a30"]]
+568	[placeholder]招牌菜：%s	@outpost/mv_plus.gd:577 +1	title = S("sign_title", "招牌菜：%s", "招牌菜：%s") % T(sd.get("n"))
+569	[placeholder]出一份收 %s 冥幣（用料價 ×%.1f%s）	@outpost/mv_plus.gd:581 +1	rows.append([S("sign_v", "出一份收 %s 冥幣（用料價 ×%.1f%s）", "出一份收 %s 冥幣（用料價 ×%.1f%s）") % [MD.fmt(sign_value(sim)), SIGN_MUL, S("sign_vn", "，夜潮再 ×1.3", "，夜潮再 ×1.3") if i
+570	[]，夜潮再 ×1.3	@outpost/mv_plus.gd:581 +1	rows.append([S("sign_v", "出一份收 %s 冥幣（用料價 ×%.1f%s）", "出一份收 %s 冥幣（用料價 ×%.1f%s）") % [MD.fmt(sign_value(sim)), SIGN_MUL, S("sign_vn", "，夜潮再 ×1.3", "，夜潮再 ×1.3") if i
+571	[placeholder]已出 %s 份；%s	@outpost/mv_plus.gd:583 +1	rows.append([S("sign_n", "已出 %s 份；%s", "已出 %s 份；%s") % [MD.fmt(sign_n(sim, sim.ci())), (S("sign_nx", "出夠 %d 份升%s", "出滿 %d 份升%s") % [nx, [S("t1", "銅牌", "銅牌"), S(
+572	[placeholder]出夠 %d 份升%s	@outpost/mv_plus.gd:583 +0	rows.append([S("sign_n", "已出 %s 份；%s", "已出 %s 份；%s") % [MD.fmt(sign_n(sim, sim.ci())), (S("sign_nx", "出夠 %d 份升%s", "出滿 %d 份升%s") % [nx, [S("t1", "銅牌", "銅牌"), S(
+573	[placeholder]出滿 %d 份升%s	@outpost/mv_plus.gd:583 +0	rows.append([S("sign_n", "已出 %s 份；%s", "已出 %s 份；%s") % [MD.fmt(sign_n(sim, sim.ci())), (S("sign_nx", "出夠 %d 份升%s", "出滿 %d 份升%s") % [nx, [S("t1", "銅牌", "銅牌"), S(
+574	[]金牌招牌！	@outpost/mv_plus.gd:583 +1	rows.append([S("sign_n", "已出 %s 份；%s", "已出 %s 份；%s") % [MD.fmt(sign_n(sim, sim.ci())), (S("sign_nx", "出夠 %d 份升%s", "出滿 %d 份升%s") % [nx, [S("t1", "銅牌", "銅牌"), S(
+575	[placeholder]銅牌：Boss 弱點——%s	@outpost/mv_plus.gd:584 +1	rows.append([S("sign_w", "銅牌：Boss 弱點——%s", "銅牌：Boss 弱點——%s") % T(sd.get("weak")), "#3d7a3a" if tn >= 1 else "#5e4a30", 14])
+576	[]用料由櫃台同材料庫扣（分流揀「全部入倉」可以儲料）	@outpost/mv_plus.gd:585 +0	rows.append([S("sign_tip", "用料由櫃台同材料庫扣（分流揀「全部入倉」可以儲料）", "用料從櫃台和材料庫扣（分流選「全部入倉」可以存料）"), "#5e4a30", 14])
+577	[]用料從櫃台和材料庫扣（分流選「全部入倉」可以存料）	@outpost/mv_plus.gd:585 +0	rows.append([S("sign_tip", "用料由櫃台同材料庫扣（分流揀「全部入倉」可以儲料）", "用料從櫃台和材料庫扣（分流選「全部入倉」可以存料）"), "#5e4a30", 14])
+578	[]出招牌	@outpost/mv_plus.gd:586 +1	btns = [["make", S("make", "出招牌", "出招牌"), "#3d7a3a" if sign_ok(sim) else "#8a8070"], ["close", S("close", "關", "關"), "#5e4a30"]]
+579	[]沒貨可撥|yue:冇貨可以撥	@outpost/mv_plus.gd:618 +1	elif r == "none": sim.ev.append({"k": "p_float", "pos": sc.s2w(p + Vector2(0, -40)), "txt": S("give_none", "冇貨可以撥", "沒貨可撥"), "col": "#ffb0a0"})
+580	[]用料未夠	@outpost/mv_plus.gd:621 +0	if make_sign(sim) <= 0.0: sim.ev.append({"k": "p_float", "pos": sc.s2w(p + Vector2(0, -40)), "txt": S("sign_no", "用料未夠", "用料不夠"), "col": "#ffb0a0"})
+581	[]用料不夠	@outpost/mv_plus.gd:621 +0	if make_sign(sim) <= 0.0: sim.ev.append({"k": "p_float", "pos": sc.s2w(p + Vector2(0, -40)), "txt": S("sign_no", "用料未夠", "用料不夠"), "col": "#ffb0a0"})
+582	[placeholder]夥計：%s	@outpost/mv_plus.gd:654 +1	var tx = S("sh_bond", "夥計：%s", "夥計：%s") % ("；".join(parts) if parts.size() else S("sh_none", "未派", "未派"))
+583	[]未派	@outpost/mv_plus.gd:654 +1	var tx = S("sh_bond", "夥計：%s", "夥計：%s") % ("；".join(parts) if parts.size() else S("sh_none", "未派", "未派"))
+584	[placeholder]啱手：%s	@outpost/mv_plus.gd:655 +0	if fit.size(): tx += "　" + S("sh_fit", "啱手：%s", "上手：%s") % "、".join(fit)
+585	[placeholder]上手：%s	@outpost/mv_plus.gd:655 +0	if fit.size(): tx += "　" + S("sh_fit", "啱手：%s", "上手：%s") % "、".join(fit)
+586	[placeholder]借了領班：製作 ×%.1f、自動收錢，還剩 %s|yue:借咗領班：做貨 ×%.1f、自動收錢，仲有 %s	@outpost/mv_plus.gd:659 +0	sc.sheet_box.add_child(sc._wl(S("sh_help", "借咗領班：做貨 ×%.1f、自動收錢，仲有 %s", "借了領班：製作 ×%.1f、自動收錢，還有 %s") % [HELP_MUL, sc._mmss(J.num(h.left))], 14, Color("#9c2219")))
+587	[placeholder]借了領班：製作 ×%.1f、自動收錢，還有 %s	@outpost/mv_plus.gd:659 +0	sc.sheet_box.add_child(sc._wl(S("sh_help", "借咗領班：做貨 ×%.1f、自動收錢，仲有 %s", "借了領班：製作 ×%.1f、自動收錢，還有 %s") % [HELP_MUL, sc._mmss(J.num(h.left))], 14, Color("#9c2219")))
+588	[]派鬼守夜	@outpost/mv_scene.gd:1022 +1	if i == 0 and sim.guards.is_empty(): _txt(ctx, MD.S("need_guard", "派鬼守夜", "派鬼守夜"), p.x, p.y + 12, 14, Color("#ffd27a"), "center", 900, 4)
+589	[placeholder]要%s Lv%d	@outpost/mv_scene.gd:1258 +0	var rq = _fit(ctx, MD.S("unl_req", "要%s Lv%d", "需%s Lv%d") % [MD.T(MD.st_def(ureq[1]).get("n")), ureq[2]], bw - 8.0, 14)
+590	[placeholder]需%s Lv%d	@outpost/mv_scene.gd:1258 +0	var rq = _fit(ctx, MD.S("unl_req", "要%s Lv%d", "需%s Lv%d") % [MD.T(MD.st_def(ureq[1]).get("n")), ureq[2]], bw - 8.0, 14)
+591	[placeholder]解鎖 %s	@outpost/mv_scene.gd:1260 +1	else: _txt(ctx, MD.S("unlock_btn", "解鎖 %s", "解鎖 %s") % MD.fmt(cost), p.x + 8, ny + 22, 15, Color("#fff3e0") if ok else Color("#b8a898"), "center", 900, 0)
+592	[]領獎	@outpost/mv_scene.gd:1405 +2	_txt(ctx, MD.S("claim", "領獎", "領獎") + (" +" + MD.fmt(rc) if rc > 0 else ""), bx + 48, y0 + 29, 15, Color("#fff8e0"), "center", 900, 2)
+593	[]呢度做齊喇！	@outpost/mv_scene.gd:1410 +1	_txt(ctx, MD.S("all_done", "呢度做齊喇！", "這裡全部完成！"), 195, y0 + 29, 17, GREEN, "center", 900, 0)
+594	[]這裡全部完成！	@outpost/mv_scene.gd:1410 +1	_txt(ctx, MD.S("all_done", "呢度做齊喇！", "這裡全部完成！"), 195, y0 + 29, 17, GREEN, "center", 900, 0)
+595	[]收益	@outpost/mv_scene.gd:1419 +2	_boost_btn(ctx, "inc", Rect2(118, y2 - 15, 84, 30), MD.S("income", "收益", "收益") + "×2")
+596	[]要先打低主線 Boss	@outpost/mv_scene.gd:1434 +1	_txt(ctx, MD.S("need_boss", "要先打低主線 Boss", "要先打倒主線 Boss") + MD.S("need_boss2", "（去巡陰）", "（去巡陰）"), 195, y0 + 128, 15, Color("#ffb0a0"), "center", 900, 4)
+597	[]要先打倒主線 Boss	@outpost/mv_scene.gd:1434 +1	_txt(ctx, MD.S("need_boss", "要先打低主線 Boss", "要先打倒主線 Boss") + MD.S("need_boss2", "（去巡陰）", "（去巡陰）"), 195, y0 + 128, 15, Color("#ffb0a0"), "center", 900, 4)
+598	[]（去巡陰）	@outpost/mv_scene.gd:1434 +1	_txt(ctx, MD.S("need_boss", "要先打低主線 Boss", "要先打倒主線 Boss") + MD.S("need_boss2", "（去巡陰）", "（去巡陰）"), 195, y0 + 128, 15, Color("#ffb0a0"), "center", 900, 4)
+599	[]打低野外區全部王先拔得營	@outpost/mv_scene.gd:1499 +0	_txt(ctx, MD.S("need_zboss", "打低野外區全部王先拔得營", "擊敗野外區全部王才能拔營") + "（%d/%d）" % [bc[0], bc[1]], 8, y0 + EHUD_H + 14, 14, Color("#ffb0a0"), "left", 900, 4)
+600	[]擊敗野外區全部王才能拔營	@outpost/mv_scene.gd:1499 +0	_txt(ctx, MD.S("need_zboss", "打低野外區全部王先拔得營", "擊敗野外區全部王才能拔營") + "（%d/%d）" % [bc[0], bc[1]], 8, y0 + EHUD_H + 14, 14, Color("#ffb0a0"), "left", 900, 4)
+601	[]招牌菜	@outpost/mv_scene.gd:1548 +1	if not P.sign_def(sim.ci()).is_empty() and P._sign_seen(sim): return [MD.S("pill_sign", "招牌菜", "招牌菜"), "#9fe39a" if P.sign_ok(sim) else "#c8b898", P.sign_ok(sim
+602	[placeholder]白晝 %s	@outpost/mv_scene.gd:1550 +1	return [MD.S("pill_tide_n", "夜潮 %s", "夜潮 %s") % _mmss(float(tn[1])) if tn[0] else MD.S("pill_day", "白晝 %s", "白晝 %s") % _mmss(float(tn[1])), "#d8b0ff" if tn[0] e
+603	[placeholder]%d 小時 %d 分	@outpost/mv_scene.gd:1701 +1	var dur = (MD.S("hm", "%d 小時 %d 分", "%d 小時 %d 分") % [int(hrs), int(fmod(float(card.secs) / 60.0, 60.0))])
+604	[]（上限 8 小時）	@outpost/mv_scene.gd:1702 +1	if card.get("capped", false): dur += MD.S("cap", "（上限 8 小時）", "（上限 8 小時）")
+605	[placeholder]員工照開工：%s	@outpost/mv_scene.gd:1703 +0	_txt(ctx, MD.S("offline_b", "員工照開工：%s", "員工照常開工：%s") % dur, 195, y + 58, 15, DIMC, "center", 700, 0)
+606	[placeholder]員工照常開工：%s	@outpost/mv_scene.gd:1703 +0	_txt(ctx, MD.S("offline_b", "員工照開工：%s", "員工照常開工：%s") % dur, 195, y + 58, 15, DIMC, "center", 700, 0)
+607	[]下一站	@outpost/mv_scene.gd:1731 +1	_txt(ctx, MD.S("next_map", "下一站", "下一站"), 195, H / 2 - 30, 18, Color("#f0e2c8"), "center", 900, 4)
+608	[]冷卻緊	@outpost/mv_scene.gd:1842 +0	if not sim.use_boost(kind): _float(s2w(p + Vector2(0, 30)), MD.S("cd", "冷卻緊", "冷卻中"), Color("#ffb0a0"), 15)
+609	[concat_fragment]冷卻中	@outpost/mv_scene.gd:1842 +2	if not sim.use_boost(kind): _float(s2w(p + Vector2(0, 30)), MD.S("cd", "冷卻緊", "冷卻中"), Color("#ffb0a0"), 15)
+610	[placeholder]要 %s 升到 Lv%d 先解鎖到	@outpost/mv_scene.gd:1866 +0	_float(p + Vector2(0, -30), MD.S("unl_need", "要 %s 升到 Lv%d 先解鎖到", "要 %s 升到 Lv%d 才能解鎖") % [MD.T(MD.st_def(rq2[1]).get("n")), rq2[2]], Color("#ffb0a0"), 15); _snd
+611	[placeholder]要 %s 升到 Lv%d 才能解鎖	@outpost/mv_scene.gd:1866 +0	_float(p + Vector2(0, -30), MD.S("unl_need", "要 %s 升到 Lv%d 先解鎖到", "要 %s 升到 Lv%d 才能解鎖") % [MD.T(MD.st_def(rq2[1]).get("n")), rq2[2]], Color("#ffb0a0"), 15); _snd
+612	[]每次產量	@outpost/mv_scene.gd:1918 +1	grid.add_child(_lbl(MD.S("s_out", "每次產量", "每次產量"), 15, DIMC)); grid.add_child(_lbl(arrow.call(MD.fmt(MD.out(sid, l)), MD.fmt(MD.out(sid, nx))), 16, INK, "sans",
+613	[]做貨時間	@outpost/mv_scene.gd:1919 +0	grid.add_child(_lbl(MD.S("s_tm", "做貨時間", "製作時間"), 15, DIMC)); grid.add_child(_lbl(arrow.call("%.1f秒" % MD.tm(sid, l), "%.1f秒" % MD.tm(sid, nx)), 16, INK, "sans"
+614	[]製作時間	@outpost/mv_scene.gd:1919 +0	grid.add_child(_lbl(MD.S("s_tm", "做貨時間", "製作時間"), 15, DIMC)); grid.add_child(_lbl(arrow.call("%.1f秒" % MD.tm(sid, l), "%.1f秒" % MD.tm(sid, nx)), 16, INK, "sans"
+615	[concat_fragment]%.1f秒	@outpost/mv_scene.gd:1919 +1	grid.add_child(_lbl(MD.S("s_tm", "做貨時間", "製作時間"), 15, DIMC)); grid.add_child(_lbl(arrow.call("%.1f秒" % MD.tm(sid, l), "%.1f秒" % MD.tm(sid, nx)), 16, INK, "sans"
+616	[]每件賣	@outpost/mv_scene.gd:1920 +0	grid.add_child(_lbl(MD.S("s_val", "每件賣", "每件售價"), 15, DIMC)); grid.add_child(_lbl(arrow.call(_v(MD.val(sid, l, c)), _v(MD.val(sid, nx, c))), 16, INK, "sans", 90
+617	[]每件售價	@outpost/mv_scene.gd:1920 +0	grid.add_child(_lbl(MD.S("s_val", "每件賣", "每件售價"), 15, DIMC)); grid.add_child(_lbl(arrow.call(_v(MD.val(sid, l, c)), _v(MD.val(sid, nx, c))), 16, INK, "sans", 90
+618	[]不用材料|yue:唔使料	@outpost/mv_scene.gd:1952 +1	if nd.is_empty(): hb.add_child(_lbl(MD.S("r_free", "唔使料", "不用材料"), 15, DIMC, "sans", 900))
+619	[placeholder]庫存 %s	@outpost/mv_scene.gd:1982 +1	if e[2] < 0.0: e[0].text = MD.S("r_stock", "庫存 %s", "庫存 %s") % M.qty(floor(a))
+620	[placeholder]有 %s	@outpost/mv_scene.gd:1984 +1	e[0].text = MD.S("r_have", "有 %s", "有 %s") % M.qty(floor(a))
+621	[]全部入倉	@outpost/mv_scene.gd:1988 +1	"stock": return MD.S("rt_stock", "全部入倉", "全部入倉")
+622	[]全部出售	@outpost/mv_scene.gd:1989 +1	"sell": return MD.S("rt_sell", "全部出售", "全部出售")
+623	[]自動分流	@outpost/mv_scene.gd:1990 +1	return MD.S("rt_auto", "自動分流", "自動分流")
+624	[]做好的貨全部入倉（倉庫滿了才擺櫃台）|yue:做好嘅貨全部入倉（倉滿先擺櫃台）	@outpost/mv_scene.gd:1994 +0	"stock": return MD.S("rtt_stock", "做好嘅貨全部入倉（倉滿先擺櫃台）", "做好的貨全部入倉（倉滿才擺櫃台）")
+625	[]做好的貨全部入倉（倉滿才擺櫃台）	@outpost/mv_scene.gd:1994 +0	"stock": return MD.S("rtt_stock", "做好嘅貨全部入倉（倉滿先擺櫃台）", "做好的貨全部入倉（倉滿才擺櫃台）")
+626	[]做好的貨全部擺櫃台賣|yue:做好嘅貨全部擺櫃台賣	@outpost/mv_scene.gd:1995 +1	"sell": return MD.S("rtt_sell", "做好嘅貨全部擺櫃台賣", "做好的貨全部擺櫃台賣")
+627	[placeholder]上層用料優先：%s 正在用，庫存未滿 %s 就入倉，夠了才賣|yue:上層要料優先：%s 用緊，庫存未夠 %s 就入倉，夠咗先賣	@outpost/mv_scene.gd:2000 +0	return MD.S("rtt_up", "上層要料優先：%s 用緊，庫存未夠 %s 就入倉，夠咗先賣", "上層要料優先：%s 在用，庫存未夠 %s 就入倉，夠了才賣") % ["、".join(nm), M.qty(ceil(sim.buffer_of(mid, sid)))]
+628	[placeholder]上層要料優先：%s 在用，庫存未夠 %s 就入倉，夠了才賣	@outpost/mv_scene.gd:2000 +0	return MD.S("rtt_up", "上層要料優先：%s 用緊，庫存未夠 %s 就入倉，夠咗先賣", "上層要料優先：%s 在用，庫存未夠 %s 就入倉，夠了才賣") % ["、".join(nm), M.qty(ceil(sim.buffer_of(mid, sid)))]
+629	[]壽包：客人等緊就先擺櫃台，其餘一件入倉一件出售	@outpost/mv_scene.gd:2001 +0	if mid == "m_shoubao": return MD.S("rtt_bun", "壽包：客人等緊就先擺櫃台，其餘一件入倉一件出售", "壽包：客人在等就先擺櫃台，其餘一件入倉一件出售")
+630	[]壽包：客人在等就先擺櫃台，其餘一件入倉一件出售	@outpost/mv_scene.gd:2001 +0	if mid == "m_shoubao": return MD.S("rtt_bun", "壽包：客人等緊就先擺櫃台，其餘一件入倉一件出售", "壽包：客人在等就先擺櫃台，其餘一件入倉一件出售")
+631	[placeholder]戰鬥道具：庫存未夠 %d 件就入倉	@outpost/mv_scene.gd:2002 +1	if M.is_item(mid): return MD.S("rtt_item", "戰鬥道具：庫存未夠 %d 件就入倉", "戰鬥道具：庫存未夠 %d 件就入倉") % int(sim.ITEM_KEEP)
+632	[]沒有生產台用這樣貨：全部擺櫃台賣|yue:冇台用呢樣貨：全部擺櫃台賣	@outpost/mv_scene.gd:2003 +0	return MD.S("rtt_sale", "冇台用呢樣貨：全部擺櫃台賣", "沒有台用這樣貨：全部擺櫃台賣")
+633	[]沒有台用這樣貨：全部擺櫃台賣	@outpost/mv_scene.gd:2003 +0	return MD.S("rtt_sale", "冇台用呢樣貨：全部擺櫃台賣", "沒有台用這樣貨：全部擺櫃台賣")
+634	[placeholder]斷料：缺 %s	@outpost/mv_scene.gd:2012 +1	return MD.S("starve", "斷料：缺 %s", "斷料：缺 %s") % "、".join(nm)
+635	[placeholder]升到 Lv%d：%s＋品質 ★%d（里程碑 %d／%d）	@outpost/mv_scene.gd:2026 +1	sheet_box.add_child(_wl(MD.S("s_mile2", "升到 Lv%d：%s＋品質 ★%d（里程碑 %d／%d）", "升到 Lv%d：%s＋品質 ★%d（里程碑 %d／%d）") % [nm, IDL.mile_txt(sid, i), MD.stars(sid, l) + 1, i + 1
+636	[]沒有領班：沒有員工，要自己點生產台開工、收貨|yue:冇領班：冇員工要自己撳台開工收貨	@outpost/mv_scene.gd:2035 +0	var ftx = MD.S("fore_off", "冇領班：冇員工要自己撳台開工收貨", "沒有領班：沒員工要自己點台開工收貨")
+637	[]沒有領班：沒員工要自己點台開工收貨	@outpost/mv_scene.gd:2035 +0	var ftx = MD.S("fore_off", "冇領班：冇員工要自己撳台開工收貨", "沒有領班：沒員工要自己點台開工收貨")
+638	[]自動開工、自動收錢，做貨快 25%	@outpost/mv_scene.gd:2037 +1	ftx = MD.S("fore_on", "自動開工、自動收錢，做貨快 25%", "自動開工、自動收錢，做貨快 25%")
+639	[]
+目前沒有員工：領班一個人慢慢做；僱用員工可以幾個人一起做，產量多很多|yue:
+而家冇員工：領班自己一個慢慢做；僱用員工可以幾個一齊做，產量多好多	@outpost/mv_scene.gd:2038 +0	if sim.nworkers(sid) == 0: ftx += MD.S("fore_solo", "\n而家冇員工：領班自己一個慢慢做；僱用員工可以幾個一齊做，產量多好多", "\n現在沒有員工：領班自己一個慢慢做；僱用員工可以幾個一起做，產量多很多")
+640	[]
+現在沒有員工：領班自己一個慢慢做；僱用員工可以幾個一起做，產量多很多	@outpost/mv_scene.gd:2038 +0	if sim.nworkers(sid) == 0: ftx += MD.S("fore_solo", "\n而家冇員工：領班自己一個慢慢做；僱用員工可以幾個一齊做，產量多好多", "\n現在沒有員工：領班自己一個慢慢做；僱用員工可以幾個一起做，產量多很多")
+641	[placeholder]已可解鎖下一台：%s	@outpost/mv_scene.gd:2044 +1	sheet_box.add_child(_wl((MD.S("nx_ok", "已可解鎖下一台：%s", "已可解鎖下一台：%s") % MD.T(MD.st_def(nx).get("n"))) if ok else (MD.S("nx_req", "升到 Lv%d 解鎖下一台：%s", "升到 Lv%d 解鎖下一台
+642	[placeholder]升到 Lv%d 解鎖下一台：%s	@outpost/mv_scene.gd:2044 +1	sheet_box.add_child(_wl((MD.S("nx_ok", "已可解鎖下一台：%s", "已可解鎖下一台：%s") % MD.T(MD.st_def(nx).get("n"))) if ok else (MD.S("nx_req", "升到 Lv%d 解鎖下一台：%s", "升到 Lv%d 解鎖下一台
+643	[placeholder]再產 %s 件先可以升到 Lv%d（累計 %s／%s）	@outpost/mv_scene.gd:2053 +0	if int(g[0]) > 0: e[1].text = MD.S("gate_need", "再產 %s 件先可以升到 Lv%d（累計 %s／%s）", "再產 %s 件才能升到 Lv%d（累計 %s／%s）") % [MD.fmt(g[2]), int(g[0]), MD.fmt(have), MD.fmt(g[
+644	[placeholder]再產 %s 件才能升到 Lv%d（累計 %s／%s）	@outpost/mv_scene.gd:2053 +0	if int(g[0]) > 0: e[1].text = MD.S("gate_need", "再產 %s 件先可以升到 Lv%d（累計 %s／%s）", "再產 %s 件才能升到 Lv%d（累計 %s／%s）") % [MD.fmt(g[2]), int(g[0]), MD.fmt(have), MD.fmt(g[
+645	[placeholder]累計產量 %s／%s：夠數，可以升	@outpost/mv_scene.gd:2054 +1	else: e[1].text = MD.S("gate_ok", "累計產量 %s／%s：夠數，可以升", "累計產量 %s／%s：夠數，可以升") % [MD.fmt(have), MD.fmt(need)]; e[1].add_theme_color_override("font_color", GREEN)
+646	[placeholder]升 %d 級	@outpost/mv_scene.gd:2064 +1	var head = MD.S("up_n", "升 %d 級", "升 %d 級") % n
+647	[placeholder]升到 Lv%d	@outpost/mv_scene.gd:2065 +1	if e[1] == "mile": head = MD.S("up_mile", "升到 Lv%d", "升到 Lv%d") % int(sim.lv(sel) + n)
+648	[placeholder]產量未夠
+再產 %s 件	@outpost/mv_scene.gd:2067 +1	if n <= 0 and int(IDL.gate_block(sim, sel)[0]) > 0: b.text = MD.S("up_gate", "產量未夠\n再產 %s 件", "產量未夠\n再產 %s 件") % MD.fmt(IDL.gate_block(sim, sel)[2])
+649	[]＋派鬼	@outpost/mv_scene.gd:2080 +1	if gh == null: hb.add_child(_lbl(MD.S("hire", "＋派鬼", "＋派鬼"), 15, RED, "sans", 900))
+650	[]守圍欄	@outpost/mv_scene.gd:2100 +1	var what = MD.S("guard_job", "守圍欄", "守圍欄") if list == "guard" else MD.T(MD.st_def(list).get("n"))
+651	[placeholder]%s 領班	@outpost/mv_scene.gd:2101 +1	if list.begins_with("fore:"): what = MD.S("fore_job", "%s 領班", "%s 領班") % MD.T(MD.st_def(list.substr(5)).get("n"))
+652	[placeholder]派鬼：%s	@outpost/mv_scene.gd:2102 +1	var tl = _lbl(MD.S("pick_t", "派鬼：%s", "派鬼：%s") % what, 20, INK, "sans", 900)
+653	[]沒有鬼可以派。先去招魂台多招一些鬼。|yue:冇鬼可以派。去招魂台招多啲鬼先。	@outpost/mv_scene.gd:2115 +0	var le = _lbl(MD.S("no_ghost", "冇鬼可以派。去招魂台招多啲鬼先。", "沒有鬼可以派。先去招魂台多招些鬼。"), 16, DIMC); le.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; le.custom_minimum_size =
+654	[]沒有鬼可以派。先去招魂台多招些鬼。	@outpost/mv_scene.gd:2115 +0	var le = _lbl(MD.S("no_ghost", "冇鬼可以派。去招魂台招多啲鬼先。", "沒有鬼可以派。先去招魂台多招些鬼。"), 16, DIMC); le.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; le.custom_minimum_size =
+655	[]閒住	@outpost/mv_scene.gd:2125 +0	var pp = J.gp(gh, "post"); var where = MD.S("idle", "閒住", "閒著")
+656	[]移動村工作中（會調過來）|yue:移動村開工中（會調過嚟）	@outpost/mv_scene.gd:2126 +1	if J.seq(pp, "mv"): where = MD.S("in_mv", "移動村開工中（會調過嚟）", "移動村工作中（會調過來）")
+657	[]工作中|yue:做緊嘢	@outpost/mv_scene.gd:2128 +1	elif J.t(pp): where = (J.str(J.cl(PL, null, [pp])) if PL != null else MD.S("busy", "做緊嘢", "工作中")) + MD.S("moved", "（會調走）", "（會調走）")
+658	[]等到嬲，走人！	@outpost/mv_scene.gd:397 +0	_float(e.pos, MD.S("leave", "等到嬲，走人！", "等太久，走了！"), Color("#ffb0a0"), 15, 1.2)
+659	[]等太久，走了！	@outpost/mv_scene.gd:397 +0	_float(e.pos, MD.S("leave", "等到嬲，走人！", "等太久，走了！"), Color("#ffb0a0"), 15, 1.2)
+660	[placeholder]入倉 +%s	@outpost/mv_scene.gd:409 +1	_float(e.pos + Vector2(0, -100), MD.S("stocked", "入倉 +%s", "入倉 +%s") % MD.fmt(e.n), Color("#9fd8ff"), 15, 1.0)
+661	[placeholder]倉庫補貨 +%s	@outpost/mv_scene.gd:412 +1	_float(e.to + Vector2(0, -30), MD.S("restocked", "倉庫補貨 +%s", "倉庫補貨 +%s") % MD.fmt(e.n), Color("#9fe39a"), 15, 1.0)
+662	[]客人等緊！撳台改「全部出售」	@outpost/mv_scene.gd:414 +0	_float(e.pos + Vector2(0, -120), MD.S("hint_sell", "客人等緊！撳台改「全部出售」", "客人在等！點台改「全部出售」"), Color("#ffd27a"), 15, 1.8)
+663	[]客人在等！點台改「全部出售」	@outpost/mv_scene.gd:414 +0	_float(e.pos + Vector2(0, -120), MD.S("hint_sell", "客人等緊！撳台改「全部出售」", "客人在等！點台改「全部出售」"), Color("#ffd27a"), 15, 1.8)
+664	[placeholder] 到 Lv%d	@outpost/mv_scene.gd:443 +0	_banner_set(MD.T(MD.st_def(str(e.sid)).get("n")) + MD.S("mile_a", " 到 Lv%d", " 達到 Lv%d") % int(e.lv), MD.S("mile_b", "收益 ×%d！", "收益 ×%d！") % int(e.x), 2.6)
+665	[placeholder] 達到 Lv%d	@outpost/mv_scene.gd:443 +0	_banner_set(MD.T(MD.st_def(str(e.sid)).get("n")) + MD.S("mile_a", " 到 Lv%d", " 達到 Lv%d") % int(e.lv), MD.S("mile_b", "收益 ×%d！", "收益 ×%d！") % int(e.x), 2.6)
+666	[placeholder]收益 ×%d！	@outpost/mv_scene.gd:443 +1	_banner_set(MD.T(MD.st_def(str(e.sid)).get("n")) + MD.S("mile_a", " 到 Lv%d", " 達到 Lv%d") % int(e.lv), MD.S("mile_b", "收益 ×%d！", "收益 ×%d！") % int(e.x), 2.6)
+667	[]開新檔	@outpost/mv_scene.gd:450 +0	_banner_set(MD.S("unl_a", "開新檔", "開新攤"), MD.T(MD.st_def(str(e.sid)).get("n")), 2.2)
+668	[]開新攤	@outpost/mv_scene.gd:450 +0	_banner_set(MD.S("unl_a", "開新檔", "開新攤"), MD.T(MD.st_def(str(e.sid)).get("n")), 2.2)
+669	[]目標完成	@outpost/mv_scene.gd:454 +1	_banner_set(MD.S("goal_a", "目標完成", "目標完成"), "+" + MD.fmt(e.coins) + " " + MD.S("coin", "冥幣", "冥幣"), 2.2)
+670	[]收益 ×2 已開啟！|yue:收益 ×2 開咗！	@outpost/mv_scene.gd:458 +0	_float(s2w(Vector2(195, top_pad + 150)), MD.S("inc_on", "收益 ×2 開咗！", "收益 ×2 開啟！") if e.kind == "inc" else MD.S("spd_on", "加速 ×2 開咗！", "加速 ×2 開啟！"), Color("#9fe3
+671	[]收益 ×2 開啟！	@outpost/mv_scene.gd:458 +0	_float(s2w(Vector2(195, top_pad + 150)), MD.S("inc_on", "收益 ×2 開咗！", "收益 ×2 開啟！") if e.kind == "inc" else MD.S("spd_on", "加速 ×2 開咗！", "加速 ×2 開啟！"), Color("#9fe3
+672	[]加速 ×2 已開啟！|yue:加速 ×2 開咗！	@outpost/mv_scene.gd:458 +0	_float(s2w(Vector2(195, top_pad + 150)), MD.S("inc_on", "收益 ×2 開咗！", "收益 ×2 開啟！") if e.kind == "inc" else MD.S("spd_on", "加速 ×2 開咗！", "加速 ×2 開啟！"), Color("#9fe3
+673	[]加速 ×2 開啟！	@outpost/mv_scene.gd:458 +0	_float(s2w(Vector2(195, top_pad + 150)), MD.S("inc_on", "收益 ×2 開咗！", "收益 ×2 開啟！") if e.kind == "inc" else MD.S("spd_on", "加速 ×2 開咗！", "加速 ×2 開啟！"), Color("#9fe3
+674	[]抵達	@outpost/mv_scene.gd:556 +1	_banner_set(MD.S("arrive", "抵達", "抵達"), MD.T(MD.map_def(sim.ci()).get("name")), 2.6)
+675	[]拔營！	@outpost/mv_scene.gd:568 +2	return str(DB.N(MD.T(ml[_rng.randi() % ml.size()]))) if ml is Array and ml.size() else MD.S("move_btn", "拔營！", "拔營！")
+676	[]守夜台	@outpost/mv_scene_stub.gd:10 +1	"guard": {"n": ["守夜台", "守夜台"], "unlock_cost": 150, "up_cost0": 45, "up_mul": 1.12, "price": 4},
+677	[concat_fragment,placeholder]冥幣 %d　每秒收入 %.1f	@outpost/mv_scene_stub.gd:109 +0	info.text = "冥幣 %d　每秒收入 %.1f" % [int(J.num(B.S().res.coins)), income_ps()]
+678	[concat_fragment,placeholder]出殯巡遊・過勞鬼市集・%s（%d/%d）	@outpost/mv_scene_stub.gd:115 +0	head = _lbl("出殯巡遊・過勞鬼市集・%s（%d/%d）" % [B.map_name(c), c + 1, B.maps_n()], 18, Color("#ffd884")); box.add_child(head)
+679	[concat_fragment,placeholder]目標：開齊所有生產台 %d/%d　＋　打倒這張地圖的主線 Boss %s|yue:目標：開齊所有生產台 %d/%d　＋　打低呢張圖嘅主線 Boss %s	@outpost/mv_scene_stub.gd:119 +0	box.add_child(_lbl("目標：開齊所有生產台 %d/%d　＋　打低呢張圖嘅主線 Boss %s" % [g_ok, goals().size(), "✓" if B.cleared(c) else "✗"], 14, Color("#d8ccb8")))
+680	[]　→壽包	@outpost/mv_scene_stub.gd:124 +0	var feeds = {"buns": "　→壽包", "planks": "　→棺材板", "troops": "　→陰兵"}.get(role, "")
+681	[]　→棺材板	@outpost/mv_scene_stub.gd:124 +0	var feeds = {"buns": "　→壽包", "planks": "　→棺材板", "troops": "　→陰兵"}.get(role, "")
+682	[]　→陰兵	@outpost/mv_scene_stub.gd:124 +0	var feeds = {"buns": "　→壽包", "planks": "　→棺材板", "troops": "　→陰兵"}.get(role, "")
+683	[concat_fragment,placeholder]%s Lv%d　員工 %d%s	@outpost/mv_scene_stub.gd:125 +0	hb.add_child(_lbl("%s Lv%d　員工 %d%s" % [nm, int(J.num(e.lv)), e.workers.size(), feeds], 15))
+684	[concat_fragment,placeholder]解鎖 %d	@outpost/mv_scene_stub.gd:129 +0	hb.add_child(_btn("解鎖 %d" % int(uc), func(): _pay_unlock(sid2, uc), J.num(B.S().res.coins) >= uc))
+685	[concat_fragment,placeholder]升級 %d	@outpost/mv_scene_stub.gd:132 +0	hb.add_child(_btn("升級 %d" % int(cost), func(): _pay_up(sid2, cost), J.num(B.S().res.coins) >= cost))
+686	[]拔營去下一張圖	@outpost/mv_scene_stub.gd:134 +0	move_btn = _btn("拔營去下一張圖", func(): move_next(), can_move()); box.add_child(move_btn)
+687	[]沒有空閒的鬼可以派。|yue:冇閒住嘅鬼可以派。	@outpost/mv_scene_stub.gd:149 +0	J.mc(J.G.get("Fx"), "toast", ["冇閒住嘅鬼可以派。"])
+688	[]蒸籠台	@outpost/mv_scene_stub.gd:8 +1	"steamer": {"n": ["蒸籠台", "蒸籠台"], "unlock_cost": 0, "up_cost0": 20, "up_mul": 1.12, "price": 3},
+689	[]棺材板工場	@outpost/mv_scene_stub.gd:9 +1	"coffin": {"n": ["棺材板工場", "棺材板工場"], "unlock_cost": 60, "up_cost0": 30, "up_mul": 1.12, "price": 5},
+690	[]移動村開工	@outpost/mv_sim.gd:135 +0	PO["mv"] = {"name": "移動村開工", "bld": null, "stat": 0.0, "desc": "喺出殯巡遊・過勞鬼市集做貨／守圍欄"}
+691	[]在出殯巡遊・過勞鬼市集做貨／守圍欄|yue:喺出殯巡遊・過勞鬼市集做貨／守圍欄	@outpost/mv_sim.gd:135 +0	PO["mv"] = {"name": "移動村開工", "bld": null, "stat": 0.0, "desc": "喺出殯巡遊・過勞鬼市集做貨／守圍欄"}
+692	[]鬼潮頭目	@outpost/mv_story.gd:717 +1	if s != "": sc._bubble(f.pos + Vector2(-60, -76), s, MD.S("foe_head", "鬼潮頭目", "鬼潮頭目"), 3.2)
+693	[]這件很襯我，順便幫你看場子！|yue:件嘢好襯我，順手幫你睇場！	@outpost/mv_war.gd:178 +0	const L_JOIN := [["件嘢好襯我，順手幫你睇場！", "這件很襯我，順便幫你看場！"], ["買咗你啲嘢，你個檔我罩！", "買了你的東西，你的攤我罩！"],
+694	[]這件很襯我，順便幫你看場！	@outpost/mv_war.gd:178 +0	const L_JOIN := [["件嘢好襯我，順手幫你睇場！", "這件很襯我，順便幫你看場！"], ["買咗你啲嘢，你個檔我罩！", "買了你的東西，你的攤我罩！"],
+695	[]買了你的東西，你的攤我罩！|yue:買咗你啲嘢，你個檔我罩！	@outpost/mv_war.gd:178 +1	const L_JOIN := [["件嘢好襯我，順手幫你睇場！", "這件很襯我，順便幫你看場！"], ["買咗你啲嘢，你個檔我罩！", "買了你的東西，你的攤我罩！"],
+696	[]都已經死了，還怕什麼孤魂？|yue:死都死咗，仲驚咩孤魂？	@outpost/mv_war.gd:179 +0	["死都死咗，仲驚咩孤魂？", "都死了，還怕什麼孤魂？"], ["著新衫唔打餐交，嘥咗。", "穿了新衣不打一架，浪費。"], ["我去圍欄企吓，當行街。", "我去圍欄站站，當逛街。"]]
+697	[]都死了，還怕什麼孤魂？	@outpost/mv_war.gd:179 +0	["死都死咗，仲驚咩孤魂？", "都死了，還怕什麼孤魂？"], ["著新衫唔打餐交，嘥咗。", "穿了新衣不打一架，浪費。"], ["我去圍欄企吓，當行街。", "我去圍欄站站，當逛街。"]]
+698	[]穿了新衣服不打一架，太浪費了。|yue:著新衫唔打餐交，嘥咗。	@outpost/mv_war.gd:179 +0	["死都死咗，仲驚咩孤魂？", "都死了，還怕什麼孤魂？"], ["著新衫唔打餐交，嘥咗。", "穿了新衣不打一架，浪費。"], ["我去圍欄企吓，當行街。", "我去圍欄站站，當逛街。"]]
+699	[]穿了新衣不打一架，浪費。	@outpost/mv_war.gd:179 +0	["死都死咗，仲驚咩孤魂？", "都死了，還怕什麼孤魂？"], ["著新衫唔打餐交，嘥咗。", "穿了新衣不打一架，浪費。"], ["我去圍欄企吓，當行街。", "我去圍欄站站，當逛街。"]]
+700	[]我去圍欄企吓，當行街。	@outpost/mv_war.gd:179 +0	["死都死咗，仲驚咩孤魂？", "都死了，還怕什麼孤魂？"], ["著新衫唔打餐交，嘥咗。", "穿了新衣不打一架，浪費。"], ["我去圍欄企吓，當行街。", "我去圍欄站站，當逛街。"]]
+701	[]我去圍欄站站，當逛街。	@outpost/mv_war.gd:179 +0	["死都死咗，仲驚咩孤魂？", "都死了，還怕什麼孤魂？"], ["著新衫唔打餐交，嘥咗。", "穿了新衣不打一架，浪費。"], ["我去圍欄企吓，當行街。", "我去圍欄站站，當逛街。"]]
+702	[]件衫爛晒……我返去補吓先。	@outpost/mv_war.gd:180 +0	const L_DIE := [["件衫爛晒……我返去補吓先。", "衣服爛了……我先回去補補。"], ["我散住先，聽日再嚟。", "我先散了，明天再來。"], ["紙紮嘢，唔經打㗎。", "紙紮的，不耐打的。"]]
+703	[]衣服爛了……我先回去補補。	@outpost/mv_war.gd:180 +0	const L_DIE := [["件衫爛晒……我返去補吓先。", "衣服爛了……我先回去補補。"], ["我散住先，聽日再嚟。", "我先散了，明天再來。"], ["紙紮嘢，唔經打㗎。", "紙紮的，不耐打的。"]]
+704	[]我先撤了，明天再來。|yue:我散住先，聽日再嚟。	@outpost/mv_war.gd:180 +0	const L_DIE := [["件衫爛晒……我返去補吓先。", "衣服爛了……我先回去補補。"], ["我散住先，聽日再嚟。", "我先散了，明天再來。"], ["紙紮嘢，唔經打㗎。", "紙紮的，不耐打的。"]]
+705	[]我先散了，明天再來。	@outpost/mv_war.gd:180 +0	const L_DIE := [["件衫爛晒……我返去補吓先。", "衣服爛了……我先回去補補。"], ["我散住先，聽日再嚟。", "我先散了，明天再來。"], ["紙紮嘢，唔經打㗎。", "紙紮的，不耐打的。"]]
+706	[]紙紮的東西，不耐打的。|yue:紙紮嘢，唔經打㗎。	@outpost/mv_war.gd:180 +0	const L_DIE := [["件衫爛晒……我返去補吓先。", "衣服爛了……我先回去補補。"], ["我散住先，聽日再嚟。", "我先散了，明天再來。"], ["紙紮嘢，唔經打㗎。", "紙紮的，不耐打的。"]]
+707	[]紙紮的，不耐打的。	@outpost/mv_war.gd:180 +0	const L_DIE := [["件衫爛晒……我返去補吓先。", "衣服爛了……我先回去補補。"], ["我散住先，聽日再嚟。", "我先散了，明天再來。"], ["紙紮嘢，唔經打㗎。", "紙紮的，不耐打的。"]]
+708	[]這些我先拿走！|yue:呢啲我拎住先！	@outpost/mv_war.gd:181 +1	const L_STEAL := [["呢啲我拎住先！", "這些我先拿走！"], ["冇人睇檔？多謝晒！", "沒人看攤？謝啦！"], ["免費試食！", "免費試吃！"]]
+709	[]沒人顧攤？謝啦！|yue:冇人睇檔？多謝晒！	@outpost/mv_war.gd:181 +0	const L_STEAL := [["呢啲我拎住先！", "這些我先拿走！"], ["冇人睇檔？多謝晒！", "沒人看攤？謝啦！"], ["免費試食！", "免費試吃！"]]
+710	[]沒人看攤？謝啦！	@outpost/mv_war.gd:181 +0	const L_STEAL := [["呢啲我拎住先！", "這些我先拿走！"], ["冇人睇檔？多謝晒！", "沒人看攤？謝啦！"], ["免費試食！", "免費試吃！"]]
+711	[]免費試食！	@outpost/mv_war.gd:181 +0	const L_STEAL := [["呢啲我拎住先！", "這些我先拿走！"], ["冇人睇檔？多謝晒！", "沒人看攤？謝啦！"], ["免費試食！", "免費試吃！"]]
+712	[]免費試吃！	@outpost/mv_war.gd:181 +0	const L_STEAL := [["呢啲我拎住先！", "這些我先拿走！"], ["冇人睇檔？多謝晒！", "沒人看攤？謝啦！"], ["免費試食！", "免費試吃！"]]
+713	[]喂！排咩隊呀，走啦！	@outpost/mv_war.gd:182 +0	const L_SCARE := [["喂！排咩隊呀，走啦！", "喂！排什麼隊，走啦！"], ["嘩——（扮嘢）", "哇——（裝神弄鬼）"]]
+714	[]喂！排什麼隊，走啦！	@outpost/mv_war.gd:182 +0	const L_SCARE := [["喂！排咩隊呀，走啦！", "喂！排什麼隊，走啦！"], ["嘩——（扮嘢）", "哇——（裝神弄鬼）"]]
+715	[]哇——（裝神弄鬼）|yue:嘩——（扮嘢）	@outpost/mv_war.gd:182 +1	const L_SCARE := [["喂！排咩隊呀，走啦！", "喂！排什麼隊，走啦！"], ["嘩——（扮嘢）", "哇——（裝神弄鬼）"]]
+716	[]告急|yue:war_exp_t	@outpost/mv_war.gd:581 +2	return {"stage": {"name": nm + T("war_exp_t", "告急", "告急"), "p": p, "en": en, "boss": boss}, "bg": bg, "sid": T("war_exp_sid", "出征", "出征") + "·%d" % (ci + 1)}
+717	[]出征|yue:war_exp_sid	@outpost/mv_war.gd:581 +1	return {"stage": {"name": nm + T("war_exp_t", "告急", "告急"), "p": p, "en": en, "boss": boss}, "bg": bg, "sid": T("war_exp_sid", "出征", "出征") + "·%d" % (ci + 1)}
+718	[]至少要派一位鬼怪出陣（去「鬼怪」頁揀隊）|yue:war_noteam	@outpost/mv_war.gd:589 +0	if fx != null: J.mc(fx, "toast", [T("war_noteam", "至少要派一位鬼怪出陣（去「鬼怪」頁揀隊）", "至少要派一位鬼怪出陣（去「鬼怪」頁選隊）")])
+719	[yue_only]你唔喺度嗰陣嚟咗 %d 波鬼潮|yue:war_off_a	@outpost/mv_war.gd:675 +0	sc._banner_set(T("war_off_a", "你唔喺度嗰陣嚟咗 %d 波鬼潮", "你不在時來了 %d 波鬼潮") % int(n.waves),
+720	[placeholder]你不在時來了 %d 波鬼潮	@outpost/mv_war.gd:675 +0	sc._banner_set(T("war_off_a", "你唔喺度嗰陣嚟咗 %d 波鬼潮", "你不在時來了 %d 波鬼潮") % int(n.waves),
+721	[placeholder]影響力 %d → %d|yue:war_off_b	@outpost/mv_war.gd:676 +1	T("war_off_b", "影響力 %d → %d", "影響力 %d → %d") % [int(n.from), int(n.to)], 3.0)
+722	[placeholder]出征凱旋！影響力 +%d|yue:war_exp_win	@outpost/mv_war.gd:678 +1	sc._banner_set(T("war_exp_win", "出征凱旋！影響力 +%d", "出征凱旋！影響力 +%d") % int(n.d), T("war_exp_win_b", "孤魂執包袱走人", "孤魂捲鋪蓋走人"), 3.0)
+723	[]孤魂執包袱走人|yue:war_exp_win_b	@outpost/mv_war.gd:678 +0	sc._banner_set(T("war_exp_win", "出征凱旋！影響力 +%d", "出征凱旋！影響力 +%d") % int(n.d), T("war_exp_win_b", "孤魂執包袱走人", "孤魂捲鋪蓋走人"), 3.0)
+724	[]孤魂捲鋪蓋走人	@outpost/mv_war.gd:678 +0	sc._banner_set(T("war_exp_win", "出征凱旋！影響力 +%d", "出征凱旋！影響力 +%d") % int(n.d), T("war_exp_win_b", "孤魂執包袱走人", "孤魂捲鋪蓋走人"), 3.0)
+725	[]出征失手|yue:war_exp_lose	@outpost/mv_war.gd:681 +0	sc._banner_set(T("war_exp_lose", "出征失手", "出征失利"), T("war_exp_lose_b", "執好隊再嚟過", "整好隊伍再來"), 2.6)
+726	[yue_only]執好隊再嚟過|yue:war_exp_lose_b	@outpost/mv_war.gd:681 +0	sc._banner_set(T("war_exp_lose", "出征失手", "出征失利"), T("war_exp_lose_b", "執好隊再嚟過", "整好隊伍再來"), 2.6)
+727	[]出征失利	@outpost/mv_war.gd:681 +0	sc._banner_set(T("war_exp_lose", "出征失手", "出征失利"), T("war_exp_lose_b", "執好隊再嚟過", "整好隊伍再來"), 2.6)
+728	[]整好隊伍再來	@outpost/mv_war.gd:681 +0	sc._banner_set(T("war_exp_lose", "出征失手", "出征失利"), T("war_exp_lose_b", "執好隊再嚟過", "整好隊伍再來"), 2.6)
+729	[]義勇軍|yue:war_vol	@outpost/mv_war.gd:685 +2	sc._bubble(e.pos + Vector2(-60, -50), str(e.line), T("war_vol", "義勇軍", "義勇軍"), 2.6)
+730	[]退休返屋企|yue:war_retire	@outpost/mv_war.gd:688 +0	sc._float(e.pos, T("war_retire", "退休返屋企", "退休回家"), Color("#e8dcc4"), 15, 1.4)
+731	[]退休回家	@outpost/mv_war.gd:688 +0	sc._float(e.pos, T("war_retire", "退休返屋企", "退休回家"), Color("#e8dcc4"), 15, 1.4)
+732	[yue_only]義勇軍散咗　影響力 %d|yue:war_vdie	@outpost/mv_war.gd:691 +0	sc._float(e.pos, T("war_vdie", "義勇軍散咗　影響力 %d", "義勇軍散了　影響力 %d") % int(e.d), Color("#ffb0a0"), 15, 1.6)
+733	[placeholder]義勇軍散了　影響力 %d	@outpost/mv_war.gd:691 +0	sc._float(e.pos, T("war_vdie", "義勇軍散咗　影響力 %d", "義勇軍散了　影響力 %d") % int(e.d), Color("#ffb0a0"), 15, 1.6)
+734	[yue_only]畀孤魂偷咗 %s 件！|yue:war_steal	@outpost/mv_war.gd:695 +0	sc._float(e.pos, T("war_steal", "畀孤魂偷咗 %s 件！", "被孤魂偷了 %s 件！") % MD.fmt(e.n), Color("#ffb0a0"), 16, 1.5)
+735	[placeholder]被孤魂偷了 %s 件！	@outpost/mv_war.gd:695 +0	sc._float(e.pos, T("war_steal", "畀孤魂偷咗 %s 件！", "被孤魂偷了 %s 件！") % MD.fmt(e.n), Color("#ffb0a0"), 16, 1.5)
+736	[yue_only]孤魂嚇走咗客！|yue:war_scare	@outpost/mv_war.gd:699 +0	sc._float(e.pos, T("war_scare", "孤魂嚇走咗客！", "孤魂嚇跑了客人！"), Color("#ffb0a0"), 16, 1.5)
+737	[]孤魂嚇跑了客人！	@outpost/mv_war.gd:699 +0	sc._float(e.pos, T("war_scare", "孤魂嚇走咗客！", "孤魂嚇跑了客人！"), Color("#ffb0a0"), 16, 1.5)
+738	[yue_only]圍欄外面好嘈……鬼潮就嚟！|yue:war_warn	@outpost/mv_war.gd:702 +0	if not e.has("said"): sc._float(sc.s2w(Vector2(195, sc.top_pad + HUD_H + 90)), T("war_warn", "圍欄外面好嘈……鬼潮就嚟！", "圍欄外很吵……鬼潮快來了！"), Color("#ffd27a"), 17, 2.2)
+739	[]圍欄外很吵……鬼潮快來了！	@outpost/mv_war.gd:702 +0	if not e.has("said"): sc._float(sc.s2w(Vector2(195, sc.top_pad + HUD_H + 90)), T("war_warn", "圍欄外面好嘈……鬼潮就嚟！", "圍欄外很吵……鬼潮快來了！"), Color("#ffd27a"), 17, 2.2)
+740	[yue_only]鬼潮嚟喇！|yue:war_wave_a	@outpost/mv_war.gd:704 +0	sc._banner_set(T("war_wave_a", "鬼潮嚟喇！", "鬼潮來了！"), T("war_wave_b", "%d 隻孤魂衝圍欄", "%d 隻孤魂衝圍欄") % int(e.n), 2.4)
+741	[placeholder]%d 隻孤魂衝圍欄|yue:war_wave_b	@outpost/mv_war.gd:704 +1	sc._banner_set(T("war_wave_a", "鬼潮嚟喇！", "鬼潮來了！"), T("war_wave_b", "%d 隻孤魂衝圍欄", "%d 隻孤魂衝圍欄") % int(e.n), 2.4)
+742	[]鬼潮來了！	@outpost/mv_war.gd:704 +0	sc._banner_set(T("war_wave_a", "鬼潮嚟喇！", "鬼潮來了！"), T("war_wave_b", "%d 隻孤魂衝圍欄", "%d 隻孤魂衝圍欄") % int(e.n), 2.4)
+743	[]守住喇！影響力 +%d|yue:war_won_a	@outpost/mv_war.gd:707 +0	sc._banner_set(T("war_won_a", "守住喇！影響力 +%d", "守住了！影響力 +%d") % int(e.d), "+" + MD.fmt(e.coins) + " " + T("coin", "冥幣", "冥幣"), 2.4)
+744	[placeholder]守住了！影響力 +%d	@outpost/mv_war.gd:707 +0	sc._banner_set(T("war_won_a", "守住喇！影響力 +%d", "守住了！影響力 +%d") % int(e.d), "+" + MD.fmt(e.coins) + " " + T("coin", "冥幣", "冥幣"), 2.4)
+745	[yue_only]畀鬼潮衝咗入嚟|yue:war_lost_a	@outpost/mv_war.gd:710 +0	sc._banner_set(T("war_lost_a", "畀鬼潮衝咗入嚟", "被鬼潮衝了進來"), T("war_lost_b", "影響力 %d", "影響力 %d") % int(e.d), 2.6)
+746	[placeholder]影響力 %d|yue:war_lost_b	@outpost/mv_war.gd:710 +1	sc._banner_set(T("war_lost_a", "畀鬼潮衝咗入嚟", "被鬼潮衝了進來"), T("war_lost_b", "影響力 %d", "影響力 %d") % int(e.d), 2.6)
+747	[]被鬼潮衝了進來	@outpost/mv_war.gd:710 +0	sc._banner_set(T("war_lost_a", "畀鬼潮衝咗入嚟", "被鬼潮衝了進來"), T("war_lost_b", "影響力 %d", "影響力 %d") % int(e.d), 2.6)
+748	[]告急！|yue:war_alarm_a	@outpost/mv_war.gd:713 +1	sc._banner_set(T("war_alarm_a", "告急！", "告急！"), T("war_alarm_b", "影響力跌穿 %d，孤魂想霸檔", "影響力跌破 %d，孤魂想霸攤") % int(ALARM), 2.8)
+749	[]影響力跌穿 %d，孤魂想霸檔|yue:war_alarm_b	@outpost/mv_war.gd:713 +0	sc._banner_set(T("war_alarm_a", "告急！", "告急！"), T("war_alarm_b", "影響力跌穿 %d，孤魂想霸檔", "影響力跌破 %d，孤魂想霸攤") % int(ALARM), 2.8)
+750	[placeholder]影響力跌破 %d，孤魂想霸攤	@outpost/mv_war.gd:713 +0	sc._banner_set(T("war_alarm_a", "告急！", "告急！"), T("war_alarm_b", "影響力跌穿 %d，孤魂想霸檔", "影響力跌破 %d，孤魂想霸攤") % int(ALARM), 2.8)
+751	[yue_only]有檔畀孤魂霸咗！|yue:war_occ_a	@outpost/mv_war.gd:718 +0	sc._banner_set(T("war_occ_a", "有檔畀孤魂霸咗！", "有攤位被孤魂霸佔！"), stn + MD.T(MD.st_def(str(e.sid)).get("n")) + T("war_occ_b", "：撳孤魂打走佢哋", "：點孤魂把它們打跑"), 2.8)
+752	[yue_only]：撳孤魂打走佢哋|yue:war_occ_b	@outpost/mv_war.gd:718 +0	sc._banner_set(T("war_occ_a", "有檔畀孤魂霸咗！", "有攤位被孤魂霸佔！"), stn + MD.T(MD.st_def(str(e.sid)).get("n")) + T("war_occ_b", "：撳孤魂打走佢哋", "：點孤魂把它們打跑"), 2.8)
+753	[]有攤位被孤魂霸佔！	@outpost/mv_war.gd:718 +0	sc._banner_set(T("war_occ_a", "有檔畀孤魂霸咗！", "有攤位被孤魂霸佔！"), stn + MD.T(MD.st_def(str(e.sid)).get("n")) + T("war_occ_b", "：撳孤魂打走佢哋", "：點孤魂把它們打跑"), 2.8)
+754	[]：點孤魂把它們打跑	@outpost/mv_war.gd:718 +0	sc._banner_set(T("war_occ_a", "有檔畀孤魂霸咗！", "有攤位被孤魂霸佔！"), stn + MD.T(MD.st_def(str(e.sid)).get("n")) + T("war_occ_b", "：撳孤魂打走佢哋", "：點孤魂把它們打跑"), 2.8)
+755	[]孤魂打走晒！|yue:war_free_a	@outpost/mv_war.gd:720 +0	sc._banner_set(T("war_free_a", "孤魂打走晒！", "孤魂全被打跑！"), MD.T(MD.st_def(str(e.sid)).get("n")) + T("war_free_b", "　復工", "　復工"), 2.6)
+756	[]　復工|yue:war_free_b	@outpost/mv_war.gd:720 +1	sc._banner_set(T("war_free_a", "孤魂打走晒！", "孤魂全被打跑！"), MD.T(MD.st_def(str(e.sid)).get("n")) + T("war_free_b", "　復工", "　復工"), 2.6)
+757	[]孤魂全被打跑！	@outpost/mv_war.gd:720 +0	sc._banner_set(T("war_free_a", "孤魂打走晒！", "孤魂全被打跑！"), MD.T(MD.st_def(str(e.sid)).get("n")) + T("war_free_b", "　復工", "　復工"), 2.6)
+758	[]遊魂兵巡街，趕走晒！|yue:mk_patrol	@outpost/mv_war.gd:724 +0	sc._float(e.pos, T("mk_patrol", "遊魂兵巡街，趕走晒！", "遊魂兵巡街，全部趕走！"), Color("#9fe39a"), 16, 1.8)
+759	[]遊魂兵巡街，全部趕走！	@outpost/mv_war.gd:724 +0	sc._float(e.pos, T("mk_patrol", "遊魂兵巡街，趕走晒！", "遊魂兵巡街，全部趕走！"), Color("#9fe39a"), 16, 1.8)
+760	[]告急解除|yue:war_calm	@outpost/mv_war.gd:726 +1	sc._float(sc.s2w(Vector2(195, sc.top_pad + HUD_H + 90)), T("war_calm", "告急解除", "告急解除"), Color("#9fe39a"), 18, 1.8)
+761	[]義勇|yue:war_vol_tag	@outpost/mv_war.gd:758 +1	if r.st == "post": sc._txt(ctx, T("war_vol_tag", "義勇", "義勇"), p.x, p.y + 12, 14, Color("#bff0a0"), "center", 900, 4)
+762	[yue_only]畀孤魂霸咗|yue:war_occ_tag	@outpost/mv_war.gd:770 +0	var s1 = T("war_occ_tag", "畀孤魂霸咗", "被孤魂霸佔") + ("　×%d" % n if n > 0 else "")
+763	[]被孤魂霸佔	@outpost/mv_war.gd:770 +0	var s1 = T("war_occ_tag", "畀孤魂霸咗", "被孤魂霸佔") + ("　×%d" % n if n > 0 else "")
+764	[yue_only]孤魂行緊過嚟……|yue:war_occ_go	@outpost/mv_war.gd:771 +0	var s2 = T("war_occ_go", "孤魂行緊過嚟……", "孤魂正走過來……") if gone > 0 else T("war_occ_tag3", "撳孤魂打走佢哋", "點孤魂把它們打跑")
+765	[yue_only]撳孤魂打走佢哋|yue:war_occ_tag3	@outpost/mv_war.gd:771 +0	var s2 = T("war_occ_go", "孤魂行緊過嚟……", "孤魂正走過來……") if gone > 0 else T("war_occ_tag3", "撳孤魂打走佢哋", "點孤魂把它們打跑")
+766	[]孤魂正走過來……	@outpost/mv_war.gd:771 +0	var s2 = T("war_occ_go", "孤魂行緊過嚟……", "孤魂正走過來……") if gone > 0 else T("war_occ_tag3", "撳孤魂打走佢哋", "點孤魂把它們打跑")
+767	[]點孤魂把它們打跑	@outpost/mv_war.gd:771 +0	var s2 = T("war_occ_go", "孤魂行緊過嚟……", "孤魂正走過來……") if gone > 0 else T("war_occ_tag3", "撳孤魂打走佢哋", "點孤魂把它們打跑")
+768	[]大佬・%s|yue:war_boss	@outpost/mv_war.gd:796 +0	sc._txt(ctx, T("war_boss", "大佬・%s", "老大・%s") % nm, f.pos.x, y - 108, 15, Color("#ffd27a"), "center", 900, 4)
+769	[placeholder]老大・%s	@outpost/mv_war.gd:796 +0	sc._txt(ctx, T("war_boss", "大佬・%s", "老大・%s") % nm, f.pos.x, y - 108, 15, Color("#ffd27a"), "center", 900, 4)
+770	[]影響力|yue:war_inf	@outpost/mv_war.gd:817 +1	var lab = T("war_inf", "影響力", "影響力")
+771	[placeholder]義勇軍 %d/%d|yue:war_vols	@outpost/mv_war.gd:828 +1	var s2 = T("war_vols", "義勇軍 %d/%d", "義勇軍 %d/%d") % [w.vol.size(), VOL_MAX]
+772	[placeholder]鬼潮中 剩%d隻 %d秒|yue:war_wave_on	@outpost/mv_war.gd:833 +1	s3 = T("war_wave_on", "鬼潮中 剩%d隻 %d秒", "鬼潮中 剩%d隻 %d秒") % [left + wave.q.size(), int(maxf(0.0, WAVE_TIME - wave.t))]
+773	[yue_only]野外未開：冇鬼潮|yue:war_wave_off	@outpost/mv_war.gd:834 +0	elif not load("res://game/zone/zone_data.gd").wild_open(): s3 = T("war_wave_off", "野外未開：冇鬼潮", "野外未開：沒有鬼潮")
+774	[]野外未開：沒有鬼潮	@outpost/mv_war.gd:834 +0	elif not load("res://game/zone/zone_data.gd").wild_open(): s3 = T("war_wave_off", "野外未開：冇鬼潮", "野外未開：沒有鬼潮")
+775	[placeholder]鬼潮 %s|yue:war_wave_in	@outpost/mv_war.gd:835 +1	else: s3 = T("war_wave_in", "鬼潮 %s", "鬼潮 %s") % sc._mmss(maxf(0.0, J.num(w.wave_t)))
+776	[]新手保護（打低餓鬼王之前）|yue:war_newbie2	@outpost/mv_war.gd:839 +0	if ob_ch1() and J.num(w.t0) >= PACE.newbie_s(): sc._txt(ctx, T("war_newbie2", "新手保護（打低餓鬼王之前）", "新手保護（打倒餓鬼王之前）"), 10, y + 31, 14, Color("#9fd8ff"), "left", 900,
+777	[]新手保護（打倒餓鬼王之前）	@outpost/mv_war.gd:839 +0	if ob_ch1() and J.num(w.t0) >= PACE.newbie_s(): sc._txt(ctx, T("war_newbie2", "新手保護（打低餓鬼王之前）", "新手保護（打倒餓鬼王之前）"), 10, y + 31, 14, Color("#9fd8ff"), "left", 900,
+778	[placeholder]新手保護 %s|yue:war_newbie	@outpost/mv_war.gd:840 +1	else: sc._txt(ctx, T("war_newbie", "新手保護 %s", "新手保護 %s") % sc._mmss(maxf(0.0, PACE.newbie_s() - J.num(w.t0))), 10, y + 31, 14, Color("#9fd8ff"), "left", 900, 4)
+779	[]親自出征|yue:war_exp_btn	@outpost/mv_war.gd:847 +1	sc._txt(ctx, T("war_alarm_tag", "告急", "告急") + "！" + T("war_exp_btn", "親自出征", "親自出征"), cx, py + 18, 19, Color("#fff3e0"), "center", 900, 4, "serif")
+780	[yue_only]或者撳檔度孤魂打走佢哋|yue:war_exp_sub3	@outpost/mv_war.gd:849 +0	if occ_sid() != "": sub = T("war_exp_sub3", "或者撳檔度孤魂打走佢哋", "或點攤位上的孤魂把它們打跑")
+781	[]或點攤位上的孤魂把它們打跑	@outpost/mv_war.gd:849 +0	if occ_sid() != "": sub = T("war_exp_sub3", "或者撳檔度孤魂打走佢哋", "或點攤位上的孤魂把它們打跑")
+782	[]%s 後有檔畀孤魂霸|yue:war_exp_sub	@outpost/mv_war.gd:850 +0	else: sub = T("war_exp_sub", "%s 後有檔畀孤魂霸", "%s 後攤位會被孤魂霸佔") % sc._mmss(maxf(0.0, J.num(w.alarm.t)))
+783	[placeholder]%s 後攤位會被孤魂霸佔	@outpost/mv_war.gd:850 +0	else: sub = T("war_exp_sub", "%s 後有檔畀孤魂霸", "%s 後攤位會被孤魂霸佔") % sc._mmss(maxf(0.0, J.num(w.alarm.t)))
+784	[]掃毛	@outpost/work_anim.gd:100 +2	"brush": [Vector2(-3.6, -24.5), Vector2(3.6, -24.5), Vector2(0, -1), "掃毛"],
+785	[]泵桿底	@outpost/work_anim.gd:102 +1	"pumph": [Vector2(0, 0), Vector2(0, 0), Vector2(0, 1), "泵桿底"],
+786	[]杯口	@outpost/work_anim.gd:103 +0	"cup": [Vector2(-4.4, -16), Vector2(4.4, -16), Vector2(0, -1), "杯口"],
+787	[]鹽筒孔	@outpost/work_anim.gd:104 +0	"shaker": [Vector2(-3, -24), Vector2(3, -24), Vector2(0, -1), "鹽筒孔"],
+788	[]刨底刀口	@outpost/work_anim.gd:105 +0	"plane": [Vector2(-10, 0), Vector2(10, 0), Vector2(0, 1), "刨底刀口"],
+789	[]批咀	@outpost/work_anim.gd:106 +0	"screwdriver": [Vector2(0, -24), Vector2(0, -24), Vector2(0, -1), "批咀"],
+790	[]蒸籠蓋底	@outpost/work_anim.gd:1195 +0	c["face"] = {"a": R * Vector2(-0.12 * H, 0.03 * H), "b": R * Vector2(0.12 * H, 0.03 * H), "n": R.basis_xform(Vector2(0, 1)), "name": "蒸籠蓋底"}; c["ti"] = -1
+791	[]勺口（原圖勺口向右 → 左右翻再轉 90°：勺口向返揸位同程序線稿一樣，倒轉用時柄向後）	@outpost/work_anim.gd:120 +0	"ladle": {"key": "tool_ladle", "grip": [-0.1929, 0.175], "tip": [0.3071, 0.175], "sz": 1.15, "edge": [[0.423, 0.3], [0.423, 0.05], [-1, 0], "勺口（原圖勺口向右 → 左右翻再轉 9
+792	[]掃毛（原圖毛向右 → 旋轉令毛沿軸）	@outpost/work_anim.gd:122 +0	"pbrush": {"key": "tool_pbrush", "grip": [-0.4443, 0.23], "tip": [0.0557, 0.23], "sz": 0.9, "edge": [[0.69, 0.4], [0.69, 0.06], [1, 0], "掃毛（原圖毛向右 → 旋轉令毛沿軸）"]},
+793	[]刀口（刃在右）	@outpost/work_anim.gd:125 +0	"chopper": {"key": "tool_chopper", "grip": [0.3066, 0.8937], "tip": [0.3066, 0.3937], "sz": 1.1, "edge": [[0.565, 0.12], [0.552, 0.55], [0.9996, 0.03], "刀口（刃在右）
+794	[]叉齒（原圖齒向右彎 → 旋轉令齒沿軸）	@outpost/work_anim.gd:127 +0	"fork": {"key": "tool_fork", "grip": [-0.3065, 0.2805], "tip": [0.188, 0.2063], "sz": 1.1, "edge": [[0.63, 0.22], [0.63, 0.06], [0.9889, -0.1483], "叉齒（原圖齒向右彎 →
+795	[]刨底刀口（原圖刨底向右 → 轉 90° 刨底向落）	@outpost/work_anim.gd:128 +0	"plane": {"key": "tool_plane", "grip": [0.7, 0.505], "tip": [0.2, 0.505], "sz": 0.98, "edge": [[0.7, 0.93], [0.7, 0.08], [1, 0], "刨底刀口（原圖刨底向右 → 轉 90° 刨底向落）"]},
+796	[]碌面（原圖直放 → 轉 90° 打橫）	@outpost/work_anim.gd:130 +0	"pin": {"key": "tool_pin", "grip": [0.5067, 0.485], "tip": [0.0067, 0.485], "sz": 1.1, "edge": [[0.59, 0.8], [0.59, 0.17], [1, 0], "碌面（原圖直放 → 轉 90° 打橫）"]},
+797	[]鹽筒孔（原圖筒口向右上 → 旋轉令筒口沿軸）	@outpost/work_anim.gd:131 +0	"shaker": {"key": "tool_shaker", "grip": [0.381, 0.897], "tip": [0.5391, 0.4227], "sz": 1.27, "edge": [[0.5399, 0.12], [0.7201, 0.18], [0.3162, -0.9487], "鹽筒孔（原
+798	[]鋸齒（齒在右）	@outpost/work_anim.gd:132 +0	"saw": {"key": "tool_saw", "grip": [0.4509, 0.927], "tip": [0.4509, 0.427], "sz": 1.19, "edge": [[0.556, 0.08], [0.612, 0.65], [0.9952, -0.0978], "鋸齒（齒在右）"]},
+799	[]批咀（直立向上）	@outpost/work_anim.gd:133 +0	"screwdriver": {"key": "tool_screwdriver", "grip": [0.4988, 0.9737], "tip": [0.4984, 0.4737], "sz": 1.0767, "edge": [[0.498, 0.0449], [0.498, 0.0449], [-0.0008,
+800	[]膠刀鉤口（鉤在右）	@outpost/work_anim.gd:136 +0	"tapper": {"key": "tool_tapper", "grip": [0.341, 0.84], "tip": [0.341, 0.34], "sz": 1, "edge": [[0.585, 0.105], [0.572, 0.075], [0.9806, -0.1961], "膠刀鉤口（鉤在右）"]}
+801	[]杯口（原圖杯口朝右 → 左右翻轉、轉 90°，杯柄在後）|yue:杯口（原圖杯口向右 → 左右翻、轉 90°，柄喺後）	@outpost/work_anim.gd:137 +0	"cup": {"key": "tool_cup", "grip": [0.9017, 0.4985], "tip": [0.4061, 0.432], "sz": 0.9, "edge": [[0.125, 0.73], [0.21, 0.07], [-0.9911, -0.133], "杯口（原圖杯口向右 → 左右
+802	[]斧頭	@outpost/work_anim.gd:51 +0	const TOOL_OF := {"chop": "斧頭", "hack": "柴刀", "split": "柴刀", "poke": "竹竿", "reap": "鐮刀", "crank": "轆轤搖柄", "score": "膠刀", "net": "罾",
+803	[]柴刀	@outpost/work_anim.gd:51 +1	const TOOL_OF := {"chop": "斧頭", "hack": "柴刀", "split": "柴刀", "poke": "竹竿", "reap": "鐮刀", "crank": "轆轤搖柄", "score": "膠刀", "net": "罾",
+804	[]竹竿	@outpost/work_anim.gd:51 +0	const TOOL_OF := {"chop": "斧頭", "hack": "柴刀", "split": "柴刀", "poke": "竹竿", "reap": "鐮刀", "crank": "轆轤搖柄", "score": "膠刀", "net": "罾",
+805	[]鐮刀	@outpost/work_anim.gd:51 +0	const TOOL_OF := {"chop": "斧頭", "hack": "柴刀", "split": "柴刀", "poke": "竹竿", "reap": "鐮刀", "crank": "轆轤搖柄", "score": "膠刀", "net": "罾",
+806	[]轆轤搖柄	@outpost/work_anim.gd:51 +0	const TOOL_OF := {"chop": "斧頭", "hack": "柴刀", "split": "柴刀", "poke": "竹竿", "reap": "鐮刀", "crank": "轆轤搖柄", "score": "膠刀", "net": "罾",
+807	[]膠刀	@outpost/work_anim.gd:51 +0	const TOOL_OF := {"chop": "斧頭", "hack": "柴刀", "split": "柴刀", "poke": "竹竿", "reap": "鐮刀", "crank": "轆轤搖柄", "score": "膠刀", "net": "罾",
+808	[]罾	@outpost/work_anim.gd:51 +0	const TOOL_OF := {"chop": "斧頭", "hack": "柴刀", "split": "柴刀", "poke": "竹竿", "reap": "鐮刀", "crank": "轆轤搖柄", "score": "膠刀", "net": "罾",
+809	[]竹籮	@outpost/work_anim.gd:52 +1	"pick": "竹籮", "scoop": "長柄勺", "saw": "鋸", "knead": "擀麵棍", "dip": "竹簾", "grate": "刨椰凳", "press": "壓膠轆", "twist": "搓繩車",
+810	[]長柄勺	@outpost/work_anim.gd:52 +0	"pick": "竹籮", "scoop": "長柄勺", "saw": "鋸", "knead": "擀麵棍", "dip": "竹簾", "grate": "刨椰凳", "press": "壓膠轆", "twist": "搓繩車",
+811	[]鋸	@outpost/work_anim.gd:52 +0	"pick": "竹籮", "scoop": "長柄勺", "saw": "鋸", "knead": "擀麵棍", "dip": "竹簾", "grate": "刨椰凳", "press": "壓膠轆", "twist": "搓繩車",
+812	[]擀麵棍	@outpost/work_anim.gd:52 +0	"pick": "竹籮", "scoop": "長柄勺", "saw": "鋸", "knead": "擀麵棍", "dip": "竹簾", "grate": "刨椰凳", "press": "壓膠轆", "twist": "搓繩車",
+813	[]竹簾	@outpost/work_anim.gd:52 +0	"pick": "竹籮", "scoop": "長柄勺", "saw": "鋸", "knead": "擀麵棍", "dip": "竹簾", "grate": "刨椰凳", "press": "壓膠轆", "twist": "搓繩車",
+814	[]刨椰凳	@outpost/work_anim.gd:52 +0	"pick": "竹籮", "scoop": "長柄勺", "saw": "鋸", "knead": "擀麵棍", "dip": "竹簾", "grate": "刨椰凳", "press": "壓膠轆", "twist": "搓繩車",
+815	[]壓膠轆	@outpost/work_anim.gd:52 +0	"pick": "竹籮", "scoop": "長柄勺", "saw": "鋸", "knead": "擀麵棍", "dip": "竹簾", "grate": "刨椰凳", "press": "壓膠轆", "twist": "搓繩車",
+816	[]搓繩車	@outpost/work_anim.gd:52 +0	"pick": "竹籮", "scoop": "長柄勺", "saw": "鋸", "knead": "擀麵棍", "dip": "竹簾", "grate": "刨椰凳", "press": "壓膠轆", "twist": "搓繩車",
+817	[]打漿杵	@outpost/work_anim.gd:53 +0	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+818	[]攪棍	@outpost/work_anim.gd:53 +0	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+819	[]鑊鏟＋鐵鑊	@outpost/work_anim.gd:53 +0	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+820	[]大勺	@outpost/work_anim.gd:53 +0	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+821	[]木槌	@outpost/work_anim.gd:53 +0	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+822	[]蒸籠蓋	@outpost/work_anim.gd:53 +0	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+823	[]印仔	@outpost/work_anim.gd:53 +0	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+824	[]葵扇	@outpost/work_anim.gd:53 +1	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+825	[]石磨推柄	@outpost/work_anim.gd:53 +0	"pound": "打漿杵", "stir": "攪棍", "wok": "鑊鏟＋鐵鑊", "ladle": "大勺", "fold": "紙", "forge": "木槌", "steam": "蒸籠蓋", "stamp": "印仔", "fan": "葵扇", "mill": "石磨推柄",
+826	[]禾叉	@outpost/work_anim.gd:54 +0	"fork": "禾叉", "tongs": "鐵夾", "sew": "針", "brush": "漿糊掃", "paint": "油掃", "catch": "竹籮", "pump": "打氣筒", "slice": "鞋底刀",
+827	[]鐵夾	@outpost/work_anim.gd:54 +0	"fork": "禾叉", "tongs": "鐵夾", "sew": "針", "brush": "漿糊掃", "paint": "油掃", "catch": "竹籮", "pump": "打氣筒", "slice": "鞋底刀",
+828	[]針	@outpost/work_anim.gd:54 +0	"fork": "禾叉", "tongs": "鐵夾", "sew": "針", "brush": "漿糊掃", "paint": "油掃", "catch": "竹籮", "pump": "打氣筒", "slice": "鞋底刀",
+829	[]漿糊掃	@outpost/work_anim.gd:54 +0	"fork": "禾叉", "tongs": "鐵夾", "sew": "針", "brush": "漿糊掃", "paint": "油掃", "catch": "竹籮", "pump": "打氣筒", "slice": "鞋底刀",
+830	[]油掃	@outpost/work_anim.gd:54 +0	"fork": "禾叉", "tongs": "鐵夾", "sew": "針", "brush": "漿糊掃", "paint": "油掃", "catch": "竹籮", "pump": "打氣筒", "slice": "鞋底刀",
+831	[]打氣筒	@outpost/work_anim.gd:54 +0	"fork": "禾叉", "tongs": "鐵夾", "sew": "針", "brush": "漿糊掃", "paint": "油掃", "catch": "竹籮", "pump": "打氣筒", "slice": "鞋底刀",
+832	[]鞋底刀	@outpost/work_anim.gd:54 +0	"fork": "禾叉", "tongs": "鐵夾", "sew": "針", "brush": "漿糊掃", "paint": "油掃", "catch": "竹籮", "pump": "打氣筒", "slice": "鞋底刀",
+833	[]鋼杯	@outpost/work_anim.gd:55 +0	"pull": "鋼杯", "salt": "鹽筒", "plane": "木刨", "screw": "螺絲批"}
+834	[]鹽筒	@outpost/work_anim.gd:55 +0	"pull": "鋼杯", "salt": "鹽筒", "plane": "木刨", "screw": "螺絲批"}
+835	[]木刨	@outpost/work_anim.gd:55 +0	"pull": "鋼杯", "salt": "鹽筒", "plane": "木刨", "screw": "螺絲批"}
+836	[]螺絲批	@outpost/work_anim.gd:55 +0	"pull": "鋼杯", "salt": "鹽筒", "plane": "木刨", "screw": "螺絲批"}
+837	[]罾（網口垂落）	@outpost/work_anim.gd:785 +0	c["face"] = {"a": tip, "b": tip, "n": Vector2(0, 1), "name": "罾（網口垂落）"}; c["ti"] = -1
+838	[]斧刃（斧頭較闊、外張嗰邊）	@outpost/work_anim.gd:80 +0	"axe": [Vector2(0.96, 0.12), Vector2(0.96, 0.33), Vector2(1, 0), "斧刃（斧頭較闊、外張嗰邊）"],
+839	[]鐮刃（彎內側）	@outpost/work_anim.gd:81 +0	"sickle": [Vector2(0.55, 0.217), Vector2(0.85, 0.242), Vector2(0, 1), "鐮刃（彎內側）"],
+840	[]槌面（槌頭平面）	@outpost/work_anim.gd:82 +0	"mallet": [Vector2(0.98, 0.13), Vector2(0.98, 0.36), Vector2(1, 0), "槌面（槌頭平面）"],
+841	[]刀口（有缺口嗰邊）	@outpost/work_anim.gd:83 +0	"chopper": [Vector2(7.1, -20.5), Vector2(6.2, -9.0), Vector2(1, -0.07), "刀口（有缺口嗰邊）"],
+842	[]鋸齒	@outpost/work_anim.gd:84 +0	"saw": [Vector2(3.8, -7.9), Vector2(3.8, -24.2), Vector2(1, 0), "鋸齒"],
+843	[]膠刀鉤口	@outpost/work_anim.gd:85 +0	"tapper": [Vector2(6.0, -19.4), Vector2(5.4, -16.6), Vector2(1, -0.2), "膠刀鉤口"],
+844	[]竿頭	@outpost/work_anim.gd:86 +0	"pole": [Vector2(0, -24), Vector2(0, -24), Vector2(0, -1), "竿頭"],
+845	[]勺口	@outpost/work_anim.gd:87 +0	"ladle": [Vector2(-4.8, -17), Vector2(4.8, -17), Vector2(0, 1), "勺口"],
+846	[]攪板頭	@outpost/work_anim.gd:88 +1	"paddle": [Vector2(-2.6, -25), Vector2(2.6, -25), Vector2(0, -1), "攪板頭"],
+847	[]杵頭	@outpost/work_anim.gd:89 +1	"pestle": [Vector2(-3.4, -25), Vector2(3.4, -25), Vector2(0, -1), "杵頭"],
+848	[]印面	@outpost/work_anim.gd:90 +1	"stamp": [Vector2(-5, -1), Vector2(5, -1), Vector2(0, 1), "印面"],
+849	[]扇面	@outpost/work_anim.gd:91 +1	"fan": [Vector2(0, -11), Vector2(0, -23), Vector2(1, 0), "扇面"],
+850	[]碌面	@outpost/work_anim.gd:92 +0	"pin": [Vector2(-10, 2.2), Vector2(10, 2.2), Vector2(0, 1), "碌面"],
+851	[]搖柄軸頭	@outpost/work_anim.gd:93 +0	"crank": [Vector2(0, 0), Vector2(0, 0), Vector2(0, 1), "搖柄軸頭"],
+852	[]竹簾面	@outpost/work_anim.gd:939 +0	c["face"] = {"a": R * Vector2(-0.15 * H, -0.018 * H), "b": R * Vector2(0.15 * H, -0.018 * H), "n": R.basis_xform(Vector2(0, -1)), "name": "竹簾面"}; c["ti"] = -1
+853	[]籮口	@outpost/work_anim.gd:94 +0	"basket": [Vector2(-9, -12), Vector2(9, -12), Vector2(0, -1), "籮口"],
+854	[]鏟口	@outpost/work_anim.gd:95 +1	"spatula": [Vector2(-6, -23), Vector2(6, -23), Vector2(0, -1), "鏟口"],
+855	[]推柄頭	@outpost/work_anim.gd:96 +0	"bar": [Vector2(0, -24), Vector2(0, -24), Vector2(0, -1), "推柄頭"],
+856	[]椰肉切面	@outpost/work_anim.gd:969 +0	c["face"] = {"a": R * Vector2(-0.055 * H, 0), "b": R * Vector2(0.055 * H, 0), "n": R.basis_xform(Vector2(0, 1)), "name": "椰肉切面"}; c["ti"] = -1
+857	[]叉齒	@outpost/work_anim.gd:97 +0	"fork": [Vector2(-3.4, -25), Vector2(3.4, -25), Vector2(0, -1), "叉齒"],
+858	[]夾嘴	@outpost/work_anim.gd:98 +1	"tongs": [Vector2(-1.4, -24), Vector2(1.4, -24), Vector2(0, -1), "夾嘴"],
+859	[]針尖	@outpost/work_anim.gd:99 +1	"needle": [Vector2(0, -24), Vector2(0, -24), Vector2(0, -1), "針尖"],
+860	[concat_fragment,placeholder]%s：嚇氣未滿	@patrol/pt_hud.gd:190 +0	else: run.jm("Fx", "toast", ["%s：嚇氣未滿" % uu.name]))
+861	[concat_fragment,placeholder]地頭・%s%s	@patrol/pt_hud.gd:211 +0	zone_l.text = "地頭・%s%s" % [run.N.TNAME[run.ci][run.MAP.ter_of(z)], "（已拿下）" if run.king_done(run.MAP.ter_of(z)) else ""]
+862	[]（已拿下）	@patrol/pt_hud.gd:211 +0	zone_l.text = "地頭・%s%s" % [run.N.TNAME[run.ci][run.MAP.ter_of(z)], "（已拿下）" if run.king_done(run.MAP.ter_of(z)) else ""]
+863	[concat_fragment,placeholder]冥幣 %s　壽包 %s　	@patrol/pt_hud.gd:218 +0	var s = "冥幣 %s　壽包 %s　" % [run.fmt(run.S.res.coins), run.fmt(run.S.res.buns)]
+864	[concat_fragment,placeholder]部門 %d/%d	@patrol/pt_hud.gd:220 +0	s += "部門 %d/%d" % [crew, crew_all]
+865	[concat_fragment]　[color=#ffd84a]連巡 ×%.2f[/color]	@patrol/pt_hud.gd:221 +0	if run.streak > 4: s += "　[color=#ffd84a]連巡 ×%.2f[/color]" % (1 + minf(1, run.streak * 0.01))
+866	[]技能：手動	@patrol/pt_hud.gd:223 +0	auto_b.text = "技能：手動" if p.get("autoSk") == false else "技能：自動"
+867	[]技能：自動	@patrol/pt_hud.gd:223 +0	auto_b.text = "技能：手動" if p.get("autoSk") == false else "技能：自動"
+868	[]釘子戶	@patrol/pt_hud.gd:264 +0	tg.add_child(_lbl("釘子戶", 11, Color.WHITE)); tg.size_flags_vertical = Control.SIZE_SHRINK_CENTER; nm.add_child(tg)
+869	[concat_fragment,placeholder]%s・靈體不穩	@patrol/pt_hud.gd:266 +0	nb.add_child(_lbl("%s・靈體不穩" % f.name, 12, fc, "sans", 800))
+870	[concat_fragment,placeholder]冥幣＋%s	@patrol/pt_hud.gd:270 +0	var b1 = _two_line_btn("送去投胎", "冥幣＋%s" % f.mat, ""); b1.pressed.connect(func(): run.resolve_down(v, "soul")); bb.add_child(b1)
+871	[concat_fragment,placeholder]壽包 %d%s	@patrol/pt_hud.gd:271 +0	var sub = ("壽包 %d%s" % [I.cost, "・對症" if I.fear else ""]) if I.ok else I.why
+872	[]・對症	@patrol/pt_hud.gd:271 +0	var sub = ("壽包 %d%s" % [I.cost, "・對症" if I.fear else ""]) if I.ok else I.why
+873	[concat_fragment,placeholder]遞合約 %s	@patrol/pt_hud.gd:272 +0	var b2 = _two_line_btn("遞合約 %s" % (("%d%%" % I.ch) if I.has("ch") else ""), sub, "gold"); b2.disabled = not I.ok; b2.pressed.connect(func(): run.resolve_down(v,
+874	[]阿福倒下了	@patrol/pt_hud.gd:293 +0	var h2 = _lbl("阿福倒下了" if died else "收工", 22, Color("#7a1a10"), "serif", 900); h2.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; vb.add_child(h2)
+875	[concat_fragment,placeholder]擊倒 %d　收編 %d	@patrol/pt_hud.gd:297 +0	var lines = ["擊倒 %d　收編 %d" % [l.kills, l.rec], "冥幣 +%s　好評 +%s" % [run.fmt(l.coins), run.fmt(l.exp)]]
+876	[concat_fragment,placeholder]冥幣 +%s　好評 +%s	@patrol/pt_hud.gd:297 +0	var lines = ["擊倒 %d　收編 %d" % [l.kills, l.rec], "冥幣 +%s　好評 +%s" % [run.fmt(l.coins), run.fmt(l.exp)]]
+877	[concat_fragment,placeholder]合約工資：壽包 -%d	@patrol/pt_hud.gd:302 +0	if l.buns: var bl = _lbl("合約工資：壽包 -%d" % l.buns, 14, UIKit.INKTXT); bl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; vb.add_child(bl)
+878	[]材料和冥幣全部保留。	@patrol/pt_hud.gd:303 +0	var dl = _lbl(("材料和冥幣全部保留。" if died else "") + "部門回村休息，過勞會慢慢恢復。", 12.5, UIKit.INKDIM); dl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; dl.autowrap_mode =
+879	[concat_fragment]部門回村休息，過勞會慢慢恢復。	@patrol/pt_hud.gd:303 +0	var dl = _lbl(("材料和冥幣全部保留。" if died else "") + "部門回村休息，過勞會慢慢恢復。", 12.5, UIKit.INKDIM); dl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER; dl.autowrap_mode =
+880	[concat_fragment,placeholder]地頭 %d/9　地標 %d/%d　殘頁 %d/%d　寶藏 %d/16　暗路 %d/5	@patrol/pt_hud.gd:420 +0	var st = _lbl("地頭 %d/9　地標 %d/%d　殘頁 %d/%d　寶藏 %d/16　暗路 %d/5" % [kn, rs.lm.size(), run.N.LMNAME[run.ci].size(), rs.pg.size(), run.page_ghosts().size(), rs.ca.size(
+881	[][color=#ff4a6a]■[/color]主線　[color=#c77dff]■[/color]地頭王　[color=#7dffc0]■[/color]秘境／暗路　[color=#e8d29a]■[/color]地標　[color=#3fa36a]■[/color]地鐵站　[color=#ffd69a]■[/color]茶水間	@patrol/pt_hud.gd:424 +0	var key = UIKit.rich("[color=#ff4a6a]■[/color]主線　[color=#c77dff]■[/color]地頭王　[color=#7dffc0]■[/color]秘境／暗路　[color=#e8d29a]■[/color]地標　[color=#3fa36a]■[/color]地鐵
+882	[]畫大餅	@patrol/pt_hud.gd:80 +0	pie_b = _round_btn("畫大餅", 58, false, func(): run.pie()); add_child(pie_b)
+883	[]衝刺	@patrol/pt_hud.gd:81 +0	dash_b = _round_btn("衝刺", 74, true, func(): run.dash()); add_child(dash_b)
+884	[]各位！做完今晚，年底分紅一定有！（應該）|yue:各位！做完今晚，年尾分紅一定有！（應該）	@patrol/pt_run.gd:1044 +0	var lines = [["阿福", T("各位！做完今晚，年尾分紅一定有！（應該）", "各位！做完今晚，年底分紅一定有！（應該）")], ["阿福", T("公司好睇好你哋㗎！（我估）", "公司很看好你們的！（我猜）")], ["阿福", T("呢個 project 做完，大家升職！（未批）", "這個 pro
+885	[]公司很看好你們的！（我猜）|yue:公司好睇好你哋㗎！（我估）	@patrol/pt_run.gd:1044 +0	var lines = [["阿福", T("各位！做完今晚，年尾分紅一定有！（應該）", "各位！做完今晚，年底分紅一定有！（應該）")], ["阿福", T("公司好睇好你哋㗎！（我估）", "公司很看好你們的！（我猜）")], ["阿福", T("呢個 project 做完，大家升職！（未批）", "這個 pro
+886	[]這個 project 做完，大家升職！（還沒批）|yue:呢個 project 做完，大家升職！（未批）	@patrol/pt_run.gd:1044 +0	var lines = [["阿福", T("各位！做完今晚，年尾分紅一定有！（應該）", "各位！做完今晚，年底分紅一定有！（應該）")], ["阿福", T("公司好睇好你哋㗎！（我估）", "公司很看好你們的！（我猜）")], ["阿福", T("呢個 project 做完，大家升職！（未批）", "這個 pro
+887	[concat_fragment,placeholder]<b>%s</b>：%s　全隊攻擊 +30%%	@patrol/pt_run.gd:1045 +0	var l = lines[randi() % lines.size()]; msg("<b>%s</b>：%s　全隊攻擊 +30%%" % [l[0], l[1]], 2.5); snd("gong")
+888	[]倒下	@patrol/pt_run.gd:1081 +0	if v.role == "crew": v.g.fat = 100.0; fx_text(v.x, v.y - 40, "倒下", Color("#fca"))
+889	[]已經收服了	@patrol/pt_run.gd:1096 +0	if isN and J.t(jm("N30W", "owned", [v.k])): return {"ok": false, "why": "已經收服了"}
+890	[concat_fragment,placeholder]需村長 Lv%d	@patrol/pt_run.gd:1099 +1	if J.num(S.lv) < J.num(tier.get("req", 0)): return {"ok": false, "why": "需村長 Lv%d" % int(J.num(tier.req))}
+891	[]不肯簽	@patrol/pt_run.gd:1100 +0	if not isN and not FODDER.has(v.k): return {"ok": false, "why": "不肯簽"}
+892	[]編制滿了（升級民宅）	@patrol/pt_run.gd:1101 +0	if not isN and J.num(jc("fodderCount")) >= J.num(J.mc(F, "rosterCap", [])): return {"ok": false, "why": "編制滿了（升級民宅）"}
+893	[]綠箱 ×1	@patrol/pt_run.gd:1124 +0	if v.elite and randf() < 0.5: S.chests.g = J.num(S.chests.g) + 1; fx_text(v.x, v.y - 90, "綠箱 ×1", Color("#9f9"), true)
+894	[concat_fragment,placeholder]+%d 冥幣　+%d %s	@patrol/pt_run.gd:1125 +0	fx_text(v.x, v.y - 70, "+%d 冥幣　+%d %s" % [coins, mat, FAC[f].mat], Color("#ffe08a"))
+895	[concat_fragment,placeholder]%s簽了合約，跟你回落魄村。|yue:%s簽咗合約，跟你返落魄村。	@patrol/pt_run.gd:1150 +2	var sc = QX.recruit_scene(k, [["旁白", ["%s簽咗合約，跟你返落魄村。" % G.name, "%s簽了合約，跟你回落魄村。" % G.name]]])
+896	[concat_fragment,placeholder]<b>收編成功！</b>%s（%s・Lv%d）加入部門。%s	@patrol/pt_run.gd:1155 +0	msg("<b>收編成功！</b>%s（%s・Lv%d）加入部門。%s" % [g.name, g.q, int(J.num(g.lv)), "（對症收編 +20%）" if I.fear else ""], 3)
+897	[]（對症收編 +20%）	@patrol/pt_run.gd:1155 +0	msg("<b>收編成功！</b>%s（%s・Lv%d）加入部門。%s" % [g.name, g.q, int(J.num(g.lv)), "（對症收編 +20%）" if I.fear else ""], 3)
+898	[]簽約！	@patrol/pt_run.gd:1156 +0	fx_text(v.x, v.y - 80, "簽約！", Color("#9fffb0"), true); spr("fx_ring", v.x, v.y, {"ground": true, "s0": 0.2, "s1": 0.55, "life": 0.8}); spr("fx_gold", v.x, v.y -
+899	[]跑掉了！	@patrol/pt_run.gd:1160 +0	fx_text(v.x, v.y - 80, "跑掉了！", Color("#fca"), true); msg(T("%s睇完合約，走咗。（下次收同種 +15%%）" % v.name, "%s看完合約，跑了。（下次收同種 +15%%）" % v.name), 2.5)
+900	[concat_fragment,placeholder]%s看完合約，走了。（下次收編同類 +15%%）|yue:%s睇完合約，走咗。（下次收同種 +15%%）	@patrol/pt_run.gd:1160 +0	fx_text(v.x, v.y - 80, "跑掉了！", Color("#fca"), true); msg(T("%s睇完合約，走咗。（下次收同種 +15%%）" % v.name, "%s看完合約，跑了。（下次收同種 +15%%）" % v.name), 2.5)
+901	[concat_fragment,placeholder]%s看完合約，跑了。（下次收同種 +15%%）	@patrol/pt_run.gd:1160 +0	fx_text(v.x, v.y - 80, "跑掉了！", Color("#fca"), true); msg(T("%s睇完合約，走咗。（下次收同種 +15%%）" % v.name, "%s看完合約，跑了。（下次收同種 +15%%）" % v.name), 2.5)
+902	[concat_fragment,placeholder]發現暗路！通往 <b>%s</b>	@patrol/pt_run.gd:1199 +0	msg("發現暗路！通往 <b>%s</b>" % N.TNAME[ci][to], 3); snd("click"); persist(); J.cl(N.emit, null, ["secret", {"ci": float(ci), "gate": float(g.i), "to": float(to)}])
+903	[concat_fragment,placeholder]<b>發現地標：%s</b>　冥幣 +%d　好評 +%d　（地標 %d/%d）	@patrol/pt_run.gd:1205 +0	msg("<b>發現地標：%s</b>　冥幣 +%d　好評 +%d　（地標 %d/%d）" % [sp.name, rew.coins, rew.exp, rs.lm.size(), N.LMNAME[ci].size()], 3.5)
+904	[concat_fragment,placeholder]拾到典籍殘頁・%s	@patrol/pt_run.gd:1211 +0	jm("Story", "queue", [{"style": "narr", "lines": [["旁白", T("拾到典籍殘頁・%s" % G.name, "撿到典籍殘頁・%s" % G.name)], ["旁白", J.str(jc("L", [G.get("lore", "")]))], ["旁白", "（殘
+905	[concat_fragment,placeholder]撿到典籍殘頁・%s	@patrol/pt_run.gd:1211 +0	jm("Story", "queue", [{"style": "narr", "lines": [["旁白", T("拾到典籍殘頁・%s" % G.name, "撿到典籍殘頁・%s" % G.name)], ["旁白", J.str(jc("L", [G.get("lore", "")]))], ["旁白", "（殘
+906	[concat_fragment,placeholder]（殘頁 %d/%d）	@patrol/pt_run.gd:1211 +0	jm("Story", "queue", [{"style": "narr", "lines": [["旁白", T("拾到典籍殘頁・%s" % G.name, "撿到典籍殘頁・%s" % G.name)], ["旁白", J.str(jc("L", [G.get("lore", "")]))], ["旁白", "（殘
+907	[concat_fragment,placeholder]挖到埋著的東西：%s +%d　冥幣 +%d%s|yue:挖到埋咗嘅嘢：%s +%d　冥幣 +%d%s	@patrol/pt_run.gd:1221 +0	msg("挖到埋咗嘅嘢：%s +%d　冥幣 +%d%s" % [FAC[f].mat, n, coins, "　<b>藍箱 ×1</b>" if box else ""], 3)
+908	[]　<b>藍箱 ×1</b>	@patrol/pt_run.gd:1221 +0	msg("挖到埋咗嘅嘢：%s +%d　冥幣 +%d%s" % [FAC[f].mat, n, coins, "　<b>藍箱 ×1</b>" if box else ""], 3)
+909	[concat_fragment,placeholder]%s電話亭	@patrol/pt_run.gd:1229 +0	if f.t == "booth": return "%s電話亭" % N.TNAME[ci][MAP.ter_of(f.z)]
+910	[]東	@patrol/pt_run.gd:1246 +0	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
+911	[]東南	@patrol/pt_run.gd:1246 +0	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
+912	[]南	@patrol/pt_run.gd:1246 +0	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
+913	[]西南	@patrol/pt_run.gd:1246 +0	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
+914	[]西	@patrol/pt_run.gd:1246 +0	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
+915	[]西北	@patrol/pt_run.gd:1246 +0	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
+916	[]北	@patrol/pt_run.gd:1246 +0	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
+917	[]東北	@patrol/pt_run.gd:1246 +0	var dir = ["東", "東南", "南", "西南", "西", "西北", "北", "東北"][int(round(fposmod(d.angle(), TAU) / (PI / 4))) % 8]
+918	[concat_fragment,placeholder]撤離點在出發點（%s，往%s）。走回去，或者搭地鐵／電話亭回去，才能收工。|yue:撤離點喺出發點（%s，向%s）。行返去，或者搭地鐵／電話亭返去先收得工。	@patrol/pt_run.gd:1247 +0	msg(T("撤離點喺出發點（%s，向%s）。行返去，或者搭地鐵／電話亭返去先收得工。" % [faci_label(start_f), dir], "撤離點在出發點（%s，往%s）。走回去，或者搭地鐵／電話亭回去才能下班。" % [faci_label(start_f), dir]), 3)
+919	[concat_fragment,placeholder]撤離點在出發點（%s，往%s）。走回去，或者搭地鐵／電話亭回去才能下班。	@patrol/pt_run.gd:1247 +0	msg(T("撤離點喺出發點（%s，向%s）。行返去，或者搭地鐵／電話亭返去先收得工。" % [faci_label(start_f), dir], "撤離點在出發點（%s，往%s）。走回去，或者搭地鐵／電話亭回去才能下班。" % [faci_label(start_f), dir]), 3)
+920	[]電話亭接通！	@patrol/pt_run.gd:1281 +0	fx_text(nf.x, nf.y - 90, T("電話亭接通！", "電話亭接通！"), Color("#9fe8ff"), true)
+921	[]電話亭：「嘟——你撥打的號碼……已經接通。」以後在任何已開通的站和電話亭都可以直接過來。|yue:電話亭：「嘟——你撥打嘅號碼……已經接通。」以後喺任何已開通嘅站同電話亭都可以直接過嚟。	@patrol/pt_run.gd:1282 +0	msg(T("電話亭：「嘟——你撥打嘅號碼……已經接通。」以後喺任何已開通嘅站同電話亭都可以直接過嚟。", "電話亭：「嘟——你撥打的號碼……已經接通。」以後在任何已開通的站和電話亭都可以直接過來。"), 3)
+922	[]今晚從這裡出發，也要從這裡下班。|yue:今晚由呢度出發，亦都要由呢度收工。	@patrol/pt_run.gd:1285 +0	title = "撤離點・%s" % faci_label(nf); desc = T("今晚由呢度出發，亦都要由呢度收工。", "今晚從這裡出發，也要從這裡下班。")
+923	[concat_fragment,placeholder]撤離點・%s	@patrol/pt_run.gd:1285 +0	title = "撤離點・%s" % faci_label(nf); desc = T("今晚由呢度出發，亦都要由呢度收工。", "今晚從這裡出發，也要從這裡下班。")
+924	[]下班回村|yue:收工回村	@patrol/pt_run.gd:1286 +0	btns.append([T("收工回村", "下班回村"), true, func(): end(false), false])
+925	[concat_fragment,placeholder]陰間電話亭・%s	@patrol/pt_run.gd:1292 +0	title = "陰間電話亭・%s" % N.TNAME[ci][MAP.ter_of(nf.z)]
+926	[]撥到哪裡？（第一個是撤離點）|yue:撥去邊度？（第一個係撤離點）	@patrol/pt_run.gd:1294 +0	desc = T("撥去邊度？（第一個係撤離點）", "撥到哪裡？（第一個是撤離點）") if ds.size() else T("未有其他接通咗嘅點。", "還沒有其他接通的點。")
+927	[]還沒有其他接通的點。|yue:未有其他接通咗嘅點。	@patrol/pt_run.gd:1294 +0	desc = T("撥去邊度？（第一個係撤離點）", "撥到哪裡？（第一個是撤離點）") if ds.size() else T("未有其他接通咗嘅點。", "還沒有其他接通的點。")
+928	[concat_fragment]撤離點・	@patrol/pt_run.gd:1297 +2	btns.append([("撤離點・" if f == start_f else "") + faci_label(f), true, func(): teleport(ff.x + 60, ff.y + 60), false])
+929	[]陰間地鐵站（未開通）	@patrol/pt_run.gd:1302 +0	title = "陰間地鐵站（未開通）"; desc = "開通後可從準備畫面直接在這裡出發，巡邏中也能互相轉站。"
+930	[]開通後可從準備畫面直接在這裡出發，巡邏中也能互相轉站。	@patrol/pt_run.gd:1302 +0	title = "陰間地鐵站（未開通）"; desc = "開通後可從準備畫面直接在這裡出發，巡邏中也能互相轉站。"
+931	[concat_fragment,placeholder]開通（執念 %d，任何派系）	@patrol/pt_run.gd:1303 +0	btns.append(["開通（執念 %d，任何派系）" % c, mat_total() >= c, func(): use_faci(nf), true])
+932	[concat_fragment,placeholder]陰間地鐵站・%s	@patrol/pt_run.gd:1305 +0	title = "陰間地鐵站・%s" % N.TNAME[ci][MAP.ter_of(nf.z)]
+933	[]搭到：	@patrol/pt_run.gd:1307 +0	desc = "搭到：" if others.size() else "其他站未開通"
+934	[]其他站未開通	@patrol/pt_run.gd:1307 +0	desc = "搭到：" if others.size() else "其他站未開通"
+935	[]陰間茶水間	@patrol/pt_run.gd:1313 +0	title = "陰間茶水間"; desc = "全部門回血，過勞 -40。"
+936	[]全部門回血，過勞 -40。	@patrol/pt_run.gd:1313 +0	title = "陰間茶水間"; desc = "全部門回血，過勞 -40。"
+937	[concat_fragment,placeholder]在沖咖啡（%d 秒）	@patrol/pt_run.gd:1314 +0	btns.append(["在沖咖啡（%d 秒）" % ceil(cdv) if cdv > 0 else "進去歇一下", cdv <= 0, func(): use_faci(nf), true])
+938	[]進去歇一下	@patrol/pt_run.gd:1314 +0	btns.append(["在沖咖啡（%d 秒）" % ceil(cdv) if cdv > 0 else "進去歇一下", cdv <= 0, func(): use_faci(nf), true])
+939	[]扣押室	@patrol/pt_run.gd:1316 +1	title = "扣押室"
+940	[]今天已經救過人，明天再來。	@patrol/pt_run.gd:1317 +0	if J.num(rs.get("pr", -1)) == day: desc = "今天已經救過人，明天再來。"
+941	[]關著一隻欠交報告的實習鬼。救牠出來，牠會自願加入部門（要有編制）。	@patrol/pt_run.gd:1319 +0	desc = "關著一隻欠交報告的實習鬼。救牠出來，牠會自願加入部門（要有編制）。"
+942	[]救人	@patrol/pt_run.gd:1321 +0	btns.append(["救人" if room else "編制滿了", room, func(): use_faci(nf), true])
+943	[]編制滿了	@patrol/pt_run.gd:1321 +0	btns.append(["救人" if room else "編制滿了", room, func(): use_faci(nf), true])
+944	[]通宵加班房	@patrol/pt_run.gd:1323 +1	title = "通宵加班房"
+945	[]今晚已經加過班，明晚再來。	@patrol/pt_run.gd:1324 +0	if J.num(rs.get("ot", -1)) == day: desc = "今晚已經加過班，明晚再來。"
+946	[]裡面有隻連加三晚班的鬼（攻擊 ×3、血 ×6），帶著 4 個實習鬼。打贏有大獎（紫箱）。	@patrol/pt_run.gd:1326 +0	desc = "裡面有隻連加三晚班的鬼（攻擊 ×3、血 ×6），帶著 4 個實習鬼。打贏有大獎（紫箱）。"
+947	[]開門	@patrol/pt_run.gd:1327 +0	btns.append(["開門", true, func(): use_faci(nf), true])
+948	[]到站。	@patrol/pt_run.gd:1335 +0	cam = Vector2(x, y); act_key = "x"; reveal_around(x, y); msg("到站。", 1.2)
+949	[concat_fragment,placeholder]開通了 %s 地鐵站。	@patrol/pt_run.gd:1342 +0	pay_mat(c); rs.sta[str(f.z)] = 1.0; msg("開通了 %s 地鐵站。" % N.TNAME[ci][MAP.ter_of(f.z)], 2); save()
+950	[]茶水間：「咖啡機又壞了。」大家喝熱水休息了一下。全部門回血，過勞 -40。|yue:茶水間：「咖啡機又壞咗。」大家飲住熱水休息咗一陣。全部門回血，過勞 -40。	@patrol/pt_run.gd:1350 +0	msg(T("茶水間：「咖啡機又壞咗。」大家飲住熱水休息咗一陣。全部門回血，過勞 -40。", "茶水間：「咖啡機又壞了。」大家喝熱水休息了一下。全部門回血，過勞 -40。"), 3); snd("click")
+951	[concat_fragment] 入部門	@patrol/pt_run.gd:1355 +0	fx_text(f.x, f.y - 60, J.str(g.name) + " 入部門", Color("#9fffb0"), true)
+952	[]實習鬼：「謝謝前輩！報告我明天一定交！」（他不會交）|yue:實習鬼：「多謝前輩！報告我聽日一定交！」（佢唔會交）	@patrol/pt_run.gd:1356 +0	msg(T("實習鬼：「多謝前輩！報告我聽日一定交！」（佢唔會交）", "實習鬼：「謝謝前輩！報告我明天一定交！」（他不會交）"), 3)
+953	[concat_fragment]實習	@patrol/pt_run.gd:1362 +0	var e = foe(pool[i % pool.size()], p, {"hp": 1.2, "atk": 1.1}, {"ot": true}); e.name = "實習" + e.name
+954	[]加班房的門打開了：「你們也是來陪我加班的？」|yue:加班房道門打開：「你哋又係嚟陪我加班？」	@patrol/pt_run.gd:1365 +0	ot = arr; msg(T("加班房道門打開：「你哋又係嚟陪我加班？」", "加班房的門打開了：「你們也是來陪我加班的？」"), 3)
+955	[concat_fragment,placeholder]區域總監 %s 擊破！	@patrol/pt_run.gd:1375 +0	jm("Fx", "banner", ["區域總監 %s 擊破！" % stg.name if si == 2 else "部門主管擊破！%s" % ("第 4 區閘口開放" if si == 0 else "第 8 區閘口開放")])
+956	[concat_fragment,placeholder]部門主管擊破！%s	@patrol/pt_run.gd:1375 +0	jm("Fx", "banner", ["區域總監 %s 擊破！" % stg.name if si == 2 else "部門主管擊破！%s" % ("第 4 區閘口開放" if si == 0 else "第 8 區閘口開放")])
+957	[]第 4 區閘口開放	@patrol/pt_run.gd:1375 +0	jm("Fx", "banner", ["區域總監 %s 擊破！" % stg.name if si == 2 else "部門主管擊破！%s" % ("第 4 區閘口開放" if si == 0 else "第 8 區閘口開放")])
+958	[]第 8 區閘口開放	@patrol/pt_run.gd:1375 +0	jm("Fx", "banner", ["區域總監 %s 擊破！" % stg.name if si == 2 else "部門主管擊破！%s" % ("第 4 區閘口開放" if si == 0 else "第 8 區閘口開放")])
+959	[concat_fragment]媽媽燒來的禮物：	@patrol/pt_run.gd:1392 +1	if GR is Dictionary and GR.has(idd): jm("Fx", "toast", ["媽媽燒來的禮物：" + J.str(jc("give", [GR[idd]]))])])
+960	[concat_fragment,placeholder]第%s區・%s 開放了。收工返村，準備好就可以出發。	@patrol/pt_run.gd:1394 +0	if si == 2 and ci < 5: jm("Story", "queue", [{"style": "narr", "lines": [["旁白", "第%s區・%s 開放了。收工返村，準備好就可以出發。" % [CN[ci + 1], CHAPTERS[ci + 1].name]]]}])
+961	[concat_fragment,placeholder]地鐵站・%s	@patrol/pt_run.gd:1824 +0	var lab = {"station": ["地鐵站・%s" % N.TNAME[ci][MAP.ter_of(f.z)] if on else "地鐵站（未開通）", Color("#9fe0b8") if on else Color("#aaa")], "tea": ["茶水間", Color("#ffd69a"
+962	[]地鐵站（未開通）	@patrol/pt_run.gd:1824 +0	var lab = {"station": ["地鐵站・%s" % N.TNAME[ci][MAP.ter_of(f.z)] if on else "地鐵站（未開通）", Color("#9fe0b8") if on else Color("#aaa")], "tea": ["茶水間", Color("#ffd69a"
+963	[]電話亭（未接通）	@patrol/pt_run.gd:1824 +0	var lab = {"station": ["地鐵站・%s" % N.TNAME[ci][MAP.ter_of(f.z)] if on else "地鐵站（未開通）", Color("#9fe0b8") if on else Color("#aaa")], "tea": ["茶水間", Color("#ffd69a"
+964	[]主管當值	@patrol/pt_run.gd:1908 +0	var txt = "主管當值" if main else "地頭封路"; var sw = fnt.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 13).x
+965	[]地頭封路	@patrol/pt_run.gd:1908 +0	var txt = "主管當值" if main else "地頭封路"; var sw = fnt.get_string_size(txt, HORIZONTAL_ALIGNMENT_LEFT, -1, 13).x
+966	[]累	@patrol/pt_run.gd:2019 +1	if u.role == "crew" and u.g != null and J.num(u.g.get("fat", 0)) >= 70: n.draw_string(fnt, Vector2(bw / 2 + 1, top + 8), "累", HORIZONTAL_ALIGNMENT_LEFT, -1, 10,
+967	[concat_fragment,placeholder]釘子戶・%s	@patrol/pt_run.gd:2021 +0	var txt = DB.N("阿福") if u.leader else (("%s・%s" % [u.kname, u.name]) if u.kname != "" else (("釘子戶・%s" % u.name) if u.elite else u.name))
+968	[]摸魚中 z	@patrol/pt_run.gd:2034 +0	var mt = "摸魚中 z"; var mw = fnt.get_string_size(mt, HORIZONTAL_ALIGNMENT_LEFT, -1, 10).x
+969	[]大王	@patrol/pt_run.gd:417 +0	mk.call(big_k, true, -55.0 if small_k else 0.0, "大王")
+970	[]守寶鬼	@patrol/pt_run.gd:418 +0	mk.call(small_k, big_k == null, 60.0 if big_k else 0.0, "守寶鬼" if d.get("guard") else ("小王" if big_k else "地頭王"))
+971	[]小王	@patrol/pt_run.gd:418 +0	mk.call(small_k, big_k == null, 60.0 if big_k else 0.0, "守寶鬼" if d.get("guard") else ("小王" if big_k else "地頭王"))
+972	[]地頭王	@patrol/pt_run.gd:418 +0	mk.call(small_k, big_k == null, 60.0 if big_k else 0.0, "守寶鬼" if d.get("guard") else ("小王" if big_k else "地頭王"))
+973	[concat_fragment,placeholder]秘境寶物到手：%s！	@patrol/pt_run.gd:437 +0	jm("Fx", "banner", ["秘境寶物到手：%s！" % tn if d.get("guard") else "拿下地頭：%s！" % tn])
+974	[concat_fragment,placeholder]拿下地頭：%s！	@patrol/pt_run.gd:437 +0	jm("Fx", "banner", ["秘境寶物到手：%s！" % tn if d.get("guard") else "拿下地頭：%s！" % tn])
+975	[concat_fragment,placeholder]地頭王擊破：冥幣 +%d，好評 +%d%s。相連的閘口開了。	@patrol/pt_run.gd:439 +0	jm("Fx", "toast", ["地頭王擊破：冥幣 +%d，好評 +%d%s。相連的閘口開了。" % [rew.coins, rew.exp, ("，%s箱 ×1" % ("紫" if d.get("big") else "藍")) if first else ""]])
+976	[concat_fragment,placeholder]，%s箱 ×1	@patrol/pt_run.gd:439 +0	jm("Fx", "toast", ["地頭王擊破：冥幣 +%d，好評 +%d%s。相連的閘口開了。" % [rew.coins, rew.exp, ("，%s箱 ×1" % ("紫" if d.get("big") else "藍")) if first else ""]])
+977	[concat_fragment,placeholder]%s輸了地盤，決定跟你回落魄村。|yue:%s輸咗地頭，決定跟你返落魄村。	@patrol/pt_run.gd:446 +1	var sc = QX.recruit_scene(k, [["旁白", [ "%s輸咗地頭，決定跟你返落魄村。" % G.name, "%s輸了地頭，決定跟你回落魄村。" % G.name]]])
+978	[concat_fragment,placeholder]%s輸了地頭，決定跟你回落魄村。	@patrol/pt_run.gd:446 +1	var sc = QX.recruit_scene(k, [["旁白", [ "%s輸咗地頭，決定跟你返落魄村。" % G.name, "%s輸了地頭，決定跟你回落魄村。" % G.name]]])
+979	[concat_fragment]夜冷村	@patrol/pt_run.gd:458 +0	var k = pool[int(floor(randf() * pool.size()))]; var e = foe(k, p, {"hp": 1.3, "atk": 1.1}, {"bryan": true}); e.name = "夜冷村" + e.name
+980	[]Bryan：「哦？阿福部門也出來巡？你的人看起來很累，不如過來我這邊？」|yue:Bryan：「哦？阿福部門都有出嚟巡？你啲人睇落好攰喎，不如過嚟我度？」	@patrol/pt_run.gd:462 +0	msg(T("Bryan：「哦？阿福部門都有出嚟巡？你啲人睇落好攰喎，不如過嚟我度？」", "Bryan：「哦？阿福部門也出來巡？你的人看起來很累，不如過來我這邊？」"), 4)
+981	[concat_fragment,placeholder]主線・%s	@patrol/pt_run.gd:575 +0	if MAP.TMAIN.has(t_now): kn = "主線・%s" % CHAPTERS[ci].stages[MAP.TMAIN[t_now]].name
+982	[]秘境	@patrol/pt_run.gd:580 +0	var s = "<b>%s：%s</b>" % ["秘境" if MAP.TSECRET.has(t_now) else "地頭", N.TNAME[ci][t_now]]
+983	[]地頭	@patrol/pt_run.gd:580 +0	var s = "<b>%s：%s</b>" % ["秘境" if MAP.TSECRET.has(t_now) else "地頭", N.TNAME[ci][t_now]]
+984	[]　（已拿下）	@patrol/pt_run.gd:581 +0	if king_done(t_now): s += "　（已拿下）"
+985	[]守寶鬼：	@patrol/pt_run.gd:582 +0	elif kn != "": s += "　" + ("" if MAP.TMAIN.has(t_now) else ("守寶鬼：" if d and d.get("guard") else "地頭王：")) + kn
+986	[]地頭王：	@patrol/pt_run.gd:582 +0	elif kn != "": s += "　" + ("" if MAP.TMAIN.has(t_now) else ("守寶鬼：" if d and d.get("guard") else "地頭王：")) + kn
+987	[concat_fragment,placeholder]新面孔出沒：<b>%s</b>（%s）	@patrol/pt_run.gd:587 +0	later(2.5, func(): msg("新面孔出沒：<b>%s</b>（%s）" % [GHOSTS[ek].name, GHOSTS[ek].get("title", "")], 3))
+988	[concat_fragment,placeholder]<b>%s</b>：需村長 Lv%d（建議鬼力 %s）。先回村升級再來。	@patrol/pt_run.gd:619 +0	if t - req_msg > 6: req_msg = t; msg("<b>%s</b>：需村長 Lv%d（建議鬼力 %s）。先回村升級再來。" % [stg.name, int(J.num(stg.req)), J.str(jm("GP", "stageNeed", [stg, sid]))], 4)
+989	[]總監親自當值。	@patrol/pt_run.gd:625 +0	msg("<b>%s</b>：「%s」" % [stg.name, "總監親自當值。" if si == 2 else "主管當值，閒人勿進。"], 2.5); shake = 6
+990	[]主管當值，閒人勿進。	@patrol/pt_run.gd:625 +0	msg("<b>%s</b>：「%s」" % [stg.name, "總監親自當值。" if si == 2 else "主管當值，閒人勿進。"], 2.5); shake = 6
+991	[]歸隊！	@patrol/pt_run.gd:643 +0	fx_text(u.x, u.y - 50, "歸隊！", Color("#9ff")); spr("fx_beam", u.x, u.y + 6, {"s0": 0.3, "s1": 0.4, "sx": 0.7, "life": 0.8, "anchor": 0.95})
+992	[]請病假	@patrol/pt_run.gd:657 +0	u.sick = true; u.hp = 0; u.dead_t = 0; fx_text(u.x, u.y - 40, "請病假", Color("#fca")); msg("%s 過勞，請病假回村。" % u.name, 2.5); continue
+993	[concat_fragment,placeholder]%s 過勞，請病假回村。	@patrol/pt_run.gd:657 +0	u.sick = true; u.hp = 0; u.dead_t = 0; fx_text(u.x, u.y - 40, "請病假", Color("#fca")); msg("%s 過勞，請病假回村。" % u.name, 2.5); continue
+994	[]跳槽！	@patrol/pt_run.gd:770 +0	u.g.poached = 1.0; u.hp = 0; u.dead_t = 9; u.gone = true; fx_text(u.x, u.y - 40, "跳槽！", Color("#f88"))
+995	[concat_fragment,placeholder]Bryan：「%s，來我這邊，我們沒有 KPI 的。」%s跟著 Bryan 走了。|yue:Bryan：「%s，嚟我度，我哋冇 KPI 㗎。」%s跟咗 Bryan 走。	@patrol/pt_run.gd:771 +0	msg(T("Bryan：「%s，嚟我度，我哋冇 KPI 㗎。」%s跟咗 Bryan 走。" % [u.name, u.name], "Bryan：「%s，來我這邊，我們沒有 KPI 的。」%s跟 Bryan 走了。" % [u.name, u.name]), 4)
+996	[concat_fragment,placeholder]Bryan：「%s，來我這邊，我們沒有 KPI 的。」%s跟 Bryan 走了。	@patrol/pt_run.gd:771 +0	msg(T("Bryan：「%s，嚟我度，我哋冇 KPI 㗎。」%s跟咗 Bryan 走。" % [u.name, u.name], "Bryan：「%s，來我這邊，我們沒有 KPI 的。」%s跟 Bryan 走了。" % [u.name, u.name]), 4)
+997	[concat_fragment,placeholder]打贏 Bryan 部門！%s 回來了：「其實他那邊也有 KPI……」|yue:打贏 Bryan 部門！%s 返嚟咗：「其實佢嗰邊都有 KPI……」	@patrol/pt_run.gd:780 +1	if back.size(): msg(T("打贏 Bryan 部門！%s 返嚟咗：「其實佢嗰邊都有 KPI……」" % "、".join(names), "打贏 Bryan 部門！%s 回來了：「其實他那邊也有 KPI……」" % "、".join(names)), 5)
+998	[]打贏 Bryan 部門！Bryan：「這次不算，我剛在熱身。」|yue:打贏 Bryan 部門！Bryan：「今次唔計，我啱啱熱緊身。」	@patrol/pt_run.gd:781 +0	else: msg(T("打贏 Bryan 部門！Bryan：「今次唔計，我啱啱熱緊身。」", "打贏 Bryan 部門！Bryan：「這次不算，我剛在熱身。」"), 5)
+999	[]加班鬼：「謝謝你們……我終於可以下班了。」他睡著了。|yue:加班鬼：「多謝你哋……我終於可以收工。」佢瞓咗。	@patrol/pt_run.gd:793 +0	jm("Fx", "toast", ["通宵加班房搞定！紫箱 ×1"]); msg(T("加班鬼：「多謝你哋……我終於可以收工。」佢瞓咗。", "加班鬼：「謝謝你們……我終於可以下班了。」他睡著了。"), 3)
+1000	[]通宵加班房搞定！紫箱 ×1	@patrol/pt_run.gd:793 +0	jm("Fx", "toast", ["通宵加班房搞定！紫箱 ×1"]); msg(T("加班鬼：「多謝你哋……我終於可以收工。」佢瞓咗。", "加班鬼：「謝謝你們……我終於可以下班了。」他睡著了。"), 3)
+1001	[concat_fragment,placeholder]<b>%s</b>是我們的地盤！|yue:<b>%s</b>係我哋嘅地頭！	@patrol/pt_run.gd:803 +0	msg(T("<b>%s</b>係我哋嘅地頭！" % N.TNAME[ci][tt], "<b>%s</b>是我們的地頭！" % N.TNAME[ci][tt]) + (("（大王：%s）" % (GHOSTS[d.big].name if GHOSTS.has(d.big) else "")) if d != nul
+1002	[concat_fragment,placeholder]<b>%s</b>是我們的地頭！	@patrol/pt_run.gd:803 +0	msg(T("<b>%s</b>係我哋嘅地頭！" % N.TNAME[ci][tt], "<b>%s</b>是我們的地頭！" % N.TNAME[ci][tt]) + (("（大王：%s）" % (GHOSTS[d.big].name if GHOSTS.has(d.big) else "")) if d != nul
+1003	[concat_fragment,placeholder]（大王：%s）	@patrol/pt_run.gd:803 +0	msg(T("<b>%s</b>係我哋嘅地頭！" % N.TNAME[ci][tt], "<b>%s</b>是我們的地頭！" % N.TNAME[ci][tt]) + (("（大王：%s）" % (GHOSTS[d.big].name if GHOSTS.has(d.big) else "")) if d != nul
+1004	[]燙！	@patrol/pt_run.gd:944 +0	spr("fx_smoke", tx, ty, {"ground": true, "s0": 0.3, "s1": 0.75, "life": 0.7, "hue": hue}); fx_text(tx, ty - 60, "燙！", Color("#ffc27a")))
+1005	[]年輕人，這麼晚還走來走去？進來坐坐，店照常開。|yue:後生仔，咁夜仲行嚟行去？入嚟坐吓，鋪頭照開。	@patrol/pt_shop.gd:100 +0	lines = [_ln("後生仔，咁夜仲行嚟行去？入嚟坐吓，鋪頭照開。", "年輕人，這麼晚還走來走去？進來坐一下，店照常開。")]
+1006	[]年輕人，這麼晚還走來走去？進來坐一下，店照常開。	@patrol/pt_shop.gd:100 +0	lines = [_ln("後生仔，咁夜仲行嚟行去？入嚟坐吓，鋪頭照開。", "年輕人，這麼晚還走來走去？進來坐一下，店照常開。")]
+1007	[]那些小鬼又來偷東西了，你先幫我把他們趕走。|yue:啲細鬼又嚟偷嘢喇，你幫我趕走佢哋先。	@patrol/pt_shop.gd:105 +0	lines = [_ln("啲細鬼又嚟偷嘢喇，你幫我趕走佢哋先。", "那些小鬼又來偷東西了，你先幫我趕走他們。"),
+1008	[]那些小鬼又來偷東西了，你先幫我趕走他們。	@patrol/pt_shop.gd:105 +0	lines = [_ln("啲細鬼又嚟偷嘢喇，你幫我趕走佢哋先。", "那些小鬼又來偷東西了，你先幫我趕走他們。"),
+1009	[concat_fragment,placeholder]（支線「賒帳簿」：打跑甘榜的小鬼 %d/%d）|yue:（支線「賒數簿」：打走甘榜嘅小鬼 %d/%d）	@patrol/pt_shop.gd:106 +0	["旁白", ["（支線「賒數簿」：打走甘榜嘅小鬼 %d/%d）" % pr, "（支線「賒帳簿」：打走村裡的小鬼 %d/%d）" % pr]]]
+1010	[concat_fragment,placeholder]（支線「賒帳簿」：打走村裡的小鬼 %d/%d）	@patrol/pt_shop.gd:106 +0	["旁白", ["（支線「賒數簿」：打走甘榜嘅小鬼 %d/%d）" % pr, "（支線「賒帳簿」：打走村裡的小鬼 %d/%d）" % pr]]]
+1011	[]地上那些小腳印，一路往高腳屋後面去了。那裡有個 Toyol 的窩。|yue:地下啲細腳印，一路去咗高腳屋後面。嗰度有個 Toyol 竇。	@patrol/pt_shop.gd:108 +0	lines = [_ln("地下啲細腳印，一路去咗高腳屋後面。嗰度有個 Toyol 竇。", "地上那些小腳印，一路往高腳屋後面去了。那裡有個 Toyol 窩。"),
+1012	[]地上那些小腳印，一路往高腳屋後面去了。那裡有個 Toyol 窩。	@patrol/pt_shop.gd:108 +0	lines = [_ln("地下啲細腳印，一路去咗高腳屋後面。嗰度有個 Toyol 竇。", "地上那些小腳印，一路往高腳屋後面去了。那裡有個 Toyol 窩。"),
+1013	[]（支線「賒數簿」：去 Toyol 老窩搵返個錢罌）	@patrol/pt_shop.gd:109 +0	["旁白", ["（支線「賒數簿」：去 Toyol 老窩搵返個錢罌）", "（支線「賒帳簿」：去 Toyol 老窩找回錢罐）"]]]
+1014	[]（支線「賒帳簿」：去 Toyol 老窩找回錢罐）	@patrol/pt_shop.gd:109 +0	["旁白", ["（支線「賒數簿」：去 Toyol 老窩搵返個錢罌）", "（支線「賒帳簿」：去 Toyol 老窩找回錢罐）"]]]
+1015	[concat_fragment,placeholder]（伯伯在賒帳簿寫下第 %d 筆：「阿福」。%s）|yue:（伯伯喺賒數簿寫低第 %d 筆：「阿福」。%s）	@patrol/pt_shop.gd:116 +1	lines.append(["旁白", ["（伯伯喺賒數簿寫低第 %d 筆：「阿福」。%s）" % [int(b.n), got], "（伯伯在賒帳簿寫下第 %d 筆：「阿福」。%s）" % [int(b.n), got]]])
+1016	[]今天已經賒過了，明天再來吧。|yue:今日賒咗喇，聽日先再嚟。	@patrol/pt_shop.gd:119 +0	lines.append(_ln("今日賒咗喇，聽日先再嚟。", "今天已經賒過了，明天再來。"))
+1017	[]今天已經賒過了，明天再來。	@patrol/pt_shop.gd:119 +0	lines.append(_ln("今日賒咗喇，聽日先再嚟。", "今天已經賒過了，明天再來。"))
+1018	[]走近雜貨店再跟伯伯說話|yue:行埋去雜貨店先同伯伯傾偈	@patrol/pt_shop.gd:73 +0	run.msg(run.T("行埋去雜貨店先同伯伯傾偈", "走近雜貨店再跟伯伯說話"), 2.0); return true
+1019	[]今天又來賒帳？記下來，記下來。|yue:今日又嚟賒？寫低，寫低。	@patrol/pt_shop.gd:80 +0	["今日又嚟賒？寫低，寫低。", "今天又來賒帳？寫下來，寫下來。"],
+1020	[]今天又來賒帳？寫下來，寫下來。	@patrol/pt_shop.gd:80 +0	["今日又嚟賒？寫低，寫低。", "今天又來賒帳？寫下來，寫下來。"],
+1021	[]這本簿子記著全村的名字，你的名字寫在最後面。|yue:呢本簿有成條村嘅名，你個名寫喺最尾。	@patrol/pt_shop.gd:81 +0	["呢本簿有成條村嘅名，你個名寫喺最尾。", "這本簿子有整個村子的名字，你的名字寫在最後。"],
+1022	[]這本簿子有整個村子的名字，你的名字寫在最後。	@patrol/pt_shop.gd:81 +0	["呢本簿有成條村嘅名，你個名寫喺最尾。", "這本簿子有整個村子的名字，你的名字寫在最後。"],
+1023	[]那個小鬼現在每晚都坐在門口，抱著存錢筒不說話。我就隨他去。|yue:個細鬼而家晚晚喺門口坐，攬住個錢罌唔出聲。我由得佢。	@patrol/pt_shop.gd:82 +0	["個細鬼而家晚晚喺門口坐，攬住個錢罌唔出聲。我由得佢。", "那個小鬼現在每晚在門口坐，抱著錢罐不出聲。我隨他。"],
+1024	[]那個小鬼現在每晚在門口坐，抱著錢罐不出聲。我隨他。	@patrol/pt_shop.gd:82 +0	["個細鬼而家晚晚喺門口坐，攬住個錢罌唔出聲。我由得佢。", "那個小鬼現在每晚在門口坐，抱著錢罐不出聲。我隨他。"],
+1025	[]你們做鬼也要上班？這麼辛苦，先喝瓶汽水吧。|yue:你哋做鬼都要返工？咁辛苦，飲支汽水先。	@patrol/pt_shop.gd:83 +0	["你哋做鬼都要返工？咁辛苦，飲支汽水先。", "你們做鬼也要上班？這麼辛苦，先喝瓶汽水。"],
+1026	[]你們做鬼也要上班？這麼辛苦，先喝瓶汽水。	@patrol/pt_shop.gd:83 +0	["你哋做鬼都要返工？咁辛苦，飲支汽水先。", "你們做鬼也要上班？這麼辛苦，先喝瓶汽水。"],
+1027	[]我不怕鬼。最怕的是有人走了，帳沒人記。|yue:我唔怕鬼。最驚係有人走咗，條數冇人記。	@patrol/pt_shop.gd:84 +1	["我唔怕鬼。最驚係有人走咗，條數冇人記。", "我不怕鬼。最怕的是有人走了，帳沒人記。"],
+1028	[]包子還熱著，拿去給你的夥計吃。|yue:包嘢仲熱，拎去俾你啲夥計食。	@patrol/pt_shop.gd:85 +0	["包嘢仲熱，拎去俾你啲夥計食。", "包子還熱，拿去給你的夥計吃。"],
+1029	[]包子還熱，拿去給你的夥計吃。	@patrol/pt_shop.gd:85 +0	["包嘢仲熱，拎去俾你啲夥計食。", "包子還熱，拿去給你的夥計吃。"],
+1030	[concat_fragment]（結局）	@patrol/pt_shop.gd:98 +0	var se = x.end.duplicate(); se.title = "支線・" + QX.T(x.title) + "（結局）"; QX._story(se)
+1031	[]%s駐點辦事處	@post/po_data.gd:152 +0	var nm = L("%s駐點辦事處", "%s駐點辦事處") % (str(DB.N(gang)) if gang != "" else "")
+1032	[]這裡還沒佔領|yue:呢度未佔領	@post/po_data.gd:189 +0	if d == null: return L("呢度未佔領", "這裡還沒佔領")
+1033	[]停業整頓中，要先打贏收復|yue:停業整頓緊，要打返贏先	@post/po_data.gd:190 +0	if J.t(d.get("lost")): return L("停業整頓緊，要打返贏先", "停業整頓中，要先打贏收復")
+1034	[]找不到這隻鬼|yue:搵唔到呢隻鬼	@post/po_data.gd:192 +1	if g == null: return L("搵唔到呢隻鬼", "找不到這隻鬼")
+1035	[]村長走不開|yue:村長行唔開	@post/po_data.gd:193 +0	if J.str(g.get("k")) == "afu": return L("村長行唔開", "村長走不開")
+1036	[]他在村外工作中|yue:佢喺村外做緊嘢	@post/po_data.gd:195 +0	if jb == "away": return L("佢喺村外做緊嘢", "他在村外工作中")
+1037	[]%s反撲	@post/po_data.gd:355 +0	var nm = L("%s反撲", "%s反撲") % camp_name(e).replace(L("駐點辦事處", "駐點辦事處"), "")
+1038	[]駐點辦事處	@post/po_data.gd:355 +1	var nm = L("%s反撲", "%s反撲") % camp_name(e).replace(L("駐點辦事處", "駐點辦事處"), "")
+1039	[]反撲	@post/po_data.gd:357 +0	"bg": bg, "sid": L("反撲", "反撲") + "·" + key(e)}
+1040	[]領隊%s魂魄 +%d（%s）%s	@post/po_data.gd:371 +0	line = L("領隊%s魂魄 +%d（%s）%s", "領隊%s魂魄 +%d（%s）%s") % [_SOUL().gname(k), int(r.n), r.name, r.say]
+1041	[]現在沒有反撲|yue:而家冇反撲	@post/po_data.gd:400 +0	if not can_feed(): return L("而家冇反撲", "現在沒有反撲")
+1042	[]壽包不夠（要 %d 個）|yue:壽包唔夠（要 %d 個）	@post/po_data.gd:402 +0	if J.num(s.res.get("buns", 0)) < feed_cost(): return L("壽包唔夠（要 %d 個）", "壽包不夠（要 %d 個）") % int(feed_cost())
+1043	[]請假	@post/po_data.gd:464 +1	return "%s　%s" % [T(N().get("leave", {}).get(_SOUL().pin(k), ["請假", "請假"])), clock(s)]
+1044	[]%s　第%d圈	@post/po_view.gd:125 +0	o["sub"] = L("%s　第%d圈", "%s　第%d圈") % [_SO().short(e), int(e.ring)]
+1045	[]主任：空缺（沒有主任就沒有收入）|yue:主任：空缺（冇主任唔會有收入）	@post/po_view.gd:127 +0	o["chief"] = L("主任：空缺（冇主任唔會有收入）", "主任：空缺（沒有主任就沒有收入）")
+1046	[]派了主任後：每小時 冥幣 %d、棺材板 %d|yue:派咗主任：每小時 冥幣 %d、棺材板 %d	@post/po_view.gd:128 +0	o["rate"] = L("派咗主任：每小時 冥幣 %d、棺材板 %d", "派了主任後：每小時 冥幣 %d、棺材板 %d") % [int(round(b.coins)), int(round(b.planks))]
+1047	[]主任：%s　Lv%d（%s）	@post/po_view.gd:130 +0	o["chief"] = L("主任：%s　Lv%d（%s）", "主任：%s　Lv%d（%s）") % [PO.gname(g), int(PO._BK().glv(g)), L("名鬼：自動入賬", "名鬼：自動入帳") if PO.auto_bank(e) else L("普通鬼：要自己收錢", "普通鬼：要自己
+1048	[]名鬼：自動入帳|yue:名鬼：自動入賬	@post/po_view.gd:130 +0	o["chief"] = L("主任：%s　Lv%d（%s）", "主任：%s　Lv%d（%s）") % [PO.gname(g), int(PO._BK().glv(g)), L("名鬼：自動入賬", "名鬼：自動入帳") if PO.auto_bank(e) else L("普通鬼：要自己收錢", "普通鬼：要自己
+1049	[]普通鬼：要自己收錢	@post/po_view.gd:130 +0	o["chief"] = L("主任：%s　Lv%d（%s）", "主任：%s　Lv%d（%s）") % [PO.gname(g), int(PO._BK().glv(g)), L("名鬼：自動入賬", "名鬼：自動入帳") if PO.auto_bank(e) else L("普通鬼：要自己收錢", "普通鬼：要自己
+1050	[]每小時 冥幣 %d、棺材板 %d	@post/po_view.gd:131 +0	o["rate"] = L("每小時 冥幣 %d、棺材板 %d", "每小時 冥幣 %d、棺材板 %d") % [int(round(r.coins)), int(round(r.planks))]
+1051	[]（親自擊退加成 ×%s）	@post/po_view.gd:132 +0	if PO.boost_on(e): o["rate"] += L("（親自擊退加成 ×%s）", "（親自擊退加成 ×%s）") % str(PO.P().get("boost", 1.5))
+1052	[]（主任罷工：去酒館派夜宵）	@post/po_view.gd:133 +0	if float(r.mul) <= 0.0: o["rate"] += L("（主任罷工：去酒館派夜宵）", "（主任罷工：去酒館派夜宵）")
+1053	[]（主任肚子餓，產量減半）|yue:（主任肚餓，產量減半）	@post/po_view.gd:134 +0	elif PO.work_mul(e) < 1.0: o["rate"] += L("（主任肚餓，產量減半）", "（主任肚子餓，產量減半）")
+1054	[]收銀箱：自動入帳，不用收|yue:收銀箱：自動入賬，唔使收	@post/po_view.gd:135 +0	if PO.auto_bank(e): o["till"] = L("收銀箱：自動入賬，唔使收", "收銀箱：自動入帳，不用收")
+1055	[]收銀箱：冥幣 %d／%d　棺材板 %d／%d（滿了就停）|yue:收銀箱：冥幣 %d／%d　棺材板 %d／%d（滿咗就停）	@post/po_view.gd:136 +0	else: o["till"] = L("收銀箱：冥幣 %d／%d　棺材板 %d／%d（滿咗就停）", "收銀箱：冥幣 %d／%d　棺材板 %d／%d（滿了就停）") % [int(t.coins), int(round(cap.coins)), int(t.planks), int(round(cap.planks)
+1056	[]守備 %d　幫派來犯 %d（%s）	@post/po_view.gd:137 +0	o["def"] = L("守備 %d　幫派來犯 %d（%s）", "守備 %d　幫派來犯 %d（%s）") % [PO.def_pow(e), PO.foe_pow(e), L("守得住", "守得住") if PO.def_pow(e) >= PO.foe_pow(e) else L("守唔住，要親自迎戰或者派包子
+1057	[]守得住	@post/po_view.gd:137 +0	o["def"] = L("守備 %d　幫派來犯 %d（%s）", "守備 %d　幫派來犯 %d（%s）") % [PO.def_pow(e), PO.foe_pow(e), L("守得住", "守得住") if PO.def_pow(e) >= PO.foe_pow(e) else L("守唔住，要親自迎戰或者派包子
+1058	[]守不住，要親自迎戰或派包子|yue:守唔住，要親自迎戰或者派包子	@post/po_view.gd:137 +0	o["def"] = L("守備 %d　幫派來犯 %d（%s）", "守備 %d　幫派來犯 %d（%s）") % [PO.def_pow(e), PO.foe_pow(e), L("守得住", "守得住") if PO.def_pow(e) >= PO.foe_pow(e) else L("守唔住，要親自迎戰或者派包子
+1059	[]反撲領隊：%s。親自擊退有魂魄＋%d 分鐘產量 ×%s	@post/po_view.gd:139 +0	o["leader"] = L("反撲領隊：%s。親自擊退有魂魄＋%d 分鐘產量 ×%s", "反撲領隊：%s。親自擊退有魂魄＋%d 分鐘產量 ×%s") % [PO._SOUL().gname(k) if k != "" else L("雜兵", "雜兵"), int(PO.P().get("boost_min",
+1060	[]沒守住：收銀箱少 %d%%、主任回村、停業到你打贏一次為止|yue:冇守住：收銀箱冇咗 %d%%、主任返村、停業到你打贏一次為止	@post/po_view.gd:140 +0	o["lost"] = L("冇守住：收銀箱冇咗 %d%%、主任返村、停業到你打贏一次為止", "沒守住：收銀箱少 %d%%、主任回村、停業到你打贏一次為止") % int(round(float(PO.P().get("fail_store", 0.3)) * 100.0))
+1061	[]派包子打發（壽包 %d）	@post/po_view.gd:143 +0	o["feed_txt"] = L("派包子打發（壽包 %d）", "派包子打發（壽包 %d）") % int(PO.feed_cost())
+1062	[]選誰去當主任（選了會從原本的工作調走）：|yue:揀邊個去做主任（揀咗會由原本嘅工作調走）：	@post/po_view.gd:178 +0	lab.call(L("揀邊個去做主任（揀咗會由原本嘅工作調走）：", "選誰去當主任（選了會從原本的工作調走）："), 16, Color("#ffd27a"))
+1063	[]沒有鬼可以派。去酒館招一隻普通鬼，或到祭壇招降名鬼。|yue:冇鬼可以派。去酒館招隻普通鬼，或者去祭壇招降名鬼。	@post/po_view.gd:180 +0	if cands.is_empty(): lab.call(L("冇鬼可以派。去酒館招隻普通鬼，或者去祭壇招降名鬼。", "沒有鬼可以派。去酒館招一隻普通鬼，或到祭壇招降名鬼。"), 15, Color("#ff9a6a"))
+1064	[]名鬼	@post/po_view.gd:185 +2	var t = "%s　Lv%d　%s　%s" % [PO.gname(g), int(PO._BK().glv(g)), L("名鬼", "名鬼") if PO.is_named_ghost(g) else L("普通鬼", "普通鬼"), PO._BK().job_label(g)]
+1065	[]普通鬼	@post/po_view.gd:185 +0	var t = "%s　Lv%d　%s　%s" % [PO.gname(g), int(PO._BK().glv(g)), L("名鬼", "名鬼") if PO.is_named_ghost(g) else L("普通鬼", "普通鬼"), PO._BK().job_label(g)]
+1066	[]派主任	@post/po_view.gd:201 +0	var b2 = _btn(L("派主任", "派主任") if PO.chief(e) == null else L("換主任", "換主任"), true, PO.chief(e) == null); b2.pressed.connect(func(): open_card(e, true)); bb.add_ch
+1067	[]換主任	@post/po_view.gd:201 +0	var b2 = _btn(L("派主任", "派主任") if PO.chief(e) == null else L("換主任", "換主任"), true, PO.chief(e) == null); b2.pressed.connect(func(): open_card(e, true)); bb.add_ch
+1068	[]叫回村|yue:叫返村	@post/po_view.gd:203 +0	var b3 = _btn(L("叫返村", "叫回村")); b3.pressed.connect(func(): PO.recall(e); open_card(e)); bb.add_child(b3)
+1069	[]關閉	@post/po_view.gd:206 +2	var cl = _btn(L("關閉", "關閉"), true, false, 96.0); cl.pressed.connect(func(): close_card()); bb.add_child(cl)
+1070	[]收銀箱：冥幣 +%d　棺材板 +%d	@post/po_view.gd:221 +0	_rts().toast(L("收銀箱：冥幣 +%d　棺材板 +%d", "收銀箱：冥幣 +%d　棺材板 +%d") % [int(g.coins), int(g.planks)])
+1071	[]停業整頓中：打贏這場就收復（對面只有平時八成）|yue:停業整頓緊：打贏呢場就收復（對面只有平時八成）	@post/po_view.gd:246 +0	if PO.lost(e): o.append([L("停業整頓緊：打贏呢場就收復（對面只有平時八成）", "停業整頓中：打贏這場就收復（對面只有平時八成）"), 16, Color("#ffb0a0")])
+1072	[]普通據點：打贏就佔領成駐點辦事處，派主任後每小時 冥幣 %d、棺材板 %d|yue:普通據點：打贏就佔領做駐點辦事處，派主任之後每小時 冥幣 %d、棺材板 %d	@post/po_view.gd:249 +0	o.append([L("普通據點：打贏就佔領做駐點辦事處，派主任之後每小時 冥幣 %d、棺材板 %d", "普通據點：打贏就佔領成駐點辦事處，派主任後每小時 冥幣 %d、棺材板 %d") % [int(round(b.coins)), int(round(b.planks))], 15, Color("#b8f0b8
+1073	[]首殺必掉：%s魂魄 %d 個	@post/po_view.gd:251 +1	if k0 != "" and not PO.first_done(k0): o.append([L("首殺必掉：%s魂魄 %d 個", "首殺必掉：%s魂魄 %d 個") % [SOUL.gname(k0), PO.first_n(SOUL.pin(k0))], 15, Color("#ffd27a")])
+1074	[]名鬼據點：不能佔領，名鬼銷假就能再打（%s品：請假 %s）|yue:名鬼據點：唔可以佔領，名鬼銷假就打得（%s品：請假 %s）	@post/po_view.gd:256 +0	o.append([L("名鬼據點：唔可以佔領，名鬼銷假就打得（%s品：請假 %s）", "名鬼據點：不能佔領，名鬼銷假就能再打（%s品：請假 %s）") % [pin, cd_text(pin)], 15, Color("#c8d0ff")])
+1075	[]名鬼%s。現在打：代班頭目，沒有主魂|yue:名鬼%s。而家打：代班頭目，冇主魂	@post/po_view.gd:257 +0	if PO.guard_away(e): o.append([L("名鬼%s。而家打：代班頭目，冇主魂", "名鬼%s。現在打：代班頭目，沒有主魂") % PO.leave_text(e), 16, Color("#ffb0a0")])
+1076	[]每場魂魄：	@post/po_view.gd:259 +0	o.append([L("每場魂魄：", "每場魂魄：") + tiers_text(pin), 15, Color("#e8d8ff")])
+1077	[]%s 小時	@post/po_view.gd:263 +0	if m >= 60.0: return L("%s 小時", "%s 小時") % (str(int(m / 60.0)) if is_equal_approx(fmod(m, 60.0), 0.0) else "%.1f" % (m / 60.0))
+1078	[]%s %d 個 %s%%	@post/po_view.gd:267 +0	for t in PO.tiers(pin): p.append(L("%s %d 個 %s%%", "%s %d 個 %s%%") % [t.name, int(t.n), pct_str(float(t.pct))])
+1079	[]駐點開張！	@post/po_view.gd:39 +0	main.show_banner(L("駐點開張！", "駐點開張！"))
+1080	[]%s開張。點木牌派一隻鬼去當主任，就會自動有冥幣和棺材板。|yue:%s開張。撳木牌派隻鬼去做主任，就會自動有冥幣同棺材板。	@post/po_view.gd:40 +0	main.show_toast(L("%s開張。撳木牌派隻鬼去做主任，就會自動有冥幣同棺材板。", "%s開張。點木牌派一隻鬼去當主任，就會自動有冥幣和棺材板。") % nm)
+1081	[]%s收復了，重新開張。記得再派主任。|yue:%s收復咗，重新開張。記得再派主任。	@post/po_view.gd:43 +0	main.show_toast(L("%s收復咗，重新開張。記得再派主任。", "%s收復了，重新開張。記得再派主任。") % nm)
+1082	[]主任守不住！幫派衝向%s。點上面紅色條親自迎戰，或者點木牌派包子打發。|yue:主任守唔住！幫派衝去%s。撳上面紅色條親自迎戰，或者撳木牌派包子打發。	@post/po_view.gd:45 +0	main.show_toast(L("主任守唔住！幫派衝去%s。撳上面紅色條親自迎戰，或者撳木牌派包子打發。", "主任守不住！幫派衝向%s。點上面紅色條親自迎戰，或者點木牌派包子打發。") % nm)
+1083	[]擊退反撲！	@post/po_view.gd:49 +0	main.show_banner(L("擊退反撲！", "擊退反撲！"))
+1084	[]%s守住了。之後 %d 分鐘產量 ×%s。|yue:%s守住咗。之後 %d 分鐘產量 ×%s。	@post/po_view.gd:50 +0	var t = L("%s守住咗。之後 %d 分鐘產量 ×%s。", "%s守住了。之後 %d 分鐘產量 ×%s。") % [nm, int(PO.P().get("boost_min", 30)), str(PO.P().get("boost", 1.5))]
+1085	[]那群餓鬼拿了 %d 個壽包就走了，%s沒事。|yue:班餓鬼攞咗 %d 個壽包就走咗，%s冇事。	@post/po_view.gd:55 +0	main.show_toast(L("班餓鬼攞咗 %d 個壽包就走咗，%s冇事。", "那群餓鬼拿了 %d 個壽包就走了，%s沒事。") % [int(PO.feed_cost()), nm])
+1086	[]主任自己趕走了反撲，%s沒事。|yue:主任自己趕走咗反撲，%s冇事。	@post/po_view.gd:57 +0	main.show_toast(L("主任自己趕走咗反撲，%s冇事。", "主任自己趕走了反撲，%s沒事。") % nm)
+1087	[]駐點停業整頓！	@post/po_view.gd:59 +0	main.show_banner(L("駐點停業整頓！", "駐點停業整頓！"))
+1088	[]%s被搶回去：收銀箱少了 %d 冥幣、%d 棺材板，主任回村了。要再打贏一次才能收復。|yue:%s畀人搶返：收銀箱冇咗 %d 冥幣、%d 棺材板，主任返咗村。要再打贏一次先收復。	@post/po_view.gd:60 +0	main.show_toast(L("%s畀人搶返：收銀箱冇咗 %d 冥幣、%d 棺材板，主任返咗村。要再打贏一次先收復。", "%s被搶回去：收銀箱少了 %d 冥幣、%d 棺材板，主任回村了。要再打贏一次才能收復。") % [nm, int(J.num(n.get("coins", 0))), int(J.num(n
+1089	[]空缺：點我派主任|yue:空缺：撳我派主任	@post/po_view.gd:78 +0	d["l2"] = L("空缺：撳我派主任", "空缺：點我派主任"); d["bg"] = Color(0.26, 0.2, 0.08, 0.95); d["bd"] = Color("#e8b060"); d["col2"] = Color("#ff9a6a")
+1090	[]收銀箱滿了：點我收錢|yue:收銀箱滿咗：撳我收錢	@post/po_view.gd:80 +0	d["l2"] = L("收銀箱滿咗：撳我收錢", "收銀箱滿了：點我收錢"); d["col2"] = Color("#ff9a6a")
+1091	[]營業中　冥幣 +%d／小時	@post/po_view.gd:82 +0	d["l2"] = L("營業中　冥幣 +%d／小時", "營業中　冥幣 +%d／小時") % int(round(PO.rate(e).coins))
+1092	[]駐點・停業整頓	@post/po_view.gd:87 +0	return {"l1": L("駐點・停業整頓", "駐點・停業整頓"), "l2": L("打贏一次先收復", "打贏一次才能收復"), "bg": Color(0.28, 0.08, 0.08, 0.95), "bd": Color("#e06050"),
+1093	[]打贏一次才能收復|yue:打贏一次先收復	@post/po_view.gd:87 +0	return {"l1": L("駐點・停業整頓", "駐點・停業整頓"), "l2": L("打贏一次先收復", "打贏一次才能收復"), "bg": Color(0.28, 0.08, 0.08, 0.95), "bd": Color("#e06050"),
+1094	[]名鬼%s	@post/po_view.gd:91 +0	return {"l1": _SO().short(e), "l2": L("名鬼%s", "名鬼%s") % PO.leave_text(e), "bg": Color(0.2, 0.2, 0.24, 0.92), "bd": Color("#9aa0c0"), "col": Color("#e4e6f4"), "c
+1095	[]代班頭目頂著，照樣可以打|yue:代班頭目頂住，照打得	@post/po_view.gd:92 +0	"l3": (L("代班頭目頂住，照打得", "代班頭目頂著，照樣可以打") if s == "open" else "")}
+1096	[concat_fragment,placeholder]日常完成：%s
+[b]%s[/b]	@quest/qx_impl.gd:201 +0	Snd.play("coin"); G.toast.emit("日常完成：%s\n[b]%s[/b]" % [T(x.text), txt])
+1097	[concat_fragment]　連續 7 日全勤：	@quest/qx_impl.gd:208 +0	if int(q.streak) % 7 == 0: extra = "　連續 7 日全勤：" + J.str(J.cl(J.G.get("give"), null, [b.week.r]))
+1098	[]全勤！	@quest/qx_impl.gd:209 +0	G.banner.emit("全勤！")
+1099	[concat_fragment,placeholder]今日全勤獎：[b]%s[/b]%s	@quest/qx_impl.gd:210 +0	G.toast.emit("今日全勤獎：[b]%s[/b]%s" % [t2, extra])
+1100	[concat_fragment]支線・	@quest/qx_impl.gd:245 +2	var sc = x.start.duplicate(); sc.title = "支線・" + T(x.title); _story(sc); busy = true
+1101	[concat_fragment,placeholder]新支線：[b]%s[/b]	@quest/qx_impl.gd:246 +0	else: G.toast.emit("新支線：[b]%s[/b]" % T(x.title))
+1102	[dict_key]窰工鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1103	[dict_key]收據鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1104	[dict_key]擺渡鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1105	[dict_key]割膠鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1106	[dict_key]漁夫鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1107	[dict_key]苦力鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1108	[dict_key]宵夜檔老闆	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1109	[dict_key]售票員鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1110	[dict_key]客棧掌櫃鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1111	[dict_key]榴槤鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1112	[dict_key]婆婆鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1113	[dict_key]伯伯鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1114	[dict_key]總部員工鬼	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1115	[dict_key]投胎辦職員	@quest/qx_impl.gd:26 +0	const SPK := {"龐總": "npc_kpiboss", "冼小姐": "npc_hr", "Bryan": "npc_rival", "窮鬼": "n30_qionggui", "討債鬼": "n30_taozhai", "孤寒鬼": "n30_guhangui", "推磨鬼": "pg_tuimo",
+1116	[concat_fragment,placeholder]支線完成：[b]%s[/b]
+%s	@quest/qx_impl.gd:277 +0	Snd.play("coin"); G.toast.emit("支線完成：[b]%s[/b]\n%s" % [T(x.title), txt])
+1117	[concat_fragment,placeholder]不夠：%s|yue:唔夠：%s	@quest/qx_impl.gd:289 +0	for k in c: if J.num(res.get(k, 0)) < J.num(c[k]): G.toast.emit("唔夠：%s" % k); return
+1118	[]（Bryan 本皮面簿仔，揭開嗰頁寫住：）	@quest/qx_impl.gd:306 +0	var say: Array = dy.get("say", ["（Bryan 本皮面簿仔，揭開嗰頁寫住：）", "（Bryan 的皮面小本子，翻開的那頁寫著：）"])
+1119	[]（Bryan 的皮面小本子，翻開的那頁寫著：）	@quest/qx_impl.gd:306 +0	var say: Array = dy.get("say", ["（Bryan 本皮面簿仔，揭開嗰頁寫住：）", "（Bryan 的皮面小本子，翻開的那頁寫著：）"])
+1120	[]任務	@quest/qx_impl.gd:430 +1	var lb = UIKit.label("任務", 15, Color("#fbe6d6"), "serif", 900); lb.mouse_filter = Control.MOUSE_FILTER_IGNORE
+1121	[placeholder]新任務：%s（點左邊「任務」查看）|yue:新任務：%s（撳左邊「任務」睇）	@quest/qx_impl.gd:467 +1	else: main.show_toast(T(["新任務：%s（撳左邊「任務」睇）", "新任務：%s（點左邊「任務」查看）"]) % tx, true)
+1122	[]支線	@quest/qx_impl.gd:480 +1	for k in [["main", "主線"], ["side", "支線"], ["daily", "日常"]]:
+1123	[]日常	@quest/qx_impl.gd:480 +0	for k in [["main", "主線"], ["side", "支線"], ["daily", "日常"]]:
+1124	[]自由經營	@quest/qx_impl.gd:501 +0	body.add_child(UIKit.rich("[b]%s[/b]" % ("自由經營" if free else "目前主線"), 15, UIKit.INKTXT))
+1125	[]目前主線	@quest/qx_impl.gd:501 +0	body.add_child(UIKit.rich("[b]%s[/b]" % ("自由經營" if free else "目前主線"), 15, UIKit.INKTXT))
+1126	[]交考核	@quest/qx_impl.gd:508 +1	var sub = UIKit.btn("交考核", "gold", true); sub.size_flags_horizontal = Control.SIZE_SHRINK_END
+1127	[]主線已經全部完成。	@quest/qx_impl.gd:524 +0	else: body.add_child(UIKit.rich("主線已經全部完成。", 15, UIKit.INKTXT))
+1128	[][b]巡陰主線目標[/b]	@quest/qx_impl.gd:534 +0	if not shown: body.add_child(UIKit.rich("[b]巡陰主線目標[/b]", 15, UIKit.INKTXT)); shown = true
+1129	[concat_fragment,placeholder]%s　[color=#9c2219]%d/%d[/color]
+[color=#6e5838]獎勵：%s[/color]	@quest/qx_impl.gd:537 +0	var r = UIKit.rich("%s　[color=#9c2219]%d/%d[/color]\n[color=#6e5838]獎勵：%s[/color]" % [T(gl.text), v, int(gl.n), _rtext(gl.r)], 14, UIKit.INKTXT); r.size_flags_h
+1130	[][color=#8a7a62]未達成[/color]	@quest/qx_impl.gd:539 +0	var ng = UIKit.rich("[color=#8a7a62]未達成[/color]", 14, UIKit.INKDIM); ng.size_flags_vertical = Control.SIZE_SHRINK_CENTER; ng.custom_minimum_size = Vector2(64, 0
+1131	[]領取	@quest/qx_impl.gd:541 +1	var b = UIKit.btn("領取", "gold", true); b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+1132	[concat_fragment,placeholder]目標完成：%s
+[b]%s[/b]	@quest/qx_impl.gd:545 +0	G.toast.emit("目標完成：%s\n[b]%s[/b]" % [T(gg.text), J.str(J.cl(J.G.get("give"), null, [gg.r]))]); Snd.play("coin")
+1133	[][b]已完成[/b]	@quest/qx_impl.gd:549 +0	body.add_child(UIKit.rich("[b]已完成[/b]", 14, UIKit.INKDIM))
+1134	[]　[color=#3f7a4a]完成[/color]	@quest/qx_impl.gd:562 +0	var head = "[b]%s[/b]" % T(x.title) + ("　[color=#3f7a4a]完成[/color]" if e.done else "")
+1135	[concat_fragment,placeholder]第 %d/%d 步：%s	@quest/qx_impl.gd:568 +0	var line = "第 %d/%d 步：%s" % [int(e.step) + 1, x.steps.size(), T(s.text)]
+1136	[]交給他|yue:交俾佢	@quest/qx_impl.gd:573 +1	var b = UIKit.btn(T(["交俾佢", "交給他"]), "gold", true)
+1137	[]暫時未有支線。巡陰時打贏地頭王、發現地標，會有鬼搵你幫手。	@quest/qx_impl.gd:577 +0	if not any: body.add_child(UIKit.rich("暫時未有支線。巡陰時打贏地頭王、發現地標，會有鬼搵你幫手。", 14, UIKit.INKDIM))
+1138	[concat_fragment,placeholder][b]冼小姐[/b]：%s	@quest/qx_impl.gd:583 +0	body.add_child(UIKit.rich("[b]冼小姐[/b]：%s" % T(hr[i]), 14, UIKit.INKTXT))
+1139	[concat_fragment,placeholder][color=#6e5838]%d/%d　獎勵：%s[/color]	@quest/qx_impl.gd:595 +0	vb.add_child(UIKit.rich("[color=#6e5838]%d/%d　獎勵：%s[/color]" % [p[0], p[1], _rtext(x.r)], 12, UIKit.INKDIM))
+1140	[]已領	@quest/qx_impl.gd:597 +0	var ng = UIKit.rich("[color=#8a7a62]%s[/color]" % ("已領" if e.got else "未達成"), 14, UIKit.INKDIM); ng.size_flags_vertical = Control.SIZE_SHRINK_CENTER; ng.custom_
+1141	[]未達成	@quest/qx_impl.gd:597 +0	var ng = UIKit.rich("[color=#8a7a62]%s[/color]" % ("已領" if e.got else "未達成"), 14, UIKit.INKDIM); ng.size_flags_vertical = Control.SIZE_SHRINK_CENTER; ng.custom_
+1142	[concat_fragment,placeholder]全勤獎（%d/%d）：%s%s　連續全勤 %d 日（7 日有紫箱）	@quest/qx_impl.gd:608 +0	var bl = UIKit.rich("全勤獎（%d/%d）：%s%s　連續全勤 %d 日（7 日有紫箱）" % [done, q.list.size(), _rtext(D.daily_bonus.r), "　已領" if q.bonus else "", int(J.num(q.get("streak", 0))
+1143	[]　已領	@quest/qx_impl.gd:608 +0	var bl = UIKit.rich("全勤獎（%d/%d）：%s%s　連續全勤 %d 日（7 日有紫箱）" % [done, q.list.size(), _rtext(D.daily_bonus.r), "　已領" if q.bonus else "", int(J.num(q.get("streak", 0))
+1144	[]北面	@raid/raid.gd:178 +1	return {"N": L("北面", "北面"), "S": L("南面", "南面"), "W": L("西面", "西面"), "E": L("東面", "東面")}.get(d, L("北面", "北面"))
+1145	[]南面	@raid/raid.gd:178 +0	return {"N": L("北面", "北面"), "S": L("南面", "南面"), "W": L("西面", "西面"), "E": L("東面", "東面")}.get(d, L("北面", "北面"))
+1146	[]西面	@raid/raid.gd:178 +0	return {"N": L("北面", "北面"), "S": L("南面", "南面"), "W": L("西面", "西面"), "E": L("東面", "東面")}.get(d, L("北面", "北面"))
+1147	[]東面	@raid/raid.gd:178 +0	return {"N": L("北面", "北面"), "S": L("南面", "南面"), "W": L("西面", "西面"), "E": L("東面", "東面")}.get(d, L("北面", "北面"))
+1148	[]惡鬼	@raid/raid.gd:180 +0	return L("餓鬼", "餓鬼") if (ci() if c < 0 else c) == 0 else L("惡鬼", "惡鬼")
+1149	[]叮！偵測到落魄村附近有惡鬼出沒，會不定時來襲擾。陰兵守得住就自動擊退；守不住，親可以親自出手哦～|yue:叮！偵測到落魄村附近有惡鬼出沒，會不定時嚟襲擾。陰兵守得住就自動擊退；守唔住，親可以親自出手哦～	@raid/raid.gd:307 +0	if Sy is Dictionary: J.mc(Sy, "queue", [{"style": "sys", "lines": [[L("系統", "系統"), L("叮！偵測到落魄村附近有惡鬼出沒，會不定時嚟襲擾。陰兵守得住就自動擊退；守唔住，親可以親自出手哦～", "叮！偵測到落魄村附近有惡鬼出沒，會不定時來襲
+1150	[]襲擾	@raid/raid.gd:480 +0	return L("襲擾", "襲擾") + "·%d" % (ci() + 1)
+1151	[]%s襲擾%s	@raid/raid.gd:490 +0	var nm = L("%s襲擾%s", "%s襲擾%s") % [foe_name(), tname(str(c.tgt)) if c is Dictionary else ""]
+1152	[]迎戰%s（%s）	@raid/raid.gd:562 +0	return [{"id": "raid", "kind": "raid", "name": L("迎戰%s（%s）", "迎戰%s（%s）") % [foe_name(), tname(key)], "pos": siege_pos(),
+1153	[]%s有一隊%s正走過來！目標：%s　%d 秒|yue:%s有一隊%s正行緊過嚟！目標：%s　%d 秒	@raid/raid_view.gd:120 +0	return RAID.L("%s有一隊%s正行緊過嚟！目標：%s　%d 秒", "%s有一隊%s正走過來！目標：%s　%d 秒") % [RAID.dir_txt(str(c.dir)), fn, nm, sec]
+1154	[]（再失守就壞了！）|yue:（再失守就壞咗！）	@raid/raid_view.gd:123 +0	if RAID.streak(key) + 1 >= int(RAID.TUNE.break_n): warn = RAID.L("（再失守就壞咗！）", "（再失守就壞了！）")
+1155	[]陰兵守不住！%s快到%s，快去迎戰%s　%d 秒|yue:陰兵守唔住！%s快到%s，快啲去迎戰%s　%d 秒	@raid/raid_view.gd:125 +0	return RAID.L("陰兵守唔住！%s快到%s，快啲去迎戰%s　%d 秒", "陰兵守不住！%s快到%s，快去迎戰%s　%d 秒") % [fn, nm, warn, sec]
+1156	[]%s圍住了%s！快親自迎戰，不然就要停工%s　%d 秒|yue:%s圍住咗%s！快啲親自迎戰，唔係就要停工%s　%d 秒	@raid/raid_view.gd:126 +0	return RAID.L("%s圍住咗%s！快啲親自迎戰，唔係就要停工%s　%d 秒", "%s圍住了%s！快親自迎戰，不然就要停工%s　%d 秒") % [fn, nm, warn, sec]
+1157	[]停工 %s	@raid/raid_view.gd:168 +0	ZV._plate(ctx, RAID.L("停工 %s", "停工 %s") % _mmss(RAID.down_left(key)), at.x, py, px, "rgba(40,30,26,.92)", "#ffd8a8")
+1158	[]壞了・點我修理|yue:壞咗・撳我修理	@raid/raid_view.gd:171 +0	var pr = ZV._plate(ctx, RAID.L("壞咗・撳我修理", "壞了・點我修理"), at.x, py, px, "rgba(150,34,26,.96)")
+1159	[]！%s要來|yue:！%s要嚟	@raid/raid_view.gd:273 +0	ZV._plate(ctx, RAID.L("！%s要嚟", "！%s要來") % RAID.foe_name(), at.x, at.y - 150.0, px, "rgba(160,30,24,.95)")
+1160	[]%s　戰力 %d	@raid/raid_view.gd:296 +0	var nm = RAID.L("%s　戰力 %d", "%s　戰力 %d") % [RAID.foe_name(), int(J.num(cu.get("pow", 0)))]
+1161	[]修理：%s	@raid/raid_view.gd:317 +0	main.open_sheet(RAID.L("修理：%s", "修理：%s") % RAID.tname(key), func(): pass)
+1162	[]%s被%s連續襲擾 %d 次，壞了。[b]修好之前不能運作。[/b]|yue:%s被%s連續襲擾 %d 次，壞咗。[b]修好之前唔可以運作。[/b]	@raid/raid_view.gd:320 +0	R.call(RAID.L("%s被%s連續襲擾 %d 次，壞咗。[b]修好之前唔可以運作。[/b]", "%s被%s連續襲擾 %d 次，壞了。[b]修好之前不能運作。[/b]") % [RAID.tname(key), RAID.foe_name(), int(RAID.TUNE.break_n)], 16)
+1163	[]修理費：%s	@raid/raid_view.gd:322 +0	R.call(RAID.L("修理費：%s", "修理費：%s") % RAID.cost_txt(cst), 16)
+1164	[]下次記得派陰兵守村，或者惡鬼一到就親自迎戰。	@raid/raid_view.gd:323 +0	R.call(RAID.L("下次記得派陰兵守村，或者惡鬼一到就親自迎戰。", "下次記得派陰兵守村，或者惡鬼一到就親自迎戰。"), 14)
+1165	[]修理	@raid/raid_view.gd:325 +0	var b = UIKit.btn(RAID.L("修理", "修理"), "gold")
+1166	[]陰兵守不住！%s衝向%s，點上面紅色條或者點惡鬼親自迎戰。|yue:陰兵守唔住！%s衝去%s，撳上面紅色條或者撳惡鬼親自迎戰。	@raid/raid_view.gd:348 +0	m.show_toast(RAID.L("陰兵守唔住！%s衝去%s，撳上面紅色條或者撳惡鬼親自迎戰。", "陰兵守不住！%s衝向%s，點上面紅色條或者點惡鬼親自迎戰。") % [fn, nm])
+1167	[]擊退%s！	@raid/raid_view.gd:350 +0	if str(e.get("how")) == "fight": m.show_banner(RAID.L("擊退%s！", "擊退%s！") % fn)
+1168	[]%s擊退了%s，%s保住了。冥幣 +%d|yue:%s擊退咗%s，%s保住咗。冥幣 +%d	@raid/raid_view.gd:351 +0	m.show_toast(RAID.L("%s擊退咗%s，%s保住咗。冥幣 +%d", "%s擊退了%s，%s保住了。冥幣 +%d") % [RAID.L("陰兵", "陰兵") if str(e.get("how")) == "auto" else RAID.L("你", "你"), fn, nm, int(J.nu
+1169	[]%s被%s搞到停工 %d 分鐘（連續第 %d 次，第 %d 次會壞）	@raid/raid_view.gd:353 +0	m.show_toast(RAID.L("%s被%s搞到停工 %d 分鐘（連續第 %d 次，第 %d 次會壞）", "%s被%s搞到停工 %d 分鐘（連續第 %d 次，第 %d 次會壞）") % [nm, fn, int(ceil(float(RAID.TUNE.stop) / 60.0)), int(e.get("n
+1170	[]%s壞了！|yue:%s壞咗！	@raid/raid_view.gd:355 +0	m.show_banner(RAID.L("%s壞咗！", "%s壞了！") % nm)
+1171	[]%s連續被襲擾 %d 次，壞了。點它修理，不修不能運作。|yue:%s連續被襲擾 %d 次，壞咗。撳佢修理，唔修唔運作。	@raid/raid_view.gd:356 +0	m.show_toast(RAID.L("%s連續被襲擾 %d 次，壞咗。撳佢修理，唔修唔運作。", "%s連續被襲擾 %d 次，壞了。點它修理，不修不能運作。") % [nm, int(RAID.TUNE.break_n)])
+1172	[]%s恢復開工	@raid/raid_view.gd:358 +0	m.show_toast(RAID.L("%s恢復開工", "%s恢復開工") % nm)
+1173	[]%s修好了，恢復運作|yue:%s修好咗，恢復運作	@raid/raid_view.gd:360 +0	m.show_toast(RAID.L("%s修好咗，恢復運作", "%s修好了，恢復運作") % nm)
+1174	[]回收中…	@rebuild/junk.gd:266 +0	_float(J.num(d.x), J.num(d.y) - 26, T("回收中…", "回收中…"), "#e8d8b0"); return
+1175	[]回收完成！	@rebuild/junk.gd:280 +0	_float(J.num(d.x), J.num(d.y) - 30 - 18 * got.size(), T("回收完成！", "回收完成！"), "#ffd54a")
+1176	[]周圍的雜物還沒清（剩 %d 堆）|yue:周圍啲雜物仲未清（剩 %d 堆）	@rebuild/rb.gd:216 +1	_float(bp.x, bp.y - 70, T("周圍啲雜物仲未清（剩 %d 堆）", "周圍的雜物還沒清（剩 %d 堆）") % left_of(b), "#e8d8b0"); return true
+1177	[]加快！	@rebuild/rb.gd:222 +0	_snd("click"); _float(bp.x + randf_range(-26.0, 26.0), bp.y - 92, T("加快！", "加快！"), "#ffe9a8")
+1178	[]清掉周圍雜物，再點廢墟修復|yue:清走周圍雜物，再撳廢墟修復	@rebuild/rb.gd:229 +0	_float(bp.x, bp.y - 70, T("清走周圍雜物，再撳廢墟修復", "清掉周圍雜物，再點廢墟修復"), "#e8d8b0"); return true
+1179	[]搭棚修復中…	@rebuild/rb.gd:238 +1	_snd("build"); _float(bp.x, bp.y - 70, T("搭棚修復中…", "搭棚修復中…"), "#ffe9a8")
+1180	[]清掉了%s！%d/%d|yue:清走咗%s！%d/%d	@rebuild/rb.gd:263 +0	_float((e.p as Vector2).x, (e.p as Vector2).y - 46, T("清走咗%s！%d/%d", "清掉了%s！%d/%d") % [PILE_NAME[e.kind][0 if yue() else 1], done, n], "#ffd54a")
+1181	[]%s 可以修了|yue:%s 可以修喇	@rebuild/rb.gd:267 +0	if cleared(b): _float(_pos(b).x, _pos(b).y - 100, T("%s 可以修喇", "%s 可以修了") % bname(b), "#9fe3a0")
+1182	[]生鏽打卡鐘	@rebuild/rb.gd:273 +1	["clock", "生鏽打卡鐘", "生鏽打卡鐘", "指針停喺兩點四十七分。", "指針停在兩點四十七分。"],
+1183	[]指針停在兩點四十七分。|yue:指針停喺兩點四十七分。	@rebuild/rb.gd:273 +1	["clock", "生鏽打卡鐘", "生鏽打卡鐘", "指針停喺兩點四十七分。", "指針停在兩點四十七分。"],
+1184	[]前任村長日記殘頁	@rebuild/rb.gd:274 +1	["diary", "前任村長日記殘頁", "前任村長日記殘頁", "「第三百日：KPI 又加咗。」", "「第三百天：KPI 又加了。」"],
+1185	[]「第三百天：KPI 又加了。」|yue:「第三百日：KPI 又加咗。」	@rebuild/rb.gd:274 +1	["diary", "前任村長日記殘頁", "前任村長日記殘頁", "「第三百日：KPI 又加咗。」", "「第三百天：KPI 又加了。」"],
+1186	[]少了一張的麻將|yue:缺咗一隻嘅麻雀	@rebuild/rb.gd:275 +0	["mahjong", "缺咗一隻嘅麻雀", "缺了一張的麻將", "缺嗰隻係紅中。", "缺的那張是紅中。"],
+1187	[]缺了一張的麻將	@rebuild/rb.gd:275 +0	["mahjong", "缺咗一隻嘅麻雀", "缺了一張的麻將", "缺嗰隻係紅中。", "缺的那張是紅中。"],
+1188	[]少的那張是紅中。|yue:缺嗰隻係紅中。	@rebuild/rb.gd:275 +0	["mahjong", "缺咗一隻嘅麻雀", "缺了一張的麻將", "缺嗰隻係紅中。", "缺的那張是紅中。"],
+1189	[]缺的那張是紅中。	@rebuild/rb.gd:275 +0	["mahjong", "缺咗一隻嘅麻雀", "缺了一張的麻將", "缺嗰隻係紅中。", "缺的那張是紅中。"],
+1190	[]地府員工證	@rebuild/rb.gd:276 +1	["badge", "地府員工證", "地府員工證", "相片位置係一片空白。", "照片的位置是一片空白。"],
+1191	[]照片的位置是一片空白。|yue:相片位置係一片空白。	@rebuild/rb.gd:276 +1	["badge", "地府員工證", "地府員工證", "相片位置係一片空白。", "照片的位置是一片空白。"],
+1192	[]崩齒算盤	@rebuild/rb.gd:277 +0	["abacus", "崩齒算盤", "缺珠算盤", "撥嚟撥去都係負數。", "怎麼撥都是負數。"],
+1193	[]缺珠算盤	@rebuild/rb.gd:277 +0	["abacus", "崩齒算盤", "缺珠算盤", "撥嚟撥去都係負數。", "怎麼撥都是負數。"],
+1194	[]怎麼撥都是負數。|yue:撥嚟撥去都係負數。	@rebuild/rb.gd:277 +1	["abacus", "崩齒算盤", "缺珠算盤", "撥嚟撥去都係負數。", "怎麼撥都是負數。"],
+1195	[]褪色燈籠	@rebuild/rb.gd:278 +1	["lantern", "褪色燈籠", "褪色燈籠", "上面寫住「落魄村」三個字。", "上面寫著「落魄村」三個字。"],
+1196	[]上面寫住「落魄村」三個字。	@rebuild/rb.gd:278 +0	["lantern", "褪色燈籠", "褪色燈籠", "上面寫住「落魄村」三個字。", "上面寫著「落魄村」三個字。"],
+1197	[]上面寫著「落魄村」三個字。	@rebuild/rb.gd:278 +0	["lantern", "褪色燈籠", "褪色燈籠", "上面寫住「落魄村」三個字。", "上面寫著「落魄村」三個字。"],
+1198	[]崩口茶杯	@rebuild/rb.gd:279 +0	["teacup", "崩口茶杯", "缺口茶杯", "杯底刻住一個「孟」字。", "杯底刻著一個「孟」字。"],
+1199	[]缺口茶杯	@rebuild/rb.gd:279 +0	["teacup", "崩口茶杯", "缺口茶杯", "杯底刻住一個「孟」字。", "杯底刻著一個「孟」字。"],
+1200	[]杯底刻住一個「孟」字。	@rebuild/rb.gd:279 +0	["teacup", "崩口茶杯", "缺口茶杯", "杯底刻住一個「孟」字。", "杯底刻著一個「孟」字。"],
+1201	[]杯底刻著一個「孟」字。	@rebuild/rb.gd:279 +0	["teacup", "崩口茶杯", "缺口茶杯", "杯底刻住一個「孟」字。", "杯底刻著一個「孟」字。"],
+1202	[]生鏽公章	@rebuild/rb.gd:280 +1	["seal", "生鏽公章", "生鏽公章", "印出嚟係「已批」。", "蓋出來是「已批」。"],
+1203	[]蓋出來是「已批」。|yue:印出嚟係「已批」。	@rebuild/rb.gd:280 +1	["seal", "生鏽公章", "生鏽公章", "印出嚟係「已批」。", "蓋出來是「已批」。"],
+1204	[]挖到舊物件：%s（村史館 %d/%d）	@rebuild/rb.gd:295 +0	_float(p.x, p.y - 66, T("挖到舊物件：%s（村史館 %d/%d）", "挖到舊物件：%s（村史館 %d/%d）") % [relic_name(e), have.size(), RELICS.size()], "#c9a6ff")
+1205	[]村史館集齊！	@rebuild/rb.gd:299 +0	_note("banner", T("村史館集齊！", "村史館集齊！")); _note("toast", txt)
+1206	[]瓦礫底下有鼾聲……|yue:瓦礫下面有鼻鼾聲……	@rebuild/rb.gd:334 +0	_float(p.x, p.y - 80, T("瓦礫下面有鼻鼾聲……", "瓦礫底下有鼾聲……"), "#c9a6ff")
+1207	[]先修好%s	@rebuild/rb.gd:358 +0	_float(bp.x, bp.y - 70, T("先修好%s", "先修好%s") % bname(_next_b()), "#e8d8b0"); return
+1208	[]雜草堆	@rebuild/rb.gd:36 +1	const PILE_NAME := {"weed": ["雜草堆", "雜草堆"], "rubble": ["碎石堆", "碎石堆"], "coffin": ["爛木堆", "破木堆"], "paper": ["泥堆", "土堆"], "lantern": ["亂石堆", "亂石堆"]}
+1209	[]碎石堆	@rebuild/rb.gd:36 +1	const PILE_NAME := {"weed": ["雜草堆", "雜草堆"], "rubble": ["碎石堆", "碎石堆"], "coffin": ["爛木堆", "破木堆"], "paper": ["泥堆", "土堆"], "lantern": ["亂石堆", "亂石堆"]}
+1210	[]爛木堆	@rebuild/rb.gd:36 +0	const PILE_NAME := {"weed": ["雜草堆", "雜草堆"], "rubble": ["碎石堆", "碎石堆"], "coffin": ["爛木堆", "破木堆"], "paper": ["泥堆", "土堆"], "lantern": ["亂石堆", "亂石堆"]}
+1211	[]破木堆	@rebuild/rb.gd:36 +0	const PILE_NAME := {"weed": ["雜草堆", "雜草堆"], "rubble": ["碎石堆", "碎石堆"], "coffin": ["爛木堆", "破木堆"], "paper": ["泥堆", "土堆"], "lantern": ["亂石堆", "亂石堆"]}
+1212	[]泥堆	@rebuild/rb.gd:36 +0	const PILE_NAME := {"weed": ["雜草堆", "雜草堆"], "rubble": ["碎石堆", "碎石堆"], "coffin": ["爛木堆", "破木堆"], "paper": ["泥堆", "土堆"], "lantern": ["亂石堆", "亂石堆"]}
+1213	[]土堆	@rebuild/rb.gd:36 +0	const PILE_NAME := {"weed": ["雜草堆", "雜草堆"], "rubble": ["碎石堆", "碎石堆"], "coffin": ["爛木堆", "破木堆"], "paper": ["泥堆", "土堆"], "lantern": ["亂石堆", "亂石堆"]}
+1214	[]亂石堆	@rebuild/rb.gd:36 +1	const PILE_NAME := {"weed": ["雜草堆", "雜草堆"], "rubble": ["碎石堆", "碎石堆"], "coffin": ["爛木堆", "破木堆"], "paper": ["泥堆", "土堆"], "lantern": ["亂石堆", "亂石堆"]}
+1215	[]先點周圍發光的雜物堆（剩 %d 堆）|yue:先撳周圍發光嘅雜物堆（剩 %d 堆）	@rebuild/rb.gd:360 +0	_float(bp.x, bp.y - 70, T("先撳周圍發光嘅雜物堆（剩 %d 堆）", "先點周圍發光的雜物堆（剩 %d 堆）") % left_of(b), "#e8d8b0"); return
+1216	[]修復需要 %s %d（現有 %d）|yue:修復要 %s %d（而家 %d）	@rebuild/rb.gd:365 +0	_float(bp.x, bp.y - 70, T("修復要 %s %d（而家 %d）", "修復需要 %s %d（現有 %d）") % [str(RN.get(k, k)) if RN is Dictionary else k, int(c[k]), int(J.num(S().res.get(k, 0)))], "

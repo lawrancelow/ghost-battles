@@ -1,0 +1,400 @@
+#400 ui.3d569b2964 [] 
+  ZH: '選冒充誰、傳什麼。對準他怕的、用上情報，嚇得最狠；選錯了可能反效果。'
+  YUE: ''
+  @game/scare/sc_ops.gd:141: body.add_child(_hint("選冒充誰、傳什麼。對準他怕的、用上情報，嚇得最狠；選錯了可能反效果。"))
+#401 ui.bf21b419ab [] 
+  ZH: '返回手機'
+  YUE: ''
+  @game/scare/sc_ops.gd:145: var bk = UIKit.btn(L("返回手機"), "", true); bk.pressed.connect(func(): J.cl(ops().openPhone, null, [Sc, n])); vb.add_child(bk)
+#402 ui.79432dfab4 [] 
+  ZH: '的電腦'
+  YUE: ''
+  @game/scare/sc_ops.gd:149: _head(vb, L(n.d.name) + " " + L("的電腦"), Sc)
+#403 ui.2ebef99d91 [] 
+  ZH: '他在茶水間。選一樣他怕的。'
+  YUE: ''
+  @game/scare/sc_ops.gd:160: body.add_child(_hint("他在茶水間。選一樣他怕的。"))
+#404 ui.7c208450b1 [] 
+  ZH: '的手機'
+  YUE: ''
+  @game/scare/sc_ops.gd:68: _head(vb, L(n.d.name) + " " + L("的手機"), Sc)
+#405 ui.818d8046f4 [] 
+  ZH: '會議'
+  YUE: ''
+  @game/scare/sc_run.gd:13: const SHORT := {"boss": "陳總", "meeting": "會議", "lobby": "大堂", "main": "工程", "pantry": "茶水", "wc": "洗手", "qa": "設計", "server": "機房", "rest": "休息"}
+#406 ui.e42503f328 [] 
+  ZH: '工程'
+  YUE: ''
+  @game/scare/sc_run.gd:13: const SHORT := {"boss": "陳總", "meeting": "會議", "lobby": "大堂", "main": "工程", "pantry": "茶水", "wc": "洗手", "qa": "設計", "server": "機房", "rest": "休息"}
+#407 ui.8822451f34 [] 
+  ZH: '茶水'
+  YUE: ''
+  @game/scare/sc_run.gd:13: const SHORT := {"boss": "陳總", "meeting": "會議", "lobby": "大堂", "main": "工程", "pantry": "茶水", "wc": "洗手", "qa": "設計", "server": "機房", "rest": "休息"}
+#408 ui.a07ac8e44c [] 
+  ZH: '洗手'
+  YUE: ''
+  @game/scare/sc_run.gd:13: const SHORT := {"boss": "陳總", "meeting": "會議", "lobby": "大堂", "main": "工程", "pantry": "茶水", "wc": "洗手", "qa": "設計", "server": "機房", "rest": "休息"}
+#409 ui.9a48f85e79 [] 
+  ZH: '設計'
+  YUE: ''
+  @game/scare/sc_run.gd:13: const SHORT := {"boss": "陳總", "meeting": "會議", "lobby": "大堂", "main": "工程", "pantry": "茶水", "wc": "洗手", "qa": "設計", "server": "機房", "rest": "休息"}
+#410 ui.da11d57634 [] 
+  ZH: '休息'
+  YUE: ''
+  @game/scare/sc_run.gd:13: const SHORT := {"boss": "陳總", "meeting": "會議", "lobby": "大堂", "main": "工程", "pantry": "茶水", "wc": "洗手", "qa": "設計", "server": "機房", "rest": "休息"}
+#411 ui.af69218387 [] 
+  ZH: '跟'
+  YUE: ''
+  @game/scare/sc_run.gd:136: follow_b = _flat_btn(L("跟"), Color(0.04, 0.03, 0.06, 0.72), Color("#4a3a5a")); follow_b.anchor_left = 1; follow_b.anchor_right = 1
+#412 ui.0d05046a43 [] 
+  ZH: '晴'
+  YUE: ''
+  @game/scare/sc_run.gd:14: const DOTCH := {"ken": "K", "it": "晴", "mis": "美", "boss": "陳", "auntie": "娣", "guard": "伯", "daoshi": "道", "kol": "網"}
+#413 ui.eded762e68 [] 
+  ZH: '娣'
+  YUE: ''
+  @game/scare/sc_run.gd:14: const DOTCH := {"ken": "K", "it": "晴", "mis": "美", "boss": "陳", "auntie": "娣", "guard": "伯", "daoshi": "道", "kol": "網"}
+#414 ui.a33670427c [] 
+  ZH: '道'
+  YUE: ''
+  @game/scare/sc_run.gd:14: const DOTCH := {"ken": "K", "it": "晴", "mis": "美", "boss": "陳", "auntie": "娣", "guard": "伯", "daoshi": "道", "kol": "網"}
+#415 ui.be99bc009d [] 
+  ZH: '網'
+  YUE: ''
+  @game/scare/sc_run.gd:14: const DOTCH := {"ken": "K", "it": "晴", "mis": "美", "boss": "陳", "auntie": "娣", "guard": "伯", "daoshi": "道", "kol": "網"}
+#416 ui.70cf3740a8 [] 
+  ZH: '全場'
+  YUE: ''
+  @game/scare/sc_run.gd:204: var subt = L(g.name) + "・" + "／".join(tw.map(func(x): return L(x))) + ("・" + L("全場") if J.t(g.get("aoe")) else "")
+#417 ui.e011184a63 [] 
+  ZH: '點一個人'
+  YUE: ''
+  @game/scare/sc_run.gd:219: J.mc(Sc, "toast", [L("點一個人")])
+#418 ui.abaab8843e [] 
+  ZH: '喝茶中'
+  YUE: ''
+  @game/scare/sc_run.gd:238: R.sub.text = L("喝茶中") if ct else R.subt
+#419 ui.b0a934ec90 [] 
+  ZH: '點場景裡的人，或發光的東西。'
+  YUE: ''
+  @game/scare/sc_run.gd:259: var l = UIKit.label(L("點場景裡的人，或發光的東西。"), 12, Color(0.9, 0.86, 1, 0.65)); tgt_box.add_child(l); return
+#420 ui.0b00f030c7 [] 
+  ZH: '已經走了'
+  YUE: ''
+  @game/scare/sc_run.gd:263: var rl = UIKit.label(L(("已經走了" if J.t(n.get("left")) else "暫時不在") if out else J.str(n.d.role)), 11, Color(0.85, 0.8, 0.95, 0.7)); rl.vertical_alignment = VERTIC
+#421 ui.afffcea558 [] 
+  ZH: '暫時不在'
+  YUE: ''
+  @game/scare/sc_run.gd:263: var rl = UIKit.label(L(("已經走了" if J.t(n.get("left")) else "暫時不在") if out else J.str(n.d.role)), 11, Color(0.85, 0.8, 0.95, 0.7)); rl.vertical_alignment = VERTIC
+#422 ui.c30e4f203e [] 
+  ZH: '手機'
+  YUE: ''
+  @game/scare/sc_run.gd:269: if O.get("apps") != null: row.add_child(_op_btn(L("手機"), false, func(): J.cl(ops.openPhone, null, [Sc, n]); _check_modal()))
+#423 ui.a24fd518ff [] 
+  ZH: '背後呼氣'
+  YUE: ''
+  @game/scare/sc_run.gd:272: var br = _op_btn(L("背後呼氣"), true, func(): J.mc(Sc, "useBreath", [n])); br.disabled = out; row.add_child(br)
+#424 ui.d09e07733e [] 
+  ZH: '怕：'
+  YUE: ''
+  @game/scare/sc_run.gd:284: for k in ["怕：", "唔怕：", "（全場燈／冷氣都唔怕）", "乜都唔怕", "（做咗三十年夜班）"]: s = s.replace(k, J.str(DB.L(k)))
+#425 ui.419fc883e4 [] 
+  ZH: '不怕：'
+  YUE: '唔怕：'
+  @game/scare/sc_run.gd:284: for k in ["怕：", "唔怕：", "（全場燈／冷氣都唔怕）", "乜都唔怕", "（做咗三十年夜班）"]: s = s.replace(k, J.str(DB.L(k)))
+#426 ui.5b8529163e [] 
+  ZH: '（全場燈光／冷氣都不怕）'
+  YUE: '（全場燈／冷氣都唔怕）'
+  @game/scare/sc_run.gd:284: for k in ["怕：", "唔怕：", "（全場燈／冷氣都唔怕）", "乜都唔怕", "（做咗三十年夜班）"]: s = s.replace(k, J.str(DB.L(k)))
+#427 ui.29cfc12046 [] 
+  ZH: '什麼都不怕'
+  YUE: '乜都唔怕'
+  @game/scare/sc_run.gd:284: for k in ["怕：", "唔怕：", "（全場燈／冷氣都唔怕）", "乜都唔怕", "（做咗三十年夜班）"]: s = s.replace(k, J.str(DB.L(k)))
+#428 ui.7538f0e5f3 [] 
+  ZH: '（做了三十年夜班）'
+  YUE: '（做咗三十年夜班）'
+  @game/scare/sc_run.gd:284: for k in ["怕：", "唔怕：", "（全場燈／冷氣都唔怕）", "乜都唔怕", "（做咗三十年夜班）"]: s = s.replace(k, J.str(DB.L(k)))
+#429 ui.b1b1a8e4b8 [concat_fragment,placeholder] 
+  ZH: '%d人望緊'
+  YUE: ''
+  @game/scare/sc_tag.gd:40: var a = "" if nw < 0 else ("%d人望緊" % nw if nw else "冇人望緊")
+#430 ui.dad08ff80a [] 
+  ZH: '沒人在看'
+  YUE: '冇人望緊'
+  @game/scare/sc_tag.gd:40: var a = "" if nw < 0 else ("%d人望緊" % nw if nw else "冇人望緊")
+#431 ui.719a00c1aa [concat_fragment,placeholder] 
+  ZH: '沒人信×%d'
+  YUE: '冇人信×%d'
+  @game/scare/sc_tag.gd:41: var b = ("冇人信×%d" % mini(4, int(mocked))) if mocked > 0 else ""
+#432 ui.6867833c58 [] 
+  ZH: '即時'
+  YUE: ''
+  @game/settings/prefs.gd:13: const SPEED_NAME := ["慢", "中", "快", "即時"]
+#433 ui.943ccd7470 [] 
+  ZH: '視窗'
+  YUE: ''
+  @game/settings/prefs.gd:23: const WIN_MODES := ["視窗", "全螢幕", "無邊框"]
+#434 ui.c110164657 [] 
+  ZH: '全螢幕'
+  YUE: ''
+  @game/settings/prefs.gd:23: const WIN_MODES := ["視窗", "全螢幕", "無邊框"]
+#435 ui.cefeef06c2 [] 
+  ZH: '無邊框'
+  YUE: ''
+  @game/settings/prefs.gd:23: const WIN_MODES := ["視窗", "全螢幕", "無邊框"]
+#436 ui.3ae855a5b8 [concat_fragment] 
+  ZH: '出擊·'
+  YUE: ''
+  @game/sortie/so_data.gd:100: static func sid_of(e: Dictionary) -> String: return "出擊·" + key(e)
+#437 ui.21bda3f041 [] 
+  ZH: 'Lv.%d\u3000%s據點'
+  YUE: ''
+  @game/sortie/so_data.gd:106: return L("Lv.%d　%s據點", "Lv.%d　%s據點") % [int(e.lv), ZD.T(RING_NAME[ri(e.ring)])]
+#438 ui.941097f650 [] 
+  ZH: '冥幣'
+  YUE: 'coin'
+  @game/sortie/so_data.gd:174: static func res_name(k: String) -> String: return {"buns": L("壽包", "壽包"), "coins": L("冥幣", "冥幣")}.get(k, k)
+#439 ui.4866f65df7 [] 
+  ZH: '免費'
+  YUE: ''
+  @game/sortie/so_data.gd:178: return "　".join(o) if o.size() else L("免費", "免費")
+#440 ui.b4c9b8b044 [] 
+  ZH: '絕地'
+  YUE: ''
+  @game/sortie/so_data.gd:20: const RING_NAME := [["近郊", "近郊"], ["荒野", "荒野"], ["深處", "深處"], ["絕地", "絕地"]]
+#441 ui.7179f5b7f4 [] 
+  ZH: '惡鬼頭目'
+  YUE: ''
+  @game/sortie/so_data.gd:244: last["name"] = (L("%s（頭目）", "%s（頭目）") % str(last.get("name", gk))) if (gu != null or gk != "") else L("惡鬼頭目", "惡鬼頭目")
+#442 ui.c98bc71877 [] 
+  ZH: '首勝！'
+  YUE: ''
+  @game/sortie/so_data.gd:307: rep["head"] = L("首勝！", "首勝！") + title(e) if g.first else L("勝利　%s", "勝利　%s") % title(e)
+#443 ui.e4fa6d786c [] 
+  ZH: '勝利\u3000%s'
+  YUE: ''
+  @game/sortie/so_data.gd:307: rep["head"] = L("首勝！", "首勝！") + title(e) if g.first else L("勝利　%s", "勝利　%s") % title(e)
+#444 ui.b4a39c6164 [] 
+  ZH: '冥幣 +%d\u3000好評 +%d\u3000棺材板 +%d'
+  YUE: ''
+  @game/sortie/so_data.gd:309: rep["reward"] = L("冥幣 +%d　好評 +%d　棺材板 +%d", "冥幣 +%d　好評 +%d　棺材板 +%d") % [int(g.coin + 20.0 * float(e.lv)), int(8.0 * float(e.lv)), REW_PLANK[ri(e.ring)]]
+#445 ui.39ac4990cc [] 
+  ZH: '極稀有！'
+  YUE: ''
+  @game/sortie/so_data.gd:312: if g.rare != "": extra.append(L("極稀有！", "極稀有！") + g.rare)
+#446 ui.286e4435c9 [] 
+  ZH: '出擊獎：冥幣 +%d，棺材板 +%d'
+  YUE: ''
+  @game/sortie/so_data.gd:339: out.lines.append(L("出擊獎：冥幣 +%d，棺材板 +%d", "出擊獎：冥幣 +%d，棺材板 +%d") % [int(REW_COIN * lv), REW_PLANK[r]])
+#447 ui.61ba8e1933 [] 
+  ZH: '首勝獎：%s'
+  YUE: ''
+  @game/sortie/so_data.gd:353: out.first_txt = L("首勝獎：%s", "首勝獎：%s") % "，".join(parts)
+#448 ui.aaf2be8bf0 [] 
+  ZH: '首勝獎：%s，冥幣 +%d'
+  YUE: ''
+  @game/sortie/so_data.gd:354: out.lines.append(L("首勝獎：%s，冥幣 +%d", "首勝獎：%s，冥幣 +%d") % ["，".join(parts), int(FIRST_COIN * lv)])
+#449 ui.983cebde85 [] 
+  ZH: '佔領！開張成為駐點辦事處，派一隻鬼去當主任就有收入'
+  YUE: '佔領！開張做駐點辦事處，派隻鬼去做主任就有收入'
+  @game/sortie/so_data.gd:365: out.lines.append(L("佔領！開張做駐點辦事處，派隻鬼去做主任就有收入", "佔領！開張成為駐點辦事處，派一隻鬼去當主任就有收入") if pw == "open" else L("收復！駐點辦事處重新開張，記得再派主任", "收復！駐點辦事處重新開張，記得再派主任"))
+#450 ui.47a2271b5f [] 
+  ZH: '收復！駐點辦事處重新開張，記得再派主任'
+  YUE: ''
+  @game/sortie/so_data.gd:365: out.lines.append(L("佔領！開張做駐點辦事處，派隻鬼去做主任就有收入", "佔領！開張成為駐點辦事處，派一隻鬼去當主任就有收入") if pw == "open" else L("收復！駐點辦事處重新開張，記得再派主任", "收復！駐點辦事處重新開張，記得再派主任"))
+#451 ui.79c3e4281a [] 
+  ZH: '紙紮裝備（大）×%d'
+  YUE: ''
+  @game/sortie/so_data.gd:381: "gear": o.append(L("紙紮裝備（大）×%d", "紙紮裝備（大）×%d") % int(x.n))
+#452 ui.e005bb1643 [] 
+  ZH: '紫箱 ×%d'
+  YUE: ''
+  @game/sortie/so_data.gd:382: "chest": o.append(L("紫箱 ×%d", "紫箱 ×%d") % int(x.n))
+#453 ui.647248c098 [] 
+  ZH: '\u3000第%d圈'
+  YUE: ''
+  @game/sortie/so_view.gd:115: o["head"] = SO.title(e) + L("　第%d圈", "　第%d圈") % int(e.ring)
+#454 ui.677cb883d7 [] 
+  ZH: '陣容：名鬼 %d\u3000陰兵 %d 隊\u3000遊魂兵 %d 隊'
+  YUE: ''
+  @game/sortie/so_view.gd:117: o["team"] = L("陣容：名鬼 %d　陰兵 %d 隊　遊魂兵 %d 隊", "陣容：名鬼 %d　陰兵 %d 隊　遊魂兵 %d 隊") % [lu.hero, lu.yin, lu.ml]
+#455 ui.6fe54d6bad [concat_fragment,placeholder] 
+  ZH: '%s %d（有 %d）'
+  YUE: ''
+  @game/sortie/so_view.gd:121: parts.append([("%s %d（有 %d）" % [SO.res_name(k), int(need), int(SO.have(k))]), SO.have(k) >= need])
+#456 ui.dcc8919b2b [] 
+  ZH: '每次打贏：冥幣 %d、好評 %d、棺材板 %d'
+  YUE: ''
+  @game/sortie/so_view.gd:125: o["normal"] = L("每次打贏：冥幣 %d、好評 %d、棺材板 %d", "每次打贏：冥幣 %d、好評 %d、棺材板 %d") % [int((SO.REW_COIN + 20.0) * e.lv), int(8.0 * e.lv), SO.REW_PLANK[r]]
+#457 ui.6735b5f8ad [] 
+  ZH: '首勝（已領）'
+  YUE: ''
+  @game/sortie/so_view.gd:130: o["first"] = (L("首勝（已領）", "首勝（已領）") if J.t(c.get("first")) else L("首勝特殊獎：", "首勝特殊獎：")) + "、".join(cp) + L("、冥幣 %d", "、冥幣 %d") % int(SO.FIRST_COIN * e.lv)
+#458 ui.ee02b018ae [] 
+  ZH: '首勝特殊獎：'
+  YUE: ''
+  @game/sortie/so_view.gd:130: o["first"] = (L("首勝（已領）", "首勝（已領）") if J.t(c.get("first")) else L("首勝特殊獎：", "首勝特殊獎：")) + "、".join(cp) + L("、冥幣 %d", "、冥幣 %d") % int(SO.FIRST_COIN * e.lv)
+#459 ui.0dc3bd42e4 [] 
+  ZH: '、冥幣 %d'
+  YUE: ''
+  @game/sortie/so_view.gd:130: o["first"] = (L("首勝（已領）", "首勝（已領）") if J.t(c.get("first")) else L("首勝特殊獎：", "首勝特殊獎：")) + "、".join(cp) + L("、冥幣 %d", "、冥幣 %d") % int(SO.FIRST_COIN * e.lv)
+#460 ui.2a60afa287 [] 
+  ZH: '有機會獲得（極稀有）：%s'
+  YUE: ''
+  @game/sortie/so_view.gd:131: o["rare"] = L("有機會獲得（極稀有）：%s", "有機會獲得（極稀有）：%s") % SO.rare_text(r)
+#461 ui.12137a1988 [] 
+  ZH: '保底：再打贏 %d 次必得'
+  YUE: ''
+  @game/sortie/so_view.gd:132: o["pity"] = L("保底：再打贏 %d 次必得", "保底：再打贏 %d 次必得") % SO.pity_left(e)
+#462 ui.bf829c7e69 [] 
+  ZH: '已清空：%d:%02d 後重生'
+  YUE: ''
+  @game/sortie/so_view.gd:155: lab.call(L("已清空：%d:%02d 後重生", "已清空：%d:%02d 後重生") % [left / 60, left % 60], 16, Color("#c0c0c0"))
+#463 ui.6b01aa43b5 [] 
+  ZH: '未開放：先打下上一圈據點'
+  YUE: ''
+  @game/sortie/so_view.gd:156: "locked": lab.call(L("未開放：先打下上一圈據點", "未開放：先打下上一圈據點"), 16, Color("#c0c0c0"))
+#464 ui.8c9547da00 [] 
+  ZH: '出擊消耗：'
+  YUE: ''
+  @game/sortie/so_view.gd:162: var l0 = UIKit.label(L("出擊消耗：", "出擊消耗："), 16, Color("#ffd27a"), "sans", 900); hb.add_child(l0)
+#465 ui.2e440949f1 [] 
+  ZH: '出擊'
+  YUE: ''
+  @game/sortie/so_view.gd:170: var go = Button.new(); go.text = L("出擊", "出擊"); go.focus_mode = Control.FOCUS_NONE; go.custom_minimum_size = Vector2(140, 42)
+#466 ui.3dc6d90557 [] 
+  ZH: '資源不夠，不能出擊'
+  YUE: ''
+  @game/sortie/so_view.gd:184: if d.state == "open" and not d.afford: lab.call(L("資源不夠，不能出擊", "資源不夠，不能出擊"), 15, Color("#ff7a6a"))
+#467 ui.6c00c6cf53 [] 
+  ZH: '據點已清空，等重生'
+  YUE: ''
+  @game/sortie/so_view.gd:192: "noteam": L("未有出戰隊伍：去「鬼怪」揀隊先", "還沒有出戰隊伍：先到「鬼怪」選隊"), "cleared": L("據點已清空，等重生", "據點已清空，等重生"), "locked": L("未開放", "未開放"), "held": L("呢度已經係你嘅駐點", "這裡已經是你的駐點")}
+#468 ui.68161c78b9 [] 
+  ZH: '這裡已經是你的駐點'
+  YUE: '呢度已經係你嘅駐點'
+  @game/sortie/so_view.gd:192: "noteam": L("未有出戰隊伍：去「鬼怪」揀隊先", "還沒有出戰隊伍：先到「鬼怪」選隊"), "cleared": L("據點已清空，等重生", "據點已清空，等重生"), "locked": L("未開放", "未開放"), "held": L("呢度已經係你嘅駐點", "這裡已經是你的駐點")}
+#469 ui.1996c12029 [] 
+  ZH: '首勝有獎'
+  YUE: ''
+  @game/sortie/so_view.gd:62: l2 = L("首勝有獎", "首勝有獎") if not J.t(c.get("first")) else L("可重複出擊", "可重複出擊")
+#470 ui.f00e8b71ec [] 
+  ZH: '可重複出擊'
+  YUE: ''
+  @game/sortie/so_view.gd:62: l2 = L("首勝有獎", "首勝有獎") if not J.t(c.get("first")) else L("可重複出擊", "可重複出擊")
+#471 ui.25d76442cd [] 
+  ZH: '出擊中'
+  YUE: ''
+  @game/sortie/so_view.gd:63: "out": l2 = L("出擊中", "出擊中"); bd = Color("#7ac0b0")
+#472 ui.f8a66770bf [] 
+  ZH: '已清空'
+  YUE: ''
+  @game/sortie/so_view.gd:69: l1 = SO.short(e) + "　" + L("已清空", "已清空")
+#473 ui.9e1024321d [] 
+  ZH: '重生 %d:%02d'
+  YUE: ''
+  @game/sortie/so_view.gd:70: l2 = L("重生 %d:%02d", "重生 %d:%02d") % [left / 60, left % 60]
+#474 ui.68649cf2c2 [] 
+  ZH: '年度員工大合照（%d 隻）：散魂 +%d、紫箱 ×1'
+  YUE: ''
+  @game/soul/soul2.gd:164: static func ms_text(m: int) -> String: return L("年度員工大合照（%d 隻）：散魂 +%d、紫箱 ×1", "年度員工大合照（%d 隻）：散魂 +%d、紫箱 ×1") % [m, MS_SAN]
+#475 ui.2779ce3a7d [] 
+  ZH: '要贏夠 %d 次才能抄（現在 %d/%d）'
+  YUE: '要贏夠 %d 次先抄得（而家 %d/%d）'
+  @game/soul/soul2.gd:197: "wins": return L("要贏夠 %d 次先抄得（而家 %d/%d）", "要贏夠 %d 次才能抄（現在 %d/%d）") % [SWEEP_WINS, int(c.wins), SWEEP_WINS]
+#476 ui.7ef075868f [] 
+  ZH: '今天已抄 %d 次，明天 05:00 再來'
+  YUE: '今日抄夠 %d 次喇，聽日 05:00 再嚟'
+  @game/soul/soul2.gd:198: "cap": return L("今日抄夠 %d 次喇，聽日 05:00 再嚟", "今天已抄 %d 次，明天 05:00 再來") % SWEEP_DAY
+#477 ui.3e8513ec1a [] 
+  ZH: '隊伍鬼力 %d，需要 %d（上次獲勝時的 90%%）'
+  YUE: '隊伍鬼力 %d，要 %d（上次贏嗰陣嘅 90%%）'
+  @game/soul/soul2.gd:199: "gp": return L("隊伍鬼力 %d，要 %d（上次贏嗰陣嘅 90%%）", "隊伍鬼力 %d，需要 %d（上次獲勝時的 90%%）") % [int(c.gp), int(c.need_gp)]
+#478 ui.014e77be0a [] 
+  ZH: '資源不夠，不能抄'
+  YUE: '資源不夠，抄唔到'
+  @game/soul/soul2.gd:200: "poor": return L("資源不夠，抄唔到", "資源不夠，不能抄")
+#479 ui.e824edf085 [] 
+  ZH: '還沒有出戰名鬼'
+  YUE: '未有出戰名鬼'
+  @game/soul/soul2.gd:202: "noteam": return L("未有出戰名鬼", "還沒有出戰名鬼")
+#480 ui.03f7a88dfd [] 
+  ZH: '抄功課：%s'
+  YUE: ''
+  @game/soul/soul2.gd:223: var lines = [L("抄功課：%s", "抄功課：%s") % SO.title(e), L("冥幣 +%d　好評 +%d　棺材板 +%d", "冥幣 +%d　好評 +%d　棺材板 +%d") % [int(g.coin + rt.coins), int(rt.exp), SO.REW_PLANK[SO.ri
+#481 ui.dabc898136 [] 
+  ZH: '阿福影印了上次那份戰報，交了上去。系統：「親，格式完全一樣，很有效率呢～」'
+  YUE: '阿福影印咗上次份戰報，交咗上去。系統：「親，格式完全一樣，好有效率呢～」'
+  @game/soul/soul2.gd:232: return L("阿福影印咗上次份戰報，交咗上去。系統：「親，格式完全一樣，好有效率呢～」", "阿福影印了上次那份戰報，交了上去。系統：「親，格式完全一樣，很有效率呢～」")
+#482 ui.750ad907bf [] 
+  ZH: '通關主線 %s 後開放'
+  YUE: '打完主線 %s 先開'
+  @game/soul/soul2.gd:285: "lock": return L("打完主線 %s 先開", "通關主線 %s 後開放") % str(kd.get("sid", ""))
+#483 ui.e976333b07 [] 
+  ZH: '今天已挑戰，明天 05:00 再來'
+  YUE: '今日挑戰咗，聽日 05:00 再嚟'
+  @game/soul/soul2.gd:286: "done": return L("今日挑戰咗，聽日 05:00 再嚟", "今天已挑戰，明天 05:00 再來")
+#484 ui.b1ad5ef439 [] 
+  ZH: '還沒有出戰隊伍'
+  YUE: '未有出戰隊伍'
+  @game/soul/soul2.gd:287: "noteam": return L("未有出戰隊伍", "還沒有出戰隊伍")
+#485 ui.c2047e222c [concat_fragment] 
+  ZH: '王座·'
+  YUE: ''
+  @game/soul/soul2.gd:291: static func throne_sid(kd: Dictionary) -> String: return "王座·" + str(kd.get("k", ""))
+#486 ui.bc450aa0f8 [] 
+  ZH: '王座重遊：%s'
+  YUE: ''
+  @game/soul/soul2.gd:305: stg["name"] = L("王座重遊：%s", "王座重遊：%s") % str(kd.name)
+#487 ui.e95792ebf8 [] 
+  ZH: '王座：%s'
+  YUE: ''
+  @game/soul/soul2.gd:320: op.title = L("王座：%s", "王座：%s") % str(kd.name)
+#488 ui.0fe41311c2 [] 
+  ZH: '王座重遊：撤退（今天還可以再挑戰）'
+  YUE: '王座重遊：撤退（今日仲可以再挑戰）'
+  @game/soul/soul2.gd:349: rep.head = L("王座重遊：撤退（今日仲可以再挑戰）", "王座重遊：撤退（今天還可以再挑戰）")
+#489 ui.f9e3ab9cc0 [] 
+  ZH: '王座重遊：%s 再次擊敗！'
+  YUE: '王座重遊：%s 再打低一次！'
+  @game/soul/soul2.gd:357: rep.head = L("王座重遊：%s 再打低一次！", "王座重遊：%s 再次擊敗！") % str(kd.get("name", k))
+#490 ui.491a2979d4 [] 
+  ZH: '魂魄：'
+  YUE: ''
+  @game/soul/soul2.gd:358: rep.reward = L("魂魄：", "魂魄：") + "、".join(parts)
+#491 ui.ef5752c352 [] 
+  ZH: '抄功課 %d/%d'
+  YUE: ''
+  @game/soul/soul2.gd:377: b.text = L("抄功課 %d/%d", "抄功課 %d/%d") % [swp_today(), SWEEP_DAY]
+#492 ui.780a8e3292 [] 
+  ZH: '抄功課：贏夠 %d 次才開（%d/%d）'
+  YUE: '抄功課：贏夠 %d 次先開（%d/%d）'
+  @game/soul/soul2.gd:449: "wins": return L("抄功課：贏夠 %d 次先開（%d/%d）", "抄功課：贏夠 %d 次才開（%d/%d）") % [SWEEP_WINS, int(c.wins), SWEEP_WINS]
+#493 ui.6372b432b4 [] 
+  ZH: '抄功課：今天 %d 次已用完（05:00 重置）'
+  YUE: '抄功課：今日 %d 次用晒（05:00 重置）'
+  @game/soul/soul2.gd:450: "cap": return L("抄功課：今日 %d 次用晒（05:00 重置）", "抄功課：今天 %d 次已用完（05:00 重置）") % SWEEP_DAY
+#494 ui.e2c5ccf591 [] 
+  ZH: '抄功課：鬼力 %d／需 %d'
+  YUE: '抄功課：鬼力 %d／要 %d'
+  @game/soul/soul2.gd:451: "gp": return L("抄功課：鬼力 %d／要 %d", "抄功課：鬼力 %d／需 %d") % [int(c.gp), int(c.need_gp)]
+#495 ui.ce8055c580 [] 
+  ZH: '抄功課：資源不夠'
+  YUE: ''
+  @game/soul/soul2.gd:452: "poor": return L("抄功課：資源不夠", "抄功課：資源不夠")
+#496 ui.34a31ca13a [] 
+  ZH: '抄功課：等據點重生'
+  YUE: ''
+  @game/soul/soul2.gd:453: "cleared": return L("抄功課：等據點重生", "抄功課：等據點重生")
+#497 ui.9f62c0781e [] 
+  ZH: '抄功課：還沒有出戰名鬼'
+  YUE: '抄功課：未有出戰名鬼'
+  @game/soul/soul2.gd:454: "noteam": return L("抄功課：未有出戰名鬼", "抄功課：還沒有出戰名鬼")
+#498 ui.41eaa1b77e [] 
+  ZH: '抄功課：出擊中'
+  YUE: ''
+  @game/soul/soul2.gd:455: "out": return L("抄功課：出擊中", "抄功課：出擊中")
+#499 ui.377d14a8cc [] 
+  ZH: '品級'
+  YUE: ''
+  @game/soul/soul_codex.gd:106: body.add_child(_rich(L("品級", "品級"), 16, DIM))

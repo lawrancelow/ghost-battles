@@ -1,0 +1,400 @@
+#800 ui.c573867b5f [] 
+  ZH: '進行中'
+  YUE: ''
+  @game/tower/tw_run.gd:321: var sub = (str(ceil(J.num(u.cd.get(k, 0)))) + "s") if J.str(ok) == "cd" else ("進行中" if J.str(ok) == "busy" else ("怕 +" + str(int(J.num(TR[k].f)))))
+#801 ui.332994fac2 [concat_fragment] 
+  ZH: '怕 +'
+  YUE: ''
+  @game/tower/tw_run.gd:321: var sub = (str(ceil(J.num(u.cd.get(k, 0)))) + "s") if J.str(ok) == "cd" else ("進行中" if J.str(ok) == "busy" else ("怕 +" + str(int(J.num(TR[k].f)))))
+#802 ui.72eb7658b8 [] 
+  ZH: '停定'
+  YUE: ''
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#803 ui.2fc9691478 [] 
+  ZH: '▲ 上緊'
+  YUE: ''
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#804 ui.9367d12416 [] 
+  ZH: '▼ 落緊'
+  YUE: ''
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#805 ui.46120f6987 [] 
+  ZH: '開門中'
+  YUE: ''
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#806 ui.873c6bd7c7 [] 
+  ZH: '門開了'
+  YUE: '門開咗'
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#807 ui.9f477898f3 [] 
+  ZH: '閂門中'
+  YUE: ''
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#808 ui.0148dd6a2d [] 
+  ZH: '⚠ 卡住'
+  YUE: ''
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#809 ui.7688c04f43 [] 
+  ZH: '⚠ 卡在兩層樓中間'
+  YUE: '⚠ 卡咗喺兩層中間'
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#810 ui.1d5cb8d5da [] 
+  ZH: '⚠ 重新起動'
+  YUE: ''
+  @game/tower/tw_run.gd:330: var stTxt = {"idle": "停定", "closed": "停定", "move": ("▲ 上緊" if J.num(u.dir) > 0 else "▼ 落緊"), "opening": "開門中", "open": "門開咗", "closing": "閂門中", "stuckMove": "⚠ 
+#811 ui.7622360f4b [concat_fragment,placeholder] 
+  ZH: '%s 樓｜%s%s｜𨋢內 %d 人%s'
+  YUE: ''
+  @game/tower/tw_run.gd:333: var st = J.str(u.msg) if J.str(u.msg) != "" else ("%s 樓｜%s%s｜𨋢內 %d 人%s" % [J.str(J.cl(L.lab, null, [float(f)])), stTxt, ("｜去 " + "、".join(dest)) if dest.size() 
+#812 ui.16de04e35a [concat_fragment] 
+  ZH: '｜去 '
+  YUE: ''
+  @game/tower/tw_run.gd:333: var st = J.str(u.msg) if J.str(u.msg) != "" else ("%s 樓｜%s%s｜𨋢內 %d 人%s" % [J.str(J.cl(L.lab, null, [float(f)])), stTxt, ("｜去 " + "、".join(dest)) if dest.size() 
+#813 ui.72abfc3789 [] 
+  ZH: '（沒有人一起搭）'
+  YUE: '（冇人一齊搭）'
+  @game/tower/tw_run.gd:333: var st = J.str(u.msg) if J.str(u.msg) != "" else ("%s 樓｜%s%s｜𨋢內 %d 人%s" % [J.str(J.cl(L.lab, null, [float(f)])), stTxt, ("｜去 " + "、".join(dest)) if dest.size() 
+#814 ui.26ad0bdc70 [] 
+  ZH: '◀▶ 開門'
+  YUE: ''
+  @game/tower/tw_run.gd:356: _btn(ctx, "open", Rect2(8, dy, dw, 52), "◀▶ 開門", "ink", false, func(): J.mc(L, "open", []))
+#815 ui.dce274a53d [] 
+  ZH: '▶◀ 關門'
+  YUE: ''
+  @game/tower/tw_run.gd:357: _btn(ctx, "close", Rect2(8 + dw + 6, dy, dw, 52), "▶◀ 關門", "ink", false, func(): J.mc(L, "close", []))
+#816 ui.aaa9e709cc [] 
+  ZH: '出𨋢'
+  YUE: ''
+  @game/tower/tw_run.gd:358: _btn(ctx, "exit", Rect2(8 + (dw + 6) * 2, dy, dw, 52), "出𨋢", "moss", not can_exit, func(): J.mc(L, "exit", []))
+#817 ui.6a0cd7fc96 [] 
+  ZH: '稻子還沒熟'
+  YUE: ''
+  @game/village.gd:101: else: fx_float(x, y - 20, "稻子還沒熟", "#ccc")
+#818 ui.97416228f4 [concat_fragment,placeholder] 
+  ZH: '%s不夠（要 4）'
+  YUE: '%s唔夠（要 4）'
+  @game/village.gd:111: if can < 1: fx_float(hero.x, hero.y - 60, "%s不夠（要 4）" % rn, "#ff9a9a"); return
+#819 ui.dcd872edee [concat_fragment,placeholder] 
+  ZH: '材料只夠做 %d 份'
+  YUE: ''
+  @game/village.gd:112: if can < n: fx_float(hero.x, hero.y - 60, "材料只夠做 %d 份" % can, "#ffb37a")
+#820 ui.6860b368ce [] 
+  ZH: '咚！'
+  YUE: ''
+  @game/village.gd:167: fx_float(tp[0], tp[1] - 50, "咚！", "#ffe9a8")
+#821 ui.8c9c3dfbc1 [] 
+  ZH: '槐木 +4\u3000好評 +2'
+  YUE: ''
+  @game/village.gd:170: fx_float(tp[0], tp[1] - 70, "槐木 +4　好評 +2", "#a8ffcf"); G.praise.emit("chop"); H.act = null; proudT = 0.9; shk = 5; G.quest_check()
+#822 ui.100a388af3 [] 
+  ZH: '糯米 +3\u3000好評 +1'
+  YUE: ''
+  @game/village.gd:174: var pp: Array = PADDY_POS[a.i]; fx_float(pp[0], pp[1] - 30, "糯米 +3　好評 +1", "#a8ffcf"); G.praise.emit("rice"); H.act = null; G.quest_check()
+#823 ui.ab122c91fe [concat_fragment,placeholder] 
+  ZH: '%s用完了，做好 %d 份'
+  YUE: ''
+  @game/village.gd:180: H.act = null; fx_float(H.x, H.y - 60, ("%s用完了，做好 %d 份" % [RN[src], a.done]) if a.done else ("%s不夠（要 4）" % RN[src]), "#ff9a9a"); return
+#824 ui.ad58a89434 [concat_fragment,placeholder] 
+  ZH: '%s +2\u3000好評 +1'
+  YUE: ''
+  @game/village.gd:186: if a.want == 1: fx_float(H.x, H.y - 60, "%s +2　好評 +1" % RN[out], "#a8ffcf"); G.praise.emit("craft")
+#825 ui.36fcc36666 [concat_fragment,placeholder] 
+  ZH: '%s +%d\u3000好評 +%d'
+  YUE: ''
+  @game/village.gd:190: if a.want > 1: fx_float(H.x, H.y - 66, "%s +%d　好評 +%d" % [RN[out], a.done * 2, a.done], "#a8ffcf"); G.praise.emit("craft")
+#826 ui.73cdddb104 [] 
+  ZH: '樹樁還在長…'
+  YUE: ''
+  @game/village.gd:98: else: fx_float(x, y - 30, "樹樁還在長…", "#ccc")
+#827 ui.c6cbcbdab4 [] 
+  ZH: '哎喲'
+  YUE: ''
+  @game/village/nv_agent.gd:214: after_ops.append(func(ctx): NvPlaza.txt(ctx, hp2[0] + fwd * 8 * s, hp2[1] - 8 * s, "哎喲", 12 * s * 1.3, "#ffd2d2", NvPlaza.env(at, 0.1, 0.25, 1.3, 1.6), sin(at *
+#828 ui.71894e1ab6 [] 
+  ZH: '陰兵兵種編制'
+  YUE: ''
+  @game/yinbing/yb_data.gd:175: var v = UI._box(body, L2("陰兵兵種編制", "陰兵兵種編制"))
+#829 ui.6a02edb27f [] 
+  ZH: '\u3000已是最高階'
+  YUE: '\u3000已經係最高階'
+  @game/yinbing/yb_data.gd:180: var nxt = L2("　已經係最高階", "　已是最高階")
+#830 ui.cdb945b728 [] 
+  ZH: '\u3000下一階：兵器檔 ★%d 變為[b]%s[/b]（還差 %d 顆★）'
+  YUE: '\u3000下一階：兵器檔 ★%d 變[b]%s[/b]（仲差 %d 粒★）'
+  @game/yinbing/yb_data.gd:183: nxt = L2("　下一階：兵器檔 ★%d 變[b]%s[/b]（仲差 %d 粒★）", "　下一階：兵器檔 ★%d 變為[b]%s[/b]（還差 %d 顆★）") % [int(x.star[0]), T(x.n), int(x.star[0]) - star]; break
+#831 ui.727daa3888 [] 
+  ZH: '目前階級：[b][color=#9c2219]%s[/color][/b]（兵器檔 ★%d）%s'
+  YUE: '而家階級：[b][color=#9c2219]%s[/color][/b]（兵器檔 ★%d）%s'
+  @game/yinbing/yb_data.gd:184: v.add_child(UI._rich(L2("而家階級：[b][color=#9c2219]%s[/color][/b]（兵器檔 ★%d）%s", "目前階級：[b][color=#9c2219]%s[/color][/b]（兵器檔 ★%d）%s") % [T(rd.get("n", ["", ""])), sta
+#832 ui.eb212ac9d2 [] 
+  ZH: '階級跟兵器檔★：雜兵 ★0–1、士兵 ★2–3、衛兵 ★4–5、親兵 ★6（本期只換裝束，數值不變）'
+  YUE: '階級跟兵器檔★：雜兵 ★0–1、士兵 ★2–3、衛兵 ★4–5、親兵 ★6（今期只換裝束，數值唔變）'
+  @game/yinbing/yb_data.gd:185: v.add_child(UI._rich("[font_size=12]%s[/font_size]" % L2("階級跟兵器檔★：雜兵 ★0–1、士兵 ★2–3、衛兵 ★4–5、親兵 ★6（今期只換裝束，數值唔變）", "階級跟兵器檔★：雜兵 ★0–1、士兵 ★2–3、衛兵 ★4–5、親兵 ★6（本期只換裝束，數值不
+#833 ui.ea641a85e0 [] 
+  ZH: '待命陰兵 [b]%d[/b] 名 → 出擊 [b]%d[/b] 隊（每隊 25 名，最多 8 隊）'
+  YUE: '待命陰兵 [b]%d[/b] 個 → 出擊 [b]%d[/b] 隊（每隊 25 個，最多 8 隊）'
+  @game/yinbing/yb_data.gd:189: v.add_child(UI._rich(L2("待命陰兵 [b]%d[/b] 個 → 出擊 [b]%d[/b] 隊（每隊 25 個，最多 8 隊）", "待命陰兵 [b]%d[/b] 名 → 出擊 [b]%d[/b] 隊（每隊 25 名，最多 8 隊）") % [int(BK.standby()), nsq], 13
+#834 ui.0539bf4345 [] 
+  ZH: '[b]%s[/b]（%s）\u3000%d 隊・%d 名\u3000編制 %d%%\u3000射程 %d'
+  YUE: '[b]%s[/b]（%s）\u3000%d 隊・%d 個\u3000編制 %d%%\u3000射程 %d'
+  @game/yinbing/yb_data.gd:192: v.add_child(UI._rich(L2("[b]%s[/b]（%s）　%d 隊・%d 個　編制 %d%%　射程 %d", "[b]%s[/b]（%s）　%d 隊・%d 名　編制 %d%%　射程 %d") % [T(c.n), T(c.role), cnt, cnt * 25, int(round(float(m
+#835 ui.8650cc26ba [] 
+  ZH: '編制：'
+  YUE: ''
+  @game/yinbing/yb_data.gd:195: var lb = Label.new(); lb.text = L2("編制：", "編制："); lb.add_theme_font_size_override("font_size", 13); lb.add_theme_color_override("font_color", UIKit.INKTXT); hb.
+#836 ui.48bf601180 [] 
+  ZH: '均衡'
+  YUE: ''
+  @game/yinbing/yb_data.gd:71: "std":  {"n": ["均衡", "均衡"], "mix": {"jin": 0.4, "zhong": 0.3, "yuan": 0.2, "yi": 0.1}},
+#837 ui.8c2bb410bf [] 
+  ZH: '重盾'
+  YUE: ''
+  @game/yinbing/yb_data.gd:72: "wall": {"n": ["重盾", "重盾"], "mix": {"jin": 0.6, "zhong": 0.2, "yuan": 0.1, "yi": 0.1}},
+#838 ui.2eac1801be [] 
+  ZH: '重弓'
+  YUE: ''
+  @game/yinbing/yb_data.gd:73: "bow":  {"n": ["重弓", "重弓"], "mix": {"jin": 0.3, "zhong": 0.2, "yuan": 0.4, "yi": 0.1}},
+#839 ui.19e4457f3c [] 
+  ZH: '重醫'
+  YUE: ''
+  @game/yinbing/yb_data.gd:74: "med":  {"n": ["重醫", "重醫"], "mix": {"jin": 0.4, "zhong": 0.2, "yuan": 0.2, "yi": 0.2}},
+#840 ui.b01fc0cd1e [] 
+  ZH: '完成主線任務「%s」後開放'
+  YUE: ''
+  @game/zone/landmark.gd:119: if not q.is_empty(): return L("完成主線任務「%s」後開放", "完成主線任務「%s」後開放") % load("res://game/outpost/mv_bridge.gd").quest_text(q)
+#841 ui.3209ef6dd2 [] 
+  ZH: '跟著主線任務走就會開放'
+  YUE: '跟住主線任務行落去就會開'
+  @game/zone/landmark.gd:121: return L("跟住主線任務行落去就會開", "跟著主線任務走就會開放")
+#842 ui.a19fb87882 [] 
+  ZH: '還在施工，晚點再來'
+  YUE: '仲喺度起緊，遲啲再嚟'
+  @game/zone/landmark.gd:171: if not place_ready(pid): return L("仲喺度起緊，遲啲再嚟", "還在施工，晚點再來")
+#843 ui.a564c29c0f [] 
+  ZH: '打完第一章（餓鬼王）才開放'
+  YUE: '打完第一章（餓鬼王）先開'
+  @game/zone/landmark.gd:174: if lk.contains("第一章"): return L("打完第一章（餓鬼王）先開", "打完第一章（餓鬼王）才開放")
+#844 ui.be6d241ec3 [] 
+  ZH: '第一章'
+  YUE: ''
+  @game/zone/landmark.gd:174: if lk.contains("第一章"): return L("打完第一章（餓鬼王）先開", "打完第一章（餓鬼王）才開放")
+#845 ui.f01c589eeb [] 
+  ZH: '未開放'
+  YUE: '未開'
+  @game/zone/landmark.gd:175: return lk if lk != "" else L("未開放", "未開放")
+#846 ui.afa8b83033 [] 
+  ZH: '：未開放。'
+  YUE: ''
+  @game/zone/landmark.gd:209: if main != null and main.has_method("show_toast"): main.show_toast(name_of(lm) + L("：未開放。", "：未開放。") + hint(lm))
+#847 ui.96121df332 [] 
+  ZH: '下班後的陰間夜市：吃宵夜、講價、燒紙紮、看棟篤笑。'
+  YUE: '收工後嘅陰間夜市：食宵夜、講價、燒紙紮、睇棟篤笑。'
+  @game/zone/landmark.gd:21: {"id": "street", "n": ["冥街夜市", "冥街夜市"], "d": ["收工後嘅陰間夜市：食宵夜、講價、燒紙紮、睇棟篤笑。", "下班後的陰間夜市：吃宵夜、講價、燒紙紮、看脫口秀。"]},
+#848 ui.4e1fee86a0 [] 
+  ZH: '下班後的陰間夜市：吃宵夜、講價、燒紙紮、看脫口秀。'
+  YUE: ''
+  @game/zone/landmark.gd:21: {"id": "street", "n": ["冥街夜市", "冥街夜市"], "d": ["收工後嘅陰間夜市：食宵夜、講價、燒紙紮、睇棟篤笑。", "下班後的陰間夜市：吃宵夜、講價、燒紙紮、看脫口秀。"]},
+#849 ui.0991b729df [] 
+  ZH: '無名墳一排排，聽清楚誰在說謊，幫他們回家。'
+  YUE: '無名墳一排排，聽清楚邊個講大話，幫佢哋返屋企。'
+  @game/zone/landmark.gd:22: {"id": "gyard", "n": ["亂葬崗", "亂葬崗"], "d": ["無名墳一排排，聽清楚邊個講大話，幫佢哋返屋企。", "無名墳一排排，聽清楚誰在說謊，幫他們回家。"]},
+#850 ui.c9cc28de41 [] 
+  ZH: '在陽間地盤派鬼站崗，嚇跑路過的人，賺穩定收入。'
+  YUE: '喺陽間地盤擺鬼站崗，嚇走路過嘅人，收穩定收入。'
+  @game/zone/landmark.gd:25: {"id": "station", "n": ["陽間站崗", "陽間站崗"], "d": ["喺陽間地盤擺鬼站崗，嚇走路過嘅人，收穩定收入。", "在陽間地盤派鬼站崗，嚇走路過的人，收穩定收入。"]},
+#851 ui.131f95d5a6 [] 
+  ZH: '在陽間地盤派鬼站崗，嚇走路過的人，收穩定收入。'
+  YUE: ''
+  @game/zone/landmark.gd:25: {"id": "station", "n": ["陽間站崗", "陽間站崗"], "d": ["喺陽間地盤擺鬼站崗，嚇走路過嘅人，收穩定收入。", "在陽間地盤派鬼站崗，嚇走路過的人，收穩定收入。"]},
+#852 ui.015a10b9bc [] 
+  ZH: '回陽間'
+  YUE: ''
+  @game/zone/landmark.gd:26: {"id": "back", "n": ["回陽間", "回陽間"], "d": ["返上去陽間做嘢：揀返夜班，定係揀一棟樓。", "回到陽間辦事：選上夜班，還是選一棟樓。"],
+#853 ui.7f54b6b9cc [] 
+  ZH: '回陽間辦事：選夜班，還是選一棟樓。'
+  YUE: '返上去陽間做嘢：揀返夜班，定係揀一棟樓。'
+  @game/zone/landmark.gd:26: {"id": "back", "n": ["回陽間", "回陽間"], "d": ["返上去陽間做嘢：揀返夜班，定係揀一棟樓。", "回到陽間辦事：選上夜班，還是選一棟樓。"],
+#854 ui.313bf37f88 [] 
+  ZH: '回到陽間辦事：選上夜班，還是選一棟樓。'
+  YUE: ''
+  @game/zone/landmark.gd:26: {"id": "back", "n": ["回陽間", "回陽間"], "d": ["返上去陽間做嘢：揀返夜班，定係揀一棟樓。", "回到陽間辦事：選上夜班，還是選一棟樓。"],
+#855 ui.8e0d60a978 [] 
+  ZH: '夜班嚇人'
+  YUE: ''
+  @game/zone/landmark.gd:27: "sub": [{"id": "scare", "n": ["夜班嚇人", "夜班嚇人"], "d": ["返夜班，一間間辦公室嚇過去。", "上夜班，一間間辦公室嚇過去。"]},
+#856 ui.7582662e2c [] 
+  ZH: '返夜班，一間間辦公室嚇過去。'
+  YUE: ''
+  @game/zone/landmark.gd:27: "sub": [{"id": "scare", "n": ["夜班嚇人", "夜班嚇人"], "d": ["返夜班，一間間辦公室嚇過去。", "上夜班，一間間辦公室嚇過去。"]},
+#857 ui.6e803ba960 [] 
+  ZH: '上夜班，一間間辦公室嚇過去。'
+  YUE: ''
+  @game/zone/landmark.gd:27: "sub": [{"id": "scare", "n": ["夜班嚇人", "夜班嚇人"], "d": ["返夜班，一間間辦公室嚇過去。", "上夜班，一間間辦公室嚇過去。"]},
+#858 ui.7b8a6bebd3 [dict_key] 
+  ZH: '新'
+  YUE: ''
+  @game/zone/landmark.gd:270: var nw = UIKit.label(L("新", "新"), 13, UIKit.CINNABAR, "sans", 900); title.add_child(nw)
+#859 ui.367641ccfe [] 
+  ZH: '樓裡有鬼'
+  YUE: ''
+  @game/zone/landmark.gd:28: {"id": "tower", "n": ["樓裡有鬼", "樓裡有鬼"], "d": ["揀一棟樓，由地下嚇到天台，天光前返嚟。", "選一棟樓，從地下嚇到天台，天亮前回來。"]}]},
+#860 ui.1b1888be2f [] 
+  ZH: '選一棟樓，從一樓嚇到天台，天亮前回來。'
+  YUE: '揀一棟樓，由地下嚇到天台，天光前返嚟。'
+  @game/zone/landmark.gd:28: {"id": "tower", "n": ["樓裡有鬼", "樓裡有鬼"], "d": ["揀一棟樓，由地下嚇到天台，天光前返嚟。", "選一棟樓，從地下嚇到天台，天亮前回來。"]}]},
+#861 ui.9af2f7c85d [] 
+  ZH: '選一棟樓，從地下嚇到天台，天亮前回來。'
+  YUE: ''
+  @game/zone/landmark.gd:28: {"id": "tower", "n": ["樓裡有鬼", "樓裡有鬼"], "d": ["揀一棟樓，由地下嚇到天台，天光前返嚟。", "選一棟樓，從地下嚇到天台，天亮前回來。"]}]},
+#862 ui.528e1d0933 [] 
+  ZH: '帶住部門落陰間巡夜：打鬼、收地、升職。'
+  YUE: ''
+  @game/zone/landmark.gd:31: {"id": "battle", "n": ["夜班巡陰", "夜班巡陰"], "d": ["帶住部門落陰間巡夜：打鬼、收地、升職。", "帶著部門下陰間巡夜：打鬼、收地、升職。"]},
+#863 ui.98d2967973 [] 
+  ZH: '帶著部門下陰間巡夜：打鬼、收地、升職。'
+  YUE: ''
+  @game/zone/landmark.gd:31: {"id": "battle", "n": ["夜班巡陰", "夜班巡陰"], "d": ["帶住部門落陰間巡夜：打鬼、收地、升職。", "帶著部門下陰間巡夜：打鬼、收地、升職。"]},
+#864 ui.f496644cf8 [] 
+  ZH: '發大水那晚被困住的村民，正等著你去救。'
+  YUE: '發大水嗰晚卡住咗嘅村民，等緊你去救。'
+  @game/zone/landmark.gd:32: {"id": "yard", "n": ["陰陽交界", "陰陽交界"], "d": ["發大水嗰晚卡住咗嘅村民，等緊你去救。", "發大水那晚被困住的村民，等著你去救。"]},
+#865 ui.2ca87b3c3f [] 
+  ZH: '發大水那晚被困住的村民，等著你去救。'
+  YUE: ''
+  @game/zone/landmark.gd:32: {"id": "yard", "n": ["陰陽交界", "陰陽交界"], "d": ["發大水嗰晚卡住咗嘅村民，等緊你去救。", "發大水那晚被困住的村民，等著你去救。"]},
+#866 ui.41dd72fdad [] 
+  ZH: '發現新地方！'
+  YUE: ''
+  @game/zone/landmark.gd:324: main.show_toast(L("發現新地方！", "發現新地方！") + "、".join(ns))
+#867 ui.97029ee1ec [] 
+  ZH: '村邊的墳山。山後有兩條小路：一條通冥街夜市，一條下亂葬崗。'
+  YUE: '村邊嘅墳山。山後兩條小路：一條去冥街夜市，一條落亂葬崗。'
+  @game/zone/landmark.gd:36: "hill": ["村邊嘅墳山。山後兩條小路：一條去冥街夜市，一條落亂葬崗。", "村邊的墳山。山後兩條小路：一條去冥街夜市，一條下亂葬崗。"],
+#868 ui.3d76ddad11 [] 
+  ZH: '村邊的墳山。山後兩條小路：一條去冥街夜市，一條下亂葬崗。'
+  YUE: ''
+  @game/zone/landmark.gd:36: "hill": ["村邊嘅墳山。山後兩條小路：一條去冥街夜市，一條落亂葬崗。", "村邊的墳山。山後兩條小路：一條去冥街夜市，一條下亂葬崗。"],
+#869 ui.8fe20f035e [] 
+  ZH: '一半在陰間、一半在陽間的破塔樓。爬上去，就能回到陽間。'
+  YUE: '一半喺陰間、一半喺陽間嘅爛塔樓。爬上去，就返到陽間。'
+  @game/zone/landmark.gd:37: "tower": ["一半喺陰間、一半喺陽間嘅爛塔樓。爬上去，就返到陽間。", "一半在陰間、一半在陽間的破塔樓。爬上去，就回到陽間。"],
+#870 ui.1f533d42a4 [] 
+  ZH: '一半在陰間、一半在陽間的破塔樓。爬上去，就回到陽間。'
+  YUE: ''
+  @game/zone/landmark.gd:37: "tower": ["一半喺陰間、一半喺陽間嘅爛塔樓。爬上去，就返到陽間。", "一半在陰間、一半在陽間的破塔樓。爬上去，就回到陽間。"],
+#871 ui.bf7b77e708 [] 
+  ZH: '陰間速遞公司的私人傳送點。交一疊金銀紙當運費，就送你去巡陰或陰陽交界。'
+  YUE: '陰間速遞公司嘅私人傳送點。交一疊金銀紙做運費，就送你去巡陰或者陰陽交界。'
+  @game/zone/landmark.gd:38: "zhiqian": ["陰間速遞公司嘅私人傳送點。交一疊金銀紙做運費，就送你去巡陰或者陰陽交界。", "陰間速遞公司的私人傳送點。交一疊金銀紙當運費，就送你去巡陰或者陰陽交界。"],
+#872 ui.3cea4538b0 [] 
+  ZH: '陰間速遞公司的私人傳送點。交一疊金銀紙當運費，就送你去巡陰或者陰陽交界。'
+  YUE: ''
+  @game/zone/landmark.gd:38: "zhiqian": ["陰間速遞公司嘅私人傳送點。交一疊金銀紙做運費，就送你去巡陰或者陰陽交界。", "陰間速遞公司的私人傳送點。交一疊金銀紙當運費，就送你去巡陰或者陰陽交界。"],
+#873 ui.5ce97a53e2 [] 
+  ZH: '無名義山'
+  YUE: ''
+  @game/zone/landmark.gd:42: "hill": {"style": "talk", "bg": "field", "title": ["無名義山", "無名義山"], "lines": [
+#874 ui.ab2e4e20a3 [] 
+  ZH: '村邊那座荒山，從山腳到山頂都是墳：破牌坊、斷牆、一級級石階，沒有一塊碑寫著名字；山頂那棵枯樹吊著一盞燈。'
+  YUE: '村邊嗰座荒山，由山腳到山頂都係墳：爛牌坊、斷牆、一級級石級，冇一塊碑寫名；山頂棵枯樹吊住盞燈。'
+  @game/zone/landmark.gd:43: ["旁白", "村邊嗰座荒山，由山腳到山頂都係墳：爛牌坊、斷牆、一級級石級，冇一塊碑寫名；山頂棵枯樹吊住盞燈。", "村邊那座荒山，從山腳到山頂都是墳：破牌坊、斷牆、一級級石階，沒有一塊碑寫著名字；山頂那棵枯樹吊著一盞燈。"],
+#875 ui.b8cc10b3bf [] 
+  ZH: '少爺，義山就是墳山。這裡的墳沒人記得叫什麼名字，所以叫「無名」。'
+  YUE: '少爺，義山即係墳山。呢度啲墳冇人記得叫咩名，所以叫「無名」。'
+  @game/zone/landmark.gd:44: ["小紙", "少爺，義山即係墳山。呢度啲墳冇人記得叫咩名，所以叫「無名」。", "少爺，義山就是墳山。這裡的墳沒人記得叫什麼名字，所以叫「無名」。"],
+#876 ui.798334defa [] 
+  ZH: '山後面有兩條路：一條出去冥街夜市，一條落去亂葬崗。'
+  YUE: ''
+  @game/zone/landmark.gd:45: ["阿福", "山後面有兩條路：一條出去冥街夜市，一條落去亂葬崗。", "山後面有兩條路：一條出去冥街夜市，一條下去亂葬崗。"],
+#877 ui.c5fc29e706 [] 
+  ZH: '山後面有兩條路：一條出去冥街夜市，一條下去亂葬崗。'
+  YUE: ''
+  @game/zone/landmark.gd:45: ["阿福", "山後面有兩條路：一條出去冥街夜市，一條落去亂葬崗。", "山後面有兩條路：一條出去冥街夜市，一條下去亂葬崗。"],
+#878 ui.4352c1fc53 [] 
+  ZH: '親，收工去夜市都計 KPI。記得打卡。'
+  YUE: ''
+  @game/zone/landmark.gd:46: ["系統", "親，收工去夜市都計 KPI。記得打卡。", "親，下班去夜市也算 KPI。記得打卡。"]]},
+#879 ui.e2c34be172 [] 
+  ZH: '親，下班去夜市也算 KPI。記得打卡。'
+  YUE: ''
+  @game/zone/landmark.gd:46: ["系統", "親，收工去夜市都計 KPI。記得打卡。", "親，下班去夜市也算 KPI。記得打卡。"]]},
+#880 ui.e2c5067524 [] 
+  ZH: '破塔樓'
+  YUE: ''
+  @game/zone/landmark.gd:47: "tower": {"style": "talk", "bg": "field", "title": ["破塔樓", "破塔樓"], "lines": [
+#881 ui.7d8fe13040 [] 
+  ZH: '村外荒地立著一座破塔樓：石底、木身，瓦頂塌了一半，掛著幾條破紅布，一道長梯斜斜搭上去。'
+  YUE: '村外荒地企住一座爛塔樓：石腳、木身，瓦頂崩咗一半，掛住幾條爛紅布，一條長梯斜斜搭上去。'
+  @game/zone/landmark.gd:48: ["旁白", "村外荒地企住一座爛塔樓：石腳、木身，瓦頂崩咗一半，掛住幾條爛紅布，一條長梯斜斜搭上去。", "村外荒地立著一座破塔樓：石底、木身，瓦頂塌了一半，掛著幾條破紅布，一道長梯斜斜搭上去。"],
+#882 ui.813a38d926 [] 
+  ZH: '少爺，這座塔下半截在陰間，上半截在陽間。爬到頂，就回到上面了。'
+  YUE: '少爺，呢座塔下半截喺陰間，上半截喺陽間。爬上頂，就返到上面。'
+  @game/zone/landmark.gd:49: ["小紙", "少爺，呢座塔下半截喺陰間，上半截喺陽間。爬上頂，就返到上面。", "少爺，這座塔下半截在陰間，上半截在陽間。爬到頂，就回到上面。"],
+#883 ui.eaef038c72 [] 
+  ZH: '少爺，這座塔下半截在陰間，上半截在陽間。爬到頂，就回到上面。'
+  YUE: ''
+  @game/zone/landmark.gd:49: ["小紙", "少爺，呢座塔下半截喺陰間，上半截喺陽間。爬上頂，就返到上面。", "少爺，這座塔下半截在陰間，上半截在陽間。爬到頂，就回到上面。"],
+#884 ui.e2c27cb5a2 [] 
+  ZH: '上面……就是我以前上班的地方？'
+  YUE: '上面……即係我以前返工嗰度？'
+  @game/zone/landmark.gd:50: ["阿福", "上面……即係我以前返工嗰度？", "上面……就是我以前上班的地方？"],
+#885 ui.59e047532f [] 
+  ZH: '親，陽間任務一律由塔樓出發：站崗、返夜班，全部有得計。'
+  YUE: ''
+  @game/zone/landmark.gd:51: ["系統", "親，陽間任務一律由塔樓出發：站崗、返夜班，全部有得計。", "親，陽間任務一律從塔樓出發：站崗、上夜班，全都算數。"]]},
+#886 ui.7929cafe22 [] 
+  ZH: '親，陽間任務一律從塔樓出發：站崗、上夜班，全都算數。'
+  YUE: ''
+  @game/zone/landmark.gd:51: ["系統", "親，陽間任務一律由塔樓出發：站崗、返夜班，全部有得計。", "親，陽間任務一律從塔樓出發：站崗、上夜班，全都算數。"]]},
+#887 ui.752fff37c1 [] 
+  ZH: '村邊一片草地，一圈木樁圍住堆亂石，石頂一個黑罈，紅線由罈口拉晒去四圍；金銀紙散到一地。'
+  YUE: ''
+  @game/zone/landmark.gd:53: ["旁白", "村邊一片草地，一圈木樁圍住堆亂石，石頂一個黑罈，紅線由罈口拉晒去四圍；金銀紙散到一地。", "村邊一片草地，一圈木樁圍著一堆亂石，石頂一個黑罈，紅線從罈口拉到四周；金銀紙撒了一地。"],
+#888 ui.8e737261d7 [] 
+  ZH: '村邊一片草地，一圈木樁圍著一堆亂石，石頂一個黑罈，紅線從罈口拉到四周；金銀紙撒了一地。'
+  YUE: ''
+  @game/zone/landmark.gd:53: ["旁白", "村邊一片草地，一圈木樁圍住堆亂石，石頂一個黑罈，紅線由罈口拉晒去四圍；金銀紙散到一地。", "村邊一片草地，一圈木樁圍著一堆亂石，石頂一個黑罈，紅線從罈口拉到四周；金銀紙撒了一地。"],
+#889 ui.3892637d55 [] 
+  ZH: '少爺，這是陰間速遞公司的私人傳送點，叫紙錢陣。一疊金銀紙當運費，送你去夜班巡陰，或者陰陽交界。'
+  YUE: '少爺，呢個係陰間速遞公司嘅私人傳送點，叫紙錢陣。一疊金銀紙做運費，送你去夜班巡陰，或者陰陽交界。'
+  @game/zone/landmark.gd:54: ["小紙", "少爺，呢個係陰間速遞公司嘅私人傳送點，叫紙錢陣。一疊金銀紙做運費，送你去夜班巡陰，或者陰陽交界。", "少爺，這是陰間速遞公司的私人傳送點，叫紙錢陣。一疊金銀紙當運費，送你去夜班巡陰，或者陰陽交界。"],
+#890 ui.47f300da43 [] 
+  ZH: '罈子裡的東西……是不是想爬出來？'
+  YUE: '個罈入面啲嘢……係咪想爬出嚟？'
+  @game/zone/landmark.gd:55: ["阿福", "個罈入面啲嘢……係咪想爬出嚟？", "罈子裡的東西……是不是想爬出來？"],
+#891 ui.c0a600bd7f [] 
+  ZH: '它們出不了陣的。你別踩過那條紅線就好。'
+  YUE: '佢哋出唔到陣㗎。你唔好踩過條紅線就得。'
+  @game/zone/landmark.gd:56: ["小紙", "佢哋出唔到陣㗎。你唔好踩過條紅線就得。", "它們出不了陣的。你別踩過紅線就行。"],
+#892 ui.d8640dd14b [] 
+  ZH: '它們出不了陣的。你別踩過紅線就行。'
+  YUE: ''
+  @game/zone/landmark.gd:56: ["小紙", "佢哋出唔到陣㗎。你唔好踩過條紅線就得。", "它們出不了陣的。你別踩過紅線就行。"],
+#893 ui.6046bd70d6 [] 
+  ZH: '親，運費一律不退。祝你巡得開心。'
+  YUE: '親，運費一律唔設退款。祝你巡得開心。'
+  @game/zone/landmark.gd:57: ["系統", "親，運費一律唔設退款。祝你巡得開心。", "親，運費一概不退。祝你巡得開心。"]]},
+#894 ui.c0ac02b27e [] 
+  ZH: '親，運費一概不退。祝你巡得開心。'
+  YUE: ''
+  @game/zone/landmark.gd:57: ["系統", "親，運費一律唔設退款。祝你巡得開心。", "親，運費一概不退。祝你巡得開心。"]]},
+#895 ui.28f1b40437 [] 
+  ZH: '回戰場'
+  YUE: '返戰場'
+  @game/zone/zone_battle.gd:649: back_b = _btn(ZD.L("返戰場", "回戰場"), Color("#5a3a1a"), Color("#c89a4a"), Color("#ffe8b0")); back_b.visible = false; hb.add_child(back_b)
+#896 ui.f00f3ecb24 [] 
+  ZH: '迎戰鬼潮'
+  YUE: ''
+  @game/zone/zone_battle.gd:672: var pre = {"boss": ZD.L("王戰", "王戰"), "cap": ZD.L("攻佔", "攻佔"), "raid": ZD.L("迎戰鬼潮", "迎戰鬼潮")}.get(kind, "")
+#897 ui.56749320d5 [] 
+  ZH: '迎戰'
+  YUE: ''
+  @game/zone/zone_battle.gd:673: if raid_at != null: pre = ZD.L("迎戰", "迎戰")
+#898 ui.4f33a3d0ec [] 
+  ZH: '自動 ON'
+  YUE: ''
+  @game/zone/zone_battle.gd:682: auto_b.text = L("自動 ON") if on else L("自動 OFF")
+#899 ui.03aaf45571 [] 
+  ZH: '自動 OFF'
+  YUE: ''
+  @game/zone/zone_battle.gd:682: auto_b.text = L("自動 ON") if on else L("自動 OFF")

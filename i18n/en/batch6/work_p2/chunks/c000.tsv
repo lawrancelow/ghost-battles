@@ -1,0 +1,80 @@
+0	Restocking %d s
+1	Arguing, stalled %d s
+2	TWEEEET—!
+3	Grr
+4	You stepped in! Fame +2
+5	Caught! Fame +1
+6	Got away! Chase the next one
+7	False alarm (losses already maxed for now)
+8	Nobody stopped it: %s stolen
+9	Nobody stopped it: %d goods missing
+10	Nobody stopped it: %d customers stormed off
+11	Nobody stopped it: 2 stalls stalled 15 s
+12	Hanging in there
+13	About to drop
+14	Down! Feed them a bun
+15	Fed and back up!
+16	Clerk
+17	Patrol
+18	Counter staff collect the cash for you. With no one on it, your clerks stop every 20 seconds to collect, and the cash box is easier to steal from.
+19	Patrol Ghosts chase thieves, line-cutters and ghosts picking fights. More patrols catch more, but never 100%.
+20	Now %d: catches about %d%%, loses about %s per 10 min
+21	1 more: catches %d%%, saves +%s more per 10 min
+22	Fully staffed. Anything that slips through, you'll have to tap yourself.
+23	Now 0: clerks collect cash, whole street pauses 3 s every 20 s
+24	Send 1: auto-deposit, no pauses, about +%s more per 10 min
+25	Now %d: auto-deposits every %d s
+26	1 more: collects faster, cash box harder to steal from
+27	Fully staffed.
+28	Village loses: %s (%s)
+29	, -%s per 10 min
+30	Worth it: you save more than the village loses
+31	Not worth it: this street isn't busy enough yet, send later
+32	Fully Staffed
+33	No ghosts free in the village
+34	Bring %s over from the village
+35	Shelf — Main: %s
+36	 / Side: unlocks at Lv%d
+37	 / Side: %s
+38	None
+39	Edit Shelf
+40	Main: %s
+41	Side: %s
+42	Side: not chosen yet (pick one below)
+43	 (restocking %d s)
+44	Counter %d/%d
+45	One stall can sell two goods with the same clerks. Switching is free, but the stall pauses 10 seconds after.
+46	Patrol %d/%d
+47	No Side Goods
+48	Production split
+49	More main
+50	Half and half
+51	More side
+52	Smart Restock: ON (whatever's out gets made first)
+53	Smart Restock: OFF (uses the split above)
+54	Can't avoid %s
+55	Signs touching/overlapping %s %s
+56	Sign out of bounds %s
+57	Dialogue box over sign %s %s
+58	Request bubble touching/over sign %s %s
+59	Sign over overtime sign %s %s
+60	Sign over stall nameplate %s %s
+61	Cash box %s · Collect
+62	Sign over make/collect button %s %s
+63	Cash box: deposited
+64	Patrol chasing
+65	On it %d
+66	%d more
+67	To return to the living world, your market Fame must reach "%s" (Underworld official approval)
+68	To return to the living world, your market Fame must reach "%s" (Underworld official approval)
+69	%s text too small %d
+70	%s text out of bounds
+71	%s lock overlaps text/out of bounds
+72	%s cell out of bounds
+73	%s cells overlap
+74	 · Not open yet
+75	Tap here: %s inspection in progress
+76	Tap here: %s inspection in progress
+77	No goods on this street this chapter yet
+78	No goods on this street this chapter yet
+79	Weapons · 

@@ -1,0 +1,400 @@
+#900 ui.ee7ca77ede [] 
+  ZH: '軍師・'
+  YUE: ''
+  @game/zone/zone_battle.gd:726: elif k == "adv": sub.text = L("軍師・") + L(u.name)
+#901 ui.0a8e9b7fea [] 
+  ZH: '放！'
+  YUE: ''
+  @game/zone/zone_battle.gd:727: var seal = Label.new(); seal.text = ZD.L("放！", "放！"); seal.add_theme_font_override("font", UIKit.font("serif", 900)); seal.add_theme_font_size_override("font_si
+#902 ui.4b20da348c [] 
+  ZH: '隊伍出發中……到了戰場就開打'
+  YUE: '隊伍出發中……到咗戰場就開打'
+  @game/zone/zone_battle.gd:772: if phase == "march": hint_l.text = ZD.L("隊伍出發中……到咗戰場就開打", "隊伍出發中……到了戰場就開打")
+#903 ui.5482ea351c [] 
+  ZH: '%s 失神（%s）！馬上用另一種他怕的（%s）＝連嚇'
+  YUE: '%s 失神（%s）！即刻用另一種佢怕嘅（%s）＝連嚇'
+  @game/zone/zone_battle.gd:777: if marked != null: hint_l.text = ZD.L("%s 失神（%s）！即刻用另一種佢怕嘅（%s）＝連嚇", "%s 失神（%s）！馬上用另一種他怕的（%s）＝連嚇") % [nm, _word(marked), "、".join(w)]
+#904 ui.1029c4a415 [] 
+  ZH: '%s 怕%s\u3000不怕%s\u3000先嚇到失神，再接另一種＝連嚇'
+  YUE: '%s 怕%s\u3000唔怕%s\u3000先嚇到失神，再接另一種＝連嚇'
+  @game/zone/zone_battle.gd:778: else: hint_l.text = ZD.L("%s 怕%s　唔怕%s　先嚇到失神，再接另一種＝連嚇", "%s 怕%s　不怕%s　先嚇到失神，再接另一種＝連嚇") % [nm, "、".join(w), "、".join(im)]
+#905 ui.81a2e27a85 [] 
+  ZH: '連嚇！%s'
+  YUE: ''
+  @game/zone/zone_battle.gd:791: if good != null and marked != null and good != marked: tag = ZD.L("連嚇！%s", "連嚇！%s") % _word(good); tcol = Color("#b8320a")
+#906 ui.08e9d0b0c3 [] 
+  ZH: '對路・%s'
+  YUE: ''
+  @game/zone/zone_battle.gd:792: elif good != null and marked == null: tag = ZD.L("對路・%s", "對路・%s") % _word(good); tcol = Color("#2a6a2a")
+#907 ui.0f076802c0 [] 
+  ZH: '%s（已失神）'
+  YUE: ''
+  @game/zone/zone_battle.gd:793: elif good != null: tag = ZD.L("%s（已失神）", "%s（已失神）") % _word(good); tcol = Color("#6a5a3a")
+#908 ui.547d40bf96 [] 
+  ZH: '不怕%s'
+  YUE: '唔怕%s'
+  @game/zone/zone_battle.gd:794: elif bad_t != null and ts.size() == 1: tag = ZD.L("唔怕%s", "不怕%s") % _word(bad_t); tcol = Color("#7a7a7a")
+#909 ui.0b31c8492d [] 
+  ZH: '分區'
+  YUE: ''
+  @game/zone/zone_data.gd:259: var sid2 = L("分區", "分區") + "·" + nm
+#910 ui.ad58cd7f1a [] 
+  ZH: '出村門未開放：完成主線任務「%s」後才能出村'
+  YUE: '出村門未開：完成主線任務「%s」先出得村'
+  @game/zone/zone_data.gd:609: if str(zone(zid, c).get("type")) == "market": return L("出村門未開：完成主線任務「%s」先出得村", "出村門未開放：完成主線任務「%s」後才能出村") % tx
+#911 ui.592957f43e [] 
+  ZH: '看完劇情「%s」後開放'
+  YUE: '睇完劇情「%s」先開放'
+  @game/zone/zone_data.gd:614: if tl != null and T(tl) != "": return L("睇完劇情「%s」先開放", "看完劇情「%s」後開放") % T(tl)
+#912 ui.c37eba7e55 [] 
+  ZH: '這裡還沒開放，跟著主線任務走就會開放'
+  YUE: '呢度仲未開放，跟住主線任務行落去就會開'
+  @game/zone/zone_data.gd:616: return L("呢度仲未開放，跟住主線任務行落去就會開", "這裡還沒開放，跟著主線任務走就會開放")
+#913 ui.a7d7c95f14 [] 
+  ZH: '（未散霧）'
+  YUE: ''
+  @game/zone/zone_rings.gd:126: if not op: s += ZD.L("（未散霧）", "（未散霧）")
+#914 ui.bceb2c30dd [] 
+  ZH: '這樣就收工了？回去再練兩年吧。'
+  YUE: '就咁就收工？返去練多兩年先啦。'
+  @game/zone/zone_taunt.gd:17: "lose": [["就咁就收工？返去練多兩年先啦。", "就這樣收工？回去多練兩年吧。"], ["你隊鬼，嚇唔到我隔籬隻狗。", "你這隊鬼，連我旁邊的狗都嚇不到。"]],
+#915 ui.184f9e58ef [] 
+  ZH: '就這樣收工？回去多練兩年吧。'
+  YUE: ''
+  @game/zone/zone_taunt.gd:17: "lose": [["就咁就收工？返去練多兩年先啦。", "就這樣收工？回去多練兩年吧。"], ["你隊鬼，嚇唔到我隔籬隻狗。", "你這隊鬼，連我旁邊的狗都嚇不到。"]],
+#916 ui.6730a73eff [] 
+  ZH: '你這隊鬼，連我旁邊那隻狗都嚇不到。'
+  YUE: '你隊鬼，嚇唔到我隔籬隻狗。'
+  @game/zone/zone_taunt.gd:17: "lose": [["就咁就收工？返去練多兩年先啦。", "就這樣收工？回去多練兩年吧。"], ["你隊鬼，嚇唔到我隔籬隻狗。", "你這隊鬼，連我旁邊的狗都嚇不到。"]],
+#917 ui.c3db56fdc5 [] 
+  ZH: '你這隊鬼，連我旁邊的狗都嚇不到。'
+  YUE: ''
+  @game/zone/zone_taunt.gd:17: "lose": [["就咁就收工？返去練多兩年先啦。", "就這樣收工？回去多練兩年吧。"], ["你隊鬼，嚇唔到我隔籬隻狗。", "你這隊鬼，連我旁邊的狗都嚇不到。"]],
+#918 ui.912d8505a0 [] 
+  ZH: '喂！還躲在圍欄後面？'
+  YUE: '喂！仲匿喺圍欄後面？'
+  @game/zone/zone_taunt.gd:18: "idle": [["喂！仲匿喺圍欄後面？", "喂！還躲在圍欄後面？"], ["阿福，夠膽就再出嚟。", "阿福，有膽就再出來。"]],
+#919 ui.8a495570cd [] 
+  ZH: '阿福，有膽就再出來。'
+  YUE: '阿福，夠膽就再出嚟。'
+  @game/zone/zone_taunt.gd:18: "idle": [["喂！仲匿喺圍欄後面？", "喂！還躲在圍欄後面？"], ["阿福，夠膽就再出嚟。", "阿福，有膽就再出來。"]],
+#920 ui.374ed3f305 [] 
+  ZH: '又來？這次記得多帶點鬼。'
+  YUE: '又嚟？今次記得帶多啲鬼。'
+  @game/zone/zone_taunt.gd:19: "rematch": [["又嚟？今次記得帶多啲鬼。", "又來？這次記得多帶點鬼。"]],
+#921 ui.d69aef5c61 [] 
+  ZH: '得得得，我認輸……'
+  YUE: ''
+  @game/zone/zone_taunt.gd:20: "defeat": [["得得得，我認輸……", "好好好，我認輸……"]],
+#922 ui.85daddf3bf [] 
+  ZH: '好好好，我認輸……'
+  YUE: ''
+  @game/zone/zone_taunt.gd:20: "defeat": [["得得得，我認輸……", "好好好，我認輸……"]],
+#923 ui.5b332a1210 [] 
+  ZH: '點我再挑戰'
+  YUE: '撳我再挑戰'
+  @game/zone/zone_taunt.gd:211: if not _mbf(): _screen_txt(c, ZD.L("撳我再挑戰", "點我再挑戰") if not cap else ZD.L("撳我再攻佔", "點我再攻佔"), Vector2(p.x, p.y + 16), z, 14, Color("#ffd27a"))
+#924 ui.f22e5fc7a3 [] 
+  ZH: '點我再攻佔'
+  YUE: '撳我再攻佔'
+  @game/zone/zone_taunt.gd:211: if not _mbf(): _screen_txt(c, ZD.L("撳我再挑戰", "點我再挑戰") if not cap else ZD.L("撳我再攻佔", "點我再攻佔"), Vector2(p.x, p.y + 16), z, 14, Color("#ffd27a"))
+#925 ui.a8834fd39e [] 
+  ZH: '出村門外的路開了！'
+  YUE: '出村門外嘅路開咗！'
+  @game/zone/zone_view.gd:1006: var head = ZD.L("出村門外嘅路開咗！", "出村門外的路開了！") if mk.size() else (ZD.L("霧散咗！", "霧散了！") if wl.size() else ZD.L("發現新地方！", "發現新地方！"))
+#926 ui.406dc4b262 [] 
+  ZH: '霧散了！'
+  YUE: '霧散咗！'
+  @game/zone/zone_view.gd:1006: var head = ZD.L("出村門外嘅路開咗！", "出村門外的路開了！") if mk.size() else (ZD.L("霧散咗！", "霧散了！") if wl.size() else ZD.L("發現新地方！", "發現新地方！"))
+#927 ui.27df8d4091 [] 
+  ZH: '擊敗 %s！'
+  YUE: '打低 %s！'
+  @game/zone/zone_view.gd:1014: else: main.show_banner(ZD.L("打低 %s！", "擊敗 %s！") % str(r.get("boss", "")))
+#928 ui.b3993f8979 [] 
+  ZH: '這次打不贏……強化隊伍再來'
+  YUE: '今次打唔贏……整強啲隊伍再嚟'
+  @game/zone/zone_view.gd:1015: else: main.show_toast(ZD.L("今次打唔贏……整強啲隊伍再嚟", "這次打不贏……強化隊伍再來"))
+#929 ui.b9de64dc7b [] 
+  ZH: '二級廠：暫無'
+  YUE: ''
+  @game/zone/zone_view.gd:567: _plate(ctx, ZD.L("二級廠：暫無", "二級廠：暫無"), r.end.x - 110, r.end.y - 44, 15, "rgba(30,24,20,.86)", "#d8ccb4")
+#930 ui.63bfa8eb08 [] 
+  ZH: '（起點）'
+  YUE: ''
+  @game/zone/zone_view.gd:571: var lb = _name(nv, z) + (ZD.L("（起點）", "（起點）") if tp == "village" and _rel(nv) >= 0.6 else "")
+#931 ui.629cd5e261 [] 
+  ZH: '建議戰力 %d'
+  YUE: ''
+  @game/zone/zone_view.gd:725: _txt(ctx, ZD.L("建議戰力 %d", "建議戰力 %d") % need, cx, cy + px * 0.4, px + 2, "#ffd27a")
+#932 ui.01e90503eb [] 
+  ZH: '你的出擊兵力 %d'
+  YUE: '你嘅出擊兵力 %d'
+  @game/zone/zone_view.gd:726: _txt(ctx, (ZD.L("你嘅出擊兵力 %d", "你的出擊兵力 %d") if load("res://game/militia/ml_data.gd").power() > 0 else ZD.L("你嘅陰兵戰力 %d", "你的陰兵戰力 %d")) % pw, cx, cy + px * 2.0, px,
+#933 ui.4fdbb9c4c1 [] 
+  ZH: '你的陰兵戰力 %d'
+  YUE: '你嘅陰兵戰力 %d'
+  @game/zone/zone_view.gd:726: _txt(ctx, (ZD.L("你嘅出擊兵力 %d", "你的出擊兵力 %d") if load("res://game/militia/ml_data.gd").power() > 0 else ZD.L("你嘅陰兵戰力 %d", "你的陰兵戰力 %d")) % pw, cx, cy + px * 2.0, px,
+#934 ui.a91996200b [] 
+  ZH: '點我攻佔'
+  YUE: '撳我攻佔'
+  @game/zone/zone_view.gd:729: _plate(ctx, ZD.L("撳我攻佔", "點我攻佔"), cx, cy + px * 3.8, px, "rgba(150,40,30,.95)")
+#935 ui.a327f43338 [] 
+  ZH: '考核官：%s'
+  YUE: ''
+  @game/zone/zone_view.gd:739: _txt(ctx, ZD.L("考核官：%s", "考核官：%s") % str(gd.get("boss_n", "")), cx, cy + px * 0.4, px + 2, "#ffd27a")
+#936 ui.ce9e70fe3b [] 
+  ZH: 'KPI 達標 %d/%d'
+  YUE: ''
+  @game/zone/zone_view.gd:742: _txt(ctx, ZD.L("KPI 達標 %d/%d", "KPI 達標 %d/%d") % [mc[0], mc[1]], cx, cy + px * 2.0, px, "#9fe39a" if mc[0] >= mc[1] else "#ff9a7a")
+#937 ui.c16ade04a2 [] 
+  ZH: '點我考核'
+  YUE: '撳我考核'
+  @game/zone/zone_view.gd:744: _plate(ctx, ZD.L("撳我考核", "點我考核"), cx, cy + px * 3.8, px, "rgba(150,40,30,.95)")
+#938 ui.67cf03973c [] 
+  ZH: '等上一個考核達標'
+  YUE: ''
+  @game/zone/zone_view.gd:746: _txt(ctx, ZD.L("等上一個考核達標", "等上一個考核達標"), cx, cy + px * 2.0, px, "#d8ccb4")
+#939 ui.04ffe5d375 [] 
+  ZH: '錢'
+  YUE: ''
+  @game/zone/zone_view.gd:757: var ch = {"chen": "陳", "he": "何", "qian": "錢", "dato": "冥", "nuo": "糯", "pang": "龐"}.get(boss, "?")
+#940 ui.44520f7454 [] 
+  ZH: '冥'
+  YUE: ''
+  @game/zone/zone_view.gd:757: var ch = {"chen": "陳", "he": "何", "qian": "錢", "dato": "冥", "nuo": "糯", "pang": "龐"}.get(boss, "?")
+#941 ui.f6d0e71b43 [] 
+  ZH: '糯'
+  YUE: ''
+  @game/zone/zone_view.gd:757: var ch = {"chen": "陳", "he": "何", "qian": "錢", "dato": "冥", "nuo": "糯", "pang": "龐"}.get(boss, "?")
+#942 ui.658c3ac645 [] 
+  ZH: '龐'
+  YUE: ''
+  @game/zone/zone_view.gd:757: var ch = {"chen": "陳", "he": "何", "qian": "錢", "dato": "冥", "nuo": "糯", "pang": "龐"}.get(boss, "?")
+#943 ui.0acc0e4c5f [] 
+  ZH: '本月最佳員工：Bryan'
+  YUE: ''
+  @game/zone/zone_view.gd:768: _plate(ctx, ZD.L("本月最佳員工：Bryan", "本月最佳員工：Bryan"), r.get_center().x, r.position.y + px * 3.4 + sin(t * 2.4) * 2.0, px, "rgba(170,40,30,.95)", "#fff2c8")
+#944 ui.bd818286ee [] 
+  ZH: '出村門未開放'
+  YUE: '出村門未開'
+  @game/zone/zone_view.gd:796: lb = ZD.L("出村門未開", "出村門未開放")
+#945 ui.e9249f3a98 [] 
+  ZH: '王：'
+  YUE: ''
+  @game/zone/zone_view.gd:845: if da > 0.0: _plate(ctx, ZD.L("王：", "王：") + "　".join(parts), r.get_center().x, r.position.y + npx * 1.3 + npx * 0.9 + py * 1.2, py, "rgba(20,10,14,.85)", "#ffe8
+#946 ui.f21b8a23d4 [] 
+  ZH: '已解放'
+  YUE: ''
+  @game/zone/zone_view.gd:851: wh.append(_plate(ctx, ZD.L("已解放", "已解放"), at.x, at.y - 20, 13, "rgba(40,90,50,.92)"))
+#947 ui.1d83577621 [] 
+  ZH: '（主 Boss）'
+  YUE: ''
+  @game/zone/zone_view.gd:864: var lbl = ("①②③④⑤")[bi] + ZD.T(b.n) + (ZD.L("（主 Boss）", "（主 Boss）") if J.t(b.get("main")) else "")
+#948 ui.2fbc94aab2 [] 
+  ZH: '點我挑戰'
+  YUE: '撳我挑戰'
+  @game/zone/zone_view.gd:868: wh.append(_plate(ctx, ZD.L("撳我挑戰", "點我挑戰"), at.x, at.y + px * 2.6, px, "rgba(150,40,30,.95)"))
+#949 ui.c32a420fec [] 
+  ZH: '還沒有出戰隊伍：先到「鬼怪」選隊'
+  YUE: '未有出戰隊伍：去「鬼怪」揀隊先'
+  @game/zone/zone_view.gd:898: if r == "noteam" and main != null and main.has_method("show_toast"): main.show_toast(ZD.L("未有出戰隊伍：去「鬼怪」揀隊先", "還沒有出戰隊伍：先到「鬼怪」選隊"))
+#950 ui.410b5e7c89 [] 
+  ZH: '要等上一個考核達標才開放這區'
+  YUE: '要等上一個考核達標先開呢區'
+  @game/zone/zone_view.gd:928: elif main.has_method("show_toast"): main.show_toast(ZD.L("要等上一個考核達標先開呢區", "要等上一個考核達標才開放這區"))
+#951 ui.233f042059 [] 
+  ZH: '建議戰力'
+  YUE: ''
+  @game/zone/zone_view.gd:935: R.call("[b]%s[/b]　[color=#a8322a]%d[/color]" % [ZD.L("建議戰力", "建議戰力"), need], 18)
+#952 ui.37d0c36971 [] 
+  ZH: '你的出擊兵力'
+  YUE: '你嘅出擊兵力'
+  @game/zone/zone_view.gd:936: R.call("[b]%s[/b]　[color=%s]%d[/color]" % [ZD.L("你嘅出擊兵力", "你的出擊兵力") if load("res://game/militia/ml_data.gd").power() > 0 else ZD.L("你嘅陰兵戰力", "你的陰兵戰力"), "#3d7a3a
+#953 ui.4f1842896d [] 
+  ZH: '你的陰兵戰力'
+  YUE: '你嘅陰兵戰力'
+  @game/zone/zone_view.gd:936: R.call("[b]%s[/b]　[color=%s]%d[/color]" % [ZD.L("你嘅出擊兵力", "你的出擊兵力") if load("res://game/militia/ml_data.gd").power() > 0 else ZD.L("你嘅陰兵戰力", "你的陰兵戰力"), "#3d7a3a
+#954 ui.443e36bd1e [] 
+  ZH: '陰兵戰力 ＝ 陰兵數 × 民宅加成（民宅每升一級 +8%）。陰兵由民宅的遊魂自願加入，會慢慢增加。'
+  YUE: '陰兵戰力 ＝ 陰兵數 × 民宅加成（民宅每升一級 +8%）。陰兵由民宅嘅遊魂自願當，會慢慢多。'
+  @game/zone/zone_view.gd:938: R.call(ZD.L("陰兵戰力 ＝ 陰兵數 × 民宅加成（民宅每升一級 +8%）。陰兵由民宅嘅遊魂自願當，會慢慢多。", "陰兵戰力 ＝ 陰兵數 × 民宅加成（民宅每升一級 +8%）。陰兵由民宅的遊魂自願加入，會慢慢增加。"), 14)
+#955 ui.afcba7f4a7 [] 
+  ZH: '佔領之後：%s'
+  YUE: ''
+  @game/zone/zone_view.gd:941: R.call(ZD.L("佔領之後：%s", "佔領之後：%s") % "、".join(names), 15)
+#956 ui.6ff37a3dae [] 
+  ZH: '二級廠：暫無（這區的一級資源直接使用）'
+  YUE: '二級廠：暫無（呢區嘅一級資源直接用）'
+  @game/zone/zone_view.gd:942: if J.t(z.get("nofac")): R.call(ZD.L("二級廠：暫無（呢區嘅一級資源直接用）", "二級廠：暫無（這區的一級資源直接使用）"), 14)
+#957 ui.922a5114d8 [] 
+  ZH: '（%s 要「%s」升到 Lv%d 才能建，只能建在這區）'
+  YUE: '（%s 要「%s」升到 Lv%d 先起得，只可以起喺呢區）'
+  @game/zone/zone_view.gd:946: for f in nd: R.call(ZD.L("（%s 要「%s」升到 Lv%d 先起得，只可以起喺呢區）", "（%s 要「%s」升到 Lv%d 才能建，只能建在這區）") % [_bname(b), _bname(str(f)), int(nd[f])], 14)
+#958 ui.a12d745436 [] 
+  ZH: '戰力不夠：可以靠技巧親自出征強攻'
+  YUE: '戰力未夠：可以靠技巧親自出征強攻'
+  @game/zone/zone_view.gd:959: if pw < need: R.call("[color=#a8322a]%s[/color]" % ZD.L("戰力未夠：可以靠技巧親自出征強攻", "戰力不夠：可以靠技巧親自出征強攻"), 14)
+#959 ui.6e91071fcc [] 
+  ZH: '親自出征（用出陣隊伍打一場）'
+  YUE: ''
+  @game/zone/zone_view.gd:960: var b2 = UIKit.btn(ZD.L("親自出征（用出陣隊伍打一場）", "親自出征（用出陣隊伍打一場）"), "")
+#960 ui.6c764011f3 [] 
+  ZH: '至少要派一位鬼怪出陣（去「鬼怪」頁選隊）'
+  YUE: '至少要派一位鬼怪出陣（去「鬼怪」頁揀隊）'
+  @game/zone/zone_view.gd:963: if r == "noteam": main.show_toast(ZD.L("至少要派一位鬼怪出陣（去「鬼怪」頁揀隊）", "至少要派一位鬼怪出陣（去「鬼怪」頁選隊）"))
+#961 ui.c186d21b32 [] 
+  ZH: '這裡的孤魂野鬼會衝下來過勞鬼市集搗亂。王要按順序打：'
+  YUE: '呢度嘅孤魂野鬼會衝落嚟過勞鬼市集搞事。王要按次序打：'
+  @game/zone/zone_view.gd:974: R.call(ZD.L("呢度嘅孤魂野鬼會衝落嚟過勞鬼市集搞事。王要按次序打：", "這裡的孤魂野鬼會衝下來過勞鬼市集搗亂。王要按順序打："), 15)
+#962 ui.c77e1ceb95 [] 
+  ZH: '已擊敗'
+  YUE: '已打低'
+  @game/zone/zone_view.gd:976: var st = ZD.L("已打低", "已擊敗") if ZD.boss_done(zid, i) else (ZD.L("而家挑戰", "可挑戰") if i == bi else ZD.L("未開", "未開放"))
+#963 ui.54349c8b18 [] 
+  ZH: '可挑戰'
+  YUE: '而家挑戰'
+  @game/zone/zone_view.gd:976: var st = ZD.L("已打低", "已擊敗") if ZD.boss_done(zid, i) else (ZD.L("而家挑戰", "可挑戰") if i == bi else ZD.L("未開", "未開放"))
+#964 ui.a0ec8cbc50 [] 
+  ZH: '全部王擊敗才能拔營去下一張地圖（%d/%d）'
+  YUE: '全部王打低先可以拔營去下一張圖（%d/%d）'
+  @game/zone/zone_view.gd:979: R.call(ZD.L("全部王打低先可以拔營去下一張圖（%d/%d）", "全部王擊敗才能拔營去下一張地圖（%d/%d）") % [bc[0], bc[1]], 14)
+#965 ui.fb9a10f70c [] 
+  ZH: '這區已解放'
+  YUE: '呢區已解放'
+  @game/zone/zone_view.gd:982: R.call("[color=#3d7a3a][b]%s[/b][/color]" % ZD.L("呢區已解放", "這區已解放"), 16); return
+#966 ui.fd73e83c1d [] 
+  ZH: '挑戰 %s'
+  YUE: ''
+  @game/zone/zone_view.gd:983: var b2 = UIKit.btn(ZD.L("挑戰 %s", "挑戰 %s") % ZD.T(bs[bi].n), "gold")
+#967 ui.e2b072d122 [concat_fragment,placeholder] 
+  ZH: '連嚇 ×%s！'
+  YUE: ''
+  @native/battle.gd:118: B.fx.append({"x": 195.0, "y": (J.num(B.H) if J.t(B.get("H")) else 640.0) * 0.3, "text": "連嚇 ×%s！" % J.str(_nn(B, "combo") + 1), "col": "#ffd84a", "t": 0.0, "lif
+#968 ui.36acc47707 [concat_fragment,placeholder] 
+  ZH: '野鬼\u3000%s'
+  YUE: ''
+  @native/battle.gd:415: if bt != null: J.sp(bt, "textContent", ("野鬼　%s" % J.str(st.name)) if J.t(st.get("wild")) else ("%s　%s" % [J.str(B.sid), J.str(st.name)]))
+#969 ui.6af7c93ace [] 
+  ZH: '確定撤退？'
+  YUE: ''
+  @native/battle.gd:470: if not J.t(J.cl(_g("confirmInline"), null, [J.gp(e, "target"), "確定撤退？"])): return
+#970 ui.29204b7a38 [] 
+  ZH: '至少要派一位鬼怪出陣'
+  YUE: ''
+  @native/battle.gd:488: if not any_team: J.mc(_g("Fx"), "toast", ["至少要派一位鬼怪出陣"]); return
+#971 ui.0373387382 [] 
+  ZH: '首次通關！'
+  YUE: ''
+  @native/battle.gd:524: var h = "<div class=\"br %s\"><h2>%s</h2>\n      " % ["win" if w else "lose", ("首次通關！" if first else "勝利") if w else ("撤退" if q else ("時間到" if to else "戰敗"))]
+#972 ui.2949d100bd [] 
+  ZH: '勝利'
+  YUE: ''
+  @native/battle.gd:524: var h = "<div class=\"br %s\"><h2>%s</h2>\n      " % ["win" if w else "lose", ("首次通關！" if first else "勝利") if w else ("撤退" if q else ("時間到" if to else "戰敗"))]
+#973 ui.1252c156c8 [] 
+  ZH: '時間到'
+  YUE: ''
+  @native/battle.gd:524: var h = "<div class=\"br %s\"><h2>%s</h2>\n      " % ["win" if w else "lose", ("首次通關！" if first else "勝利") if w else ("撤退" if q else ("時間到" if to else "戰敗"))]
+#974 ui.7dc3a09ebd [] 
+  ZH: '戰敗'
+  YUE: ''
+  @native/battle.gd:524: var h = "<div class=\"br %s\"><h2>%s</h2>\n      " % ["win" if w else "lose", ("首次通關！" if first else "勝利") if w else ("撤退" if q else ("時間到" if to else "戰敗"))]
+#975 ui.943cb4d9b7 [] 
+  ZH: '提示：換上嚇法對得上的陣容（看敵人怕什麼）；先嚇到敵人失神，再接另一種他怕的，打出連嚇。'
+  YUE: ''
+  @native/battle.gd:528: h += "<p>%s</p>" % ("" if q else "提示：換上嚇法對得上的陣容（看敵人怕什麼）；先嚇到敵人失神，再接另一種他怕的，打出連嚇。")
+#976 ui.b71ada947f [concat_fragment,placeholder] 
+  ZH: '<p class="lost">陰兵戰死 %d</p>'
+  YUE: ''
+  @native/battle.gd:529: h += "\n      " + (("<p class=\"lost\">陰兵戰死 %d</p>" % int(floor(lost))) if lost != 0 else "")
+#977 ui.d93c639745 [] 
+  ZH: '繼續'
+  YUE: ''
+  @native/battle.gd:534: h += "\n      <button class=\"btn %swide\" id=\"b-ok\">%s</button></div>" % ["" if not w and not q else "gold ", "繼續" if w and first and J.t(st.get("after")) el
+#978 ui.53f05272ad [] 
+  ZH: '收服劇情'
+  YUE: ''
+  @native/bonds.gd:13: const TAG := {"stage": "收服劇情", "hr": "入職面試", "boss": "入職 KPI", "chat": "村民群組", "news": "陰間新聞台", "sys": "系統通知"}
+#979 ui.f903c1ee94 [] 
+  ZH: '入職面試'
+  YUE: ''
+  @native/bonds.gd:13: const TAG := {"stage": "收服劇情", "hr": "入職面試", "boss": "入職 KPI", "chat": "村民群組", "news": "陰間新聞台", "sys": "系統通知"}
+#980 ui.8e7fdff54d [] 
+  ZH: '入職 KPI'
+  YUE: ''
+  @native/bonds.gd:13: const TAG := {"stage": "收服劇情", "hr": "入職面試", "boss": "入職 KPI", "chat": "村民群組", "news": "陰間新聞台", "sys": "系統通知"}
+#981 ui.329511b105 [] 
+  ZH: '村民群組'
+  YUE: ''
+  @native/bonds.gd:13: const TAG := {"stage": "收服劇情", "hr": "入職面試", "boss": "入職 KPI", "chat": "村民群組", "news": "陰間新聞台", "sys": "系統通知"}
+#982 ui.89b3e59819 [] 
+  ZH: '系統通知'
+  YUE: ''
+  @native/bonds.gd:13: const TAG := {"stage": "收服劇情", "hr": "入職面試", "boss": "入職 KPI", "chat": "村民群組", "news": "陰間新聞台", "sys": "系統通知"}
+#983 ui.d4ff7fbc21 [concat_fragment,placeholder] 
+  ZH: '%s、%s、阿福…'
+  YUE: ''
+  @native/bonds.gd:147: if f == "chat": sc = {"style": "chat", "title": "落魄村村民群", "group": "%s、%s、阿福…" % [gname(k), gname(R)], "av": ["村", "#3f6a5a"], "lines": lines}
+#984 ui.4211adc5cc [] 
+  ZH: '村'
+  YUE: ''
+  @native/bonds.gd:147: if f == "chat": sc = {"style": "chat", "title": "落魄村村民群", "group": "%s、%s、阿福…" % [gname(k), gname(R)], "av": ["村", "#3f6a5a"], "lines": lines}
+#985 ui.7b6f3b9bcb [] 
+  ZH: '陰司系統通知'
+  YUE: ''
+  @native/bonds.gd:149: else: sc = {"style": "sys", "title": "陰司系統通知", "lines": lines}
+#986 ui.571bc58de0 [] 
+  ZH: '兩隻鬼對望，擺好架勢。'
+  YUE: ''
+  @native/bonds.gd:16: ["旁白", "兩隻鬼對望，擺好架勢。", "兩隻鬼對望，擺好架勢。", null, {"A": "pose:strike", "B": "pose:strike"}, "shake"],
+#987 ui.e08657ac7e [] 
+  ZH: '空氣突然安靜下來。遠處有一隻烏鴉，識趣地飛走了。'
+  YUE: '空氣突然靜咗。遠處有隻烏鴉，識趣咁飛走咗。'
+  @native/bonds.gd:17: ["旁白", "空氣突然靜咗。遠處有隻烏鴉，識趣咁飛走咗。", "空氣突然安靜下來。遠處有一隻烏鴉，識趣地飛走了。", null, {"A": "pose:strike", "B": "pose:strike"}, "shake"],
+#988 ui.9f740b7754 [] 
+  ZH: '兩隻鬼同時出招——停在半空，誰都沒打下去。'
+  YUE: '兩隻鬼同時出招——停喺半空，邊個都冇打落去。'
+  @native/bonds.gd:18: ["旁白", "兩隻鬼同時出招——停喺半空，邊個都冇打落去。", "兩隻鬼同時出招——停在半空，誰都沒打下去。", null, {"A": "pose:strike", "B": "pose:strike"}, "shake,flash"],
+#989 ui.c2ed0d2120 [concat_fragment,placeholder] 
+  ZH: '【冤家結局：%s】'
+  YUE: ''
+  @native/bonds.gd:180: out.append(["旁白", "【冤家結局：%s】" % END_ZH[e], null, re, "joss" if e == "friends" else ("shake" if e == "rivals" else "flash")])
+#990 ui.f6802e881d [] 
+  ZH: '交俾第三方'
+  YUE: ''
+  @native/bonds.gd:187: var xl = (s.x.label[1] if s.x.label.size() > 1 and J.t(s.x.label[1]) else s.x.label[0]) if J.t(s.x.get("label")) else "交俾第三方"
+#991 ui.a7e56f2c9f [concat_fragment,placeholder] 
+  ZH: '站%s那邊'
+  YUE: ''
+  @native/bonds.gd:188: var ca = {"label": "站%s那邊" % A}; ca.merge(opt.call("a"))
+#992 ui.465ba888c8 [concat_fragment,placeholder] 
+  ZH: '%s和%s吵起來了。阿福站哪一邊？'
+  YUE: ''
+  @native/bonds.gd:191: var choice = {"q": "%s和%s吵起來了。阿福站哪一邊？" % [A, Bn], "a": ca, "b": cb_, "c": cc, "plain": true}
+#993 ui.660c7d214c [] 
+  ZH: '冤家'
+  YUE: ''
+  @native/bonds.gd:194: J.mc(Th, "play", [{"tag": "冤家", "title": "%s（%d／2）" % [J.str(T(F.title)), stage], "bg": "village", "cast": cast, "xs": [0.15, 0.4, 0.85, 0.63], "lines": lines, 
+#994 ui.c3adefbf90 [] 
+  ZH: '（兩隻鬼約好：下次再嘈。）'
+  YUE: ''
+  @native/bonds.gd:20: const TO_BE := ["旁白", "（兩隻鬼約好：下次再嘈。）", "（兩隻鬼約好了：下次再吵。）"]
+#995 ui.e0fa9635d5 [] 
+  ZH: '（兩隻鬼約好了：下次再吵。）'
+  YUE: ''
+  @native/bonds.gd:20: const TO_BE := ["旁白", "（兩隻鬼約好：下次再嘈。）", "（兩隻鬼約好了：下次再吵。）"]
+#996 ui.f224ab6768 [concat_fragment,placeholder] 
+  ZH: '冤家和好：<b>%s＋%s</b>，同隊出陣攻擊、生命 +8%%'
+  YUE: ''
+  @native/bonds.gd:236: if e == "friends": return "冤家和好：<b>%s＋%s</b>，同隊出陣攻擊、生命 +8%%" % [A, Bn]
+#997 ui.e2b7ef52f2 [concat_fragment,placeholder] 
+  ZH: '冤家變死對頭：<b>%s／%s</b>，同隊出陣攻擊 −3%%（還會在戰場上吵架）'
+  YUE: ''
+  @native/bonds.gd:237: if e == "rivals": return "冤家變死對頭：<b>%s／%s</b>，同隊出陣攻擊 −3%%（還會在戰場上吵架）" % [A, Bn]
+#998 ui.1f14370221 [concat_fragment,placeholder] 
+  ZH: '同仇敵愾：<b>%s＋%s</b>，同隊出陣開場能量 +25'
+  YUE: ''
+  @native/bonds.gd:238: return "同仇敵愾：<b>%s＋%s</b>，同隊出陣開場能量 +25" % [A, Bn]
+#999 ui.c45a68983c [concat_fragment,placeholder] 
+  ZH: '冤家同隊 %s＋%s：攻擊、生命 +8%%'
+  YUE: ''
+  @native/bonds.gd:288: msgs.append("冤家同隊 %s＋%s：攻擊、生命 +8%%" % [gname(F.a), gname(F.b)])
