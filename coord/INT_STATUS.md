@@ -345,3 +345,8 @@
 - 未做：程序接入（i18n 分支語言表合併、拼接碎片改整句模板、dict_key 顯示表、L()/T() 包裝）；遊戲正式名英日韓（第 29 條待老闆定）。
 - 12-02 09:xx 第六批四語審稿＋跨 part 統一完成（en 117、ja 67、ko 65 條統一改動，亂葬崗 gycheck 三語 0 不符）；第七批 84 條四語譯審完並併入 batch1/batch2（names_item 1711、names_ghost 318、quest 784）。DECISIONS 至 37 條。程序組事項見各語言 batch6/CONSOLIDATE.md 及 ARCH_TODO_prog.md；中文組：vfx_cat「胖」→龐、Mae Nak 摘芒果→青檸（待機）、第四批 7 句芒果對白待定、rb.gd 佔位對白、突破說明矛盾。
 - 12-02 08:28 老闆：背景音樂整體細聲唔好壓過音效 → [p89] Music 音軌 ×0.45（源 wt/int aa7e270），驗收中。
+
+## 補丁 89（2026-12-02 09:1x 上架）
+- 源 aa7e270（＝hotfix60＝p78）：老闆「所有背景音樂細聲啲，唔好壓過音效」→ prefs.gd MUSIC_TRIM 0.45（Music 音軌 ≈ −7dB，真 BGM＋合成氛圍都減；滑桿照用，舊存檔自動生效）。
+- 驗收：男女一條龍 8/0、自檢 34、full SE 0、回歸 bgm 13/13、market 144/144、bq 32/32、joss 76/76、settings 16/16。
+- main c6bd427；md5 bab03de1841264f7dccf88c5ca79a493；大小 101,126,176（上限 104,857,600）。
