@@ -230,7 +230,8 @@ func _draw() -> void:
 func _geom() -> Rect2:
 	if scene != null and scene.get("H") != null:
 		var tp = float(scene.top_pad); var bp = float(scene.bot_pad)
-		return Rect2(0, tp, FW, float(scene.H) - tp - bp)
+		var sw = float(scene.get("FW")) if scene.get("FW") != null else FW   # [land] 橫屏：場景闊過 390 → 面板置中
+		return Rect2(maxf(0.0, (sw - FW) / 2.0), tp, FW, float(scene.H) - tp - bp)
 	var ps = get_parent().size if get_parent() is Control else Vector2(FW, 844)
 	return Rect2(0, 0, FW, ps.y * FW / maxf(1.0, ps.x)) if ps.x > 0 else Rect2(0, 0, FW, 844)
 
@@ -262,6 +263,9 @@ func _build_panel() -> void:
 	_hide_host_btns(true)
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	var g = _geom(); position = g.position; size = g.size
+	if g.position.x > 0.5:   # [land] 兩邊壓暗（同直欄玩法一樣），撳兩邊唔會穿落地圖
+		var dim = ColorRect.new(); dim.name = "LandDim"; dim.color = Color(0, 0, 0, 0.55); dim.mouse_filter = Control.MOUSE_FILTER_STOP
+		dim.position = Vector2(-g.position.x, 0); dim.size = Vector2(g.position.x * 2.0 + g.size.x, g.size.y); add_child(dim)
 	var bgp = Panel.new(); _ign(bgp); bgp.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	bgp.add_theme_stylebox_override("panel", UIKit.sb(PAPER, 0, LINE, 0)); add_child(bgp)
 	var mc = MarginContainer.new(); _ign(mc); mc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -582,6 +586,8 @@ func _process(dt: float) -> void:
 		if nn != _new_cache: _new_cache = nn; queue_redraw()
 	if mode == "btn": _place_btn(); return
 	var g = _geom(); position = g.position; size = g.size
+	var dm = get_node_or_null("LandDim")
+	if dm != null: dm.position = Vector2(-g.position.x, 0); dm.size = Vector2(g.position.x * 2.0 + g.size.x, g.size.y)
 	if list == null: return
 	list.size = Vector2(_list_w(), 0)
 	if _press == null or not _press.moved:

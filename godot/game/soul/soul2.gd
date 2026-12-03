@@ -443,7 +443,7 @@ static func fit_card(pc: Control) -> void:
 	if absf(sc.custom_minimum_size.y - h) > 0.5: sc.custom_minimum_size.y = h
 	if absf(pc.offset_top - top) > 0.5: pc.offset_top = top
 	pc.offset_bottom = pc.offset_top   # grow_vertical END：高度由內容決定
-	pc.reset_size()
+	pc.size = Vector2(pc.size.x, 0.0)   # [land] 只收高度；唔好用 reset_size（會連闊度都縮到最細，卡變窄）
 static func short_why(c: Dictionary) -> String:
 	match str(c.why):
 		"wins": return L("抄功課：贏夠 %d 次先開（%d/%d）", "抄功課：贏夠 %d 次才開（%d/%d）") % [SWEEP_WINS, int(c.wins), SWEEP_WINS]

@@ -35,7 +35,9 @@ func _sys_layout() -> void:   # [cg] 系統窗位置：有插圖時，插圖＋�
 	else:
 		syswin.anchor_top = 0.5; syswin.anchor_bottom = 0.5
 		syswin.offset_top = -want / 2; syswin.offset_bottom = want / 2
-	if tap_hint != null: tap_hint.position.y = (syswin.offset_bottom if on else size.y / 2 + want / 2) + 14
+	if tap_hint != null:
+		tap_hint.position.y = (syswin.offset_bottom if on else size.y / 2 + want / 2) + 14
+		tap_hint.position.x = maxf(0.0, (size.x - 390.0) / 2.0)   # [land] 橫屏：置中（跟系統窗）
 var cur_line_label: Label
 const CGC = preload("res://ui/story_cg.gd")   # [cg] 劇情插圖卡
 const VOX = preload("res://ui/story_vox.gd")   # [vox] 角色語氣聲

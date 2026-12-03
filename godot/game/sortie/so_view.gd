@@ -185,7 +185,10 @@ static func open_card(e: Dictionary) -> void:
 	go.pressed.connect(func(): press_go(e))
 	cl.pressed.connect(func(): close_card())
 	host.add_child(pc)
+	var mm = Engine.get_main_loop().root.get_node_or_null("Main")   # [land] 橫屏：卡收做中間一欄（唔好拉成成條闊）
+	if mm != null and mm.has_method("_col"): mm._col(pc, 600)
 	card = pc; card_key = SO.key(e)
+	if OS.has_environment("GB_LAND_DBG"): (func(): print("[landdbg] card ", pc.get_global_rect(), " host ", host.get_global_rect(), " par ", (host.get_parent() as Control).get_global_rect() if host.get_parent() is Control else null)).call_deferred()
 static func press_go(e: Dictionary) -> String:
 	var r = SO.dispatch(e)
 	var msg = {"poor": L("資源不夠，不能出擊", "資源不夠，不能出擊"), "busy": L("而家打緊另一場，等佢打完先", "現在正在打另一場，等它打完再說"),

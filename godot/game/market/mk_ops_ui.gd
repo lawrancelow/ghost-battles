@@ -49,17 +49,21 @@ static func draw(sc, ctx) -> void:
 	if not on(sc): return
 	_pump(sc)
 	var street = MK.cur(); var y = y0(sc); var W = float(sc.FW)
-	ctx.fillStyle = "rgba(38,24,14,.86)"; ctx.fillRect(0, y, W, BAR_H)
+	var X = 0.0   # [land] 橫屏：人手列擺精簡 HUD 第一行右邊（目標條收窄咗），唔另開一行
+	var BW = W
+	if MKU.wide(sc): X = 198.0 + MKU.WIDE_GOAL_W; y = float(sc.top_pad); BW = float(sc.FW) - X
+	else: ctx.fillStyle = "rgba(38,24,14,.86)"; ctx.fillRect(0, y, W, BAR_H)
 	var cn = MKO.counter_n(street); var pn = MKO.patrol_n(street)
-	_pill(sc, ctx, "mko:ctr", 6, y + 4, 104, BAR_H - 8, L("櫃檯 %d/%d", "櫃檯 %d/%d") % [cn, MKO.cap("ctr")], "rgba(243,214,138,.96)" if cn > 0 else "rgba(96,70,46,.96)", Color("#3a2414") if cn > 0 else Color("#f5e8cc"))
-	_pill(sc, ctx, "mko:pat", 116, y + 4, 104, BAR_H - 8, L("巡邏 %d/%d", "巡邏 %d/%d") % [pn, MKO.cap("pat")], "rgba(243,214,138,.96)" if pn > 0 else "rgba(96,70,46,.96)", Color("#3a2414") if pn > 0 else Color("#f5e8cc"))
+	_pill(sc, ctx, "mko:ctr", X + 6, y + 4, 104, BAR_H - 8, L("櫃檯 %d/%d", "櫃檯 %d/%d") % [cn, MKO.cap("ctr")], "rgba(243,214,138,.96)" if cn > 0 else "rgba(96,70,46,.96)", Color("#3a2414") if cn > 0 else Color("#f5e8cc"))
+	_pill(sc, ctx, "mko:pat", X + 116, y + 4, 104, BAR_H - 8, L("巡邏 %d/%d", "巡邏 %d/%d") % [pn, MKO.cap("pat")], "rgba(243,214,138,.96)" if pn > 0 else "rgba(96,70,46,.96)", Color("#3a2414") if pn > 0 else Color("#f5e8cc"))
 	var tl = MKO.till(street)
 	if tl > 0.0:
 		var pulse = 0.5 + 0.5 * sin(float(sc.t) * 5.0) if cn <= 0 else 0.0
-		_pill(sc, ctx, "mko:till", 226, y + 4, W - 232.0, BAR_H - 8, L("收銀箱 %s・收", "收銀箱 %s・收") % MD.fmt(tl), "rgba(%d,96,30,.97)" % int(130 + 50 * pulse), Color("#fff3c8"), 15, "#f3d68a")
+		_pill(sc, ctx, "mko:till", X + 226, y + 4, BW - 232.0, BAR_H - 8, L("收銀箱 %s・收", "收銀箱 %s・收") % MD.fmt(tl), "rgba(%d,96,30,.97)" % int(130 + 50 * pulse), Color("#fff3c8"), 15, "#f3d68a")
 	else:
-		_pill(sc, ctx, "", 226, y + 4, W - 232.0, BAR_H - 8, L("收銀箱 已入帳", "收銀箱 已入帳"), "rgba(64,48,34,.92)", Color("#b8ac9c"), 14)
-	var cy = y + BAR_H + 4.0
+		_pill(sc, ctx, "", X + 226, y + 4, BW - 232.0, BAR_H - 8, L("收銀箱 已入帳", "收銀箱 已入帳"), "rgba(64,48,34,.92)", Color("#b8ac9c"), 14)
+	var cy = (float(sc.top_pad) + float(sc.EHUD_H) + 4.0) if MKU.wide(sc) else y + BAR_H + 4.0
+	var CW = minf(W, 680.0) if MKU.wide(sc) else W   # [land] 橫屏：治安卡／對白條收做左邊一欄（唔拉成成條闊）
 	# ② 治安卡（最急嗰件）
 	var evs = MKO.events(street)
 	if evs.size():
@@ -71,20 +75,20 @@ static func draw(sc, ctx) -> void:
 		var head = "%s！%s" % [tn, MK.T(e.get("n", ["", ""]))]
 		var desc = MK.T(e.desc) if e.get("desc") is Array else ""
 		ctx.font = "700 14px sans-serif"
-		var dl: Array = sc._wrap(ctx, desc, W - 48.0) if desc != "" else []
+		var dl: Array = sc._wrap(ctx, desc, CW - 48.0) if desc != "" else []
 		if dl.size() > 2: dl = [dl[0], str(dl[1]).substr(0, maxi(1, str(dl[1]).length() - 1)) + "…"]
 		var ch = 34.0 + 19.0 * dl.size() + (6.0 if dl.size() else 0.0)
-		Art.rr(ctx, 8, cy, W - 16.0, ch, 10, "rgba(120,96,24,.96)" if chase else "rgba(150,36,30,.96)", "#f3d68a" if chase else "#ffd0c0", 2.0)
+		Art.rr(ctx, 8, cy, CW - 16.0, ch, 10, "rgba(120,96,24,.96)" if chase else "rgba(150,36,30,.96)", "#f3d68a" if chase else "#ffd0c0", 2.0)
 		Art.rr(ctx, 14, cy + 6, 6, ch - 12, 3, str(TYPE_C.get(str(e.k), "#fff")))
 		ctx.font = "900 16px sans-serif"
 		var hs = head
-		while hs.length() > 4 and ctx.measureText(hs).width > W - 136.0: hs = hs.substr(0, hs.length() - 2) + "…"
+		while hs.length() > 4 and ctx.measureText(hs).width > CW - 136.0: hs = hs.substr(0, hs.length() - 2) + "…"
 		sc._txt(ctx, hs, 28, cy + 18, 16, Color("#fff6e0"), "left", 900, 0)
 		for i in dl.size(): sc._txt(ctx, str(dl[i]), 28, cy + 40 + 19.0 * i, 14, Color("#ffe9d0"), "left", 700, 0)
 		var bt = L("巡邏追緊", "巡邏鬼在追") if chase else (L("我嚟 %d", "我來 %d") % int(ceil(left)))
-		_pill(sc, ctx, "", W - 104, cy + 5, 88, 26, bt, "rgba(255,246,224,.95)", Color("#7a1f14") if not chase else Color("#5a4410"), 14, "#3a2414")
-		sc._btns["mkoe:%d" % int(e.id)] = Rect2(8, cy, W - 16.0, ch)
-		if evs.size() > 1: sc._txt(ctx, L("另有 %d 件", "另有 %d 件") % (evs.size() - 1), W - 60, cy + ch - 10, 13, Color("#ffe0b0"), "center", 900, 0)
+		_pill(sc, ctx, "", CW - 104, cy + 5, 88, 26, bt, "rgba(255,246,224,.95)", Color("#7a1f14") if not chase else Color("#5a4410"), 14, "#3a2414")
+		sc._btns["mkoe:%d" % int(e.id)] = Rect2(8, cy, CW - 16.0, ch)
+		if evs.size() > 1: sc._txt(ctx, L("另有 %d 件", "另有 %d 件") % (evs.size() - 1), CW - 60, cy + ch - 10, 13, Color("#ffe0b0"), "center", 900, 0)
 		cy += ch + 4.0
 	# ③ 對白條
 	var now = float(sc.t)
@@ -92,12 +96,12 @@ static func draw(sc, ctx) -> void:
 	if _says.size():
 		var sy = _says[0]
 		ctx.font = "700 14px sans-serif"
-		var ls: Array = sc._wrap(ctx, "%s：%s" % [str(sy.who), str(sy.t)], W - 40.0)
+		var ls: Array = sc._wrap(ctx, "%s：%s" % [str(sy.who), str(sy.t)], CW - 40.0)
 		if ls.size() > 3: ls = ls.slice(0, 3)
 		var sh = 12.0 + 19.0 * ls.size()
 		var a = clampf(minf((now - float(sy.t0)) / 0.25, (float(sy.life) - (now - float(sy.t0))) / 0.4), 0.0, 1.0)
 		ctx.globalAlpha = a
-		Art.rr(ctx, 8, cy, W - 16.0, sh, 10, "rgba(250,244,228,.97)", "#5e4a30", 2.0)
+		Art.rr(ctx, 8, cy, CW - 16.0, sh, 10, "rgba(250,244,228,.97)", "#5e4a30", 2.0)
 		for i in ls.size(): sc._txt(ctx, str(ls[i]), 20, cy + 16 + 19.0 * i, 14, Color("#2b1d12"), "left", 700, 0)
 		ctx.globalAlpha = 1.0
 	hud_bot = cy + (0.0 if _says.is_empty() else 12.0 + 19.0 * 3.0)
@@ -448,6 +452,10 @@ static func open_panel(sc, kind: String) -> void:
 	if bk != "":   # 已選用美術橫幅（食街／奢侈品店／牌坊）
 		var tr = TextureRect.new(); tr.texture = Spr.get_tex(bk); tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 		tr.custom_minimum_size = Vector2(346, 96); tr.mouse_filter = Control.MOUSE_FILTER_IGNORE; tr.clip_contents = true; box.add_child(tr)
+		var tx2 = tr.texture   # [land] 面板闊咗（橫屏）：橫幅高度跟闊度按比例長，唔好裁到淨返一條
+		if tx2 != null and tx2.get_width() > 0: tr.resized.connect(func():
+			var hh = clampf(tr.size.x * float(tx2.get_height()) / float(tx2.get_width()), 96.0, 170.0)
+			if absf(tr.custom_minimum_size.y - hh) > 1.0: tr.custom_minimum_size.y = hh)
 	if kind == "ctr": box.add_child(_wl(sc, L("櫃檯員幫你收錢。冇人收：夥計每 20 秒要停手去收一次，收銀箱啲錢仲容易畀人偷。", "櫃檯員幫你收錢。沒人收：店員每 20 秒要停手去收一次，收銀箱的錢還容易被偷。"), 15, sc.DIMC))
 	else: box.add_child(_wl(sc, L("巡邏鬼會去追小偷、打尖同嗌交嘅鬼。派越多捉得越穩，但唔會百分百。", "巡邏鬼會去追小偷、插隊和吵架的鬼。派越多抓得越穩，但不會百分百。"), 15, sc.DIMC))
 	# 名單

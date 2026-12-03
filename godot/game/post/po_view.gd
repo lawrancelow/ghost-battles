@@ -205,6 +205,8 @@ static func open_card(e: Dictionary, picking := false) -> void:
 			var b4 = _btn(d.feed_txt, true, true, 200.0); b4.pressed.connect(func(): press_feed(e)); bb.add_child(b4)
 		var cl = _btn(L("關閉", "關閉"), true, false, 96.0); cl.pressed.connect(func(): close_card()); bb.add_child(cl)
 	host.add_child(pc)
+	var mm = Engine.get_main_loop().root.get_node_or_null("Main")   # [land] 橫屏：卡收做中間一欄
+	if mm != null and mm.has_method("_col"): mm._col(pc, 600)
 	card = pc; card_key = PO.key(e); pick_on = picking
 	_fit.call_deferred(pc)
 # 卡太高（多咗加成／肚餓嗰啲行）就成張升上啲，底唔好掂到底部分頁列

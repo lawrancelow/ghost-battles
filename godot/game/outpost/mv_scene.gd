@@ -1461,6 +1461,7 @@ func _draw_hud_embed(ctx: Ctx) -> void:
 	# 目標（右半）
 	var gi = sim.cur_goal(); var G = MD.goals(sim.ci())
 	var gx = 198.0; var gw = FW - gx - 6.0
+	if MKU.wide(self) and MKOU.on(self): gw = MKU.WIDE_GOAL_W - 6.0   # [land] 右邊讓畀市集人手列
 	Art.rr(ctx, gx, y0 + 4, gw, 36, 8, "rgba(250,244,228,.95)", "#5e4a30", 1.5)
 	if gi >= 0:
 		var g = G[gi]; var pr = sim.goal_prog(gi); var done = pr[0] >= pr[1]

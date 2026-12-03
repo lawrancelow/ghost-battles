@@ -15,7 +15,8 @@ static func lay_bad(sc) -> Array:   # 測試用：字／鎖出格、鎖同字重
 		if int(d.fs) < 13: bad.append("%s 字太細 %d" % [d.id, int(d.fs)])
 		if tx.position.x < c.position.x + 2.0 or tx.end.x > c.end.x - 2.0: bad.append("%s 字出格" % d.id)
 		if lk.size.x > 0.0 and (lk.position.x < c.position.x + 2.0 or lk.end.x + 2.0 > tx.position.x): bad.append("%s 鎖同字疊／出格" % d.id)
-		if c.position.x < 22.0 or c.end.x > float(sc.FW) - 22.0: bad.append("%s 格出界" % d.id)
+		var sr0 = strip_rect(sc)
+		if c.position.x < sr0.position.x + 22.0 or c.end.x > sr0.end.x - 22.0: bad.append("%s 格出界" % d.id)
 		if i > 0 and c.position.x < (lay[i - 1].cell as Rect2).end.x: bad.append("%s 格重疊" % d.id)
 	return bad
 static var _sw = null   # 滑動起點（畫面座標）
@@ -24,8 +25,18 @@ static func on(sc) -> bool:
 	if not MK.active() or sc == null or sc.sim == null or sc.sim.st() == null: return false
 	if sc.get("zone") and not load("res://game/zone/zone_data.gd").revealed("market"): return false
 	return true
-static func strip_y(sc) -> float: return float(sc.top_pad) + (float(sc.EHUD_H) if sc.embed else float(sc.HUD_H))
-static func strip_rect(sc) -> Rect2: return Rect2(0, strip_y(sc), sc.FW, STRIP_H)
+# [land] 橫屏（場景闊 ≥ 1000）：街名牌列擺上精簡 HUD 第二行右邊、人手列擺第一行右邊（目標條收窄），
+#   唔再一行疊一行——手機橫屏高度得 600，之前市集頂部食咗半個畫面。直屏完全照舊。
+const WIDE_MIN := 1000.0
+const WIDE_X := 400.0        # 第二行：左邊收益／加速／影響力用到約 390
+const WIDE_GOAL_W := 420.0   # 第一行：目標條闊（右邊留畀人手列）
+static func wide(sc) -> bool: return bool(sc.embed) and float(sc.FW) >= WIDE_MIN
+static func strip_y(sc) -> float:
+	if wide(sc): return float(sc.top_pad) + 46.0
+	return float(sc.top_pad) + (float(sc.EHUD_H) if sc.embed else float(sc.HUD_H))
+static func strip_rect(sc) -> Rect2:
+	if wide(sc): return Rect2(WIDE_X, strip_y(sc), float(sc.FW) - WIDE_X - 6.0, STRIP_H)
+	return Rect2(0, strip_y(sc), sc.FW, STRIP_H)
 
 static func _alert(sc, id: String) -> bool:   # 呢條街有檔畀孤魂霸咗
 	var os = sc.sim.war.occ_sid()
@@ -34,10 +45,11 @@ static func _alert(sc, id: String) -> bool:   # 呢條街有檔畀孤魂霸咗
 static func draw_strip(sc, ctx) -> void:
 	if not on(sc): return
 	var y0 = strip_y(sc); var ids = MK.ids(); var n = maxi(1, ids.size())
-	ctx.fillStyle = "rgba(14,8,18,.82)"; ctx.fillRect(0, y0, sc.FW, STRIP_H)
+	var SR = strip_rect(sc); var SX = SR.position.x; var SW = SR.size.x   # [land] 橫屏唔係 0..FW
+	ctx.fillStyle = "rgba(14,8,18,.82)"; ctx.fillRect(SX, y0, SW, STRIP_H)
 	var cur = MK.cur(); var ci = sc.sim.ci()
 	# 每格闊度按內容分（街名字數＋鎖圖示），唔再五格平分：之前「鎖＋奢侈品店」五個字迫埋一格。字號全列一樣，放唔落先全列一齊縮，最細 13。
-	var x0 = 22.0; var tot = sc.FW - 44.0
+	var x0 = SX + 22.0; var tot = SW - 44.0
 	var fs = 16; var ws: Array = []; var tws: Array = []
 	while true:
 		ws.clear(); tws.clear(); var sum = 0.0
@@ -51,8 +63,8 @@ static func draw_strip(sc, ctx) -> void:
 			for k in ws.size(): ws[k] = float(ws[k]) + extra
 			break
 		fs -= 1
-	sc._txt(ctx, "‹", 11, y0 + STRIP_H / 2.0 + 1, 22, Color("#e8d6b0"), "center", 900, 3); sc._btns["mks_prev"] = Rect2(0, y0, 22, STRIP_H)
-	sc._txt(ctx, "›", sc.FW - 11, y0 + STRIP_H / 2.0 + 1, 22, Color("#e8d6b0"), "center", 900, 3); sc._btns["mks_next"] = Rect2(sc.FW - 22, y0, 22, STRIP_H)
+	sc._txt(ctx, "‹", SX + 11, y0 + STRIP_H / 2.0 + 1, 22, Color("#e8d6b0"), "center", 900, 3); sc._btns["mks_prev"] = Rect2(SX, y0, 22, STRIP_H)
+	sc._txt(ctx, "›", SX + SW - 11, y0 + STRIP_H / 2.0 + 1, 22, Color("#e8d6b0"), "center", 900, 3); sc._btns["mks_next"] = Rect2(SX + SW - 22, y0, 22, STRIP_H)
 	lay.clear()
 	var x = x0
 	for i in ids.size():
@@ -82,17 +94,18 @@ static func draw_strip(sc, ctx) -> void:
 		sc._btns["mks:" + id] = Rect2(x, y0, cw, STRIP_H)
 		x += cw
 	if not MK.is_open(cur):   # 未開街：鎖牌（畫面中間偏上，唔擋頂部）
-		var ly = y0 + STRIP_H + 26.0; var lw = sc.FW - 60.0
-		Art.rr(ctx, 30, ly, lw, 62, 10, "rgba(20,12,16,.88)", "#b8322a", 2.0)
+		var ly = y0 + STRIP_H + 26.0; var lw = minf(sc.FW - 60.0, 560.0); var lx0 = (sc.FW - lw) / 2.0   # [land] 橫屏唔拉成成條闊
+		Art.rr(ctx, lx0, ly, lw, 62, 10, "rgba(20,12,16,.88)", "#b8322a", 2.0)
 		sc._txt(ctx, LocF.s(MK.name(cur)) + LocF.s("　未開放"), sc.FW / 2.0, ly + 20, 17, Color("#f3d68a"), "center", 900, 0, "serif")
 		var gid = MK.kpi_gate(cur)
 		var kt = MK.lock_text(cur, ci)
 		if gid != "" and MK.KG().on() and MK.KG().active(gid): kt = ("撳呢度：%s 考核中" if MK.yue() else LocF.tpl("點這裡：%s 考核中")) % LocF.s(str(MK.KG().gate(gid).get("boss_n", "")))
 		sc._txt(ctx, kt, sc.FW / 2.0, ly + 44, 13, Color("#f5e8cc"), "center", 700, 0)
-		sc._btns["mk_lock"] = Rect2(30, ly, lw, 62)
+		sc._btns["mk_lock"] = Rect2(lx0, ly, lw, 62)
 	elif MK.sids_on(ci, cur).is_empty():
 		var ly2 = y0 + STRIP_H + 26.0
-		Art.rr(ctx, 50, ly2, sc.FW - 100, 40, 10, "rgba(20,12,16,.8)", "#5e4a30", 1.5)
+		var lw2 = minf(sc.FW - 100.0, 520.0)
+		Art.rr(ctx, (sc.FW - lw2) / 2.0, ly2, lw2, 40, 10, "rgba(20,12,16,.8)", "#5e4a30", 1.5)
 		sc._txt(ctx, "本章呢條街未有貨" if MK.yue() else LocF.s("本章這條街還沒有貨"), sc.FW / 2.0, ly2 + 21, 13, Color("#f5e8cc"), "center", 700, 0)
 
 static func go(sc, id: String) -> bool:
