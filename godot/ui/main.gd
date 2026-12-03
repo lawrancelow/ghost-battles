@@ -512,7 +512,7 @@ func _top_extra() -> void:
 			var nm = UIKit.label(LocF.s(MT.name(k)), 11, Color("#f0dcb0"), "sans", 900); nm.clip_text = true; nm.custom_minimum_size.x = 44; nm.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 			nm.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); nm.add_theme_constant_override("outline_size", 3); hb.add_child(nm)
 			var v = UIKit.label("0", 15, Color("#f4ecd4"), "sans", 700); v.size_flags_horizontal = Control.SIZE_EXPAND_FILL; v.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT; v.name = "V"; hb.add_child(v)
-			cell.set_meta("mid", k); cell.mouse_filter = Control.MOUSE_FILTER_STOP
+			cell.set_meta("mid", k); cell.mouse_filter = Control.MOUSE_FILTER_STOP; cell.tooltip_text = LocF.s(MT.name(k))
 			var key: String = k
 			cell.gui_input.connect(func(e): if e is InputEventMouseButton and e.pressed: open_store(key, ""))
 			_top_grid.add_child(cell)
@@ -525,6 +525,33 @@ func _top_extra() -> void:
 func _land_bar_w() -> float:   # [land] 好評條闊＝資源格總闊（扣返數字位）
 	var r = _top_grid.offset_right if _top_grid != null and is_instance_valid(_top_grid) else 76.0 + LAND_XCELL * 4.0
 	return maxf(120.0, r - 112.0 - 90.0)
+
+# [land] 電腦操作：Esc／滑鼠右鍵＝關最上面嗰個面板；數字鍵 1–5＝底部分頁
+const NAV_KEYS := ["village", "roster", "battle", "chest", "story"]
+func _unhandled_input(ev: InputEvent) -> void:
+	if ev is InputEventKey and ev.pressed and not ev.echo:
+		if ev.keycode == KEY_ESCAPE:
+			if _pc_back(): get_viewport().set_input_as_handled()
+		elif ev.keycode >= KEY_1 and ev.keycode <= KEY_5 and not _modal_busy():
+			var k = NAV_KEYS[ev.keycode - KEY_1]
+			if nav_btns.has(k) and is_instance_valid(nav_btns[k][0]) and not nav_btns[k][0].disabled:
+				nav_btns[k][0].emit_signal("pressed"); get_viewport().set_input_as_handled()
+func _input(ev: InputEvent) -> void:   # 右鍵：面板會食咗滑鼠事件，所以喺 _input 先攔
+	if ev is InputEventMouseButton and ev.pressed and ev.button_index == MOUSE_BUTTON_RIGHT:
+		if _pc_back(): get_viewport().set_input_as_handled()
+func _modal_busy() -> bool:
+	var st = get("story")
+	return (st != null and st.get("cur") != null) or get_node_or_null("StoreView") != null or get_node_or_null("SettingsPanel") != null
+func _pc_back() -> bool:   # 回 true＝關咗嘢
+	var st = get("story")
+	if st != null and st.get("cur") != null: return false   # 劇情唔用 Esc 跳（防誤按）
+	var sv = get_node_or_null("StoreView")
+	if sv != null and sv.has_method("close"): sv.close(); return true
+	var sp = get_node_or_null("SettingsPanel")
+	if sp != null and sp.has_method("close"): sp.close(); return true
+	if J.t(J.mc(J.G.get("UI"), "modalOpen", [])): J.mc(J.G.get("UI"), "close", []); return true
+	if sheet != null and sheet.visible: close_sheet(); return true
+	return false
 
 func _land_apply() -> void:
 	for e in _cols: _col(e[0], e[1])
@@ -634,6 +661,7 @@ func _build_top() -> void:
 			cn.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(cn)
 		var v = UIKit.label("0", 15, Color("#f4ecd4"), "sans", 700); v.size_flags_horizontal = Control.SIZE_EXPAND_FILL; v.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 		hb.add_child(v); res_lbl[k] = v; res_cell[k] = cs
+		cell.tooltip_text = LocF.s({"wood": "槐木", "rice": "糯米", "coins": "冥幣", "troops": "陰兵"}.get(k, "")) if not k.begins_with("m_") else LocF.s(load("res://game/outpost/mat.gd").name(k))   # [land] 滑鼠停留提示
 		var key: String = k
 		cell.gui_input.connect(func(e):
 			if e is InputEventMouseButton and e.pressed:
@@ -732,6 +760,7 @@ func _build_nav() -> void:
 		if it[0] == "roster" and KS.ok(): _nav_ghost_ov(ic)   # [p63] 鬼怪：出框女鬼（畫出框外、喺字底下）
 		var id: String = it[0]
 		b.pressed.connect(func(): _nav(id))
+		b.tooltip_text = "%s（%d）" % [LocF.s(str(it[1])), nav_btns.size()]   # [land] 電腦：滑鼠停留提示＋快捷鍵
 		if id == "chest":
 			chest_badge = UIKit.label("", 11, Color.WHITE, "sans", 900)
 			var bs = UIKit.sb(UIKit.CINNABAR, 8, Color(0, 0, 0, 0), 0, Vector4(5, 0, 5, 0)); chest_badge.add_theme_stylebox_override("normal", bs)
