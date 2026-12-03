@@ -353,7 +353,7 @@ func _plaque(t, m) -> void:
 		await _w(t, 1.0); await RenderingServer.frame_post_draw
 		t.get_viewport().get_texture().get_image().save_png(SH + "plaque_note.png")
 		st.cg.show_spec({"k": "cg_road"}); await _f(t, 2)
-		_chk("男主黃泉路（3:2）：插圖框跟圖比例、唔超出畫面", st.cg.cur_key == "cg_road" and absf(st.cg.size.x / st.cg.size.y - 1.5) < 0.08 and st.cg.size.x <= st.size.x and st.cg.size.y <= st.size.y * 0.47, st.cg.size)
+		_chk("男主黃泉路（3:2）：插圖框跟圖比例、唔超出畫面", st.cg.cur_key == "cg_road" and absf(st.cg.size.x / st.cg.size.y - 1.5) < 0.08 and st.cg.size.x <= st.size.x and st.cg.size.y <= st.size.y * (0.75 if st.size.x > st.size.y else 0.47), st.cg.size)   # [land] 橫屏：插圖可以高啲（對話框喺下面仍然放得落）
 		await _w(t, 1.0); await RenderingServer.frame_post_draw
 		t.get_viewport().get_texture().get_image().save_png(SH + "cg_road_m_frame.png")
 		var keys0 = CG._rv_keys
