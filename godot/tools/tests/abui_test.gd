@@ -393,7 +393,12 @@ func _overlap_check(tag: String) -> void:
 		if b.u is Dictionary and J.num(b.u.get("side", 0)) != 0:
 			ne += 1
 			if b.show: nes += 1
-	_chk("%s：敵人頭頂資訊全部照顯示（唔係靠收埋；擠到冇位只收遊魂兵牌）" % tag, nes == ne, [nes, ne, nb, AL.blocks.size()])
+	# [abui2] 老闆 12-03：唔要拉線 → 改驗「顯示嘅資訊塊全部貼住自己隻鬼（冇遠距離搬位／引線）」；擠到冇位就收埋（敵人都可以收）
+	var far = []
+	for b in AL.blocks:
+		if b.show and ((b.pos as Vector2) - (b.S as Vector2)).length() > maxf(60.0, float(b.w) * 0.7):
+			far.append([str(b.u.get("k")) if b.u is Dictionary else "?", b.S, b.pos])
+	_chk("%s：資訊塊貼住自己（唔拉線；顯示敵人 %d／%d）" % [tag, nes, ne], far.is_empty(), far.slice(0, 4))
 func dense(t, m, op, foes: Array, heroes: Array) -> void:
 	var base: Dictionary = foes[0]
 	var extra = []

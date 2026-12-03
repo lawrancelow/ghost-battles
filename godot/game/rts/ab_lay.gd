@@ -85,7 +85,8 @@ static func solve(view_r: Rect2, f: Font) -> void:
 					l2["more"] = int(l.get("more", 0)) + (l.keys as Array).size() - 2; l2.w += 22.0
 				mini.append(l2)
 			else: mini.append(l)
-		for st in [[full, 4, 1], [lite, 4, 1], [full, 12, 2], [lite, 12, 2], [full, 16, 4], [lite, 16, 4], [full, 14, 4, true], [lite, 14, 4, true], [mini, 26, 6], [mini, 24, 6, true]]:   # 最後兩級：擠到頂 HUD 都仲搵到位（打橫錯開更遠，引線指返）
+		for st in [[full, 4, 1], [lite, 4, 1], [mini, 4, 1], [mini, 6, 1]]:   # [abui2] 老闆 12-03：唔要拉線——資訊只喺自己頭頂附近，冇位就收細／收埋，唔再搬去遠處
+
 			if (st[0] as Array).is_empty(): continue
 			if st[0] == lite and lite.size() == full.size(): continue
 			if st[0] == mini and mini == lite: continue
@@ -94,9 +95,7 @@ static func solve(view_r: Rect2, f: Font) -> void:
 				ok = true
 				if st[0] != full: STATS.hidden_txt += 1
 				break
-		if not ok and int(b.pr) <= 1:   # 敵人資訊唔准收：成個畫面搵最近嘅空位（引線指返）
-			_set_lines(b, mini)
-			ok = _place_any(b, inner)
+		# [abui2] 唔再「成個畫面搵空位＋拉線」：擠到冇位就唔顯示（下一格郁開咗自然再出）
 		if not ok: b.show = false
 	# 飄字
 	for x in fls:
@@ -170,10 +169,7 @@ static func _go(n: CanvasItem, xf_inv: Transform2D, P: Vector2, k := 1.0) -> voi
 static func draw(v, n: CanvasItem, f: Font) -> void:
 	var xf_inv = n.get_global_transform_with_canvas().affine_inverse()
 	_go(n, xf_inv, Vector2.ZERO)
-	for b in blocks:   # 引線先畫（喺字底）：資訊塊錯開咗，指返佢隻鬼
-		if b.show and (b.pos as Vector2).distance_to(b.S) > 6.0:
-			n.draw_line(b.S + Vector2(0, -1), b.pos + Vector2(0, -1), Color(0, 0, 0, 0.4), 2.6, true)
-			n.draw_line(b.S + Vector2(0, -1), b.pos + Vector2(0, -1), Color(1, 0.95, 0.85, 0.55), 1.0, true)
+	# [abui2] 引線已取消（老闆 12-03：拉線令成個畫面好亂）
 	for b in blocks:
 		if not b.show: continue
 		var P: Vector2 = b.pos
