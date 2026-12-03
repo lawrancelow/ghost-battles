@@ -455,11 +455,11 @@ func _quest_go() -> void:
 # 原則：唔重做界面，只係將「拉滿成個畫面闊」嘅橫向 HUD（任務條、提示、面板、導航掣）收窄、置中；直屏完全照舊
 const LAND_COL := 600.0       # 橫屏：任務條、提示、通知嘅闊
 const LAND_SHEET := 640.0     # 橫屏：底部面板（建築卡等）嘅闊
-const LAND_NAV := 560.0       # 橫屏：底部導航掣嘅闊（底條照舊拉滿）
-const LAND_RES_W := 380.0     # 橫屏：頂欄資源格嘅闊
+const LAND_NAV := 1000.0      # 橫屏：底部導航掣嘅闊（底條照舊拉滿；掣攤開用晒底條）
 var _cols: Array = []
 var _top_grid: GridContainer
 var _nav_hb: HBoxContainer
+var _top_x_sig := ""
 func is_land() -> bool:
 	var s = get_viewport_rect().size
 	return s.x > s.y
@@ -477,21 +477,76 @@ func _land_setup() -> void:
 	_col(quest_bar, LAND_COL); _col(toasts, LAND_COL); _col(praise_box, LAND_COL); _col(sheet, LAND_SHEET); _col(_nav_hb, LAND_NAV)
 	get_viewport().size_changed.connect(_land_apply)
 	_land_apply()
+# [land] 頂欄右邊多出嘅格：已經出現過（有存貨／有進出）嘅其他材料，闊度夠幾多就擺幾多（兩行）
+const LAND_XCELL := 172.0
+func _top_extra() -> void:
+	if _top_grid == null or not is_instance_valid(_top_grid): return
+	var top = _top_grid.get_parent() as Control
+	var SV = load("res://game/econ/store_view.gd"); var SW = load("res://game/econ/stock_watch.gd"); var MT = load("res://game/outpost/mat.gd")
+	var nbase = 0
+	for c in _top_grid.get_children():
+		if not c.has_meta("dyn") and c.visible: nbase += 1
+	var ks = []; var cols = 2
+	if is_land() and top != null:
+		var maxc = maxi(4, int(floor((top.size.x - 76.0 - 128.0) / LAND_XCELL)))
+		var base = ["m_wood", "m_rice", "m_plank", "m_bao", "m_shoubao", "coins", "troops"]
+		if G.S is Dictionary and not G.S.is_empty():
+			for k in SW.keys():
+				if str(k) in base or not str(k).begins_with("m_") or not SV.shown(str(k)): continue
+				ks.append(str(k))
+			ks.sort_custom(func(a, b): return MT.tier(a) < MT.tier(b) if MT.tier(a) != MT.tier(b) else a < b)
+		ks = ks.slice(0, maxi(0, maxc * 2 - nbase))
+		cols = maxi(4, int(ceil((nbase + ks.size()) / 2.0)))
+		_top_grid.columns = cols; _top_grid.offset_right = 76.0 + cols * LAND_XCELL
+	var sig = ",".join(ks)
+	if sig != _top_x_sig:
+		_top_x_sig = sig
+		for c in _top_grid.get_children(): if c.has_meta("dyn"): _top_grid.remove_child(c); c.queue_free()
+		var KS = load("res://ui/kit_skin.gd")
+		for k in ks:
+			var cell = PanelContainer.new(); cell.custom_minimum_size = Vector2(0, 28); cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL; cell.set_meta("dyn", true)
+			if KS.ok():
+				var rs = KS.box("res_slot", Vector4(5, 0, 8, 0)); rs.texture_margin_top = 0; rs.texture_margin_bottom = 0; cell.add_theme_stylebox_override("panel", rs)
+			var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 4); cell.add_child(hb)
+			var ic = TextureRect.new(); ic.texture = SV.icon_tex(k); ic.custom_minimum_size = Vector2(22, 22); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED; hb.add_child(ic)
+			var nm = UIKit.label(LocF.s(MT.name(k)), 11, Color("#f0dcb0"), "sans", 900); nm.clip_text = true; nm.custom_minimum_size.x = 44; nm.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+			nm.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); nm.add_theme_constant_override("outline_size", 3); hb.add_child(nm)
+			var v = UIKit.label("0", 15, Color("#f4ecd4"), "sans", 700); v.size_flags_horizontal = Control.SIZE_EXPAND_FILL; v.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT; v.name = "V"; hb.add_child(v)
+			cell.set_meta("mid", k); cell.mouse_filter = Control.MOUSE_FILTER_STOP
+			var key: String = k
+			cell.gui_input.connect(func(e): if e is InputEventMouseButton and e.pressed: open_store(key, ""))
+			_top_grid.add_child(cell)
+	for c in _top_grid.get_children():
+		if not c.has_meta("dyn"): continue
+		var lb = c.find_child("V", true, false)
+		if lb is Label: lb.text = MT.qty(floor(MT.amt(str(c.get_meta("mid")))))
+	if exp_bar != null and is_instance_valid(exp_bar) and is_land(): exp_bar.size.x = _land_bar_w()
+	if exp_txt != null and is_instance_valid(exp_txt) and is_land(): exp_txt.offset_left = 112.0 + _land_bar_w() + 8.0; exp_txt.offset_right = exp_txt.offset_left + 80.0
+func _land_bar_w() -> float:   # [land] 好評條闊＝資源格總闊（扣返數字位）
+	var r = _top_grid.offset_right if _top_grid != null and is_instance_valid(_top_grid) else 76.0 + LAND_XCELL * 4.0
+	return maxf(120.0, r - 112.0 - 90.0)
+
 func _land_apply() -> void:
 	for e in _cols: _col(e[0], e[1])
 	if _top_grid != null and is_instance_valid(_top_grid):
-		if is_land(): _top_grid.anchor_right = 0; _top_grid.offset_right = 76.0 + LAND_RES_W * 2.0; _top_grid.columns = 4
+		if is_land(): _top_grid.anchor_right = 0; _top_grid.offset_right = 76.0 + LAND_XCELL * 4.0; _top_grid.columns = 4
 		else: _top_grid.anchor_right = 1; _top_grid.offset_right = -64; _top_grid.columns = 2
 		for c in _top_grid.get_children():
 			if c.has_meta("land_only"): c.visible = is_land()
+	for k in nav_btns:   # [land] 導航圖示：橫屏大啲
+		var ic = nav_btns[k][1]
+		if ic is TextureRect and is_instance_valid(ic):
+			if not ic.has_meta("ms0"): ic.set_meta("ms0", ic.custom_minimum_size)
+			ic.custom_minimum_size = Vector2(54, 46) if is_land() else ic.get_meta("ms0")
+	_top_x_sig = ""; _top_extra()
 	if exp_bar != null and is_instance_valid(exp_bar) and exp_bar.get_parent() is Control:
 		var tw = (exp_bar.get_parent() as Control).size.x
-		exp_bar.size.x = (LAND_RES_W * 2.0 - 36.0) if is_land() else maxf(40.0, tw - 112 - 206)
+		exp_bar.size.x = _land_bar_w() if is_land() else maxf(40.0, tw - 112 - 206)
 	if exp_txt != null and is_instance_valid(exp_txt):   # [land] 好評數字跟住條尾，唔喺畫面另一邊
 		if not exp_txt.has_meta("ex0"): exp_txt.set_meta("ex0", [exp_txt.anchor_left, exp_txt.anchor_right, exp_txt.offset_left, exp_txt.offset_right, exp_txt.horizontal_alignment])
 		var e0 = exp_txt.get_meta("ex0")
 		if is_land():
-			exp_txt.anchor_left = 0; exp_txt.anchor_right = 0; exp_txt.offset_left = 112.0 + LAND_RES_W * 2.0 - 36.0 + 8.0; exp_txt.offset_right = exp_txt.offset_left + 80.0; exp_txt.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+			exp_txt.anchor_left = 0; exp_txt.anchor_right = 0; exp_txt.offset_left = 112.0 + _land_bar_w() + 8.0; exp_txt.offset_right = exp_txt.offset_left + 80.0; exp_txt.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
 		else:
 			exp_txt.anchor_left = e0[0]; exp_txt.anchor_right = e0[1]; exp_txt.offset_left = e0[2]; exp_txt.offset_right = e0[3]; exp_txt.horizontal_alignment = e0[4]
 
@@ -584,7 +639,7 @@ func _build_top() -> void:
 			if e is InputEventMouseButton and e.pressed:
 				open_store(key, "" if key.begins_with("m_") else (MV_HELP[key] if mv_on() else help[key] + ("\n（建好民宅，遊魂才會來）" if key == "troops" and float(G.S.bld.home) == 0 else ""))))   # [ux] 撳資源格 → 倉庫總覽
 		grid.add_child(cell)
-	top.resized.connect(func(): exp_bar.size.x = (LAND_RES_W * 2.0 - 36.0) if is_land() else maxf(40.0, top.size.x - 112 - 206))   # [land] 橫屏：好評條同資源格一樣闊，唔拉滿成條頂欄   # [p73] 好評條：「好評」字之後到數字之前
+	top.resized.connect(func(): exp_bar.size.x = _land_bar_w() if is_land() else maxf(40.0, top.size.x - 112 - 206))   # [land] 橫屏：好評條同資源格一樣闊，唔拉滿成條頂欄   # [p73] 好評條：「好評」字之後到數字之前
 
 const MV_HELP := {"wood": "槐木（一級）：村子[b]伐木場[/b]派鬼砍伐。棺材鋪用來做棺材板。", "rice": "糯米（一級）：村子[b]糯米田[/b]派鬼收割。包子鋪用來包普通包子。", "planks": "棺材板（二級）：村子[b]棺材鋪[/b]生產（2 槐木 → 1 板）。藍箱也會開出。用來升級建築，移動村部分台也要用。", "buns": "壽包（三級）：只由隨村台[b]嘆氣蒸籠[/b]用普通包子蒸成。綠箱也會開出。用來升級 Lv10 以上鬼怪、派宵夜、出擊口糧、賣錢。（Lv10 前升級和練嚇功改用普通包子＋冥幣）", "coins": "冥幣：過勞鬼市集賣貨收錢、打關卡、開紫箱。", "troops": "陰兵：村裡遊魂自願加入，[b]民宅[/b]越高級來得越快。按「出擊」時每 25 個編成一隊。"}   # [chain] [qaudit] [ux] 改中文、寫明壽包新用途
 
@@ -795,7 +850,7 @@ func refresh() -> void:
 	lv_lbl.text = str(int(S.lv))
 	var need = G.expNeed(S.lv)
 	var tw0 = exp_bar.get_parent().size.x if exp_bar.get_parent() is Control else 0.0
-	if tw0 > 0.0: exp_bar.size.x = (LAND_RES_W * 2.0 - 36.0) if is_land() else maxf(40.0, tw0 - 112 - 206)   # [p73] 好評條唔可以伸到數字／戰力；[land] 橫屏定闊
+	if tw0 > 0.0: exp_bar.size.x = _land_bar_w() if is_land() else maxf(40.0, tw0 - 112 - 206)   # [p73] 好評條唔可以伸到數字／戰力；[land] 橫屏定闊
 	exp_fill.size.x = exp_bar.size.x * (1.0 if S.lv >= 20 else minf(1, float(S.exp) / need))
 	exp_txt.text = "MAX" if S.lv >= 20 else "%s/%s" % [G.fmt(S.exp), G.fmt(need)]   # [p73] 「好評」字已喺條左邊
 	var cap = G.cap()
@@ -806,6 +861,7 @@ func refresh() -> void:
 	if is_land():   # [land] 橫屏多出嘅資源格
 		var MT = load("res://game/outpost/mat.gd")
 		for mk in ["m_plank", "m_bao", "m_shoubao"]: _jset(mk, MT.amt(mk))
+		_top_extra()
 	_jpower()
 	var q = G.quest_cur()
 	if q:
