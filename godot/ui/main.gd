@@ -480,16 +480,18 @@ func _land_setup() -> void:
 func _land_apply() -> void:
 	for e in _cols: _col(e[0], e[1])
 	if _top_grid != null and is_instance_valid(_top_grid):
-		if is_land(): _top_grid.anchor_right = 0; _top_grid.offset_right = 76.0 + LAND_RES_W
-		else: _top_grid.anchor_right = 1; _top_grid.offset_right = -64
+		if is_land(): _top_grid.anchor_right = 0; _top_grid.offset_right = 76.0 + LAND_RES_W * 2.0; _top_grid.columns = 4
+		else: _top_grid.anchor_right = 1; _top_grid.offset_right = -64; _top_grid.columns = 2
+		for c in _top_grid.get_children():
+			if c.has_meta("land_only"): c.visible = is_land()
 	if exp_bar != null and is_instance_valid(exp_bar) and exp_bar.get_parent() is Control:
 		var tw = (exp_bar.get_parent() as Control).size.x
-		exp_bar.size.x = (LAND_RES_W - 36.0) if is_land() else maxf(40.0, tw - 112 - 206)
+		exp_bar.size.x = (LAND_RES_W * 2.0 - 36.0) if is_land() else maxf(40.0, tw - 112 - 206)
 	if exp_txt != null and is_instance_valid(exp_txt):   # [land] 好評數字跟住條尾，唔喺畫面另一邊
 		if not exp_txt.has_meta("ex0"): exp_txt.set_meta("ex0", [exp_txt.anchor_left, exp_txt.anchor_right, exp_txt.offset_left, exp_txt.offset_right, exp_txt.horizontal_alignment])
 		var e0 = exp_txt.get_meta("ex0")
 		if is_land():
-			exp_txt.anchor_left = 0; exp_txt.anchor_right = 0; exp_txt.offset_left = 112.0 + LAND_RES_W - 36.0 + 8.0; exp_txt.offset_right = exp_txt.offset_left + 80.0; exp_txt.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+			exp_txt.anchor_left = 0; exp_txt.anchor_right = 0; exp_txt.offset_left = 112.0 + LAND_RES_W * 2.0 - 36.0 + 8.0; exp_txt.offset_right = exp_txt.offset_left + 80.0; exp_txt.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
 		else:
 			exp_txt.anchor_left = e0[0]; exp_txt.anchor_right = e0[1]; exp_txt.offset_left = e0[2]; exp_txt.offset_right = e0[3]; exp_txt.horizontal_alignment = e0[4]
 
@@ -554,8 +556,9 @@ func _build_top() -> void:
 			if is_instance_valid(snd): snd.offset_left = -70.0 if LocF.on() else -48.0
 		setw.call(""); DB.loc_changed.connect(setw)
 	var help = {"wood": "槐木：村長親手砍樹，或派鬼怪去[b]伐木場[/b]伐木。", "rice": "糯米：村長親手收割，或派鬼怪去[b]糯米田[/b]割稻。", "planks": "棺材板：在[b]棺材鋪[/b]把 2 槐木做成 1 板（力量高的鬼做得快）。藍箱也會開出。用來建造和升級建築。", "buns": "壽包：在[b]包子鋪[/b]把 2 糯米包成 1 個（智力高的鬼包得快）。綠箱也會開出。用來升級 Lv10 以上鬼怪、出擊口糧。（Lv10 前升級改用普通包子＋冥幣）", "coins": "冥幣：打關卡、開紫箱、賣貨。Toyol 管倉庫時也會「撿到」冥幣。", "troops": "陰兵：村裡的遊魂見你有地盤，自願加入。[b]民宅[/b]越高級來得越快、上限越高。"}   # [joss] 化寶爐唔再燒冥幣
-	for k in ["wood", "rice", "coins", "troops"]:
+	for k in ["wood", "rice", "m_plank", "m_bao", "coins", "troops", "m_shoubao"]:   # [land] m_ 開頭＝橫屏先顯示（頂欄夠位：棺材板、普通包子、壽包）；直屏照舊得 4 格
 		var cell = PanelContainer.new(); cell.custom_minimum_size = Vector2(0, 26); cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		if k.begins_with("m_"): cell.set_meta("land_only", true); cell.visible = false
 		var cs = StyleBoxFlat.new(); cs.bg_color = Color("#1f3c36"); cs.border_color = Color("#4f8076"); cs.set_border_width_all(1); cs.set_corner_radius_all(3)
 		cs.content_margin_left = 3; cs.content_margin_right = 6
 		cell.add_theme_stylebox_override("panel", cs)
@@ -564,7 +567,12 @@ func _build_top() -> void:
 			cell.add_theme_stylebox_override("panel", rs); cell.custom_minimum_size.y = 28
 		var hb = HBoxContainer.new(); hb.add_theme_constant_override("separation", 4); cell.add_child(hb)
 		var ic = TextureRect.new(); ic.texture = load("res://ui/res_icon.gd").tex(k); ic.custom_minimum_size = Vector2(22, 22) if load("res://ui/res_icon.gd").is_art(k) else Vector2(18, 18); ic.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; ic.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		if k.begins_with("m_"): ic.texture = load("res://game/econ/store_view.gd").icon_tex(k); ic.custom_minimum_size = Vector2(22, 22)
 		hb.add_child(ic)
+		if k in ["m_bao", "m_shoubao"]:   # [land] 兩種包子：加小字分清
+			var bn = UIKit.label("包子" if k == "m_bao" else "壽包", 11, Color("#f0dcb0"), "sans", 900); bn.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			bn.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); bn.add_theme_constant_override("outline_size", 3)
+			bn.size_flags_vertical = Control.SIZE_SHRINK_CENTER; hb.add_child(bn)
 		if k == "coins":   # [urg] 老闆 11-29：主界面一定要睇到冥幣——人臉金幣認唔出，加明確小字
 			var cn = UIKit.label("冥幣", 11, Color("#ffd27a"), "sans", 900); cn.mouse_filter = Control.MOUSE_FILTER_IGNORE; cn.name = "CoinTag"
 			cn.add_theme_color_override("font_outline_color", Color(0.05, 0.02, 0.02)); cn.add_theme_constant_override("outline_size", 3)
@@ -574,9 +582,9 @@ func _build_top() -> void:
 		var key: String = k
 		cell.gui_input.connect(func(e):
 			if e is InputEventMouseButton and e.pressed:
-				open_store(key, (MV_HELP[key] if mv_on() else help[key] + ("\n（建好民宅，遊魂才會來）" if key == "troops" and float(G.S.bld.home) == 0 else ""))))   # [ux] 撳資源格 → 倉庫總覽
+				open_store(key, "" if key.begins_with("m_") else (MV_HELP[key] if mv_on() else help[key] + ("\n（建好民宅，遊魂才會來）" if key == "troops" and float(G.S.bld.home) == 0 else ""))))   # [ux] 撳資源格 → 倉庫總覽
 		grid.add_child(cell)
-	top.resized.connect(func(): exp_bar.size.x = (LAND_RES_W - 36.0) if is_land() else maxf(40.0, top.size.x - 112 - 206))   # [land] 橫屏：好評條同資源格一樣闊，唔拉滿成條頂欄   # [p73] 好評條：「好評」字之後到數字之前
+	top.resized.connect(func(): exp_bar.size.x = (LAND_RES_W * 2.0 - 36.0) if is_land() else maxf(40.0, top.size.x - 112 - 206))   # [land] 橫屏：好評條同資源格一樣闊，唔拉滿成條頂欄   # [p73] 好評條：「好評」字之後到數字之前
 
 const MV_HELP := {"wood": "槐木（一級）：村子[b]伐木場[/b]派鬼砍伐。棺材鋪用來做棺材板。", "rice": "糯米（一級）：村子[b]糯米田[/b]派鬼收割。包子鋪用來包普通包子。", "planks": "棺材板（二級）：村子[b]棺材鋪[/b]生產（2 槐木 → 1 板）。藍箱也會開出。用來升級建築，移動村部分台也要用。", "buns": "壽包（三級）：只由隨村台[b]嘆氣蒸籠[/b]用普通包子蒸成。綠箱也會開出。用來升級 Lv10 以上鬼怪、派宵夜、出擊口糧、賣錢。（Lv10 前升級和練嚇功改用普通包子＋冥幣）", "coins": "冥幣：過勞鬼市集賣貨收錢、打關卡、開紫箱。", "troops": "陰兵：村裡遊魂自願加入，[b]民宅[/b]越高級來得越快。按「出擊」時每 25 個編成一隊。"}   # [chain] [qaudit] [ux] 改中文、寫明壽包新用途
 
@@ -787,7 +795,7 @@ func refresh() -> void:
 	lv_lbl.text = str(int(S.lv))
 	var need = G.expNeed(S.lv)
 	var tw0 = exp_bar.get_parent().size.x if exp_bar.get_parent() is Control else 0.0
-	if tw0 > 0.0: exp_bar.size.x = (LAND_RES_W - 36.0) if is_land() else maxf(40.0, tw0 - 112 - 206)   # [p73] 好評條唔可以伸到數字／戰力；[land] 橫屏定闊
+	if tw0 > 0.0: exp_bar.size.x = (LAND_RES_W * 2.0 - 36.0) if is_land() else maxf(40.0, tw0 - 112 - 206)   # [p73] 好評條唔可以伸到數字／戰力；[land] 橫屏定闊
 	exp_fill.size.x = exp_bar.size.x * (1.0 if S.lv >= 20 else minf(1, float(S.exp) / need))
 	exp_txt.text = "MAX" if S.lv >= 20 else "%s/%s" % [G.fmt(S.exp), G.fmt(need)]   # [p73] 「好評」字已喺條左邊
 	var cap = G.cap()
@@ -795,6 +803,9 @@ func refresh() -> void:
 		_jset(k, float(S.res[k]))
 		res_lbl[k].add_theme_color_override("font_color", Color("#ffb46a") if float(S.res[k]) >= cap - 0.5 else Color("#f4ecd4"))
 	_jset("coins", float(S.res.coins)); _jset("troops", float(S.res.troops))
+	if is_land():   # [land] 橫屏多出嘅資源格
+		var MT = load("res://game/outpost/mat.gd")
+		for mk in ["m_plank", "m_bao", "m_shoubao"]: _jset(mk, MT.amt(mk))
 	_jpower()
 	var q = G.quest_cur()
 	if q:
