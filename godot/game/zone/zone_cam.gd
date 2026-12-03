@@ -26,8 +26,10 @@ var _t := 0.0
 var _touch_seen := false
 var dragging := false
 
+# [land] 基準縮放：直屏邏輯闊一定係 390 → 原本 size.x÷390 其實恆等於 1；橫屏唔再按闊放大，一樣用 1（同一個像素密度，橫屏睇得更闊）
+static func base_of(v: Vector2) -> float: return minf(v.x / 390.0, 1.0) if v.x > 0 else 1.0
 func z_min() -> float: return minf(view.x / maxf(1.0, world.x), maxf(1.0, view.y - top_px) / maxf(1.0, world.y))   # 成張圖（闊同高）喺 HUD 下面睇得晒
-func z_max() -> float: return maxf(z_min(), view.x / MAX_UNITS)
+func z_max() -> float: return maxf(z_min(), base_of(view) * 390.0 / MAX_UNITS)
 func vw() -> float: return view.x / z
 func vh() -> float: return view.y / z
 func s2w(p: Vector2) -> Vector2: return Vector2(x, y) + p / z

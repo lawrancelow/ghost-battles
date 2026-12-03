@@ -189,7 +189,7 @@ func focus_outpost(frac := 0.5) -> void:
 	if ZD.on():   # [zone]
 		var mr = ZD.zrect("market"); var c = village.zone_cam()
 		c.glide_to(Vector2(mr.get_center().x, mr.position.y + mr.size.y * frac)); return
-	var vh = village.size.y / maxf(0.01, village.size.x / 390.0)
+	var vh = village.size.y / maxf(0.01, load("res://game/zone/zone_cam.gd").base_of(village.size))
 	_cam_anim = -eh() + eh() * frac - vh * 0.5
 
 # [xzfollow]

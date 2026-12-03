@@ -26,11 +26,11 @@ QX="*res://game/quest/qx.gd"
 [display]
 window/size/viewport_width=390
 window/size/viewport_height=844
-window/size/window_width_override=450
-window/size/window_height_override=975
+window/size/window_width_override=1600
+window/size/window_height_override=900
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep_width"
-window/handheld/orientation=1
+window/handheld/orientation=4
 
 [gui]
 theme/custom_font="res://fonts/sans_r.otf"

@@ -136,7 +136,7 @@ func _setup(v) -> void:
 	_hook_update()
 	# 鏡頭：拉近少少、對住隊伍
 	var c = nv.zone_cam()
-	c.z = clampf(nv.size.x / 380.0 * (S_MAX / S if S < S_MAX else 1.0), c.z_min(), c.z_max()); c.clamp_all()   # 角色畫面大細 ≈ 舊戰鬥（1.32 × 畫面闊 ÷ 390）
+	c.z = clampf(load("res://game/zone/zone_cam.gd").base_of(nv.size) * 390.0 / 380.0 * (S_MAX / S if S < S_MAX else 1.0), c.z_min(), c.z_max()); c.clamp_all()   # 角色畫面大細 ≈ 舊戰鬥（1.32 × 畫面闊 ÷ 390）
 	follow = true
 	if tkey != "" and TA.on(tkey) and kind == "boss": TA.say(tkey, "rematch", Vector2.ZERO, _boss_pos_fn())
 	if tkey != "": TA.hide_keys[tkey] = true

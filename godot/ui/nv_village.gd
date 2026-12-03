@@ -165,7 +165,7 @@ func zone_cam():
 		zc = ZCAM.new()
 		zc.view = size; var bb = ZD.bounds(); zc.world = bb.size; zc.org = bb.position   # [mapx] 鏡頭範圍＝分圈擴展後成個世界
 		var home = ZD.v2(ZD.cur().get("cam", {}).get("home", [zc.world.x / 2, zc.world.y / 2]))
-		zc.z = size.x / 390.0; zc.clamp_all(); zc.center_on(home)
+		zc.z = ZCAM.base_of(size); zc.clamp_all(); zc.center_on(home)
 	return zc
 func _zone_cam_frame(dt: float) -> void:
 	var c = zone_cam()

@@ -54,6 +54,7 @@ const NAV_H := 58.0
 func _ready() -> void:
 	print("[boot] main ready")
 	load("res://game/settings/prefs.gd").apply_display()   # [settings] 幀率、螢幕常亮（PC：視窗模式、解析度、垂直同步）
+	if OS.has_feature("mobile"): DisplayServer.screen_set_orientation(DisplayServer.SCREEN_SENSOR_LANDSCAPE)   # [land] 全遊戲改橫屏：舊底包（manifest 係直屏）都可以由補丁即時轉
 	load("res://game/settings/prefs.gd").watch_orient(get_tree().root)   # [pc] 橫屏改用 expand 縮放
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var bg = ColorRect.new(); bg.color = UIKit.INK; bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); add_child(bg)
@@ -63,6 +64,7 @@ func _ready() -> void:
 	story = Control.new(); story.set_script(load("res://ui/story.gd"))
 	var scl = CanvasLayer.new(); scl.layer = 125; scl.name = "StoryLayer"; add_child(scl); scl.add_child(story)   # [uxui] 劇情永遠喺最上（面板 100、提示 105、特效 110、裝備彈窗 115 都喺佢下面）
 	_build_fx()
+	_land_setup()   # [land] 橫屏：橫向 HUD 收窄置中
 	load("res://game/outpost/ctl_ui.gd").attach(self)   # [ctl] 行動按鈕、出擊清單、地盤掣變灰
 	load("res://ui/onboard/tut.gd").attach(self)   # [onboard] 第一章新手教程（手指＋挖洞遮罩）
 	move_child(praise_box, sheet.get_index())   # 系統誇獎喺村子層，面板蓋住佢（同網頁版 z-index 一樣）
@@ -449,6 +451,48 @@ func _quest_go() -> void:
 	var p = J.mc(J.G.get("Village"), "questTarget", [])
 	if p: close_sheet(); J.mc(J.G.get("Village"), "focus", [p[0], p[1]])
 
+# ================= [land] 橫屏（手機橫拎／電腦視窗）=================
+# 原則：唔重做界面，只係將「拉滿成個畫面闊」嘅橫向 HUD（任務條、提示、面板、導航掣）收窄、置中；直屏完全照舊
+const LAND_COL := 600.0       # 橫屏：任務條、提示、通知嘅闊
+const LAND_SHEET := 640.0     # 橫屏：底部面板（建築卡等）嘅闊
+const LAND_NAV := 560.0       # 橫屏：底部導航掣嘅闊（底條照舊拉滿）
+const LAND_RES_W := 380.0     # 橫屏：頂欄資源格嘅闊
+var _cols: Array = []
+var _top_grid: GridContainer
+var _nav_hb: HBoxContainer
+func is_land() -> bool:
+	var s = get_viewport_rect().size
+	return s.x > s.y
+func _col(c: Control, w: float) -> void:
+	if c == null or not is_instance_valid(c): return
+	if not c.has_meta("col0"):
+		c.set_meta("col0", [c.anchor_left, c.anchor_right, c.offset_left, c.offset_right])
+		_cols = _cols.filter(func(e): return is_instance_valid(e[0])); _cols.append([c, w])
+	var o = c.get_meta("col0")
+	if is_land() and get_viewport_rect().size.x > w + 40.0:
+		c.anchor_left = 0.5; c.anchor_right = 0.5; c.offset_left = -w / 2.0 + float(o[2]); c.offset_right = w / 2.0 + float(o[3])
+	else:
+		c.anchor_left = o[0]; c.anchor_right = o[1]; c.offset_left = o[2]; c.offset_right = o[3]
+func _land_setup() -> void:
+	_col(quest_bar, LAND_COL); _col(toasts, LAND_COL); _col(praise_box, LAND_COL); _col(sheet, LAND_SHEET); _col(_nav_hb, LAND_NAV)
+	get_viewport().size_changed.connect(_land_apply)
+	_land_apply()
+func _land_apply() -> void:
+	for e in _cols: _col(e[0], e[1])
+	if _top_grid != null and is_instance_valid(_top_grid):
+		if is_land(): _top_grid.anchor_right = 0; _top_grid.offset_right = 76.0 + LAND_RES_W
+		else: _top_grid.anchor_right = 1; _top_grid.offset_right = -64
+	if exp_bar != null and is_instance_valid(exp_bar) and exp_bar.get_parent() is Control:
+		var tw = (exp_bar.get_parent() as Control).size.x
+		exp_bar.size.x = (LAND_RES_W - 36.0) if is_land() else maxf(40.0, tw - 112 - 206)
+	if exp_txt != null and is_instance_valid(exp_txt):   # [land] 好評數字跟住條尾，唔喺畫面另一邊
+		if not exp_txt.has_meta("ex0"): exp_txt.set_meta("ex0", [exp_txt.anchor_left, exp_txt.anchor_right, exp_txt.offset_left, exp_txt.offset_right, exp_txt.horizontal_alignment])
+		var e0 = exp_txt.get_meta("ex0")
+		if is_land():
+			exp_txt.anchor_left = 0; exp_txt.anchor_right = 0; exp_txt.offset_left = 112.0 + LAND_RES_W - 36.0 + 8.0; exp_txt.offset_right = exp_txt.offset_left + 80.0; exp_txt.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+		else:
+			exp_txt.anchor_left = e0[0]; exp_txt.anchor_right = e0[1]; exp_txt.offset_left = e0[2]; exp_txt.offset_right = e0[3]; exp_txt.horizontal_alignment = e0[4]
+
 func _build_top() -> void:
 	var top = Panel.new(); top.anchor_right = 1; top.offset_bottom = TOP_H
 	var st = StyleBoxFlat.new(); st.bg_color = Color("#1a1520"); st.border_color = Color("#3a2f2a"); st.border_width_bottom = 1; st.shadow_color = Color(0, 0, 0, 0.45); st.shadow_size = 8
@@ -496,7 +540,7 @@ func _build_top() -> void:
 	# 資源格
 	# [p73] 老闆 11-29：頂欄只睇一級資源（槐木、糯米）、冥幣、陰兵；其他撳右邊「全部資源」睇
 	var grid = GridContainer.new(); grid.columns = 2; grid.add_theme_constant_override("h_separation", 6); grid.add_theme_constant_override("v_separation", 4)
-	grid.anchor_right = 1; grid.offset_left = 76; grid.offset_top = 36; grid.offset_right = -64; grid.add_theme_constant_override("v_separation", 5); top.add_child(grid)
+	grid.anchor_right = 1; grid.offset_left = 76; grid.offset_top = 36; grid.offset_right = -64; grid.add_theme_constant_override("v_separation", 5); top.add_child(grid); _top_grid = grid
 	var allb = UIKit.btn("全部\n資源", "", true); allb.name = "AllResBtn"; allb.anchor_left = 1; allb.anchor_right = 1; allb.offset_left = -58; allb.offset_right = -9; allb.offset_top = 36; allb.offset_bottom = 96
 	allb.add_theme_font_size_override("font_size", 12); allb.pressed.connect(func(): open_store("", "")); top.add_child(allb); UIKit.fit(allb, 0.7)   # [i18n] 外語字長縮字
 	# [settings] 頂欄右上：設置（原本嘅「聲／靜」開關搬入設置面板）
@@ -532,7 +576,7 @@ func _build_top() -> void:
 			if e is InputEventMouseButton and e.pressed:
 				open_store(key, (MV_HELP[key] if mv_on() else help[key] + ("\n（建好民宅，遊魂才會來）" if key == "troops" and float(G.S.bld.home) == 0 else ""))))   # [ux] 撳資源格 → 倉庫總覽
 		grid.add_child(cell)
-	top.resized.connect(func(): exp_bar.size.x = maxf(40.0, top.size.x - 112 - 206))   # [p73] 好評條：「好評」字之後到數字之前
+	top.resized.connect(func(): exp_bar.size.x = (LAND_RES_W - 36.0) if is_land() else maxf(40.0, top.size.x - 112 - 206))   # [land] 橫屏：好評條同資源格一樣闊，唔拉滿成條頂欄   # [p73] 好評條：「好評」字之後到數字之前
 
 const MV_HELP := {"wood": "槐木（一級）：村子[b]伐木場[/b]派鬼砍伐。棺材鋪用來做棺材板。", "rice": "糯米（一級）：村子[b]糯米田[/b]派鬼收割。包子鋪用來包普通包子。", "planks": "棺材板（二級）：村子[b]棺材鋪[/b]生產（2 槐木 → 1 板）。藍箱也會開出。用來升級建築，移動村部分台也要用。", "buns": "壽包（三級）：只由隨村台[b]嘆氣蒸籠[/b]用普通包子蒸成。綠箱也會開出。用來升級 Lv10 以上鬼怪、派宵夜、出擊口糧、賣錢。（Lv10 前升級和練嚇功改用普通包子＋冥幣）", "coins": "冥幣：過勞鬼市集賣貨收錢、打關卡、開紫箱。", "troops": "陰兵：村裡遊魂自願加入，[b]民宅[/b]越高級來得越快。按「出擊」時每 25 個編成一隊。"}   # [chain] [qaudit] [ux] 改中文、寫明壽包新用途
 
@@ -613,7 +657,7 @@ func _build_nav() -> void:
 	if KS.ok():   # [uikit] 底部導航底條
 		var nb = KS.box("nav_bar", Vector4(0, 0, 0, 0)); nb.texture_margin_top = 0; nb.texture_margin_bottom = 0
 		nav.add_theme_stylebox_override("panel", nb); nav.set_meta("ks_done", true)
-	var hb = HBoxContainer.new(); hb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); hb.add_theme_constant_override("separation", 0); nav.add_child(hb)
+	var hb = HBoxContainer.new(); hb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); hb.add_theme_constant_override("separation", 0); nav.add_child(hb); _nav_hb = hb
 	for it in [["village", "村子"], ["roster", "鬼怪"], ["battle", "地盤"], ["chest", "衣箱"], ["story", "劇情"]]:
 		var b = Button.new(); b.flat = true; b.size_flags_horizontal = Control.SIZE_EXPAND_FILL; b.focus_mode = Control.FOCUS_NONE
 		var vb = VBoxContainer.new(); vb.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT); vb.alignment = BoxContainer.ALIGNMENT_CENTER; vb.add_theme_constant_override("separation", 1); vb.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -743,7 +787,7 @@ func refresh() -> void:
 	lv_lbl.text = str(int(S.lv))
 	var need = G.expNeed(S.lv)
 	var tw0 = exp_bar.get_parent().size.x if exp_bar.get_parent() is Control else 0.0
-	if tw0 > 0.0: exp_bar.size.x = maxf(40.0, tw0 - 112 - 206)   # [p73] 好評條唔可以伸到數字／戰力
+	if tw0 > 0.0: exp_bar.size.x = (LAND_RES_W - 36.0) if is_land() else maxf(40.0, tw0 - 112 - 206)   # [p73] 好評條唔可以伸到數字／戰力；[land] 橫屏定闊
 	exp_fill.size.x = exp_bar.size.x * (1.0 if S.lv >= 20 else minf(1, float(S.exp) / need))
 	exp_txt.text = "MAX" if S.lv >= 20 else "%s/%s" % [G.fmt(S.exp), G.fmt(need)]   # [p73] 「好評」字已喺條左邊
 	var cap = G.cap()

@@ -19,7 +19,7 @@ const MIST = preload("res://game/outpost/mv_mist.gd")   # [unify] 血霧（mapar
 const MOT = preload("res://game/outpost/mv_motion.gd")
 const ZDs = preload("res://game/zone/zone_data.gd")   # [zone]   # [motion] 角色特別動作
 const MB = preload("res://game/outpost/mv_bake.gd")   # [perf] 名牌／HUD 烘圖
-const FW := 390.0
+var FW := 390.0   # [land] 邏輯闊：直屏 390；橫屏＝畫面闊÷k（k 按短邊計，唔再按闊放大）
 const GOLD := Color("#f3d68a")
 const INK := Color("#2b1d12")
 const PAPER := Color(0.93, 0.85, 0.64, 0.97)
@@ -195,7 +195,8 @@ func _build() -> void:
 func _layout() -> void:
 	if frame == null: return
 	var sz = size if size.x > 0 else Vector2(FW, 844)
-	k = sz.x / FW
+	k = minf(sz.x / 390.0, 1.0)   # [land] 直屏邏輯闊恆 390（k＝1）；橫屏唔再按闊放大 4 倍，HUD／字同直屏一樣大
+	FW = sz.x / k; _tx1 = FW
 	H = sz.y / k
 	frame.scale = Vector2(k, k); frame.size = Vector2(FW, H); frame.position = Vector2.ZERO
 	stage.size = frame.size; over.size = frame.size

@@ -111,7 +111,7 @@ static func draw_over(c: CanvasItem, ctx: Ctx, nv, vr: Rect2, t: float) -> void:
 					if r2.size.x > 0 and r2.size.y > 0: c.draw_rect(r2, Color(FC.r, FC.g, FC.b, al))
 		log.append(["fog", k, 0])
 	# 圈名牌：每圈上下左右四邊中間（喺鏡頭入面先畫）
-	var rel = float(nv.sc) / maxf(0.01, float(nv.size.x) / 390.0)
+	var rel = float(nv.sc) / maxf(0.01, load("res://game/zone/zone_cam.gd").base_of(nv.size))
 	var far = rel < 0.45   # 縮到好細（全景）：只畫上下兩個名牌、字細啲，唔好疊埋一齊
 	var px = int(clampf((11.0 if far else 16.0) / maxf(0.02, rel), 16.0, 160.0))
 	var vin = vr.grow(-40.0)

@@ -133,12 +133,18 @@ static func set_win_mode(i: int) -> void: load_pref(); win_mode = clampi(i, 0, 2
 static func set_res(r: String) -> void: load_pref(); res = r; win_mode = 0; save(); apply_window()
 static func set_vsync(v: bool) -> void: load_pref(); vsync = v; save(); apply_window()
 
+const LAND_H_MOBILE := 600   # [land] 手機橫屏邏輯高（約等於直屏時字嘅實際大細嘅七成）
 # [pc] 橫屏（PC 視窗／之後 Steam 版）：keep_width 會令高度得返 200 幾點，改用 expand；直屏照舊 keep_width
 static func apply_orient(root: Window) -> void:
 	if root == null: return
 	var ws = root.size
 	var want = Window.CONTENT_SCALE_ASPECT_EXPAND if ws.x > ws.y else Window.CONTENT_SCALE_ASPECT_KEEP_WIDTH
 	if root.content_scale_aspect != want: root.content_scale_aspect = want
+	# [land] 手機橫拎：畫面矮，邏輯高用 LAND_H_MOBILE（唔用 844），字同掣先唔會細到睇唔到；電腦照 844
+	var lh = LAND_H_MOBILE if (ws.x > ws.y and (OS.has_feature("mobile") or OS.get_environment("GB_LAND_H") != "")) else 844
+	if OS.get_environment("GB_LAND_H") != "": lh = int(OS.get_environment("GB_LAND_H"))
+	var cs = Vector2i(390, lh)
+	if root.content_scale_size != cs: root.content_scale_size = cs
 
 static func watch_orient(root: Window) -> void:
 	if root == null or root.has_meta("gb_orient"): return

@@ -108,7 +108,7 @@ func _build(sc: Dictionary) -> void:
 		talkbox.anchor_left = 0; talkbox.anchor_right = 1; talkbox.anchor_top = 1; talkbox.anchor_bottom = 1
 		talkbox.offset_left = 8; talkbox.offset_right = -8; talkbox.offset_top = -168; talkbox.offset_bottom = -14
 		talkbox.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		add_child(talkbox)
+		add_child(talkbox); _land_col(talkbox, 760.0)   # [land] 橫屏：對話框同插圖差唔多闊、置中
 		pt = TextureRect.new(); pt.position = Vector2(8, 22); pt.size = Vector2(92, 92); pt.expand_mode = TextureRect.EXPAND_IGNORE_SIZE; pt.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		talkbox.add_child(pt)
 		var nmp = PanelContainer.new(); nmp.add_theme_stylebox_override("panel", UIKit.sb(UIKit.CINNABAR, 2, Color("#f0c8b4"), 1, Vector4(12, 3, 12, 3)))
@@ -130,7 +130,7 @@ func _build(sc: Dictionary) -> void:
 		syswin.add_theme_stylebox_override("panel", ss)
 		syswin.anchor_left = 0.05; syswin.anchor_right = 0.95; syswin.anchor_top = 0.5; syswin.anchor_bottom = 0.5; syswin.offset_top = -90; syswin.offset_bottom = 90
 		syswin.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		add_child(syswin)
+		add_child(syswin); _land_col(syswin, 600.0)
 		var hl = UIKit.label("陰司 KPI 系統" if style == "sys" else DB.N(str(sc.get("title", ""))), 18, Color("#6ff0d0") if style == "sys" else UIKit.GOLD2, "serif", 900)
 		hl.position = Vector2(14, 10); syswin.add_child(hl)
 		sysscroll = ScrollContainer.new(); sysscroll.anchor_right = 1; sysscroll.anchor_bottom = 1; sysscroll.offset_left = 14; sysscroll.offset_top = 44; sysscroll.offset_right = -14; sysscroll.offset_bottom = -14
@@ -351,3 +351,8 @@ static func filter_lines(sc: Dictionary, S) -> Dictionary:
 			for k in sc[fld]: if remap.has(str(k)): m[remap[str(k)]] = sc[fld][k]
 			o[fld] = m
 	return o
+
+# [land] 橫屏收窄置中（交畀 Main 統一處理、轉方向自動跟）
+func _land_col(c: Control, w: float) -> void:
+	var mm = get_tree().root.get_node_or_null("Main") if is_inside_tree() else null
+	if mm != null and mm.has_method("_col"): mm._col(c, w)

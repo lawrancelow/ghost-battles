@@ -14,7 +14,7 @@ const WALL_COL := {"wild": "#4a1c20", "market": "#4a3422", "village": "#4a3422",
 
 # 世界標籤跟地圖一齊縮：細節字（戰力、點我、王名）固定世界大細，縮到畫面細過 14px 就淡出收埋；
 #   只有區名牌一直留（畫面上最少 14px，縮到好細改用短名）
-static func _rel(nv) -> float: return float(nv.sc) / maxf(0.01, float(nv.size.x) / 390.0)
+static func _rel(nv) -> float: return float(nv.sc) / maxf(0.01, load("res://game/zone/zone_cam.gd").base_of(nv.size))
 static func _fs(nv, base: float) -> int: return int(base)
 static func _det(nv) -> float: return clampf((_rel(nv) - 0.82) / 0.1, 0.0, 1.0)   # 16 世界 px × 0.875 ≈ 14 畫面 px
 static func _name_px(nv) -> int: return int(ceil(maxf(17.0, 14.5 / maxf(0.05, _rel(nv)))))
