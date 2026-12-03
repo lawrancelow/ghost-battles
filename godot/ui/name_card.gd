@@ -113,6 +113,11 @@ func _clear_page() -> void:
 	page.anchor_left = 0; page.anchor_right = 1; page.anchor_top = 0; page.anchor_bottom = 1
 	page.offset_left = 26; page.offset_right = -26; page.offset_top = 70; page.offset_bottom = -30
 	add_child(page)
+	# [land] 橫屏：收做中間一欄（唔拉滿全闊），上下留白收細，手機 600 高都裝得落
+	var m = get_node_or_null("/root/Main")
+	if m and m.has_method("is_land") and m.is_land():
+		page.add_theme_constant_override("separation", 8); page.offset_top = 28; page.offset_bottom = -18
+		m._col(page, 460)
 	tiles = {}; ok_btn = null
 
 func _lbl(t: String, sz: int, col := TXT, kind := "sans", w := 400) -> Label:
