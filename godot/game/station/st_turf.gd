@@ -51,9 +51,10 @@ static func hook(tf) -> bool:
 	main.add_child(r)
 	var dom = main.get("dom")
 	if dom: main.move_child(r, dom.get_index())
+	load("res://ui/land_col.gd").apply(r)   # [land] 橫屏：直屏玩法收做中間一條欄
 	cur = r
 	r._build(); r._cover(true)
-	r.stage.size = main.size; r._sync_vw()
+	r.stage.size = r.size if r.size.x > 0 else main.size; r._sync_vw()
 	return true
 
 static func end_hook(_tf) -> void:
