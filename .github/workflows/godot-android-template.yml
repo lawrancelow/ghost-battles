@@ -30,6 +30,7 @@ jobs:
             echo "== patch"; git apply --verbose ../repo/patches/opensl_low_latency.patch
             grep -n "SL_SAMPLINGRATE_48\|buffer_size = 256\|PERFORMANCE_LATENCY" platform/android/audio_driver_opensl.cpp
             echo "== scons"; pip install scons
+            echo "== swappy"; python misc/scripts/install_swappy_android.py
             echo "ANDROID_HOME=$ANDROID_HOME"; ls $ANDROID_HOME; ls $ANDROID_HOME/ndk || true
             scons platform=android target=template_release arch=arm64 generate_android_binaries=yes production=yes -j$(nproc)
             ls -la bin/
