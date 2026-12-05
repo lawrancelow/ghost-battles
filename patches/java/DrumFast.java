@@ -41,6 +41,7 @@ public class DrumFast {
 	private static final ConcurrentLinkedQueue<int[]> pending = new ConcurrentLinkedQueue<>();
 	private static Thread outThread;
 	private static volatile boolean running = false;
+	private static volatile int gen = 0;
 	private static AudioTrack track;
 	private static volatile String info = "";
 
@@ -133,16 +134,18 @@ public class DrumFast {
 	private static synchronized void startOut() {
 		if (running) return;
 		running = true;
-		outThread = new Thread(DrumFast::outLoop, "DrumFastOut");
+		final int g = ++gen;
+		outThread = new Thread(() -> outLoop(g), "DrumFastOut");
 		outThread.start();
 	}
 
 	public static synchronized void stopOut() {
 		running = false;
+		gen++;
 		enabled = false;
 	}
 
-	private static void outLoop() {
+	private static void outLoop(int myGen) {
 		Process.setThreadPriority(Process.THREAD_PRIORITY_URGENT_AUDIO);
 		AudioTrack t = null;
 		try {
@@ -173,7 +176,7 @@ public class DrumFast {
 			short[] out = new short[burst * 2];
 			float[] mix = new float[burst];
 			ArrayList<int[]> voices = new ArrayList<>();
-			while (running) {
+			while (running && myGen == gen) {
 				int[] v;
 				while ((v = pending.poll()) != null) {
 					voices.add(v);
@@ -203,9 +206,10 @@ public class DrumFast {
 			info = "fast error " + e;
 			enabled = false;
 		} finally {
-			running = false;
 			if (t != null) { try { t.stop(); } catch (Throwable ignored) {} t.release(); }
-			track = null;
+			synchronized (DrumFast.class) {
+				if (myGen == gen) { running = false; track = null; }
+			}
 		}
 	}
 
