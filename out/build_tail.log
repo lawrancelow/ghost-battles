@@ -1,51 +1,741 @@
-== clone
-Cloning into 'godot'...
-Note: switching to '5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88'.
-
-You are in 'detached HEAD' state. You can look around, make experimental
-changes and commit them, and you can discard any commits you make in this
-state without impacting any branches by switching back to a branch.
-
-If you want to create a new branch to retain commits you create, you may
-do so (now or later) by using -c with the switch command. Example:
-
-  git switch -c <new-branch-name>
-
-Or undo this operation with:
-
-  git switch -
-
-Turn off this advice by setting config variable advice.detachedHead to false
-
-Updating files:  83% (11683/13979)Updating files:  84% (11743/13979)Updating files:  85% (11883/13979)Updating files:  86% (12022/13979)Updating files:  87% (12162/13979)Updating files:  88% (12302/13979)Updating files:  89% (12442/13979)Updating files:  90% (12582/13979)Updating files:  91% (12721/13979)Updating files:  92% (12861/13979)Updating files:  93% (13001/13979)Updating files:  94% (13141/13979)Updating files:  95% (13281/13979)Updating files:  96% (13420/13979)Updating files:  97% (13560/13979)Updating files:  98% (13700/13979)Updating files:  99% (13840/13979)Updating files: 100% (13979/13979)Updating files: 100% (13979/13979), done.
-== patch
-Checking patch platform/android/audio_driver_opensl.cpp...
-Applied patch platform/android/audio_driver_opensl.cpp cleanly.
-104:	buffer_size = 256; // 低延遲（原 1024）
-133:	pcm.samplesPerSec = SL_SAMPLINGRATE_48;
-158:			SLuint32 perf = SL_ANDROID_PERFORMANCE_LATENCY;
-311:	return 48000; // 對應 SL_SAMPLINGRATE_48（手機原生取樣率）
-== scons
-Collecting scons
-  Downloading scons-4.11.1-py3-none-any.whl.metadata (9.2 kB)
-Downloading scons-4.11.1-py3-none-any.whl (4.1 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 58.5 MB/s  0:00:00
-Installing collected packages: scons
-Successfully installed scons-4.11.1
-ANDROID_HOME=/usr/local/lib/android/sdk
-build-tools
-cmake
-cmdline-tools
-extras
-licenses
-ndk
-packages-list.txt
-platform-tools
-platforms
-27.3.13750724
-29.0.14206865
-30.0.16248370
-scons: Reading SConscript files ...
-[33m[1mWARNING:[22;23;24;29m Swappy Frame Pacing not detected! It is strongly recommended you run `python misc/scripts/install_swappy_android.py` to download and install Swappy before compiling.
-Without Swappy, Godot apps on Android will inevitably suffer stutter and struggle to keep a consistent framerate. Although Swappy cannot guarantee your app will be stutter-free, not having Swappy will guarantee there will be stutter even on the best phones and the most simple of scenes.[0m
-[31m[1mERROR:[22;23;24;29m Use build option `swappy=no` to ignore missing Swappy dependency and build without it.[0m
+22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/collision_polygon_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/collision_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/kinematic_collision_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/physical_bone_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/physical_bone_simulator_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/physics_body_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/ray_cast_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/rigid_body_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/shape_cast_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/soft_body_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/spring_arm_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/static_body_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/vehicle_body_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/joints/cone_twist_joint_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/joints/generic_6dof_joint_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/joints/hinge_joint_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/joints/joint_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/joints/pin_joint_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/physics/joints/slider_joint_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/navigation/navigation_agent_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/navigation/navigation_link_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/navigation/navigation_obstacle_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/navigation/navigation_region_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/xr/xr_body_modifier_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/xr/xr_face_modifier_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/xr/xr_hand_modifier_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/3d/xr/xr_nodes.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/animated_sprite_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/audio_listener_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/audio_stream_player_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/back_buffer_copy.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/camera_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/canvas_group.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/canvas_modulate.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/cpu_particles_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/gpu_particles_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/light_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/light_occluder_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/line_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/line_builder.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/marker_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/mesh_instance_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/multimesh_instance_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/node_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/parallax_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/parallax_background.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/parallax_layer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/path_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/polygon_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/remote_transform_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/skeleton_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/sprite_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/tile_map.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/tile_map_layer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/visible_on_screen_notifier_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/animatable_body_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/area_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/character_body_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/collision_object_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/collision_polygon_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/collision_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/kinematic_collision_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/physical_bone_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/physics_body_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/ray_cast_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/rigid_body_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/shape_cast_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/static_body_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/touch_screen_button.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/joints/damped_spring_joint_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/joints/groove_joint_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/joints/joint_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/physics/joints/pin_joint_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/navigation/navigation_agent_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/navigation/navigation_link_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/navigation/navigation_obstacle_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/2d/navigation/navigation_region_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/animation_blend_space_1d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/animation_blend_space_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/animation_blend_tree.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/animation_mixer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/animation_node_extension.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/animation_node_state_machine.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/animation_player.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/animation_tree.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/root_motion_view.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/animation/tween.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/audio/audio_stream_player.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/audio/audio_stream_player_internal.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/misc/mikktspace.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/misc/qoa.c[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/animated_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/animation.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/animation_library.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/atlas_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/audio_stream_polyphonic.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/audio_stream_wav.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/bit_map.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/blit_material.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/bone_map.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/camera_attributes.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/camera_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/canvas_item_material.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/color_palette.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/compositor.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/compressed_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/compressed_texture_resource_format.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/curve.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/curve_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/dpi_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/drawable_texture_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/environment.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/external_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/font.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/gradient.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/gradient_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/image_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/immediate_mesh.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/label_settings.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/material.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/mesh.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/mesh_data_tool.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/mesh_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/multimesh.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/navigation_mesh.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/packed_scene.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/particle_process_material.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/physics_material.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/placeholder_textures.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/portable_compressed_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/resource_format_text.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/shader.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/shader_include.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/shader_include_resource_format.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/shader_resource_format.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/skeleton_profile.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/sky.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/sprite_frames.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/style_box.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/style_box_flat.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/style_box_line.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/style_box_texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/surface_tool.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/syntax_highlighter.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/text_file.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/text_line.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/text_paragraph.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/texture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/texture_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/theme.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/video_stream.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/world_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/tile_set.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/capsule_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/circle_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/concave_polygon_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/convex_polygon_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/rectangle_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/segment_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/separation_ray_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/world_boundary_shape_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/navigation_mesh_source_geometry_data_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/navigation_polygon.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/polygon_path_finder.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_2d_ccdik.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_2d_fabrik.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_2d_lookat.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_2d_stackholder.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_2d_twoboneik.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_stack_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_2d_jiggle.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/2d/skeleton/skeleton_modification_2d_physicalbones.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/fog_material.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/importer_mesh.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/joint_limitation_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/joint_limitation_cone_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/mesh_library.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/primitive_meshes.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/skin.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/sky_material.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/world_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/box_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/capsule_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/concave_polygon_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/convex_polygon_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/cylinder_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/height_map_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/separation_ray_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/sphere_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/world_boundary_shape_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/resources/3d/navigation_mesh_source_geometry_data_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/debugger/runtime_node_select.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/debugger/scene_debugger.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/debugger/scene_debugger_object.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/debugger/view_3d_controller.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mscene/theme/default_font.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mscene/theme/default_theme_icons.gen.h[22;23;24;29m ...[0m
+[34mCompiling [1mscene/theme/default_theme.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/theme/theme_db.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mscene/theme/theme_owner.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/register_server_types.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/audio_driver_dummy.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/audio_effect.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/audio_filter_sw.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/audio_rb_resampler.cpp[22;23;24;29m ...[0m
+[34mLinking Static Library [1mbin/obj/scene/libscene.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/audio_server.cpp[22;23;24;29m ...[0m
+[34mRanlib Library [1mbin/obj/scene/libscene.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/audio_stream.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_amplify.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_capture.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_chorus.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_compressor.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_delay.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_distortion.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_eq.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_filter.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_hard_limiter.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_limiter.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_panner.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_phaser.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_pitch_shift.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_record.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_reverb.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_spectrum_analyzer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_effect_stereo_enhance.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/audio_stream_generator.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/eq_filter.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/audio/effects/reverb_filter.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/camera/camera_feed.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/camera/camera_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/debugger/servers_debugger.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/display/accessibility_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/display/display_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/display/display_server_headless.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/display/native_menu.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/movie_writer/movie_writer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/movie_writer/movie_writer_pngwav.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/instance_uniforms.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_canvas_cull.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_canvas_render.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_compositor.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_geometry_instance.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_scene_cull.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_scene_occlusion_cull.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_scene_render.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_viewport.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_context_driver.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_device.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_device_binds.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_device_commons.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_device_driver.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_device_graph.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_light_culler.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_server_default.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/rendering_shader_container.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/shader_compiler.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/shader_expression.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/shader_include_db.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/shader_language.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/shader_preprocessor.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/shader_types.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/shader_warnings.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/dummy/rasterizer_dummy.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/dummy/rasterizer_scene_dummy.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/dummy/storage/light_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/dummy/storage/material_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/dummy/storage/mesh_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/dummy/storage/utilities.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/cluster_builder_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/framebuffer_cache_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/pipeline_cache_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/renderer_canvas_render_rd.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/forward_clustered/best_fit_normal.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/forward_clustered/integrate_dfg.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/fsr2/fsr2_accumulate_pass.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/fsr2/fsr2_autogen_reactive_pass.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/fsr2/fsr2_compute_luminance_pyramid_pass.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/fsr2/fsr2_depth_clip_pass.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/fsr2/fsr2_lock_pass.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/fsr2/fsr2_rcas_pass.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/fsr2/fsr2_reconstruct_previous_depth_pass.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/fsr2/fsr2_tcr_autogen_pass.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/motion_vectors_store.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/screen_space_reflection.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/screen_space_reflection_downsample.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/screen_space_reflection_filter.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/screen_space_reflection_hiz.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/screen_space_reflection_resolve.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ss_effects_downsample.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ssao.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ssao_blur.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ssao_importance_map.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ssao_interleave.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ssil_blur.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ssil.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ssil_importance_map.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/subsurface_scattering.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/taa_resolve.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/ssil_interleave.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/forward_clustered/scene_forward_clustered.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/forward_mobile/scene_forward_mobile.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/decal_data_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/renderer_compositor_rd.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/light_data_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/scene_data_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/renderer_scene_render_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/shader_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/uniform_set_cache_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/amd-fsr2/ffx_assert.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/amd-fsr2/ffx_fsr2.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/bokeh_dof.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/copy_effects.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/debug_effects.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/fsr.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/fsr2.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/luminance.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/metal_fx.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/motion_vectors_store.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/resolve.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/roughness_limiter.glsl.gen.h[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/roughness_limiter.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/effects/smaa_area_tex.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/effects/smaa_search_tex.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/effects/sort.glsl.gen.h[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/smaa.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/sort_effects.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/ss_effects.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/taa.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/tone_mapper.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/effects/vrs.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/environment/fog.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/environment/gi.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/environment/sky.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/forward_clustered/render_forward_clustered.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/forward_clustered/scene_shader_forward_clustered.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/forward_mobile/render_forward_mobile.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/forward_mobile/scene_shader_forward_mobile.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/spirv-reflect/spirv_reflect.c[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/storage_rd/light_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/storage_rd/material_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/storage_rd/mesh_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/storage_rd/particles_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/storage_rd/render_scene_buffers_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/storage_rd/render_scene_data_rd.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/storage_rd/texture_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/renderer_rd/storage_rd/utilities.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/camera_attributes_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/compositor_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/environment_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/mesh_storage.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/render_data.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/render_data_extension.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/render_scene_buffers.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/render_scene_data.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/rendering/storage/utilities.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/text/text_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/text/text_server_extension.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/navigation_2d/navigation_path_query_parameters_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/navigation_2d/navigation_path_query_result_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/navigation_2d/navigation_server_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/physics_2d/physics_server_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/physics_2d/physics_server_2d_extension.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/physics_2d/physics_server_2d_wrap_mt.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/navigation_3d/navigation_path_query_parameters_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/navigation_3d/navigation_path_query_result_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/navigation_3d/navigation_server_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/physics_3d/physics_server_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/physics_3d/physics_server_3d_extension.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/physics_3d/physics_server_3d_wrap_mt.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_body_tracker.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_face_tracker.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_hand_tracker.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_interface.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_interface_extension.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_pose.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_positional_tracker.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_tracker.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mservers/xr/xr_vrs.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/misc/fastlz.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/misc/r128.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/misc/smaz.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/misc/pcg.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/misc/polypartition.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/misc/smolv.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/common/constants.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/common/context.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/common/dictionary.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/common/platform.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/common/shared_dictionary.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/common/transform.c[22;23;24;29m ...[0m
+[34mLinking Static Library [1mbin/obj/servers/libservers.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/dec/bit_reader.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/dec/decode.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/dec/huffman.c[22;23;24;29m ...[0m
+[34mRanlib Library [1mbin/obj/servers/libservers.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/dec/prefix.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/dec/state.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/brotli/dec/static_init.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/clipper2/src/clipper.engine.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/clipper2/src/clipper.offset.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/clipper2/src/clipper.rectclip.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/adler32.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/compress.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/crc32.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/deflate.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/inffast.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/inflate.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/inftrees.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/trees.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/uncompr.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zlib/zutil.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/minizip/ioapi.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/minizip/unzip.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/minizip/zip.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/common/debug.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/common/entropy_common.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/common/error_private.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/common/fse_decompress.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/common/pool.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/common/threading.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/common/xxhash.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/common/zstd_common.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/fse_compress.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/hist.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/huf_compress.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_compress.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_double_fast.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_fast.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_lazy.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_ldm.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_opt.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_preSplit.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstdmt_compress.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_compress_literals.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_compress_sequences.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/compress/zstd_compress_superblock.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/decompress/huf_decompress.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/decompress/zstd_ddict.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/decompress/zstd_decompress_block.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/zstd/decompress/zstd_decompress.c[22;23;24;29m ...[0m
+[34mCompiling [1mcore/core_bind.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/core_constants.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/doc_data.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/register_core_types.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mcore/version_hash.gen.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/version_hash.gen.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mcore/script_encryption_key.gen.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/script_encryption_key.gen.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/profiling/profiling.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/keyboard.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/main_loop.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/memory.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/midi_driver.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/mutex.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/os.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/thread.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/thread_safe.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/os/time.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/a_star.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/a_star_grid_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/aabb.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/basis.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/color.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/convex_hull.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/dynamic_bvh.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/expression.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/face3.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/geometry_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/geometry_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/math_fieldwise.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/math_funcs.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/plane.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/projection.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/quaternion.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/quick_hull.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/random_number_generator.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/random_pcg.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/rect2.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/rect2i.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/static_raycaster.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/transform_2d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/transform_3d.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/transform_interpolator.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/triangle_mesh.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/triangulate.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/vector2.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/vector2i.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/vector3.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/vector3i.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/vector4.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/math/vector4i.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/crypto/aes_context.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/crypto/crypto.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/crypto/crypto_core.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/crypto/crypto_resource_format.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/crypto/hashing_context.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/compression.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/config_file.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/delta_encoding.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/dir_access.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/dtls_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/file_access.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/file_access_compressed.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/file_access_encrypted.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/file_access_memory.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/file_access_pack.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/file_access_patched.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/file_access_zip.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/http_client.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/http_client_tcp.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/image.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/image_loader.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/image_resource_format.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/ip.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/ip_address.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/json.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/json_resource_format.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/logger.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/marshalls.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/missing_resource.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/net_socket.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/packed_data_container.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/packet_peer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/packet_peer_dtls.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/packet_peer_udp.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/pck_packer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/plist.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/remote_filesystem_client.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/resource.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/resource_format_binary.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/resource_importer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/resource_loader.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/resource_saver.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/resource_uid.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/socket_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/stream_peer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/stream_peer_gzip.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/stream_peer_socket.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/stream_peer_tcp.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/stream_peer_tls.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/stream_peer_uds.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/tcp_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/translation_loader_po.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/udp_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/uds_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/xml_parser.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/io/zip_io.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/debugger/debugger_marshalls.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/debugger/engine_debugger.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/debugger/engine_profiler.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/debugger/local_debugger.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/debugger/remote_debugger.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/debugger/remote_debugger_peer.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/debugger/script_debugger.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/input/input.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/input/input_event.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/input/input_event_codec.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/input/input_map.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/input/shortcut.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mcore/input/default_controller_mappings.gen.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/input/default_controller_mappings.gen.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/array.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/callable.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/callable_bind.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/dictionary.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_call.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_callable.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_construct.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_destruct.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_op.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_parser.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_pools.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_setget.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/variant/variant_utility.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/extension_api_dump.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/gdextension.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/gdextension_function_loader.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/gdextension_interface.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/gdextension_interface_header_generator.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/gdextension_library_loader.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/gdextension_manager.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/gdextension_resource_format.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/gdextension_special_compat_hashes.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/extension/godot_instance.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/callable_mp.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/class_db.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/gdtype.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/message_queue.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/method_bind.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/method_info.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/object.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/property_info.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/ref_counted.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/script_backtrace.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/script_instance.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/script_language.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/script_language_extension.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/undo_redo.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/object/worker_thread_pool.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/templates/a_hash_map.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/templates/hashfuncs.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/templates/interpolated_property.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/char_range.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/fuzzy_search.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/node_path.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/optimized_translation.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/plural_rules.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/print_string.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/string_builder.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/string_name.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/translation.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/translation_domain.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/translation_server.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/string/ustring.cpp[22;23;24;29m ...[0m
+[34mGenerating [1mcore/authors.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mcore/donors.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mcore/license.gen.h[22;23;24;29m ...[0m
+[34mCompiling [1mcore/config/engine.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/config/project_settings.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/error/error_list.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mcore/error/error_macros.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/autofit/autofit.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftbase.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftbbox.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftbdf.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftbitmap.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftcid.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftdebug.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftfstype.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftgasp.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftglyph.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftgxval.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftinit.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftmm.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftotval.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftpatent.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftpfr.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftstroke.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftsynth.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftsystem.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/fttype1.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/base/ftwinfnt.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/bdf/bdf.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/bzip2/ftbzip2.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/cache/ftcache.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/cff/cff.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/cid/type1cid.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/gxvalid/gxvalid.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/gzip/ftgzip.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/lzw/ftlzw.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/otvalid/otvalid.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/pcf/pcf.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/pfr/pfr.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/psaux/psaux.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/pshinter/pshinter.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/psnames/psnames.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/raster/raster.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/sdf/sdf.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/svg/svg.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/smooth/smooth.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/truetype/truetype.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/type1/type1.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/type42/type42.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/winfonts/winfnt.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/freetype/src/sfnt/sfnt.c[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/Contour.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/DistanceMapping.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/EdgeHolder.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/MSDFErrorCorrection.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/Projection.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/Scanline.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/Shape.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/contour-combiners.cpp[22;23;24;29m ...[0m
+[34mLinking Static Library [1mbin/obj/modules/freetype/libfreetype_builtin.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mRanlib Library [1mbin/obj/modules/freetype/libfreetype_builtin.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/convergent-curve-ordering.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/edge-coloring.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/edge-segments.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/edge-selectors.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/equation-solver.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/msdf-error-correction.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/msdfgen.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/rasterization.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/render-sdf.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/sdf-error-estimation.cpp[22;23;24;29m ...[0m
+[34mCompiling [1mthirdparty/msdfgen/core/shape-description.cpp[22;23;24;29m ...[0m
+[34mLinking Static Library [1mbin/obj/modules/msdfgen/libmsdfgen_builtin.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/android/export/logo_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/android/export/run_icon_svg.gen.h[22;23;24;29m ...[0m
+[34mRanlib Library [1mbin/obj/modules/msdfgen/libmsdfgen_builtin.android.template_release.arm64.a[22;23;24;29m ...[0m
+Copy("platform/android/java/lib/libs/release/arm64-v8a/libc++_shared.so", "/usr/local/lib/android/sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/libc++_shared.so")
+[34mGenerating [1mplatform/ios/export/logo_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/ios/export/run_icon_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/linuxbsd/export/logo_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/linuxbsd/export/run_icon_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/macos/export/logo_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/macos/export/run_icon_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/visionos/export/logo_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/visionos/export/run_icon_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/web/export/logo_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/web/export/run_icon_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/windows/export/logo_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mplatform/windows/export/run_icon_svg.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/area_lights_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/canvas_uniforms_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/cluster_data_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/environment/voxel_gi_sdf.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/giprobe_write.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/half_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/oct_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/samplers_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/scene_forward_aa_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/scene_forward_gi_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/scene_forward_lights_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mGenerating [1mservers/rendering/renderer_rd/shaders/scene_forward_vertex_lights_inc.glsl.gen.h[22;23;24;29m ...[0m
+[34mLinking Static Library [1mbin/obj/core/libcore.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mRanlib Library [1mbin/obj/core/libcore.android.template_release.arm64.a[22;23;24;29m ...[0m
+[34mLinking Shared Library [1mbin/libgodot.android.template_release.arm64.so[22;23;24;29m ...[0m
+Move("platform/android/java/lib/libs/release/arm64-v8a/libgodot_android.so", "bin/libgodot.android.template_release.arm64.so")
+[34mGenerating [1mplatform/android/generate_android_binaries[22;23;24;29m ...[0m
+Downloading https://services.gradle.org/distributions/gradle-8.11.1-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+scons: done building targets.
+[90m[1mINFO:[22;23;24;29m Time elapsed: 00:12:45.26[0m
+total 74284
+drwxr-xr-x  3 runner runner     4096 Dec  5 08:28 .
+drwxr-xr-x 18 runner runner     4096 Dec  5 08:28 ..
+-rw-r--r--  1 runner runner 26398282 Dec  5 08:28 android_release.apk
+-rw-r--r--  1 runner runner 24803287 Dec  5 08:28 android_source.zip
+-rw-r--r--  1 runner runner 24846988 Dec  5 08:28 godot-lib.template_release.aar
+drwxr-xr-x 10 runner runner     4096 Dec  5 08:25 obj
