@@ -17,7 +17,7 @@ Or undo this operation with:
 
 Turn off this advice by setting config variable advice.detachedHead to false
 
-Updating files:  81% (11374/13979)Updating files:  82% (11463/13979)Updating files:  83% (11603/13979)Updating files:  84% (11743/13979)Updating files:  85% (11883/13979)Updating files:  86% (12022/13979)Updating files:  87% (12162/13979)Updating files:  88% (12302/13979)Updating files:  89% (12442/13979)Updating files:  90% (12582/13979)Updating files:  91% (12721/13979)Updating files:  92% (12861/13979)Updating files:  93% (13001/13979)Updating files:  94% (13141/13979)Updating files:  95% (13281/13979)Updating files:  96% (13420/13979)Updating files:  97% (13560/13979)Updating files:  98% (13700/13979)Updating files:  99% (13840/13979)Updating files: 100% (13979/13979)Updating files: 100% (13979/13979), done.
+Updating files:  83% (11683/13979)Updating files:  84% (11743/13979)Updating files:  85% (11883/13979)Updating files:  86% (12022/13979)Updating files:  87% (12162/13979)Updating files:  88% (12302/13979)Updating files:  89% (12442/13979)Updating files:  90% (12582/13979)Updating files:  91% (12721/13979)Updating files:  92% (12861/13979)Updating files:  93% (13001/13979)Updating files:  94% (13141/13979)Updating files:  95% (13281/13979)Updating files:  96% (13420/13979)Updating files:  97% (13560/13979)Updating files:  98% (13700/13979)Updating files:  99% (13840/13979)Updating files: 100% (13979/13979)Updating files: 100% (13979/13979), done.
 == patch
 Checking patch platform/android/audio_driver_opensl.cpp...
 Applied patch platform/android/audio_driver_opensl.cpp cleanly.
@@ -29,7 +29,7 @@ Applied patch platform/android/audio_driver_opensl.cpp cleanly.
 Collecting scons
   Downloading scons-4.11.1-py3-none-any.whl.metadata (9.2 kB)
 Downloading scons-4.11.1-py3-none-any.whl (4.1 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 151.3 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 58.5 MB/s  0:00:00
 Installing collected packages: scons
 Successfully installed scons-4.11.1
 ANDROID_HOME=/usr/local/lib/android/sdk
@@ -45,7 +45,7 @@ platforms
 27.3.13750724
 29.0.14206865
 30.0.16248370
-sdkmanager=/usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager
-Loading package information...                                                  Loading local repository...                                                     [                                       ] 3% Loading local repository...        [                                       ] 3% Fetch remote repository...         [=                                      ] 3% Fetch remote repository...         [=                                      ] 4% Fetch remote repository...         [=                                      ] 5% Fetch remote repository...         [==                                     ] 5% Fetch remote repository...         [==                                     ] 6% Fetch remote repository...         [==                                     ] 7% Fetch remote repository...         [==                                     ] 7% Computing updates...               [===                                    ] 8% Computing updates...               [===                                    ] 10% Computing updates...              [=======================================] 100% Computing updates...             
-
-yes: standard output: Broken pipe
+scons: Reading SConscript files ...
+[33m[1mWARNING:[22;23;24;29m Swappy Frame Pacing not detected! It is strongly recommended you run `python misc/scripts/install_swappy_android.py` to download and install Swappy before compiling.
+Without Swappy, Godot apps on Android will inevitably suffer stutter and struggle to keep a consistent framerate. Although Swappy cannot guarantee your app will be stutter-free, not having Swappy will guarantee there will be stutter even on the best phones and the most simple of scenes.[0m
+[31m[1mERROR:[22;23;24;29m Use build option `swappy=no` to ignore missing Swappy dependency and build without it.[0m
