@@ -1,0 +1,51 @@
+== clone
+Cloning into 'godot'...
+Note: switching to '5b4e0cb0fd279832bbdd69fed5354d4e5ad26f88'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Updating files:  81% (11374/13979)Updating files:  82% (11463/13979)Updating files:  83% (11603/13979)Updating files:  84% (11743/13979)Updating files:  85% (11883/13979)Updating files:  86% (12022/13979)Updating files:  87% (12162/13979)Updating files:  88% (12302/13979)Updating files:  89% (12442/13979)Updating files:  90% (12582/13979)Updating files:  91% (12721/13979)Updating files:  92% (12861/13979)Updating files:  93% (13001/13979)Updating files:  94% (13141/13979)Updating files:  95% (13281/13979)Updating files:  96% (13420/13979)Updating files:  97% (13560/13979)Updating files:  98% (13700/13979)Updating files:  99% (13840/13979)Updating files: 100% (13979/13979)Updating files: 100% (13979/13979), done.
+== patch
+Checking patch platform/android/audio_driver_opensl.cpp...
+Applied patch platform/android/audio_driver_opensl.cpp cleanly.
+104:	buffer_size = 256; // 低延遲（原 1024）
+133:	pcm.samplesPerSec = SL_SAMPLINGRATE_48;
+158:			SLuint32 perf = SL_ANDROID_PERFORMANCE_LATENCY;
+311:	return 48000; // 對應 SL_SAMPLINGRATE_48（手機原生取樣率）
+== scons
+Collecting scons
+  Downloading scons-4.11.1-py3-none-any.whl.metadata (9.2 kB)
+Downloading scons-4.11.1-py3-none-any.whl (4.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.1/4.1 MB 151.3 MB/s  0:00:00
+Installing collected packages: scons
+Successfully installed scons-4.11.1
+ANDROID_HOME=/usr/local/lib/android/sdk
+build-tools
+cmake
+cmdline-tools
+extras
+licenses
+ndk
+packages-list.txt
+platform-tools
+platforms
+27.3.13750724
+29.0.14206865
+30.0.16248370
+sdkmanager=/usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager
+Loading package information...                                                  Loading local repository...                                                     [                                       ] 3% Loading local repository...        [                                       ] 3% Fetch remote repository...         [=                                      ] 3% Fetch remote repository...         [=                                      ] 4% Fetch remote repository...         [=                                      ] 5% Fetch remote repository...         [==                                     ] 5% Fetch remote repository...         [==                                     ] 6% Fetch remote repository...         [==                                     ] 7% Fetch remote repository...         [==                                     ] 7% Computing updates...               [===                                    ] 8% Computing updates...               [===                                    ] 10% Computing updates...              [=======================================] 100% Computing updates...             
+
+yes: standard output: Broken pipe
