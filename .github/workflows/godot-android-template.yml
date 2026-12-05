@@ -1,4 +1,4 @@
-name: Godot 4.7 Android 範本（低延遲音訊）
+name: Godot 4.7 Android template (low-latency audio)
 on:
   push:
     branches: [android-build]
@@ -13,13 +13,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: repo
-      - name: 取 Godot 4.7 原始碼
-        run: git clone --depth 1 --branch 4.7-stable https://github.com/godotengine/godot godot
-      - name: 套用低延遲音訊修改
-        run: |
-          cd godot
-          git apply --verbose ../repo/patches/opensl_low_latency.patch
-          grep -n "SL_SAMPLINGRATE_48\|buffer_size = 256\|PERFORMANCE_LATENCY" platform/android/audio_driver_opensl.cpp
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -27,33 +20,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: 裝 SCons
-        run: pip install scons
-      - name: 編譯 arm64 release 範本＋產生範本 APK
+      - name: build
         run: |
-          cd godot
-          echo "ANDROID_HOME=$ANDROID_HOME"
-          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "ndk;29.0.14206865" > /dev/null || true
-          scons platform=android target=template_release arch=arm64 generate_android_binaries=yes production=yes -j$(nproc)
-          ls -la bin/
-      - name: 把範本存回分支
-        run: |
-          cd repo
-          mkdir -p out
-          cp ../godot/bin/android_release.apk out/android_release.apk
-          ls ../godot/bin/ > out/bin_list.txt
-          md5sum out/android_release.apk > out/android_release.md5
-          git config user.name "build-bot"
-          git config user.email "build-bot@users.noreply.github.com"
-          git add out
-          git commit -m "Android release template (low-latency OpenSL) $(date -u +%FT%TZ)"
-          git push
-      - name: 失敗時留紀錄
-        if: failure()
+          set -o pipefail
+          LOG=$GITHUB_WORKSPACE/build.log
+          {
+            echo "== clone"; git clone --depth 1 --branch 4.7-stable https://github.com/godotengine/godot godot
+            cd godot
+            echo "== patch"; git apply --verbose ../repo/patches/opensl_low_latency.patch
+            grep -n "SL_SAMPLINGRATE_48\|buffer_size = 256\|PERFORMANCE_LATENCY" platform/android/audio_driver_opensl.cpp
+            echo "== scons"; pip install scons
+            echo "ANDROID_HOME=$ANDROID_HOME"; ls $ANDROID_HOME; ls $ANDROID_HOME/ndk || true
+            SDKM=$(ls $ANDROID_HOME/cmdline-tools/*/bin/sdkmanager | head -1); echo "sdkmanager=$SDKM"
+            yes | $SDKM "ndk;29.0.14206865" | tail -2
+            scons platform=android target=template_release arch=arm64 generate_android_binaries=yes production=yes -j$(nproc)
+            ls -la bin/
+          } 2>&1 | tee $LOG
+      - name: save
+        if: always()
         run: |
           cd repo
           mkdir -p out
-          echo "failed at $(date -u)" > out/FAILED.txt
-          git config user.name "build-bot"
-          git config user.email "build-bot@users.noreply.github.com"
-          git add out && git commit -m "build failed" && git push || true
+          tail -c 60000 $GITHUB_WORKSPACE/build.log > out/build_tail.log || true
+          if [ -f ../godot/bin/android_release.apk ]; then cp ../godot/bin/android_release.apk out/; md5sum out/android_release.apk > out/android_release.md5; rm -f out/FAILED.txt; else echo "failed $(date -u)" > out/FAILED.txt; fi
+          git config user.name build-bot; git config user.email build-bot@users.noreply.github.com
+          git add -A out; git commit -m "build result $(date -u +%FT%TZ)"; git push
