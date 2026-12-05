@@ -1,0 +1,26 @@
+name: Publish APK release
+on:
+  push:
+    branches: [apk-dist]
+    paths: ['parts/**']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          V=$(cat parts/VERSION)
+          F=GanTouTai_v$V.apk
+          cat parts/apk.part* > $F
+          echo "$(cat parts/MD5)  $F" | md5sum -c -
+          gh release delete apk-$V --yes --cleanup-tag || true
+          gh release create apk-$V $F --title "趕投胎 v$V" --notes "$(cat parts/NOTES)" --target apk-dist
+          echo "ok $(date -u)" > RESULT.txt
+          git config user.name build-bot; git config user.email build-bot@users.noreply.github.com
+          git add RESULT.txt; git commit -m "published $V"; git push
