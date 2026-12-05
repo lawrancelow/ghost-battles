@@ -28,6 +28,10 @@ jobs:
             echo "== clone"; git clone --depth 1 --branch 4.7-stable https://github.com/godotengine/godot godot
             cd godot
             echo "== patch"; git apply --verbose ../repo/patches/opensl_low_latency.patch
+            J=platform/android/java/lib/src/main/java/org/godotengine/godot/input
+            cp ../repo/patches/java/DrumFast.java $J/
+            sed -i 's/^\(\s*\)public boolean onTouchEvent(final MotionEvent event) {/&\n\t\tDrumFast.onTouch(event);/' $J/GodotInputHandler.java
+            grep -n -A2 "public boolean onTouchEvent(final MotionEvent event)" $J/GodotInputHandler.java
             grep -n "SL_SAMPLINGRATE_48\|buffer_size = 256\|PERFORMANCE_LATENCY" platform/android/audio_driver_opensl.cpp
             echo "== scons"; pip install scons
             echo "== swappy"; python misc/scripts/install_swappy_android.py
