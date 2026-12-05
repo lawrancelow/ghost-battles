@@ -31,8 +31,6 @@ jobs:
             grep -n "SL_SAMPLINGRATE_48\|buffer_size = 256\|PERFORMANCE_LATENCY" platform/android/audio_driver_opensl.cpp
             echo "== scons"; pip install scons
             echo "ANDROID_HOME=$ANDROID_HOME"; ls $ANDROID_HOME; ls $ANDROID_HOME/ndk || true
-            SDKM=$(ls $ANDROID_HOME/cmdline-tools/*/bin/sdkmanager | head -1); echo "sdkmanager=$SDKM"
-            yes | $SDKM "ndk;29.0.14206865" | tail -2
             scons platform=android target=template_release arch=arm64 generate_android_binaries=yes production=yes -j$(nproc)
             ls -la bin/
           } 2>&1 | tee $LOG
